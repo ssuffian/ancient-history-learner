@@ -16,6 +16,7 @@ import {
   CERTAINTY_BELIEF,
   externalIdToIri,
   type ExternalIdKind,
+  RELATED_PROP,
   RELATION_PROP,
   TYPE_CLASS,
   CONTEXT,
@@ -94,6 +95,21 @@ function assertionNode(ownerId: string, claim: Claim): Record<string, unknown> {
   return node;
 }
 
+/**
+ * Claim-to-claim links: for each `relatedClaims` entry, a sibling assertion node
+ * `{ claimIri(id) --RELATED_PROP[relation]--> claimIri(entry.claim) }`. Kept as
+ * separate nodes (same `@id` as the E13 assertion) so contradictions/supports/
+ * refines survive into the RDF instead of being silently dropped.
+ */
+function relatedClaimNodes(ownerId: string, claim: Claim): Record<string, unknown>[] {
+  if (claim.relatedClaims.length === 0) return [];
+  const id = requireClaimId(claim, ownerId);
+  return claim.relatedClaims.map((entry) => ({
+    "@id": claimIri(id),
+    [RELATED_PROP[entry.relation]]: { "@id": claimIri(entry.claim) },
+  }));
+}
+
 function provenanceNode(ownerId: string, claim: Claim): Record<string, unknown> {
   const id = requireClaimId(claim, ownerId);
   const node: Record<string, unknown> = {
@@ -134,7 +150,11 @@ export function compileClaimNanopub(
     "@type": "np:Nanopublication",
     "np:hasAssertion": {
       "@id": `kb:assertion/${id}`,
-      "@graph": [assertionNode(ownerId, claim), ...extraAssertions],
+      "@graph": [
+        assertionNode(ownerId, claim),
+        ...relatedClaimNodes(ownerId, claim),
+        ...extraAssertions,
+      ],
     },
     "np:hasProvenance": {
       "@id": `kb:provenance/${id}`,

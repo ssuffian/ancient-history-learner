@@ -4,6 +4,8 @@ import type { KnowledgeBase, LoadedEntity } from "@/lib/content";
 import type { Agent, Claim, Entity, Source } from "@/lib/schema";
 import {
   CERTAINTY_BELIEF,
+  RELATED_PROP,
+  RELATION_PROP,
   TYPE_CLASS,
   externalIdToIri,
 } from "@/lib/ontology/context";
@@ -12,6 +14,7 @@ import {
   claimIri,
   compileClaimNanopub,
   compileEntityNode,
+  compileRelationshipNanopubs,
   compileToNanopubs,
   emitDataset,
   entityIri,
@@ -32,6 +35,26 @@ const davidClaim: Claim = {
   assertedBy: "scholar:mccarter-1980",
 };
 
+// A claim that links to another claim via relatedClaims (Fix 1).
+const davidMaximalistClaim: Claim = {
+  id: "david-maximalist",
+  statement: "David ruled a substantial united monarchy.",
+  provenance: "scholarly",
+  certainty: "debated",
+  citations: [],
+  relatedClaims: [{ relation: "contradicts", claim: "david-minimalist" }],
+};
+
+// A claim carried on a relationship edge.
+const davidSaulClaim: Claim = {
+  id: "david-succeeded-saul",
+  statement: "David succeeded Saul as king.",
+  provenance: "biblical",
+  certainty: "textual",
+  citations: [],
+  relatedClaims: [],
+};
+
 const david: Entity = {
   type: "person",
   id: "david",
@@ -39,12 +62,37 @@ const david: Entity = {
   aka: ["David the King"],
   summary: "Second king of Israel.",
   externalIds: { pleiades: "678405", wikidata: "Q41370" },
-  claims: [davidClaim],
-  relationships: [],
+  claims: [davidClaim, davidMaximalistClaim],
+  relationships: [
+    { to: "saul", type: "succession", label: "succeeded", claims: [davidSaulClaim] },
+  ],
   traditions: [],
 };
 
 const davidLE: LoadedEntity = { entity: david, body: "", filePath: "david.mdx" };
+
+// A place with a modernIdentification claim (a Claim, not a string).
+const bethlehemModernId: Claim = {
+  id: "bethlehem-modern-id",
+  statement: "Bethlehem is identified with modern Bayt Lahm.",
+  provenance: "scholarly",
+  certainty: "debated",
+  citations: [],
+  relatedClaims: [],
+};
+
+const bethlehem: Entity = {
+  type: "place",
+  id: "bethlehem",
+  name: "Bethlehem",
+  aka: [],
+  summary: "Town in Judah.",
+  claims: [],
+  relationships: [],
+  modernIdentification: bethlehemModernId,
+};
+
+const bethlehemLE: LoadedEntity = { entity: bethlehem, body: "", filePath: "bethlehem.mdx" };
 
 const scholar: Agent = {
   id: "mccarter-1980",
@@ -59,7 +107,10 @@ const source: Source = {
 };
 
 const fixtureKB = (): KnowledgeBase => ({
-  entities: new Map([["david", davidLE]]),
+  entities: new Map([
+    ["david", davidLE],
+    ["bethlehem", bethlehemLE],
+  ]),
   sources: new Map([["1sam", source]]),
   agents: new Map([["mccarter-1980", scholar]]),
   frameworks: new Map(),
@@ -128,8 +179,52 @@ describe("compileClaimNanopub", () => {
 
 describe("compileToNanopubs", () => {
   it("produces exactly one nanopub per claim in the KB", () => {
+    // david: 2 direct claims + 1 relationship claim; bethlehem: 1 modernIdentification claim.
     const nps = compileToNanopubs(fixtureKB(), ISO);
+    expect(nps).toHaveLength(4);
+  });
+
+  it("emits exactly one nanopub for a place modernIdentification claim", () => {
+    const nps = compileToNanopubs(fixtureKB(), ISO) as Record<string, any>[];
+    const modernIdNps = nps.filter((np) => np["@id"] === npIri("bethlehem-modern-id"));
+    expect(modernIdNps).toHaveLength(1);
+  });
+});
+
+describe("compileRelationshipNanopubs", () => {
+  const rel = david.relationships[0];
+
+  it("emits one nanopub per relationship claim", () => {
+    const nps = compileRelationshipNanopubs("david", rel, ISO) as Record<string, any>[];
     expect(nps).toHaveLength(1);
+    expect(nps[0]["@id"]).toBe(npIri("david-succeeded-saul"));
+  });
+
+  it("expresses the edge predicate linking owner → rel.to in the assertion graph", () => {
+    const np = compileRelationshipNanopubs("david", rel, ISO)[0] as Record<string, any>;
+    const graph = np["np:hasAssertion"]["@graph"] as Record<string, any>[];
+    const edge = graph.find((n) => n["@id"] === entityIri("david") && RELATION_PROP[rel.type] in n);
+    expect(edge).toBeDefined();
+    expect(edge![RELATION_PROP[rel.type]]).toEqual({ "@id": entityIri("saul") });
+  });
+});
+
+describe("relatedClaims (Fix 1)", () => {
+  it("emits the RELATED_PROP triple to the target claim IRI", () => {
+    const np = compileClaimNanopub("david", davidMaximalistClaim, ISO) as Record<string, any>;
+    const graph = np["np:hasAssertion"]["@graph"] as Record<string, any>[];
+    const related = graph.find(
+      (n) => n["@id"] === claimIri("david-maximalist") && RELATED_PROP.contradicts in n,
+    );
+    expect(related).toBeDefined();
+    expect(related![RELATED_PROP.contradicts]).toEqual({ "@id": claimIri("david-minimalist") });
+  });
+
+  it("emits no related-claim node when relatedClaims is empty", () => {
+    const np = compileClaimNanopub("david", davidClaim, ISO) as Record<string, any>;
+    const graph = np["np:hasAssertion"]["@graph"] as Record<string, any>[];
+    const related = graph.filter((n) => RELATED_PROP.contradicts in n);
+    expect(related).toHaveLength(0);
   });
 });
 

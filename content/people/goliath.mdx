@@ -1,0 +1,156 @@
+---
+type: person
+id: goliath
+name: Goliath
+aka:
+  - Goliath of Gath
+  - Jalut (Islamic tradition)
+summary: >-
+  Philistine champion of Gath, felled by David's sling in the Valley of Elah —
+  a figure whose height varies between manuscripts and whose killer varies
+  between biblical books.
+traditions:
+  - jewish
+  - christian
+  - islamic
+externalIds:
+  wikidata: Q192785
+claims:
+  - id: goliath-champion-of-gath
+    statement: >-
+      Goliath of Gath, champion of the Philistine army camped in the Valley of
+      Elah, challenged Israel for forty days to settle the war by single
+      combat, armored in bronze with a spear "like a weaver's beam."
+    provenance: biblical
+    certainty: textual
+    citations:
+      - sourceId: 1sam
+        locus: '1 Sam 17:4-10'
+      - sourceId: 1sam
+        locus: '1 Sam 17:16'
+    assertedBy: biblical
+  - id: goliath-killed-by-david
+    statement: >-
+      David, a shepherd boy refusing Saul's armor, struck Goliath in the
+      forehead with a slingstone and beheaded him with his own sword; the
+      Philistine army broke and fled.
+    provenance: biblical
+    certainty: textual
+    citations:
+      - sourceId: 1sam
+        locus: '1 Sam 17:48-51'
+    assertedBy: biblical
+  - id: goliath-height-variants
+    statement: >-
+      Goliath's height is a textual variant: the traditional Hebrew text makes
+      him "six cubits and a span" (about 2.9 m), while the older witnesses —
+      the Qumran manuscript 4QSam-a and the Septuagint — read "four cubits and
+      a span" (about 2.0 m), a huge man rather than a fairy-tale giant; most
+      text critics judge the shorter figure original.
+    provenance: biblical
+    certainty: debated
+    citations:
+      - sourceId: 1sam
+        locus: '1 Sam 17:4'
+      - sourceId: 4qsama
+        locus: '4QSam-a at 1 Sam 17:4'
+      - sourceId: mccarter-1980
+    assertedBy: biblical
+  - id: goliath-elhanan-notice
+    statement: >-
+      A war annal in 2 Samuel states plainly that "Elhanan son of Jaare-oregim,
+      the Bethlehemite, killed Goliath the Gittite, the shaft of whose spear
+      was like a weaver's beam" — crediting Goliath's death to a different
+      Bethlehemite than David.
+    provenance: biblical
+    certainty: textual
+    citations:
+      - sourceId: 2sam
+        locus: '2 Sam 21:19'
+    relatedClaims:
+      - relation: contradicts
+        claim: goliath-killed-by-david
+    assertedBy: biblical
+  - id: goliath-chronicles-harmonization
+    statement: >-
+      Chronicles retells the annal with the contradiction removed: there
+      Elhanan kills "Lahmi the brother of Goliath the Gittite" — a reading most
+      scholars take as the Chronicler's harmonization of 2 Samuel 21:19 with
+      the famous David story.
+    provenance: biblical
+    certainty: textual
+    citations:
+      - sourceId: 1chr
+        locus: '1 Chr 20:5'
+    relatedClaims:
+      - relation: refines
+        claim: goliath-elhanan-notice
+    assertedBy: biblical
+  - id: goliath-elhanan-scholarly
+    statement: >-
+      Many critical scholars regard the terse Elhanan notice as the older
+      tradition, with the deed later transferred to David as his legend grew;
+      harmonizers have countered that "Elhanan" was David's birth name or that
+      two Goliaths fought for Gath. The identical "weaver's beam" phrase in
+      both accounts suggests the two stories are not independent.
+    provenance: scholarly
+    certainty: debated
+    tradition: academic
+    citations:
+      - sourceId: mccarter-1984
+    relatedClaims:
+      - relation: refines
+        claim: goliath-elhanan-notice
+      - relation: contradicts
+        claim: goliath-killed-by-david
+    assertedBy: 'scholar:mccarter-1984'
+  - id: goliath-jalut-quran
+    statement: >-
+      In the Qur'an the champion is Jalut, commander of the host facing Talut
+      (Saul); Dawud kills him and receives the kingship and wisdom — the same
+      arc compressed into a few verses, with no rival slayer and no debate
+      about his height.
+    provenance: extra-biblical
+    certainty: traditional
+    tradition: islamic
+    citations:
+      - sourceId: quran
+        locus: 'Q 2:249-251'
+    assertedBy: 'tradition:islamic'
+relationships:
+  - to: philistines
+    type: tribal-membership
+    label: Champion of the Philistines, from Gath
+    claims:
+      - id: goliath-philistine-champion
+        statement: >-
+          Goliath fought as the designated champion of the Philistine army, a
+          man of Gath, one of the five cities of the Philistine pentapolis.
+        provenance: biblical
+        certainty: textual
+        citations:
+          - sourceId: 1sam
+            locus: '1 Sam 17:4'
+          - sourceId: 1sam
+            locus: '1 Sam 17:23'
+        assertedBy: biblical
+  - to: david
+    type: conflict
+    label: Killed by David in the Valley of Elah (per 1 Samuel 17)
+    claims:
+      - id: goliath-david-single-combat
+        statement: >-
+          The duel with David in the Valley of Elah made the shepherd's name in
+          Israel and began his rise at Saul's court.
+        provenance: biblical
+        certainty: textual
+        citations:
+          - sourceId: 1sam
+            locus: '1 Sam 17:48-51'
+          - sourceId: 1sam
+            locus: '1 Sam 18:6-7'
+        assertedBy: biblical
+---
+Goliath is the most famous minor character in the Bible, and the entry where this knowledge base gets to show its whole method on a single figure. Start with his height: the Bible does not actually agree on it. The traditional Hebrew text says six cubits and a span — nearly three meters, a monster. But the oldest witnesses we have, a Samuel scroll from Qumran and the Greek Septuagint, say four cubits and a span: roughly six foot nine. Somewhere in transmission the champion grew a half meter, and the text critics are fairly sure which direction the change ran.
+
+Then there is the question of who killed him. Everyone knows the answer from 1 Samuel 17 — the boy, the sling, the borrowed sword. But a war annal in 2 Samuel 21 states, without embarrassment, that Goliath the Gittite, weaver's-beam spear and all, was killed by Elhanan of Bethlehem, one of David's soldiers. The Chronicler saw the problem and quietly gave Elhanan a different victim, "the brother of Goliath." Modern scholars mostly suspect the plain little annal preserves the older memory and the great duel is David's legend absorbing another man's kill; traditionalists answer that Elhanan was David's given name, or that Gath fielded more than one Goliath. The knowledge base keeps both claims, wired together as a contradiction, because that is exactly the kind of seam a reader deserves to see. The Qur'an, meanwhile, remembers the essential story with none of the seams: Jalut falls, Dawud rises, and kingship follows the stone.

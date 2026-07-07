@@ -50,7 +50,7 @@ function fixture(): KnowledgeBase {
             statement: "David reigned over all Israel.",
             provenance: "biblical",
             certainty: "textual",
-            citations: [],
+            citations: [{ sourceId: "2sam" }],
             relatedClaims: [],
           },
         ],
@@ -150,6 +150,7 @@ function fixture(): KnowledgeBase {
   const sources = new Map<string, Source>([
     ["1sam", { id: "1sam", type: "biblical-text", reference: "1 Samuel", url: "https://example.com/1sam" }],
     ["mccarter-1980", { id: "mccarter-1980", type: "scholarly-work", reference: "McCarter, I Samuel (1980)" }],
+    ["2sam", { id: "2sam", type: "biblical-text", reference: "2 Samuel" }],
   ]);
   const agents = new Map<string, Agent>([
     ["mccarter-1980", { id: "mccarter-1980", type: "scholar", name: "P. Kyle McCarter Jr." }],
@@ -225,6 +226,11 @@ describe("buildProfile", () => {
     expect(davidP.miniTimeline.map((e) => e.id)).toEqual(["event-early", "event-late"]);
     // source resolved from cited claim
     expect(davidP.sources.some((s) => s.id === "1sam" && s.reference === "1 Samuel")).toBe(true);
+    // source resolved from a RELATIONSHIP claim's citation only (not cited by
+    // any of david's own claims) — verifies the broadened aggregation that
+    // pulls sources from relationship claims, not just the entity's own.
+    expect(davidP.claims.some((c) => c.citations.some((cite) => cite.sourceId === "2sam"))).toBe(false);
+    expect(davidP.sources.some((s) => s.id === "2sam" && s.reference === "2 Samuel")).toBe(true);
 
     const shilohP = buildProfile(kb, g, "shiloh");
     const scholarClaim = shilohP.claims.find((c) => c.assertedBy === "scholar:mccarter-1980")!;

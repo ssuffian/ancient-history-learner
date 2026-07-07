@@ -22,7 +22,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
       <header>
         <h1 className="text-3xl font-serif">{e.name}</h1>
         {e.region && <p className="text-zinc-500">Region: {e.region}</p>}
-        {e.modernIdentification && <p className="text-zinc-500">Modern identification: {e.modernIdentification}</p>}
+        {e.modernIdentification && <p className="text-zinc-500">Modern identification: {typeof e.modernIdentification === "string" ? e.modernIdentification : e.modernIdentification.statement}</p>}
         {e.coordinates && <p className="text-zinc-500">{e.coordinates.lat}, {e.coordinates.lng}</p>}
         <p className="mt-2">{e.summary}</p>
       </header>

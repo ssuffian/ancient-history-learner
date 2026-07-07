@@ -131,5 +131,5 @@ export const CONTEXT = {
   assertedBy: { "@id": "prov:wasAttributedTo", "@type": "@id" },
   citations: { "@id": "prov:wasDerivedFrom", "@type": "@id" },
   tradition: "dcterms:subject",
-  framework: "kb:chronologyFramework",
+  framework: { "@id": "kb:chronologyFramework", "@type": "@id" },
 } as const;

@@ -103,6 +103,20 @@ describe("CONTEXT round-trip via jsonld.expand", () => {
     expect(node && labelIri in node).toBe(true);
   });
 
+  it("expands `framework` as an @id-typed reference, not a literal", async () => {
+    const doc = {
+      "@context": CONTEXT,
+      "@id": "kb:claim/x",
+      framework: "kb:framework/low-chronology",
+    };
+    const expanded = await jsonld.expand(doc as jsonld.JsonLdDocument);
+    const node = expanded[0] as Record<string, unknown>;
+    const frameworkIri = NAMESPACES.kb + "chronologyFramework";
+    const value = node[frameworkIri] as unknown[];
+    expect(value).toBeDefined();
+    expect(value[0]).toEqual({ "@id": NAMESPACES.kb + "framework/low-chronology" });
+  });
+
   it("expands @type shorthands for every entity type to its CRM class", async () => {
     for (const t of enumValues(EntityType)) {
       const doc = { "@context": CONTEXT, "@id": "kb:x", "@type": t, name: "X" };

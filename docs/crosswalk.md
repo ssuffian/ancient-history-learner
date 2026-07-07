@@ -91,6 +91,37 @@ contradicts/supports/refines predicate at this granularity, so we mint `kb:` ter
 | `supports`           | `kb:supports`     | This claim reinforces the target claim. |
 | `refines`            | `kb:refines`      | This claim narrows/clarifies the target claim. |
 
+## Compiler projection notes
+
+The `@context` term definitions describe how the **compiled** RDF form expands.
+Several terms are not serialized directly from the authoring shape — the RDF
+compiler (Task 5) projects authoring values onto them first. These notes record
+that projection so the gap between authoring schema and `@context` term isn't
+mistaken for an inconsistency.
+
+- **`citations` / `SourceRef`.** `Claim.citations` in the authoring schema is
+  `SourceRef[]` — objects of the form `{ sourceId, locus? }` — not bare IRIs. The
+  `citations → prov:wasDerivedFrom` (`@id`) term applies to the *compiled* form:
+  the compiler projects each `SourceRef.sourceId` to a `kb:source/<id>` IRI, and
+  when `locus` is present emits it under a separate predicate (not folded into
+  the `prov:wasDerivedFrom` link). Raw authoring `SourceRef` objects are never
+  serialized directly under this term.
+
+- **Relation term flattening.** `RELATION_PROP` and `RELATED_PROP` IRIs are
+  surfaced in the `@context` as flattened, local-name terms (e.g.
+  `kb:tribalMembership` → context term `tribalMembership`). In authoring data the
+  relation type is itself a *value* — `Relationship.type` for entity relations,
+  `RelatedClaim.relation` for claim relations — not a field name. The compiler
+  maps that value to the corresponding predicate and emits the relationship
+  under the flattened term. The flattened term name is a compiled-form
+  convenience; it is not part of the authoring shape.
+
+- **`assertedBy` tokens.** Authoring `assertedBy` values are tokens such as
+  `biblical`, `scholar:<slug>`, `tradition:<t>`, `project`, or `ai-synthesis` —
+  not resource-resolvable IRIs. The compiler (Task 5) maps each token to a
+  `kb:agent/<...>` IRI before it is serialized under the `prov:wasAttributedTo`
+  (`@id`) term. The raw tokens themselves cannot be dereferenced as IRIs.
+
 ## External identifiers (`owl:sameAs` targets)
 
 Defined in `EXTERNAL_ID_BASES`; `externalIdToIri(kind, id)` returns `base + id`.

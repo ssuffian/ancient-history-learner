@@ -49,7 +49,7 @@ export default async function PeoplePage({ params }: { params: Promise<{ slug: s
       )}
       {timeline.length > 0 && (
         <section>
-          <h2 className="font-serif text-xl">Timeline in this lane</h2>
+          <h2 className="font-serif text-xl">Events in this lane</h2>
           <ul className="list-disc pl-4">
             {timeline.map((event) => (
               <li key={event.entity.id}>

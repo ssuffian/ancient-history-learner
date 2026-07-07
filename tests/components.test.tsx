@@ -127,6 +127,7 @@ describe("components", () => {
     expect(html).toContain("successor-of");
     expect(html).toContain("succeeded");
     expect(html).toContain("textual");
+    expect(html).toContain("Succeeded Saul");
   });
 
   it("SourceList renders a reference and links its url", () => {

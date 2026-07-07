@@ -31,17 +31,22 @@ export function RelationshipList({
                 <EntityLink id={r.to} name={r.toName} graph={graph} />
                 {r.label && <span className="text-muted-foreground"> — {r.label}</span>}
                 {r.claims.length > 0 && (
-                  <span className="ml-2 inline-flex flex-wrap gap-1">
+                  <ul className="mt-1 ml-2 space-y-1">
                     {r.claims.map((c, j) => (
-                      <ClaimBadge
+                      <li
                         key={c.id ?? j}
-                        provenance={c.provenance}
-                        certainty={c.certainty}
-                        assertedBy={c.assertedBy}
-                        assertedByName={c.assertedByName}
-                      />
+                        className="flex flex-wrap items-center gap-2 text-sm text-zinc-700 dark:text-zinc-300"
+                      >
+                        <span>{c.statement}</span>
+                        <ClaimBadge
+                          provenance={c.provenance}
+                          certainty={c.certainty}
+                          assertedBy={c.assertedBy}
+                          assertedByName={c.assertedByName}
+                        />
+                      </li>
                     ))}
-                  </span>
+                  </ul>
                 )}
               </li>
             ))}

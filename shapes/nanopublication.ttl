@@ -1,0 +1,24 @@
+# SHACL shapes for nanopublications.
+# Prefixes MUST match NAMESPACES in src/lib/ontology/context.ts.
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix kb: <https://ancient-israel.local/id/> .
+
+kb:NanopublicationShape
+    a sh:NodeShape ;
+    sh:targetClass np:Nanopublication ;
+    sh:property [
+        sh:path np:hasAssertion ;
+        sh:minCount 1 ;
+        sh:message "Nanopublication is missing its np:hasAssertion graph." ;
+    ] ;
+    sh:property [
+        sh:path np:hasProvenance ;
+        sh:minCount 1 ;
+        sh:message "Nanopublication is missing its np:hasProvenance graph." ;
+    ] ;
+    sh:property [
+        sh:path np:hasPublicationInfo ;
+        sh:minCount 1 ;
+        sh:message "Nanopublication is missing its np:hasPublicationInfo graph." ;
+    ] .

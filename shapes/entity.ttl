@@ -1,0 +1,15 @@
+# SHACL shape requiring a label on every emitted CIDOC-CRM entity node.
+# Prefixes MUST match NAMESPACES in src/lib/ontology/context.ts.
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix kb: <https://ancient-israel.local/id/> .
+
+kb:EntityLabelShape
+    a sh:NodeShape ;
+    sh:targetClass crm:E21_Person, crm:E74_Group, crm:E53_Place, crm:E5_Event ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:message "Entity node is missing an rdfs:label." ;
+    ] .

@@ -2,33 +2,62 @@
 type: event
 id: david-anointed
 name: David anointed by Samuel
-summary: Samuel, mourning Saul's rejection, secretly anoints the shepherd boy David at Bethlehem while Saul still reigns.
+summary: >-
+  Samuel, mourning Saul's rejection, secretly anoints the shepherd boy David at
+  Bethlehem while Saul still reigns.
 lane: israelites
 date:
-  default: { from: -1025, to: -1005 }
+  default:
+    from: -1025
+    to: -1005
   byFramework:
-    high-chronology: { from: -1035, to: -1015 }
-    low-chronology: { from: -1015, to: -995 }
-participants: [david, samuel]
+    high-chronology:
+      from: -1035
+      to: -1015
+    low-chronology:
+      from: -1015
+      to: -995
+participants:
+  - david
+  - samuel
 claims:
-  - statement: Sent to Jesse of Bethlehem under cover of a sacrifice, Samuel passed over seven elder sons and anointed the youngest, David, brought in from keeping the sheep; "the spirit of the LORD came mightily upon David from that day forward."
+  - statement: >-
+      Sent to Jesse of Bethlehem under cover of a sacrifice, Samuel passed over
+      seven elder sons and anointed the youngest, David, brought in from keeping
+      the sheep; "the spirit of the LORD came mightily upon David from that day
+      forward."
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 16:1-13" }
-  - statement: The private anointing is followed by two public ones years later — by the men of Judah at Hebron, and by the elders of all Israel at Hebron — so that David, like Saul, is made king in stages.
+      - sourceId: 1sam
+        locus: '1 Sam 16:1-13'
+    id: david-anointed-sent-to-jesse-of-bethlehem
+    assertedBy: biblical
+  - statement: >-
+      The private anointing is followed by two public ones years later — by the
+      men of Judah at Hebron, and by the elders of all Israel at Hebron — so
+      that David, like Saul, is made king in stages.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 2sam, locus: "2 Sam 2:4" }
-      - { sourceId: 2sam, locus: "2 Sam 5:1-3" }
-  - statement: Many scholars read the secret-anointing story as part of an apology for David's house — retrojecting divine election onto the usurper's youth — rather than as an event with independent historical anchor.
+      - sourceId: 2sam
+        locus: '2 Sam 2:4'
+      - sourceId: 2sam
+        locus: '2 Sam 5:1-3'
+    id: david-anointed-the-private-anointing-is-followed
+    assertedBy: biblical
+  - statement: >-
+      Many scholars read the secret-anointing story as part of an apology for
+      David's house — retrojecting divine election onto the usurper's youth —
+      rather than as an event with independent historical anchor.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: mccarter-1980 }
-      - { sourceId: finkelstein-silberman-2001 }
+      - sourceId: mccarter-1980
+      - sourceId: finkelstein-silberman-2001
+    id: david-anointed-many-scholars-read-the-secret-anointing
+    assertedBy: 'scholar:mccarter-1980'
 ---
 The scene is deliberately quiet: no assembly, no lottery, no acclamation. Samuel, still grieving over Saul, travels to Bethlehem with a heifer for a sacrifice and instructions to say nothing more. Jesse parades seven sons past him; each looks the part; each is refused, with the line that became the story's moral — "the LORD looks on the heart." The eighth has to be fetched from the sheep. He is anointed in front of his brothers only, and then everyone goes back to what they were doing: Saul remains king, David remains a shepherd, and the narrative's long, dangerous road from this oil to an actual throne — outlawry, exile, civil war, and two more anointings at Hebron — begins.
 

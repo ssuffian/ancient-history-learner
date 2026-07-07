@@ -2,43 +2,78 @@
 type: people
 id: israelites
 name: Israelites
-aka: ["Israel", "Children of Israel", "Bnei Yisrael"]
-summary: The tribal confederation of the central Canaanite hill country that became the kingdom of Israel, first attested outside the Bible on the Merneptah Stele (c. 1208 BCE).
-origin: "Central hill country of Canaan; biblical tradition traces descent from the patriarch Jacob (renamed Israel)"
+aka:
+  - Israel
+  - Children of Israel
+  - Bnei Yisrael
+summary: >-
+  The tribal confederation of the central Canaanite hill country that became the
+  kingdom of Israel, first attested outside the Bible on the Merneptah Stele (c.
+  1208 BCE).
+origin: >-
+  Central hill country of Canaan; biblical tradition traces descent from the
+  patriarch Jacob (renamed Israel)
 relationToIsrael: self
 claims:
   - id: israelites-merneptah
-    statement: A people named "Israel" existed in Canaan by c. 1208 BCE, when Pharaoh Merneptah's victory stele listed it among defeated enemies — the earliest extrabiblical attestation of the name.
+    statement: >-
+      A people named "Israel" existed in Canaan by c. 1208 BCE, when Pharaoh
+      Merneptah's victory stele listed it among defeated enemies — the earliest
+      extrabiblical attestation of the name.
     provenance: archaeology
     certainty: attested
     citations:
-      - { sourceId: merneptah-stele }
-  - statement: The Bible presents Israel as twelve tribes descended from the twelve sons of Jacob, who was renamed Israel.
+      - sourceId: merneptah-stele
+    assertedBy: project
+  - statement: >-
+      The Bible presents Israel as twelve tribes descended from the twelve sons
+      of Jacob, who was renamed Israel.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: gen, locus: "Gen 35:10, 22-26" }
-      - { sourceId: gen, locus: "Gen 49:1-28" }
+      - sourceId: gen
+        locus: 'Gen 35:10, 22-26'
+      - sourceId: gen
+        locus: 'Gen 49:1-28'
+    id: israelites-the-bible-presents-israel-as
+    assertedBy: biblical
   - id: israelites-highland-settlement
-    statement: Archaeological surveys document a wave of hundreds of small agrarian villages appearing in the central highlands of Canaan around 1200 BCE.
+    statement: >-
+      Archaeological surveys document a wave of hundreds of small agrarian
+      villages appearing in the central highlands of Canaan around 1200 BCE.
     provenance: archaeology
     certainty: attested
     citations:
-      - { sourceId: finkelstein-silberman-2001 }
-  - statement: Most scholars identify the new highland villagers with earliest Israel, but whether they were incoming migrants, seminomads settling down, or Canaanites withdrawing from the collapsing lowland city-states remains debated.
+      - sourceId: finkelstein-silberman-2001
+    assertedBy: project
+  - statement: >-
+      Most scholars identify the new highland villagers with earliest Israel,
+      but whether they were incoming migrants, seminomads settling down, or
+      Canaanites withdrawing from the collapsing lowland city-states remains
+      debated.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: finkelstein-silberman-2001 }
+      - sourceId: finkelstein-silberman-2001
     relatedClaims:
-      - { relation: refines, claim: israelites-highland-settlement }
-  - statement: In the late 11th century BCE, under Philistine and Ammonite pressure, Israel moved from ad hoc rule by judges to monarchy, with Samuel presiding over the transition.
+      - relation: refines
+        claim: israelites-highland-settlement
+    id: israelites-most-scholars-identify-the-new
+    assertedBy: 'scholar:finkelstein-silberman-2001'
+  - statement: >-
+      In the late 11th century BCE, under Philistine and Ammonite pressure,
+      Israel moved from ad hoc rule by judges to monarchy, with Samuel presiding
+      over the transition.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 8:4-22" }
-      - { sourceId: 1sam, locus: "1 Sam 12:12-13" }
+      - sourceId: 1sam
+        locus: '1 Sam 8:4-22'
+      - sourceId: 1sam
+        locus: '1 Sam 12:12-13'
+    id: israelites-in-the-late-11th-century
+    assertedBy: biblical
 ---
 The Israelites enter history twice, and the two entrances do not quite line up. In the Bible they are a family that became a nation: twelve tribes descended from Jacob, bound by covenant, settling the land under Joshua and muddling through the era of the judges. In the archaeological record they surface as a scatter of small farming villages that suddenly dot the central hill country around 1200 BCE — and as a single word, *Israel*, carved on an Egyptian victory stele boasting that they had been wiped out. The boast was premature, but it is the oldest surviving mention of the name.
 

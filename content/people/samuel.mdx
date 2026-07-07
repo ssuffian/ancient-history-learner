@@ -2,61 +2,114 @@
 type: person
 id: samuel
 name: Samuel
-aka: ["Shmuel", "Shamwil (Islamic tradition)"]
-summary: The last judge and kingmaker of Israel — prophet, priest-figure, and the man who anointed both Saul and David while warning against kingship itself.
-traditions: [jewish, christian, islamic]
+aka:
+  - Shmuel
+  - Shamwil (Islamic tradition)
+summary: >-
+  The last judge and kingmaker of Israel — prophet, priest-figure, and the man
+  who anointed both Saul and David while warning against kingship itself.
+traditions:
+  - jewish
+  - christian
+  - islamic
 claims:
-  - statement: Samuel was born to Hannah after her vow at Shiloh, dedicated to the sanctuary as a child, and received his prophetic call there under Eli.
+  - statement: >-
+      Samuel was born to Hannah after her vow at Shiloh, dedicated to the
+      sanctuary as a child, and received his prophetic call there under Eli.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 1:9-28" }
-      - { sourceId: 1sam, locus: "1 Sam 3:1-21" }
+      - sourceId: 1sam
+        locus: '1 Sam 1:9-28'
+      - sourceId: 1sam
+        locus: '1 Sam 3:1-21'
+    id: samuel-samuel-was-born-to-hannah
+    assertedBy: biblical
   - id: samuel-ephraimite
-    statement: Samuel's father Elkanah is introduced as an Ephraimite from Ramathaim-zophim in the hill country of Ephraim.
+    statement: >-
+      Samuel's father Elkanah is introduced as an Ephraimite from
+      Ramathaim-zophim in the hill country of Ephraim.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 1:1" }
-  - statement: Chronicles gives Samuel a Levitical genealogy, making Elkanah a Kohathite Levite — which legitimizes Samuel's sacrificial service but sits in tension with 1 Samuel's plain "Ephraimite."
+      - sourceId: 1sam
+        locus: '1 Sam 1:1'
+    assertedBy: biblical
+  - statement: >-
+      Chronicles gives Samuel a Levitical genealogy, making Elkanah a Kohathite
+      Levite — which legitimizes Samuel's sacrificial service but sits in
+      tension with 1 Samuel's plain "Ephraimite."
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1chr, locus: "1 Chr 6:27-28, 33-38" }
+      - sourceId: 1chr
+        locus: '1 Chr 6:27-28, 33-38'
     relatedClaims:
-      - { relation: contradicts, claim: samuel-ephraimite }
-  - statement: Critical scholars generally read the Chronicler's Levitical genealogy as a later harmonization, retrofitting priestly credentials onto a figure the older tradition remembered simply as an Ephraimite who sacrificed anyway.
+      - relation: contradicts
+        claim: samuel-ephraimite
+    id: samuel-chronicles-gives-samuel-a-levitical
+    assertedBy: biblical
+  - statement: >-
+      Critical scholars generally read the Chronicler's Levitical genealogy as a
+      later harmonization, retrofitting priestly credentials onto a figure the
+      older tradition remembered simply as an Ephraimite who sacrificed anyway.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: mccarter-1980 }
+      - sourceId: mccarter-1980
     relatedClaims:
-      - { relation: refines, claim: samuel-ephraimite }
-  - statement: Samuel judged Israel all his life, riding a circuit of Bethel, Gilgal, and Mizpah from his home at Ramah.
+      - relation: refines
+        claim: samuel-ephraimite
+    id: samuel-critical-scholars-generally-read-the
+    assertedBy: 'scholar:mccarter-1980'
+  - statement: >-
+      Samuel judged Israel all his life, riding a circuit of Bethel, Gilgal, and
+      Mizpah from his home at Ramah.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 7:15-17" }
-  - statement: When the elders demanded a king, Samuel resisted, delivered a blistering warning about royal exactions, and then — at God's instruction — anointed Saul, and later David.
+      - sourceId: 1sam
+        locus: '1 Sam 7:15-17'
+    id: samuel-samuel-judged-israel-all-his
+    assertedBy: biblical
+  - statement: >-
+      When the elders demanded a king, Samuel resisted, delivered a blistering
+      warning about royal exactions, and then — at God's instruction — anointed
+      Saul, and later David.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 8:10-18" }
-      - { sourceId: 1sam, locus: "1 Sam 10:1" }
-      - { sourceId: 1sam, locus: "1 Sam 16:13" }
-  - statement: The Qur'an tells of an unnamed prophet of Israel who, after the people demand a king, announces God's appointment of Talut (Saul); Islamic tradition identifies this prophet as Samuel (Shamwil).
+      - sourceId: 1sam
+        locus: '1 Sam 8:10-18'
+      - sourceId: 1sam
+        locus: '1 Sam 10:1'
+      - sourceId: 1sam
+        locus: '1 Sam 16:13'
+    id: samuel-when-the-elders-demanded-a
+    assertedBy: biblical
+  - statement: >-
+      The Qur'an tells of an unnamed prophet of Israel who, after the people
+      demand a king, announces God's appointment of Talut (Saul); Islamic
+      tradition identifies this prophet as Samuel (Shamwil).
     provenance: extra-biblical
     certainty: traditional
     tradition: islamic
     citations:
-      - { sourceId: quran, locus: "Q 2:246-247" }
-  - statement: No extrabiblical source from his era attests Samuel; his historicity rests entirely on the biblical narrative.
+      - sourceId: quran
+        locus: 'Q 2:246-247'
+    id: samuel-the-qur-an-tells-of-an
+    assertedBy: 'tradition:islamic'
+  - statement: >-
+      No extrabiblical source from his era attests Samuel; his historicity rests
+      entirely on the biblical narrative.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: finkelstein-silberman-2001 }
+      - sourceId: finkelstein-silberman-2001
+    id: samuel-no-extrabiblical-source-from-his
+    assertedBy: 'scholar:finkelstein-silberman-2001'
 ---
 Samuel stands with one foot in each era: the last of the judges and the maker of the first kings. A child vowed to the Shiloh sanctuary before he was born, he heard God's voice in the night as a boy and grew into the rare figure the text lets act as prophet, judge, and priest at once — which may be why the Bible's genealogists later argued over his tribe, 1 Samuel calling his family Ephraimite while Chronicles carefully makes him a Levite.
 

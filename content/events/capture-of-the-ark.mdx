@@ -2,36 +2,66 @@
 type: event
 id: capture-of-the-ark
 name: Capture of the ark at Ebenezer
-summary: The Philistines rout Israel at Ebenezer and carry off the ark of the covenant from Shiloh's sanctuary — the catastrophe that ends the Shiloh era.
+summary: >-
+  The Philistines rout Israel at Ebenezer and carry off the ark of the covenant
+  from Shiloh's sanctuary — the catastrophe that ends the Shiloh era.
 lane: israelites
 date:
-  default: { from: -1070, to: -1040 }
-participants: [israelites, philistines]
+  default:
+    from: -1070
+    to: -1040
+participants:
+  - israelites
+  - philistines
 claims:
-  - statement: Israel, defeated at Ebenezer, fetched the ark of the covenant from Shiloh to the battlefield; the Philistines routed them anyway, killed Eli's sons Hophni and Phinehas, and captured the ark.
+  - statement: >-
+      Israel, defeated at Ebenezer, fetched the ark of the covenant from Shiloh
+      to the battlefield; the Philistines routed them anyway, killed Eli's sons
+      Hophni and Phinehas, and captured the ark.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 4:1-11" }
-  - statement: The ark caused plagues in the Philistine cities of Ashdod, Gath, and Ekron, and after seven months was sent back to Israelite territory at Beth-shemesh — but it never returned to Shiloh.
+      - sourceId: 1sam
+        locus: '1 Sam 4:1-11'
+    id: capture-of-the-ark-israel-defeated-at-ebenezer-fetched
+    assertedBy: biblical
+  - statement: >-
+      The ark caused plagues in the Philistine cities of Ashdod, Gath, and
+      Ekron, and after seven months was sent back to Israelite territory at
+      Beth-shemesh — but it never returned to Shiloh.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 5:1-12" }
-      - { sourceId: 1sam, locus: "1 Sam 6:1-16" }
-  - statement: The battle site Ebenezer is usually sought near Aphek at the edge of the coastal plain (Izbet Sartah is a proposed candidate), but its location is not certain.
+      - sourceId: 1sam
+        locus: '1 Sam 5:1-12'
+      - sourceId: 1sam
+        locus: '1 Sam 6:1-16'
+    id: capture-of-the-ark-the-ark-caused-plagues-in
+    assertedBy: biblical
+  - statement: >-
+      The battle site Ebenezer is usually sought near Aphek at the edge of the
+      coastal plain (Izbet Sartah is a proposed candidate), but its location is
+      not certain.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: mccarter-1980 }
-  - statement: The conventional date of about 1050 BCE for the battle rests on correlating the narrative with the archaeological destruction of Shiloh, not on any direct evidence for the battle itself.
+      - sourceId: mccarter-1980
+    id: capture-of-the-ark-the-battle-site-ebenezer-is
+    assertedBy: 'scholar:mccarter-1980'
+  - statement: >-
+      The conventional date of about 1050 BCE for the battle rests on
+      correlating the narrative with the archaeological destruction of Shiloh,
+      not on any direct evidence for the battle itself.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: finkelstein-1993-shiloh }
+      - sourceId: finkelstein-1993-shiloh
     relatedClaims:
-      - { relation: refines, claim: shiloh-destruction-layer }
+      - relation: refines
+        claim: shiloh-destruction-layer
+    id: capture-of-the-ark-the-conventional-date-of-about
+    assertedBy: 'scholar:finkelstein-1993-shiloh'
 ---
 This is the disaster that closes the era of the judges. Israel's militia, beaten once at Ebenezer, sent to Shiloh for its ultimate weapon — the ark of the covenant, carried into camp by Eli's two sons to a shout that shook the earth. It changed nothing. The second defeat was total: thirty thousand dead in the text's telling, the priests killed, the ark itself taken as a trophy, and old Eli dead of the news. The ark's captivity became a dark comedy at Philistine expense — Dagon's statue face-down, cities plagued until they shipped the box back on a driverless cart — but the deeper loss was permanent. The ark never went home. Shiloh's sanctuary drops out of the story, and later texts remember the place as a ruin, a fate archaeology's burnt Stratum V may well record. The next time Israel gathers, it will be to demand a king.

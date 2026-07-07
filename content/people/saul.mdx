@@ -2,74 +2,132 @@
 type: person
 id: saul
 name: Saul
-aka: ["Sha'ul", "Talut (Islamic tradition)"]
-summary: First king of Israel, a Benjaminite raised to the throne under Philistine and Ammonite pressure, whose reign ended in defeat and death at Mount Gilboa.
+aka:
+  - Sha'ul
+  - Talut (Islamic tradition)
+summary: >-
+  First king of Israel, a Benjaminite raised to the throne under Philistine and
+  Ammonite pressure, whose reign ended in defeat and death at Mount Gilboa.
 tribe: Benjamin
-traditions: [jewish, christian, islamic]
+traditions:
+  - jewish
+  - christian
+  - islamic
 claims:
-  - statement: Saul was the son of Kish, a Benjaminite of standing, and stood a head taller than anyone in Israel.
+  - statement: >-
+      Saul was the son of Kish, a Benjaminite of standing, and stood a head
+      taller than anyone in Israel.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 9:1-2" }
+      - sourceId: 1sam
+        locus: '1 Sam 9:1-2'
+    id: saul-saul-was-the-son-of
+    assertedBy: biblical
   - id: saul-three-accounts
-    statement: 1 Samuel preserves three distinct accounts of Saul's elevation — a private anointing by Samuel, selection by lot at Mizpah, and popular confirmation at Gilgal after the relief of Jabesh-gilead.
+    statement: >-
+      1 Samuel preserves three distinct accounts of Saul's elevation — a private
+      anointing by Samuel, selection by lot at Mizpah, and popular confirmation
+      at Gilgal after the relief of Jabesh-gilead.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 10:1" }
-      - { sourceId: 1sam, locus: "1 Sam 10:17-24" }
-      - { sourceId: 1sam, locus: "1 Sam 11:14-15" }
-  - statement: Critical scholarship generally sees the multiple accession accounts as originally independent traditions — some pro-monarchic, some anti-monarchic — stitched together by the book's editors.
+      - sourceId: 1sam
+        locus: '1 Sam 10:1'
+      - sourceId: 1sam
+        locus: '1 Sam 10:17-24'
+      - sourceId: 1sam
+        locus: '1 Sam 11:14-15'
+    assertedBy: biblical
+  - statement: >-
+      Critical scholarship generally sees the multiple accession accounts as
+      originally independent traditions — some pro-monarchic, some
+      anti-monarchic — stitched together by the book's editors.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: mccarter-1980 }
+      - sourceId: mccarter-1980
     relatedClaims:
-      - { relation: refines, claim: saul-three-accounts }
-  - statement: Saul's first royal act was the overnight muster of Israel and the rescue of Jabesh-gilead from Nahash the Ammonite.
+      - relation: refines
+        claim: saul-three-accounts
+    id: saul-critical-scholarship-generally-sees-the
+    assertedBy: 'scholar:mccarter-1980'
+  - statement: >-
+      Saul's first royal act was the overnight muster of Israel and the rescue
+      of Jabesh-gilead from Nahash the Ammonite.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 11:5-11" }
-  - statement: Saul died with three of his sons fighting the Philistines at Mount Gilboa, falling on his own sword to avoid capture.
+      - sourceId: 1sam
+        locus: '1 Sam 11:5-11'
+    id: saul-saul-s-first-royal-act-was
+    assertedBy: biblical
+  - statement: >-
+      Saul died with three of his sons fighting the Philistines at Mount Gilboa,
+      falling on his own sword to avoid capture.
     provenance: biblical
     certainty: textual
     citations:
-      - { sourceId: 1sam, locus: "1 Sam 31:1-6" }
-  - statement: In the Qur'an, Saul appears as Talut, appointed king by God through a prophet, distinguished by knowledge and stature, and confirmed by the return of the Ark; his soldiers are tested by drinking from a river before facing Jalut (Goliath).
+      - sourceId: 1sam
+        locus: '1 Sam 31:1-6'
+    id: saul-saul-died-with-three-of
+    assertedBy: biblical
+  - statement: >-
+      In the Qur'an, Saul appears as Talut, appointed king by God through a
+      prophet, distinguished by knowledge and stature, and confirmed by the
+      return of the Ark; his soldiers are tested by drinking from a river before
+      facing Jalut (Goliath).
     provenance: extra-biblical
     certainty: traditional
     tradition: islamic
     citations:
-      - { sourceId: quran, locus: "Q 2:247-251" }
-  - statement: No contemporary extrabiblical source attests Saul or his kingdom; historians debate whether he ruled a genuine early state or a Benjaminite chiefdom whose reach the biblical narrative enlarged.
+      - sourceId: quran
+        locus: 'Q 2:247-251'
+    id: saul-in-the-qur-an-saul-appears
+    assertedBy: 'tradition:islamic'
+  - statement: >-
+      No contemporary extrabiblical source attests Saul or his kingdom;
+      historians debate whether he ruled a genuine early state or a Benjaminite
+      chiefdom whose reach the biblical narrative enlarged.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: finkelstein-silberman-2001 }
+      - sourceId: finkelstein-silberman-2001
+    id: saul-no-contemporary-extrabiblical-source-attests
+    assertedBy: 'scholar:finkelstein-silberman-2001'
 relationships:
   - to: nahash
     type: conflict
-    label: "Defeated Nahash at Jabesh-gilead"
+    label: Defeated Nahash at Jabesh-gilead
     claims:
-      - statement: Saul routed Nahash's Ammonite army besieging Jabesh-gilead, scattering it by midday.
+      - statement: >-
+          Saul routed Nahash's Ammonite army besieging Jabesh-gilead, scattering
+          it by midday.
         provenance: biblical
         certainty: textual
         citations:
-          - { sourceId: 1sam, locus: "1 Sam 11:11" }
+          - sourceId: 1sam
+            locus: '1 Sam 11:11'
+        id: saul-saul-routed-nahash-s-ammonite-army
+        assertedBy: biblical
   - to: philistines
     type: conflict
-    label: "Fought the Philistines throughout his reign; died at Gilboa"
+    label: Fought the Philistines throughout his reign; died at Gilboa
     claims:
-      - statement: Saul waged war on the Philistines all his days and finally fell to them at Mount Gilboa.
+      - statement: >-
+          Saul waged war on the Philistines all his days and finally fell to
+          them at Mount Gilboa.
         provenance: biblical
         certainty: textual
         citations:
-          - { sourceId: 1sam, locus: "1 Sam 14:52" }
-          - { sourceId: 1sam, locus: "1 Sam 31:1-6" }
+          - sourceId: 1sam
+            locus: '1 Sam 14:52'
+          - sourceId: 1sam
+            locus: '1 Sam 31:1-6'
+        id: saul-saul-waged-war-on-the
+        assertedBy: biblical
 ---
 Saul is the Bible's great tragic experiment: the answer to Israel's demand for a king, chosen for the way he looked — a head taller than anyone — and undone by nearly everything else. The text itself seems unable to settle on one version of how he rose. He is anointed privately by Samuel, then chosen publicly by lot at Mizpah (where he is found hiding in the baggage), then acclaimed at Gilgal only after proving himself by rescuing Jabesh-gilead from Nahash the Ammonite. Scholars read the seams as evidence that Israel kept several competing memories of its first king, some enthusiastic, some appalled.
 

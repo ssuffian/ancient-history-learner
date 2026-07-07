@@ -2,41 +2,71 @@
 type: event
 id: merneptah-stele-erected
 name: Merneptah Stele erected — earliest mention of Israel
-summary: Pharaoh Merneptah's victory stele (regnal year 5, c. 1208 BCE) names "Israel" among defeated enemies in Canaan — the earliest surviving occurrence of the name anywhere.
+summary: >-
+  Pharaoh Merneptah's victory stele (regnal year 5, c. 1208 BCE) names "Israel"
+  among defeated enemies in Canaan — the earliest surviving occurrence of the
+  name anywhere.
 lane: egyptians
 date:
-  default: { from: -1209, to: -1207 }
-participants: [egyptians, israelites]
+  default:
+    from: -1209
+    to: -1207
+participants:
+  - egyptians
+  - israelites
 claims:
   - id: merneptah-israel-line
-    statement: In a victory hymn from his fifth regnal year, inscribed on a stele set up in his mortuary temple at Thebes, Merneptah claims "Israel is laid waste, his seed is not" among a list of subdued enemies in Canaan.
+    statement: >-
+      In a victory hymn from his fifth regnal year, inscribed on a stele set up
+      in his mortuary temple at Thebes, Merneptah claims "Israel is laid waste,
+      his seed is not" among a list of subdued enemies in Canaan.
     provenance: extra-biblical
     certainty: attested
     citations:
-      - { sourceId: merneptah-stele }
+      - sourceId: merneptah-stele
     relatedClaims:
-      - { relation: supports, claim: israelites-merneptah }
-  - statement: The word "Israel" carries the determinative for a people rather than a territory — evidence that in 1208 BCE Israel was perceived as a population group in Canaan, not a state.
+      - relation: supports
+        claim: israelites-merneptah
+    assertedBy: project
+  - statement: >-
+      The word "Israel" carries the determinative for a people rather than a
+      territory — evidence that in 1208 BCE Israel was perceived as a population
+      group in Canaan, not a state.
     provenance: archaeology
     certainty: attested
     citations:
-      - { sourceId: merneptah-stele }
-      - { sourceId: finkelstein-silberman-2001 }
+      - sourceId: merneptah-stele
+      - sourceId: finkelstein-silberman-2001
     relatedClaims:
-      - { relation: refines, claim: merneptah-israel-line }
-  - statement: Whether Merneptah's forces actually fought an entity called Israel — or the line is triumphal boilerplate attached to a routine Canaanite campaign, or to no campaign at all — is debated.
+      - relation: refines
+        claim: merneptah-israel-line
+    id: merneptah-stele-erected-the-word-israel-carries-the
+    assertedBy: project
+  - statement: >-
+      Whether Merneptah's forces actually fought an entity called Israel — or
+      the line is triumphal boilerplate attached to a routine Canaanite
+      campaign, or to no campaign at all — is debated.
     provenance: scholarly
     certainty: debated
     tradition: academic
     citations:
-      - { sourceId: kitchen-2003 }
-      - { sourceId: finkelstein-silberman-2001 }
-  - statement: The Bible records no Egyptian campaign under Merneptah; in biblical chronology his date falls within the era of the judges, and the correlation of the stele with that era is a modern synthesis, not something either corpus states.
+      - sourceId: kitchen-2003
+      - sourceId: finkelstein-silberman-2001
+    id: merneptah-stele-erected-whether-merneptah-s-forces-actually
+    assertedBy: 'scholar:kitchen-2003'
+  - statement: >-
+      The Bible records no Egyptian campaign under Merneptah; in biblical
+      chronology his date falls within the era of the judges, and the
+      correlation of the stele with that era is a modern synthesis, not
+      something either corpus states.
     provenance: ai-synthesis
     certainty: debated
     citations:
-      - { sourceId: merneptah-stele }
-      - { sourceId: judg, locus: "Judg 2:16-19" }
+      - sourceId: merneptah-stele
+      - sourceId: judg
+        locus: 'Judg 2:16-19'
+    id: merneptah-stele-erected-the-bible-records-no-egyptian
+    assertedBy: ai-synthesis
 ---
 Around 1208 BCE, a scribe in Merneptah's mortuary temple at Thebes finished a victory hymn with a flourish of conquered names — Ashkelon, Gezer, Yanoam — and then one written differently from the rest: *Israel*, marked not as a city or a land but as a people, and declared annihilated, "his seed is not." It is the single most consequential throwaway line in Egyptian literature: the oldest appearance of Israel in any surviving source, a full two centuries before Saul.
 

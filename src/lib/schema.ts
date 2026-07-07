@@ -11,6 +11,23 @@ export const Certainty = z.enum([
 ]);
 export const Tradition = z.enum(["jewish", "christian", "islamic", "academic"]);
 
+// who holds this reading — factoid attribution
+export const AssertedBy = z
+  .string()
+  .regex(
+    /^(biblical|ai-synthesis|project|tradition:(jewish|christian|islamic)|scholar:[a-z0-9][a-z0-9-]*)$/,
+    "assertedBy must be 'biblical' | 'ai-synthesis' | 'project' | 'tradition:<jewish|christian|islamic>' | 'scholar:<slug>'",
+  );
+
+export const ExternalIds = z.object({
+  pleiades: z.string().optional(),
+  wikidata: z.string().optional(),
+  snap: z.string().optional(),
+  oracc: z.string().optional(),
+  cdli: z.string().optional(),
+});
+export type ExternalIds = z.infer<typeof ExternalIds>;
+
 export const SourceRef = z.object({
   sourceId: z.string(),
   locus: z.string().optional(), // e.g. "1 Sam 8:5"
@@ -27,6 +44,8 @@ export const Claim = z.object({
   provenance: Provenance,
   certainty: Certainty,
   tradition: Tradition.optional(),
+  assertedBy: AssertedBy.optional(),
+  framework: z.string().optional(), // chronology framework id this claim is scoped to
   citations: z.array(SourceRef).default([]),
   relatedClaims: z.array(RelatedClaim).default([]),
 });
@@ -59,6 +78,7 @@ const base = {
   summary: z.string(),
   claims: z.array(Claim).default([]),
   relationships: z.array(Relationship).default([]),
+  externalIds: ExternalIds.optional(),
 };
 
 export const Person = z.object({
@@ -78,7 +98,7 @@ export const Place = z.object({
   ...base,
   coordinates: z.object({ lat: z.number(), lng: z.number() }).optional(),
   region: z.string().optional(),
-  modernIdentification: z.string().optional(),
+  modernIdentification: z.union([Claim, z.string()]).optional(),
 });
 export const EventEntity = z.object({
   type: z.literal("event"),
@@ -92,6 +112,23 @@ export const EventEntity = z.object({
 export const Entity = z.discriminatedUnion("type", [Person, People, Place, EventEntity]);
 export type Entity = z.infer<typeof Entity>;
 
+export const AgentType = z.enum(["scholar", "tradition", "project"]);
+export const Agent = z.object({
+  id: z.string(),
+  type: AgentType,
+  name: z.string(),
+  externalIds: ExternalIds.optional(),
+});
+export type Agent = z.infer<typeof Agent>;
+
+export const Framework = z.object({
+  id: z.string(),
+  label: z.string(),
+  description: z.string(),
+  sourceRef: z.string().optional(), // a source id justifying the framework
+});
+export type Framework = z.infer<typeof Framework>;
+
 export const Source = z.object({
   id: z.string(),
   type: z.enum([
@@ -100,5 +137,7 @@ export const Source = z.object({
   ]),
   reference: z.string(),
   url: z.string().url().optional(),
+  externalIds: ExternalIds.optional(),
+  agent: z.string().optional(), // agent id for the author of a scholarly work
 });
 export type Source = z.infer<typeof Source>;

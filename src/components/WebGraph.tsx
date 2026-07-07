@@ -220,35 +220,53 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
               const st = styleFor(nb.node.type);
               return (
                 <g
-                  key={nb.node.id}
+                  key={`${nb.node.id}-${nb.edge.type}-${i}`}
                   data-node-id={nb.node.id}
                   data-node-type={nb.node.type}
-                  className={`cursor-pointer ${st.className}`}
-                  onClick={() => setFocusId(nb.node.id)}
-                  role="button"
-                  tabIndex={0}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter" || e.key === " ") setFocusId(nb.node.id);
-                  }}
                 >
-                  <title>
-                    {nb.node.name} — {st.label} — click to re-center
-                  </title>
-                  <NodeShape
-                    x={pos.x}
-                    y={pos.y}
-                    r={NODE_RADIUS_NEIGHBOR}
-                    shape={st.shape}
-                  />
-                  <text
-                    x={pos.x}
-                    y={pos.y + NODE_RADIUS_NEIGHBOR + 14}
-                    textAnchor="middle"
-                    fontSize={12}
-                    className="fill-zinc-700 dark:fill-zinc-200"
+                  <g
+                    className={`cursor-pointer ${st.className}`}
+                    onClick={() => setFocusId(nb.node.id)}
+                    role="button"
+                    tabIndex={0}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") setFocusId(nb.node.id);
+                    }}
                   >
-                    {nb.node.name}
-                  </text>
+                    <title>
+                      {nb.node.name} — {st.label} — click to re-center
+                    </title>
+                    <NodeShape
+                      x={pos.x}
+                      y={pos.y}
+                      r={NODE_RADIUS_NEIGHBOR}
+                      shape={st.shape}
+                    />
+                    <text
+                      x={pos.x}
+                      y={pos.y + NODE_RADIUS_NEIGHBOR + 14}
+                      textAnchor="middle"
+                      fontSize={12}
+                      className="fill-zinc-700 dark:fill-zinc-200"
+                    >
+                      {nb.node.name}
+                    </text>
+                  </g>
+                  <foreignObject
+                    x={pos.x + NODE_RADIUS_NEIGHBOR + 2}
+                    y={pos.y - 9}
+                    width={18}
+                    height={18}
+                  >
+                    <Link
+                      href={profileHref(nb.node)}
+                      title={`Open ${nb.node.name}'s profile`}
+                      aria-label={`Open ${nb.node.name}'s profile`}
+                      className="flex h-[18px] w-[18px] items-center justify-center rounded-full bg-white text-[11px] leading-none text-zinc-600 no-underline shadow-sm ring-1 ring-zinc-300 hover:bg-zinc-100 dark:bg-zinc-900 dark:text-zinc-300 dark:ring-zinc-700 dark:hover:bg-zinc-800"
+                    >
+                      ↗
+                    </Link>
+                  </foreignObject>
                 </g>
               );
             })}

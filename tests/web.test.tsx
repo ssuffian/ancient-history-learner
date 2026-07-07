@@ -35,6 +35,20 @@ describe("WebGraph", () => {
     expect(document.querySelector('[data-node-id="egypt"]')).toBeFalsy();
   });
 
+  it("gives each neighbor node its own profile link, distinct from re-centering", () => {
+    render(<WebGraph projection={fixture} />);
+    // Amram is a person neighbor of Moses; it should expose a direct profile link.
+    const amramGroup = document.querySelector('[data-node-id="amram"]');
+    expect(amramGroup).toBeTruthy();
+    const amramLink = amramGroup!.querySelector('a[href="/people/amram"]');
+    expect(amramLink).toBeTruthy();
+    // Egypt is a place neighbor of nobody in this fixture's default focus, but
+    // pharaoh (person) is; assert its profile link route too.
+    const pharaohGroup = document.querySelector('[data-node-id="pharaoh"]');
+    const pharaohLink = pharaohGroup!.querySelector('a[href="/people/pharaoh"]');
+    expect(pharaohLink).toBeTruthy();
+  });
+
   it("re-renders neighbors when a different focus is selected", () => {
     render(<WebGraph projection={fixture} />);
     const select = screen.getByLabelText(/focus/i) as HTMLSelectElement;

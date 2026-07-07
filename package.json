@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "lint:kb": "tsx scripts/lint-kb.ts",
+    "export:rdf": "tsx scripts/compile-rdf.ts",
     "test": "vitest run"
   },
   "dependencies": {

@@ -42,3 +42,6 @@ next-env.d.ts
 
 # scratch (progress ledger + task briefs; never commit)
 .superpowers/
+
+# generated RDF dataset (build artifact)
+/.generated/

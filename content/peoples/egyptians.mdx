@@ -1,0 +1,67 @@
+---
+type: people
+id: egyptians
+name: Egyptians
+aka: ["Egypt", "Mizraim"]
+summary: The Nile Valley civilization that dominated Late Bronze Age Canaan as imperial overlord; Merneptah's stele (c. 1208 BCE) preserves the earliest extrabiblical mention of Israel.
+origin: "Nile Valley"
+relationToIsrael: "Imperial overlord of Late Bronze Age Canaan; the antagonist of the exodus tradition; first external witness to Israel's existence"
+claims:
+  - id: egyptians-merneptah-mention
+    statement: Pharaoh Merneptah's victory stele (regnal year 5, c. 1208 BCE) boasts "Israel is laid waste, his seed is not" — the earliest known mention of Israel in any source.
+    provenance: extra-biblical
+    certainty: attested
+    citations:
+      - { sourceId: merneptah-stele }
+  - statement: On the stele, "Israel" is written with the hieroglyphic determinative for a people rather than a land or city, indicating the scribe understood Israel as a population group, not yet a territorial state.
+    provenance: archaeology
+    certainty: attested
+    citations:
+      - { sourceId: merneptah-stele }
+      - { sourceId: finkelstein-silberman-2001 }
+    relatedClaims:
+      - { relation: refines, claim: egyptians-merneptah-mention }
+  - statement: Egypt ruled Canaan as an imperial province through most of the Late Bronze Age, and its withdrawal during the 12th century BCE collapse opened the power vacuum in which Israel and the Philistines emerged.
+    provenance: scholarly
+    certainty: attested
+    tradition: academic
+    citations:
+      - { sourceId: finkelstein-silberman-2001 }
+  - id: egyptians-exodus-textual
+    statement: The Bible portrays Israel as enslaved in Egypt and delivered in the exodus under Moses.
+    provenance: biblical
+    certainty: textual
+    citations:
+      - { sourceId: exod, locus: "Exod 1:8-14" }
+      - { sourceId: exod, locus: "Exod 14:21-31" }
+  - statement: No Egyptian record mentions the exodus, and most archaeologists find no direct evidence for it; many conclude the story crystallized much later from varied memories.
+    provenance: scholarly
+    certainty: debated
+    tradition: academic
+    citations:
+      - { sourceId: finkelstein-silberman-2001 }
+    relatedClaims:
+      - { relation: contradicts, claim: egyptians-exodus-textual }
+  - statement: Other scholars argue the exodus tradition preserves authentic Late Bronze Age Egyptian detail (brickmaking quotas, place names like Pi-Ramesses) and defend a historical core.
+    provenance: scholarly
+    certainty: debated
+    tradition: academic
+    citations:
+      - { sourceId: kitchen-2003 }
+    relatedClaims:
+      - { relation: supports, claim: egyptians-exodus-textual }
+relationships:
+  - to: israelites
+    type: conflict
+    label: "Merneptah claims a victory over Israel in Canaan, c. 1208 BCE"
+    claims:
+      - statement: Merneptah's stele claims Israel was destroyed during his Canaanite campaign; the scale, and even the occurrence, of an actual engagement with Israel is debated.
+        provenance: scholarly
+        certainty: debated
+        citations:
+          - { sourceId: merneptah-stele }
+          - { sourceId: kitchen-2003 }
+---
+Egypt is the paradox lane of this knowledge base. In the Bible, Egypt is the house of bondage — the empire Israel escaped. In the surviving records of Egypt itself, Israel appears exactly once in this whole era, and not as escaped slaves but as one more defeated enemy in a pharaoh's victory hymn: "Israel is laid waste, his seed is not," Merneptah's scribes wrote around 1208 BCE. It is the oldest sentence about Israel that survives anywhere, and it is a claim of annihilation carved by the very kingdom the Bible casts as Israel's first oppressor.
+
+The little grammatical detail matters as much as the boast. The scribe marked "Israel" as a *people*, not a place — a population somewhere in Canaan's hills, not yet a state with borders. That single determinative anchors the entire chronology of early Israel: whatever Israel was in 1208 BCE, it already existed, two centuries before Saul. Meanwhile Egypt's own empire in Canaan was crumbling; its withdrawal during the 12th-century collapse left the vacuum in which both Israel and the Philistines grew. Whether an exodus stands behind the biblical memory of Egypt remains one of the liveliest debates in the field, and this entry keeps the textual claim and the rival scholarly readings deliberately side by side.

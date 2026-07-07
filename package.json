@@ -9,6 +9,7 @@
     "lint": "eslint",
     "lint:kb": "tsx scripts/lint-kb.ts",
     "export:rdf": "tsx scripts/compile-rdf.ts",
+    "build:projections": "tsx scripts/build-projections.ts",
     "test": "vitest run"
   },
   "dependencies": {

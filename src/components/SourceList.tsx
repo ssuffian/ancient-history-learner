@@ -1,13 +1,21 @@
-import type { Source } from "@/lib/schema";
+import type { ProfileSource } from "@/lib/projections/types";
 
-export function SourceList({ ids, sources }: { ids: string[]; sources: Map<string, Source> }) {
-  if (ids.length === 0) return null;
+export function SourceList({ sources }: { sources: ProfileSource[] }) {
+  if (sources.length === 0) return null;
   return (
-    <ul className="mt-1 text-xs text-zinc-500">
-      {ids.map((id) => {
-        const s = sources.get(id);
-        return <li key={id}>{s ? (s.url ? <a className="underline" href={s.url}>{s.reference}</a> : s.reference) : id}</li>;
-      })}
+    <ul className="space-y-1 text-sm">
+      {sources.map((s) => (
+        <li key={s.id}>
+          {s.url ? (
+            <a className="underline underline-offset-2" href={s.url}>
+              {s.reference}
+            </a>
+          ) : (
+            s.reference
+          )}
+          <span className="ml-2 text-xs text-muted-foreground">{s.type}</span>
+        </li>
+      ))}
     </ul>
   );
 }

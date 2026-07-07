@@ -39,7 +39,7 @@ export interface DerivedAssertedBy {
  */
 export function deriveAssertedBy(
   claim: RawClaim,
-  _sourcesById: Map<string, Source>,
+  sourcesById: Map<string, Source>,
 ): DerivedAssertedBy {
   // 1. Already attributed — never override.
   if (claim.assertedBy) return { assertedBy: claim.assertedBy };
@@ -57,14 +57,22 @@ export function deriveAssertedBy(
 
   const citations = claim.citations ?? [];
 
-  // 5. Scholarly / academic → attribute to the cited scholar.
+  // 5. Scholarly / academic → attribute to the cited scholar. Pick the FIRST
+  // citation whose SOURCE TYPE is `scholarly-work` or `archaeological-report`
+  // (a scripture/inscription proof-text cited ahead of the scholarly work must
+  // NOT mint a bogus scholar agent like `scholar:1sam`). If no citation
+  // resolves to such a source, default to `project` and flag for review.
   if (prov === "scholarly" || claim.tradition === "academic") {
-    const firstSourceId = citations[0]?.sourceId;
-    if (firstSourceId) return { assertedBy: `scholar:${firstSourceId}` };
+    const SCHOLAR_SOURCE_TYPES = new Set(["scholarly-work", "archaeological-report"]);
+    const scholarly = citations.find((c) => {
+      const src = sourcesById.get(c.sourceId);
+      return src != null && SCHOLAR_SOURCE_TYPES.has(src.type);
+    });
+    if (scholarly) return { assertedBy: `scholar:${scholarly.sourceId}` };
     return {
       assertedBy: "project",
       flagged:
-        "scholarly/academic claim with no citation — attributed to project, review",
+        "scholarly/academic claim with no scholarly-work/archaeological-report citation — attributed to project, review",
     };
   }
 
@@ -399,10 +407,11 @@ ${cat}
 ${flaggedSection}
 
 ## Scholar-attribution review (${r.scholarAnomalies.length})
-The \`deriveAssertedBy\` rule attributes a scholarly claim to \`scholar:<first citation sourceId>\`.
-In these cases the first citation is NOT a scholarly-work (it is a scripture/inscription
-proof-text cited ahead of the scholarly work), so the resulting scholar agent is semantically
-odd and a reviewer may wish to re-point the attribution to the actual scholarly source:
+The \`deriveAssertedBy\` rule now attributes a scholarly/academic claim to the FIRST citation
+whose source type is \`scholarly-work\` or \`archaeological-report\`, so a scripture/inscription
+proof-text cited ahead of the scholarly work no longer mints a bogus scholar agent (e.g.
+\`scholar:1sam\`). Any \`scholar:<id>\` whose underlying source is nonetheless not a scholarly
+source is surfaced here for review:
 ${r.scholarAnomalies.length ? r.scholarAnomalies.map((a) => `- \`scholar:${a.id}\` (source type: ${a.type})`).join("\n") : "_None._"}
 `;
 }

@@ -6,9 +6,19 @@ import {
   scholarAgent,
   modernIdToClaim,
 } from "../scripts/migrate-content";
-import { Agent, Claim, Framework } from "@/lib/schema";
+import { Agent, Claim, Framework, type Source } from "@/lib/schema";
 
 const noSources = new Map();
+
+/** A small sources registry mirroring the real one for attribution tests. */
+const sources = new Map<string, Source>([
+  ["1sam", { id: "1sam", type: "biblical-text", reference: "1 Samuel" }],
+  ["judg", { id: "judg", type: "biblical-text", reference: "Judges" }],
+  ["merneptah-stele", { id: "merneptah-stele", type: "inscription", reference: "Merneptah Stele" }],
+  ["mccarter-1980", { id: "mccarter-1980", type: "scholarly-work", reference: "McCarter, I Samuel" }],
+  ["kitchen-2003", { id: "kitchen-2003", type: "scholarly-work", reference: "Kitchen, On the Reliability of the OT" }],
+  ["finkelstein-1993-shiloh", { id: "finkelstein-1993-shiloh", type: "archaeological-report", reference: "Finkelstein (ed.), Shiloh" }],
+]);
 
 describe("deriveAssertedBy", () => {
   it("returns an already-set assertedBy unchanged", () => {
@@ -32,7 +42,7 @@ describe("deriveAssertedBy", () => {
     ).toEqual({ assertedBy: "biblical" });
   });
 
-  it("maps scholarly claim with a citation to scholar:<id>", () => {
+  it("maps a scholarly claim whose first citation is a scholarly-work to scholar:<id>", () => {
     expect(
       deriveAssertedBy(
         {
@@ -40,9 +50,55 @@ describe("deriveAssertedBy", () => {
           tradition: "academic",
           citations: [{ sourceId: "mccarter-1980" }],
         } as never,
-        noSources,
+        sources,
       ),
     ).toEqual({ assertedBy: "scholar:mccarter-1980" });
+  });
+
+  it("maps an academic claim citing scripture-then-scholarly-work to the scholarly-work scholar", () => {
+    // Regression: a scripture proof-text cited FIRST must not mint scholar:1sam.
+    expect(
+      deriveAssertedBy(
+        {
+          provenance: "scholarly",
+          tradition: "academic",
+          citations: [
+            { sourceId: "1sam", locus: "1 Sam 13:1" },
+            { sourceId: "mccarter-1980" },
+          ],
+        } as never,
+        sources,
+      ),
+    ).toEqual({ assertedBy: "scholar:mccarter-1980" });
+  });
+
+  it("maps an academic claim citing scripture-then-archaeological-report to that scholar", () => {
+    expect(
+      deriveAssertedBy(
+        {
+          provenance: "scholarly",
+          tradition: "academic",
+          citations: [
+            { sourceId: "judg", locus: "Judg 21:19" },
+            { sourceId: "finkelstein-1993-shiloh" },
+          ],
+        } as never,
+        sources,
+      ),
+    ).toEqual({ assertedBy: "scholar:finkelstein-1993-shiloh" });
+  });
+
+  it("flags an academic claim citing ONLY scripture to project", () => {
+    const r = deriveAssertedBy(
+      {
+        provenance: "scholarly",
+        tradition: "academic",
+        citations: [{ sourceId: "1sam", locus: "1 Sam 13:1" }],
+      } as never,
+      sources,
+    );
+    expect(r.assertedBy).toBe("project");
+    expect(r.flagged).toMatch(/no scholarly-work\/archaeological-report citation/);
   });
 
   it("flags scholarly/academic claim with no citation to project", () => {
@@ -51,7 +107,7 @@ describe("deriveAssertedBy", () => {
       noSources,
     );
     expect(r.assertedBy).toBe("project");
-    expect(r.flagged).toMatch(/no citation/);
+    expect(r.flagged).toMatch(/no scholarly-work\/archaeological-report citation/);
   });
 
   it("maps tradition islamic before provenance rules", () => {

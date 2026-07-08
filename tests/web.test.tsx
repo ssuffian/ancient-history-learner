@@ -1,10 +1,23 @@
 // @vitest-environment jsdom
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
-import { WebGraph } from "@/components/WebGraph";
 import type { WebProjection } from "@/lib/projections/types";
 
+// The graph reads its initial focus from `?focus=` via useSearchParams. Mock
+// next/navigation so it renders outside an App Router context; `mockSearch`
+// (mock-prefixed so the hoisted factory may close over it) supplies the query
+// string per test.
+let mockSearch = "";
+vi.mock("next/navigation", () => ({
+  useSearchParams: () => new URLSearchParams(mockSearch),
+}));
+
+import { WebGraph } from "@/components/WebGraph";
+
 afterEach(cleanup);
+beforeEach(() => {
+  mockSearch = "";
+});
 
 const fixture: WebProjection = {
   nodes: [
@@ -60,6 +73,24 @@ describe("WebGraph", () => {
     const pharaohGroup = document.querySelector('[data-node-id="pharaoh"]');
     const pharaohLink = pharaohGroup!.querySelector('a[href="/people/pharaoh"]');
     expect(pharaohLink).toBeTruthy();
+  });
+
+  it("initializes the focus from a valid ?focus= param on first render", () => {
+    mockSearch = "focus=aaron";
+    render(<WebGraph projection={fixture} />);
+    // Focus header names Aaron, not the default first-person (Moses).
+    expect(screen.getByRole("heading", { level: 2, name: "Aaron" })).toBeTruthy();
+    // Aaron's neighbors are amram + moses; pharaoh is only reachable from Moses.
+    expect(document.querySelector('[data-node-id="amram"]')).toBeTruthy();
+    expect(document.querySelector('[data-node-id="moses"]')).toBeTruthy();
+    expect(document.querySelector('[data-node-id="pharaoh"]')).toBeFalsy();
+  });
+
+  it("falls back to the default focus when ?focus= is absent or names no node", () => {
+    mockSearch = "focus=nobody";
+    render(<WebGraph projection={fixture} />);
+    // Invalid id → default first-person focus (Moses).
+    expect(screen.getByRole("heading", { level: 2, name: "Moses" })).toBeTruthy();
   });
 
   it("re-renders neighbors when a different focus is selected", () => {

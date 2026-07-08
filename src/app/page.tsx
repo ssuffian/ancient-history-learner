@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
+import { buildTimeline } from "@/lib/projections/build";
 import type { EntityType } from "@/lib/schema";
-import { YearChip } from "@/components/YearChip";
 import { EntityCard } from "@/components/EntityCard";
+import { HomeHero, type Lens, type LensExample } from "@/components/HomeHero";
 
 const SECTIONS: { type: EntityType; title: string }[] = [
   { type: "person", title: "People" },
@@ -12,82 +13,86 @@ const SECTIONS: { type: EntityType; title: string }[] = [
   { type: "event", title: "Events" },
 ];
 
-const QUESTIONS: {
-  eyebrow: string;
-  question: string;
-  promise: string;
-  href: string;
-}[] = [
-  {
-    eyebrow: "Meanwhile",
-    question: "What else was happening?",
-    promise:
-      "Scrub a single year and watch every people's story line up side by side.",
-    href: "/timeline",
-  },
-  {
-    eyebrow: "The web",
-    question: "How do these people connect?",
-    promise:
-      "Descent, marriage, conflict, covenant — one entity at the center, its ties fanned out.",
-    href: "/web",
-  },
-  {
-    eyebrow: "The stories",
-    question: "Walk through the famous stories.",
-    promise: "The narratives you know, scene by scene, pinned to place and time.",
-    href: "/stories",
-  },
+// Candidate example links, authored against real content ids. Each is grounded
+// against the loaded KB at build time; any whose id is absent is dropped rather
+// than emitted as a dead link. Meanwhile years are NEVER hardcoded — they are
+// looked up from the timeline projection so they stay correct.
+const MEANWHILE_CANDIDATES: { eventId: string; label: string }[] = [
+  { eventId: "saul-made-king", label: "While Saul was made king, what were the Philistines doing?" },
+  { eventId: "capture-of-the-ark", label: "When the Ark was captured, what else was in motion?" },
+];
+const CONNECTION_CANDIDATES: { entityId: string; label: string }[] = [
+  { entityId: "michal", label: "How does Michal connect to David?" },
+  { entityId: "saul", label: "Who surrounds Saul?" },
+];
+const STORY_CANDIDATES: string[] = [
+  "david-and-goliath",
+  "the-night-at-endor",
+  "the-bride-price",
 ];
 
 export default async function Home() {
   const kb = await loadKnowledgeBase(process.cwd());
   const g = buildGraph(kb);
+  const timeline = buildTimeline(kb, g);
   const stories = [...kb.stories.values()].slice(0, 6);
+
+  // Meanwhile: resolve each event's start year from the projection (not the KB
+  // front-matter, so the displayed link always matches the timeline's math).
+  const meanwhileExamples: LensExample[] = MEANWHILE_CANDIDATES.flatMap(
+    ({ eventId, label }) => {
+      const ev = timeline.events.find((e) => e.id === eventId);
+      return ev ? [{ label, href: `/timeline?at=${ev.from}` }] : [];
+    },
+  );
+
+  // Connections: only for entities that actually exist as graph nodes.
+  const connectionExamples: LensExample[] = CONNECTION_CANDIDATES.flatMap(
+    ({ entityId, label }) =>
+      g.get(entityId) ? [{ label, href: `/web?focus=${entityId}` }] : [],
+  );
+
+  // Stories: title + hook, only for stories present in the KB.
+  const storyExamples: LensExample[] = STORY_CANDIDATES.flatMap((id) => {
+    const ls = kb.stories.get(id);
+    return ls
+      ? [{ label: ls.story.title, href: `/stories/${ls.story.id}`, hint: ls.story.hook }]
+      : [];
+  });
+
+  const lenses: Lens[] = [
+    {
+      eyebrow: "Meanwhile",
+      href: "/timeline",
+      description:
+        "Drop a year on the tablet and every people answers at once: what was happening then.",
+      examples: meanwhileExamples,
+    },
+    {
+      eyebrow: "Connections",
+      href: "/web",
+      description:
+        "Pick anyone and see who stands around them — descent, marriage, conflict, covenant.",
+      examples: connectionExamples,
+    },
+    {
+      eyebrow: "Stories",
+      href: "/stories",
+      description: "Walk the famous narratives scene by scene, pinned to place and time.",
+      examples: storyExamples,
+    },
+  ];
+
+  const counts = {
+    people: g.byType("person").length,
+    places: g.byType("place").length,
+    events: g.byType("event").length,
+    stories: kb.stories.size,
+  };
 
   return (
     <main className="mx-auto max-w-6xl px-4 py-12 sm:py-16 space-y-20">
-      {/* Hero — the thesis, as display type. */}
-      <section className="max-w-4xl space-y-6">
-        <p className="eyebrow">Israel, ~1200–930 BCE</p>
-        <h1 className="font-display text-4xl font-semibold leading-[1.03] tracking-tight text-balance sm:text-6xl">
-          While Saul was being crowned, what were the Philistines doing?
-        </h1>
-        <p className="prose-editorial text-foreground/80">
-          Famous stories, cross-examined by archaeology, rival chronologies, and
-          four traditions.
-        </p>
-        <div className="flex flex-wrap items-center gap-4 pt-2">
-          <Link
-            href="/timeline?at=-1030"
-            className="inline-flex items-center gap-2 rounded-sm bg-lapis px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-lapis/90"
-          >
-            Open the timeline →
-          </Link>
-          <span className="flex items-center gap-2 text-sm text-foreground/60">
-            starting at <YearChip year={-1030} href />
-          </span>
-        </div>
-      </section>
-
-      {/* Three question cards. */}
-      <section aria-label="Ways in" className="grid gap-4 sm:grid-cols-3">
-        {QUESTIONS.map((q) => (
-          <Link
-            key={q.href}
-            href={q.href}
-            className="group flex flex-col gap-2 rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5 transition-colors hover:border-lapis/50 hover:bg-lapis/5"
-          >
-            <span className="eyebrow">{q.eyebrow}</span>
-            <span className="font-display text-xl font-medium leading-snug text-foreground group-hover:text-lapis">
-              {q.question}
-            </span>
-            <span className="font-prose text-sm italic leading-relaxed text-foreground/65">
-              {q.promise}
-            </span>
-          </Link>
-        ))}
-      </section>
+      <HomeHero counts={counts} lenses={lenses} />
 
       {/* Featured stories — only when there are any. */}
       {stories.length > 0 && (

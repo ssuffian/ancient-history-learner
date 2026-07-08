@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
@@ -22,7 +23,11 @@ export default async function WebPage() {
         title="Network"
         tagline="Pick anyone and see who stands around them. Filter to descent for the family tree, conflict for the wars — the tablet draws it, the ledger names it, and the stories where two lives cross are one click away."
       />
-      <WebGraph projection={projection} />
+      {/* WebGraph reads ?focus= via useSearchParams, so it sits inside a
+          Suspense boundary — this keeps the page itself statically prerendered. */}
+      <Suspense>
+        <WebGraph projection={projection} />
+      </Suspense>
     </main>
   );
 }

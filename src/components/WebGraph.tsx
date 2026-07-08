@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import type { WebEdge, WebNode, WebProjection } from "@/lib/projections/types";
 import type { EntityType, RelType } from "@/lib/schema";
 import { ROUTE } from "@/components/EntityLink";
@@ -84,6 +85,7 @@ interface Neighbor {
 
 export function WebGraph({ projection }: { projection: WebProjection }) {
   const { nodes, edges } = projection;
+  const searchParams = useSearchParams();
 
   const nodeById = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
 
@@ -92,7 +94,24 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
     return (firstPerson ?? nodes[0])?.id ?? "";
   }, [nodes]);
 
-  const [focusId, setFocusId] = useState<string>(defaultFocusId);
+  // Initialize from ?focus=<id> when it names a real node; otherwise fall back
+  // to the default (first person). Mirrors the timeline's ?at= pattern.
+  const [focusId, setFocusId] = useState<string>(() => {
+    const requested = searchParams.get("focus");
+    return requested && nodeById.has(requested) ? requested : defaultFocusId;
+  });
+
+  // Sync the focus to the URL without a navigation (pure replaceState, no
+  // router.push) so deep-links like /web?focus=saul work while the page stays
+  // statically prerendered.
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    if (focusId) params.set("focus", focusId);
+    else params.delete("focus");
+    const qs = params.toString();
+    window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
+  }, [focusId]);
 
   const edgeTypes = useMemo(() => [...new Set(edges.map((e) => e.type))].sort(), [edges]);
   const [hiddenTypes, setHiddenTypes] = useState<Set<string>>(new Set());

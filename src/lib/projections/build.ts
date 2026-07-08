@@ -103,6 +103,15 @@ export function buildTimeline(kb: KnowledgeBase, graph: Graph): TimelineProjecti
       }
     }
 
+    // Resolve each participant id to {id, name, type} via the graph. The
+    // linter guarantees every authored participant resolves to a known
+    // entity, but we skip silently rather than throw if one doesn't.
+    const participants = ev.participants.flatMap((pid) => {
+      const p = graph.get(pid)?.entity;
+      return p ? [{ id: p.id, name: p.name, type: p.type }] : [];
+    });
+    const placeName = ev.place ? graph.get(ev.place)?.entity.name : undefined;
+
     return {
       id: ev.id,
       name: ev.name,
@@ -113,7 +122,8 @@ export function buildTimeline(kb: KnowledgeBase, graph: Graph): TimelineProjecti
       certainty,
       provenance,
       placeId: ev.place,
-      participants: ev.participants,
+      placeName,
+      participants,
     };
   });
 

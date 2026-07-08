@@ -37,7 +37,11 @@ const fixture: TimelineProjection = {
       certainty: "textual",
       provenance: "biblical",
       placeId: "bethlehem",
-      participants: ["david", "samuel"],
+      placeName: "Bethlehem",
+      participants: [
+        { id: "david", name: "David", type: "person" },
+        { id: "philistines", name: "Philistines", type: "people" },
+      ],
     },
     {
       id: "battle-aphek",
@@ -48,6 +52,7 @@ const fixture: TimelineProjection = {
       certainty: "attested",
       provenance: "archaeological",
       placeId: "aphek",
+      placeName: "Aphek",
       participants: [],
     },
     {
@@ -166,5 +171,24 @@ describe("TimelineBoard", () => {
     const panel = screen.getByRole("region", { name: /meanwhile/i });
     expect(within(panel).getByText(/happening now/i)).toBeTruthy();
     expect(within(panel).getByText("David anointed")).toBeTruthy();
+  });
+
+  it("event drawer routes participants/place by type and links the profile", () => {
+    render(<TimelineBoard projection={fixture} />);
+    fireEvent.click(screen.getByText("David anointed"));
+
+    const dialog = screen.getByRole("dialog");
+    // person participant → /people/<id>
+    const david = within(dialog).getByRole("link", { name: "David" });
+    expect(david.getAttribute("href")).toBe("/people/david");
+    // peoples participant → /peoples/<id>
+    const philistines = within(dialog).getByRole("link", { name: "Philistines" });
+    expect(philistines.getAttribute("href")).toBe("/peoples/philistines");
+    // place → /places/<id>, displayed by name
+    const place = within(dialog).getByRole("link", { name: "Bethlehem" });
+    expect(place.getAttribute("href")).toBe("/places/bethlehem");
+    // "Open profile →" → /events/<id>
+    const profileLink = within(dialog).getByRole("link", { name: /open profile/i });
+    expect(profileLink.getAttribute("href")).toBe("/events/david-anointed");
   });
 });

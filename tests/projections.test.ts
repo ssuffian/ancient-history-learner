@@ -109,7 +109,7 @@ function fixture(): KnowledgeBase {
     summary: "Happened first.",
     date: { default: { from: -1050, to: -1040 } },
     lane: "israelites",
-    participants: ["david"],
+    participants: ["david", "israelites"],
     place: "shiloh",
     relationships: [],
     claims: [
@@ -179,6 +179,12 @@ describe("buildTimeline", () => {
     expect(early.laneId).toBe("israelites");
     expect(early.from).toBe(-1050);
     expect(early.placeId).toBe("shiloh");
+    expect(early.placeName).toBe("Shiloh");
+    // participants resolve to {id, name, type} via the graph
+    expect(early.participants).toEqual([
+      { id: "david", name: "David", type: "person" },
+      { id: "israelites", name: "Israelites", type: "people" },
+    ]);
     // event with no claims defaults to textual/biblical
     const late = t.events.find((e) => e.id === "event-late")!;
     expect(late.certainty).toBe("textual");

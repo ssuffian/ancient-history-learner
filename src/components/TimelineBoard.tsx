@@ -11,6 +11,7 @@ import { FigureFrame } from "@/components/FigureFrame";
 import { Drawer } from "@/components/Drawer";
 import { YearChip } from "@/components/YearChip";
 import { MeanwhilePanel } from "@/components/MeanwhilePanel";
+import { ROUTE } from "@/components/EntityLink";
 
 /**
  * Certainty → ink-density-on-basalt. A single LIGHT hue (the bar group's
@@ -573,7 +574,7 @@ function EventRecord({
             href={`/places/${event.placeId}`}
             className="text-lapis underline-offset-2 hover:underline"
           >
-            {event.placeId}
+            {event.placeName ?? event.placeId}
           </Link>
         </p>
       )}
@@ -583,11 +584,11 @@ function EventRecord({
           <span className="eyebrow">Participants</span>
           {event.participants.map((p) => (
             <Link
-              key={p}
-              href={`/people/${p}`}
+              key={p.id}
+              href={`/${ROUTE[p.type as keyof typeof ROUTE] ?? p.type}/${p.id}`}
               className="text-lapis underline-offset-2 hover:underline"
             >
-              {p}
+              {p.name}
             </Link>
           ))}
         </p>

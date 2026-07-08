@@ -20,7 +20,8 @@ export interface TimelineEvent {
   certainty: string; // representative — see buildTimeline
   provenance: string; // representative — see buildTimeline
   placeId?: string;
-  participants: string[];
+  placeName?: string;
+  participants: { id: string; name: string; type: string }[];
 }
 export interface TimelineProjection {
   lanes: TimelineLane[];

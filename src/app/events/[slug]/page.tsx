@@ -1,15 +1,12 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import { buildProfile } from "@/lib/projections/build";
-import { ClaimList } from "@/components/ClaimList";
 import { RelationshipList } from "@/components/RelationshipList";
-import { SourceList } from "@/components/SourceList";
 import { ProfileHeader } from "@/components/ProfileHeader";
 import { ProfileStories } from "@/components/ProfileStories";
-import { MiniTimeline } from "@/components/MiniTimeline";
+import { ProfileRail } from "@/components/ProfileRail";
 import { EntityLink } from "@/components/EntityLink";
 import { YearChip } from "@/components/YearChip";
 
@@ -93,32 +90,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
           )}
         </div>
 
-        <aside className="space-y-8 lg:sticky lg:top-8 lg:self-start">
-          {profile.claims.length > 0 && (
-            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-              <h2 className="eyebrow mb-4">Claims</h2>
-              <ClaimList claims={profile.claims} />
-            </section>
-          )}
-          {profile.sources.length > 0 && (
-            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-              <h2 className="eyebrow mb-4">Sources</h2>
-              <SourceList sources={profile.sources} />
-            </section>
-          )}
-          <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-            <h2 className="eyebrow mb-4">Timeline</h2>
-            {profile.miniTimeline.length > 0 && (
-              <MiniTimeline items={profile.miniTimeline} graph={g} />
-            )}
-            <Link
-              href={`/timeline?at=${midpoint}`}
-              className="mt-4 inline-flex items-center gap-1 font-prose text-sm text-lapis underline underline-offset-2"
-            >
-              Meanwhile, elsewhere →
-            </Link>
-          </section>
-        </aside>
+        <ProfileRail profile={profile} graph={g} eventsTimelineCta={{ midpoint }} />
       </div>
     </main>
   );

@@ -3,12 +3,10 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import { buildProfile } from "@/lib/projections/build";
-import { ClaimList } from "@/components/ClaimList";
 import { RelationshipList } from "@/components/RelationshipList";
-import { SourceList } from "@/components/SourceList";
 import { ProfileHeader } from "@/components/ProfileHeader";
 import { ProfileStories } from "@/components/ProfileStories";
-import { MiniTimeline } from "@/components/MiniTimeline";
+import { ProfileRail } from "@/components/ProfileRail";
 import { EntityLink } from "@/components/EntityLink";
 import { YearChip } from "@/components/YearChip";
 
@@ -91,29 +89,12 @@ export default async function PeoplePage({ params }: { params: Promise<{ slug: s
           )}
         </div>
 
-        <aside className="space-y-8 lg:sticky lg:top-8 lg:self-start">
-          {profile.claims.length > 0 && (
-            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-              <h2 className="eyebrow mb-4">Claims</h2>
-              <ClaimList claims={profile.claims} />
-            </section>
-          )}
-          {profile.sources.length > 0 && (
-            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-              <h2 className="eyebrow mb-4">Sources</h2>
-              <SourceList sources={profile.sources} />
-            </section>
-          )}
-          {profile.miniTimeline.length > 0 && (
-            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-              <h2 className="eyebrow mb-1">Where this people takes part</h2>
-              <p className="mb-4 font-prose text-xs italic text-foreground/55">
-                Events with this people among the participants.
-              </p>
-              <MiniTimeline items={profile.miniTimeline} graph={g} />
-            </section>
-          )}
-        </aside>
+        <ProfileRail
+          profile={profile}
+          graph={g}
+          timelineHeading="Where this people takes part"
+          timelineSubtitle="Events with this people among the participants."
+        />
       </div>
     </main>
   );

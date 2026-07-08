@@ -13,13 +13,22 @@ const REL_LABEL: Record<string, string> = {
  * its provenance/certainty/attribution as an ink-treatment badge row, THEN
  * compact citations and related-claim cross-links. (Replaces the legacy
  * badges-first row layout.)
+ *
+ * `knownIds` is the set of claim ids present on the CURRENT page (typically
+ * supplied by {@link ClaimList} from its own claims array). A related claim
+ * whose id is in that set resolves to an in-page `#id` anchor; one that
+ * isn't (the common case — the target lives on another entity's page, which
+ * this component has no route for) renders as plain text instead of a dead
+ * link.
  */
 export function ClaimCard({
   claim,
   className,
+  knownIds,
 }: {
   claim: ProfileClaim;
   className?: string;
+  knownIds?: Set<string>;
 }) {
   const c = claim;
   return (
@@ -67,16 +76,26 @@ export function ClaimCard({
 
       {c.relatedClaims.length > 0 && (
         <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs">
-          {c.relatedClaims.map((r) => (
-            <li key={`${r.relation}-${r.claim}`}>
-              <a
-                href={`#${r.claim}`}
-                className="text-bronze underline underline-offset-2"
-              >
-                {REL_LABEL[r.relation] ?? r.relation} {r.claim} →
-              </a>
-            </li>
-          ))}
+          {c.relatedClaims.map((r) => {
+            const label = REL_LABEL[r.relation] ?? r.relation;
+            const isOnPage = knownIds?.has(r.claim) ?? false;
+            return (
+              <li key={`${r.relation}-${r.claim}`}>
+                {isOnPage ? (
+                  <a
+                    href={`#${r.claim}`}
+                    className="text-bronze underline underline-offset-2"
+                  >
+                    {label} {r.claim} →
+                  </a>
+                ) : (
+                  <span className="text-foreground/55">
+                    {label} {r.claim}
+                  </span>
+                )}
+              </li>
+            );
+          })}
         </ul>
       )}
     </article>

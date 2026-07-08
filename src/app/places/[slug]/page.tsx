@@ -3,12 +3,10 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import { buildProfile } from "@/lib/projections/build";
-import { ClaimList } from "@/components/ClaimList";
 import { RelationshipList } from "@/components/RelationshipList";
-import { SourceList } from "@/components/SourceList";
 import { ProfileHeader } from "@/components/ProfileHeader";
 import { ProfileStories } from "@/components/ProfileStories";
-import { MiniTimeline } from "@/components/MiniTimeline";
+import { ProfileRail } from "@/components/ProfileRail";
 
 export async function generateStaticParams() {
   const g = buildGraph(await loadKnowledgeBase(process.cwd()));
@@ -58,26 +56,7 @@ export default async function PlacePage({ params }: { params: Promise<{ slug: st
           )}
         </div>
 
-        <aside className="space-y-8 lg:sticky lg:top-8 lg:self-start">
-          {profile.claims.length > 0 && (
-            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-              <h2 className="eyebrow mb-4">Claims</h2>
-              <ClaimList claims={profile.claims} />
-            </section>
-          )}
-          {profile.sources.length > 0 && (
-            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-              <h2 className="eyebrow mb-4">Sources</h2>
-              <SourceList sources={profile.sources} />
-            </section>
-          )}
-          {profile.miniTimeline.length > 0 && (
-            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-              <h2 className="eyebrow mb-4">Timeline</h2>
-              <MiniTimeline items={profile.miniTimeline} graph={g} />
-            </section>
-          )}
-        </aside>
+        <ProfileRail profile={profile} graph={g} />
       </div>
     </main>
   );

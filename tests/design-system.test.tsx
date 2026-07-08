@@ -112,6 +112,19 @@ describe("ClaimCard", () => {
     expect(screen.getByText(/contradicts/)).toBeTruthy();
     expect(screen.getByText(/claim-united-monarchy/)).toBeTruthy();
   });
+
+  it("renders a relatedClaims target NOT in knownIds as plain text with no anchor", () => {
+    render(<ClaimCard claim={claim} knownIds={new Set(["some-other-claim"])} />);
+    const relation = screen.getByText(/contradicts claim-united-monarchy/);
+    expect(relation.tagName).not.toBe("A");
+    expect(screen.queryByRole("link", { name: /claim-united-monarchy/ })).toBeNull();
+  });
+
+  it("renders a relatedClaims target that IS in knownIds as an in-page anchor", () => {
+    render(<ClaimCard claim={claim} knownIds={new Set(["claim-united-monarchy"])} />);
+    const link = screen.getByRole("link", { name: /claim-united-monarchy/ });
+    expect(link.getAttribute("href")).toBe("#claim-united-monarchy");
+  });
 });
 
 describe("SiteHeader", () => {

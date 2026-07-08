@@ -27,14 +27,20 @@ export function Drawer({
 }) {
   const panelRef = useRef<HTMLDivElement>(null);
 
+  // Focus moves into the panel only when it OPENS. Keyed on `open` alone:
+  // with `onClose` in the deps, an inline closure from the parent would
+  // re-fire this on every parent re-render and yank focus from whatever
+  // the user is interacting with inside the drawer.
+  useEffect(() => {
+    if (open) panelRef.current?.focus();
+  }, [open]);
+
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
     document.addEventListener("keydown", onKey);
-    // Move focus into the panel on open.
-    panelRef.current?.focus();
     return () => document.removeEventListener("keydown", onKey);
   }, [open, onClose]);
 

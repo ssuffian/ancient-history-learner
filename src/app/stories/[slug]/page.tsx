@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { loadKnowledgeBase } from "@/lib/content";
@@ -7,6 +6,7 @@ import { buildProjections, buildStory } from "@/lib/projections/build";
 import { PageHeader } from "@/components/PageHeader";
 import { SceneCard } from "@/components/SceneCard";
 import { CastCard } from "@/components/CastCard";
+import { StoryCard } from "@/components/StoryCard";
 
 export async function generateStaticParams() {
   const kb = await loadKnowledgeBase(process.cwd());
@@ -93,17 +93,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((s) => (
               <li key={s.id}>
-                <Link
-                  href={`/stories/${s.id}`}
-                  className="group flex h-full flex-col gap-2 rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5 transition-colors hover:border-bronze/50 hover:bg-bronze/5"
-                >
-                  <span className="font-display text-lg font-medium leading-tight text-foreground group-hover:text-bronze">
-                    {s.title}
-                  </span>
-                  <span className="font-prose text-sm italic leading-relaxed text-foreground/70">
-                    {s.hook}
-                  </span>
-                </Link>
+                <StoryCard id={s.id} title={s.title} hook={s.hook} />
               </li>
             ))}
           </ul>

@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen } from "@testing-library/react";
 import { SceneCard } from "@/components/SceneCard";
 import { CastCard } from "@/components/CastCard";
+import { StoryCard } from "@/components/StoryCard";
 import type { StoryScene } from "@/lib/projections/types";
 
 afterEach(cleanup);
@@ -51,6 +52,31 @@ describe("SceneCard", () => {
     // Evidence + Meanwhile links still present.
     expect(screen.getByRole("link", { name: /read the evidence/i })).toBeTruthy();
     expect(screen.getByRole("link", { name: /meanwhile/i })).toBeTruthy();
+  });
+});
+
+describe("StoryCard", () => {
+  it("renders the title link, hook, and an optional meta slot", () => {
+    render(
+      <StoryCard
+        id="david-and-goliath"
+        title="David and Goliath"
+        hook="A shepherd boy faces a giant."
+        meta={<span>3 scenes · 4 characters</span>}
+      />,
+    );
+
+    const link = screen.getByRole("link", { name: /david and goliath/i });
+    expect(link.getAttribute("href")).toBe("/stories/david-and-goliath");
+
+    expect(screen.getByText("A shepherd boy faces a giant.")).toBeTruthy();
+    expect(screen.getByText("3 scenes · 4 characters")).toBeTruthy();
+  });
+
+  it("renders without a meta slot when none is given", () => {
+    render(<StoryCard id="foo" title="Foo" hook="A hook." />);
+    expect(screen.getByRole("link", { name: /foo/i })).toBeTruthy();
+    expect(screen.getByText("A hook.")).toBeTruthy();
   });
 });
 

@@ -1,23 +1,33 @@
-import { Badge } from "@/components/ui/badge";
+import type { CSSProperties } from "react";
+import { cn } from "@/lib/utils";
 
-const PROV_CLASS: Record<string, string> = {
-  biblical: "bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-200",
-  "extra-biblical": "bg-sky-100 text-sky-900 dark:bg-sky-900/40 dark:text-sky-200",
-  archaeology: "bg-emerald-100 text-emerald-900 dark:bg-emerald-900/40 dark:text-emerald-200",
-  scholarly: "bg-violet-100 text-violet-900 dark:bg-violet-900/40 dark:text-violet-200",
-  "ai-synthesis": "bg-zinc-200 text-zinc-700 italic dark:bg-zinc-800 dark:text-zinc-300",
-};
+/**
+ * Certainty encoded as INK DENSITY, not a rainbow (Task E3 design system):
+ *  - attested     → solid ink chip
+ *  - textual      → ink outline
+ *  - traditional  → bronze tint
+ *  - debated      → hatched / ~50% ink
+ *  - unattested   → dashed outline
+ */
+const base =
+  "inline-flex items-center rounded-[3px] px-1.5 py-0.5 text-[0.6875rem] font-medium leading-none tracking-wide";
+
 const CERT_CLASS: Record<string, string> = {
-  attested: "bg-emerald-600 text-white dark:bg-emerald-500",
-  textual: "bg-amber-600 text-white dark:bg-amber-500",
-  traditional: "bg-sky-700 text-white dark:bg-sky-500",
-  debated: "bg-orange-500 text-white dark:bg-orange-500",
-  unattested: "bg-zinc-500 text-white dark:bg-zinc-600",
+  attested: "bg-ink text-limestone dark:bg-limestone dark:text-ink",
+  textual: "border border-current/60 text-foreground",
+  traditional:
+    "bg-bronze/15 text-bronze border border-bronze/30 dark:text-[color:var(--bronze)]",
+  debated: "border border-current/40 text-foreground/70",
+  unattested: "border border-dashed border-current/50 text-foreground/60",
 };
-const FALLBACK_CLASS = "bg-zinc-200 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300";
-const ASSERTED_BY_CLASS = "bg-fuchsia-100 text-fuchsia-900 dark:bg-fuchsia-900/40 dark:text-fuchsia-200";
 
-/** Prettify an `assertedBy` token when no resolved name (e.g. scholar) is available. */
+// Hatched fill for "debated" — a faint diagonal ink weave.
+const HATCH: CSSProperties = {
+  backgroundImage:
+    "repeating-linear-gradient(45deg, color-mix(in srgb, currentColor 12%, transparent) 0 2px, transparent 2px 5px)",
+};
+
+/** Prettify an `assertedBy` token when no resolved name is available. */
 function readableAssertedBy(token: string): string {
   if (token.startsWith("tradition:")) {
     const t = token.slice("tradition:".length);
@@ -39,12 +49,26 @@ export function ClaimBadge({
   assertedBy?: string;
   assertedByName?: string;
 }) {
+  const certClass = CERT_CLASS[certainty] ?? CERT_CLASS.textual;
   return (
-    <span className="inline-flex flex-wrap items-center gap-1">
-      <Badge className={PROV_CLASS[provenance] ?? FALLBACK_CLASS}>{provenance}</Badge>
-      <Badge className={CERT_CLASS[certainty] ?? FALLBACK_CLASS}>{certainty}</Badge>
+    <span className="inline-flex flex-wrap items-center gap-1 align-middle">
+      <span
+        className={cn(base, "border border-current/25 text-foreground/70")}
+        title="provenance"
+      >
+        {provenance}
+      </span>
+      <span
+        className={cn(base, certClass)}
+        style={certainty === "debated" ? HATCH : undefined}
+        title="certainty"
+      >
+        {certainty}
+      </span>
       {assertedBy && (
-        <Badge className={ASSERTED_BY_CLASS}>{assertedByName ?? readableAssertedBy(assertedBy)}</Badge>
+        <span className={cn(base, "bg-bronze/10 text-bronze border border-bronze/25")}>
+          {assertedByName ?? readableAssertedBy(assertedBy)}
+        </span>
       )}
     </span>
   );

@@ -21,6 +21,7 @@ const fixture: MapProjection = {
       },
       debated: true,
       eventIds: ["david-anointed-king-of-judah", "abraham-purchases-machpelah"],
+      scenes: [],
     },
     {
       id: "shiloh",
@@ -31,6 +32,7 @@ const fixture: MapProjection = {
       modernIdentification: null,
       debated: false,
       eventIds: ["ark-at-shiloh"],
+      scenes: [],
     },
     {
       id: "jabesh-gilead",
@@ -41,6 +43,7 @@ const fixture: MapProjection = {
       modernIdentification: null,
       debated: false,
       eventIds: [],
+      scenes: [],
     },
   ],
 };
@@ -99,6 +102,7 @@ describe("MapView", () => {
           lng: 35.1,
           debated: false,
           eventIds: [],
+          scenes: [],
         },
       ],
     };

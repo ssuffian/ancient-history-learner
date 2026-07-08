@@ -15,10 +15,10 @@ const fixture: WebProjection = {
     { id: "egypt", type: "place", name: "Egypt" },
   ],
   edges: [
-    { from: "moses", to: "amram", type: "descent", label: "son of" },
-    { from: "moses", to: "pharaoh", type: "conflict", label: "confronted" },
-    { from: "aaron", to: "amram", type: "descent", label: "son of" },
-    { from: "moses", to: "aaron", type: "alliance" },
+    { from: "moses", to: "amram", type: "descent", label: "son of", stories: [] },
+    { from: "moses", to: "pharaoh", type: "conflict", label: "confronted", stories: [] },
+    { from: "aaron", to: "amram", type: "descent", label: "son of", stories: [] },
+    { from: "moses", to: "aaron", type: "alliance", stories: [] },
   ],
 };
 

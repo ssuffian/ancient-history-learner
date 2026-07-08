@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import type { KnowledgeBase, LoadedEntity } from "@/lib/content";
+import type { KnowledgeBase, LoadedEntity, LoadedStory } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import {
   buildTimeline,
@@ -7,8 +7,10 @@ import {
   buildWeb,
   buildProfile,
   buildProjections,
+  buildStory,
+  meanwhileAt,
 } from "@/lib/projections/build";
-import type { Agent, Entity, Framework, Source } from "@/lib/schema";
+import type { Agent, Entity, Framework, Source, Story } from "@/lib/schema";
 
 /** In-memory KB fixture: a people lane, an event with two claims of differing
  *  certainty, a place with coordinates + a scholar-attributed claim, a person
@@ -29,6 +31,7 @@ function fixture(): KnowledgeBase {
     name: "David",
     aka: ["Dawud"],
     summary: "Shepherd king.",
+    tagline: "The shepherd who became king.",
     traditions: [],
     claims: [
       {
@@ -250,5 +253,266 @@ describe("buildProjections", () => {
     expect(Object.keys(p.profiles).sort()).toEqual([...kb.entities.keys()].sort());
     expect(p.timeline.events.length).toBe(2);
     expect(p.map.places.length).toBe(1);
+  });
+});
+
+/** Add a story to a fixture KB. `cast` is [entityId, role] pairs; `scenes` are
+ *  event ids in authored order. */
+function addStory(
+  kb: KnowledgeBase,
+  opts: {
+    id: string;
+    title: string;
+    hook: string;
+    cast: [string, string][];
+    scenes: string[];
+    body?: string;
+  },
+): void {
+  const story: Story = {
+    type: "story",
+    id: opts.id,
+    title: opts.title,
+    hook: opts.hook,
+    cast: opts.cast.map(([entity, role]) => ({ entity, role })),
+    scenes: opts.scenes,
+  };
+  const loaded: LoadedStory = {
+    story,
+    body: opts.body ?? `Body of ${opts.title}.`,
+    filePath: `${opts.id}.mdx`,
+  };
+  kb.stories.set(story.id, loaded);
+}
+
+const RISE = {
+  id: "rise-of-david",
+  title: "The Rise of David",
+  hook: "A shepherd becomes king.",
+  // authored scene order is late-then-early — the REVERSE of date order, so we
+  // can prove authored order is preserved.
+  scenes: ["event-late", "event-early"],
+  cast: [
+    ["david", "The shepherd king"],
+    ["israelites", "The people he would rule"],
+  ] as [string, string][],
+};
+
+describe("buildProfile (stories + tagline)", () => {
+  it("carries the entity's stories with its role, and surfaces tagline", () => {
+    const kb = fixture();
+    addStory(kb, RISE);
+    const g = buildGraph(kb);
+
+    const davidP = buildProfile(kb, g, "david");
+    expect(davidP.tagline).toBe("The shepherd who became king.");
+    expect(davidP.stories).toEqual([
+      {
+        id: "rise-of-david",
+        title: "The Rise of David",
+        hook: "A shepherd becomes king.",
+        role: "The shepherd king",
+      },
+    ]);
+
+    // shiloh is not in any cast → empty stories, no tagline
+    const shilohP = buildProfile(kb, g, "shiloh");
+    expect(shilohP.stories).toEqual([]);
+    expect(shilohP.tagline).toBeUndefined();
+  });
+});
+
+describe("buildWeb (edge stories)", () => {
+  it("edge between two cast members carries the StoryRef", () => {
+    const kb = fixture();
+    addStory(kb, RISE);
+    const g = buildGraph(kb);
+    const w = buildWeb(kb, g);
+    const edge = w.edges.find((e) => e.from === "david" && e.to === "israelites")!;
+    expect(edge.stories).toEqual([{ id: "rise-of-david", title: "The Rise of David" }]);
+  });
+
+  it("edge with only one endpoint in cast → empty stories", () => {
+    const kb = fixture();
+    addStory(kb, { ...RISE, cast: [["david", "The shepherd king"]] });
+    const g = buildGraph(kb);
+    const w = buildWeb(kb, g);
+    const edge = w.edges.find((e) => e.from === "david" && e.to === "israelites")!;
+    expect(edge.stories).toEqual([]);
+  });
+});
+
+describe("buildMap (place scenes)", () => {
+  it("place hosting a scene lists storyTitle and eventName", () => {
+    const kb = fixture();
+    addStory(kb, RISE);
+    const g = buildGraph(kb);
+    const m = buildMap(kb, g);
+    const shiloh = m.places.find((p) => p.id === "shiloh")!;
+    // event-early is placed at shiloh; event-late has no place
+    expect(shiloh.scenes).toEqual([
+      {
+        storyId: "rise-of-david",
+        storyTitle: "The Rise of David",
+        eventId: "event-early",
+        eventName: "Early event",
+      },
+    ]);
+  });
+});
+
+describe("buildStory", () => {
+  it("resolves cast names/types + scene place names, preserving authored order", () => {
+    const kb = fixture();
+    addStory(kb, RISE);
+    const g = buildGraph(kb);
+    const s = buildStory(kb, g, "rise-of-david");
+
+    expect(s.id).toBe("rise-of-david");
+    expect(s.body).toBe("Body of The Rise of David.");
+
+    expect(s.cast).toEqual([
+      {
+        entityId: "david",
+        name: "David",
+        type: "person",
+        role: "The shepherd king",
+        tagline: "The shepherd who became king.",
+      },
+      {
+        entityId: "israelites",
+        name: "Israelites",
+        type: "people",
+        role: "The people he would rule",
+        tagline: undefined,
+      },
+    ]);
+
+    // authored order is [event-late, event-early] — NOT date order
+    expect(s.scenes.map((sc) => sc.eventId)).toEqual(["event-late", "event-early"]);
+    const early = s.scenes.find((sc) => sc.eventId === "event-early")!;
+    expect(early.name).toBe("Early event");
+    expect(early.from).toBe(-1050);
+    expect(early.placeId).toBe("shiloh");
+    expect(early.placeName).toBe("Shiloh");
+    expect(early.summary).toBe("Happened first.");
+    // event-late has no place
+    const late = s.scenes.find((sc) => sc.eventId === "event-late")!;
+    expect(late.placeId).toBeUndefined();
+    expect(late.placeName).toBeUndefined();
+  });
+
+  it("throws on an unknown story id", () => {
+    const kb = fixture();
+    const g = buildGraph(kb);
+    expect(() => buildStory(kb, g, "nope")).toThrow();
+  });
+});
+
+describe("buildProjections (stories record)", () => {
+  it("includes a StoryProjection for every story", () => {
+    const kb = fixture();
+    addStory(kb, RISE);
+    const g = buildGraph(kb);
+    const p = buildProjections(kb, g);
+    expect(Object.keys(p.stories)).toEqual(["rise-of-david"]);
+    expect(p.stories["rise-of-david"].title).toBe("The Rise of David");
+  });
+
+  it("zero stories → empty record", () => {
+    const kb = fixture();
+    const g = buildGraph(kb);
+    const p = buildProjections(kb, g);
+    expect(p.stories).toEqual({});
+  });
+});
+
+describe("meanwhileAt", () => {
+  // israelites lane has event-early (-1050..-1040) and event-late (-1000..-990,
+  // high-chronology -1010..-1000).
+  it("(a) atYear inside an event → during", () => {
+    const kb = fixture();
+    const g = buildGraph(kb);
+    const t = buildTimeline(kb, g);
+    const ans = meanwhileAt(t, -1045);
+    expect(ans.atYear).toBe(-1045);
+    const lane = ans.lanes.find((l) => l.laneId === "israelites")!;
+    expect(lane.moment).toEqual({
+      state: "during",
+      eventId: "event-early",
+      name: "Early event",
+      from: -1050,
+      to: -1040,
+    });
+  });
+
+  it("(b) between events → nearest with correct direction + gap", () => {
+    const kb = fixture();
+    const g = buildGraph(kb);
+    const t = buildTimeline(kb, g);
+
+    // -1030: before event-early (to -1040, gap 10) closer than after event-late
+    // (from -1000, gap 30)
+    const before = meanwhileAt(t, -1030).lanes.find((l) => l.laneId === "israelites")!;
+    expect(before.moment).toMatchObject({
+      state: "nearest",
+      direction: "before",
+      eventId: "event-early",
+      gap: 10,
+    });
+
+    // -1005: after event-late (from -1000, gap 5) closer than before event-early
+    // (to -1040, gap 35)
+    const after = meanwhileAt(t, -1005).lanes.find((l) => l.laneId === "israelites")!;
+    expect(after.moment).toMatchObject({
+      state: "nearest",
+      direction: "after",
+      eventId: "event-late",
+      gap: 5,
+    });
+  });
+
+  it("(c) empty lane → quiet", () => {
+    const kb = fixture();
+    const moabites: Entity = {
+      type: "people",
+      id: "moabites",
+      name: "Moabites",
+      aka: [],
+      summary: "A neighboring people with no events.",
+      claims: [],
+      relationships: [],
+    };
+    kb.entities.set(moabites.id, {
+      entity: moabites,
+      body: "Body of Moabites.",
+      filePath: "moabites.mdx",
+    });
+    const g = buildGraph(kb);
+    const t = buildTimeline(kb, g);
+    const lane = meanwhileAt(t, -1045).lanes.find((l) => l.laneId === "moabites")!;
+    expect(lane.moment).toEqual({ state: "quiet" });
+  });
+
+  it("(d) framework override changes the answer", () => {
+    const kb = fixture();
+    const g = buildGraph(kb);
+    const t = buildTimeline(kb, g);
+
+    // default: -1005 is not inside any event → nearest (after event-late)
+    const def = meanwhileAt(t, -1005).lanes.find((l) => l.laneId === "israelites")!;
+    expect(def.moment.state).toBe("nearest");
+
+    // high-chronology: event-late is -1010..-1000, which contains -1005 → during
+    const hi = meanwhileAt(t, -1005, "high-chronology").lanes.find(
+      (l) => l.laneId === "israelites",
+    )!;
+    expect(hi.moment).toEqual({
+      state: "during",
+      eventId: "event-late",
+      name: "Late event",
+      from: -1010,
+      to: -1000,
+    });
   });
 });

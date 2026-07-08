@@ -1,22 +1,31 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import type { TimelineEvent, TimelineProjection } from "@/lib/projections/types";
+import { meanwhileAt } from "@/lib/projections/build";
 import { formatYear } from "@/lib/format";
+import { cn } from "@/lib/utils";
+import { FigureFrame } from "@/components/FigureFrame";
+import { Drawer } from "@/components/Drawer";
+import { YearChip } from "@/components/YearChip";
+import { MeanwhilePanel } from "@/components/MeanwhilePanel";
 
 /**
- * Certainty → visual encoding. A single hue (currentColor of the bar group)
- * carries the timeline; certainty is conveyed by opacity / stroke / fill so it
- * reads the same in light and dark. Ordered strongest → weakest for the legend.
+ * Certainty → ink-density-on-basalt. A single LIGHT hue (the bar group's
+ * currentColor = limestone) carries the tablet; certainty is conveyed by fill
+ * opacity / stroke / dashing so it reads as marks incised into dark stone.
+ * Ordered strongest → weakest for the legend.
  */
 const CERTAINTY_STYLES: Record<
   string,
   { label: string; fillOpacity: number; outline: boolean; dashed: boolean }
 > = {
-  attested: { label: "Attested", fillOpacity: 0.9, outline: false, dashed: false },
-  textual: { label: "Textual", fillOpacity: 0.65, outline: false, dashed: false },
-  traditional: { label: "Traditional", fillOpacity: 0.4, outline: false, dashed: false },
-  debated: { label: "Debated", fillOpacity: 0.3, outline: false, dashed: true },
+  attested: { label: "Attested", fillOpacity: 0.92, outline: false, dashed: false },
+  textual: { label: "Textual", fillOpacity: 0.6, outline: false, dashed: false },
+  traditional: { label: "Traditional", fillOpacity: 0.32, outline: false, dashed: false },
+  debated: { label: "Debated", fillOpacity: 0.28, outline: false, dashed: true },
   unattested: { label: "Unattested", fillOpacity: 0, outline: true, dashed: true },
 };
 
@@ -37,20 +46,39 @@ function rangeFor(ev: TimelineEvent, framework: string | null): { from: number; 
   return { from: ev.from, to: ev.to };
 }
 
-// Deterministic layout constants (pixels).
-const LABEL_WIDTH = 150;
-const AXIS_HEIGHT = 34;
-const LANE_HEIGHT = 46;
-const BAR_HEIGHT = 18;
-const MIN_BAR_WIDTH = 6;
+const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n));
+
+// Deterministic layout constants (pixels). Lane labels live in a separate HTML
+// column, so the SVG's x-origin is the domain min (no label offset in xFor).
+const AXIS_HEIGHT = 36;
+const LANE_HEIGHT = 48;
+const BAR_HEIGHT = 20;
+const MIN_BAR_WIDTH = 8;
 const PX_PER_YEAR = 4;
 const MIN_PLOT_WIDTH = 640;
 const TICK_STEP = 100;
+const LABEL_COL = 148;
 
 export function TimelineBoard({ projection }: { projection: TimelineProjection }) {
   const { lanes, events, frameworks } = projection;
+  const searchParams = useSearchParams();
 
-  const [framework, setFramework] = useState<string | null>(null);
+  const frameworkIds = useMemo(() => new Set(frameworks.map((f) => f.id)), [frameworks]);
+
+  const [framework, setFramework] = useState<string | null>(() => {
+    const fw = searchParams.get("fw");
+    return fw && frameworkIds.has(fw) ? fw : null;
+  });
+
+  // Raw cursor year from the URL; clamped to the live domain below. `null` =
+  // no cursor until the reader sets one.
+  const [rawCursor, setRawCursor] = useState<number | null>(() => {
+    const raw = searchParams.get("at");
+    if (raw == null) return null;
+    const n = Number.parseInt(raw, 10);
+    return Number.isNaN(n) ? null : n;
+  });
+
   const provenances = useMemo(
     () => [...new Set(events.map((e) => e.provenance))].sort(),
     [events],
@@ -63,8 +91,10 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
   const [hiddenCert, setHiddenCert] = useState<Set<string>>(new Set());
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
+  const trackRef = useRef<SVGRectElement>(null);
+
   // Axis domain: min/max across ALL events under the active framework, so the
-  // scale is stable when filters hide events. Padded so end bars aren't flush.
+  // scale stays stable when filters hide events. Padded so end bars aren't flush.
   const { domainMin, domainMax } = useMemo(() => {
     if (events.length === 0) return { domainMin: -1000, domainMax: -900 };
     let lo = Infinity;
@@ -79,28 +109,47 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
     return { domainMin: lo - pad, domainMax: hi + pad };
   }, [events, framework]);
 
+  const cursor = rawCursor == null ? null : clamp(rawCursor, domainMin, domainMax);
+
+  // Sync cursor + framework to the URL without a navigation (no scroll/History
+  // push): pure replaceState so home / profiles / story pages can deep-link a
+  // moment while the page stays statically prerendered.
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    if (cursor == null) params.delete("at");
+    else params.set("at", String(cursor));
+    if (framework == null) params.delete("fw");
+    else params.set("fw", framework);
+    const qs = params.toString();
+    window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
+  }, [cursor, framework]);
+
   const plotWidth = Math.max(
     MIN_PLOT_WIDTH,
     Math.round((domainMax - domainMin) * PX_PER_YEAR),
   );
-
   const xFor = (year: number) =>
-    LABEL_WIDTH + ((year - domainMin) / (domainMax - domainMin)) * plotWidth;
+    ((year - domainMin) / (domainMax - domainMin)) * plotWidth;
 
   const ticks: number[] = [];
   for (let y = Math.ceil(domainMin / TICK_STEP) * TICK_STEP; y <= domainMax; y += TICK_STEP) {
     ticks.push(y);
   }
 
-  const laneIndex = new Map(lanes.map((l, i) => [l.id, i]));
+  const laneIndex = useMemo(() => new Map(lanes.map((l, i) => [l.id, i])), [lanes]);
   const visibleEvents = events.filter(
     (e) => !hiddenProv.has(e.provenance) && !hiddenCert.has(e.certainty),
   );
 
-  const svgWidth = LABEL_WIDTH + plotWidth + 20;
-  const svgHeight = AXIS_HEIGHT + lanes.length * LANE_HEIGHT + 10;
+  const svgHeight = AXIS_HEIGHT + lanes.length * LANE_HEIGHT + 8;
 
-  const selected = selectedId ? events.find((e) => e.id === selectedId) ?? null : null;
+  const selected = selectedId ? (events.find((e) => e.id === selectedId) ?? null) : null;
+
+  const answer = useMemo(
+    () => (cursor == null ? null : meanwhileAt(projection, cursor, framework ?? undefined)),
+    [projection, cursor, framework],
+  );
 
   const toggle = (set: Set<string>, value: string): Set<string> => {
     const next = new Set(set);
@@ -109,169 +158,289 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
     return next;
   };
 
+  const yearAtClientX = (clientX: number): number => {
+    const rect = trackRef.current?.getBoundingClientRect();
+    if (!rect || rect.width === 0) return domainMin;
+    const frac = clamp((clientX - rect.left) / rect.width, 0, 1);
+    return Math.round(domainMin + frac * (domainMax - domainMin));
+  };
+
+  const scrollToPanel = () => {
+    if (typeof window === "undefined") return;
+    window.requestAnimationFrame(() => {
+      document.getElementById("meanwhile-panel")?.scrollIntoView({ block: "start" });
+    });
+  };
+
   return (
-    <div className="space-y-4">
-      {/* Controls: framework toggle */}
-      <div className="flex flex-wrap items-center gap-2">
-        <span className="text-sm font-medium text-zinc-600 dark:text-zinc-400">Chronology:</span>
-        <FrameworkButton active={framework === null} onClick={() => setFramework(null)}>
-          Default
-        </FrameworkButton>
-        {frameworks.map((f) => (
-          <FrameworkButton
-            key={f.id}
-            active={framework === f.id}
-            onClick={() => setFramework(f.id)}
-          >
-            {f.label}
-          </FrameworkButton>
-        ))}
+    <div className="space-y-6">
+      {/* Controls: framework toggle + filters, quiet chip buttons above the tablet. */}
+      <div className="space-y-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="eyebrow mr-1">Chronology</span>
+          <ChipButton active={framework === null} onClick={() => setFramework(null)}>
+            Default
+          </ChipButton>
+          {frameworks.map((f) => (
+            <ChipButton
+              key={f.id}
+              active={framework === f.id}
+              onClick={() => setFramework(f.id)}
+            >
+              {f.label}
+            </ChipButton>
+          ))}
+        </div>
+        <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
+          <FilterGroup
+            title="Provenance"
+            values={provenances}
+            hidden={hiddenProv}
+            onToggle={(v) => setHiddenProv((s) => toggle(s, v))}
+          />
+          <FilterGroup
+            title="Certainty"
+            values={certainties}
+            hidden={hiddenCert}
+            onToggle={(v) => setHiddenCert((s) => toggle(s, v))}
+          />
+        </div>
       </div>
 
-      {/* Filters + legend */}
-      <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
-        <FilterGroup
-          title="Provenance"
-          values={provenances}
-          hidden={hiddenProv}
-          onToggle={(v) => setHiddenProv((s) => toggle(s, v))}
-        />
-        <FilterGroup
-          title="Certainty"
-          values={certainties}
-          hidden={hiddenCert}
-          onToggle={(v) => setHiddenCert((s) => toggle(s, v))}
-        />
-        <CertaintyLegend certainties={certainties} />
-      </div>
-
-      {/* Timeline plot */}
-      <div className="overflow-x-auto rounded-lg border border-zinc-200 dark:border-zinc-800">
-        <svg
-          width={svgWidth}
-          height={svgHeight}
-          viewBox={`0 0 ${svgWidth} ${svgHeight}`}
-          role="img"
-          aria-label="Chronology timeline"
-          className="block"
+      {/* The tablet. */}
+      <FigureFrame
+        title="Every lane at once"
+        legend={<CertaintyLegend certainties={certainties} />}
+        caption="Click the tablet to drop a moment cursor; click an event for its record."
+        bodyClassName="overflow-visible"
+      >
+        <div
+          className="flex"
+          onKeyDown={(e) => {
+            if (cursor == null) return;
+            if (e.key === "ArrowLeft") {
+              e.preventDefault();
+              setRawCursor(clamp(cursor - 10, domainMin, domainMax));
+            } else if (e.key === "ArrowRight") {
+              e.preventDefault();
+              setRawCursor(clamp(cursor + 10, domainMin, domainMax));
+            }
+          }}
         >
-          {/* Axis + lane scaffold (muted) */}
-          <g className="text-zinc-400 dark:text-zinc-600">
-            {/* lane separators + labels */}
-            {lanes.map((lane, i) => {
-              const y = AXIS_HEIGHT + i * LANE_HEIGHT;
-              return (
-                <g key={lane.id}>
+          {/* Sticky lane-label column — OUTSIDE the horizontal scroll container. */}
+          <div
+            className="shrink-0 border-r border-white/10"
+            style={{ width: LABEL_COL }}
+            aria-hidden={false}
+          >
+            <div style={{ height: AXIS_HEIGHT }} />
+            {lanes.map((lane) => (
+              <div
+                key={lane.id}
+                className="flex items-center px-3 font-prose text-sm text-limestone/90"
+                style={{ height: LANE_HEIGHT }}
+              >
+                <span className="truncate" title={lane.name}>
+                  {lane.name}
+                </span>
+              </div>
+            ))}
+          </div>
+
+          {/* Scrolling track. */}
+          <div className="min-w-0 flex-1 overflow-x-auto">
+            <svg
+              width={plotWidth}
+              height={svgHeight}
+              viewBox={`0 0 ${plotWidth} ${svgHeight}`}
+              role="img"
+              aria-label="Chronology tablet"
+              className="block"
+            >
+              {/* Clickable track background → drops the moment cursor. */}
+              <rect
+                ref={trackRef}
+                data-timeline-track=""
+                x={0}
+                y={0}
+                width={plotWidth}
+                height={svgHeight}
+                fill="transparent"
+                className="cursor-crosshair"
+                onClick={(e) => setRawCursor(yearAtClientX(e.clientX))}
+              />
+
+              {/* Axis ticks (mono labels) + lane separators. */}
+              <g className="text-limestone/45">
+                {lanes.map((lane, i) => {
+                  const y = AXIS_HEIGHT + i * LANE_HEIGHT;
+                  return (
+                    <line
+                      key={lane.id}
+                      x1={0}
+                      y1={y}
+                      x2={plotWidth}
+                      y2={y}
+                      stroke="currentColor"
+                      strokeOpacity={0.18}
+                    />
+                  );
+                })}
+                {ticks.map((year) => {
+                  const x = xFor(year);
+                  return (
+                    <g key={year}>
+                      <line
+                        x1={x}
+                        y1={AXIS_HEIGHT - 6}
+                        x2={x}
+                        y2={svgHeight}
+                        stroke="currentColor"
+                        strokeOpacity={0.12}
+                      />
+                      <text
+                        x={x}
+                        y={16}
+                        textAnchor="middle"
+                        className="fill-limestone/60 font-mono"
+                        fontSize={11}
+                      >
+                        {formatYear(year)}
+                      </text>
+                    </g>
+                  );
+                })}
+              </g>
+
+              {/* Event bars — ink density on basalt. */}
+              <g className="text-limestone">
+                {visibleEvents.map((ev) => {
+                  const laneI = laneIndex.get(ev.laneId);
+                  if (laneI === undefined) return null;
+                  const r = rangeFor(ev, framework);
+                  const x = xFor(r.from);
+                  const w = Math.max(MIN_BAR_WIDTH, xFor(r.to) - x);
+                  const y = AXIS_HEIGHT + laneI * LANE_HEIGHT + (LANE_HEIGHT - BAR_HEIGHT) / 2;
+                  const st = styleFor(ev.certainty);
+                  const label = `${ev.name}: ${formatYear(r.from)}–${formatYear(r.to)}`;
+                  const isSel = ev.id === selectedId;
+                  return (
+                    <g
+                      key={ev.id}
+                      className="cursor-pointer"
+                      onClick={() => setSelectedId(ev.id)}
+                      role="button"
+                      tabIndex={0}
+                      aria-label={label}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          setSelectedId(ev.id);
+                        }
+                      }}
+                    >
+                      <title>{label}</title>
+                      <rect
+                        x={x}
+                        y={y}
+                        width={w}
+                        height={BAR_HEIGHT}
+                        rx={3}
+                        fill={st.outline ? "none" : "currentColor"}
+                        fillOpacity={st.fillOpacity}
+                        stroke={isSel ? "var(--lapis)" : "currentColor"}
+                        strokeOpacity={isSel ? 1 : st.outline ? 0.8 : 0.5}
+                        strokeWidth={isSel ? 2.5 : 1.25}
+                        strokeDasharray={st.dashed ? "4 3" : undefined}
+                      />
+                      <text
+                        x={x + w + 6}
+                        y={y + BAR_HEIGHT / 2}
+                        dominantBaseline="middle"
+                        className="fill-limestone/85 font-prose"
+                        fontSize={12}
+                      >
+                        {ev.name}
+                      </text>
+                    </g>
+                  );
+                })}
+              </g>
+
+              {/* Moment cursor: lapis datum line + mono year tag pinned at top. */}
+              {cursor != null && (
+                <g style={{ pointerEvents: "none" }}>
                   <line
-                    x1={LABEL_WIDTH}
-                    y1={y}
-                    x2={svgWidth}
-                    y2={y}
-                    stroke="currentColor"
-                    strokeOpacity={0.25}
-                  />
-                  <text
-                    x={10}
-                    y={y + LANE_HEIGHT / 2}
-                    dominantBaseline="middle"
-                    className="fill-zinc-700 dark:fill-zinc-200"
-                    fontSize={13}
-                    fontWeight={600}
-                  >
-                    {lane.name}
-                  </text>
-                </g>
-              );
-            })}
-            {/* ticks */}
-            {ticks.map((year) => {
-              const x = xFor(year);
-              return (
-                <g key={year}>
-                  <line
-                    x1={x}
-                    y1={AXIS_HEIGHT - 6}
-                    x2={x}
+                    x1={xFor(cursor)}
+                    y1={AXIS_HEIGHT - 10}
+                    x2={xFor(cursor)}
                     y2={svgHeight}
-                    stroke="currentColor"
-                    strokeOpacity={0.15}
+                    stroke="var(--lapis)"
+                    strokeWidth={1.5}
                   />
-                  <text
-                    x={x}
-                    y={14}
-                    textAnchor="middle"
-                    className="fill-zinc-500 dark:fill-zinc-400"
-                    fontSize={11}
-                  >
-                    {formatYear(year)}
-                  </text>
+                  <g transform={`translate(${xFor(cursor)}, 0)`}>
+                    <rect
+                      x={-30}
+                      y={0}
+                      width={60}
+                      height={18}
+                      rx={3}
+                      fill="var(--lapis)"
+                      fillOpacity={0.15}
+                      stroke="var(--lapis)"
+                      strokeWidth={1}
+                    />
+                    <text
+                      x={0}
+                      y={9}
+                      textAnchor="middle"
+                      dominantBaseline="central"
+                      className="font-mono"
+                      fontSize={10}
+                      fill="var(--lapis)"
+                    >
+                      {formatYear(cursor)}
+                    </text>
+                  </g>
                 </g>
-              );
-            })}
-          </g>
+              )}
+            </svg>
+          </div>
+        </div>
+      </FigureFrame>
 
-          {/* Event bars (accent hue via currentColor) */}
-          <g className="text-sky-600 dark:text-sky-400">
-            {visibleEvents.map((ev) => {
-              const laneI = laneIndex.get(ev.laneId);
-              if (laneI === undefined) return null;
-              const r = rangeFor(ev, framework);
-              const x = xFor(r.from);
-              const w = Math.max(MIN_BAR_WIDTH, xFor(r.to) - x);
-              const y = AXIS_HEIGHT + laneI * LANE_HEIGHT + (LANE_HEIGHT - BAR_HEIGHT) / 2;
-              const st = styleFor(ev.certainty);
-              const label = `${ev.name}: ${formatYear(r.from)}–${formatYear(r.to)}`;
-              const isSel = ev.id === selectedId;
-              return (
-                <g
-                  key={ev.id}
-                  className="cursor-pointer"
-                  onClick={() => setSelectedId(ev.id)}
-                  role="button"
-                  tabIndex={0}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter" || e.key === " ") setSelectedId(ev.id);
-                  }}
-                >
-                  <title>{label}</title>
-                  <rect
-                    x={x}
-                    y={y}
-                    width={w}
-                    height={BAR_HEIGHT}
-                    rx={4}
-                    fill={st.outline ? "none" : "currentColor"}
-                    fillOpacity={st.fillOpacity}
-                    stroke="currentColor"
-                    strokeOpacity={isSel ? 1 : 0.85}
-                    strokeWidth={isSel ? 2.5 : 1.5}
-                    strokeDasharray={st.dashed ? "4 3" : undefined}
-                  />
-                  <text
-                    x={x + w + 6}
-                    y={y + BAR_HEIGHT / 2}
-                    dominantBaseline="middle"
-                    className="fill-zinc-700 dark:fill-zinc-200"
-                    fontSize={12}
-                  >
-                    {ev.name}
-                  </text>
-                </g>
-              );
-            })}
-          </g>
-        </svg>
-      </div>
+      {/* Meanwhile answer board. */}
+      {answer && <MeanwhilePanel answer={answer} />}
 
-      {/* Selection side panel */}
-      {selected && (
-        <SidePanel event={selected} framework={framework} onClose={() => setSelectedId(null)} />
-      )}
+      {/* Event record drawer. */}
+      <Drawer
+        open={selected != null}
+        onClose={() => setSelectedId(null)}
+        title={selected?.name}
+        ariaLabel={selected ? `Record: ${selected.name}` : undefined}
+      >
+        {selected && (
+          <EventRecord
+            event={selected}
+            framework={framework}
+            laneName={lanes.find((l) => l.id === selected.laneId)?.name}
+            onSetCursor={(year) => {
+              setRawCursor(year);
+              setSelectedId(null);
+            }}
+            onMeanwhile={(year) => {
+              setRawCursor(year);
+              setSelectedId(null);
+              scrollToPanel();
+            }}
+          />
+        )}
+      </Drawer>
     </div>
   );
 }
 
-function FrameworkButton({
+function ChipButton({
   active,
   onClick,
   children,
@@ -285,12 +454,12 @@ function FrameworkButton({
       type="button"
       onClick={onClick}
       aria-pressed={active}
-      className={
-        "rounded-full border px-3 py-1 text-sm transition-colors " +
-        (active
-          ? "border-sky-600 bg-sky-600 text-white dark:border-sky-400 dark:bg-sky-400 dark:text-zinc-900"
-          : "border-zinc-300 text-zinc-700 hover:bg-zinc-100 dark:border-zinc-700 dark:text-zinc-200 dark:hover:bg-zinc-800")
-      }
+      className={cn(
+        "rounded-full border px-3 py-1 text-sm transition-colors",
+        active
+          ? "border-lapis bg-lapis/10 text-lapis"
+          : "border-limestone-line text-foreground/70 hover:bg-foreground/5",
+      )}
     >
       {children}
     </button>
@@ -310,7 +479,7 @@ function FilterGroup({
 }) {
   return (
     <fieldset className="space-y-1">
-      <legend className="font-medium text-zinc-600 dark:text-zinc-400">{title}</legend>
+      <legend className="eyebrow">{title}</legend>
       <div className="flex flex-wrap gap-x-4 gap-y-1">
         {values.map((v) => (
           <label key={v} className="flex items-center gap-1.5 capitalize">
@@ -318,7 +487,7 @@ function FilterGroup({
               type="checkbox"
               checked={!hidden.has(v)}
               onChange={() => onToggle(v)}
-              className="accent-sky-600 dark:accent-sky-400"
+              className="accent-lapis"
             />
             {v}
           </label>
@@ -329,114 +498,136 @@ function FilterGroup({
 }
 
 function CertaintyLegend({ certainties }: { certainties: string[] }) {
-  // Show legend rows only for certainty values present in the data, in the
-  // canonical strongest→weakest order.
   const order = Object.keys(CERTAINTY_STYLES);
   const present = order.filter((c) => certainties.includes(c));
   const extras = certainties.filter((c) => !order.includes(c));
   const rows = [...present, ...extras];
   return (
-    <fieldset className="space-y-1">
-      <legend className="font-medium text-zinc-600 dark:text-zinc-400">Certainty legend</legend>
-      <ul className="flex flex-wrap gap-x-4 gap-y-1">
-        {rows.map((c) => {
-          const st = styleFor(c);
-          return (
-            <li key={c} className="flex items-center gap-1.5 capitalize">
-              <svg width={22} height={12} className="text-sky-600 dark:text-sky-400">
-                <rect
-                  x={1}
-                  y={1}
-                  width={20}
-                  height={10}
-                  rx={2}
-                  fill={st.outline ? "none" : "currentColor"}
-                  fillOpacity={st.fillOpacity}
-                  stroke="currentColor"
-                  strokeWidth={1.5}
-                  strokeDasharray={st.dashed ? "3 2" : undefined}
-                />
-              </svg>
-              {st.label}
-            </li>
-          );
-        })}
-      </ul>
-    </fieldset>
+    <ul className="flex flex-wrap items-center gap-x-4 gap-y-1">
+      {rows.map((c) => {
+        const st = styleFor(c);
+        return (
+          <li key={c} className="flex items-center gap-1.5 capitalize text-limestone/70">
+            <svg width={22} height={12} className="text-limestone" aria-hidden>
+              <rect
+                x={1}
+                y={1}
+                width={20}
+                height={10}
+                rx={2}
+                fill={st.outline ? "none" : "currentColor"}
+                fillOpacity={st.fillOpacity}
+                stroke="currentColor"
+                strokeOpacity={0.7}
+                strokeWidth={1.25}
+                strokeDasharray={st.dashed ? "3 2" : undefined}
+              />
+            </svg>
+            {st.label}
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
-function SidePanel({
+function EventRecord({
   event,
   framework,
-  onClose,
+  laneName,
+  onSetCursor,
+  onMeanwhile,
 }: {
   event: TimelineEvent;
   framework: string | null;
-  onClose: () => void;
+  laneName?: string;
+  onSetCursor: (year: number) => void;
+  onMeanwhile: (year: number) => void;
 }) {
   const r = rangeFor(event, framework);
+  const midpoint = Math.round((r.from + r.to) / 2);
   return (
-    <aside
-      aria-label={`Details for ${event.name}`}
-      className="rounded-lg border border-zinc-200 bg-zinc-50 p-4 text-sm dark:border-zinc-800 dark:bg-zinc-900"
-    >
-      <div className="flex items-start justify-between gap-4">
-        <h2 className="font-serif text-lg">{event.name}</h2>
+    <div className="space-y-4 text-sm">
+      <div className="flex flex-wrap items-center gap-2">
+        <YearChip year={r.from} />
+        {r.to !== r.from && (
+          <>
+            <span aria-hidden className="text-limestone/60">
+              –
+            </span>
+            <YearChip year={r.to} />
+          </>
+        )}
+      </div>
+
+      <div className="flex flex-wrap items-center gap-2">
+        {laneName && <Chip>{laneName}</Chip>}
+        <Chip className="capitalize">{event.certainty}</Chip>
+        <Chip className="capitalize">{event.provenance}</Chip>
+      </div>
+
+      {event.placeId && (
+        <p>
+          <span className="eyebrow">Place</span>{" "}
+          <Link
+            href={`/places/${event.placeId}`}
+            className="text-lapis underline-offset-2 hover:underline"
+          >
+            {event.placeId}
+          </Link>
+        </p>
+      )}
+
+      {event.participants.length > 0 && (
+        <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <span className="eyebrow">Participants</span>
+          {event.participants.map((p) => (
+            <Link
+              key={p}
+              href={`/people/${p}`}
+              className="text-lapis underline-offset-2 hover:underline"
+            >
+              {p}
+            </Link>
+          ))}
+        </p>
+      )}
+
+      <div className="flex flex-col gap-2 border-t border-white/10 pt-4">
         <button
           type="button"
-          onClick={onClose}
-          aria-label="Close details"
-          className="text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100"
+          onClick={() => onSetCursor(midpoint)}
+          className="rounded-sm border border-lapis px-3 py-1.5 text-left text-lapis transition-colors hover:bg-lapis/10"
         >
-          ✕
+          Set cursor here
         </button>
+        <button
+          type="button"
+          onClick={() => onMeanwhile(midpoint)}
+          className="rounded-sm border border-lapis px-3 py-1.5 text-left text-lapis transition-colors hover:bg-lapis/10"
+        >
+          Meanwhile, elsewhere →
+        </button>
+        <Link
+          href={`/events/${event.id}`}
+          className="mt-1 inline-block text-limestone/80 underline underline-offset-2 hover:text-limestone"
+        >
+          Open profile →
+        </Link>
       </div>
-      <dl className="mt-2 space-y-1">
-        <div className="flex gap-2">
-          <dt className="text-zinc-500">Dates</dt>
-          <dd>
-            {formatYear(r.from)} – {formatYear(r.to)}
-          </dd>
-        </div>
-        <div className="flex gap-2">
-          <dt className="text-zinc-500">Certainty</dt>
-          <dd className="capitalize">{event.certainty}</dd>
-        </div>
-        <div className="flex gap-2">
-          <dt className="text-zinc-500">Provenance</dt>
-          <dd className="capitalize">{event.provenance}</dd>
-        </div>
-        {event.placeId && (
-          <div className="flex gap-2">
-            <dt className="text-zinc-500">Place</dt>
-            <dd>
-              <a
-                className="underline underline-offset-2"
-                href={`/places/${event.placeId}`}
-              >
-                {event.placeId}
-              </a>
-            </dd>
-          </div>
-        )}
-        {event.participants.length > 0 && (
-          <div className="flex gap-2">
-            <dt className="text-zinc-500">Participants</dt>
-            <dd className="flex flex-wrap gap-x-2">
-              {event.participants.map((p) => (
-                <span key={p}>{p}</span>
-              ))}
-            </dd>
-          </div>
-        )}
-      </dl>
-      <a
-        className="mt-3 inline-block underline underline-offset-2"
-        href={`/events/${event.id}`}
-      >
-        Open full profile →
-      </a>
-    </aside>
+    </div>
+  );
+}
+
+function Chip({ children, className }: { children: React.ReactNode; className?: string }) {
+  return (
+    <span
+      className={cn(
+        "inline-flex items-center rounded-full border border-white/20 px-2 py-0.5 text-xs text-limestone/85",
+        className,
+      )}
+    >
+      {children}
+    </span>
   );
 }

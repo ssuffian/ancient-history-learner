@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen } from "@testing-library/react";
 import { MapView } from "@/components/MapView";
 import type { MapProjection } from "@/lib/projections/types";
+import { boundingBox, computeLabelLayout } from "@/lib/map-layout";
 
 afterEach(cleanup);
 
@@ -32,7 +33,11 @@ const fixture: MapProjection = {
       modernIdentification: null,
       debated: false,
       eventIds: ["ark-at-shiloh"],
-      scenes: [],
+      scenes: [
+        { storyId: "the-ark-narrative", storyTitle: "The Ark Narrative", eventId: "ark-at-shiloh", eventName: "The ark at Shiloh" },
+        { storyId: "the-ark-narrative", storyTitle: "The Ark Narrative", eventId: "ark-taken", eventName: "The ark is taken" },
+        { storyId: "samuels-call", storyTitle: "Samuel's Call", eventId: "samuel-called", eventName: "Samuel is called" },
+      ],
     },
     {
       id: "jabesh-gilead",
@@ -88,7 +93,9 @@ describe("MapView", () => {
 
   it("includes a pleiades external link when present", () => {
     render(<MapView projection={fixture} />);
-    const pleiadesLink = document.querySelector('a[href="https://pleiades.stoa.org/places/687915"]');
+    const pleiadesLink = document.querySelector(
+      'a[href="https://pleiades.stoa.org/places/687915"]',
+    );
     expect(pleiadesLink).toBeTruthy();
   });
 
@@ -108,5 +115,54 @@ describe("MapView", () => {
     };
     expect(() => render(<MapView projection={single} />)).not.toThrow();
     expect(screen.getAllByText("Solo Place").length).toBeGreaterThan(0);
+  });
+
+  it("renders a deduped StoryChip per story for a place's scenes", () => {
+    render(<MapView projection={fixture} />);
+    // Shiloh has three scenes across TWO stories → two chips, one per story.
+    const arkChips = document.querySelectorAll('a[href="/stories/the-ark-narrative"]');
+    expect(arkChips.length).toBe(1);
+    const callChips = document.querySelectorAll('a[href="/stories/samuels-call"]');
+    expect(callChips.length).toBe(1);
+    expect(screen.getByText("The Ark Narrative")).toBeTruthy();
+    expect(screen.getByText("Samuel's Call")).toBeTruthy();
+  });
+});
+
+describe("map-layout de-collision", () => {
+  // Three tightly-clustered places with near-identical coordinates — the
+  // Benjamin-hill-country failure mode. The layout must place their labels at
+  // DISTINCT positions (no shared anchor coordinate).
+  const clustered: MapProjection = {
+    places: [
+      { id: "gibeah", name: "Gibeah", lat: 31.824, lng: 35.231, debated: true, eventIds: [], scenes: [] },
+      { id: "ramah", name: "Ramah", lat: 31.825, lng: 35.232, debated: true, eventIds: [], scenes: [] },
+      { id: "mizpah", name: "Mizpah", lat: 31.826, lng: 35.23, debated: true, eventIds: [], scenes: [] },
+    ],
+  };
+
+  it("gives clustered labels distinct anchor coordinates", () => {
+    const box = boundingBox(clustered.places);
+    const { labels } = computeLabelLayout(clustered.places, box);
+    expect(labels).toHaveLength(3);
+    const keys = labels.map((l) => `${Math.round(l.textX)},${Math.round(l.textY)}`);
+    expect(new Set(keys).size).toBe(labels.length);
+  });
+
+  it("produces no overlapping label boxes and no label/marker overlaps", () => {
+    const box = boundingBox(clustered.places);
+    const { markers, labels } = computeLabelLayout(clustered.places, box);
+    const overlap = (a: { x: number; y: number; width: number; height: number }, b: typeof a) =>
+      a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y;
+
+    for (let i = 0; i < labels.length; i++) {
+      for (let j = i + 1; j < labels.length; j++) {
+        expect(overlap(labels[i].box, labels[j].box)).toBe(false);
+      }
+      for (const m of markers) {
+        const mb = { x: m.x - m.r, y: m.y - m.r, width: m.r * 2, height: m.r * 2 };
+        expect(overlap(labels[i].box, mb)).toBe(false);
+      }
+    }
   });
 });

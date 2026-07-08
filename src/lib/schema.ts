@@ -76,6 +76,7 @@ const base = {
   name: z.string(),
   aka: z.array(z.string()).default([]),
   summary: z.string(),
+  tagline: z.string().optional(),
   claims: z.array(Claim).default([]),
   relationships: z.array(Relationship).default([]),
   externalIds: ExternalIds.optional(),
@@ -128,6 +129,24 @@ export const Framework = z.object({
   sourceRef: z.string().optional(), // a source id justifying the framework
 });
 export type Framework = z.infer<typeof Framework>;
+
+// A curated narrative framing over existing entities/events. Carries NO factual
+// claims (no nanopubs): it is editorial packaging, not a source of assertions.
+export const StoryCastMember = z.object({
+  entity: z.string(), // entity id
+  role: z.string(),   // role IN THIS STORY, e.g. "Saul's daughter, David's first wife"
+});
+export type StoryCastMember = z.infer<typeof StoryCastMember>;
+
+export const Story = z.object({
+  type: z.literal("story"),
+  id: z.string(),
+  title: z.string(),                        // "David & Goliath"
+  hook: z.string(),                         // one line: "A shepherd, a giant, one stone."
+  cast: z.array(StoryCastMember).default([]),
+  scenes: z.array(z.string()).default([]),  // ordered event ids
+});
+export type Story = z.infer<typeof Story>;
 
 export const Source = z.object({
   id: z.string(),

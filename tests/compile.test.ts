@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import * as jsonld from "jsonld";
-import type { KnowledgeBase, LoadedEntity } from "@/lib/content";
-import type { Agent, Claim, Entity, Source } from "@/lib/schema";
+import type { KnowledgeBase, LoadedEntity, LoadedStory } from "@/lib/content";
+import type { Agent, Claim, Entity, Source, Story } from "@/lib/schema";
 import {
   CERTAINTY_BELIEF,
   RELATED_PROP,
@@ -15,11 +15,13 @@ import {
   compileClaimNanopub,
   compileEntityNode,
   compileRelationshipNanopubs,
+  compileStoryNode,
   compileToNanopubs,
   emitDataset,
   entityIri,
   npIri,
   sourceIri,
+  storyIri,
 } from "@/lib/ontology/compile";
 
 const ISO = "2026-07-06T00:00:00.000Z";
@@ -106,6 +108,24 @@ const source: Source = {
   reference: "1 Samuel",
 };
 
+const anointingStory: Story = {
+  type: "story",
+  id: "anointing-story",
+  title: "The Anointing of David",
+  hook: "A shepherd becomes a king.",
+  cast: [
+    { entity: "david", role: "the anointed king" },
+    { entity: "saul", role: "the predecessor" },
+  ],
+  scenes: ["anointing-at-hebron", "coronation"],
+};
+
+const anointingStoryLE: LoadedStory = {
+  story: anointingStory,
+  body: "The elders anoint David.",
+  filePath: "anointing-story.mdx",
+};
+
 const fixtureKB = (): KnowledgeBase => ({
   entities: new Map([
     ["david", davidLE],
@@ -114,6 +134,7 @@ const fixtureKB = (): KnowledgeBase => ({
   sources: new Map([["1sam", source]]),
   agents: new Map([["mccarter-1980", scholar]]),
   frameworks: new Map(),
+  stories: new Map([["anointing-story", anointingStoryLE]]),
 });
 
 describe("IRI helpers", () => {
@@ -228,11 +249,44 @@ describe("relatedClaims (Fix 1)", () => {
   });
 });
 
+describe("compileStoryNode", () => {
+  it("emits a lightweight kb:Story node with ordered scene and cast refs", () => {
+    const node = compileStoryNode(anointingStoryLE) as Record<string, any>;
+    expect(node["@id"]).toBe(storyIri("anointing-story"));
+    expect(node["@type"]).toBe("kb:Story");
+    expect(node["rdfs:label"]).toBe("The Anointing of David");
+    expect(node["dcterms:description"]).toBe("A shepherd becomes a king.");
+    expect(node["kb:hasScene"]).toEqual([
+      { "@id": entityIri("anointing-at-hebron") },
+      { "@id": entityIri("coronation") },
+    ]);
+    expect(node["kb:hasCastMember"]).toEqual([
+      { "@id": entityIri("david") },
+      { "@id": entityIri("saul") },
+    ]);
+  });
+
+  it("is not a nanopublication (introduces no nanopubs)", () => {
+    const before = compileToNanopubs(fixtureKB(), ISO).length;
+    // david: 2 direct + 1 relationship; bethlehem: 1 modernIdentification = 4, story adds none.
+    expect(before).toBe(4);
+  });
+});
+
 describe("emitDataset round-trip", () => {
   it("expands to a non-empty array without throwing", async () => {
     const dataset = emitDataset(fixtureKB(), ISO);
     const expanded = await jsonld.expand(dataset as jsonld.JsonLdDocument);
     expect(Array.isArray(expanded)).toBe(true);
     expect(expanded.length).toBeGreaterThan(0);
+  });
+
+  it("includes the story node in the assembled dataset", () => {
+    const dataset = emitDataset(fixtureKB(), ISO) as Record<string, any>;
+    const storyNode = (dataset["@graph"] as Record<string, any>[]).find(
+      (n) => n["@id"] === storyIri("anointing-story"),
+    );
+    expect(storyNode).toBeDefined();
+    expect(storyNode!["@type"]).toBe("kb:Story");
   });
 });

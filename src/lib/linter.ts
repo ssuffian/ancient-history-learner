@@ -97,5 +97,28 @@ export function lintKnowledgeBase(kb: KnowledgeBase): LintIssue[] {
     if (!citedSources.has(id))
       issues.push({ level: "warning", message: `source "${id}" is not cited by any claim` });
 
+  // Stories: editorial framings over existing entities/events (no claims).
+  for (const ls of kb.stories.values()) {
+    const s = ls.story;
+    const storyBase = path.basename(ls.filePath).replace(/\.mdx$/, "");
+    if (s.id !== storyBase)
+      issues.push({ level: "error", entity: s.id, message: `story id "${s.id}" does not match filename "${storyBase}"` });
+
+    for (const member of s.cast)
+      if (!has(member.entity))
+        issues.push({ level: "error", entity: s.id, message: `story cast entity "${member.entity}" not found` });
+
+    for (const scene of s.scenes) {
+      const target = kb.entities.get(scene);
+      if (!target)
+        issues.push({ level: "error", entity: s.id, message: `story scene "${scene}" not found` });
+      else if (target.entity.type !== "event")
+        issues.push({ level: "error", entity: s.id, message: `story scene "${scene}" is not an event (type "${target.entity.type}")` });
+    }
+
+    if (s.cast.length < 2 || s.scenes.length === 0)
+      issues.push({ level: "warning", entity: s.id, message: `story "${s.id}" is thin (fewer than 2 cast members or no scenes)` });
+  }
+
   return issues;
 }

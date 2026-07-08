@@ -2,14 +2,16 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import matter from "gray-matter";
 import * as yaml from "js-yaml";
-import { Agent, Entity, Framework, Source } from "./schema";
+import { Agent, Entity, Framework, Source, Story } from "./schema";
 
 export interface LoadedEntity { entity: Entity; body: string; filePath: string; }
+export interface LoadedStory { story: Story; body: string; filePath: string; }
 export interface KnowledgeBase {
   entities: Map<string, LoadedEntity>;
   sources: Map<string, Source>;
   agents: Map<string, Agent>;
   frameworks: Map<string, Framework>;
+  stories: Map<string, LoadedStory>;
 }
 
 const DIR_TYPE: Record<string, string> = {
@@ -32,6 +34,7 @@ export async function loadKnowledgeBase(root = process.cwd()): Promise<Knowledge
   const sources = new Map<string, Source>();
   const agents = new Map<string, Agent>();
   const frameworks = new Map<string, Framework>();
+  const stories = new Map<string, LoadedStory>();
 
   for (const [dir, expectedType] of Object.entries(DIR_TYPE)) {
     for (const file of await listFiles(path.join(contentRoot, dir), ".mdx")) {
@@ -70,5 +73,16 @@ export async function loadKnowledgeBase(root = process.cwd()): Promise<Knowledge
     frameworks.set(parsed.data.id, parsed.data);
   }
 
-  return { entities, sources, agents, frameworks };
+  for (const file of await listFiles(path.join(contentRoot, "stories"), ".mdx")) {
+    const raw = await fs.readFile(file, "utf8");
+    const { data, content } = matter(raw);
+    const parsed = Story.safeParse(data);
+    if (!parsed.success) throw new Error(`Invalid story in ${file}:\n${parsed.error.message}`);
+    const story = parsed.data;
+    if (stories.has(story.id))
+      throw new Error(`Duplicate story id "${story.id}" in ${file}`);
+    stories.set(story.id, { story, body: content.trim(), filePath: file });
+  }
+
+  return { entities, sources, agents, frameworks, stories };
 }

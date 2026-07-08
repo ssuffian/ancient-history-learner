@@ -10,7 +10,7 @@
  * Date()` — the `isoDate` is passed in so output is deterministic and testable.
  * Only `scripts/compile-rdf.ts` performs IO and supplies the timestamp.
  */
-import type { KnowledgeBase, LoadedEntity } from "../content";
+import type { KnowledgeBase, LoadedEntity, LoadedStory } from "../content";
 import type { Agent, Claim, ExternalIds, Framework, Relationship, Source } from "../schema";
 import {
   CERTAINTY_BELIEF,
@@ -29,6 +29,7 @@ export const claimIri = (id: string): string => `kb:claim/${id}`;
 export const npIri = (id: string): string => `kb:np/${id}`;
 export const sourceIri = (id: string): string => `kb:source/${id}`;
 export const frameworkIri = (id: string): string => `kb:framework/${id}`;
+export const storyIri = (id: string): string => `kb:story/${id}`;
 
 /**
  * Map a factoid `assertedBy` token to an agent IRI.
@@ -236,6 +237,28 @@ function compileSourceNode(source: Source): object {
   return node;
 }
 
+// ---- story nodes ----
+
+/**
+ * Compile a curated {@link LoadedStory} into a single lightweight `kb:Story`
+ * node. A story carries NO claims and mints NO nanopublications: it is editorial
+ * framing. Scene and cast references preserve authoring order as array order.
+ */
+export function compileStoryNode(ls: LoadedStory): object {
+  const s = ls.story;
+  const node: Record<string, unknown> = {
+    "@id": storyIri(s.id),
+    "@type": "kb:Story",
+    "rdfs:label": s.title,
+    "dcterms:description": s.hook,
+  };
+  if (s.scenes.length > 0)
+    node["kb:hasScene"] = s.scenes.map((eventId) => ({ "@id": entityIri(eventId) }));
+  if (s.cast.length > 0)
+    node["kb:hasCastMember"] = s.cast.map((m) => ({ "@id": entityIri(m.entity) }));
+  return node;
+}
+
 // ---- dataset ----
 
 /** Assemble the full JSON-LD dataset: context + all nodes and nanopublications. */
@@ -246,6 +269,7 @@ export function emitDataset(kb: KnowledgeBase, isoDate: string): object {
     ...[...kb.agents.values()].map(compileAgentNode),
     ...[...kb.frameworks.values()].map(compileFrameworkNode),
     ...[...kb.sources.values()].map(compileSourceNode),
+    ...[...kb.stories.values()].map(compileStoryNode),
   ];
   return { "@context": CONTEXT, "@graph": graph };
 }

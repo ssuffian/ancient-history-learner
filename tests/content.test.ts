@@ -5,6 +5,7 @@ import { loadKnowledgeBase } from "@/lib/content";
 const VALID = path.join(__dirname, "fixtures/valid");
 const NO_REGISTRIES = path.join(__dirname, "fixtures/no-registries");
 const INVALID_AGENT = path.join(__dirname, "fixtures/invalid-agent");
+const DUP_STORY = path.join(__dirname, "fixtures/dup-story");
 
 describe("loadKnowledgeBase", () => {
   it("loads and validates all entities and sources", async () => {
@@ -46,6 +47,26 @@ describe("loadKnowledgeBase", () => {
   it("throws on an invalid agent file, naming the file path", async () => {
     await expect(loadKnowledgeBase(INVALID_AGENT)).rejects.toThrow(
       /broken\.yaml/,
+    );
+  });
+
+  it("loads stories with their MDX body", async () => {
+    const kb = await loadKnowledgeBase(VALID);
+    const story = kb.stories.get("anointing-story");
+    expect(story?.story.title).toBe("The Anointing of David");
+    expect(story?.story.cast.map((c) => c.entity)).toEqual(["david", "saul"]);
+    expect(story?.story.scenes).toEqual(["anointing-at-hebron"]);
+    expect(story?.body).toContain("elders of Israel");
+  });
+
+  it("returns an empty stories map when the dir is absent", async () => {
+    const kb = await loadKnowledgeBase(NO_REGISTRIES);
+    expect(kb.stories.size).toBe(0);
+  });
+
+  it("throws on two story files claiming the same id", async () => {
+    await expect(loadKnowledgeBase(DUP_STORY)).rejects.toThrow(
+      /Duplicate story id "shared-id"/,
     );
   });
 });

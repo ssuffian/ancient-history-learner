@@ -38,6 +38,7 @@ const fixtureKB = (): KnowledgeBase => ({
   sources: new Map([["1sam", source]]),
   agents: new Map([["mccarter-1980", scholar]]),
   frameworks: new Map(),
+  stories: new Map(),
 });
 
 // A well-formed dataset object (deep clone so tests can mutate freely).

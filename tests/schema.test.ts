@@ -8,6 +8,7 @@ import {
   Agent,
   Framework,
   ExternalIds,
+  Story,
 } from "@/lib/schema";
 
 describe("schema", () => {
@@ -150,6 +151,58 @@ describe("schema", () => {
         typeof asClaim.modernIdentification === "object" &&
         asClaim.modernIdentification?.statement,
     ).toBe("Identified with et-Tell.");
+  });
+
+  it("accepts an optional tagline on an entity", () => {
+    const p = Entity.parse({
+      type: "person",
+      id: "david",
+      name: "David",
+      summary: "King.",
+      tagline: "The shepherd who became king.",
+    });
+    expect(p.tagline).toBe("The shepherd who became king.");
+    const without = Entity.parse({ type: "person", id: "saul", name: "Saul", summary: "King." });
+    expect(without.tagline).toBeUndefined();
+  });
+
+  it("parses a valid story and defaults cast/scenes", () => {
+    const s = Story.parse({
+      type: "story",
+      id: "david-goliath",
+      title: "David & Goliath",
+      hook: "A shepherd, a giant, one stone.",
+    });
+    expect(s.type).toBe("story");
+    expect(s.cast).toEqual([]);
+    expect(s.scenes).toEqual([]);
+  });
+
+  it("rejects a story missing title or hook", () => {
+    expect(() => Story.parse({ type: "story", id: "x", hook: "h" })).toThrow();
+    expect(() => Story.parse({ type: "story", id: "x", title: "t" })).toThrow();
+  });
+
+  it("requires entity and role on a cast member", () => {
+    expect(() =>
+      Story.parse({
+        type: "story",
+        id: "x",
+        title: "T",
+        hook: "H",
+        cast: [{ entity: "david" }],
+      }),
+    ).toThrow();
+    const ok = Story.parse({
+      type: "story",
+      id: "x",
+      title: "T",
+      hook: "H",
+      cast: [{ entity: "david", role: "hero" }],
+      scenes: ["s1", "s2"],
+    });
+    expect(ok.cast[0].role).toBe("hero");
+    expect(ok.scenes).toEqual(["s1", "s2"]);
   });
 
   it("parses a source with agent and externalIds", () => {

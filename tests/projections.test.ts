@@ -159,7 +159,7 @@ function fixture(): KnowledgeBase {
     ["high-chronology", { id: "high-chronology", label: "High Chronology", description: "..." }],
   ]);
 
-  return { entities, sources, agents, frameworks };
+  return { entities, sources, agents, frameworks, stories: new Map() };
 }
 
 describe("buildTimeline", () => {

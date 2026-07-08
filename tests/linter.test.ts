@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
 import path from "node:path";
 import { loadKnowledgeBase } from "@/lib/content";
-import type { KnowledgeBase, LoadedEntity } from "@/lib/content";
+import type { KnowledgeBase, LoadedEntity, LoadedStory } from "@/lib/content";
 import { lintKnowledgeBase } from "@/lib/linter";
-import type { Agent, Claim, Entity, Framework, Source } from "@/lib/schema";
+import type { Agent, Claim, Entity, Framework, Source, Story } from "@/lib/schema";
 
 const VALID = path.join(__dirname, "fixtures/valid");
 const INVALID = path.join(__dirname, "fixtures/invalid");
@@ -14,17 +14,24 @@ function kbFrom(opts: {
   agents?: Agent[];
   frameworks?: Framework[];
   sources?: Source[];
+  stories?: Story[];
 }): KnowledgeBase {
   const loaded: LoadedEntity[] = (opts.entities ?? []).map((entity) => ({
     entity,
     body: "",
     filePath: `${entity.id}.mdx`, // basename === id so the filename rule passes
   }));
+  const loadedStories: LoadedStory[] = (opts.stories ?? []).map((story) => ({
+    story,
+    body: "",
+    filePath: `${story.id}.mdx`, // basename === id so the filename rule passes
+  }));
   return {
     entities: new Map(loaded.map((le) => [le.entity.id, le])),
     sources: new Map((opts.sources ?? []).map((s) => [s.id, s])),
     agents: new Map((opts.agents ?? []).map((a) => [a.id, a])),
     frameworks: new Map((opts.frameworks ?? []).map((f) => [f.id, f])),
+    stories: new Map(loadedStories.map((ls) => [ls.story.id, ls])),
   };
 }
 
@@ -53,8 +60,29 @@ function person(id: string, claims: Claim[] = []): Entity {
   };
 }
 
+function event(id: string): Entity {
+  return {
+    type: "event",
+    id,
+    name: id,
+    aka: [],
+    summary: "s",
+    claims: [],
+    relationships: [],
+    lane: "israelites",
+    participants: [],
+    date: { default: { from: -1000, to: -900 } },
+  };
+}
+
+function story(over: Partial<Story> & { id: string }): Story {
+  return { type: "story", title: "T", hook: "H", cast: [], scenes: [], ...over };
+}
+
 const errors = (kb: KnowledgeBase) =>
   lintKnowledgeBase(kb).filter((i) => i.level === "error");
+const warnings = (kb: KnowledgeBase) =>
+  lintKnowledgeBase(kb).filter((i) => i.level === "warning");
 
 describe("lintKnowledgeBase", () => {
   it("passes the valid fixture with no errors", async () => {
@@ -146,6 +174,103 @@ describe("lintKnowledgeBase", () => {
     const issues = lintKnowledgeBase(kb);
     expect(issues.some((i) => i.level === "warning" && /has no externalIds/.test(i.message))).toBe(true);
     expect(issues.filter((i) => i.level === "error")).toEqual([]);
+  });
+
+  it("passes a well-formed story with no story errors", () => {
+    const kb = kbFrom({
+      entities: [person("david"), person("saul"), event("anointing")],
+      stories: [
+        story({
+          id: "s1",
+          cast: [
+            { entity: "david", role: "hero" },
+            { entity: "saul", role: "rival" },
+          ],
+          scenes: ["anointing"],
+        }),
+      ],
+    });
+    expect(errors(kb).filter((i) => i.entity === "s1")).toEqual([]);
+    expect(warnings(kb).some((i) => /is thin/.test(i.message))).toBe(false);
+  });
+
+  it("errors on a story cast entity that does not resolve", () => {
+    const kb = kbFrom({
+      entities: [person("david"), event("anointing")],
+      stories: [
+        story({
+          id: "s1",
+          cast: [
+            { entity: "david", role: "hero" },
+            { entity: "ghost", role: "phantom" },
+          ],
+          scenes: ["anointing"],
+        }),
+      ],
+    });
+    expect(errors(kb).some((i) => /story cast entity "ghost" not found/.test(i.message))).toBe(true);
+  });
+
+  it("errors on a story scene that points at a non-event entity", () => {
+    const kb = kbFrom({
+      entities: [person("david"), person("saul")],
+      stories: [
+        story({
+          id: "s1",
+          cast: [
+            { entity: "david", role: "hero" },
+            { entity: "saul", role: "rival" },
+          ],
+          scenes: ["saul"],
+        }),
+      ],
+    });
+    expect(errors(kb).some((i) => /story scene "saul" is not an event/.test(i.message))).toBe(true);
+  });
+
+  it("errors on a story scene that does not resolve", () => {
+    const kb = kbFrom({
+      entities: [person("david"), person("saul")],
+      stories: [
+        story({
+          id: "s1",
+          cast: [
+            { entity: "david", role: "hero" },
+            { entity: "saul", role: "rival" },
+          ],
+          scenes: ["nowhere"],
+        }),
+      ],
+    });
+    expect(errors(kb).some((i) => /story scene "nowhere" not found/.test(i.message))).toBe(true);
+  });
+
+  it("warns on a thin story (fewer than 2 cast members)", () => {
+    const kb = kbFrom({
+      entities: [person("david"), event("anointing")],
+      stories: [
+        story({ id: "s1", cast: [{ entity: "david", role: "hero" }], scenes: ["anointing"] }),
+      ],
+    });
+    expect(warnings(kb).some((i) => i.entity === "s1" && /is thin/.test(i.message))).toBe(true);
+    expect(errors(kb).filter((i) => i.entity === "s1")).toEqual([]);
+  });
+
+  it("errors on a story id that does not match its filename", () => {
+    const kb = kbFrom({ entities: [], stories: [] });
+    kb.stories.set("s1", {
+      story: story({
+        id: "s1",
+        cast: [
+          { entity: "david", role: "hero" },
+          { entity: "saul", role: "rival" },
+        ],
+        scenes: [],
+      }),
+      body: "",
+      filePath: "different-name.mdx",
+    });
+    expect(errors(kb).some((i) => /story id "s1" does not match filename "different-name"/.test(i.message))).toBe(true);
   });
 
   it("lints a place modernIdentification claim (missing assertedBy errors)", () => {

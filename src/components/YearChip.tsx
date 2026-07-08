@@ -1,7 +1,11 @@
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
-/** Format a signed year: negative → "N BCE", positive → "N CE". */
+/**
+ * Format a signed year: negative → "N BCE", positive → "N CE". There is no
+ * year zero in the BCE/CE convention; the dataset never uses it, so treat 0
+ * as the boundary label "1 BCE" only as a defensive fallback.
+ */
 export function formatYear(year: number): string {
   if (year < 0) return `${-year} BCE`;
   if (year > 0) return `${year} CE`;

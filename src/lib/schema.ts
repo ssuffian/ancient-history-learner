@@ -55,6 +55,7 @@ export const RelType = z.enum([
   "descent", "marriage", "tribal-membership",
   "conflict", "alliance", "covenant", "succession",
 ]);
+export type RelType = z.infer<typeof RelType>;
 export const Relationship = z.object({
   to: z.string(),
   type: RelType,

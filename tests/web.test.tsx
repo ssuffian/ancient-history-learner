@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it } from "vitest";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { WebGraph } from "@/components/WebGraph";
 import type { WebProjection } from "@/lib/projections/types";
 
@@ -16,11 +16,25 @@ const fixture: WebProjection = {
   ],
   edges: [
     { from: "moses", to: "amram", type: "descent", label: "son of", stories: [] },
-    { from: "moses", to: "pharaoh", type: "conflict", label: "confronted", stories: [] },
+    {
+      from: "moses",
+      to: "pharaoh",
+      type: "conflict",
+      label: "confronted",
+      stories: [{ id: "the-plagues", title: "The Plagues" }],
+    },
     { from: "aaron", to: "amram", type: "descent", label: "son of", stories: [] },
     { from: "moses", to: "aaron", type: "alliance", stories: [] },
   ],
 };
+
+/** The ledger — a readable list mirroring the ego view. */
+function ledger() {
+  return document.querySelector('[data-web-ledger]') as HTMLElement;
+}
+function ledgerRows() {
+  return Array.from(document.querySelectorAll('[data-ledger-row]'));
+}
 
 describe("WebGraph", () => {
   it("renders the default focus (first person) and its neighbors", () => {
@@ -42,8 +56,7 @@ describe("WebGraph", () => {
     expect(amramGroup).toBeTruthy();
     const amramLink = amramGroup!.querySelector('a[href="/people/amram"]');
     expect(amramLink).toBeTruthy();
-    // Egypt is a place neighbor of nobody in this fixture's default focus, but
-    // pharaoh (person) is; assert its profile link route too.
+    // Pharaoh (person) is also a neighbor; assert its profile link route too.
     const pharaohGroup = document.querySelector('[data-node-id="pharaoh"]');
     const pharaohLink = pharaohGroup!.querySelector('a[href="/people/pharaoh"]');
     expect(pharaohLink).toBeTruthy();
@@ -60,16 +73,46 @@ describe("WebGraph", () => {
     expect(document.querySelector('[data-node-id="pharaoh"]')).toBeFalsy();
   });
 
-  it("hides an edge type's edges/neighbors when unchecked, keeping others visible", () => {
+  it("hides an edge type's edges/neighbors when its filter chip is toggled off", () => {
     render(<WebGraph projection={fixture} />);
-    const conflictCheckbox = screen.getByLabelText(/conflict/i) as HTMLInputElement;
-    expect(conflictCheckbox.checked).toBe(true);
-    fireEvent.click(conflictCheckbox);
+    // Edge-type filters are chip buttons (aria-pressed), consistent with the timeline.
+    const conflictChip = screen.getByRole("button", { name: /conflict/i });
+    expect(conflictChip.getAttribute("aria-pressed")).toBe("true");
+    fireEvent.click(conflictChip);
+    expect(conflictChip.getAttribute("aria-pressed")).toBe("false");
     // Pharaoh (only reachable via the conflict edge) should now be hidden.
     expect(document.querySelector('[data-node-id="pharaoh"]')).toBeFalsy();
     // Amram (descent) should still be visible.
     expect(document.querySelector('[data-node-id="amram"]')).toBeTruthy();
     expect(document.querySelector('[data-edge-type="conflict"]')).toBeFalsy();
     expect(document.querySelector('[data-edge-type="descent"]')).toBeTruthy();
+  });
+
+  it("renders a StoryChip linking to the story for an edge that carries story refs", () => {
+    render(<WebGraph projection={fixture} />);
+    // The Moses↔Pharaoh conflict edge carries the story "The Plagues".
+    const chip = document.querySelector('a[href="/stories/the-plagues"]');
+    expect(chip).toBeTruthy();
+    expect(chip!.textContent).toContain("The Plagues");
+  });
+
+  it("shows an authored edge label verbatim, and the PHRASE-map phrase when none is authored", () => {
+    render(<WebGraph projection={fixture} />);
+    // moses→amram carries the authored label "son of".
+    expect(within(ledger()).getAllByText(/son of/i).length).toBeGreaterThan(0);
+    // moses→aaron (alliance) has no authored label → humanized PHRASE text.
+    expect(within(ledger()).getAllByText(/allied with/i).length).toBeGreaterThan(0);
+  });
+
+  it("lists one ledger row per visible edge and drops rows for filtered-out types", () => {
+    render(<WebGraph projection={fixture} />);
+    // Moses has three visible edges → three ledger rows.
+    expect(ledgerRows().length).toBe(3);
+    // Filter out conflict.
+    fireEvent.click(screen.getByRole("button", { name: /conflict/i }));
+    const rows = ledgerRows();
+    expect(rows.length).toBe(2);
+    expect(rows.some((r) => r.getAttribute("data-edge-type") === "conflict")).toBe(false);
+    expect(rows.some((r) => r.getAttribute("data-edge-type") === "descent")).toBe(true);
   });
 });

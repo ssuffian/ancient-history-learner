@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { loadKnowledgeBase } from "@/lib/content";
@@ -7,9 +8,10 @@ import { ClaimList } from "@/components/ClaimList";
 import { RelationshipList } from "@/components/RelationshipList";
 import { SourceList } from "@/components/SourceList";
 import { ProfileHeader } from "@/components/ProfileHeader";
+import { ProfileStories } from "@/components/ProfileStories";
 import { MiniTimeline } from "@/components/MiniTimeline";
 import { EntityLink } from "@/components/EntityLink";
-import { formatYear } from "@/lib/format";
+import { YearChip } from "@/components/YearChip";
 
 export async function generateStaticParams() {
   const g = buildGraph(await loadKnowledgeBase(process.cwd()));
@@ -24,67 +26,100 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
   if (!le || le.entity.type !== "event") notFound();
   const profile = buildProfile(kb, g, slug);
   const e = le.entity;
+  const laneName = g.get(e.lane)?.entity.name ?? e.lane;
+  const { from, to } = e.date.default;
+  const midpoint = Math.round((from + to) / 2);
+
+  const meta = (
+    <span className="inline-flex items-center gap-1.5">
+      <YearChip year={from} href />
+      {to !== from && (
+        <>
+          <span className="text-foreground/40" aria-hidden>
+            –
+          </span>
+          <YearChip year={to} href />
+        </>
+      )}
+    </span>
+  );
 
   return (
-    <main className="mx-auto max-w-2xl px-4 py-8 space-y-6">
-      <ProfileHeader
-        profile={profile}
-        meta={
-          <div className="space-y-1 text-sm text-zinc-500">
-            <p>
-              {formatYear(e.date.default.from)} – {formatYear(e.date.default.to)}
+    <main className="mx-auto max-w-6xl px-4 py-10 sm:py-14">
+      <ProfileHeader profile={profile} eyebrow={`Event · ${laneName}`} meta={meta} />
+
+      <div className="mt-10 grid grid-cols-1 gap-x-12 gap-y-12 lg:grid-cols-[minmax(0,44rem)_20rem]">
+        <div className="min-w-0 space-y-12">
+          {profile.summary && (
+            <p className="font-prose text-lg leading-relaxed text-foreground/80">
+              {profile.summary}
             </p>
-            <p>
-              Lane: <EntityLink id={e.lane} graph={g} />
+          )}
+          {(e.place || e.participants.length > 0) && (
+            <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 font-prose text-sm">
               {e.place && (
                 <>
-                  {" · "}Place: <EntityLink id={e.place} graph={g} />
+                  <dt className="eyebrow pt-0.5">Place</dt>
+                  <dd>
+                    <EntityLink id={e.place} graph={g} />
+                  </dd>
                 </>
               )}
-            </p>
-            {e.participants.length > 0 && (
-              <p>
-                Participants:{" "}
-                {e.participants.map((p, i) => (
-                  <span key={p}>
-                    {i > 0 && ", "}
-                    <EntityLink id={p} graph={g} />
-                  </span>
-                ))}
-              </p>
+              {e.participants.length > 0 && (
+                <>
+                  <dt className="eyebrow pt-0.5">Participants</dt>
+                  <dd className="flex flex-wrap gap-x-3 gap-y-1">
+                    {e.participants.map((p) => (
+                      <EntityLink key={p} id={p} graph={g} />
+                    ))}
+                  </dd>
+                </>
+              )}
+            </dl>
+          )}
+          {profile.body && (
+            <div className="prose-editorial">
+              <MDXRemote source={profile.body} />
+            </div>
+          )}
+          <ProfileStories stories={profile.stories} />
+          {profile.relationships.length > 0 && (
+            <section>
+              <h2 className="mb-5 font-display text-xl font-semibold tracking-tight text-foreground">
+                Connections
+              </h2>
+              <RelationshipList relationships={profile.relationships} graph={g} />
+            </section>
+          )}
+        </div>
+
+        <aside className="space-y-8 lg:sticky lg:top-8 lg:self-start">
+          {profile.claims.length > 0 && (
+            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
+              <h2 className="eyebrow mb-4">Claims</h2>
+              <ClaimList claims={profile.claims} />
+            </section>
+          )}
+          {profile.sources.length > 0 && (
+            <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
+              <h2 className="eyebrow mb-4">Sources</h2>
+              <SourceList sources={profile.sources} />
+            </section>
+          )}
+          <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
+            <h2 className="eyebrow mb-4">Timeline</h2>
+            {profile.miniTimeline.length > 0 && (
+              <MiniTimeline items={profile.miniTimeline} graph={g} />
             )}
-          </div>
-        }
-      />
-      {profile.body && (
-        <article className="prose dark:prose-invert">
-          <MDXRemote source={profile.body} />
-        </article>
-      )}
-      {profile.claims.length > 0 && (
-        <section>
-          <h2 className="font-serif text-xl">Claims</h2>
-          <ClaimList claims={profile.claims} />
-        </section>
-      )}
-      {profile.relationships.length > 0 && (
-        <section>
-          <h2 className="font-serif text-xl">Connections</h2>
-          <RelationshipList relationships={profile.relationships} graph={g} />
-        </section>
-      )}
-      {profile.sources.length > 0 && (
-        <section>
-          <h2 className="font-serif text-xl">Sources</h2>
-          <SourceList sources={profile.sources} />
-        </section>
-      )}
-      {profile.miniTimeline.length > 0 && (
-        <section>
-          <h2 className="font-serif text-xl">Timeline</h2>
-          <MiniTimeline items={profile.miniTimeline} graph={g} />
-        </section>
-      )}
+            <Link
+              href={`/timeline?at=${midpoint}`}
+              className="mt-4 inline-flex items-center gap-1 font-prose text-sm text-lapis underline underline-offset-2"
+            >
+              Meanwhile, elsewhere →
+            </Link>
+          </section>
+        </aside>
+      </div>
     </main>
   );
 }

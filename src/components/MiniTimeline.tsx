@@ -1,9 +1,13 @@
 import type { Graph } from "@/lib/graph";
 import type { Profile } from "@/lib/projections/types";
-import { formatYear } from "@/lib/format";
 import { EntityLink } from "./EntityLink";
+import { YearChip } from "./YearChip";
 
-/** Compact strip of events this entity participates in (or, for a place, hosts), ascending by start year. */
+/**
+ * Mini-timeline: the events this entity participates in (or, for a place,
+ * hosts), ascending by start year. Each row pairs a meanwhile-portal
+ * {@link YearChip} (linking `/timeline?at=<from>`) with the event name link.
+ */
 export function MiniTimeline({
   items,
   graph,
@@ -13,15 +17,12 @@ export function MiniTimeline({
 }) {
   if (items.length === 0) return null;
   return (
-    <ol className="flex flex-wrap gap-2 text-sm">
+    <ol className="space-y-2.5">
       {items.map((it) => (
-        <li
-          key={it.id}
-          className="rounded-full border border-zinc-200 dark:border-zinc-700 px-3 py-1"
-        >
-          <EntityLink id={it.id} name={it.name} graph={graph} />
-          <span className="ml-1 text-xs text-muted-foreground">
-            ({formatYear(it.from)}–{formatYear(it.to)})
+        <li key={it.id} className="flex items-baseline gap-2.5">
+          <YearChip year={it.from} href className="shrink-0" />
+          <span className="font-prose text-sm leading-snug">
+            <EntityLink id={it.id} name={it.name} graph={graph} />
           </span>
         </li>
       ))}

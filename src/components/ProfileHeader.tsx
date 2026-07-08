@@ -1,40 +1,75 @@
 import type { ReactNode } from "react";
 import type { Profile } from "@/lib/projections/types";
 import { externalIdToIri, type ExternalIdKind } from "@/lib/ontology/context";
+import { PageHeader } from "./PageHeader";
+
+const AUTHORITY_LABEL: Record<string, string> = {
+  pleiades: "Pleiades",
+  wikidata: "Wikidata",
+  snap: "SNAP",
+  oracc: "Oracc",
+  cdli: "CDLI",
+};
+
+/** External authority ids as quiet outbound chips (Pleiades ↗, Wikidata ↗). */
+function ExternalIdChips({ externalIds }: { externalIds?: Record<string, string> }) {
+  if (!externalIds || Object.keys(externalIds).length === 0) return null;
+  return (
+    <>
+      {Object.entries(externalIds).map(([kind, id]) => (
+        <a
+          key={kind}
+          href={externalIdToIri(kind as ExternalIdKind, id)}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-1 rounded-sm border border-[var(--limestone-line)] px-2 py-0.5 text-xs text-foreground/60 transition-colors hover:border-lapis/50 hover:text-lapis"
+        >
+          {AUTHORITY_LABEL[kind] ?? kind}
+          <span aria-hidden>↗</span>
+        </a>
+      ))}
+    </>
+  );
+}
 
 /**
- * Shared profile header: name, aka, type-specific facts (passed as `meta`),
- * summary, and externalIds rendered as outbound links to the authority
- * (Pleiades/Wikidata/etc.).
+ * The editorial profile masthead: an incised-capital eyebrow (type + salient
+ * meta, supplied by the page), the entity name as a Fraunces display title
+ * (with aka in a quieter voice), the italic-Spectral tagline, and a meta slot
+ * that carries the page's type-specific chips plus external authority links.
  */
-export function ProfileHeader({ profile, meta }: { profile: Profile; meta?: ReactNode }) {
-  return (
-    <header className="space-y-2">
-      <h1 className="text-3xl font-serif">
+export function ProfileHeader({
+  profile,
+  eyebrow,
+  meta,
+}: {
+  profile: Profile;
+  eyebrow?: ReactNode;
+  meta?: ReactNode;
+}) {
+  const title =
+    profile.aka.length > 0 ? (
+      <>
         {profile.name}
-        {profile.aka.length > 0 && (
-          <span className="ml-2 text-base font-normal text-muted-foreground">
-            (aka {profile.aka.join(", ")})
-          </span>
-        )}
-      </h1>
-      {meta}
-      <p className="mt-2">{profile.summary}</p>
-      {profile.externalIds && Object.keys(profile.externalIds).length > 0 && (
-        <p className="flex flex-wrap gap-3 text-xs">
-          {Object.entries(profile.externalIds).map(([kind, id]) => (
-            <a
-              key={kind}
-              className="underline underline-offset-2 text-muted-foreground"
-              href={externalIdToIri(kind as ExternalIdKind, id)}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {kind}: {id}
-            </a>
-          ))}
-        </p>
-      )}
-    </header>
+        <span className="ml-3 align-baseline font-prose text-xl font-normal not-italic text-foreground/55">
+          aka {profile.aka.join(", ")}
+        </span>
+      </>
+    ) : (
+      profile.name
+    );
+
+  return (
+    <PageHeader
+      eyebrow={eyebrow}
+      title={title}
+      tagline={profile.tagline}
+      meta={
+        <>
+          {meta}
+          <ExternalIdChips externalIds={profile.externalIds} />
+        </>
+      }
+    />
   );
 }

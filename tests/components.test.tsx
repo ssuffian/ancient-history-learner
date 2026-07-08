@@ -5,12 +5,17 @@ import { ClaimList } from "@/components/ClaimList";
 import { EntityLink } from "@/components/EntityLink";
 import { RelationshipList } from "@/components/RelationshipList";
 import { SourceList } from "@/components/SourceList";
+import { MiniTimeline } from "@/components/MiniTimeline";
+import { ProfileHeader } from "@/components/ProfileHeader";
+import { ProfileStories } from "@/components/ProfileStories";
 import { buildGraph } from "@/lib/graph";
 import { loadKnowledgeBase } from "@/lib/content";
 import type {
+  Profile,
   ProfileClaim,
   ProfileRelationship,
   ProfileSource,
+  ProfileStory,
 } from "@/lib/projections/types";
 import path from "node:path";
 
@@ -143,5 +148,63 @@ describe("components", () => {
     expect(html).toContain("2 Samuel");
     expect(html).toContain("https://example.org/2sam");
     expect(html).toContain("biblical-text");
+  });
+
+  it("ProfileStories renders a story card with role and a link to the story", () => {
+    const stories: ProfileStory[] = [
+      {
+        id: "david-and-goliath",
+        title: "David and Goliath",
+        hook: "A shepherd boy faces a giant.",
+        role: "Saul's daughter, David's first wife",
+      },
+    ];
+    const html = renderToStaticMarkup(<ProfileStories stories={stories} />);
+    expect(html).toContain("In the stories");
+    expect(html).toContain("David and Goliath");
+    expect(html).toContain("/stories/david-and-goliath");
+    expect(html).toContain("Saul&#x27;s daughter, David&#x27;s first wife");
+  });
+
+  it("ProfileStories renders nothing (no heading) when there are no stories", () => {
+    const html = renderToStaticMarkup(<ProfileStories stories={[]} />);
+    expect(html).toBe("");
+    expect(html).not.toContain("In the stories");
+  });
+
+  it("MiniTimeline links each YearChip to /timeline?at=<from>", async () => {
+    const g = buildGraph(await loadKnowledgeBase(fixtureDir));
+    const html = renderToStaticMarkup(
+      <MiniTimeline
+        items={[{ id: "david-anointed", name: "David anointed", from: -1010, to: -1010 }]}
+        graph={g}
+      />,
+    );
+    expect(html).toContain("/timeline?at=-1010");
+    expect(html).toContain("David anointed");
+  });
+
+  it("ProfileHeader renders the tagline in italic under the title", () => {
+    const profile: Profile = {
+      id: "david",
+      type: "person",
+      name: "David",
+      aka: [],
+      summary: "Judahite shepherd anointed by Samuel.",
+      tagline: "Shepherd. Outlaw. King.",
+      body: "",
+      claims: [],
+      relationships: [],
+      sources: [],
+      miniTimeline: [],
+      stories: [],
+    };
+    const html = renderToStaticMarkup(
+      <ProfileHeader profile={profile} eyebrow="Person" />,
+    );
+    expect(html).toContain("David");
+    expect(html).toContain("Shepherd. Outlaw. King.");
+    // The tagline sits in an italic paragraph.
+    expect(html).toMatch(/italic[^>]*>Shepherd\. Outlaw\. King\./);
   });
 });

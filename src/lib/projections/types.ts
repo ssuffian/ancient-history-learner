@@ -27,6 +27,65 @@ export interface TimelineProjection {
   lanes: TimelineLane[];
   events: TimelineEvent[];
   frameworks: { id: string; label: string }[];
+  // The era spine, as a straight copy of the era registry fields, sorted by
+  // `order`. The timeline view uses this to band the axis into named eras.
+  eras: {
+    id: string;
+    title: string;
+    from: number;
+    to: number;
+    byFramework?: Record<string, { from: number; to: number }>;
+    dating: string;
+    order: number;
+  }[];
+}
+
+/** A lightweight reference to an era, for listing on profiles/stories. */
+export interface EraRef {
+  id: string;
+  title: string;
+  dating: string;
+}
+
+/** A lightweight reference to any entity, for an era's cast lists. */
+export interface EntityRef {
+  id: string;
+  name: string;
+  type: string;
+  tagline?: string;
+}
+
+/** One entry of the era spine index — enough to render a spine navigator. */
+export interface EraSpineSegment {
+  id: string;
+  title: string;
+  hook: string;
+  from: number;
+  to: number;
+  dating: string;
+  order: number;
+  counts: { people: number; peoples: number; places: number; events: number; stories: number };
+}
+
+/** A fully-resolved era page: cast, member events/stories, lanes, neighbors. */
+export interface EraProjection {
+  id: string;
+  title: string;
+  hook: string;
+  body: string;
+  from: number;
+  to: number;
+  byFramework?: Record<string, { from: number; to: number }>;
+  dating: string;
+  order: number;
+  cast: { people: EntityRef[]; peoples: EntityRef[]; places: EntityRef[] };
+  // Member events, ascending by their default `from`.
+  events: { id: string; name: string; from: number; to: number; certainty: string }[];
+  stories: { id: string; title: string; hook: string }[];
+  // Peoples-lanes with ≥1 member event in this era.
+  lanes: { id: string; name: string }[];
+  prev?: { id: string; title: string }; // neighbor by `order`
+  next?: { id: string; title: string };
 }
 
 /** A reference to a story, for cross-linking from edges/places. */
@@ -124,6 +183,8 @@ export interface Profile {
   sources: ProfileSource[];
   miniTimeline: { id: string; name: string; from: number; to: number }[];
   stories: ProfileStory[];
+  // Eras this entity belongs to (computed membership), sorted by era `order`.
+  eras: EraRef[];
 }
 
 /** One scene of a story: an event, resolved with its place, in authored order. */
@@ -144,6 +205,8 @@ export interface StoryProjection {
   body: string;
   cast: { entityId: string; name: string; type: string; role: string; tagline?: string }[];
   scenes: StoryScene[]; // in authored order
+  // Eras this story belongs to (via any scene event), sorted by era `order`.
+  eras: EraRef[];
 }
 
 /**
@@ -177,4 +240,6 @@ export interface Projections {
   web: WebProjection;
   profiles: Record<string, Profile>;
   stories: Record<string, StoryProjection>;
+  eras: Record<string, EraProjection>;
+  spine: EraSpineSegment[];
 }

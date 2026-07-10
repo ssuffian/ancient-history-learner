@@ -67,6 +67,7 @@ const fixture: TimelineProjection = {
     },
   ],
   frameworks: [{ id: "low-chronology", label: "Low Chronology" }],
+  eras: [],
 };
 
 // Mirror the board's axis-domain math so tests can translate a target year into

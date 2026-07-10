@@ -25,12 +25,15 @@ async function main() {
   const outDir = path.join(root, ".generated", "projections");
   const profilesDir = path.join(outDir, "profiles");
   const storiesDir = path.join(outDir, "stories");
+  const erasDir = path.join(outDir, "eras");
   await fs.mkdir(profilesDir, { recursive: true });
   await fs.mkdir(storiesDir, { recursive: true });
+  await fs.mkdir(erasDir, { recursive: true });
 
   await writeJson(path.join(outDir, "timeline.json"), projections.timeline);
   await writeJson(path.join(outDir, "map.json"), projections.map);
   await writeJson(path.join(outDir, "web.json"), projections.web);
+  await writeJson(path.join(outDir, "spine.json"), projections.spine);
 
   const profileIds = Object.keys(projections.profiles);
   for (const id of profileIds) {
@@ -42,6 +45,11 @@ async function main() {
     await writeJson(path.join(storiesDir, `${id}.json`), projections.stories[id]);
   }
 
+  const eraIds = Object.keys(projections.eras);
+  for (const id of eraIds) {
+    await writeJson(path.join(erasDir, `${id}.json`), projections.eras[id]);
+  }
+
   console.log(`Wrote projections to ${outDir}`);
   console.log(`  lanes:      ${projections.timeline.lanes.length}`);
   console.log(`  events:     ${projections.timeline.events.length}`);
@@ -51,6 +59,8 @@ async function main() {
   console.log(`  edges:      ${projections.web.edges.length}`);
   console.log(`  profiles:   ${profileIds.length}`);
   console.log(`  stories:    ${storyIds.length}`);
+  console.log(`  eras:       ${eraIds.length}`);
+  console.log(`  spine:      ${projections.spine.length}`);
 }
 
 main().catch((err) => {

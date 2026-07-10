@@ -198,6 +198,7 @@ describe("components", () => {
       sources: [],
       miniTimeline: [],
       stories: [],
+      eras: [],
     };
     const html = renderToStaticMarkup(
       <ProfileHeader profile={profile} eyebrow="Person" />,

@@ -10,6 +10,10 @@ import type { KnowledgeBase } from "../content";
 import type { Graph } from "../graph";
 import type { Claim, Entity } from "../schema";
 import type {
+  EntityRef,
+  EraProjection,
+  EraRef,
+  EraSpineSegment,
   LaneMoment,
   MapPlace,
   MapProjection,
@@ -45,6 +49,27 @@ const CERTAINTY_RANK: Record<string, number> = {
 
 function rankOf(certainty: string): number {
   return CERTAINTY_RANK[certainty] ?? Number.MAX_SAFE_INTEGER;
+}
+
+/**
+ * The representative certainty/provenance for an event: among its own claims,
+ * the STRONGEST certainty (lowest CERTAINTY_RANK), with provenance taken from
+ * that same claim so the two stay consistent. An event with no claims defaults
+ * to textual/biblical.
+ */
+function representativeCertainty(entity: Entity): { certainty: string; provenance: string } {
+  let certainty = "textual";
+  let provenance = "biblical";
+  let best = Number.MAX_SAFE_INTEGER;
+  for (const claim of entity.claims) {
+    const r = rankOf(claim.certainty);
+    if (r < best) {
+      best = r;
+      certainty = claim.certainty;
+      provenance = claim.provenance;
+    }
+  }
+  return { certainty, provenance };
 }
 
 /** Resolve a human name for an `assertedBy` token, only for `scholar:<id>`. */
@@ -88,20 +113,9 @@ export function buildTimeline(kb: KnowledgeBase, graph: Graph): TimelineProjecti
     const ev = le.entity;
     if (ev.type !== "event") throw new Error(`byType('event') returned ${ev.type}`);
 
-    // Representative certainty/provenance: pick the STRONGEST-certainty claim
-    // (see CERTAINTY_RANK). Provenance is taken from that same claim so the two
-    // stay consistent. Defaults when the event has no claims: textual/biblical.
-    let certainty = "textual";
-    let provenance = "biblical";
-    let best = Number.MAX_SAFE_INTEGER;
-    for (const claim of ev.claims) {
-      const r = rankOf(claim.certainty);
-      if (r < best) {
-        best = r;
-        certainty = claim.certainty;
-        provenance = claim.provenance;
-      }
-    }
+    // Representative certainty/provenance: the strongest-certainty claim (see
+    // representativeCertainty). Defaults to textual/biblical when no claims.
+    const { certainty, provenance } = representativeCertainty(ev);
 
     // Resolve each participant id to {id, name, type} via the graph. The
     // linter guarantees every authored participant resolves to a known
@@ -129,7 +143,21 @@ export function buildTimeline(kb: KnowledgeBase, graph: Graph): TimelineProjecti
 
   const frameworks = [...kb.frameworks.values()].map((f) => ({ id: f.id, label: f.label }));
 
-  return { lanes, events, frameworks };
+  // Era spine: a straight copy of the era registry fields, sorted by `order`.
+  const eras = [...kb.eras.values()]
+    .map((le) => le.era)
+    .sort((a, b) => a.order - b.order)
+    .map((e) => ({
+      id: e.id,
+      title: e.title,
+      from: e.from,
+      to: e.to,
+      byFramework: e.byFramework,
+      dating: e.dating,
+      order: e.order,
+    }));
+
+  return { lanes, events, frameworks, eras };
 }
 
 export function buildMap(kb: KnowledgeBase, graph: Graph): MapProjection {
@@ -220,7 +248,12 @@ export function buildWeb(kb: KnowledgeBase, _graph: Graph): WebProjection {
   return { nodes, edges };
 }
 
-export function buildProfile(kb: KnowledgeBase, graph: Graph, id: string): Profile {
+export function buildProfile(
+  kb: KnowledgeBase,
+  graph: Graph,
+  id: string,
+  membership?: EraMembership,
+): Profile {
   const le = graph.get(id);
   if (!le) throw new Error(`buildProfile: unknown entity "${id}"`);
   const entity: Entity = le.entity;
@@ -288,6 +321,10 @@ export function buildProfile(kb: KnowledgeBase, graph: Graph, id: string): Profi
     })
     .sort((a, b) => a.title.localeCompare(b.title));
 
+  // Eras this entity belongs to (default-view membership unless a precomputed
+  // one is passed in), sorted by era `order`.
+  const eras = eraRefsFor(kb, membership ?? computeEraMembership(kb, graph), id);
+
   return {
     id: entity.id,
     type: entity.type,
@@ -302,6 +339,7 @@ export function buildProfile(kb: KnowledgeBase, graph: Graph, id: string): Profi
     sources,
     miniTimeline,
     stories,
+    eras,
   };
 }
 
@@ -310,7 +348,12 @@ export function buildProfile(kb: KnowledgeBase, graph: Graph, id: string): Profi
  * their entities (name/type/tagline) and scenes joined to their events (and
  * each event's place). Throws on an unknown story id — callers guard.
  */
-export function buildStory(kb: KnowledgeBase, graph: Graph, id: string): StoryProjection {
+export function buildStory(
+  kb: KnowledgeBase,
+  graph: Graph,
+  id: string,
+  membership?: EraMembership,
+): StoryProjection {
   const ls = kb.stories.get(id);
   if (!ls) throw new Error(`buildStory: unknown story "${id}"`);
   const story = ls.story;
@@ -346,7 +389,9 @@ export function buildStory(kb: KnowledgeBase, graph: Graph, id: string): StoryPr
     };
   });
 
-  return { id: story.id, title: story.title, hook: story.hook, body: ls.body, cast, scenes };
+  const eras = eraRefsFor(kb, membership ?? computeEraMembership(kb, graph), id);
+
+  return { id: story.id, title: story.title, hook: story.hook, body: ls.body, cast, scenes, eras };
 }
 
 /**
@@ -441,14 +486,289 @@ export function meanwhileAt(
   return { atYear, lanes };
 }
 
+/** Membership sets for a single era, keyed by member kind. */
+export interface EraMembershipSets {
+  events: Set<string>;
+  people: Set<string>;
+  peoples: Set<string>;
+  places: Set<string>;
+  stories: Set<string>;
+}
+export type EraMembership = Map<string, EraMembershipSets>;
+
+/**
+ * Resolve the ACTIVE range of a dated thing under an optional framework. Rule 1:
+ * `byFramework?.[frameworkId] ?? default`. Applies identically to eras (era
+ * from/to + `era.byFramework`) and events (`date.default` + `date.byFramework`).
+ */
+function activeRange(
+  fallback: { from: number; to: number },
+  byFramework: Record<string, { from: number; to: number }> | undefined,
+  frameworkId?: string,
+): { from: number; to: number } {
+  return (frameworkId ? byFramework?.[frameworkId] : undefined) ?? fallback;
+}
+
+/**
+ * PURE. Compute which entities/events/stories belong to each era, under the
+ * default view or a given chronology framework. Returns a Map keyed by era id
+ * (every era gets an entry, even if empty). The six rules from the brief:
+ *
+ *  1. Active range = `byFramework?.[frameworkId] ?? default` on BOTH sides.
+ *  2. An EVENT is a member of every era whose active range overlaps the event's
+ *     active range (inclusive): `evFrom <= eraTo && evTo >= eraFrom`.
+ *  3. PEOPLE/PEOPLES inherit via member events: each participant id and the
+ *     event's `lane` id join the era, classified into `people` (type "person")
+ *     vs `peoples` (type "people") by the entity's ACTUAL type.
+ *  4. PLACES inherit via member events' `place`.
+ *  5. A STORY is a member of every era any of its scene events belongs to.
+ *  6. Explicit `entity.eras` tags ADD membership (any entity type, incl.
+ *     events) — tags are additive; they never remove computed membership. Sets
+ *     dedupe so a tag pointing at an already-computed era is a no-op.
+ */
+export function computeEraMembership(
+  kb: KnowledgeBase,
+  graph: Graph,
+  frameworkId?: string,
+): EraMembership {
+  const membership: EraMembership = new Map();
+  for (const id of kb.eras.keys()) {
+    membership.set(id, {
+      events: new Set(),
+      people: new Set(),
+      peoples: new Set(),
+      places: new Set(),
+      stories: new Set(),
+    });
+  }
+
+  // Precompute each era's active range once.
+  const eraRanges = [...kb.eras.values()].map((le) => ({
+    id: le.era.id,
+    range: activeRange({ from: le.era.from, to: le.era.to }, le.era.byFramework, frameworkId),
+  }));
+
+  // Classify an entity id into the correct membership set of an era (rule 3).
+  const addEntity = (sets: EraMembershipSets, entityId: string): void => {
+    const ent = graph.get(entityId)?.entity;
+    if (!ent) return;
+    if (ent.type === "person") sets.people.add(entityId);
+    else if (ent.type === "people") sets.peoples.add(entityId);
+    else if (ent.type === "place") sets.places.add(entityId);
+    // events are tracked in `events`; handled by their own tag path below.
+  };
+
+  // Rules 2–4: events drive inheritance of people/peoples/places.
+  for (const le of graph.byType("event")) {
+    const ev = le.entity;
+    if (ev.type !== "event") continue;
+    const evRange = activeRange(ev.date.default, ev.date.byFramework, frameworkId);
+    for (const { id: eraId, range } of eraRanges) {
+      // Rule 2: inclusive overlap on both boundaries.
+      if (evRange.from <= range.to && evRange.to >= range.from) {
+        const sets = membership.get(eraId)!;
+        sets.events.add(ev.id); // the event itself
+        // Rule 3: participants + the lane peoples inherit.
+        for (const pid of ev.participants) addEntity(sets, pid);
+        addEntity(sets, ev.lane);
+        // Rule 4: the event's place inherits.
+        if (ev.place) sets.places.add(ev.place);
+      }
+    }
+  }
+
+  // Rule 5: a story belongs to every era any of its scene events belongs to.
+  for (const ls of kb.stories.values()) {
+    for (const eventId of ls.story.scenes) {
+      for (const sets of membership.values()) {
+        if (sets.events.has(eventId)) sets.stories.add(ls.story.id);
+      }
+    }
+  }
+
+  // Rule 6: explicit `entity.eras` tags ADD membership (additive; Sets dedupe).
+  for (const le of kb.entities.values()) {
+    const ent = le.entity;
+    for (const eraId of ent.eras) {
+      const sets = membership.get(eraId);
+      if (!sets) continue; // tag pointing at an unknown era → ignored
+      if (ent.type === "event") sets.events.add(ent.id);
+      else addEntity(sets, ent.id);
+    }
+  }
+
+  return membership;
+}
+
+/** Resolve an entity id to an EntityRef (name/type/tagline). */
+function entityRef(graph: Graph, id: string): EntityRef | undefined {
+  const ent = graph.get(id)?.entity;
+  if (!ent) return undefined;
+  return { id: ent.id, name: ent.name, type: ent.type, tagline: ent.tagline };
+}
+
+/** Resolve a sorted list of EntityRefs from a set of ids (sorted by id). */
+function refsOf(graph: Graph, ids: Set<string>): EntityRef[] {
+  return [...ids]
+    .sort()
+    .map((id) => entityRef(graph, id))
+    .filter((r): r is EntityRef => Boolean(r));
+}
+
+/**
+ * PURE. Build a full era projection: cast refs, member events (ascending by
+ * default `from`), stories, lanes (peoples that are the `lane` of ≥1 member
+ * event), and prev/next neighbors by `order`. Throws on an unknown era id.
+ */
+export function buildEra(
+  kb: KnowledgeBase,
+  graph: Graph,
+  id: string,
+  membership: EraMembership,
+): EraProjection {
+  const le = kb.eras.get(id);
+  if (!le) throw new Error(`buildEra: unknown era "${id}"`);
+  const era = le.era;
+  const sets = membership.get(id) ?? {
+    events: new Set<string>(),
+    people: new Set<string>(),
+    peoples: new Set<string>(),
+    places: new Set<string>(),
+    stories: new Set<string>(),
+  };
+
+  const cast = {
+    people: refsOf(graph, sets.people),
+    peoples: refsOf(graph, sets.peoples),
+    places: refsOf(graph, sets.places),
+  };
+
+  // Member events, ascending by DEFAULT `from` (the default view's ordering).
+  const events = [...sets.events]
+    .map((eid) => {
+      const ev = graph.get(eid)?.entity;
+      if (!ev || ev.type !== "event") return undefined;
+      const { certainty } = representativeCertainty(ev);
+      return {
+        id: ev.id,
+        name: ev.name,
+        from: ev.date.default.from,
+        to: ev.date.default.to,
+        certainty,
+      };
+    })
+    .filter((e): e is NonNullable<typeof e> => Boolean(e))
+    .sort((a, b) => a.from - b.from || a.id.localeCompare(b.id));
+
+  // Lanes: the peoples in `cast.peoples` that are the `lane` of ≥1 member event.
+  const memberLaneIds = new Set<string>();
+  for (const eid of sets.events) {
+    const ev = graph.get(eid)?.entity;
+    if (ev?.type === "event") memberLaneIds.add(ev.lane);
+  }
+  const lanes = cast.peoples
+    .filter((p) => memberLaneIds.has(p.id))
+    .map((p) => ({ id: p.id, name: p.name }));
+
+  const stories = [...sets.stories]
+    .map((sid) => kb.stories.get(sid))
+    .filter((s): s is NonNullable<typeof s> => Boolean(s))
+    .map((s) => ({ id: s.story.id, title: s.story.title, hook: s.story.hook }))
+    .sort((a, b) => a.id.localeCompare(b.id));
+
+  // prev/next by `order` — the immediate neighbors on the ordered spine.
+  const ordered = [...kb.eras.values()].map((l) => l.era).sort((a, b) => a.order - b.order);
+  const idx = ordered.findIndex((e) => e.id === id);
+  const prevEra = idx > 0 ? ordered[idx - 1] : undefined;
+  const nextEra = idx >= 0 && idx < ordered.length - 1 ? ordered[idx + 1] : undefined;
+
+  return {
+    id: era.id,
+    title: era.title,
+    hook: era.hook,
+    body: le.body,
+    from: era.from,
+    to: era.to,
+    byFramework: era.byFramework,
+    dating: era.dating,
+    order: era.order,
+    cast,
+    events,
+    stories,
+    lanes,
+    prev: prevEra ? { id: prevEra.id, title: prevEra.title } : undefined,
+    next: nextEra ? { id: nextEra.id, title: nextEra.title } : undefined,
+  };
+}
+
+/**
+ * PURE. Build the era spine index: every era, ordered by `order`, with member
+ * counts taken from the membership set sizes.
+ */
+export function buildSpine(kb: KnowledgeBase, membership: EraMembership): EraSpineSegment[] {
+  return [...kb.eras.values()]
+    .map((le) => le.era)
+    .sort((a, b) => a.order - b.order)
+    .map((era) => {
+      const sets = membership.get(era.id);
+      return {
+        id: era.id,
+        title: era.title,
+        hook: era.hook,
+        from: era.from,
+        to: era.to,
+        dating: era.dating,
+        order: era.order,
+        counts: {
+          people: sets?.people.size ?? 0,
+          peoples: sets?.peoples.size ?? 0,
+          places: sets?.places.size ?? 0,
+          events: sets?.events.size ?? 0,
+          stories: sets?.stories.size ?? 0,
+        },
+      };
+    });
+}
+
+/**
+ * The eras an id belongs to, as EraRefs sorted by era `order`. `id` matches on
+ * any membership set (events/people/peoples/places/stories).
+ */
+function eraRefsFor(kb: KnowledgeBase, membership: EraMembership, id: string): EraRef[] {
+  return [...kb.eras.values()]
+    .map((le) => le.era)
+    .filter((era) => {
+      const sets = membership.get(era.id);
+      if (!sets) return false;
+      return (
+        sets.events.has(id) ||
+        sets.people.has(id) ||
+        sets.peoples.has(id) ||
+        sets.places.has(id) ||
+        sets.stories.has(id)
+      );
+    })
+    .sort((a, b) => a.order - b.order)
+    .map((era) => ({ id: era.id, title: era.title, dating: era.dating }));
+}
+
 export function buildProjections(kb: KnowledgeBase, graph: Graph): Projections {
+  // Compute era membership ONCE (default view — frameworkId undefined) and share
+  // it across all downstream builders. Framework-aware recomputation, where a
+  // view needs it, happens client-side and is not this build's concern.
+  const membership = computeEraMembership(kb, graph);
+
   const profiles: Record<string, Profile> = {};
   for (const id of kb.entities.keys()) {
-    profiles[id] = buildProfile(kb, graph, id);
+    profiles[id] = buildProfile(kb, graph, id, membership);
   }
   const stories: Record<string, StoryProjection> = {};
   for (const id of kb.stories.keys()) {
-    stories[id] = buildStory(kb, graph, id);
+    stories[id] = buildStory(kb, graph, id, membership);
+  }
+  const eras: Record<string, EraProjection> = {};
+  for (const id of kb.eras.keys()) {
+    eras[id] = buildEra(kb, graph, id, membership);
   }
   return {
     timeline: buildTimeline(kb, graph),
@@ -456,5 +776,7 @@ export function buildProjections(kb: KnowledgeBase, graph: Graph): Projections {
     web: buildWeb(kb, graph),
     profiles,
     stories,
+    eras,
+    spine: buildSpine(kb, membership),
   };
 }

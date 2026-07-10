@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import * as jsonld from "jsonld";
-import type { KnowledgeBase, LoadedEntity, LoadedStory } from "@/lib/content";
-import type { Agent, Claim, Entity, Source, Story } from "@/lib/schema";
+import type { KnowledgeBase, LoadedEntity, LoadedStory, LoadedEra } from "@/lib/content";
+import type { Agent, Claim, Entity, Era, Source, Story } from "@/lib/schema";
 import {
   CERTAINTY_BELIEF,
   RELATED_PROP,
@@ -14,11 +14,13 @@ import {
   claimIri,
   compileClaimNanopub,
   compileEntityNode,
+  compileEraNode,
   compileRelationshipNanopubs,
   compileStoryNode,
   compileToNanopubs,
   emitDataset,
   entityIri,
+  eraIri,
   npIri,
   sourceIri,
   storyIri,
@@ -69,6 +71,7 @@ const david: Entity = {
     { to: "saul", type: "succession", label: "succeeded", claims: [davidSaulClaim] },
   ],
   traditions: [],
+  eras: [],
 };
 
 const davidLE: LoadedEntity = { entity: david, body: "", filePath: "david.mdx" };
@@ -91,6 +94,7 @@ const bethlehem: Entity = {
   summary: "Town in Judah.",
   claims: [],
   relationships: [],
+  eras: [],
   modernIdentification: bethlehemModernId,
 };
 
@@ -126,6 +130,23 @@ const anointingStoryLE: LoadedStory = {
   filePath: "anointing-story.mdx",
 };
 
+const unitedMonarchyEra: Era = {
+  type: "era",
+  id: "united-monarchy",
+  title: "The United Monarchy",
+  hook: "Saul, David, and Solomon.",
+  from: -1020,
+  to: -930,
+  dating: "debated",
+  order: 2,
+};
+
+const unitedMonarchyEraLE: LoadedEra = {
+  era: unitedMonarchyEra,
+  body: "The kingdom under one crown.",
+  filePath: "united-monarchy.mdx",
+};
+
 const fixtureKB = (): KnowledgeBase => ({
   entities: new Map([
     ["david", davidLE],
@@ -135,6 +156,7 @@ const fixtureKB = (): KnowledgeBase => ({
   agents: new Map([["mccarter-1980", scholar]]),
   frameworks: new Map(),
   stories: new Map([["anointing-story", anointingStoryLE]]),
+  eras: new Map([["united-monarchy", unitedMonarchyEraLE]]),
 });
 
 describe("IRI helpers", () => {
@@ -273,6 +295,24 @@ describe("compileStoryNode", () => {
   });
 });
 
+describe("compileEraNode", () => {
+  it("emits a lightweight kb:Era node with label, range and dating", () => {
+    const node = compileEraNode(unitedMonarchyEraLE) as Record<string, any>;
+    expect(node["@id"]).toBe(eraIri("united-monarchy"));
+    expect(node["@type"]).toBe("kb:Era");
+    expect(node["rdfs:label"]).toBe("The United Monarchy");
+    expect(node["dcterms:description"]).toBe("Saul, David, and Solomon.");
+    expect(node["kb:from"]).toBe(-1020);
+    expect(node["kb:to"]).toBe(-930);
+    expect(node["kb:dating"]).toBe("debated");
+  });
+
+  it("is not a nanopublication (introduces no nanopubs)", () => {
+    // david: 2 direct + 1 relationship; bethlehem: 1 modernIdentification = 4, era adds none.
+    expect(compileToNanopubs(fixtureKB(), ISO)).toHaveLength(4);
+  });
+});
+
 describe("emitDataset round-trip", () => {
   it("expands to a non-empty array without throwing", async () => {
     const dataset = emitDataset(fixtureKB(), ISO);
@@ -288,5 +328,14 @@ describe("emitDataset round-trip", () => {
     );
     expect(storyNode).toBeDefined();
     expect(storyNode!["@type"]).toBe("kb:Story");
+  });
+
+  it("includes the era node in the assembled dataset", () => {
+    const dataset = emitDataset(fixtureKB(), ISO) as Record<string, any>;
+    const eraNode = (dataset["@graph"] as Record<string, any>[]).find(
+      (n) => n["@id"] === eraIri("united-monarchy"),
+    );
+    expect(eraNode).toBeDefined();
+    expect(eraNode!["@type"]).toBe("kb:Era");
   });
 });

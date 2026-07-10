@@ -6,6 +6,7 @@ const VALID = path.join(__dirname, "fixtures/valid");
 const NO_REGISTRIES = path.join(__dirname, "fixtures/no-registries");
 const INVALID_AGENT = path.join(__dirname, "fixtures/invalid-agent");
 const DUP_STORY = path.join(__dirname, "fixtures/dup-story");
+const DUP_ERA = path.join(__dirname, "fixtures/dup-era");
 
 describe("loadKnowledgeBase", () => {
   it("loads and validates all entities and sources", async () => {
@@ -67,6 +68,27 @@ describe("loadKnowledgeBase", () => {
   it("throws on two story files claiming the same id", async () => {
     await expect(loadKnowledgeBase(DUP_STORY)).rejects.toThrow(
       /Duplicate story id "shared-id"/,
+    );
+  });
+
+  it("loads eras with their MDX body", async () => {
+    const kb = await loadKnowledgeBase(VALID);
+    const era = kb.eras.get("test-era");
+    expect(era?.era.title).toBe("The Testing Era");
+    expect(era?.era.from).toBe(-1000);
+    expect(era?.era.to).toBe(-900);
+    expect(era?.era.dating).toBe("traditional");
+    expect(era?.body).toContain("testing era");
+  });
+
+  it("returns an empty eras map when the dir is absent", async () => {
+    const kb = await loadKnowledgeBase(NO_REGISTRIES);
+    expect(kb.eras.size).toBe(0);
+  });
+
+  it("throws on two era files claiming the same id", async () => {
+    await expect(loadKnowledgeBase(DUP_ERA)).rejects.toThrow(
+      /Duplicate era id "shared-era"/,
     );
   });
 });

@@ -10,7 +10,7 @@
  * Date()` — the `isoDate` is passed in so output is deterministic and testable.
  * Only `scripts/compile-rdf.ts` performs IO and supplies the timestamp.
  */
-import type { KnowledgeBase, LoadedEntity, LoadedStory } from "../content";
+import type { KnowledgeBase, LoadedEntity, LoadedStory, LoadedEra } from "../content";
 import type { Agent, Claim, ExternalIds, Framework, Relationship, Source } from "../schema";
 import {
   CERTAINTY_BELIEF,
@@ -30,6 +30,7 @@ export const npIri = (id: string): string => `kb:np/${id}`;
 export const sourceIri = (id: string): string => `kb:source/${id}`;
 export const frameworkIri = (id: string): string => `kb:framework/${id}`;
 export const storyIri = (id: string): string => `kb:story/${id}`;
+export const eraIri = (id: string): string => `kb:era/${id}`;
 
 /**
  * Map a factoid `assertedBy` token to an agent IRI.
@@ -259,6 +260,27 @@ export function compileStoryNode(ls: LoadedStory): object {
   return node;
 }
 
+// ---- era nodes ----
+
+/**
+ * Compile a curated {@link LoadedEra} into a single lightweight `kb:Era` node.
+ * Like a story, an era carries NO claims and mints NO nanopublications: it is
+ * editorial framing over the historical spine. Membership is NOT asserted here
+ * (it is computable in projections).
+ */
+export function compileEraNode(lera: LoadedEra): object {
+  const e = lera.era;
+  return {
+    "@id": eraIri(e.id),
+    "@type": "kb:Era",
+    "rdfs:label": e.title,
+    "dcterms:description": e.hook,
+    "kb:from": e.from,
+    "kb:to": e.to,
+    "kb:dating": e.dating,
+  };
+}
+
 // ---- dataset ----
 
 /** Assemble the full JSON-LD dataset: context + all nodes and nanopublications. */
@@ -270,6 +292,7 @@ export function emitDataset(kb: KnowledgeBase, isoDate: string): object {
     ...[...kb.frameworks.values()].map(compileFrameworkNode),
     ...[...kb.sources.values()].map(compileSourceNode),
     ...[...kb.stories.values()].map(compileStoryNode),
+    ...[...kb.eras.values()].map(compileEraNode),
   ];
   return { "@context": CONTEXT, "@graph": graph };
 }

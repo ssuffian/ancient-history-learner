@@ -120,5 +120,51 @@ export function lintKnowledgeBase(kb: KnowledgeBase): LintIssue[] {
       issues.push({ level: "warning", entity: s.id, message: `story "${s.id}" is thin (fewer than 2 cast members or no scenes)` });
   }
 
+  // Entity era override tags must resolve to a loaded era.
+  for (const le of kb.entities.values()) {
+    const e = le.entity;
+    for (const tag of e.eras)
+      if (!kb.eras.has(tag))
+        issues.push({ level: "error", entity: e.id, message: `entity "${e.id}" era tag "${tag}" not found` });
+  }
+
+  // Eras: the curated spine. Total order (unique `order`), registered frameworks,
+  // and a near-total-overlap sanity check on default ranges.
+  const orderCounts = new Map<number, number>();
+  const loadedEras = [...kb.eras.values()];
+  for (const lera of loadedEras) {
+    const era = lera.era;
+    const eraBase = path.basename(lera.filePath).replace(/\.mdx$/, "");
+    if (era.id !== eraBase)
+      issues.push({ level: "error", entity: era.id, message: `era id "${era.id}" does not match filename "${eraBase}"` });
+
+    orderCounts.set(era.order, (orderCounts.get(era.order) ?? 0) + 1);
+
+    if (era.byFramework)
+      for (const key of Object.keys(era.byFramework))
+        if (!kb.frameworks.has(key))
+          issues.push({ level: "error", entity: era.id, message: `era "${era.id}" byFramework key "${key}" not found` });
+  }
+  for (const [order, count] of orderCounts)
+    if (count > 1)
+      issues.push({ level: "error", message: `duplicate era order ${order} (the spine must have a total order)` });
+
+  // Near-total overlap: two eras whose default ranges overlap by more than 50%
+  // of the smaller span. Adjacent eras touching only at a boundary (overlap 0)
+  // are expected and do not warn.
+  for (let i = 0; i < loadedEras.length; i++)
+    for (let j = i + 1; j < loadedEras.length; j++) {
+      const a = loadedEras[i].era;
+      const b = loadedEras[j].era;
+      const overlap = Math.min(a.to, b.to) - Math.max(a.from, b.from);
+      if (overlap <= 0) continue;
+      const smaller = Math.min(a.to - a.from, b.to - b.from);
+      if (smaller > 0 && overlap > 0.5 * smaller)
+        issues.push({
+          level: "warning",
+          message: `eras "${a.id}" and "${b.id}" default ranges overlap by more than 50% of the smaller (likely an authoring mistake)`,
+        });
+    }
+
   return issues;
 }

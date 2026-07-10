@@ -81,6 +81,7 @@ const base = {
   claims: z.array(Claim).default([]),
   relationships: z.array(Relationship).default([]),
   externalIds: ExternalIds.optional(),
+  eras: z.array(z.string()).default([]), // explicit era override tags; default empty
 };
 
 export const Person = z.object({
@@ -148,6 +149,24 @@ export const Story = z.object({
   scenes: z.array(z.string()).default([]),  // ordered event ids
 });
 export type Story = z.infer<typeof Story>;
+
+// A curated span on the historical spine. Like Story, it carries NO factual
+// claims (no nanopubs): eras are editorial packaging over a total-ordered spine.
+export const EraDating = z.enum(["traditional", "debated", "anchored"]);
+export const Era = z
+  .object({
+    type: z.literal("era"),
+    id: z.string(),
+    title: z.string(),
+    hook: z.string(), // one line
+    from: Year, // negative = BCE
+    to: Year,
+    byFramework: z.record(z.string(), DateRange).optional(),
+    dating: EraDating,
+    order: z.number().int(), // spine position, ascending
+  })
+  .refine((e) => e.from <= e.to, { message: "from must be <= to (from is earlier)" });
+export type Era = z.infer<typeof Era>;
 
 export const Source = z.object({
   id: z.string(),

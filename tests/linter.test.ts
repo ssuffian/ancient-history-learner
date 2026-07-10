@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
 import path from "node:path";
 import { loadKnowledgeBase } from "@/lib/content";
-import type { KnowledgeBase, LoadedEntity, LoadedStory } from "@/lib/content";
+import type { KnowledgeBase, LoadedEntity, LoadedStory, LoadedEra } from "@/lib/content";
 import { lintKnowledgeBase } from "@/lib/linter";
-import type { Agent, Claim, Entity, Framework, Source, Story } from "@/lib/schema";
+import type { Agent, Claim, Entity, Era, Framework, Source, Story } from "@/lib/schema";
 
 const VALID = path.join(__dirname, "fixtures/valid");
 const INVALID = path.join(__dirname, "fixtures/invalid");
@@ -15,6 +15,7 @@ function kbFrom(opts: {
   frameworks?: Framework[];
   sources?: Source[];
   stories?: Story[];
+  eras?: Era[];
 }): KnowledgeBase {
   const loaded: LoadedEntity[] = (opts.entities ?? []).map((entity) => ({
     entity,
@@ -26,12 +27,31 @@ function kbFrom(opts: {
     body: "",
     filePath: `${story.id}.mdx`, // basename === id so the filename rule passes
   }));
+  const loadedEras: LoadedEra[] = (opts.eras ?? []).map((era) => ({
+    era,
+    body: "",
+    filePath: `${era.id}.mdx`, // basename === id so the filename rule passes
+  }));
   return {
     entities: new Map(loaded.map((le) => [le.entity.id, le])),
     sources: new Map((opts.sources ?? []).map((s) => [s.id, s])),
     agents: new Map((opts.agents ?? []).map((a) => [a.id, a])),
     frameworks: new Map((opts.frameworks ?? []).map((f) => [f.id, f])),
     stories: new Map(loadedStories.map((ls) => [ls.story.id, ls])),
+    eras: new Map(loadedEras.map((le) => [le.era.id, le])),
+  };
+}
+
+function era(over: Partial<Era> & { id: string }): Era {
+  return {
+    type: "era",
+    title: "T",
+    hook: "H",
+    from: -1000,
+    to: -900,
+    dating: "traditional",
+    order: 1,
+    ...over,
   };
 }
 
@@ -46,7 +66,7 @@ function claim(over: Partial<Claim> = {}): Claim {
   };
 }
 
-function person(id: string, claims: Claim[] = []): Entity {
+function person(id: string, claims: Claim[] = [], over: Partial<Entity> = {}): Entity {
   return {
     type: "person",
     id,
@@ -57,7 +77,9 @@ function person(id: string, claims: Claim[] = []): Entity {
     relationships: [],
     traditions: [],
     externalIds: { wikidata: "Q1" },
-  };
+    eras: [],
+    ...over,
+  } as Entity;
 }
 
 function event(id: string): Entity {
@@ -72,6 +94,7 @@ function event(id: string): Entity {
     lane: "israelites",
     participants: [],
     date: { default: { from: -1000, to: -900 } },
+    eras: [],
   };
 }
 
@@ -155,6 +178,7 @@ describe("lintKnowledgeBase", () => {
         default: { from: -1000, to: -900 },
         byFramework: { ghost: { from: -1000, to: -900 } },
       },
+      eras: [],
     };
     const kb = kbFrom({ entities: [event, person("lane1")] });
     expect(errors(kb).some((i) => /event "e1" byFramework key "ghost" not found/.test(i.message))).toBe(true);
@@ -169,6 +193,7 @@ describe("lintKnowledgeBase", () => {
       summary: "s",
       claims: [],
       relationships: [],
+      eras: [],
     };
     const kb = kbFrom({ entities: [place] });
     const issues = lintKnowledgeBase(kb);
@@ -283,9 +308,86 @@ describe("lintKnowledgeBase", () => {
       claims: [],
       relationships: [],
       externalIds: { wikidata: "Q1" },
+      eras: [],
       modernIdentification: claim({ id: "pl-modern" }), // no assertedBy
     };
     const kb = kbFrom({ entities: [place] });
     expect(errors(kb).some((i) => /claim "pl-modern" missing assertedBy/.test(i.message))).toBe(true);
+  });
+
+  // ---- eras (spine) ----
+  it("passes a well-formed set of eras with no era errors", () => {
+    const kb = kbFrom({
+      eras: [
+        era({ id: "judges", from: -1200, to: -1020, order: 1 }),
+        era({ id: "united-monarchy", from: -1020, to: -930, order: 2 }),
+      ],
+    });
+    expect(errors(kb).filter((i) => i.entity === "judges" || i.entity === "united-monarchy")).toEqual([]);
+    expect(warnings(kb).some((i) => /overlap/.test(i.message))).toBe(false);
+  });
+
+  it("errors on an era id that does not match its filename", () => {
+    const kb = kbFrom({ eras: [] });
+    kb.eras.set("judges", {
+      era: era({ id: "judges" }),
+      body: "",
+      filePath: "different-name.mdx",
+    });
+    expect(errors(kb).some((i) => /era id "judges" does not match filename "different-name"/.test(i.message))).toBe(true);
+  });
+
+  it("errors on two eras sharing an order value", () => {
+    const kb = kbFrom({
+      eras: [
+        era({ id: "judges", from: -1200, to: -1020, order: 1 }),
+        era({ id: "united-monarchy", from: -1020, to: -930, order: 1 }),
+      ],
+    });
+    expect(errors(kb).some((i) => /duplicate era order 1/.test(i.message))).toBe(true);
+  });
+
+  it("errors on an era byFramework key that is not registered", () => {
+    const kb = kbFrom({
+      eras: [era({ id: "judges", byFramework: { ghost: { from: -1200, to: -1020 } } })],
+    });
+    expect(errors(kb).some((i) => /era "judges" byFramework key "ghost" not found/.test(i.message))).toBe(true);
+  });
+
+  it("errors on an entity eras override tag that does not resolve", () => {
+    const kb = kbFrom({
+      entities: [person("gideon", [], { eras: ["ghost-era"] })],
+      eras: [era({ id: "judges" })],
+    });
+    expect(errors(kb).some((i) => /entity "gideon" era tag "ghost-era" not found/.test(i.message))).toBe(true);
+  });
+
+  it("passes when an entity eras override tag resolves to a loaded era", () => {
+    const kb = kbFrom({
+      entities: [person("gideon", [], { eras: ["judges"] })],
+      eras: [era({ id: "judges" })],
+    });
+    expect(errors(kb).some((i) => /era tag/.test(i.message))).toBe(false);
+  });
+
+  it("warns on two eras whose default ranges overlap by more than 50% of the smaller", () => {
+    const kb = kbFrom({
+      eras: [
+        era({ id: "big", from: -1200, to: -1000, order: 1 }),   // span 200
+        era({ id: "small", from: -1150, to: -1050, order: 2 }),  // span 100, fully inside big
+      ],
+    });
+    expect(warnings(kb).some((i) => /overlap/.test(i.message))).toBe(true);
+    expect(errors(kb).filter((i) => i.entity === "big" || i.entity === "small")).toEqual([]);
+  });
+
+  it("does not warn on adjacent eras that touch only at their boundary", () => {
+    const kb = kbFrom({
+      eras: [
+        era({ id: "a", from: -1200, to: -1020, order: 1 }),
+        era({ id: "b", from: -1020, to: -930, order: 2 }),
+      ],
+    });
+    expect(warnings(kb).some((i) => /overlap/.test(i.message))).toBe(false);
   });
 });

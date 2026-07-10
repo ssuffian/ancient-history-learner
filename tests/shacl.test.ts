@@ -26,6 +26,7 @@ const david: Entity = {
   claims: [davidClaim],
   relationships: [],
   traditions: [],
+  eras: [],
 };
 
 const davidLE: LoadedEntity = { entity: david, body: "", filePath: "david.mdx" };
@@ -39,6 +40,7 @@ const fixtureKB = (): KnowledgeBase => ({
   agents: new Map([["mccarter-1980", scholar]]),
   frameworks: new Map(),
   stories: new Map(),
+  eras: new Map(),
 });
 
 // A well-formed dataset object (deep clone so tests can mutate freely).

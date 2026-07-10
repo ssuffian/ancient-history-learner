@@ -24,6 +24,7 @@ function fixture(): KnowledgeBase {
     summary: "The people of Israel.",
     claims: [],
     relationships: [],
+    eras: [],
   };
   const david: Entity = {
     type: "person",
@@ -33,6 +34,7 @@ function fixture(): KnowledgeBase {
     summary: "Shepherd king.",
     tagline: "The shepherd who became king.",
     traditions: [],
+    eras: [],
     claims: [
       {
         id: "david-claim-1",
@@ -69,6 +71,7 @@ function fixture(): KnowledgeBase {
     coordinates: { lat: 32.056, lng: 35.289 },
     region: "Ephraim",
     externalIds: { pleiades: "678391" },
+    eras: [],
     modernIdentification: {
       id: "shiloh-mid",
       statement: "Identified with Khirbet Seilun.",
@@ -100,6 +103,7 @@ function fixture(): KnowledgeBase {
     summary: "Unlocated.",
     claims: [],
     relationships: [],
+    eras: [],
   };
   const eventEarly: Entity = {
     type: "event",
@@ -112,6 +116,7 @@ function fixture(): KnowledgeBase {
     participants: ["david", "israelites"],
     place: "shiloh",
     relationships: [],
+    eras: [],
     claims: [
       {
         statement: "Weak claim.",
@@ -142,6 +147,7 @@ function fixture(): KnowledgeBase {
     lane: "israelites",
     participants: ["david"],
     relationships: [],
+    eras: [],
     claims: [],
   };
 
@@ -162,7 +168,7 @@ function fixture(): KnowledgeBase {
     ["high-chronology", { id: "high-chronology", label: "High Chronology", description: "..." }],
   ]);
 
-  return { entities, sources, agents, frameworks, stories: new Map() };
+  return { entities, sources, agents, frameworks, stories: new Map(), eras: new Map() };
 }
 
 describe("buildTimeline", () => {
@@ -488,6 +494,7 @@ describe("meanwhileAt", () => {
       summary: "A neighboring people with no events.",
       claims: [],
       relationships: [],
+      eras: [],
     };
     kb.entities.set(moabites.id, {
       entity: moabites,

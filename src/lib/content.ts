@@ -2,16 +2,18 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import matter from "gray-matter";
 import * as yaml from "js-yaml";
-import { Agent, Entity, Framework, Source, Story } from "./schema";
+import { Agent, Entity, Era, Framework, Source, Story } from "./schema";
 
 export interface LoadedEntity { entity: Entity; body: string; filePath: string; }
 export interface LoadedStory { story: Story; body: string; filePath: string; }
+export interface LoadedEra { era: Era; body: string; filePath: string; }
 export interface KnowledgeBase {
   entities: Map<string, LoadedEntity>;
   sources: Map<string, Source>;
   agents: Map<string, Agent>;
   frameworks: Map<string, Framework>;
   stories: Map<string, LoadedStory>;
+  eras: Map<string, LoadedEra>;
 }
 
 const DIR_TYPE: Record<string, string> = {
@@ -35,6 +37,7 @@ export async function loadKnowledgeBase(root = process.cwd()): Promise<Knowledge
   const agents = new Map<string, Agent>();
   const frameworks = new Map<string, Framework>();
   const stories = new Map<string, LoadedStory>();
+  const eras = new Map<string, LoadedEra>();
 
   for (const [dir, expectedType] of Object.entries(DIR_TYPE)) {
     for (const file of await listFiles(path.join(contentRoot, dir), ".mdx")) {
@@ -84,5 +87,16 @@ export async function loadKnowledgeBase(root = process.cwd()): Promise<Knowledge
     stories.set(story.id, { story, body: content.trim(), filePath: file });
   }
 
-  return { entities, sources, agents, frameworks, stories };
+  for (const file of await listFiles(path.join(contentRoot, "eras"), ".mdx")) {
+    const raw = await fs.readFile(file, "utf8");
+    const { data, content } = matter(raw);
+    const parsed = Era.safeParse(data);
+    if (!parsed.success) throw new Error(`Invalid era in ${file}:\n${parsed.error.message}`);
+    const era = parsed.data;
+    if (eras.has(era.id))
+      throw new Error(`Duplicate era id "${era.id}" in ${file}`);
+    eras.set(era.id, { era, body: content.trim(), filePath: file });
+  }
+
+  return { entities, sources, agents, frameworks, stories, eras };
 }

@@ -9,6 +9,7 @@ import {
   Framework,
   ExternalIds,
   Story,
+  Era,
 } from "@/lib/schema";
 
 describe("schema", () => {
@@ -203,6 +204,81 @@ describe("schema", () => {
     });
     expect(ok.cast[0].role).toBe("hero");
     expect(ok.scenes).toEqual(["s1", "s2"]);
+  });
+
+  it("parses a valid era and defaults byFramework as undefined", () => {
+    const e = Era.parse({
+      type: "era",
+      id: "judges",
+      title: "The Judges",
+      hook: "Cycles of apostasy and deliverance.",
+      from: -1200,
+      to: -1020,
+      dating: "traditional",
+      order: 2,
+    });
+    expect(e.type).toBe("era");
+    expect(e.from).toBe(-1200);
+    expect(e.to).toBe(-1020);
+    expect(e.byFramework).toBeUndefined();
+  });
+
+  it("rejects an era where from > to", () => {
+    expect(() =>
+      Era.parse({
+        type: "era",
+        id: "x",
+        title: "X",
+        hook: "h",
+        from: -900,
+        to: -1000,
+        dating: "anchored",
+        order: 1,
+      }),
+    ).toThrow();
+  });
+
+  it("rejects an era with a bad dating value", () => {
+    expect(() =>
+      Era.parse({
+        type: "era",
+        id: "x",
+        title: "X",
+        hook: "h",
+        from: -1000,
+        to: -900,
+        dating: "legendary",
+        order: 1,
+      }),
+    ).toThrow();
+  });
+
+  it("accepts byFramework date ranges on an era", () => {
+    const e = Era.parse({
+      type: "era",
+      id: "united-monarchy",
+      title: "The United Monarchy",
+      hook: "Saul, David, Solomon.",
+      from: -1050,
+      to: -930,
+      byFramework: { "low-chronology": { from: -1000, to: -900 } },
+      dating: "debated",
+      order: 3,
+    });
+    expect(e.byFramework?.["low-chronology"]).toEqual({ from: -1000, to: -900 });
+  });
+
+  it("accepts an eras override array on an entity and defaults it to empty", () => {
+    const withEras = Entity.parse({
+      type: "person",
+      id: "gideon",
+      name: "Gideon",
+      summary: "A judge.",
+      eras: ["judges"],
+    });
+    expect(withEras.type === "person" && withEras.eras).toEqual(["judges"]);
+    const without = Entity.parse({ type: "person", id: "saul", name: "Saul", summary: "King." });
+    expect(without.eras).toEqual([]);
   });
 
   it("parses a source with agent and externalIds", () => {

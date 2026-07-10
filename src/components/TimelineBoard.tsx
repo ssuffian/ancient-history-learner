@@ -259,7 +259,7 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
             <button
               type="button"
               onClick={() => setActiveEra(null)}
-              className="inline-flex items-center rounded-full border border-limestone-line px-3 py-1 text-sm text-foreground/70 transition-colors hover:bg-foreground/5"
+              className="inline-flex items-center rounded-full border border-[var(--limestone-line)] px-3 py-1 text-sm text-foreground/70 transition-colors hover:bg-foreground/5"
             >
               Clear era ✕
             </button>
@@ -597,7 +597,7 @@ function ChipButton({
         "rounded-full border px-3 py-1 text-sm transition-colors",
         active
           ? "border-lapis bg-lapis/10 text-lapis"
-          : "border-limestone-line text-foreground/70 hover:bg-foreground/5",
+          : "border-[var(--limestone-line)] text-foreground/70 hover:bg-foreground/5",
       )}
     >
       {children}

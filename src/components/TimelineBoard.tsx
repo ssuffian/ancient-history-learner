@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import type { TimelineEvent, TimelineProjection } from "@/lib/projections/types";
 import { meanwhileAt } from "@/lib/projections/build";
 import { formatYear } from "@/lib/format";
+import { DATING_HATCH, datingIsUncertain } from "@/lib/dating";
 import { cn } from "@/lib/utils";
 import { FigureFrame } from "@/components/FigureFrame";
 import { Drawer } from "@/components/Drawer";
@@ -59,16 +60,34 @@ const PX_PER_YEAR = 4;
 const MIN_PLOT_WIDTH = 640;
 const TICK_STEP = 100;
 const LABEL_COL = 148;
+const ERA_BAND_HEIGHT = 26;
+
+/** Active [from,to] for an era under the current framework (default otherwise). */
+function eraRange(
+  era: TimelineProjection["eras"][number],
+  framework: string | null,
+): { from: number; to: number } {
+  if (framework && era.byFramework?.[framework]) return era.byFramework[framework];
+  return { from: era.from, to: era.to };
+}
 
 export function TimelineBoard({ projection }: { projection: TimelineProjection }) {
-  const { lanes, events, frameworks } = projection;
+  const { lanes, events, frameworks, eras } = projection;
   const searchParams = useSearchParams();
 
   const frameworkIds = useMemo(() => new Set(frameworks.map((f) => f.id)), [frameworks]);
+  const eraIds = useMemo(() => new Set(eras.map((e) => e.id)), [eras]);
 
   const [framework, setFramework] = useState<string | null>(() => {
     const fw = searchParams.get("fw");
     return fw && frameworkIds.has(fw) ? fw : null;
+  });
+
+  // The era the axis is zoomed to (null = the full events-extent default).
+  // Seeded from `?era=` so home / era pages can deep-link a zoomed timeline.
+  const [activeEra, setActiveEra] = useState<string | null>(() => {
+    const e = searchParams.get("era");
+    return e && eraIds.has(e) ? e : null;
   });
 
   // Raw cursor year from the URL; clamped to the live domain below. `null` =
@@ -94,21 +113,32 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
 
   const trackRef = useRef<SVGRectElement>(null);
 
-  // Axis domain: min/max across ALL events under the active framework, so the
-  // scale stays stable when filters hide events. Padded so end bars aren't flush.
+  // Axis domain. Default: min/max across ALL events under the active framework,
+  // so the scale stays stable when filters hide events. When zoomed to an era,
+  // the domain is that era's active-framework range instead. Padded either way
+  // so end bars aren't flush.
   const { domainMin, domainMax } = useMemo(() => {
-    if (events.length === 0) return { domainMin: -1000, domainMax: -900 };
-    let lo = Infinity;
-    let hi = -Infinity;
-    for (const e of events) {
-      const r = rangeFor(e, framework);
-      lo = Math.min(lo, r.from);
-      hi = Math.max(hi, r.to);
+    const era = activeEra ? eras.find((e) => e.id === activeEra) : undefined;
+    let lo: number;
+    let hi: number;
+    if (era) {
+      const r = eraRange(era, framework);
+      lo = r.from;
+      hi = r.to;
+    } else {
+      if (events.length === 0) return { domainMin: -1000, domainMax: -900 };
+      lo = Infinity;
+      hi = -Infinity;
+      for (const e of events) {
+        const r = rangeFor(e, framework);
+        lo = Math.min(lo, r.from);
+        hi = Math.max(hi, r.to);
+      }
     }
     const span = Math.max(hi - lo, 1);
     const pad = Math.max(10, Math.round(span * 0.05));
     return { domainMin: lo - pad, domainMax: hi + pad };
-  }, [events, framework]);
+  }, [events, framework, activeEra, eras]);
 
   const cursor = rawCursor == null ? null : clamp(rawCursor, domainMin, domainMax);
 
@@ -122,9 +152,11 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
     else params.set("at", String(cursor));
     if (framework == null) params.delete("fw");
     else params.set("fw", framework);
+    if (activeEra == null) params.delete("era");
+    else params.set("era", activeEra);
     const qs = params.toString();
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
-  }, [cursor, framework]);
+  }, [cursor, framework, activeEra]);
 
   const plotWidth = Math.max(
     MIN_PLOT_WIDTH,
@@ -138,12 +170,29 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
     ticks.push(y);
   }
 
+  const activeEraObj = activeEra ? (eras.find((e) => e.id === activeEra) ?? null) : null;
+
+  // Era band segments: eras intersecting the CURRENT domain, clipped at the
+  // edges and positioned with the same xFor as the bars beneath them.
+  const bandSegments = eras.flatMap((era) => {
+    const r = eraRange(era, framework);
+    if (r.to <= domainMin || r.from >= domainMax) return [];
+    const left = xFor(Math.max(r.from, domainMin));
+    const width = Math.max(2, xFor(Math.min(r.to, domainMax)) - left);
+    return [{ id: era.id, title: era.title, dating: era.dating, left, width }];
+  });
+
   const laneIndex = useMemo(() => new Map(lanes.map((l, i) => [l.id, i])), [lanes]);
   const visibleEvents = events.filter(
     (e) => !hiddenProv.has(e.provenance) && !hiddenCert.has(e.certainty),
   );
 
-  const svgHeight = AXIS_HEIGHT + lanes.length * LANE_HEIGHT + 8;
+  // The era band occupies a strip above the axis; the axis + lanes are shifted
+  // down by it. Zero when the projection carries no eras (band + label header
+  // both vanish and the tablet renders exactly as before).
+  const bandH = eras.length > 0 ? ERA_BAND_HEIGHT : 0;
+  const toggleEra = (id: string) => setActiveEra((cur) => (cur === id ? null : id));
+  const svgHeight = bandH + AXIS_HEIGHT + lanes.length * LANE_HEIGHT + 8;
 
   const selected = selectedId ? (events.find((e) => e.id === selectedId) ?? null) : null;
 
@@ -192,6 +241,30 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
             </ChipButton>
           ))}
         </div>
+        {activeEraObj && (
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="eyebrow mr-1">Zoomed to era</span>
+            <span
+              data-era-zoom={activeEraObj.id}
+              className={cn(
+                "inline-flex items-center rounded-sm border px-2 py-0.5 text-sm",
+                datingIsUncertain(activeEraObj.dating)
+                  ? "border-bronze/40 text-bronze"
+                  : "border-lapis/50 text-lapis",
+              )}
+              style={datingIsUncertain(activeEraObj.dating) ? DATING_HATCH : undefined}
+            >
+              {activeEraObj.title}
+            </span>
+            <button
+              type="button"
+              onClick={() => setActiveEra(null)}
+              className="inline-flex items-center rounded-full border border-limestone-line px-3 py-1 text-sm text-foreground/70 transition-colors hover:bg-foreground/5"
+            >
+              Clear era ✕
+            </button>
+          </div>
+        )}
         <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
           <FilterGroup
             title="Provenance"
@@ -234,6 +307,14 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
             style={{ width: LABEL_COL }}
             aria-hidden={false}
           >
+            {eras.length > 0 && (
+              <div
+                className="flex items-center px-3"
+                style={{ height: ERA_BAND_HEIGHT }}
+              >
+                <span className="eyebrow text-[0.5625rem] text-limestone/55">Eras</span>
+              </div>
+            )}
             <div style={{ height: AXIS_HEIGHT }} />
             {lanes.map((lane) => (
               <div
@@ -271,6 +352,62 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
                 onClick={(e) => setRawCursor(yearAtClientX(e.clientX))}
               />
 
+              {/* Era band — named spans across the current domain, clipped at
+                  the edges, clickable to zoom the axis to that era (toggles). */}
+              {bandH > 0 && (
+                <g data-era-band="" className="text-limestone">
+                  {bandSegments.map((seg) => {
+                    const uncertain = datingIsUncertain(seg.dating);
+                    const isActive = seg.id === activeEra;
+                    return (
+                      <g
+                        key={seg.id}
+                        className="cursor-pointer"
+                        role="button"
+                        tabIndex={0}
+                        aria-label={`Zoom to era: ${seg.title}`}
+                        data-era-segment={seg.id}
+                        data-dating={seg.dating}
+                        onClick={() => toggleEra(seg.id)}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            toggleEra(seg.id);
+                          }
+                        }}
+                      >
+                        <title>{seg.title}</title>
+                        <rect
+                          x={seg.left}
+                          y={3}
+                          width={seg.width}
+                          height={ERA_BAND_HEIGHT - 6}
+                          rx={3}
+                          fill="currentColor"
+                          fillOpacity={isActive ? 0.28 : uncertain ? 0.08 : 0.16}
+                          stroke={isActive ? "var(--lapis)" : "currentColor"}
+                          strokeOpacity={isActive ? 1 : 0.4}
+                          strokeWidth={isActive ? 2 : 1}
+                          strokeDasharray={uncertain ? "4 3" : undefined}
+                        />
+                        <text
+                          x={seg.left + seg.width / 2}
+                          y={ERA_BAND_HEIGHT / 2}
+                          textAnchor="middle"
+                          dominantBaseline="central"
+                          className="pointer-events-none fill-limestone/80 font-prose"
+                          fontSize={10}
+                        >
+                          {seg.title}
+                        </text>
+                      </g>
+                    );
+                  })}
+                </g>
+              )}
+
+              {/* Axis + lanes + bars + cursor, shifted below the era band. */}
+              <g transform={`translate(0, ${bandH})`}>
               {/* Axis ticks (mono labels) + lane separators. */}
               <g className="text-limestone/45">
                 {lanes.map((lane, i) => {
@@ -295,7 +432,7 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
                         x1={x}
                         y1={AXIS_HEIGHT - 6}
                         x2={x}
-                        y2={svgHeight}
+                        y2={svgHeight - bandH}
                         stroke="currentColor"
                         strokeOpacity={0.12}
                       />
@@ -375,7 +512,7 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
                     x1={xFor(cursor)}
                     y1={AXIS_HEIGHT - 10}
                     x2={xFor(cursor)}
-                    y2={svgHeight}
+                    y2={svgHeight - bandH}
                     stroke="var(--lapis)"
                     strokeWidth={1.5}
                   />
@@ -405,6 +542,7 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
                   </g>
                 </g>
               )}
+              </g>
             </svg>
           </div>
         </div>

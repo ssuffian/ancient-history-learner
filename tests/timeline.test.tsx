@@ -70,6 +70,22 @@ const fixture: TimelineProjection = {
   eras: [],
 };
 
+// A projection carrying an era whose range extends past the events' extent, so
+// zooming to it reveals a tick ("900 BCE") the default domain never shows.
+const eraFixture: TimelineProjection = {
+  ...fixture,
+  eras: [
+    {
+      id: "monarchy",
+      title: "United Monarchy",
+      from: -1000,
+      to: -850,
+      dating: "anchored",
+      order: 1,
+    },
+  ],
+};
+
 // Mirror the board's axis-domain math so tests can translate a target year into
 // a click x-coordinate. Kept in lockstep with TimelineBoard's domain padding.
 function domainOf(events: TimelineEvent[], framework: string | null) {
@@ -191,5 +207,47 @@ describe("TimelineBoard", () => {
     // "Open profile →" → /events/<id>
     const profileLink = within(dialog).getByRole("link", { name: /open profile/i });
     expect(profileLink.getAttribute("href")).toBe("/events/david-anointed");
+  });
+
+  it("renders no era band when the projection carries no eras", () => {
+    const { container } = render(<TimelineBoard projection={fixture} />);
+    expect(container.querySelector("[data-era-band]")).toBeNull();
+  });
+
+  it("draws an era band segment when eras are present", () => {
+    const { container } = render(<TimelineBoard projection={eraFixture} />);
+    expect(container.querySelector("[data-era-band]")).toBeTruthy();
+    expect(container.querySelector('[data-era-segment="monarchy"]')).toBeTruthy();
+  });
+
+  it("arriving with ?era= zooms the axis to the era's range", () => {
+    // Default domain (events -1100..-1005) never reaches -900.
+    const { unmount } = render(<TimelineBoard projection={eraFixture} />);
+    expect(screen.queryByText("900 BCE")).toBeNull();
+    unmount();
+
+    // Zoomed to the monarchy era (-1000..-850) → the -900 tick appears, and the
+    // "Zoomed to era" affordance is shown.
+    mockSearch = "era=monarchy";
+    render(<TimelineBoard projection={eraFixture} />);
+    expect(screen.getByText("900 BCE")).toBeTruthy();
+    expect(document.querySelector('[data-era-zoom="monarchy"]')).toBeTruthy();
+  });
+
+  it("clicking the band segment zooms, and 'Clear era' restores the default", () => {
+    const { container } = render(<TimelineBoard projection={eraFixture} />);
+    // Not zoomed yet.
+    expect(screen.queryByText("900 BCE")).toBeNull();
+    expect(document.querySelector('[data-era-zoom="monarchy"]')).toBeNull();
+
+    // Click the band segment → zoom in.
+    fireEvent.click(container.querySelector('[data-era-segment="monarchy"]')!);
+    expect(screen.getByText("900 BCE")).toBeTruthy();
+    expect(document.querySelector('[data-era-zoom="monarchy"]')).toBeTruthy();
+
+    // Clear era → back to the events-extent default.
+    fireEvent.click(screen.getByRole("button", { name: /clear era/i }));
+    expect(screen.queryByText("900 BCE")).toBeNull();
+    expect(document.querySelector('[data-era-zoom="monarchy"]')).toBeNull();
   });
 });

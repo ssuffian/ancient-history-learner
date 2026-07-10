@@ -2,8 +2,32 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen } from "@testing-library/react";
 import { HomeHero, HOME_TITLE, type Lens } from "@/components/HomeHero";
+import type { EraSpineSegment } from "@/lib/projections/types";
 
 afterEach(cleanup);
+
+const spine: EraSpineSegment[] = [
+  {
+    id: "patriarchs",
+    title: "The Patriarchs",
+    hook: "Promises to a wandering family.",
+    from: -1900,
+    to: -1500,
+    dating: "traditional",
+    order: 1,
+    counts: { people: 2, peoples: 1, places: 1, events: 1, stories: 0 },
+  },
+  {
+    id: "roman",
+    title: "Roman Judaea",
+    hook: "An eagle over the Temple.",
+    from: -63,
+    to: 135,
+    dating: "anchored",
+    order: 2,
+    counts: { people: 0, peoples: 0, places: 0, events: 0, stories: 0 },
+  },
+];
 
 const lenses: Lens[] = [
   {
@@ -75,5 +99,22 @@ describe("HomeHero", () => {
     expect(screen.getByText(/7 places/)).toBeTruthy();
     expect(screen.getByText(/14 events/)).toBeTruthy();
     expect(screen.getByText(/10 stories/)).toBeTruthy();
+  });
+
+  it("leads with the era spine (links to every era) when a spine is supplied", () => {
+    render(<HomeHero counts={counts} lenses={lenses} spine={spine} />);
+    const nav = screen.getByRole("navigation", { name: /eras/i });
+    expect(nav).toBeTruthy();
+    expect(
+      screen.getByRole("link", { name: /The Patriarchs/ }).getAttribute("href"),
+    ).toBe("/eras/patriarchs");
+    expect(
+      screen.getByRole("link", { name: /Roman Judaea/ }).getAttribute("href"),
+    ).toBe("/eras/roman");
+  });
+
+  it("renders no spine section when no eras are present", () => {
+    render(<HomeHero counts={counts} lenses={lenses} spine={[]} />);
+    expect(screen.queryByRole("navigation", { name: /eras/i })).toBeNull();
   });
 });

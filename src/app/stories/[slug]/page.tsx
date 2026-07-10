@@ -7,6 +7,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { SceneCard } from "@/components/SceneCard";
 import { CastCard } from "@/components/CastCard";
 import { StoryCard } from "@/components/StoryCard";
+import { EraChips } from "@/components/EraChip";
 
 export async function generateStaticParams() {
   const kb = await loadKnowledgeBase(process.cwd());
@@ -36,7 +37,12 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-10 sm:py-14 space-y-12">
-      <PageHeader eyebrow="Story" title={story.title} tagline={story.hook} />
+      <PageHeader
+        eyebrow="Story"
+        title={story.title}
+        tagline={story.hook}
+        meta={story.eras.length > 0 ? <EraChips eras={story.eras} /> : undefined}
+      />
 
       {story.cast.length > 0 && (
         <section aria-labelledby="cast">

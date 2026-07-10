@@ -1,4 +1,6 @@
 import Link from "next/link";
+import type { EraSpineSegment } from "@/lib/projections/types";
+import { EraSpine } from "@/components/EraSpine";
 
 /** A single clickable example question/story inside a lens card. */
 export interface LensExample {
@@ -35,24 +37,36 @@ export const HOME_TITLE = "Ask the Iron Age.";
  * it renders in the static server component and is trivially testable. All data
  * — counts and every example link — is computed by the page from real content.
  */
-export function HomeHero({ counts, lenses }: { counts: HomeCounts; lenses: Lens[] }) {
+export function HomeHero({
+  counts,
+  lenses,
+  spine = [],
+}: {
+  counts: HomeCounts;
+  lenses: Lens[];
+  spine?: EraSpineSegment[];
+}) {
   return (
     <>
       {/* Hero — what the site IS, in display type, plus a real breadth line. */}
       <section className="max-w-4xl space-y-6">
-        <p className="eyebrow">Israel · ~1200–930 BCE</p>
+        <p className="eyebrow">Israel · from the patriarchs to Rome</p>
         <h1 className="font-display text-4xl font-semibold leading-[1.03] tracking-tight text-balance sm:text-6xl">
           {HOME_TITLE}
         </h1>
         <p className="prose-editorial text-foreground/80">
-          Every person, place, and moment from the judges to the kings — the stories
-          cross-examined by archaeology, rival chronologies, and four traditions.
+          Every person, place, and moment across two thousand years — start anywhere
+          in time and follow the thread, cross-examined by archaeology, rival
+          chronologies, and four traditions.
         </p>
         <p className="font-prose text-sm text-foreground/60">
           {counts.people} people · {counts.places} places · {counts.events} events ·{" "}
           {counts.stories} stories
         </p>
       </section>
+
+      {/* The spine leads: every era as a doorway, before the lens cards. */}
+      <EraSpine spine={spine} />
 
       {/* Three lens cards — the primary entry. Each lists real example links. */}
       <section aria-label="Three ways in" className="grid gap-4 sm:grid-cols-3">

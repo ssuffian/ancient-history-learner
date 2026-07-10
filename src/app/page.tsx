@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
-import { buildTimeline } from "@/lib/projections/build";
+import { buildTimeline, buildSpine, computeEraMembership } from "@/lib/projections/build";
 import type { EntityType } from "@/lib/schema";
 import { EntityCard } from "@/components/EntityCard";
 import { HomeHero, type Lens, type LensExample } from "@/components/HomeHero";
@@ -35,6 +35,7 @@ export default async function Home() {
   const kb = await loadKnowledgeBase(process.cwd());
   const g = buildGraph(kb);
   const timeline = buildTimeline(kb, g);
+  const spine = buildSpine(kb, computeEraMembership(kb, g));
   const stories = [...kb.stories.values()].slice(0, 6);
 
   // Meanwhile: resolve each event's start year from the projection (not the KB
@@ -92,7 +93,7 @@ export default async function Home() {
 
   return (
     <main className="mx-auto max-w-6xl px-4 py-12 sm:py-16 space-y-20">
-      <HomeHero counts={counts} lenses={lenses} />
+      <HomeHero counts={counts} lenses={lenses} spine={spine} />
 
       {/* Featured stories — only when there are any. */}
       {stories.length > 0 && (

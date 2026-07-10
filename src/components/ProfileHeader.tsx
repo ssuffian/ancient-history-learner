@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { Profile } from "@/lib/projections/types";
 import { externalIdToIri, type ExternalIdKind } from "@/lib/ontology/context";
 import { PageHeader } from "./PageHeader";
+import { EraChips } from "./EraChip";
 
 const AUTHORITY_LABEL: Record<string, string> = {
   pleiades: "Pleiades",
@@ -67,6 +68,7 @@ export function ProfileHeader({
       meta={
         <>
           {meta}
+          <EraChips eras={profile.eras} />
           <ExternalIdChips externalIds={profile.externalIds} />
         </>
       }

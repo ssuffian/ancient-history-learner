@@ -1,5 +1,6 @@
 import type { KnowledgeBase } from "./content";
 import type { Graph } from "./graph";
+import { CONCEPTS, CONCEPT_KEYS, type ConceptTarget } from "./concepts";
 
 /** The type tags a search hit can carry — entity types plus the two editorial
  *  packagings (stories, eras). */
@@ -151,4 +152,149 @@ export function searchDocs(docs: SearchDoc[], query: string): SearchDoc[] {
     if (alt.length > 0) return alt;
   }
   return primary;
+}
+
+// ---------------------------------------------------------------------------
+// Concept aliases, fuzzy "did you mean", and empty-state suggestions.
+//
+// These layer ON TOP of searchDocs (which stays a pure literal ranker) so the
+// tiered/plural-fallback behaviour above is never disturbed. The palette calls
+// runSearch; the tiers above and their tests keep calling searchDocs directly.
+// ---------------------------------------------------------------------------
+
+/** Title-case a normalized term for display: "ten commandments" → "Ten Commandments". */
+function titleCase(s: string): string {
+  return s.replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+/** Levenshtein edit distance (hand-rolled — no dependency). Bounded by `max`:
+ *  once every cell in a row exceeds `max` the strings can't converge, so we
+ *  bail early with `max + 1` (any value the caller reads as "too far"). */
+function editDistance(a: string, b: string, max = Infinity): number {
+  if (a === b) return 0;
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const curr = [i];
+    let rowMin = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      const d = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
+      curr[j] = d;
+      if (d < rowMin) rowMin = d;
+    }
+    if (rowMin > max) return max + 1;
+    prev = curr;
+  }
+  return prev[b.length];
+}
+
+/** A concept hit: the alias the visitor typed resolved to real KB docs. */
+export interface ConceptHit {
+  /** Display form of the matched alias, e.g. "Passover". */
+  term: string;
+  /** Plain-words destination shown after the arrow, e.g. "The Exodus". */
+  note: string;
+  docs: SearchDoc[];
+}
+
+/** A fuzzy correction offered when nothing matched literally or by concept. */
+export interface FuzzyHit {
+  /** The corrected term to surface: "Did you mean — {term}". */
+  term: string;
+  /** Set when the correction landed on a concept alias. */
+  note?: string;
+  docs: SearchDoc[];
+}
+
+/** The full palette result: literal hits plus concept / did-you-mean / empty-state layers. */
+export interface SearchResult {
+  /** Literal tiered hits (may be empty). */
+  results: SearchDoc[];
+  /** Present when the whole query exactly matched a curated concept alias. */
+  concept?: ConceptHit;
+  /** Present when results+concept were empty and a fuzzy match (≤2 edits) was found. */
+  didYouMean?: FuzzyHit;
+  /** Nearest-by-distance docs for the dead-end empty state (≤5). */
+  suggestions: SearchDoc[];
+}
+
+/** How many nearest suggestions the no-match empty state offers. */
+const SUGGESTION_COUNT = 5;
+/** Max edit distance for a fuzzy correction to count as "did you mean". */
+const FUZZY_MAX = 2;
+
+/** Resolve a concept target's ids to real docs, preserving map order and dropping
+ *  any id absent from this index (the corpus test guarantees they exist in the KB). */
+function conceptDocs(target: ConceptTarget, byId: Map<string, SearchDoc>): SearchDoc[] {
+  return target.ids.map((id) => byId.get(id)).filter((d): d is SearchDoc => d != null);
+}
+
+/** Best (smallest) edit distance from `q` to any of a doc's name/aka strings. */
+function docDistance(doc: SearchDoc, q: string): number {
+  let best = editDistance(q, normalize(doc.name), FUZZY_MAX);
+  for (const a of doc.aka) {
+    best = Math.min(best, editDistance(q, normalize(a), FUZZY_MAX));
+    if (best === 0) break;
+  }
+  return best;
+}
+
+/**
+ * Full search pipeline for the palette. Layers over {@link searchDocs}:
+ *
+ * 1. Literal tiered hits (exact/prefix/substring/aka + plural fallback).
+ * 2. Concept aliases: if the whole query exactly matches a curated everyday
+ *    term ("passover", "ten commandments"), its target docs are spliced in as a
+ *    distinct concept group at the top — regardless of literal hits.
+ * 3. Did-you-mean: only when steps 1–2 found nothing, a fuzzy pass (edit
+ *    distance ≤2 against names, akas, and concept keys) offers the nearest term.
+ * 4. Empty state: if even fuzzy comes up empty, the 5 nearest docs by distance
+ *    are offered as suggestions so the palette never dead-ends.
+ */
+export function runSearch(docs: SearchDoc[], query: string): SearchResult {
+  const q = normalize(query);
+  if (!q) return { results: [], suggestions: [] };
+
+  const byId = new Map(docs.map((d) => [d.id, d]));
+  const results = searchDocs(docs, query);
+
+  // Concept aliases fire on an exact whole-query match, even alongside literals.
+  const target = CONCEPTS[q];
+  const concept: ConceptHit | undefined = target
+    ? { term: titleCase(q), note: target.note, docs: conceptDocs(target, byId) }
+    : undefined;
+
+  if (results.length > 0 || (concept && concept.docs.length > 0)) {
+    return { results, concept, suggestions: [] };
+  }
+
+  // Dead end: rank every doc and every concept key by edit distance to the query.
+  const scoredDocs = docs
+    .map((doc) => ({ doc, dist: docDistance(doc, q) }))
+    .sort((a, b) => a.dist - b.dist || b.doc.importance - a.doc.importance);
+
+  // Nearest concept key (curated correction) and nearest doc, scored separately.
+  let conceptHit: { key: string; dist: number } | undefined;
+  for (const key of CONCEPT_KEYS) {
+    const dist = editDistance(q, key, FUZZY_MAX);
+    if (dist <= FUZZY_MAX && (!conceptHit || dist < conceptHit.dist)) {
+      conceptHit = { key, dist };
+    }
+  }
+  const topDoc = scoredDocs[0];
+  const docDist = topDoc && topDoc.dist <= FUZZY_MAX ? topDoc.dist : Infinity;
+
+  // A curated concept wins ties: "hannukah" is equidistant from "Hannah" and the
+  // "hanukkah" alias, and the festival is the intent worth surfacing.
+  let best: FuzzyHit | undefined;
+  if (conceptHit && conceptHit.dist <= docDist) {
+    const t = CONCEPTS[conceptHit.key];
+    best = { term: titleCase(conceptHit.key), note: t.note, docs: conceptDocs(t, byId) };
+  } else if (docDist !== Infinity) {
+    best = { term: topDoc.doc.name, docs: [topDoc.doc] };
+  }
+
+  const suggestions = scoredDocs.slice(0, SUGGESTION_COUNT).map((s) => s.doc);
+  return { results: [], didYouMean: best, suggestions };
 }

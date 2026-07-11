@@ -31,7 +31,7 @@ export function MeanwhilePanel({
       aria-label="Meanwhile"
       data-highlight={highlight ? "" : undefined}
       className={
-        "scroll-mt-6 space-y-4 rounded-sm border border-limestone-line bg-background/60 p-4 " +
+        "scroll-mt-6 space-y-4 rounded-sm border border-limestone-line bg-background p-4 shadow-lg " +
         "transition-shadow duration-500 data-[highlight]:ring-2 data-[highlight]:ring-lapis"
       }
     >

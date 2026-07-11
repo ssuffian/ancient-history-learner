@@ -215,8 +215,14 @@ export function TimelineBoard({
   const xFor = (year: number) =>
     ((year - domainMin) / (domainMax - domainMin)) * plotWidth;
 
+  // Adaptive tick step: the smallest "round" century multiple that keeps
+  // neighboring labels ≥ ~70px apart, so a fitted 2,000-year axis doesn't
+  // overprint its year labels.
+  const pxPerYear = plotWidth / (domainMax - domainMin);
+  const tickStep =
+    [TICK_STEP, 200, 250, 500, 1000].find((s) => s * pxPerYear >= 70) ?? 1000;
   const ticks: number[] = [];
-  for (let y = Math.ceil(domainMin / TICK_STEP) * TICK_STEP; y <= domainMax; y += TICK_STEP) {
+  for (let y = Math.ceil(domainMin / tickStep) * tickStep; y <= domainMax; y += tickStep) {
     ticks.push(y);
   }
 
@@ -262,16 +268,34 @@ export function TimelineBoard({
     let top = AXIS_HEIGHT;
     const rows = active.map((lane) => {
       const laneEvents = resolved.filter((r) => r.ev.laneId === lane.id);
-      const intervals = laneEvents.map(({ ev, from, to }) => {
+      // A label normally trails its bar; when that would run past the right
+      // edge of the plot it flips to the LEFT side instead of clipping. The
+      // collision interval covers bar + label on whichever side it sits.
+      const sided = laneEvents.map(({ ev, from, to }) => {
         const x = xFor(from);
         const barRight = Math.max(xFor(to), x + MIN_BAR_WIDTH);
         const labelPx = ev.name.length * LABEL_CHAR_PX + LABEL_PAD_PX;
-        return { from: x, to: barRight + labelPx };
+        const labelLeft = barRight + labelPx > plotWidth && x - labelPx >= 0;
+        return {
+          ev,
+          from,
+          to,
+          labelLeft,
+          interval: labelLeft
+            ? { from: x - labelPx, to: barRight }
+            : { from: x, to: barRight + labelPx },
+        };
       });
-      const rowIndex = assignRows(intervals);
+      const rowIndex = assignRows(sided.map((s) => s.interval));
       const rowCount = rowIndex.length ? Math.max(...rowIndex) + 1 : 1;
       const height = rowCount * SUBROW_HEIGHT + LANE_PAD;
-      const placed = laneEvents.map((r, i) => ({ ...r, row: rowIndex[i] }));
+      const placed = sided.map(({ ev, from, to, labelLeft }, i) => ({
+        ev,
+        from,
+        to,
+        labelLeft,
+        row: rowIndex[i],
+      }));
       const entry = { lane, top, height, placed };
       top += height;
       return entry;
@@ -516,16 +540,21 @@ export function TimelineBoard({
                           strokeWidth={isActive ? 2 : 1}
                           strokeDasharray={uncertain ? "4 3" : undefined}
                         />
-                        <text
-                          x={seg.left + seg.width / 2}
-                          y={ERA_BAND_HEIGHT / 2}
-                          textAnchor="middle"
-                          dominantBaseline="central"
-                          className="pointer-events-none fill-limestone/80 font-prose"
-                          fontSize={10}
-                        >
-                          {seg.title}
-                        </text>
+                        {/* Only letter a segment wide enough to hold its title
+                            — narrow eras keep the <title> tooltip instead of
+                            overprinting their neighbors. */}
+                        {seg.width > seg.title.length * 5.5 + 8 && (
+                          <text
+                            x={seg.left + seg.width / 2}
+                            y={ERA_BAND_HEIGHT / 2}
+                            textAnchor="middle"
+                            dominantBaseline="central"
+                            className="pointer-events-none fill-limestone/80 font-prose"
+                            fontSize={10}
+                          >
+                            {seg.title}
+                          </text>
+                        )}
                       </g>
                     );
                   })}
@@ -576,7 +605,7 @@ export function TimelineBoard({
                 {/* Event bars — ink density on basalt, stacked into sub-rows. */}
                 <g className="text-limestone">
                   {layout.rows.flatMap(({ lane, top, placed }) =>
-                    placed.map(({ ev, from, to, row }) => {
+                    placed.map(({ ev, from, to, row, labelLeft }) => {
                       const x = xFor(from);
                       const w = Math.max(MIN_BAR_WIDTH, xFor(to) - x);
                       const y =
@@ -614,8 +643,9 @@ export function TimelineBoard({
                             strokeDasharray={st.dashed ? "4 3" : undefined}
                           />
                           <text
-                            x={x + w + 6}
+                            x={labelLeft ? x - 6 : x + w + 6}
                             y={y + BAR_HEIGHT / 2}
+                            textAnchor={labelLeft ? "end" : "start"}
                             dominantBaseline="middle"
                             className="fill-limestone/85 font-prose"
                             fontSize={12}

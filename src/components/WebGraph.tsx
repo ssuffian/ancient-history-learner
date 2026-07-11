@@ -106,14 +106,21 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
 
   const nodeById = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
 
-  // Default focus = the single most important node (see Graph.importanceOf),
-  // not an alphabetical accident. Ties break on the incoming node order.
+  // Default focus = the most important PERSON (see Graph.importanceOf) — David
+  // today — falling back to the most important node of any type when there are
+  // no persons. Persons are preferred because collective hubs (Israelites)
+  // out-score every protagonist on raw degree, and a tribe is a poor first
+  // answer to "who stands around whom". Not an alphabetical accident either
+  // way. Ties break on the incoming node order.
   const defaultFocusId = useMemo(() => {
-    let best: WebNode | undefined;
+    let bestPerson: WebNode | undefined;
+    let bestAny: WebNode | undefined;
     for (const n of nodes) {
-      if (!best || (n.importance ?? 0) > (best.importance ?? 0)) best = n;
+      if (!bestAny || (n.importance ?? 0) > (bestAny.importance ?? 0)) bestAny = n;
+      if (n.type === "person" && (!bestPerson || (n.importance ?? 0) > (bestPerson.importance ?? 0)))
+        bestPerson = n;
     }
-    return best?.id ?? "";
+    return (bestPerson ?? bestAny)?.id ?? "";
   }, [nodes]);
 
   // Initialize from ?focus=<id> when it names a real node; otherwise fall back
@@ -371,9 +378,9 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
                       }
                     }}
                   >
-                    <title>
-                      {nb.node.name} — {meta.label} — click to re-center
-                    </title>
+                    {/* Single text child — React hoists multi-child <title>s
+                        and the server/client trees then disagree (hydration). */}
+                    <title>{`${nb.node.name} — ${meta.label} — click to re-center`}</title>
                     <NodeShape x={pos.x} y={pos.y} r={NODE_R_NEIGHBOR} shape={meta.shape} />
                     <text
                       x={pos.x}
@@ -421,7 +428,7 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
 
           {/* Focus mark — the active center, in lapis. */}
           <g data-node-id={focus.id} data-node-type={focus.type}>
-            <title>{focus.name} — focus</title>
+            <title>{`${focus.name} — focus`}</title>
             <NodeShape x={CENTER_X} y={CENTER_Y} r={NODE_R_FOCUS} shape={focusMeta.shape} active />
             <text
               x={CENTER_X}

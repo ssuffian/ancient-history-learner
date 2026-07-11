@@ -80,6 +80,24 @@ describe("WebGraph", () => {
     expect(screen.getByRole("heading", { level: 2, name: "David" })).toBeTruthy();
   });
 
+  it("prefers the most important PERSON over a higher-scoring collective hub", () => {
+    // Israelites out-degrees every protagonist, but a tribe is a poor first
+    // answer to "who stands around whom" — David must still win.
+    const withHub: WebProjection = {
+      nodes: [
+        { id: "israelites", type: "people", name: "Israelites", importance: 56 },
+        { id: "david", type: "person", name: "David", importance: 34 },
+        { id: "abner", type: "person", name: "Abner", importance: 4 },
+      ],
+      edges: [
+        { from: "david", to: "israelites", type: "covenant", stories: [] },
+        { from: "abner", to: "israelites", type: "tribal-membership", stories: [] },
+      ],
+    };
+    render(<WebGraph projection={withHub} />);
+    expect(screen.getByRole("heading", { level: 2, name: "David" })).toBeTruthy();
+  });
+
   it("gives each neighbor node its own profile link, distinct from re-centering", () => {
     render(<WebGraph projection={fixture} />);
     // Amram is a person neighbor of Moses; it should expose a direct profile link.

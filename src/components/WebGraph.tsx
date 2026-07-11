@@ -92,7 +92,6 @@ interface EdgeRef {
  */
 interface Neighbor {
   node: WebNode;
-  refs: EdgeRef[];
   phrases: string[];
   primaryPhrase: string;
   primaryType: string;
@@ -200,7 +199,6 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
       const stories = [...storyById.values()].sort((a, b) => a.title.localeCompare(b.title));
       result.push({
         node,
-        refs: sorted,
         phrases,
         primaryPhrase: phrases[0],
         primaryType: sorted[0].edge.type,
@@ -399,7 +397,10 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
                     y={pos.y + NODE_R_NEIGHBOR + 22}
                     width={52}
                     height={24}
-                    className={cn("transition-opacity", hovered ? "opacity-100" : "opacity-0")}
+                    className={cn(
+                      "transition-opacity",
+                      hovered ? "opacity-100" : "pointer-events-none opacity-0",
+                    )}
                     aria-hidden={!hovered}
                   >
                     <button
@@ -471,9 +472,10 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
               </Link>
               {nb.extraCount > 0 && (
                 // Every folded gloss stays visible here — the merged edge's
-                // full detail, alongside the "+N more" count.
+                // full detail ("+N more" lives on the spoke label; the ledger
+                // simply names them all).
                 <span className="text-foreground/50">
-                  (also {nb.phrases.slice(1).join(", ")} · +{nb.extraCount} more)
+                  (also {nb.phrases.slice(1).join(", ")})
                 </span>
               )}
               {nb.stories.length > 0 && (

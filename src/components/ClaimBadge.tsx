@@ -1,5 +1,13 @@
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { cn } from "@/lib/utils";
+import {
+  ASSERTED_BY_DEFINITION,
+  certaintyDefinition,
+  FULL_KEY_LABEL,
+  heldByLabel,
+  provenanceDefinition,
+  SOURCES_HREF,
+} from "@/lib/provenance-copy";
 
 /**
  * Certainty encoded as INK DENSITY, not a rainbow (Task E3 design system):
@@ -28,9 +36,68 @@ const HATCH: CSSProperties = {
 };
 
 /**
- * The certainty chip on its own — the ink-density treatment for one level.
- * Shared by {@link ClaimBadge} and the Sources page's certainty scale so the
- * five levels always look identical wherever they appear.
+ * A badge that explains itself in place. The visible chip is a keyboard-
+ * focusable `<summary>`; opening it discloses a one-sentence plain-English
+ * definition and a "Full key →" link to /sources.
+ *
+ * Uses a native `<details>` disclosure on purpose: it is server-renderable (no
+ * client JS, RSC-safe), keyboard-reachable and toggled with Enter/Space out of
+ * the box, and — crucially — needs no `id`, so it is safe to repeat dozens of
+ * times on one page (an `aria-describedby`/`id` tooltip would collide). It fixes
+ * the review bug where a layperson met a bare "project"/"textual" chip with no
+ * explanation and no route back to the key.
+ */
+export function BadgeInfo({
+  label,
+  term,
+  definition,
+  className,
+  style,
+}: {
+  /** The visible chip text. */
+  label: ReactNode;
+  /** What this badge is, for the assistive-tech hint (e.g. "certainty"). */
+  term: string;
+  /** One-sentence plain-English definition shown on disclosure. */
+  definition: string;
+  /** Chip visual treatment (ink-density class, bronze tint, etc.). */
+  className?: string;
+  style?: CSSProperties;
+}) {
+  return (
+    <details className="group relative inline-block align-middle">
+      <summary
+        title={`${term} — click for definition`}
+        style={style}
+        className={cn(
+          base,
+          className,
+          "cursor-help list-none select-none marker:hidden [&::-webkit-details-marker]:hidden outline-none focus-visible:ring-1 focus-visible:ring-lapis",
+        )}
+      >
+        {label}
+      </summary>
+      <div
+        role="note"
+        className="absolute left-0 top-full z-30 mt-1 w-60 max-w-[80vw] cursor-auto rounded-sm border border-[var(--limestone-line)] bg-background p-3 text-left text-xs font-normal normal-case leading-relaxed tracking-normal text-foreground/80 shadow-lg"
+      >
+        <p className="font-prose">{definition}</p>
+        <a
+          href={SOURCES_HREF}
+          className="mt-2 inline-block font-medium text-lapis underline underline-offset-2"
+        >
+          {FULL_KEY_LABEL}
+        </a>
+      </div>
+    </details>
+  );
+}
+
+/**
+ * The certainty chip on its own — the ink-density treatment for one level,
+ * with no popover. Used by the Sources page's certainty scale (which is itself
+ * the key, so it needs no in-place explainer) so the five levels always look
+ * identical wherever they appear.
  */
 export function CertaintyChip({ certainty }: { certainty: string }) {
   const certClass = CERT_CLASS[certainty] ?? CERT_CLASS.textual;
@@ -43,17 +110,6 @@ export function CertaintyChip({ certainty }: { certainty: string }) {
       {certainty}
     </span>
   );
-}
-
-/** Prettify an `assertedBy` token when no resolved name is available. */
-function readableAssertedBy(token: string): string {
-  if (token.startsWith("tradition:")) {
-    const t = token.slice("tradition:".length);
-    return `${t.charAt(0).toUpperCase()}${t.slice(1)} tradition`;
-  }
-  if (token.startsWith("scholar:")) return token.slice("scholar:".length);
-  if (token === "ai-synthesis") return "AI synthesis";
-  return token;
 }
 
 export function ClaimBadge({
@@ -69,17 +125,26 @@ export function ClaimBadge({
 }) {
   return (
     <span className="inline-flex flex-wrap items-center gap-1 align-middle">
-      <span
-        className={cn(base, "border border-current/25 text-foreground/70")}
-        title="provenance"
-      >
-        {provenance}
-      </span>
-      <CertaintyChip certainty={certainty} />
+      <BadgeInfo
+        term="provenance"
+        label={provenance}
+        definition={provenanceDefinition(provenance)}
+        className="border border-current/25 text-foreground/70"
+      />
+      <BadgeInfo
+        term="certainty"
+        label={certainty}
+        definition={certaintyDefinition(certainty)}
+        className={CERT_CLASS[certainty] ?? CERT_CLASS.textual}
+        style={certainty === "debated" ? HATCH : undefined}
+      />
       {assertedBy && (
-        <span className={cn(base, "bg-bronze/10 text-bronze border border-bronze/25")}>
-          {assertedByName ?? readableAssertedBy(assertedBy)}
-        </span>
+        <BadgeInfo
+          term="attribution"
+          label={heldByLabel(assertedBy, assertedByName)}
+          definition={ASSERTED_BY_DEFINITION}
+          className="bg-bronze/10 text-bronze border border-bronze/25"
+        />
       )}
     </span>
   );

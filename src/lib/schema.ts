@@ -1,7 +1,20 @@
 import { z } from "zod";
 
-export const EntityType = z.enum(["person", "people", "place", "event"]);
+export const EntityType = z.enum(["person", "people", "place", "event", "deity"]);
 export type EntityType = z.infer<typeof EntityType>;
+
+/**
+ * Kinship qualifier on a `descent` relationship. Describes the `to` entity
+ * RELATIVE TO the declaring entity: `david.mdx` declaring
+ * `{ to: jesse, type: descent, kinship: father }` reads "Jesse is David's
+ * father." Only meaningful when `type === "descent"` (the linter warns
+ * otherwise). `ancestor`/`descendant` are non-immediate and are excluded from
+ * the immediate-family strip computed by `graph.kin`.
+ */
+export const Kinship = z.enum([
+  "father", "mother", "son", "daughter", "ancestor", "descendant", "sibling",
+]);
+export type Kinship = z.infer<typeof Kinship>;
 
 export const Provenance = z.enum([
   "biblical", "extra-biblical", "archaeology", "scholarly", "ai-synthesis",
@@ -60,6 +73,9 @@ export const Relationship = z.object({
   to: z.string(),
   type: RelType,
   label: z.string().optional(),
+  // Only meaningful when type === "descent" (linter warns if set otherwise).
+  // Describes the `to` entity relative to the declaring entity.
+  kinship: Kinship.optional(),
   claims: z.array(Claim).default([]),
 });
 export type Relationship = z.infer<typeof Relationship>;
@@ -82,6 +98,9 @@ const base = {
   relationships: z.array(Relationship).default([]),
   externalIds: ExternalIds.optional(),
   eras: z.array(z.string()).default([]), // explicit era override tags; default empty
+  // Editorial importance override (1 = minor, 5 = pivotal). Optional everywhere;
+  // no backfill required. Feeds graph.importanceOf when set.
+  prominence: z.number().int().min(1).max(5).optional(),
 };
 
 export const Person = z.object({
@@ -112,7 +131,14 @@ export const EventEntity = z.object({
   place: z.string().optional(),
 });
 
-export const Entity = z.discriminatedUnion("type", [Person, People, Place, EventEntity]);
+export const Deity = z.object({
+  type: z.literal("deity"),
+  ...base,
+  domain: z.string().optional(), // sphere(s) of influence, e.g. "covenant, storm"
+  pantheon: z.string().optional(), // e.g. "Israelite", "Canaanite"
+});
+
+export const Entity = z.discriminatedUnion("type", [Person, People, Place, EventEntity, Deity]);
 export type Entity = z.infer<typeof Entity>;
 
 export const AgentType = z.enum(["scholar", "tradition", "project"]);

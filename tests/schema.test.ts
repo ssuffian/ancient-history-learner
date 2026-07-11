@@ -10,6 +10,7 @@ import {
   ExternalIds,
   Story,
   Era,
+  Relationship,
 } from "@/lib/schema";
 
 describe("schema", () => {
@@ -279,6 +280,60 @@ describe("schema", () => {
     expect(withEras.type === "person" && withEras.eras).toEqual(["judges"]);
     const without = Entity.parse({ type: "person", id: "saul", name: "Saul", summary: "King." });
     expect(without.eras).toEqual([]);
+  });
+
+  it("parses a deity entity with domain and pantheon", () => {
+    const d = Entity.parse({
+      type: "deity",
+      id: "yahweh",
+      name: "YHWH",
+      summary: "The God of Israel.",
+      domain: "covenant, storm",
+      pantheon: "Israelite",
+    });
+    expect(d.type).toBe("deity");
+    expect(d.type === "deity" && d.domain).toBe("covenant, storm");
+    expect(d.type === "deity" && d.pantheon).toBe("Israelite");
+    expect(d.claims).toEqual([]); // defaulted like every other entity
+    expect(d.relationships).toEqual([]);
+  });
+
+  it("parses a deity without domain/pantheon (both optional)", () => {
+    const d = Entity.parse({ type: "deity", id: "el", name: "El", summary: "Head of the pantheon." });
+    expect(d.type === "deity" && d.domain).toBeUndefined();
+    expect(d.type === "deity" && d.pantheon).toBeUndefined();
+  });
+
+  it("parses a kinship field on a descent relationship", () => {
+    const r = Relationship.parse({ to: "jesse", type: "descent", kinship: "father" });
+    expect(r.kinship).toBe("father");
+    const p = Entity.parse({
+      type: "person",
+      id: "david",
+      name: "David",
+      summary: "King.",
+      relationships: [{ to: "jesse", type: "descent", kinship: "father" }],
+    });
+    expect(p.relationships[0].kinship).toBe("father");
+  });
+
+  it("defaults kinship to undefined and rejects an unknown kinship value", () => {
+    const r = Relationship.parse({ to: "saul", type: "succession" });
+    expect(r.kinship).toBeUndefined();
+    expect(() => Relationship.parse({ to: "x", type: "descent", kinship: "uncle" })).toThrow();
+  });
+
+  it("enforces prominence bounds 1..5 and rejects 0 and 6", () => {
+    expect(() =>
+      Entity.parse({ type: "person", id: "d", name: "D", summary: "s", prominence: 0 }),
+    ).toThrow();
+    expect(() =>
+      Entity.parse({ type: "person", id: "d", name: "D", summary: "s", prominence: 6 }),
+    ).toThrow();
+    const ok = Entity.parse({ type: "person", id: "d", name: "D", summary: "s", prominence: 5 });
+    expect(ok.prominence).toBe(5);
+    const without = Entity.parse({ type: "person", id: "d", name: "D", summary: "s" });
+    expect(without.prominence).toBeUndefined();
   });
 
   it("parses a source with agent and externalIds", () => {

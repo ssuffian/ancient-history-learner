@@ -117,15 +117,17 @@ describe("CONTEXT round-trip via jsonld.expand", () => {
     expect(value[0]).toEqual({ "@id": NAMESPACES.kb + "framework/low-chronology" });
   });
 
-  it("expands @type shorthands for every entity type to its CRM class", async () => {
+  it("expands @type shorthands for every entity type to its ontology class", async () => {
     for (const t of enumValues(EntityType)) {
       const doc = { "@context": CONTEXT, "@id": "kb:x", "@type": t, name: "X" };
       const expanded = await jsonld.expand(doc as jsonld.JsonLdDocument);
       const types = expanded[0]?.["@type"] as string[] | undefined;
-      const expectedIri = TYPE_CLASS[t as keyof typeof TYPE_CLASS].replace(
-        "crm:",
-        NAMESPACES.crm,
-      );
+      // Classes may be crm:- or kb:-prefixed (deity maps to kb:Deity); expand
+      // whichever prefix the compact IRI uses.
+      const compact = TYPE_CLASS[t as keyof typeof TYPE_CLASS];
+      const expectedIri = compact.startsWith("kb:")
+        ? compact.replace("kb:", NAMESPACES.kb)
+        : compact.replace("crm:", NAMESPACES.crm);
       expect(types).toContain(expectedIri);
     }
   });

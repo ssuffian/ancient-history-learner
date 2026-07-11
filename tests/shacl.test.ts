@@ -54,6 +54,32 @@ describe("validateDataset (SHACL)", () => {
     expect(report.results).toEqual([]);
   });
 
+  it("a deity entity round-trips to RDF and passes SHACL", async () => {
+    const yahweh: Entity = {
+      type: "deity",
+      id: "yahweh",
+      name: "YHWH",
+      aka: [],
+      summary: "The God of Israel.",
+      claims: [],
+      relationships: [],
+      eras: [],
+      pantheon: "Israelite",
+    };
+    const kb: KnowledgeBase = {
+      entities: new Map([["yahweh", { entity: yahweh, body: "", filePath: "yahweh.mdx" }]]),
+      sources: new Map(),
+      agents: new Map(),
+      frameworks: new Map(),
+      stories: new Map(),
+      eras: new Map(),
+    };
+    const doc = JSON.parse(JSON.stringify(emitDataset(kb, ISO)));
+    const report = await validateDataset(doc);
+    expect(report.conforms).toBe(true);
+    expect(report.results).toEqual([]);
+  });
+
   it("catches a nanopub stripped of its np:hasProvenance graph", async () => {
     const doc = wellFormed();
     const np = doc["@graph"].find((n: any) => n["@type"] === "np:Nanopublication");

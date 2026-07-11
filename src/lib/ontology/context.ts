@@ -60,6 +60,8 @@ export const TYPE_CLASS = {
   people: "crm:E74_Group",
   place: "crm:E53_Place",
   event: "crm:E5_Event",
+  // No standard CIDOC class fits a deity cleanly; mint a stable kb: class.
+  deity: "kb:Deity",
 } as const satisfies Record<string, string>;
 
 /**

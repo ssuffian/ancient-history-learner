@@ -313,6 +313,31 @@ describe("compileEraNode", () => {
   });
 });
 
+describe("compileEntityNode (deity)", () => {
+  it("emits the kb:Deity class with a label and description", () => {
+    const yahweh: Entity = {
+      type: "deity",
+      id: "yahweh",
+      name: "YHWH",
+      aka: [],
+      summary: "The God of Israel.",
+      claims: [],
+      relationships: [],
+      eras: [],
+      domain: "covenant",
+      pantheon: "Israelite",
+    };
+    const node = compileEntityNode({ entity: yahweh, body: "", filePath: "yahweh.mdx" }) as Record<
+      string,
+      unknown
+    >;
+    expect(node["@id"]).toBe(entityIri("yahweh"));
+    expect(node["@type"]).toBe(TYPE_CLASS.deity);
+    expect(node["rdfs:label"]).toBe("YHWH");
+    expect(node["dcterms:description"]).toBe("The God of Israel.");
+  });
+});
+
 describe("emitDataset round-trip", () => {
   it("expands to a non-empty array without throwing", async () => {
     const dataset = emitDataset(fixtureKB(), ISO);

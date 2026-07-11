@@ -4,6 +4,7 @@ import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import { buildProfile } from "@/lib/projections/build";
 import { RelationshipList } from "@/components/RelationshipList";
+import { FamilyStrip } from "@/components/FamilyStrip";
 import { ProfileHeader } from "@/components/ProfileHeader";
 import { ProfileStories } from "@/components/ProfileStories";
 import { ProfileRail } from "@/components/ProfileRail";
@@ -40,6 +41,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
             </div>
           )}
           <ProfileStories stories={profile.stories} />
+          <FamilyStrip id={slug} graph={g} />
           {profile.relationships.length > 0 && (
             <section>
               <h2 className="mb-5 font-display text-xl font-semibold tracking-tight text-foreground">

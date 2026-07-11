@@ -128,7 +128,7 @@ describe("ClaimCard", () => {
 });
 
 describe("SiteHeader", () => {
-  it("renders all five nav targets", () => {
+  it("renders all seven nav targets (real routes, no anchors)", () => {
     render(<SiteHeader />);
     const hrefs = [...document.querySelectorAll("nav a")].map((a) =>
       a.getAttribute("href"),
@@ -137,7 +137,10 @@ describe("SiteHeader", () => {
     expect(hrefs).toContain("/timeline");
     expect(hrefs).toContain("/map");
     expect(hrefs).toContain("/web");
-    expect(hrefs.some((h) => h?.includes("#browse"))).toBe(true);
+    expect(hrefs).toContain("/eras");
+    expect(hrefs).toContain("/browse");
+    expect(hrefs).toContain("/sources");
+    expect(hrefs.some((h) => h?.includes("#browse"))).toBe(false);
   });
 });
 

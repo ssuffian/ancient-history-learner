@@ -2,16 +2,11 @@ import Link from "next/link";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import { buildTimeline, buildSpine, computeEraMembership } from "@/lib/projections/build";
-import type { EntityType } from "@/lib/schema";
 import { EntityCard } from "@/components/EntityCard";
 import { HomeHero, type Lens, type LensExample } from "@/components/HomeHero";
 
-const SECTIONS: { type: EntityType; title: string }[] = [
-  { type: "person", title: "People" },
-  { type: "people", title: "Peoples" },
-  { type: "place", title: "Places" },
-  { type: "event", title: "Events" },
-];
+// How many people the curated home grid shows before deferring to /browse.
+const CURATED_PEOPLE = 8;
 
 // Candidate example links, authored against real content ids. Each is grounded
 // against the loaded KB at build time; any whose id is absent is dropped rather
@@ -37,6 +32,7 @@ export default async function Home() {
   const timeline = buildTimeline(kb, g);
   const spine = buildSpine(kb, computeEraMembership(kb, g));
   const stories = [...kb.stories.values()].slice(0, 6);
+  const curatedPeople = g.byTypeRanked("person").slice(0, CURATED_PEOPLE);
 
   // Meanwhile: resolve each event's start year from the projection (not the KB
   // front-matter, so the displayed link always matches the timeline's math).
@@ -132,35 +128,33 @@ export default async function Home() {
         </section>
       )}
 
-      {/* Browse — entity indexes by type. */}
-      <section id="browse" aria-label="Browse the people, peoples, places, and events" className="space-y-10 scroll-mt-20">
-        <div className="flex items-baseline gap-3">
-          <h2 className="font-display text-2xl font-semibold tracking-tight">Browse</h2>
-          <p className="eyebrow">Everyone and everywhere in the record</p>
-        </div>
-        {SECTIONS.map((s) => {
-          const items = g.byType(s.type);
-          if (items.length === 0) return null;
-          return (
-            <div key={s.type} className="space-y-3">
-              <h3 className="eyebrow">
-                {s.title} · {items.length}
-              </h3>
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {items.map((le) => (
-                  <EntityCard
-                    key={le.entity.id}
-                    id={le.entity.id}
-                    name={le.entity.name}
-                    type={le.entity.type}
-                    tagline={le.entity.tagline}
-                  />
-                ))}
-              </div>
-            </div>
-          );
-        })}
-      </section>
+      {/* Curated start grid — the most important people; the full record lives at /browse. */}
+      {curatedPeople.length > 0 && (
+        <section aria-label="Start with the central figures" className="space-y-5">
+          <div className="flex items-baseline justify-between gap-4">
+            <h2 className="font-display text-2xl font-semibold tracking-tight">
+              Start with the central figures
+            </h2>
+            <Link
+              href="/browse"
+              className="text-sm text-lapis underline underline-offset-2"
+            >
+              Browse everything →
+            </Link>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {curatedPeople.map((le) => (
+              <EntityCard
+                key={le.entity.id}
+                id={le.entity.id}
+                name={le.entity.name}
+                type={le.entity.type}
+                tagline={le.entity.tagline}
+              />
+            ))}
+          </div>
+        </section>
+      )}
     </main>
   );
 }

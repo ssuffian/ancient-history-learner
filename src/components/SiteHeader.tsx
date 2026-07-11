@@ -2,16 +2,25 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { Search } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+// Plain-word chrome labels. "Connections" fronts /web; "Browse" is now a real
+// page (/browse), not an in-page anchor; "Eras" lands in T5.
 const NAV: { href: string; label: string }[] = [
   { href: "/stories", label: "Stories" },
   { href: "/timeline", label: "Timeline" },
   { href: "/map", label: "Map" },
-  { href: "/web", label: "Web" },
-  { href: "/#browse", label: "Browse" },
+  { href: "/web", label: "Connections" },
+  { href: "/eras", label: "Eras" },
+  { href: "/browse", label: "Browse" },
   { href: "/sources", label: "Sources" },
 ];
+
+/** Ask the always-mounted SearchPalette (in the root layout) to open. */
+function openSearch() {
+  window.dispatchEvent(new Event("open-search"));
+}
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -25,28 +34,37 @@ export function SiteHeader() {
         >
           Ancient Israel
         </Link>
-        <nav aria-label="Primary" className="flex flex-wrap items-baseline gap-x-5 gap-y-1 text-sm">
-          {NAV.map((item) => {
-            const active =
-              item.href === "/#browse"
-                ? false
-                : pathname === item.href || pathname.startsWith(`${item.href}/`);
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                aria-current={active ? "page" : undefined}
-                className={cn(
-                  "pb-0.5 text-foreground/80 transition-colors hover:text-foreground",
-                  active &&
-                    "border-b-2 border-lapis text-foreground font-medium",
-                )}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-        </nav>
+        <div className="flex flex-wrap items-baseline gap-x-5 gap-y-1">
+          <nav aria-label="Primary" className="flex flex-wrap items-baseline gap-x-5 gap-y-1 text-sm">
+            {NAV.map((item) => {
+              const active =
+                pathname === item.href || pathname.startsWith(`${item.href}/`);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={active ? "page" : undefined}
+                  className={cn(
+                    "pb-0.5 text-foreground/80 transition-colors hover:text-foreground",
+                    active &&
+                      "border-b-2 border-lapis text-foreground font-medium",
+                  )}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </nav>
+          <button
+            type="button"
+            onClick={openSearch}
+            className="inline-flex items-center gap-1.5 self-center rounded-full border border-[var(--limestone-line)] px-3 py-1 text-sm text-foreground/70 transition-colors hover:border-lapis/50 hover:text-foreground"
+          >
+            <Search className="size-3.5" aria-hidden />
+            <span>Search</span>
+            <kbd className="hidden font-sans text-[0.7rem] text-foreground/50 sm:inline">⌘K</kbd>
+          </button>
+        </div>
       </div>
     </header>
   );

@@ -1,12 +1,12 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
-import type { EraProjection } from "@/lib/projections/types";
+import type { EntityRef, EraProjection } from "@/lib/projections/types";
 import { formatYear } from "@/lib/format";
 import { DATING_HATCH, datingLabel } from "@/lib/dating";
-import { cn } from "@/lib/utils";
 import { PageHeader } from "@/components/PageHeader";
 import { YearChip } from "@/components/YearChip";
 import { EntityCard } from "@/components/EntityCard";
+import { EraEventStrip } from "@/components/EraEventStrip";
 import { StoryCard } from "@/components/StoryCard";
 
 /** An era is "thin" when almost nothing has been written into it yet. */
@@ -21,53 +21,69 @@ export function eraEntryCount(era: EraProjection): number {
 }
 const THIN_THRESHOLD = 3;
 
-const CERT_CLASS: Record<string, string> = {
-  attested: "bg-ink text-limestone dark:bg-limestone dark:text-ink",
-  textual: "border border-current/60 text-foreground/80",
-  traditional: "bg-bronze/15 text-bronze border border-bronze/30",
-  debated: "border border-current/40 text-foreground/70",
-  unattested: "border border-dashed border-current/50 text-foreground/60",
-};
+/** How many top-ranked People get the enlarged "featured" card treatment. */
+const FEATURED_CAST = 3;
 
-/** A minimal certainty pill — the event-list echo of ClaimBadge's ink scale. */
-function CertaintyPill({ certainty }: { certainty: string }) {
-  return (
-    <span
-      className={cn(
-        "inline-flex items-center rounded-[3px] px-1.5 py-0.5 text-[0.6875rem] font-medium leading-none capitalize",
-        CERT_CLASS[certainty] ?? CERT_CLASS.textual,
-      )}
-      style={certainty === "debated" ? DATING_HATCH : undefined}
-    >
-      {certainty}
-    </span>
+/**
+ * Rank a cast list by computed editorial importance (desc), then name (asc) —
+ * the same order `Graph.byTypeRanked` uses. Without an `importanceOf` every
+ * score ties at 0 and the list falls back to name order, which matches the
+ * old alphabetical rendering.
+ */
+function rankCast(items: EntityRef[], importanceOf: (id: string) => number): EntityRef[] {
+  return [...items].sort(
+    (a, b) => importanceOf(b.id) - importanceOf(a.id) || a.name.localeCompare(b.name),
   );
 }
 
 function CastGrid({
   title,
   items,
+  importanceOf,
+  featuredCount = 0,
 }: {
   title: string;
-  items: EraProjection["cast"]["people"];
+  items: EntityRef[];
+  importanceOf: (id: string) => number;
+  /** Lift the top-N ranked members into an enlarged featured band. */
+  featuredCount?: number;
 }) {
   if (items.length === 0) return null;
+  const ranked = rankCast(items, importanceOf);
+  const featured = ranked.slice(0, featuredCount);
+  const rest = ranked.slice(featured.length);
   return (
     <div className="space-y-3">
       <h3 className="eyebrow">
         {title} · {items.length}
       </h3>
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {items.map((ref) => (
-          <EntityCard
-            key={ref.id}
-            id={ref.id}
-            name={ref.name}
-            type={ref.type}
-            tagline={ref.tagline}
-          />
-        ))}
-      </div>
+      {featured.length > 0 && (
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {featured.map((ref) => (
+            <EntityCard
+              key={ref.id}
+              id={ref.id}
+              name={ref.name}
+              type={ref.type}
+              tagline={ref.tagline}
+              featured
+            />
+          ))}
+        </div>
+      )}
+      {rest.length > 0 && (
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {rest.map((ref) => (
+            <EntityCard
+              key={ref.id}
+              id={ref.id}
+              name={ref.name}
+              type={ref.type}
+              tagline={ref.tagline}
+            />
+          ))}
+        </div>
+      )}
     </div>
   );
 }
@@ -104,11 +120,14 @@ export function EraView({
   total,
   frameworks = [],
   essay,
+  importanceOf = () => 0,
 }: {
   era: EraProjection;
   total: number;
   frameworks?: { id: string; label: string }[];
   essay?: ReactNode;
+  /** Editorial importance lookup (Graph.importanceOf) — ranks the cast. */
+  importanceOf?: (id: string) => number;
 }) {
   const entries = eraEntryCount(era);
   const thin = entries <= THIN_THRESHOLD;
@@ -176,13 +195,22 @@ export function EraView({
           >
             The cast
           </h2>
-          <CastGrid title="People" items={era.cast.people} />
-          <CastGrid title="Peoples &amp; nations" items={era.cast.peoples} />
-          <CastGrid title="Places" items={era.cast.places} />
+          <CastGrid
+            title="People"
+            items={era.cast.people}
+            importanceOf={importanceOf}
+            featuredCount={FEATURED_CAST}
+          />
+          <CastGrid
+            title="Peoples &amp; nations"
+            items={era.cast.peoples}
+            importanceOf={importanceOf}
+          />
+          <CastGrid title="Places" items={era.cast.places} importanceOf={importanceOf} />
         </section>
       )}
 
-      {/* Events, chronological. */}
+      {/* Events, chronological — a horizontal date-ordered strip. */}
       {era.events.length > 0 && (
         <section aria-labelledby="events" className="space-y-5">
           <h2
@@ -191,20 +219,7 @@ export function EraView({
           >
             Events
           </h2>
-          <ul className="space-y-2.5">
-            {era.events.map((ev) => (
-              <li key={ev.id} className="flex items-baseline gap-2.5">
-                <YearChip year={ev.from} href className="shrink-0" />
-                <Link
-                  href={`/events/${ev.id}`}
-                  className="font-prose text-sm leading-snug text-lapis underline-offset-2 hover:underline"
-                >
-                  {ev.name}
-                </Link>
-                <CertaintyPill certainty={ev.certainty} />
-              </li>
-            ))}
-          </ul>
+          <EraEventStrip events={era.events} />
         </section>
       )}
 

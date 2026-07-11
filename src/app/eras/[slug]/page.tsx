@@ -37,6 +37,7 @@ export default async function EraPage({ params }: { params: Promise<{ slug: stri
       total={projections.spine.length}
       frameworks={projections.timeline.frameworks}
       essay={era.body ? <MDXRemote source={era.body} /> : null}
+      importanceOf={g.importanceOf}
     />
   );
 }

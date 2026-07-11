@@ -5,6 +5,9 @@ import type { EraProjection, EraRef } from "@/lib/projections/types";
 import { EraView, eraEntryCount } from "@/components/EraView";
 import { EraSpine } from "@/components/EraSpine";
 import { EraChips } from "@/components/EraChip";
+import { EraEventStrip } from "@/components/EraEventStrip";
+import { EraIndex, type EraIndexEntry } from "@/components/EraIndex";
+import { EraNotFound } from "@/components/EraNotFound";
 
 afterEach(cleanup);
 
@@ -178,5 +181,162 @@ describe("EraChips", () => {
   it("renders nothing when the era list is empty", () => {
     const { container } = render(<EraChips eras={[]} />);
     expect(container.firstChild).toBeNull();
+  });
+});
+
+describe("EraView cast ranking", () => {
+  // A cast whose ALPHABETICAL order (Abner, David, Joab) inverts its
+  // IMPORTANCE order (David ≫ Joab ≫ Abner). The old build sorted by id, so
+  // Abner led; ranking by importanceOf must put David first.
+  const castEra: EraProjection = {
+    ...richEra,
+    cast: {
+      people: [
+        { id: "abner", name: "Abner", type: "person", tagline: "Saul's general." },
+        { id: "david", name: "David", type: "person", tagline: "The shepherd king." },
+        { id: "joab", name: "Joab", type: "person", tagline: "David's commander." },
+      ],
+      peoples: [{ id: "israelites", name: "Israelites", type: "people" }],
+      places: [{ id: "jerusalem", name: "Jerusalem", type: "place" }],
+    },
+  };
+  const importance: Record<string, number> = { david: 500, joab: 80, abner: 20 };
+  const importanceOf = (id: string) => importance[id] ?? 0;
+
+  it("orders the People cast by importance, not alphabetically", () => {
+    render(<EraView era={castEra} total={10} importanceOf={importanceOf} />);
+    const region = screen.getByRole("region", { name: /the cast/i });
+    const peopleLinks = within(region)
+      .getAllByRole("link")
+      .filter((l) => l.getAttribute("href")?.startsWith("/people/"));
+    expect(peopleLinks.map((l) => l.getAttribute("href"))).toEqual([
+      "/people/david",
+      "/people/joab",
+      "/people/abner",
+    ]);
+  });
+
+  it("visually weights the top-ranked cast members (featured)", () => {
+    // Four people so the feature band (top 3) leaves one un-featured.
+    const fourPeople: EraProjection = {
+      ...castEra,
+      cast: {
+        ...castEra.cast,
+        people: [
+          ...castEra.cast.people,
+          { id: "michal", name: "Michal", type: "person", tagline: "Saul's daughter." },
+        ],
+      },
+    };
+    const imp = (id: string) => (id === "michal" ? 1 : importance[id] ?? 0);
+    render(<EraView era={fourPeople} total={10} importanceOf={imp} />);
+    const region = screen.getByRole("region", { name: /the cast/i });
+    const byHref = (href: string) =>
+      within(region)
+        .getAllByRole("link")
+        .find((l) => l.getAttribute("href") === href)!;
+    // Top 3 by importance are featured; the 4th (lowest) is not.
+    expect(byHref("/people/david").getAttribute("data-featured")).toBe("true");
+    expect(byHref("/people/joab").getAttribute("data-featured")).toBe("true");
+    expect(byHref("/people/abner").getAttribute("data-featured")).toBe("true");
+    expect(byHref("/people/michal").getAttribute("data-featured")).not.toBe("true");
+  });
+});
+
+describe("EraEventStrip", () => {
+  const events: EraProjection["events"] = [
+    { id: "z-later", name: "A later moment", from: -900, to: -900, certainty: "textual" },
+    { id: "a-earlier", name: "An earlier moment", from: -1050, to: -1040, certainty: "attested" },
+    { id: "m-middle", name: "A middle moment", from: -1000, to: -990, certainty: "debated" },
+  ];
+
+  it("renders the events in ascending date order regardless of input order", () => {
+    render(<EraEventStrip events={events} />);
+    const eventLinks = screen
+      .getAllByRole("link")
+      .filter((l) => l.getAttribute("href")?.startsWith("/events/"));
+    expect(eventLinks.map((l) => l.getAttribute("href"))).toEqual([
+      "/events/a-earlier",
+      "/events/m-middle",
+      "/events/z-later",
+    ]);
+  });
+
+  it("links each event to its event page and shows its year", () => {
+    render(<EraEventStrip events={events} />);
+    expect(
+      screen.getByRole("link", { name: "An earlier moment" }).getAttribute("href"),
+    ).toBe("/events/a-earlier");
+    expect(screen.getByText("1050 BCE")).toBeTruthy();
+  });
+
+  it("renders nothing when there are no events", () => {
+    const { container } = render(<EraEventStrip events={[]} />);
+    expect(container.firstChild).toBeNull();
+  });
+});
+
+describe("EraIndex", () => {
+  // Ten eras deliberately supplied OUT of order; the index must present them by
+  // `order` (the spine order).
+  const entries: EraIndexEntry[] = [
+    { id: "roman", title: "Roman Judaea", order: 10 },
+    { id: "patriarchs", title: "The Patriarchs", order: 1 },
+    { id: "egypt", title: "Egypt & Exodus", order: 2 },
+    { id: "conquest", title: "The Conquest", order: 3 },
+    { id: "judges", title: "The Judges", order: 4 },
+    { id: "united-monarchy", title: "United Monarchy", order: 5 },
+    { id: "divided-kingdom", title: "The Divided Kingdom", order: 6 },
+    { id: "exile", title: "The Exile", order: 7 },
+    { id: "return", title: "Return & Second Temple", order: 8 },
+    { id: "hellenistic", title: "The Hellenistic Age", order: 9 },
+  ].map((e) => ({
+    ...e,
+    hook: `${e.title} hook.`,
+    from: -1000,
+    to: -900,
+    dating: "traditional",
+    cast: [{ id: `${e.id}-star`, name: `${e.title} Star`, type: "person" }],
+    storyCount: 2,
+  }));
+
+  it("renders all ten eras in spine (order) order with era-page links", () => {
+    render(<EraIndex entries={[...entries].sort((a, b) => b.order - a.order)} />);
+    const items = screen.getAllByRole("listitem");
+    expect(items).toHaveLength(10);
+    // First and last reflect the spine order, not the supplied order.
+    expect(within(items[0]).getByRole("link", { name: "The Patriarchs" })).toBeTruthy();
+    expect(within(items[9]).getByRole("link", { name: "Roman Judaea" })).toBeTruthy();
+    expect(
+      screen.getByRole("link", { name: "The Patriarchs" }).getAttribute("href"),
+    ).toBe("/eras/patriarchs");
+  });
+
+  it("shows each era's hook, story count, and top cast", () => {
+    render(<EraIndex entries={entries} />);
+    const first = screen.getAllByRole("listitem")[0];
+    expect(within(first).getByText(/The Patriarchs hook\./)).toBeTruthy();
+    expect(within(first).getByText(/2 stories/)).toBeTruthy();
+    expect(within(first).getByRole("link", { name: /The Patriarchs Star/ })).toBeTruthy();
+  });
+
+  it("renders nothing when there are no eras", () => {
+    const { container } = render(<EraIndex entries={[]} />);
+    expect(container.firstChild).toBeNull();
+  });
+});
+
+describe("EraNotFound", () => {
+  it("lists the eras as recovery suggestions instead of a bare 404", () => {
+    render(<EraNotFound spine={spine} />);
+    // Every known era is offered as a link.
+    expect(
+      screen.getByRole("link", { name: /The Patriarchs/ }).getAttribute("href"),
+    ).toBe("/eras/patriarchs");
+    expect(screen.getByRole("link", { name: /Roman Judaea/ })).toBeTruthy();
+    // And a route back to the full index exists.
+    expect(
+      screen.getByRole("link", { name: /all eras/i }).getAttribute("href"),
+    ).toBe("/eras");
   });
 });

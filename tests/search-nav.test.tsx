@@ -166,5 +166,10 @@ describe("ProfileHeader aka spacing", () => {
     };
     const { container } = render(<ProfileHeader profile={profile} eyebrow="Person" />);
     expect(container.textContent).toContain("David aka Dawud");
+    // Robustness: the separating space must be OWNED by the aka span, not a
+    // fragile sibling {" "} text node that a production build can drop (which
+    // is how the live heading collapsed to "Davidaka Dawud").
+    const akaSpan = container.querySelector("h1 span");
+    expect(akaSpan?.textContent).toBe(" aka Dawud");
   });
 });

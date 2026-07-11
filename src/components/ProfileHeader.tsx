@@ -51,9 +51,9 @@ export function ProfileHeader({
   const title =
     profile.aka.length > 0 ? (
       <>
-        {profile.name}{" "}
+        {profile.name}
         <span className="ml-3 align-baseline font-prose text-xl font-normal not-italic text-foreground/55">
-          aka {profile.aka.join(", ")}
+          {` aka ${profile.aka.join(", ")}`}
         </span>
       </>
     ) : (

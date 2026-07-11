@@ -17,7 +17,7 @@ export interface KnowledgeBase {
 }
 
 const DIR_TYPE: Record<string, string> = {
-  people: "person", peoples: "people", places: "place", events: "event",
+  people: "person", peoples: "people", places: "place", events: "event", deities: "deity",
 };
 
 async function listFiles(dir: string, ext: string): Promise<string[]> {

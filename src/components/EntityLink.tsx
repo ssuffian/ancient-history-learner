@@ -2,7 +2,7 @@ import type { Graph } from "@/lib/graph";
 import type { EntityType } from "@/lib/schema";
 
 export const ROUTE: Record<EntityType, string> = {
-  person: "people", people: "peoples", place: "places", event: "events",
+  person: "people", people: "peoples", place: "places", event: "events", deity: "deities",
 };
 
 /**

@@ -6,6 +6,7 @@ const TYPE_ROUTE: Record<string, string> = {
   people: "peoples",
   place: "places",
   event: "events",
+  deity: "deities",
 };
 
 const TYPE_LABEL: Record<string, string> = {
@@ -13,6 +14,7 @@ const TYPE_LABEL: Record<string, string> = {
   people: "People",
   place: "Place",
   event: "Event",
+  deity: "Deity",
 };
 
 /** A named entity as a linked card: Fraunces name, italic tagline, type eyebrow. */

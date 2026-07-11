@@ -58,15 +58,21 @@ export function SearchPalette({ docs }: { docs: SearchDoc[] }) {
   );
 
   // Group in display order; keep a parallel flat list so the highlight index is
-  // stable across the grouped layout.
-  const groups = useMemo(
-    () =>
-      TYPE_GROUPS.map((g) => ({
-        ...g,
-        items: results.filter((r) => r.type === g.type),
-      })).filter((g) => g.items.length > 0),
-    [results],
-  );
+  // stable across the grouped layout. For an ACTIVE query the groups are then
+  // reordered by their best (earliest-ranked) hit, so the top overall result
+  // leads rather than always deferring to the People group — otherwise an exact
+  // name match in a later group (e.g. the deity "Baal") gets buried under
+  // aka-substring people matches. The zero-state keeps the fixed taxonomy order.
+  const groups = useMemo(() => {
+    const built = TYPE_GROUPS.map((g) => ({
+      ...g,
+      items: results.filter((r) => r.type === g.type),
+    })).filter((g) => g.items.length > 0);
+    if (!trimmed) return built;
+    return built.sort(
+      (a, b) => results.indexOf(a.items[0]) - results.indexOf(b.items[0]),
+    );
+  }, [results, trimmed]);
   const flat = useMemo(() => groups.flatMap((g) => g.items), [groups]);
 
   const close = useCallback(() => setOpen(false), []);

@@ -107,15 +107,8 @@ function scoreDoc(doc: SearchDoc, q: string): number {
   return TIER_NONE;
 }
 
-/**
- * Rank docs against a query. Case- and diacritic-insensitive. Order:
- * exact name prefix > word prefix > substring > aka match; ties by importance
- * (desc), then name (asc). Blank query returns nothing (the palette shows its
- * own zero-state suggestions instead).
- */
-export function searchDocs(docs: SearchDoc[], query: string): SearchDoc[] {
-  const q = normalize(query);
-  if (!q) return [];
+/** Rank docs against an already-normalized query (no fallback). */
+function rank(docs: SearchDoc[], q: string): SearchDoc[] {
   return docs
     .map((doc) => ({ doc, tier: scoreDoc(doc, q) }))
     .filter((r) => r.tier > TIER_NONE)
@@ -126,4 +119,36 @@ export function searchDocs(docs: SearchDoc[], query: string): SearchDoc[] {
         a.doc.name.localeCompare(b.doc.name),
     )
     .map((r) => r.doc);
+}
+
+/** Singular candidates for a dead-ended plural query: strip "es", then "s".
+ *  Empty/degenerate stems are skipped so "es" or "s" don't collapse to "". */
+function singularCandidates(q: string): string[] {
+  const cands: string[] = [];
+  if (q.endsWith("es")) cands.push(q.slice(0, -2));
+  if (q.endsWith("s")) cands.push(q.slice(0, -1));
+  return cands.filter((c) => c.length >= 2);
+}
+
+/**
+ * Rank docs against a query. Case- and diacritic-insensitive. Order:
+ * exact name prefix > word prefix > substring > aka match; ties by importance
+ * (desc), then name (asc). Blank query returns nothing (the palette shows its
+ * own zero-state suggestions instead).
+ *
+ * When a query yields NO results and looks plural ("maccabees"), it retries
+ * with a singularized form ("maccabe" → matches "Judah Maccabee"); the first
+ * non-empty retry wins. Stemming only runs on a dead end, so queries that
+ * already match (e.g. "moses") are never degraded.
+ */
+export function searchDocs(docs: SearchDoc[], query: string): SearchDoc[] {
+  const q = normalize(query);
+  if (!q) return [];
+  const primary = rank(docs, q);
+  if (primary.length > 0) return primary;
+  for (const stem of singularCandidates(q)) {
+    const alt = rank(docs, stem);
+    if (alt.length > 0) return alt;
+  }
+  return primary;
 }

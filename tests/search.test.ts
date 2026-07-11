@@ -106,4 +106,33 @@ describe("searchDocs ranking", () => {
   it("returns nothing for a blank query", () => {
     expect(searchDocs([doc("David")], "   ")).toEqual([]);
   });
+
+  it("falls back to the singular when a plural query dead-ends", () => {
+    // "maccabees" matches nothing directly, but "maccabee" is a substring of
+    // "Judah Maccabee"; the singularizing fallback recovers the hit.
+    const docs = [doc("Judah Maccabee"), doc("Moses")];
+    const res = searchDocs(docs, "maccabees");
+    expect(res.map((d) => d.name)).toContain("Judah Maccabee");
+    expect(res[0].name).toBe("Judah Maccabee");
+  });
+
+  it("does NOT stem when the query already has results (moses stays first)", () => {
+    // "moses" matches Moses; stemming to "mose"/"mos" must never kick in and
+    // let a lesser match jump the queue.
+    const docs = [doc("Moses", { importance: 50 }), doc("Mosaic covenant", { importance: 5 })];
+    const res = searchDocs(docs, "moses");
+    expect(res[0].name).toBe("Moses");
+  });
+
+  it("ranks an exact name match above an aka-substring match regardless of importance", () => {
+    // Tier must strictly dominate importance: the deity Baal (name prefix) beats
+    // the far more important Gideon/Ish-bosheth whose akas merely contain "baal".
+    const docs = [
+      doc("Baal", { type: "deity", importance: 1 }),
+      doc("Gideon", { aka: ["Jerubbaal"], importance: 100 }),
+      doc("Ish-bosheth", { aka: ["Ish-baal"], importance: 80 }),
+    ];
+    const res = searchDocs(docs, "baal");
+    expect(res[0].name).toBe("Baal");
+  });
 });

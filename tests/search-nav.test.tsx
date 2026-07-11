@@ -88,6 +88,23 @@ describe("SearchPalette", () => {
     fireEvent.keyDown(document, { key: "Escape" });
     expect(screen.queryByRole("dialog")).toBeNull();
   });
+
+  it("renders the top-ranked hit first even across type groups (exact name beats aka)", () => {
+    // Query "baal": the deity Baal is an exact name match (top rank); Gideon and
+    // Ish-bosheth match only via their akas. The palette groups by type, but the
+    // group carrying the best hit must render first so Baal isn't buried under
+    // the People group.
+    const docs: SearchDoc[] = [
+      { id: "baal", href: "/deities/baal", name: "Baal", aka: ["Hadad"], type: "deity", importance: 1 },
+      { id: "gideon", href: "/people/gideon", name: "Gideon", aka: ["Jerubbaal"], type: "person", importance: 100 },
+      { id: "ish-bosheth", href: "/people/ish-bosheth", name: "Ish-bosheth", aka: ["Ish-baal"], type: "person", importance: 80 },
+    ];
+    render(<SearchPalette docs={docs} />);
+    fireEvent.keyDown(document, { key: "k", metaKey: true });
+    fireEvent.change(screen.getByRole("combobox"), { target: { value: "baal" } });
+    const options = screen.getAllByRole("option");
+    expect(options[0].textContent).toContain("Baal");
+  });
 });
 
 describe("SiteHeader nav truth", () => {

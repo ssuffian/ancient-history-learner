@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Fraunces, Spectral } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SearchPalette } from "@/components/SearchPalette";
+import { getSearchIndex } from "@/lib/kb";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,11 +37,12 @@ export const metadata: Metadata = {
     "Famous stories of Iron Age Israel, cross-examined by archaeology, rival chronologies, and four traditions.",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const searchIndex = await getSearchIndex();
   return (
     <html
       lang="en"
@@ -47,6 +50,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <SiteHeader />
+        <SearchPalette docs={searchIndex} />
         <div className="flex-1">{children}</div>
       </body>
     </html>

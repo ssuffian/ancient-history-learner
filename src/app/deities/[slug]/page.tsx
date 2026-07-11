@@ -3,10 +3,13 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import { buildProfile } from "@/lib/projections/build";
+import { timeContext } from "@/lib/projections/time-context";
 import { RelationshipList } from "@/components/RelationshipList";
 import { ProfileHeader } from "@/components/ProfileHeader";
 import { ProfileStories } from "@/components/ProfileStories";
 import { ProfileRail } from "@/components/ProfileRail";
+import { TimeStrip } from "@/components/TimeStrip";
+import { Breadcrumbs, entityCrumbs } from "@/components/Breadcrumbs";
 
 export async function generateStaticParams() {
   const g = buildGraph(await loadKnowledgeBase(process.cwd()));
@@ -30,7 +33,9 @@ export default async function DeityPage({ params }: { params: Promise<{ slug: st
 
   return (
     <main className="mx-auto max-w-6xl px-4 py-10 sm:py-14">
+      <Breadcrumbs items={entityCrumbs(profile.name, profile.eras[0])} />
       <ProfileHeader profile={profile} eyebrow={eyebrow} meta={meta} />
+      <TimeStrip context={timeContext(kb, g, slug)} graph={g} />
 
       <div className="mt-10 grid grid-cols-1 gap-x-12 gap-y-12 lg:grid-cols-[minmax(0,44rem)_20rem]">
         <div className="min-w-0 space-y-12">

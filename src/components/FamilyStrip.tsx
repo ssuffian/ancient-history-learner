@@ -60,10 +60,10 @@ export function FamilyStrip({ id, graph }: { id: string; graph: Graph }) {
         )}
       </div>
       {siblings.length > 0 && (
-        <p className="mt-1 font-prose text-xs text-foreground/55">
+        <div className="mt-1 font-prose text-xs text-foreground/55">
           <span className="text-foreground/45">Siblings: </span>
           {nameList(siblings)}
-        </p>
+        </div>
       )}
     </section>
   );

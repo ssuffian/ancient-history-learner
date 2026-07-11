@@ -72,9 +72,9 @@ function ThreadSection({
       <ul className="space-y-5">
         {targets.map((t) => (
           <li key={t.to}>
-            <p className="font-prose text-[1.0625rem] leading-relaxed text-foreground">
+            <div className="font-prose text-[1.0625rem] leading-relaxed text-foreground">
               <EntityLink id={t.to} name={t.toName} graph={graph} />
-            </p>
+            </div>
             <ul className="mt-1 space-y-2">
               {t.edges.map((r, i) => (
                 <li key={`${r.direction}-${r.type}-${i}`}>

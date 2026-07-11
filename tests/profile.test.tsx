@@ -80,6 +80,14 @@ describe("RelationshipList grouping", () => {
     expect(html).not.toContain("Succession");
   });
 
+  it("never nests a target peek link inside a <p> (div-in-p hydration bug)", () => {
+    const rels = [rel({ to: "saul", toName: "Saul", type: "conflict" })];
+    const { container } = render(<RelationshipList relationships={rels} graph={g} />);
+    for (const a of container.querySelectorAll("a")) {
+      expect(a.closest("p")).toBeNull();
+    }
+  });
+
   it("merges multiple edges to the same target into ONE row (dedupe regression)", () => {
     // Two conflict edges to Saul must render a single Saul row, with both
     // glosses/claims stacked beneath it.
@@ -129,6 +137,30 @@ describe("FamilyStrip", () => {
     const g = buildGraph(await loadKnowledgeBase(VALID));
     const html = renderToStaticMarkup(<FamilyStrip id="david" graph={g} />);
     expect(html).toBe("");
+  });
+
+  it("never nests a peek link inside a <p> (PeekDrawer renders a <div> → hydration bug)", () => {
+    // David with a sibling exercises the siblings row, historically a <p>.
+    const kb = kbFrom([
+      {
+        type: "person",
+        id: "david",
+        name: "David",
+        summary: "King.",
+        relationships: [
+          { to: "jesse", type: "descent", kinship: "father" },
+          { to: "eliab", type: "descent", kinship: "sibling" },
+        ],
+      },
+      { type: "person", id: "jesse", name: "Jesse", summary: "Father." },
+      { type: "person", id: "eliab", name: "Eliab", summary: "Brother." },
+    ]);
+    const g = buildGraph(kb);
+    const { container } = render(<FamilyStrip id="david" graph={g} />);
+    expect(screen.getByText("Eliab")).toBeTruthy(); // sibling row rendered
+    for (const a of container.querySelectorAll("a")) {
+      expect(a.closest("p")).toBeNull();
+    }
   });
 
   it("shows spouses inline after self", () => {

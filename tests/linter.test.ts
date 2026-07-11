@@ -315,6 +315,40 @@ describe("lintKnowledgeBase", () => {
     expect(errors(kb).some((i) => /claim "pl-modern" missing assertedBy/.test(i.message))).toBe(true);
   });
 
+  // ---- kinship + deity ----
+  it("warns (does not error) when kinship is set on a non-descent relationship", () => {
+    const p = person("p", [], {
+      relationships: [{ to: "q", type: "marriage", kinship: "father", claims: [] }],
+    });
+    const kb = kbFrom({ entities: [p, person("q")] });
+    expect(warnings(kb).some((i) => i.entity === "p" && /kinship/.test(i.message))).toBe(true);
+    expect(errors(kb).some((i) => /kinship/.test(i.message))).toBe(false);
+  });
+
+  it("does not warn when kinship is set on a descent relationship", () => {
+    const p = person("p", [], {
+      relationships: [{ to: "q", type: "descent", kinship: "father", claims: [] }],
+    });
+    const kb = kbFrom({ entities: [p, person("q")] });
+    expect(warnings(kb).some((i) => /kinship/.test(i.message))).toBe(false);
+  });
+
+  it("errors on a deity with a dangling relationship target", () => {
+    const deity: Entity = {
+      type: "deity",
+      id: "baal",
+      name: "Baal",
+      aka: [],
+      summary: "A Canaanite storm god.",
+      claims: [],
+      relationships: [{ to: "ghost", type: "conflict", claims: [] }],
+      eras: [],
+      pantheon: "Canaanite",
+    };
+    const kb = kbFrom({ entities: [deity] });
+    expect(errors(kb).some((i) => /relationship target "ghost" not found/.test(i.message))).toBe(true);
+  });
+
   // ---- eras (spine) ----
   it("passes a well-formed set of eras with no era errors", () => {
     const kb = kbFrom({

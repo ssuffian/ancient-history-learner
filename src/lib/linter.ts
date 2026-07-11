@@ -32,9 +32,17 @@ export function lintKnowledgeBase(kb: KnowledgeBase): LintIssue[] {
     if (e.id !== base)
       issues.push({ level: "error", entity: e.id, message: `id "${e.id}" does not match filename "${base}"` });
 
-    for (const rel of e.relationships)
+    for (const rel of e.relationships) {
       if (!has(rel.to))
         issues.push({ level: "error", entity: e.id, message: `relationship target "${rel.to}" not found` });
+      // kinship is only meaningful on descent edges.
+      if (rel.kinship && rel.type !== "descent")
+        issues.push({
+          level: "warning",
+          entity: e.id,
+          message: `relationship to "${rel.to}" sets kinship "${rel.kinship}" but type is "${rel.type}" (kinship is only meaningful on descent)`,
+        });
+    }
 
     if (e.type === "event") {
       if (!has(e.lane)) issues.push({ level: "error", entity: e.id, message: `lane "${e.lane}" not found` });

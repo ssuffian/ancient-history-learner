@@ -8,6 +8,7 @@ import { meanwhileAt } from "@/lib/projections/build";
 import {
   applyHonestyThreshold,
   assignRows,
+  defaultWindow,
   partitionLanes,
 } from "@/lib/projections/timeline-window";
 import { formatYear } from "@/lib/format";
@@ -170,19 +171,15 @@ export function TimelineBoard({
       lo = r.from;
       hi = r.to;
     } else {
-      if (events.length === 0) return { domainMin: -1000, domainMax: -900 };
-      lo = Infinity;
-      hi = -Infinity;
-      for (const e of events) {
-        const r = rangeFor(e, framework);
-        lo = Math.min(lo, r.from);
-        hi = Math.max(hi, r.to);
-      }
+      const win = defaultWindow(projection, framework);
+      if (!win) return { domainMin: -1000, domainMax: -900 };
+      lo = win.from;
+      hi = win.to;
     }
     const span = Math.max(hi - lo, 1);
     const pad = Math.max(10, Math.round(span * 0.05));
     return { domainMin: lo - pad, domainMax: hi + pad };
-  }, [events, framework, activeEra, eras]);
+  }, [projection, framework, activeEra, eras]);
 
   const cursor = rawCursor == null ? null : clamp(rawCursor, domainMin, domainMax);
 

@@ -66,9 +66,25 @@ claims:
         claim: rehoboam-shishak-invasion
     assertedBy: 'scholar:kitchen-2003'
 relationships:
-  - to: david
+  - to: solomon
+    type: succession
+    label: Succeeded Solomon as king
+    claims:
+      - id: rehoboam-succeeded-solomon
+        statement: >-
+          Solomon slept with his ancestors and was buried in the city of
+          David his father; and his son Rehoboam reigned in his place — for
+          exactly as long as it took to answer one question at Shechem.
+        provenance: biblical
+        certainty: textual
+        citations:
+          - sourceId: 1kgs
+            locus: '1 Kgs 11:43'
+        assertedBy: biblical
+  - to: solomon
     type: descent
-    label: Grandson of David
+    kinship: father
+    label: Son of Solomon; grandson of David
     claims:
       - id: rehoboam-davidic-line
         statement: >-

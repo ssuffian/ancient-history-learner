@@ -120,6 +120,19 @@ export function TimelineBoard({
     return e && eraIds.has(e) ? e : null;
   });
 
+  // The era spine in reading order — shared by the desktop band and the mobile
+  // era picker.
+  const sortedEras = useMemo(() => [...eras].sort((a, b) => a.order - b.order), [eras]);
+
+  // The mobile variant PAGES by era rather than zooming: this is the era whose
+  // vertical list is showing. Kept independent of `activeEra` so the desktop
+  // board still opens on the full corpus extent (never zoomed by default).
+  const [mobileEra, setMobileEra] = useState<string | null>(() => {
+    const e = searchParams.get("era");
+    if (e && eraIds.has(e)) return e;
+    return [...eras].sort((a, b) => a.order - b.order)[0]?.id ?? null;
+  });
+
   // Raw cursor year from the URL; clamped to the live domain below.
   const [rawCursor, setRawCursor] = useState<number | null>(() => {
     const raw = searchParams.get("at");
@@ -158,6 +171,22 @@ export function TimelineBoard({
     const ro = new ResizeObserver(update);
     ro.observe(el);
     return () => ro.disconnect();
+  }, []);
+
+  // Below `md` we swap the horizontal-scroll board for an era-paged vertical
+  // list. SSR-safe by construction: the initial (server + first-hydration)
+  // render is the desktop board — the mobile variant is only mounted once a
+  // client-side matchMedia confirms a narrow viewport, so there is no markup to
+  // mismatch on the server and no environment without matchMedia (jsdom) ever
+  // renders it.
+  const [isMobile, setIsMobile] = useState(false);
+  useEffect(() => {
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") return;
+    const mq = window.matchMedia("(max-width: 767px)");
+    const update = () => setIsMobile(mq.matches);
+    update();
+    mq.addEventListener?.("change", update);
+    return () => mq.removeEventListener?.("change", update);
   }, []);
 
   // Axis domain. Default: min/max across ALL events under the active framework;
@@ -243,6 +272,34 @@ export function TimelineBoard({
         .map((ev) => ({ ev, ...rangeFor(ev, framework) })),
     [events, hiddenProv, hiddenCert, framework],
   );
+
+  // Mobile paging: the selected era's active range (null = show everything,
+  // when the projection carries no era spine at all).
+  const mobileEraObj = mobileEra ? (eras.find((e) => e.id === mobileEra) ?? null) : null;
+  const mobileWindow = mobileEraObj ? eraRange(mobileEraObj, framework) : null;
+  // Primitive bounds (null = no era spine → show everything) so the memo below
+  // depends on stable numbers rather than a per-render window object.
+  const mobileFrom = mobileWindow ? mobileWindow.from : null;
+  const mobileTo = mobileWindow ? mobileWindow.to : null;
+
+  // The vertical list, grouped by lane in spine/lane order: each lane with ≥1
+  // visible event intersecting the selected era, its events ascending by start.
+  const mobileGroups = useMemo(() => {
+    return lanes
+      .map((lane) => ({
+        lane,
+        events: resolved
+          .filter(
+            (r) =>
+              r.ev.laneId === lane.id &&
+              (mobileFrom == null ||
+                mobileTo == null ||
+                (r.from <= mobileTo && r.to >= mobileFrom)),
+          )
+          .sort((a, b) => a.from - b.from),
+      }))
+      .filter((g) => g.events.length > 0);
+  }, [lanes, resolved, mobileFrom, mobileTo]);
 
   // Split lanes: those with events in the visible window (ACTIVE, count-sorted)
   // vs. those with none (QUIET, collapsed into one row). This is what keeps the
@@ -412,6 +469,90 @@ export function TimelineBoard({
         </div>
       </details>
 
+      {/* MOBILE (below md): the horizontal board is hostile on a phone, so we
+          page by era and stack a tappable, per-lane vertical list instead.
+          Mounted only once matchMedia confirms a narrow viewport, so the
+          desktop board is what SSR/hydration and jsdom render. */}
+      {isMobile && (
+        <div className="space-y-4 md:hidden" data-timeline-mobile="">
+          {sortedEras.length > 0 && (
+            <div className="space-y-2">
+              <span className="eyebrow" id="mobile-era-label">
+                Eras
+              </span>
+              <div
+                role="group"
+                aria-labelledby="mobile-era-label"
+                className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1"
+              >
+                {sortedEras.map((era) => (
+                  <div key={era.id} className="shrink-0">
+                    <ChipButton
+                      active={mobileEra === era.id}
+                      onClick={() => setMobileEra(era.id)}
+                    >
+                      {era.title}
+                    </ChipButton>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {mobileGroups.length === 0 ? (
+            <p className="font-prose italic text-muted-foreground">
+              The sources are quiet in this era.
+            </p>
+          ) : (
+            <div className="space-y-5">
+              {mobileGroups.map(({ lane, events: laneEvents }) => (
+                <section key={lane.id} className="space-y-2">
+                  <h3 className="eyebrow border-b border-limestone-line pb-1">{lane.name}</h3>
+                  <ul className="space-y-2">
+                    {laneEvents.map(({ ev, from, to }) => {
+                      const midpoint = Math.round((from + to) / 2);
+                      const st = styleFor(ev.certainty);
+                      return (
+                        <li
+                          key={ev.id}
+                          className="rounded-sm border border-limestone-line bg-card p-3"
+                        >
+                          <button
+                            type="button"
+                            onClick={() => setSelectedId(ev.id)}
+                            aria-label={`${ev.name}: ${formatYear(from)}–${formatYear(to)}`}
+                            className="flex w-full items-start gap-2.5 text-left"
+                          >
+                            <span className="mt-0.5 shrink-0 text-foreground/70">
+                              <YearChip year={from} />
+                            </span>
+                            <span className="min-w-0 flex-1 space-y-1">
+                              <span className="block font-prose text-foreground">{ev.name}</span>
+                              <span className="eyebrow capitalize text-foreground/50">
+                                {st.label}
+                              </span>
+                            </span>
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => dropCursor(midpoint)}
+                            className="mt-2 inline-flex items-center text-sm text-lapis underline-offset-2 hover:underline"
+                          >
+                            what else, then? →
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </section>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* DESKTOP (md and up): the horizontal, fit-to-width board. */}
+      <div className="hidden space-y-6 md:block">
       {activeEraObj && (
         <div className="flex flex-wrap items-center gap-2">
           <span className="eyebrow mr-1">Zoomed to era</span>
@@ -724,6 +865,7 @@ export function TimelineBoard({
           </div>
         )}
       </FigureFrame>
+      </div>
 
       {/* Meanwhile answer board — directly beneath the timeline, sticky so it
           stays in view, and briefly highlighted when a new cursor lands. */}

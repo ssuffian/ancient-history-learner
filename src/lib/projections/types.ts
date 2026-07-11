@@ -123,6 +123,12 @@ export interface WebNode {
   id: string;
   type: string;
   name: string;
+  /**
+   * Editorial importance (see {@link Graph.importanceOf}). Used to pick the
+   * default focus — the single most important node, not an alphabetical
+   * accident. Optional so hand-built fixtures may omit it (treated as 0).
+   */
+  importance?: number;
 }
 export interface WebEdge {
   from: string;

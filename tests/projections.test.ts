@@ -224,6 +224,15 @@ describe("buildWeb", () => {
     expect(w.edges.length).toBe(1);
     expect(w.edges[0]).toMatchObject({ from: "david", to: "israelites", type: "covenant" });
   });
+
+  it("annotates each node with its editorial importance (for the default focus)", () => {
+    const kb = fixture();
+    const g = buildGraph(kb);
+    const w = buildWeb(kb, g);
+    for (const node of w.nodes) {
+      expect(node.importance).toBe(g.importanceOf(node.id));
+    }
+  });
 });
 
 describe("buildProfile", () => {

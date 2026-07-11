@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import type { WebEdge, WebNode, WebProjection } from "@/lib/projections/types";
+import type { StoryRef, WebEdge, WebNode, WebProjection } from "@/lib/projections/types";
 import type { EntityType, RelType } from "@/lib/schema";
 import { ROUTE } from "@/components/EntityLink";
 import { FigureFrame } from "@/components/FigureFrame";
@@ -18,6 +18,9 @@ const CENTER_Y = HEIGHT / 2;
 const RADIUS = 205;
 const NODE_R_FOCUS = 15;
 const NODE_R_NEIGHBOR = 10;
+/** Above this neighbor count the spoke labels are hover-only, never drawn at
+ *  rest — a hub with many spokes would otherwise overprint itself. */
+const LABEL_CROWD_LIMIT = 5;
 
 /**
  * Humanized relationship phrases. Edges are authored from the `from` node's
@@ -75,12 +78,25 @@ function profileHref(node: WebNode): string {
   return seg ? `/${seg}/${node.id}` : `/${node.id}`;
 }
 
-interface Neighbor {
-  node: WebNode;
+/** One authored edge touching the focus, with its focus-relative phrasing. */
+interface EdgeRef {
   edge: WebEdge;
-  /** "out" → focus is the edge's `from`; "in" → focus is the `to`. */
   direction: "out" | "in";
   phrase: string;
+}
+
+/**
+ * A merged neighbor: exactly one entity, however many edges connect it to the
+ * focus. `phrases` holds every distinct gloss (shortest first, so `phrases[0]`
+ * is the highest-signal primary); `extraCount` drives the "+N more" affordance.
+ */
+interface Neighbor {
+  node: WebNode;
+  phrases: string[];
+  primaryPhrase: string;
+  primaryType: string;
+  extraCount: number;
+  stories: StoryRef[];
 }
 
 export function WebGraph({ projection }: { projection: WebProjection }) {
@@ -89,13 +105,25 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
 
   const nodeById = useMemo(() => new Map(nodes.map((n) => [n.id, n])), [nodes]);
 
+  // Default focus = the most important PERSON (see Graph.importanceOf) — David
+  // today — falling back to the most important node of any type when there are
+  // no persons. Persons are preferred because collective hubs (Israelites)
+  // out-score every protagonist on raw degree, and a tribe is a poor first
+  // answer to "who stands around whom". Not an alphabetical accident either
+  // way. Ties break on the incoming node order.
   const defaultFocusId = useMemo(() => {
-    const firstPerson = nodes.find((n) => n.type === "person");
-    return (firstPerson ?? nodes[0])?.id ?? "";
+    let bestPerson: WebNode | undefined;
+    let bestAny: WebNode | undefined;
+    for (const n of nodes) {
+      if (!bestAny || (n.importance ?? 0) > (bestAny.importance ?? 0)) bestAny = n;
+      if (n.type === "person" && (!bestPerson || (n.importance ?? 0) > (bestPerson.importance ?? 0)))
+        bestPerson = n;
+    }
+    return (bestPerson ?? bestAny)?.id ?? "";
   }, [nodes]);
 
   // Initialize from ?focus=<id> when it names a real node; otherwise fall back
-  // to the default (first person). Mirrors the timeline's ?at= pattern.
+  // to the default. Mirrors the timeline's ?at= pattern.
   const [focusId, setFocusId] = useState<string>(() => {
     const requested = searchParams.get("focus");
     return requested && nodeById.has(requested) ? requested : defaultFocusId;
@@ -114,27 +142,29 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
   }, [focusId]);
 
   const edgeTypes = useMemo(() => [...new Set(edges.map((e) => e.type))].sort(), [edges]);
-  const [hiddenTypes, setHiddenTypes] = useState<Set<string>>(new Set());
 
-  const toggleType = (type: string) => {
-    setHiddenTypes((prev) => {
-      const next = new Set(prev);
-      if (next.has(type)) next.delete(type);
-      else next.add(type);
-      return next;
-    });
-  };
+  // Threads are click-to-ISOLATE, not click-to-exclude. `isolated === null`
+  // means all threads are on (the default); otherwise only that one thread is
+  // shown. Clicking the active thread again clears back to all.
+  const [isolated, setIsolated] = useState<string | null>(null);
+  const toggleThread = (type: string) =>
+    setIsolated((prev) => (prev === type ? null : type));
+  const threadVisible = (type: string) => isolated === null || type === isolated;
 
   const focus = nodeById.get(focusId) ?? null;
 
-  // Neighbors: edges touching the focus, minus hidden types. Undirected
-  // adjacency — the "other" end of each edge is a neighbor. Deterministic order.
+  // Hovered/focused neighbor id — reveals that spoke's label and re-center
+  // control, and (on a crowded hub) is the only way labels appear at all.
+  const [hoveredId, setHoveredId] = useState<string | null>(null);
+
+  // Neighbors: every edge touching the focus (minus hidden threads), grouped by
+  // the OTHER entity so a pair joined by several relationships renders as ONE
+  // node and ONE spoke. Deterministic order throughout.
   const neighbors: Neighbor[] = useMemo(() => {
     if (!focus) return [];
-    const result: Neighbor[] = [];
-    const seen = new Set<string>();
+    const groups = new Map<string, EdgeRef[]>();
     for (const edge of edges) {
-      if (hiddenTypes.has(edge.type)) continue;
+      if (!threadVisible(edge.type)) continue;
       let otherId: string | null = null;
       let direction: "out" | "in" = "out";
       if (edge.from === focus.id) {
@@ -144,20 +174,41 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
         otherId = edge.from;
         direction = "in";
       }
-      if (!otherId) continue;
-      const other = nodeById.get(otherId);
-      if (!other) continue;
-      // One line per edge; dedupe identical spokes so keys never collide.
-      const key = `${edge.from}->${edge.to}:${edge.type}:${edge.label ?? ""}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
-      result.push({ node: other, edge, direction, phrase: phraseFor(edge, direction) });
+      if (!otherId || !nodeById.has(otherId)) continue;
+      const list = groups.get(otherId) ?? [];
+      list.push({ edge, direction, phrase: phraseFor(edge, direction) });
+      groups.set(otherId, list);
     }
-    result.sort(
-      (a, b) => a.node.id.localeCompare(b.node.id) || a.edge.type.localeCompare(b.edge.type),
-    );
+
+    const result: Neighbor[] = [];
+    for (const [otherId, refs] of groups) {
+      const node = nodeById.get(otherId)!;
+      // Primary = highest-signal gloss = shortest phrase (ties broken
+      // alphabetically, then by edge type, for determinism).
+      const sorted = [...refs].sort(
+        (a, b) =>
+          a.phrase.length - b.phrase.length ||
+          a.phrase.localeCompare(b.phrase) ||
+          a.edge.type.localeCompare(b.edge.type),
+      );
+      const phrases: string[] = [];
+      for (const r of sorted) if (!phrases.includes(r.phrase)) phrases.push(r.phrase);
+      // Merge stories across the folded edges, unique by id, sorted by title.
+      const storyById = new Map<string, StoryRef>();
+      for (const r of refs) for (const s of r.edge.stories) storyById.set(s.id, s);
+      const stories = [...storyById.values()].sort((a, b) => a.title.localeCompare(b.title));
+      result.push({
+        node,
+        phrases,
+        primaryPhrase: phrases[0],
+        primaryType: sorted[0].edge.type,
+        extraCount: phrases.length - 1,
+        stories,
+      });
+    }
+    result.sort((a, b) => a.node.id.localeCompare(b.node.id));
     return result;
-  }, [focus, edges, hiddenTypes, nodeById]);
+  }, [focus, edges, isolated, nodeById]);
 
   // Even angles around the circle, starting at the top, clockwise. Pure.
   const positions = useMemo(() => {
@@ -178,16 +229,15 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
   }
 
   const focusMeta = metaFor(focus.type);
+  // On a crowded hub, rest-state labels overprint — show them on hover only.
+  const labelsAtRest = neighbors.length <= LABEL_CROWD_LIMIT;
 
   return (
     <div className="space-y-6">
-      {/* Controls: quiet focus select + edge-type filter chips. */}
+      {/* Controls: quiet focus select + isolate-on-tap thread chips. */}
       <div className="space-y-3">
         <div className="flex flex-wrap items-center gap-2">
-          <label
-            htmlFor="web-focus-select"
-            className="eyebrow mr-1"
-          >
+          <label htmlFor="web-focus-select" className="eyebrow mr-1">
             Focus
           </label>
           <select
@@ -204,17 +254,22 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
             ))}
           </select>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="eyebrow mr-1">Threads</span>
-          {edgeTypes.map((type) => (
-            <ChipButton
-              key={type}
-              active={!hiddenTypes.has(type)}
-              onClick={() => toggleType(type)}
-            >
-              {type}
-            </ChipButton>
-          ))}
+        <div className="space-y-1.5">
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="eyebrow mr-1">Threads</span>
+            {edgeTypes.map((type) => (
+              <ChipButton
+                key={type}
+                active={threadVisible(type)}
+                onClick={() => toggleThread(type)}
+              >
+                {type}
+              </ChipButton>
+            ))}
+          </div>
+          <p className="font-prose text-sm text-foreground/55">
+            Tap a thread to see only those ties — descent draws the family tree.
+          </p>
         </div>
       </div>
 
@@ -233,7 +288,7 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
       <FigureFrame
         title={`Around ${focus.name}`}
         legend={<Legend />}
-        caption="Click a neighbor to re-center; use the arrow to open a profile."
+        caption="Hover a tie to read it; tap a neighbor's Focus button to re-center, or the arrow to open a profile."
       >
         <svg
           width={WIDTH}
@@ -243,33 +298,49 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
           aria-label={`Connections centered on ${focus.name}`}
           className="mx-auto block max-w-full text-limestone"
         >
-          {/* Spokes: line + humanized phrase at the midpoint. */}
+          {/* Spokes: line + humanized phrase, placed away from the focus mark. */}
           <g>
             {neighbors.map((nb, i) => {
               const pos = positions.get(i);
               if (!pos) return null;
-              const midX = CENTER_X + (pos.x - CENTER_X) * 0.55;
-              const midY = CENTER_Y + (pos.y - CENTER_Y) * 0.55;
+              const showLabel = labelsAtRest || hoveredId === nb.node.id;
+              // Sit the label 62% of the way out — clear of the focus mark at
+              // the centre, never drawn across it.
+              const labelX = CENTER_X + (pos.x - CENTER_X) * 0.62;
+              const labelY = CENTER_Y + (pos.y - CENTER_Y) * 0.62;
+              const label =
+                nb.extraCount > 0 ? `${nb.primaryPhrase}  ·  +${nb.extraCount} more` : nb.primaryPhrase;
               return (
-                <g key={`spoke-${keyOf(nb)}-${i}`} data-edge-type={nb.edge.type}>
+                <g key={`spoke-${nb.node.id}`} data-spoke data-edge-type={nb.primaryType}>
                   <line
                     x1={CENTER_X}
                     y1={CENTER_Y}
                     x2={pos.x}
                     y2={pos.y}
                     stroke="currentColor"
-                    strokeOpacity={0.35}
-                    strokeWidth={1.25}
+                    strokeOpacity={hoveredId === nb.node.id ? 0.7 : 0.35}
+                    strokeWidth={hoveredId === nb.node.id ? 1.75 : 1.25}
                   />
-                  <text
-                    x={midX}
-                    y={midY}
-                    textAnchor="middle"
-                    className="fill-limestone/70 font-prose"
-                    fontSize={11}
-                  >
-                    {nb.phrase}
-                  </text>
+                  {showLabel && (
+                    <text
+                      x={labelX}
+                      y={labelY}
+                      textAnchor="middle"
+                      className="fill-limestone font-prose"
+                      fontSize={11}
+                      // Basalt halo so a label never smears into a crossing
+                      // line or mark — the stroke is painted UNDER the glyphs.
+                      style={{
+                        paintOrder: "stroke",
+                        stroke: "var(--basalt)",
+                        strokeWidth: 3,
+                        strokeLinejoin: "round",
+                      }}
+                    >
+                      {label}
+                    </text>
+                  )}
+                  <title>{nb.phrases.join(" · ")}</title>
                 </g>
               );
             })}
@@ -281,14 +352,23 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
               const pos = positions.get(i);
               if (!pos) return null;
               const meta = metaFor(nb.node.type);
+              const hovered = hoveredId === nb.node.id;
               return (
-                <g key={`node-${keyOf(nb)}-${i}`} data-node-id={nb.node.id} data-node-type={nb.node.type}>
+                <g
+                  key={`node-${nb.node.id}`}
+                  data-node-id={nb.node.id}
+                  data-node-type={nb.node.type}
+                  onMouseEnter={() => setHoveredId(nb.node.id)}
+                  onMouseLeave={() => setHoveredId((cur) => (cur === nb.node.id ? null : cur))}
+                >
                   <g
                     className="cursor-pointer"
                     role="button"
                     tabIndex={0}
                     aria-label={`Re-center on ${nb.node.name}`}
                     onClick={() => setFocusId(nb.node.id)}
+                    onFocus={() => setHoveredId(nb.node.id)}
+                    onBlur={() => setHoveredId((cur) => (cur === nb.node.id ? null : cur))}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
                         e.preventDefault();
@@ -296,9 +376,9 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
                       }
                     }}
                   >
-                    <title>
-                      {nb.node.name} — {meta.label} — click to re-center
-                    </title>
+                    {/* Single text child — React hoists multi-child <title>s
+                        and the server/client trees then disagree (hydration). */}
+                    <title>{`${nb.node.name} — ${meta.label} — click to re-center`}</title>
                     <NodeShape x={pos.x} y={pos.y} r={NODE_R_NEIGHBOR} shape={meta.shape} />
                     <text
                       x={pos.x}
@@ -310,6 +390,29 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
                       {nb.node.name}
                     </text>
                   </g>
+                  {/* Labeled re-center control — a real button, not a bare
+                      icon. Appears on hover/focus so the tablet stays calm. */}
+                  <foreignObject
+                    x={pos.x - 26}
+                    y={pos.y + NODE_R_NEIGHBOR + 22}
+                    width={52}
+                    height={24}
+                    className={cn(
+                      "transition-opacity",
+                      hovered ? "opacity-100" : "pointer-events-none opacity-0",
+                    )}
+                    aria-hidden={!hovered}
+                  >
+                    <button
+                      type="button"
+                      aria-label={`Focus on ${nb.node.name}`}
+                      tabIndex={hovered ? 0 : -1}
+                      onClick={() => setFocusId(nb.node.id)}
+                      className="mx-auto block rounded-full bg-lapis px-2.5 py-0.5 text-[11px] font-medium leading-none text-white shadow-sm"
+                    >
+                      Focus
+                    </button>
+                  </foreignObject>
                   <foreignObject x={pos.x + NODE_R_NEIGHBOR + 3} y={pos.y - 10} width={20} height={20}>
                     <Link
                       href={profileHref(nb.node)}
@@ -326,7 +429,7 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
 
           {/* Focus mark — the active center, in lapis. */}
           <g data-node-id={focus.id} data-node-type={focus.type}>
-            <title>{focus.name} — focus</title>
+            <title>{`${focus.name} — focus`}</title>
             <NodeShape x={CENTER_X} y={CENTER_Y} r={NODE_R_FOCUS} shape={focusMeta.shape} active />
             <text
               x={CENTER_X}
@@ -348,25 +451,36 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
           No visible connections for {focus.name} with the current thread filters.
         </p>
       ) : (
-        <ul data-web-ledger className="divide-y divide-limestone-line rounded-sm border border-limestone-line">
-          {neighbors.map((nb, i) => (
+        <ul
+          data-web-ledger
+          className="divide-y divide-limestone-line rounded-sm border border-limestone-line"
+        >
+          {neighbors.map((nb) => (
             <li
-              key={`row-${keyOf(nb)}-${i}`}
+              key={`row-${nb.node.id}`}
               data-ledger-row
-              data-edge-type={nb.edge.type}
+              data-edge-type={nb.primaryType}
               className="flex flex-wrap items-baseline gap-x-2 gap-y-1 px-4 py-3 text-sm"
             >
               <span className="text-foreground/55">{focus.name}</span>
-              <span className="italic text-foreground/75">{nb.phrase}</span>
+              <span className="italic text-foreground/75">{nb.primaryPhrase}</span>
               <Link
                 href={profileHref(nb.node)}
                 className="font-medium text-lapis underline-offset-2 hover:underline"
               >
                 {nb.node.name}
               </Link>
-              {nb.edge.stories.length > 0 && (
+              {nb.extraCount > 0 && (
+                // Every folded gloss stays visible here — the merged edge's
+                // full detail ("+N more" lives on the spoke label; the ledger
+                // simply names them all).
+                <span className="text-foreground/50">
+                  (also {nb.phrases.slice(1).join(", ")})
+                </span>
+              )}
+              {nb.stories.length > 0 && (
                 <span className="ml-1 flex flex-wrap items-center gap-1.5">
-                  {nb.edge.stories.map((s) => (
+                  {nb.stories.map((s) => (
                     <StoryChip key={s.id} id={s.id} title={s.title} />
                   ))}
                 </span>
@@ -377,10 +491,6 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
       )}
     </div>
   );
-}
-
-function keyOf(nb: Neighbor): string {
-  return `${nb.edge.from}->${nb.edge.to}:${nb.edge.type}:${nb.edge.label ?? ""}`;
 }
 
 function NodeShape({

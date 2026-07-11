@@ -7,9 +7,9 @@ import { PageHeader } from "@/components/PageHeader";
 import { WebGraph } from "@/components/WebGraph";
 
 export const metadata: Metadata = {
-  title: "Network",
+  title: "Connections",
   description:
-    "An ego-graph explorer: pick a focus entity, see its immediate typed connections, click a neighbor to re-center, and filter by relationship type.",
+    "Pick anyone and see who stands around them — kin, allies, rivals — then isolate a single thread to read one kind of tie at a time.",
 };
 
 export default async function WebPage() {
@@ -19,9 +19,9 @@ export default async function WebPage() {
   return (
     <main className="mx-auto max-w-6xl space-y-8 px-4 py-10">
       <PageHeader
-        eyebrow="Who connects to whom"
-        title="Network"
-        tagline="Pick anyone and see who stands around them. Filter to descent for the family tree, conflict for the wars — the tablet draws it, the ledger names it, and the stories where two lives cross are one click away."
+        eyebrow="Who stands around whom"
+        title="Connections"
+        tagline="Pick anyone and see who stands around them — the tablet draws the ties, the ledger names them, and the stories where two lives cross are one click away."
       />
       {/* WebGraph reads ?focus= via useSearchParams, so it sits inside a
           Suspense boundary — this keeps the page itself statically prerendered. */}

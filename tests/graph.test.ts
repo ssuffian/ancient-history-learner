@@ -4,6 +4,7 @@ import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 
 const VALID = path.join(__dirname, "fixtures/valid");
+const KINSHIP = path.join(__dirname, "fixtures/kinship");
 
 describe("buildGraph", () => {
   it("returns outgoing and incoming neighbors symmetrically", async () => {
@@ -23,5 +24,30 @@ describe("buildGraph", () => {
   it("byType filters", async () => {
     const g = buildGraph(await loadKnowledgeBase(VALID));
     expect(g.byType("person").map((p) => p.entity.id).sort()).toEqual(["david", "saul"]);
+  });
+});
+
+describe("kinship + importance", () => {
+  it("resolves immediate family both directions via descent kinship edges", async () => {
+    // david --descent(kinship:father)--> jesse  => Jesse is David's father.
+    // solomon --descent(kinship:father)--> david => David is Solomon's father,
+    // so via inversion Solomon is one of David's children.
+    const g = buildGraph(await loadKnowledgeBase(KINSHIP));
+    const davidKin = g.kin("david");
+    expect(davidKin.parents.map((le) => le.entity.id)).toEqual(["jesse"]);
+    expect(davidKin.children.map((le) => le.entity.id)).toEqual(["solomon"]);
+    expect(davidKin.siblings.map((le) => le.entity.id)).toEqual([]);
+  });
+
+  it("ranks a high-degree node above a low-degree node via importanceOf", async () => {
+    const g = buildGraph(await loadKnowledgeBase(KINSHIP));
+    // hub has 5 unique neighbors; lonely has 1.
+    expect(g.importanceOf("hub")).toBeGreaterThan(g.importanceOf("lonely"));
+  });
+
+  it("byTypeRanked puts the most important entity first", async () => {
+    const g = buildGraph(await loadKnowledgeBase(KINSHIP));
+    const ranked = g.byTypeRanked("person");
+    expect(ranked[0].entity.id).toBe("hub");
   });
 });

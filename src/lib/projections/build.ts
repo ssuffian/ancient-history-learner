@@ -226,7 +226,7 @@ export function buildMap(kb: KnowledgeBase, graph: Graph): MapProjection {
   return { places };
 }
 
-export function buildWeb(kb: KnowledgeBase, _graph: Graph): WebProjection {
+export function buildWeb(kb: KnowledgeBase, graph: Graph): WebProjection {
   const nodes: WebNode[] = [];
   const edges: WebEdge[] = [];
 
@@ -239,7 +239,14 @@ export function buildWeb(kb: KnowledgeBase, _graph: Graph): WebProjection {
   }));
 
   for (const le of kb.entities.values()) {
-    nodes.push({ id: le.entity.id, type: le.entity.type, name: le.entity.name });
+    // Carry editorial importance so the view can open on the most important
+    // node by default, rather than an alphabetical accident.
+    nodes.push({
+      id: le.entity.id,
+      type: le.entity.type,
+      name: le.entity.name,
+      importance: graph.importanceOf(le.entity.id),
+    });
     for (const rel of le.entity.relationships) {
       // Stories where BOTH endpoints of this edge are cast members, sorted by
       // title for determinism.

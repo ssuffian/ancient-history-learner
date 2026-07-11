@@ -16,17 +16,24 @@ export default async function TimelinePage() {
   const kb = await loadKnowledgeBase(process.cwd());
   const projection = buildTimeline(kb, buildGraph(kb));
 
+  // One plain sentence per chronology framework, surfaced inside the board's
+  // "Dating debates & filters" disclosure.
+  const frameworkNotes = [...kb.frameworks.values()].map((f) => ({
+    id: f.id,
+    label: f.label,
+    description: f.description,
+  }));
+
   return (
     <main className="mx-auto max-w-6xl space-y-8 px-4 py-10">
       <PageHeader
-        eyebrow="Every lane at once"
         title="Timeline"
-        tagline="Drop a moment cursor anywhere on the tablet and every lane answers at once: what was happening then, and how surely we know it."
+        tagline="Click anywhere on the timeline to drop a moment cursor, and every lane answers at once: what was happening then, and how surely we know it."
       />
       {/* The board reads ?at= via useSearchParams, so it must sit inside a
           Suspense boundary — this keeps the page itself statically prerendered. */}
       <Suspense>
-        <TimelineBoard projection={projection} />
+        <TimelineBoard projection={projection} frameworkNotes={frameworkNotes} />
       </Suspense>
     </main>
   );

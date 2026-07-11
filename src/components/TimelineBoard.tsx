@@ -5,6 +5,11 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import type { TimelineEvent, TimelineProjection } from "@/lib/projections/types";
 import { meanwhileAt } from "@/lib/projections/build";
+import {
+  applyHonestyThreshold,
+  assignRows,
+  partitionLanes,
+} from "@/lib/projections/timeline-window";
 import { formatYear } from "@/lib/format";
 import { DATING_HATCH, datingIsUncertain } from "@/lib/dating";
 import { cn } from "@/lib/utils";
@@ -14,9 +19,16 @@ import { YearChip } from "@/components/YearChip";
 import { MeanwhilePanel } from "@/components/MeanwhilePanel";
 import { ROUTE } from "@/components/EntityLink";
 
+/** One chronology framework with the plain sentence that explains it. */
+export interface FrameworkNote {
+  id: string;
+  label: string;
+  description: string;
+}
+
 /**
  * Certainty → ink-density-on-basalt. A single LIGHT hue (the bar group's
- * currentColor = limestone) carries the tablet; certainty is conveyed by fill
+ * currentColor = limestone) carries the board; certainty is conveyed by fill
  * opacity / stroke / dashing so it reads as marks incised into dark stone.
  * Ordered strongest → weakest for the legend.
  */
@@ -53,14 +65,19 @@ const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n
 // Deterministic layout constants (pixels). Lane labels live in a separate HTML
 // column, so the SVG's x-origin is the domain min (no label offset in xFor).
 const AXIS_HEIGHT = 36;
-const LANE_HEIGHT = 48;
 const BAR_HEIGHT = 20;
+const SUBROW_HEIGHT = 28; // one stacked sub-row within a lane
+const LANE_PAD = 12; // vertical breathing room per lane (top + bottom)
 const MIN_BAR_WIDTH = 8;
 const PX_PER_YEAR = 4;
 const MIN_PLOT_WIDTH = 640;
 const TICK_STEP = 100;
 const LABEL_COL = 148;
 const ERA_BAND_HEIGHT = 26;
+// Rough px an event's trailing label consumes, so overlapping bars stack rather
+// than overprint their names. Coarse but deterministic (no text measurement).
+const LABEL_CHAR_PX = 6.5;
+const LABEL_PAD_PX = 12;
 
 /** Active [from,to] for an era under the current framework (default otherwise). */
 function eraRange(
@@ -71,12 +88,25 @@ function eraRange(
   return { from: era.from, to: era.to };
 }
 
-export function TimelineBoard({ projection }: { projection: TimelineProjection }) {
+export function TimelineBoard({
+  projection,
+  frameworkNotes,
+}: {
+  projection: TimelineProjection;
+  /** Plain one-sentence descriptions for the chronology frameworks, surfaced
+   *  inside the "Dating debates & filters" disclosure. */
+  frameworkNotes?: FrameworkNote[];
+}) {
   const { lanes, events, frameworks, eras } = projection;
   const searchParams = useSearchParams();
 
   const frameworkIds = useMemo(() => new Set(frameworks.map((f) => f.id)), [frameworks]);
   const eraIds = useMemo(() => new Set(eras.map((e) => e.id)), [eras]);
+
+  const fwList: FrameworkNote[] = useMemo(
+    () => frameworkNotes ?? frameworks.map((f) => ({ ...f, description: "" })),
+    [frameworkNotes, frameworks],
+  );
 
   const [framework, setFramework] = useState<string | null>(() => {
     const fw = searchParams.get("fw");
@@ -84,14 +114,12 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
   });
 
   // The era the axis is zoomed to (null = the full events-extent default).
-  // Seeded from `?era=` so home / era pages can deep-link a zoomed timeline.
   const [activeEra, setActiveEra] = useState<string | null>(() => {
     const e = searchParams.get("era");
     return e && eraIds.has(e) ? e : null;
   });
 
-  // Raw cursor year from the URL; clamped to the live domain below. `null` =
-  // no cursor until the reader sets one.
+  // Raw cursor year from the URL; clamped to the live domain below.
   const [rawCursor, setRawCursor] = useState<number | null>(() => {
     const raw = searchParams.get("at");
     if (raw == null) return null;
@@ -110,13 +138,29 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
   const [hiddenProv, setHiddenProv] = useState<Set<string>>(new Set());
   const [hiddenCert, setHiddenCert] = useState<Set<string>>(new Set());
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [pulse, setPulse] = useState(false);
+  const [quietOpen, setQuietOpen] = useState(false);
 
   const trackRef = useRef<SVGRectElement>(null);
+  const trackWrapRef = useRef<HTMLDivElement>(null);
 
-  // Axis domain. Default: min/max across ALL events under the active framework,
-  // so the scale stays stable when filters hide events. When zoomed to an era,
-  // the domain is that era's active-framework range instead. Padded either way
-  // so end bars aren't flush.
+  // Measure the scrolling track so the DEFAULT view can fit the whole corpus to
+  // the available width (no runaway horizontal scroll). When zoomed to an era we
+  // switch to a fixed px-per-year scale so the detail is legible and scrolls.
+  const [trackW, setTrackW] = useState(0);
+  useEffect(() => {
+    const el = trackWrapRef.current;
+    if (!el) return;
+    const update = () => setTrackW(el.clientWidth);
+    update();
+    if (typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  // Axis domain. Default: min/max across ALL events under the active framework;
+  // when zoomed to an era, that era's active-framework range. Padded either way.
   const { domainMin, domainMax } = useMemo(() => {
     const era = activeEra ? eras.find((e) => e.id === activeEra) : undefined;
     let lo: number;
@@ -142,9 +186,7 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
 
   const cursor = rawCursor == null ? null : clamp(rawCursor, domainMin, domainMax);
 
-  // Sync cursor + framework to the URL without a navigation (no scroll/History
-  // push): pure replaceState so home / profiles / story pages can deep-link a
-  // moment while the page stays statically prerendered.
+  // Sync cursor + framework + era to the URL without a navigation.
   useEffect(() => {
     if (typeof window === "undefined") return;
     const params = new URLSearchParams(window.location.search);
@@ -158,10 +200,18 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
   }, [cursor, framework, activeEra]);
 
-  const plotWidth = Math.max(
-    MIN_PLOT_WIDTH,
-    Math.round((domainMax - domainMin) * PX_PER_YEAR),
-  );
+  // Fade the panel highlight after a beat.
+  useEffect(() => {
+    if (!pulse) return;
+    const t = setTimeout(() => setPulse(false), 900);
+    return () => clearTimeout(t);
+  }, [pulse]);
+
+  const fitWidth = trackW > 0 ? trackW : MIN_PLOT_WIDTH;
+  const plotWidth = activeEra
+    ? Math.max(MIN_PLOT_WIDTH, Math.round((domainMax - domainMin) * PX_PER_YEAR))
+    : Math.max(MIN_PLOT_WIDTH, fitWidth);
+
   const xFor = (year: number) =>
     ((year - domainMin) / (domainMax - domainMin)) * plotWidth;
 
@@ -172,8 +222,7 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
 
   const activeEraObj = activeEra ? (eras.find((e) => e.id === activeEra) ?? null) : null;
 
-  // Era band segments: eras intersecting the CURRENT domain, clipped at the
-  // edges and positioned with the same xFor as the bars beneath them.
+  // Era band segments intersecting the current domain, clipped at the edges.
   const bandSegments = eras.flatMap((era) => {
     const r = eraRange(era, framework);
     if (r.to <= domainMin || r.from >= domainMax) return [];
@@ -182,22 +231,65 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
     return [{ id: era.id, title: era.title, dating: era.dating, left, width }];
   });
 
-  const laneIndex = useMemo(() => new Map(lanes.map((l, i) => [l.id, i])), [lanes]);
-  const visibleEvents = events.filter(
-    (e) => !hiddenProv.has(e.provenance) && !hiddenCert.has(e.certainty),
+  // Resolve every visible (unfiltered-out) event's range once, under the
+  // active framework.
+  const resolved = useMemo(
+    () =>
+      events
+        .filter((e) => !hiddenProv.has(e.provenance) && !hiddenCert.has(e.certainty))
+        .map((ev) => ({ ev, ...rangeFor(ev, framework) })),
+    [events, hiddenProv, hiddenCert, framework],
   );
 
-  // The era band occupies a strip above the axis; the axis + lanes are shifted
-  // down by it. Zero when the projection carries no eras (band + label header
-  // both vanish and the tablet renders exactly as before).
+  // Split lanes: those with events in the visible window (ACTIVE, count-sorted)
+  // vs. those with none (QUIET, collapsed into one row). This is what keeps the
+  // board from opening 11 empty lanes deep.
+  const { active, quiet } = useMemo(
+    () =>
+      partitionLanes(
+        lanes,
+        resolved.map((r) => ({ laneId: r.ev.laneId, from: r.from, to: r.to })),
+        { from: domainMin, to: domainMax },
+      ),
+    [lanes, resolved, domainMin, domainMax],
+  );
+
+  // Lay out the active lanes top-to-bottom, stacking in-lane time-overlaps into
+  // sub-rows (greedy interval-partitioning on pixel extents incl. label width)
+  // so labels never overprint. Lane height grows with its sub-row count.
   const bandH = eras.length > 0 ? ERA_BAND_HEIGHT : 0;
-  const toggleEra = (id: string) => setActiveEra((cur) => (cur === id ? null : id));
-  const svgHeight = bandH + AXIS_HEIGHT + lanes.length * LANE_HEIGHT + 8;
+  const layout = useMemo(() => {
+    let top = AXIS_HEIGHT;
+    const rows = active.map((lane) => {
+      const laneEvents = resolved.filter((r) => r.ev.laneId === lane.id);
+      const intervals = laneEvents.map(({ ev, from, to }) => {
+        const x = xFor(from);
+        const barRight = Math.max(xFor(to), x + MIN_BAR_WIDTH);
+        const labelPx = ev.name.length * LABEL_CHAR_PX + LABEL_PAD_PX;
+        return { from: x, to: barRight + labelPx };
+      });
+      const rowIndex = assignRows(intervals);
+      const rowCount = rowIndex.length ? Math.max(...rowIndex) + 1 : 1;
+      const height = rowCount * SUBROW_HEIGHT + LANE_PAD;
+      const placed = laneEvents.map((r, i) => ({ ...r, row: rowIndex[i] }));
+      const entry = { lane, top, height, placed };
+      top += height;
+      return entry;
+    });
+    return { rows, bottom: top };
+    // xFor depends on domain + plotWidth, captured via the deps below.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [active, resolved, domainMin, domainMax, plotWidth]);
+
+  const svgHeight = bandH + Math.max(layout.bottom, AXIS_HEIGHT + SUBROW_HEIGHT) + 8;
 
   const selected = selectedId ? (events.find((e) => e.id === selectedId) ?? null) : null;
 
   const answer = useMemo(
-    () => (cursor == null ? null : meanwhileAt(projection, cursor, framework ?? undefined)),
+    () =>
+      cursor == null
+        ? null
+        : applyHonestyThreshold(meanwhileAt(projection, cursor, framework ?? undefined)),
     [projection, cursor, framework],
   );
 
@@ -218,74 +310,116 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
   const scrollToPanel = () => {
     if (typeof window === "undefined") return;
     window.requestAnimationFrame(() => {
-      document.getElementById("meanwhile-panel")?.scrollIntoView({ block: "start" });
+      document.getElementById("meanwhile-panel")?.scrollIntoView({ block: "nearest" });
     });
   };
 
+  // Drop a moment cursor: set it, flash the panel, and bring it into view so a
+  // click on the board never feels like it did nothing.
+  const dropCursor = (year: number) => {
+    setRawCursor(year);
+    setPulse(true);
+    scrollToPanel();
+  };
+
+  const toggleEra = (id: string) => setActiveEra((cur) => (cur === id ? null : id));
+  const filtersActive =
+    framework !== null || hiddenProv.size > 0 || hiddenCert.size > 0;
+
   return (
     <div className="space-y-6">
-      {/* Controls: framework toggle + filters, quiet chip buttons above the tablet. */}
-      <div className="space-y-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="eyebrow mr-1">Chronology</span>
-          <ChipButton active={framework === null} onClick={() => setFramework(null)}>
-            Default
-          </ChipButton>
-          {frameworks.map((f) => (
-            <ChipButton
-              key={f.id}
-              active={framework === f.id}
-              onClick={() => setFramework(f.id)}
-            >
-              {f.label}
-            </ChipButton>
-          ))}
-        </div>
-        {activeEraObj && (
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="eyebrow mr-1">Zoomed to era</span>
-            <span
-              data-era-zoom={activeEraObj.id}
-              className={cn(
-                "inline-flex items-center rounded-sm border px-2 py-0.5 text-sm",
-                datingIsUncertain(activeEraObj.dating)
-                  ? "border-bronze/40 text-bronze"
-                  : "border-lapis/50 text-lapis",
-              )}
-              style={datingIsUncertain(activeEraObj.dating) ? DATING_HATCH : undefined}
-            >
-              {activeEraObj.title}
+      {/* Dating debates & filters — collapsed by default; scholar controls tucked
+          out of the reader's way until they want them. */}
+      <details className="group rounded-sm border border-limestone-line bg-card/40">
+        <summary className="flex cursor-pointer list-none items-center gap-3 px-4 py-3">
+          <span className="font-medium">Dating debates &amp; filters</span>
+          {filtersActive && (
+            <span className="inline-flex items-center rounded-full border border-lapis/50 px-2 py-0.5 text-xs text-lapis">
+              Filters active
             </span>
-            <button
-              type="button"
-              onClick={() => setActiveEra(null)}
-              className="inline-flex items-center rounded-full border border-[var(--limestone-line)] px-3 py-1 text-sm text-foreground/70 transition-colors hover:bg-foreground/5"
-            >
-              Clear era ✕
-            </button>
+          )}
+          <span className="ml-auto text-sm text-foreground/50 group-open:hidden">Show</span>
+          <span className="ml-auto hidden text-sm text-foreground/50 group-open:inline">
+            Hide
+          </span>
+        </summary>
+        <div className="space-y-5 border-t border-limestone-line px-4 py-4">
+          <div className="space-y-2">
+            <span className="eyebrow">Chronology</span>
+            <div className="flex flex-wrap items-center gap-2">
+              <ChipButton active={framework === null} onClick={() => setFramework(null)}>
+                Default
+              </ChipButton>
+              {fwList.map((f) => (
+                <ChipButton
+                  key={f.id}
+                  active={framework === f.id}
+                  onClick={() => setFramework(f.id)}
+                >
+                  {f.label}
+                </ChipButton>
+              ))}
+            </div>
+            {fwList.some((f) => f.description) && (
+              <dl className="space-y-1.5 text-sm text-foreground/70">
+                {fwList
+                  .filter((f) => f.description)
+                  .map((f) => (
+                    <div key={f.id}>
+                      <dt className="inline font-medium text-foreground">{f.label}. </dt>
+                      <dd className="inline">{f.description}</dd>
+                    </div>
+                  ))}
+              </dl>
+            )}
           </div>
-        )}
-        <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
-          <FilterGroup
-            title="Provenance"
-            values={provenances}
-            hidden={hiddenProv}
-            onToggle={(v) => setHiddenProv((s) => toggle(s, v))}
-          />
-          <FilterGroup
-            title="Certainty"
-            values={certainties}
-            hidden={hiddenCert}
-            onToggle={(v) => setHiddenCert((s) => toggle(s, v))}
-          />
-        </div>
-      </div>
 
-      {/* The tablet. */}
+          <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
+            <FilterGroup
+              title="Provenance"
+              values={provenances}
+              hidden={hiddenProv}
+              onToggle={(v) => setHiddenProv((s) => toggle(s, v))}
+            />
+            <FilterGroup
+              title="Certainty"
+              values={certainties}
+              hidden={hiddenCert}
+              onToggle={(v) => setHiddenCert((s) => toggle(s, v))}
+            />
+          </div>
+        </div>
+      </details>
+
+      {activeEraObj && (
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="eyebrow mr-1">Zoomed to era</span>
+          <span
+            data-era-zoom={activeEraObj.id}
+            className={cn(
+              "inline-flex items-center rounded-sm border px-2 py-0.5 text-sm",
+              datingIsUncertain(activeEraObj.dating)
+                ? "border-bronze/40 text-bronze"
+                : "border-lapis/50 text-lapis",
+            )}
+            style={datingIsUncertain(activeEraObj.dating) ? DATING_HATCH : undefined}
+          >
+            {activeEraObj.title}
+          </span>
+          <button
+            type="button"
+            onClick={() => setActiveEra(null)}
+            className="inline-flex items-center rounded-full border border-[var(--limestone-line)] px-3 py-1 text-sm text-foreground/70 transition-colors hover:bg-foreground/5"
+          >
+            Clear era ✕
+          </button>
+        </div>
+      )}
+
+      {/* The board. */}
       <FigureFrame
-        title="Every lane at once"
         legend={<CertaintyLegend certainties={certainties} />}
-        caption="Click the tablet to drop a moment cursor; click an event for its record."
+        caption="Click the timeline to drop a moment cursor; click an event for its record."
         bodyClassName="overflow-visible"
       >
         <div
@@ -302,25 +436,18 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
           }}
         >
           {/* Sticky lane-label column — OUTSIDE the horizontal scroll container. */}
-          <div
-            className="shrink-0 border-r border-white/10"
-            style={{ width: LABEL_COL }}
-            aria-hidden={false}
-          >
+          <div className="shrink-0 border-r border-white/10" style={{ width: LABEL_COL }}>
             {eras.length > 0 && (
-              <div
-                className="flex items-center px-3"
-                style={{ height: ERA_BAND_HEIGHT }}
-              >
+              <div className="flex items-center px-3" style={{ height: ERA_BAND_HEIGHT }}>
                 <span className="eyebrow text-[0.5625rem] text-limestone/55">Eras</span>
               </div>
             )}
             <div style={{ height: AXIS_HEIGHT }} />
-            {lanes.map((lane) => (
+            {layout.rows.map(({ lane, height }) => (
               <div
                 key={lane.id}
                 className="flex items-center px-3 font-prose text-sm text-limestone/90"
-                style={{ height: LANE_HEIGHT }}
+                style={{ height }}
               >
                 <span className="truncate" title={lane.name}>
                   {lane.name}
@@ -330,13 +457,13 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
           </div>
 
           {/* Scrolling track. */}
-          <div className="min-w-0 flex-1 overflow-x-auto">
+          <div ref={trackWrapRef} className="min-w-0 flex-1 overflow-x-auto">
             <svg
               width={plotWidth}
               height={svgHeight}
               viewBox={`0 0 ${plotWidth} ${svgHeight}`}
               role="img"
-              aria-label="Chronology tablet"
+              aria-label="Chronology timeline"
               className="block"
             >
               {/* Clickable track background → drops the moment cursor. */}
@@ -349,11 +476,10 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
                 height={svgHeight}
                 fill="transparent"
                 className="cursor-crosshair"
-                onClick={(e) => setRawCursor(yearAtClientX(e.clientX))}
+                onClick={(e) => dropCursor(yearAtClientX(e.clientX))}
               />
 
-              {/* Era band — named spans across the current domain, clipped at
-                  the edges, clickable to zoom the axis to that era (toggles). */}
+              {/* Era band. */}
               {bandH > 0 && (
                 <g data-era-band="" className="text-limestone">
                   {bandSegments.map((seg) => {
@@ -408,148 +534,177 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
 
               {/* Axis + lanes + bars + cursor, shifted below the era band. */}
               <g transform={`translate(0, ${bandH})`}>
-              {/* Axis ticks (mono labels) + lane separators. */}
-              <g className="text-limestone/45">
-                {lanes.map((lane, i) => {
-                  const y = AXIS_HEIGHT + i * LANE_HEIGHT;
-                  return (
+                {/* Axis ticks + lane separators. */}
+                <g className="text-limestone/45">
+                  {layout.rows.map(({ lane, top }) => (
                     <line
                       key={lane.id}
                       x1={0}
-                      y1={y}
+                      y1={top}
                       x2={plotWidth}
-                      y2={y}
+                      y2={top}
                       stroke="currentColor"
                       strokeOpacity={0.18}
                     />
-                  );
-                })}
-                {ticks.map((year) => {
-                  const x = xFor(year);
-                  return (
-                    <g key={year}>
-                      <line
-                        x1={x}
-                        y1={AXIS_HEIGHT - 6}
-                        x2={x}
-                        y2={svgHeight - bandH}
-                        stroke="currentColor"
-                        strokeOpacity={0.12}
-                      />
-                      <text
-                        x={x}
-                        y={16}
-                        textAnchor="middle"
-                        className="fill-limestone/60 font-mono"
-                        fontSize={11}
-                      >
-                        {formatYear(year)}
-                      </text>
-                    </g>
-                  );
-                })}
-              </g>
-
-              {/* Event bars — ink density on basalt. */}
-              <g className="text-limestone">
-                {visibleEvents.map((ev) => {
-                  const laneI = laneIndex.get(ev.laneId);
-                  if (laneI === undefined) return null;
-                  const r = rangeFor(ev, framework);
-                  const x = xFor(r.from);
-                  const w = Math.max(MIN_BAR_WIDTH, xFor(r.to) - x);
-                  const y = AXIS_HEIGHT + laneI * LANE_HEIGHT + (LANE_HEIGHT - BAR_HEIGHT) / 2;
-                  const st = styleFor(ev.certainty);
-                  const label = `${ev.name}: ${formatYear(r.from)}–${formatYear(r.to)}`;
-                  const isSel = ev.id === selectedId;
-                  return (
-                    <g
-                      key={ev.id}
-                      className="cursor-pointer"
-                      onClick={() => setSelectedId(ev.id)}
-                      role="button"
-                      tabIndex={0}
-                      aria-label={label}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" || e.key === " ") {
-                          e.preventDefault();
-                          setSelectedId(ev.id);
-                        }
-                      }}
-                    >
-                      <title>{label}</title>
-                      <rect
-                        x={x}
-                        y={y}
-                        width={w}
-                        height={BAR_HEIGHT}
-                        rx={3}
-                        fill={st.outline ? "none" : "currentColor"}
-                        fillOpacity={st.fillOpacity}
-                        stroke={isSel ? "var(--lapis)" : "currentColor"}
-                        strokeOpacity={isSel ? 1 : st.outline ? 0.8 : 0.5}
-                        strokeWidth={isSel ? 2.5 : 1.25}
-                        strokeDasharray={st.dashed ? "4 3" : undefined}
-                      />
-                      <text
-                        x={x + w + 6}
-                        y={y + BAR_HEIGHT / 2}
-                        dominantBaseline="middle"
-                        className="fill-limestone/85 font-prose"
-                        fontSize={12}
-                      >
-                        {ev.name}
-                      </text>
-                    </g>
-                  );
-                })}
-              </g>
-
-              {/* Moment cursor: lapis datum line + mono year tag pinned at top. */}
-              {cursor != null && (
-                <g style={{ pointerEvents: "none" }}>
-                  <line
-                    x1={xFor(cursor)}
-                    y1={AXIS_HEIGHT - 10}
-                    x2={xFor(cursor)}
-                    y2={svgHeight - bandH}
-                    stroke="var(--lapis)"
-                    strokeWidth={1.5}
-                  />
-                  <g transform={`translate(${xFor(cursor)}, 0)`}>
-                    <rect
-                      x={-30}
-                      y={0}
-                      width={60}
-                      height={18}
-                      rx={3}
-                      fill="var(--lapis)"
-                      fillOpacity={0.15}
-                      stroke="var(--lapis)"
-                      strokeWidth={1}
-                    />
-                    <text
-                      x={0}
-                      y={9}
-                      textAnchor="middle"
-                      dominantBaseline="central"
-                      className="font-mono"
-                      fontSize={10}
-                      fill="var(--lapis)"
-                    >
-                      {formatYear(cursor)}
-                    </text>
-                  </g>
+                  ))}
+                  {ticks.map((year) => {
+                    const x = xFor(year);
+                    return (
+                      <g key={year}>
+                        <line
+                          x1={x}
+                          y1={AXIS_HEIGHT - 6}
+                          x2={x}
+                          y2={svgHeight - bandH}
+                          stroke="currentColor"
+                          strokeOpacity={0.12}
+                        />
+                        <text
+                          x={x}
+                          y={16}
+                          textAnchor="middle"
+                          className="fill-limestone/60 font-mono"
+                          fontSize={11}
+                        >
+                          {formatYear(year)}
+                        </text>
+                      </g>
+                    );
+                  })}
                 </g>
-              )}
+
+                {/* Event bars — ink density on basalt, stacked into sub-rows. */}
+                <g className="text-limestone">
+                  {layout.rows.flatMap(({ lane, top, placed }) =>
+                    placed.map(({ ev, from, to, row }) => {
+                      const x = xFor(from);
+                      const w = Math.max(MIN_BAR_WIDTH, xFor(to) - x);
+                      const y =
+                        top + LANE_PAD / 2 + row * SUBROW_HEIGHT + (SUBROW_HEIGHT - BAR_HEIGHT) / 2;
+                      const st = styleFor(ev.certainty);
+                      const label = `${ev.name}: ${formatYear(from)}–${formatYear(to)}`;
+                      const isSel = ev.id === selectedId;
+                      return (
+                        <g
+                          key={`${lane.id}:${ev.id}`}
+                          className="cursor-pointer"
+                          onClick={() => setSelectedId(ev.id)}
+                          role="button"
+                          tabIndex={0}
+                          aria-label={label}
+                          onKeyDown={(e) => {
+                            if (e.key === "Enter" || e.key === " ") {
+                              e.preventDefault();
+                              setSelectedId(ev.id);
+                            }
+                          }}
+                        >
+                          <title>{label}</title>
+                          <rect
+                            x={x}
+                            y={y}
+                            width={w}
+                            height={BAR_HEIGHT}
+                            rx={3}
+                            fill={st.outline ? "none" : "currentColor"}
+                            fillOpacity={st.fillOpacity}
+                            stroke={isSel ? "var(--lapis)" : "currentColor"}
+                            strokeOpacity={isSel ? 1 : st.outline ? 0.8 : 0.5}
+                            strokeWidth={isSel ? 2.5 : 1.25}
+                            strokeDasharray={st.dashed ? "4 3" : undefined}
+                          />
+                          <text
+                            x={x + w + 6}
+                            y={y + BAR_HEIGHT / 2}
+                            dominantBaseline="middle"
+                            className="fill-limestone/85 font-prose"
+                            fontSize={12}
+                          >
+                            {ev.name}
+                          </text>
+                        </g>
+                      );
+                    }),
+                  )}
+                </g>
+
+                {/* Moment cursor: lapis datum line + mono year tag pinned at top. */}
+                {cursor != null && (
+                  <g style={{ pointerEvents: "none" }}>
+                    <line
+                      x1={xFor(cursor)}
+                      y1={AXIS_HEIGHT - 10}
+                      x2={xFor(cursor)}
+                      y2={svgHeight - bandH}
+                      stroke="var(--lapis)"
+                      strokeWidth={1.5}
+                    />
+                    <g transform={`translate(${xFor(cursor)}, 0)`}>
+                      <rect
+                        x={-30}
+                        y={0}
+                        width={60}
+                        height={18}
+                        rx={3}
+                        fill="var(--lapis)"
+                        fillOpacity={0.15}
+                        stroke="var(--lapis)"
+                        strokeWidth={1}
+                      />
+                      <text
+                        x={0}
+                        y={9}
+                        textAnchor="middle"
+                        dominantBaseline="central"
+                        className="font-mono"
+                        fontSize={10}
+                        fill="var(--lapis)"
+                      >
+                        {formatYear(cursor)}
+                      </text>
+                    </g>
+                  </g>
+                )}
               </g>
             </svg>
           </div>
         </div>
+
+        {/* Collapsed quiet lanes — one stacked row, expandable, never 11 empties. */}
+        {quiet.length > 0 && (
+          <div className="border-t border-white/10 px-4 py-2.5 text-sm text-limestone/70">
+            <span className="text-limestone/85">
+              {quiet.length} quiet {quiet.length === 1 ? "lane" : "lanes"}
+            </span>
+            {" — "}
+            {(quietOpen ? quiet : quiet.slice(0, 6)).map((q, i) => (
+              <span key={q.id}>
+                {i > 0 ? ", " : ""}
+                <span className="text-limestone/70">{q.name}</span>
+              </span>
+            ))}
+            {!quietOpen && quiet.length > 6 ? ", …" : ""}{" "}
+            {quiet.length > 6 && (
+              <button
+                type="button"
+                onClick={() => setQuietOpen((o) => !o)}
+                aria-expanded={quietOpen}
+                className="text-lapis underline-offset-2 hover:underline"
+              >
+                {quietOpen ? "(collapse)" : "(expand)"}
+              </button>
+            )}
+          </div>
+        )}
       </FigureFrame>
 
-      {/* Meanwhile answer board. */}
-      {answer && <MeanwhilePanel answer={answer} />}
+      {/* Meanwhile answer board — directly beneath the timeline, sticky so it
+          stays in view, and briefly highlighted when a new cursor lands. */}
+      {answer && (
+        <div className="sticky bottom-4 z-10">
+          <MeanwhilePanel answer={answer} highlight={pulse} />
+        </div>
+      )}
 
       {/* Event record drawer. */}
       <Drawer
@@ -568,9 +723,8 @@ export function TimelineBoard({ projection }: { projection: TimelineProjection }
               setSelectedId(null);
             }}
             onMeanwhile={(year) => {
-              setRawCursor(year);
               setSelectedId(null);
-              scrollToPanel();
+              dropCursor(year);
             }}
           />
         )}

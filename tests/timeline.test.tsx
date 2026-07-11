@@ -234,6 +234,193 @@ describe("TimelineBoard", () => {
     expect(document.querySelector('[data-era-zoom="monarchy"]')).toBeTruthy();
   });
 
+  // --- Default window: never open empty -----------------------------------
+
+  it("opens on the corpus extent, not a fixed 2000 BCE window", () => {
+    render(<TimelineBoard projection={fixture} />);
+    // The fixture corpus spans -1100..-1005 → the axis shows those centuries…
+    expect(screen.getByText("1100 BCE")).toBeTruthy();
+    expect(screen.getByText("1000 BCE")).toBeTruthy();
+    // …and nothing anywhere near a hardcoded 2000 BCE opening.
+    expect(screen.queryByText("2000 BCE")).toBeNull();
+  });
+
+  // --- Lane collapse --------------------------------------------------------
+
+  it("collapses event-less lanes into a single quiet row and sorts active lanes by count", () => {
+    render(<TimelineBoard projection={fixture} />);
+    // Egypt (no events) is NOT a lane row — it lives in the quiet strip.
+    const laneLabels = [...document.querySelectorAll("span[title]")].map(
+      (el) => el.getAttribute("title"),
+    );
+    expect(laneLabels).toEqual(["Israelites", "Philistines"]); // 2 events, then 1
+    expect(laneLabels).not.toContain("Egypt");
+    // The quiet strip names it.
+    expect(screen.getByText(/1 quiet lane/)).toBeTruthy();
+    expect(screen.getByText("Egypt")).toBeTruthy();
+  });
+
+  it("shows an expand toggle when there are many quiet lanes", () => {
+    const many: TimelineProjection = {
+      ...fixture,
+      lanes: [
+        ...fixture.lanes,
+        ...["a", "b", "c", "d", "e", "f", "g"].map((id) => ({
+          id: `quiet-${id}`,
+          name: `Quiet ${id.toUpperCase()}`,
+        })),
+      ],
+    };
+    render(<TimelineBoard projection={many} />);
+    expect(screen.getByText(/8 quiet lanes/)).toBeTruthy();
+    // Collapsed: the 7th+ names are elided behind (expand).
+    expect(screen.queryByText("Quiet G")).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: /expand/i }));
+    expect(screen.getByText("Quiet G")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: /collapse/i }));
+    expect(screen.queryByText("Quiet G")).toBeNull();
+  });
+
+  // --- In-lane overlap stacking ---------------------------------------------
+
+  it("stacks time-overlapping events in one lane into distinct sub-rows", () => {
+    const overlapping: TimelineProjection = {
+      ...fixture,
+      lanes: [{ id: "israelites", name: "Israelites" }],
+      events: [
+        {
+          id: "war-1",
+          name: "First war",
+          laneId: "israelites",
+          from: -1000,
+          to: -950,
+          certainty: "textual",
+          provenance: "biblical",
+          participants: [],
+        },
+        {
+          id: "war-2",
+          name: "Second war",
+          laneId: "israelites",
+          from: -980,
+          to: -930,
+          certainty: "textual",
+          provenance: "biblical",
+          participants: [],
+        },
+      ],
+    };
+    const { container } = render(<TimelineBoard projection={overlapping} />);
+    const yOf = (name: string) => {
+      const g = [...container.querySelectorAll('g[role="button"]')].find((el) =>
+        el.getAttribute("aria-label")?.startsWith(name),
+      );
+      return g?.querySelector("rect")?.getAttribute("y");
+    };
+    expect(yOf("First war")).toBeTruthy();
+    expect(yOf("Second war")).toBeTruthy();
+    expect(yOf("First war")).not.toBe(yOf("Second war"));
+  });
+
+  // --- Honesty threshold (±75 years) ----------------------------------------
+
+  const thresholdFixture: TimelineProjection = {
+    lanes: [
+      { id: "assyria", name: "Assyria" },
+      { id: "aram", name: "Aram" },
+    ],
+    events: [
+      {
+        id: "far-off",
+        name: "Far-off campaign",
+        laneId: "assyria",
+        from: -1200,
+        to: -1190,
+        certainty: "attested",
+        provenance: "archaeological",
+        participants: [],
+      },
+      {
+        id: "near-raid",
+        name: "Near raid",
+        laneId: "aram",
+        from: -1020,
+        to: -1020,
+        certainty: "textual",
+        provenance: "biblical",
+        participants: [],
+      },
+    ],
+    frameworks: [],
+    eras: [],
+  };
+
+  it("shows a nearest event 60 years away but stays silent past 75", () => {
+    // Cursor at -1080: Assyria's nearest boundary is 110y away (silent);
+    // Aram's is 60y away (shown, "60 years later").
+    mockSearch = "at=-1080";
+    render(<TimelineBoard projection={thresholdFixture} />);
+    const panel = screen.getByRole("region", { name: /meanwhile/i });
+    expect(within(panel).getByText(/60 years later/)).toBeTruthy();
+    expect(within(panel).getByText("Near raid")).toBeTruthy();
+    // Assyria's event is NOT reported — the lane says the sources are quiet.
+    expect(within(panel).queryByText("Far-off campaign")).toBeNull();
+    expect(within(panel).getByText(/the sources are quiet here\./i)).toBeTruthy();
+    // Headline states the year and how many lanes answered.
+    expect(within(panel).getByText("1080 BCE")).toBeTruthy();
+    expect(within(panel).getByText(/1 of 2 lanes answered/i)).toBeTruthy();
+  });
+
+  it("an event exactly 80 years away is silenced, never '80 years later'", () => {
+    // Cursor at -1100: Aram's event is 80y later (silent), Assyria's 90y
+    // earlier (silent) → nobody answers.
+    mockSearch = "at=-1100";
+    render(<TimelineBoard projection={thresholdFixture} />);
+    const panel = screen.getByRole("region", { name: /meanwhile/i });
+    expect(within(panel).queryByText(/years later/)).toBeNull();
+    expect(within(panel).queryByText(/years earlier/)).toBeNull();
+    expect(within(panel).getAllByText(/the sources are quiet here\./i)).toHaveLength(2);
+    expect(within(panel).getByText(/0 of 2 lanes answered/i)).toBeTruthy();
+  });
+
+  // --- Dating debates & filters disclosure ----------------------------------
+
+  it("tucks chronology + filters behind a collapsed disclosure with framework sentences", () => {
+    render(
+      <TimelineBoard
+        projection={fixture}
+        frameworkNotes={[
+          {
+            id: "low-chronology",
+            label: "Low Chronology",
+            description: "Finkelstein's one-century downward revision of Iron Age dates.",
+          },
+        ]}
+      />,
+    );
+    // The disclosure exists, labelled in plain words, and is collapsed by default.
+    const details = document.querySelector("details");
+    expect(details).toBeTruthy();
+    expect(details!.open).toBe(false);
+    expect(screen.getByText(/dating debates & filters/i)).toBeTruthy();
+    // The framework's plain sentence is passed through.
+    expect(
+      screen.getByText(/one-century downward revision of Iron Age dates/),
+    ).toBeTruthy();
+    // No "Filters active" chip while everything is default.
+    expect(screen.queryByText(/filters active/i)).toBeNull();
+
+    // Switching to a non-default framework raises the chip.
+    fireEvent.click(screen.getByRole("button", { name: "Low Chronology" }));
+    expect(screen.getByText(/filters active/i)).toBeTruthy();
+  });
+
+  it("keeps 'tablet' and 'Every lane at once' out of the board chrome", () => {
+    render(<TimelineBoard projection={fixture} />);
+    expect(screen.queryByText(/tablet/i)).toBeNull();
+    expect(screen.queryByText(/every lane at once/i)).toBeNull();
+  });
+
   it("clicking the band segment zooms, and 'Clear era' restores the default", () => {
     const { container } = render(<TimelineBoard projection={eraFixture} />);
     // Not zoomed yet.

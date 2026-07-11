@@ -243,3 +243,61 @@ export interface Projections {
   eras: Record<string, EraProjection>;
   spine: EraSpineSegment[];
 }
+
+// --- Provenance (the Sources page) ---------------------------------------
+
+/** A single claim, denormalized enough for the provenance page to render it
+ *  and link to the entity it lives on. */
+export interface ProvenanceExample {
+  statement: string;
+  certainty: string;
+  provenance: string;
+  assertedBy?: string;
+  assertedByName?: string;
+  entityId: string;
+  entityName: string;
+  entityType: string; // EntityType — the page maps it to a profile route
+}
+/** One certainty level with its live count and a representative example. */
+export interface ProvenanceCertaintyBucket {
+  level: string;
+  count: number;
+  example?: ProvenanceExample;
+}
+/** A labelled count bucket (attribution kind, tradition). */
+export interface ProvenanceCountBucket {
+  key: string;
+  label: string;
+  count: number;
+}
+export interface ProvenanceSourceItem {
+  id: string;
+  reference: string;
+  url?: string;
+  type: string;
+}
+export interface ProvenanceSourceGroup {
+  type: string;
+  count: number;
+  items: ProvenanceSourceItem[];
+}
+export interface ProvenanceFramework {
+  id: string;
+  label: string;
+  description: string;
+}
+export interface ProvenanceStats {
+  /** Total claims across the whole knowledge base. */
+  totalClaims: number;
+  /** Certainty levels in fixed strong→weak order (every level always present). */
+  certainty: ProvenanceCertaintyBucket[];
+  /** Attribution kinds (biblical / scholar / tradition / project / ai-synthesis),
+   *  counting only claims that name who holds the reading. Nonzero only. */
+  attribution: ProvenanceCountBucket[];
+  /** Traditions a claim is read within (nonzero only), fixed order. */
+  traditions: ProvenanceCountBucket[];
+  /** Chronology frameworks, in KB order. */
+  frameworks: ProvenanceFramework[];
+  /** Every registered source, grouped by type (nonempty groups only). */
+  sources: { total: number; groups: ProvenanceSourceGroup[] };
+}

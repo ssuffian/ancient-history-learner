@@ -23,6 +23,11 @@ import type {
   ProfileSource,
   ProfileStory,
   Projections,
+  ProvenanceCertaintyBucket,
+  ProvenanceCountBucket,
+  ProvenanceExample,
+  ProvenanceSourceGroup,
+  ProvenanceStats,
   StoryProjection,
   StoryRef,
   StoryScene,
@@ -750,6 +755,136 @@ function eraRefsFor(kb: KnowledgeBase, membership: EraMembership, id: string): E
     })
     .sort((a, b) => a.order - b.order)
     .map((era) => ({ id: era.id, title: era.title, dating: era.dating }));
+}
+
+// Certainty levels strong → weak (the ink-density scale). Fixed so the page
+// order never depends on Map iteration.
+const CERTAINTY_ORDER = ["attested", "textual", "traditional", "debated", "unattested"] as const;
+// Source types in the order the Source schema enumerates them.
+const SOURCE_TYPE_ORDER = [
+  "biblical-text", "inscription", "archaeological-report", "scholarly-work", "tradition",
+] as const;
+const TRADITION_ORDER = ["jewish", "christian", "islamic", "academic"] as const;
+// Attribution buckets, in the order they read on the page.
+const ATTRIBUTION_ORDER = ["biblical", "scholar", "tradition", "project", "ai-synthesis"] as const;
+const ATTRIBUTION_LABEL: Record<string, string> = {
+  biblical: "Biblical text",
+  scholar: "A named scholar",
+  tradition: "A religious tradition",
+  project: "The project",
+  "ai-synthesis": "AI synthesis (flagged)",
+};
+const TRADITION_LABEL: Record<string, string> = {
+  jewish: "Jewish", christian: "Christian", islamic: "Islamic", academic: "Academic",
+};
+
+/** Bucket an `assertedBy` token into its attribution kind, or undefined when
+ *  the claim names no holder. */
+function attributionKind(assertedBy?: string): string | undefined {
+  if (!assertedBy) return undefined;
+  if (assertedBy.startsWith("scholar:")) return "scholar";
+  if (assertedBy.startsWith("tradition:")) return "tradition";
+  if (assertedBy === "biblical" || assertedBy === "project" || assertedBy === "ai-synthesis") {
+    return assertedBy;
+  }
+  return undefined;
+}
+
+/** Every claim in the KB paired with the entity it lives on, in a stable
+ *  traversal order: entities by id, then own claims, relationship claims, and
+ *  (for places) a Claim-shaped modernIdentification. */
+function walkClaims(kb: KnowledgeBase): { claim: Claim; entity: Entity }[] {
+  const out: { claim: Claim; entity: Entity }[] = [];
+  const entities = [...kb.entities.values()]
+    .map((le) => le.entity)
+    .sort((a, b) => a.id.localeCompare(b.id));
+  for (const entity of entities) {
+    for (const claim of entity.claims) out.push({ claim, entity });
+    for (const rel of entity.relationships) {
+      for (const claim of rel.claims) out.push({ claim, entity });
+    }
+    if (entity.type === "place") {
+      const mi = entity.modernIdentification;
+      if (mi && typeof mi === "object") out.push({ claim: mi, entity });
+    }
+  }
+  return out;
+}
+
+/**
+ * PURE. Aggregate the whole knowledge base into the figures the Sources page
+ * needs: total claims, the certainty scale with counts + a representative
+ * example per level, attribution and tradition breakdowns, the chronology
+ * frameworks, and every registered source grouped by type. Deterministic:
+ * example claims are the FIRST match in `walkClaims` order (no randomness).
+ */
+export function buildProvenance(kb: KnowledgeBase): ProvenanceStats {
+  const walked = walkClaims(kb);
+
+  const certCounts = new Map<string, number>();
+  const certExample = new Map<string, ProvenanceExample>();
+  const attrCounts = new Map<string, number>();
+  const tradCounts = new Map<string, number>();
+
+  for (const { claim, entity } of walked) {
+    certCounts.set(claim.certainty, (certCounts.get(claim.certainty) ?? 0) + 1);
+    if (!certExample.has(claim.certainty)) {
+      certExample.set(claim.certainty, {
+        statement: claim.statement,
+        certainty: claim.certainty,
+        provenance: claim.provenance,
+        assertedBy: claim.assertedBy,
+        assertedByName: assertedByName(kb, claim.assertedBy),
+        entityId: entity.id,
+        entityName: entity.name,
+        entityType: entity.type,
+      });
+    }
+    const kind = attributionKind(claim.assertedBy);
+    if (kind) attrCounts.set(kind, (attrCounts.get(kind) ?? 0) + 1);
+    if (claim.tradition) tradCounts.set(claim.tradition, (tradCounts.get(claim.tradition) ?? 0) + 1);
+  }
+
+  const certainty: ProvenanceCertaintyBucket[] = CERTAINTY_ORDER.map((level) => ({
+    level,
+    count: certCounts.get(level) ?? 0,
+    example: certExample.get(level),
+  }));
+
+  const attribution: ProvenanceCountBucket[] = ATTRIBUTION_ORDER.flatMap((key) => {
+    const count = attrCounts.get(key) ?? 0;
+    return count > 0 ? [{ key, label: ATTRIBUTION_LABEL[key], count }] : [];
+  });
+
+  const traditions: ProvenanceCountBucket[] = TRADITION_ORDER.flatMap((key) => {
+    const count = tradCounts.get(key) ?? 0;
+    return count > 0 ? [{ key, label: TRADITION_LABEL[key], count }] : [];
+  });
+
+  const frameworks = [...kb.frameworks.values()].map((f) => ({
+    id: f.id,
+    label: f.label,
+    description: f.description,
+  }));
+
+  // Sources grouped by type (fixed type order; within a type, sorted by id).
+  const allSources = [...kb.sources.values()];
+  const groups: ProvenanceSourceGroup[] = SOURCE_TYPE_ORDER.flatMap((type) => {
+    const items = allSources
+      .filter((s) => s.type === type)
+      .sort((a, b) => a.id.localeCompare(b.id))
+      .map((s) => ({ id: s.id, reference: s.reference, url: s.url, type: s.type }));
+    return items.length > 0 ? [{ type, count: items.length, items }] : [];
+  });
+
+  return {
+    totalClaims: walked.length,
+    certainty,
+    attribution,
+    traditions,
+    frameworks,
+    sources: { total: allSources.length, groups },
+  };
 }
 
 export function buildProjections(kb: KnowledgeBase, graph: Graph): Projections {

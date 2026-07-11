@@ -27,6 +27,24 @@ const HATCH: CSSProperties = {
     "repeating-linear-gradient(45deg, color-mix(in srgb, currentColor 12%, transparent) 0 2px, transparent 2px 5px)",
 };
 
+/**
+ * The certainty chip on its own — the ink-density treatment for one level.
+ * Shared by {@link ClaimBadge} and the Sources page's certainty scale so the
+ * five levels always look identical wherever they appear.
+ */
+export function CertaintyChip({ certainty }: { certainty: string }) {
+  const certClass = CERT_CLASS[certainty] ?? CERT_CLASS.textual;
+  return (
+    <span
+      className={cn(base, certClass)}
+      style={certainty === "debated" ? HATCH : undefined}
+      title="certainty"
+    >
+      {certainty}
+    </span>
+  );
+}
+
 /** Prettify an `assertedBy` token when no resolved name is available. */
 function readableAssertedBy(token: string): string {
   if (token.startsWith("tradition:")) {
@@ -49,7 +67,6 @@ export function ClaimBadge({
   assertedBy?: string;
   assertedByName?: string;
 }) {
-  const certClass = CERT_CLASS[certainty] ?? CERT_CLASS.textual;
   return (
     <span className="inline-flex flex-wrap items-center gap-1 align-middle">
       <span
@@ -58,13 +75,7 @@ export function ClaimBadge({
       >
         {provenance}
       </span>
-      <span
-        className={cn(base, certClass)}
-        style={certainty === "debated" ? HATCH : undefined}
-        title="certainty"
-      >
-        {certainty}
-      </span>
+      <CertaintyChip certainty={certainty} />
       {assertedBy && (
         <span className={cn(base, "bg-bronze/10 text-bronze border border-bronze/25")}>
           {assertedByName ?? readableAssertedBy(assertedBy)}

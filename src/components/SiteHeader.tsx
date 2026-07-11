@@ -10,6 +10,7 @@ const NAV: { href: string; label: string }[] = [
   { href: "/map", label: "Map" },
   { href: "/web", label: "Web" },
   { href: "/#browse", label: "Browse" },
+  { href: "/sources", label: "Sources" },
 ];
 
 export function SiteHeader() {

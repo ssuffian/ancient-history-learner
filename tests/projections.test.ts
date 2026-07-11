@@ -7,6 +7,7 @@ import {
   buildWeb,
   buildProfile,
   buildProjections,
+  buildProvenance,
   buildStory,
   meanwhileAt,
 } from "@/lib/projections/build";
@@ -436,6 +437,73 @@ describe("buildProjections (stories record)", () => {
     const g = buildGraph(kb);
     const p = buildProjections(kb, g);
     expect(p.stories).toEqual({});
+  });
+});
+
+describe("buildProvenance", () => {
+  it("counts every claim, orders the certainty scale, and picks stable examples", () => {
+    const kb = fixture();
+    const p = buildProvenance(kb);
+
+    // Fixture claims: david own(1) + david rel(1) + shiloh own(1) +
+    // shiloh modernIdentification(1) + event-early(2) = 6.
+    expect(p.totalClaims).toBe(6);
+
+    // Certainty is always the five levels, strong → weak.
+    expect(p.certainty.map((c) => c.level)).toEqual([
+      "attested", "textual", "traditional", "debated", "unattested",
+    ]);
+    // Per-level counts sum back to the total.
+    expect(p.certainty.reduce((n, c) => n + c.count, 0)).toBe(p.totalClaims);
+    const byLevel = Object.fromEntries(p.certainty.map((c) => [c.level, c.count]));
+    expect(byLevel).toMatchObject({ attested: 1, textual: 2, traditional: 0, debated: 3, unattested: 0 });
+
+    // Example selection is deterministic (first in walk order: entities by id).
+    const attested = p.certainty.find((c) => c.level === "attested")!;
+    expect(attested.example).toMatchObject({
+      statement: "Strong claim.",
+      entityId: "event-early",
+      entityType: "event",
+    });
+    // A level with no claims exposes no example.
+    expect(p.certainty.find((c) => c.level === "unattested")!.example).toBeUndefined();
+  });
+
+  it("buckets attribution and traditions, and every example entity resolves", () => {
+    const kb = fixture();
+    const p = buildProvenance(kb);
+
+    // Only claims that name a holder are counted: scholar (shiloh-claim-1) and
+    // project (shiloh modernIdentification). Nonzero buckets only.
+    expect(p.attribution).toEqual([
+      { key: "scholar", label: "A named scholar", count: 1 },
+      { key: "project", label: "The project", count: 1 },
+    ]);
+    // No fixture claim sets a tradition.
+    expect(p.traditions).toEqual([]);
+
+    // Every example points at a real entity in the KB.
+    for (const c of p.certainty) {
+      if (c.example) expect(kb.entities.has(c.example.entityId)).toBe(true);
+    }
+  });
+
+  it("groups every source by type; group counts sum to the total", () => {
+    const kb = fixture();
+    const p = buildProvenance(kb);
+
+    expect(p.sources.total).toBe(3);
+    expect(p.sources.groups.reduce((n, g) => n + g.count, 0)).toBe(p.sources.total);
+    // Fixed type order: biblical-text before scholarly-work.
+    expect(p.sources.groups.map((g) => g.type)).toEqual(["biblical-text", "scholarly-work"]);
+    const biblical = p.sources.groups.find((g) => g.type === "biblical-text")!;
+    // Within a group, sorted by id.
+    expect(biblical.items.map((s) => s.id)).toEqual(["1sam", "2sam"]);
+
+    // Frameworks carry through from the KB.
+    expect(p.frameworks).toEqual([
+      { id: "high-chronology", label: "High Chronology", description: "..." },
+    ]);
   });
 });
 

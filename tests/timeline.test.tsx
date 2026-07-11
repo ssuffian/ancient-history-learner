@@ -164,8 +164,9 @@ describe("TimelineBoard", () => {
     // Israelites has an event spanning -1015 → "happening now".
     expect(within(panel).getByText(/happening now/i)).toBeTruthy();
     expect(within(panel).getByText("David anointed")).toBeTruthy();
-    // The empty Egypt lane is quiet.
-    expect(within(panel).getByText(/the sources go quiet\./i)).toBeTruthy();
+    // The empty Egypt lane is quiet — same user-facing copy as the "beyond
+    // living memory" silence, so the reader never sees two phrasings.
+    expect(within(panel).getByText(/the sources are quiet here\./i)).toBeTruthy();
   });
 
   it("initializes the cursor and panel from the ?at= param on first render", () => {

@@ -81,13 +81,10 @@ function Range({ from, to }: { from: number; to: number }) {
 }
 
 function Moment({ moment }: { moment: ThresholdedMoment }) {
-  if (moment.state === "quiet") {
-    return <p className="font-prose italic text-muted-foreground">The sources go quiet.</p>;
-  }
-
-  if (moment.state === "silent") {
-    // The lane HAS events, but none within living memory of the cursor. We say
-    // so plainly rather than pointing centuries away.
+  // "quiet" (the lane has no events at all) and "silent" (events exist, but
+  // none within living memory of the cursor) are distinct internal states, but
+  // the reader sees ONE phrasing so the board never speaks in two voices.
+  if (moment.state === "quiet" || moment.state === "silent") {
     return (
       <p className="font-prose italic text-muted-foreground">The sources are quiet here.</p>
     );

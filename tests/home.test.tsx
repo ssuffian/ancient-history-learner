@@ -2,6 +2,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen } from "@testing-library/react";
 import { HomeHero, HOME_TITLE, type Lens } from "@/components/HomeHero";
+import Home from "@/app/page";
 import type { EraSpineSegment } from "@/lib/projections/types";
 
 afterEach(cleanup);
@@ -116,5 +117,23 @@ describe("HomeHero", () => {
   it("renders no spine section when no eras are present", () => {
     render(<HomeHero counts={counts} lenses={lenses} spine={[]} />);
     expect(screen.queryByRole("navigation", { name: /eras/i })).toBeNull();
+  });
+});
+
+describe("Home page (real KB)", () => {
+  it("renders a curated grid — at most 8 person cards, not the whole roster", async () => {
+    const ui = await Home();
+    render(ui);
+    const personLinks = [...document.querySelectorAll('a[href^="/people/"]')];
+    expect(personLinks.length).toBeGreaterThan(0);
+    expect(personLinks.length).toBeLessThanOrEqual(8);
+  });
+
+  it("links to /browse ('Browse everything') and carries no #browse anchor", async () => {
+    const ui = await Home();
+    render(ui);
+    const hrefs = [...document.querySelectorAll("a")].map((a) => a.getAttribute("href"));
+    expect(hrefs).toContain("/browse");
+    expect(hrefs.some((h) => h?.includes("#browse"))).toBe(false);
   });
 });

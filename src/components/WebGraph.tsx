@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import type { StoryRef, WebEdge, WebNode, WebProjection } from "@/lib/projections/types";
 import type { EntityType, RelType } from "@/lib/schema";
+import { derivedGloss } from "@/lib/projections/build";
+import type { DerivedVia } from "@/lib/graph";
 import { ROUTE } from "@/components/EntityLink";
 import { FigureFrame } from "@/components/FigureFrame";
 import { StoryChip } from "@/components/StoryChip";
@@ -52,8 +54,13 @@ const PHRASE_REVERSED: Record<RelType, string> = {
   succession: "succeeded by",
 };
 
-/** The phrase to show for a spoke, given the focus's role on the edge. */
+/** The phrase to show for a spoke, given the focus's role on the edge.
+ *  DERIVED edges are symmetric co-occurrences and always read as "appears
+ *  together in …" — never worded like an authored relationship. */
 function phraseFor(edge: WebEdge, direction: "out" | "in"): string {
+  if (edge.derived && edge.via) {
+    return `appears together ${derivedGloss(edge.via as DerivedVia)}`;
+  }
   const type = edge.type as RelType;
   if (direction === "out") return edge.label ?? PHRASE[type] ?? edge.type;
   return PHRASE_REVERSED[type] ?? PHRASE[type] ?? edge.type;
@@ -97,6 +104,9 @@ interface Neighbor {
   primaryType: string;
   extraCount: number;
   stories: StoryRef[];
+  /** True when EVERY edge to this neighbor is derived (authored suppresses
+   *  derived at build time, so a pair is one or the other, never both). */
+  derived: boolean;
 }
 
 export function WebGraph({ projection }: { projection: WebProjection }) {
@@ -141,7 +151,13 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
     window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname);
   }, [focusId]);
 
-  const edgeTypes = useMemo(() => [...new Set(edges.map((e) => e.type))].sort(), [edges]);
+  // Thread chips are AUTHORED types only; derived edges live behind their own
+  // "Shared history" toggle instead.
+  const edgeTypes = useMemo(
+    () => [...new Set(edges.filter((e) => !e.derived).map((e) => e.type))].sort(),
+    [edges],
+  );
+  const hasDerived = useMemo(() => edges.some((e) => e.derived), [edges]);
 
   // Threads are click-to-ISOLATE, not click-to-exclude. `isolated === null`
   // means all threads are on (the default); otherwise only that one thread is
@@ -150,6 +166,12 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
   const toggleThread = (type: string) =>
     setIsolated((prev) => (prev === type ? null : type));
   const threadVisible = (type: string) => isolated === null || type === isolated;
+
+  // "Shared history" (derived co-occurrence) edges: ON by default, toggled by
+  // their own chip. Isolating an authored thread hides them too — isolation
+  // means "only those ties".
+  const [showDerived, setShowDerived] = useState(true);
+  const derivedVisible = showDerived && isolated === null;
 
   const focus = nodeById.get(focusId) ?? null;
 
@@ -164,7 +186,7 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
     if (!focus) return [];
     const groups = new Map<string, EdgeRef[]>();
     for (const edge of edges) {
-      if (!threadVisible(edge.type)) continue;
+      if (edge.derived ? !derivedVisible : !threadVisible(edge.type)) continue;
       let otherId: string | null = null;
       let direction: "out" | "in" = "out";
       if (edge.from === focus.id) {
@@ -204,11 +226,12 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
         primaryType: sorted[0].edge.type,
         extraCount: phrases.length - 1,
         stories,
+        derived: refs.every((r) => Boolean(r.edge.derived)),
       });
     }
     result.sort((a, b) => a.node.id.localeCompare(b.node.id));
     return result;
-  }, [focus, edges, isolated, nodeById]);
+  }, [focus, edges, isolated, derivedVisible, nodeById]);
 
   // Even angles around the circle, starting at the top, clockwise. Pure.
   const positions = useMemo(() => {
@@ -266,9 +289,19 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
                 {type}
               </ChipButton>
             ))}
+            {hasDerived && (
+              <ChipButton
+                active={derivedVisible}
+                onClick={() => setShowDerived((prev) => !prev)}
+                data-derived-toggle
+              >
+                Shared history
+              </ChipButton>
+            )}
           </div>
           <p className="font-prose text-sm text-foreground/55">
-            Tap a thread to see only those ties — descent draws the family tree.
+            Tap a thread to see only those ties — descent draws the family tree. Shared
+            history shows who appears together in the same events and stories.
           </p>
         </div>
       </div>
@@ -311,14 +344,23 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
               const label =
                 nb.extraCount > 0 ? `${nb.primaryPhrase}  ·  +${nb.extraCount} more` : nb.primaryPhrase;
               return (
-                <g key={`spoke-${nb.node.id}`} data-spoke data-edge-type={nb.primaryType}>
+                <g
+                  key={`spoke-${nb.node.id}`}
+                  data-spoke
+                  data-edge-type={nb.primaryType}
+                  data-derived={nb.derived || undefined}
+                >
                   <line
                     x1={CENTER_X}
                     y1={CENTER_Y}
                     x2={pos.x}
                     y2={pos.y}
                     stroke="currentColor"
-                    strokeOpacity={hoveredId === nb.node.id ? 0.7 : 0.35}
+                    // Derived ties are second-class: dashed and fainter.
+                    strokeDasharray={nb.derived ? "4 4" : undefined}
+                    strokeOpacity={
+                      hoveredId === nb.node.id ? (nb.derived ? 0.5 : 0.7) : nb.derived ? 0.2 : 0.35
+                    }
                     strokeWidth={hoveredId === nb.node.id ? 1.75 : 1.25}
                   />
                   {showLabel && (
@@ -460,10 +502,17 @@ export function WebGraph({ projection }: { projection: WebProjection }) {
               key={`row-${nb.node.id}`}
               data-ledger-row
               data-edge-type={nb.primaryType}
-              className="flex flex-wrap items-baseline gap-x-2 gap-y-1 px-4 py-3 text-sm"
+              data-derived={nb.derived || undefined}
+              className={cn(
+                "flex flex-wrap items-baseline gap-x-2 gap-y-1 px-4 py-3 text-sm",
+                // Derived rows sit quieter — computed, not claimed.
+                nb.derived && "text-foreground/60",
+              )}
             >
               <span className="text-foreground/55">{focus.name}</span>
-              <span className="italic text-foreground/75">{nb.primaryPhrase}</span>
+              <span className={cn("italic", nb.derived ? "text-foreground/55" : "text-foreground/75")}>
+                {nb.primaryPhrase}
+              </span>
               <Link
                 href={profileHref(nb.node)}
                 className="font-medium text-lapis underline-offset-2 hover:underline"
@@ -543,16 +592,18 @@ function ChipButton({
   active,
   onClick,
   children,
+  ...rest
 }: {
   active: boolean;
   onClick: () => void;
   children: React.ReactNode;
-}) {
+} & React.ButtonHTMLAttributes<HTMLButtonElement>) {
   return (
     <button
       type="button"
       onClick={onClick}
       aria-pressed={active}
+      {...rest}
       className={cn(
         "rounded-full border px-3 py-1 text-sm capitalize transition-colors",
         active
@@ -565,7 +616,8 @@ function ChipButton({
   );
 }
 
-/** Legend for the tablet's legend slot: shape = entity type. */
+/** Legend for the tablet's legend slot: shape = entity type, plus the dashed
+ *  line that marks computed "shared history" ties apart from authored ones. */
 function Legend() {
   return (
     <>
@@ -577,6 +629,21 @@ function Legend() {
           {meta.label}
         </span>
       ))}
+      <span className="flex items-center gap-1.5 text-limestone/70">
+        <svg width={20} height={16} className="text-limestone" aria-hidden>
+          <line
+            x1={1}
+            y1={8}
+            x2={19}
+            y2={8}
+            stroke="currentColor"
+            strokeOpacity={0.5}
+            strokeDasharray="4 4"
+            strokeWidth={1.25}
+          />
+        </svg>
+        Shared history (computed)
+      </span>
     </>
   );
 }

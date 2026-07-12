@@ -18,6 +18,8 @@ import { FigureFrame } from "@/components/FigureFrame";
 import { Drawer } from "@/components/Drawer";
 import { YearChip } from "@/components/YearChip";
 import { MeanwhilePanel } from "@/components/MeanwhilePanel";
+import { BadgeInfo } from "@/components/ClaimBadge";
+import { certaintyDefinition, provenanceDefinition } from "@/lib/provenance-copy";
 import { ROUTE } from "@/components/EntityLink";
 
 /** One chronology framework with the plain sentence that explains it. */
@@ -882,8 +884,19 @@ function EventRecord({
 
       <div className="flex flex-wrap items-center gap-2">
         {laneName && <Chip>{laneName}</Chip>}
-        <Chip className="capitalize">{event.certainty}</Chip>
-        <Chip className="capitalize">{event.provenance}</Chip>
+        <BadgeInfo
+          term="certainty"
+          label={event.certainty}
+          definition={certaintyDefinition(event.certainty)}
+          className={CHIP_CLASS}
+          style={event.certainty === "debated" ? DATING_HATCH : undefined}
+        />
+        <BadgeInfo
+          term="provenance"
+          label={event.provenance}
+          definition={provenanceDefinition(event.provenance)}
+          className={CHIP_CLASS}
+        />
       </div>
 
       {event.placeId && (
@@ -938,6 +951,11 @@ function EventRecord({
     </div>
   );
 }
+
+/** The dark-drawer chip look, shared with the self-explaining {@link BadgeInfo}
+ *  provenance/certainty badges in the moment detail. */
+const CHIP_CLASS =
+  "rounded-full border border-white/20 px-2 py-0.5 text-xs capitalize text-limestone/85";
 
 function Chip({ children, className }: { children: React.ReactNode; className?: string }) {
   return (

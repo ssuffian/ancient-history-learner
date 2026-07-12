@@ -137,6 +137,10 @@ export interface WebEdge {
   label?: string;
   // Stories where BOTH endpoints of this edge are cast members.
   stories: StoryRef[];
+  // DERIVED (computed co-occurrence) edges are second-class: dashed/faded, no
+  // claim badges, always explained by `via`. Authored edges omit both fields.
+  derived?: boolean;
+  via?: { kind: string; id: string; title: string };
 }
 export interface WebProjection {
   nodes: WebNode[];
@@ -169,6 +173,18 @@ export interface ProfileRelationship {
   direction: "out" | "in";
   claims: ProfileClaim[];
 }
+/**
+ * A DERIVED "appears alongside" connection — a computed co-occurrence, never an
+ * authored claim. Rendered muted, with no claim badges, and always glossed by
+ * where the two entities appear together ("in Division of the Kingdom").
+ */
+export interface DerivedConnection {
+  id: string;
+  name: string;
+  type: string;
+  via: { kind: string; id: string; title: string };
+  gloss: string; // e.g. "in Division of the Kingdom" / "in the Israelites story"
+}
 export interface ProfileSource {
   id: string;
   reference: string;
@@ -186,6 +202,9 @@ export interface Profile {
   externalIds?: Record<string, string>;
   claims: ProfileClaim[];
   relationships: ProfileRelationship[];
+  // Derived co-occurrence connections ("Appears alongside"), capped at 8,
+  // ranked by target importance. Second-class citizens: no claims, muted.
+  appearsAlongside: DerivedConnection[];
   sources: ProfileSource[];
   miniTimeline: { id: string; name: string; from: number; to: number }[];
   stories: ProfileStory[];

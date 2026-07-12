@@ -3,6 +3,20 @@ import type { Relationship, EntityType, Kinship } from "./schema";
 
 export interface Neighbor { rel: Relationship; entity: LoadedEntity; direction: "out" | "in"; }
 
+/**
+ * The source that justifies a DERIVED (computed, non-authored) connection:
+ * an event both entities participate in, a story they share a cast in, or the
+ * lane (people) an event belongs to. `title` is the human name of that source.
+ */
+export interface DerivedVia { kind: "event" | "story" | "lane"; id: string; title: string; }
+
+/**
+ * A computed co-occurrence neighbor — NOT an authored relationship. Second-class
+ * by design: it carries no claims and is always explained by its {@link
+ * DerivedVia} ("appears together in …"). Never exported to RDF.
+ */
+export interface DerivedNeighbor { entity: LoadedEntity; via: DerivedVia; }
+
 /** Immediate family split of an entity's descent kinship edges. */
 export interface Kin { parents: LoadedEntity[]; children: LoadedEntity[]; siblings: LoadedEntity[]; }
 
@@ -27,6 +41,19 @@ export interface Graph {
    * `ancestor`/`descendant` are excluded (not immediate family).
    */
   kin(id: string): Kin;
+  /**
+   * Computed co-occurrence neighbors — the "connection floor" that keeps
+   * sparsely-authored entities from being islands. Three sources:
+   *  (a) EVENT  — co-participants of the same event;
+   *  (b) STORY  — co-cast of the same story;
+   *  (c) LANE   — a person ↔ the people whose lane an event belongs to
+   *               (symmetric: the people gains its lane's participant persons).
+   * Each carries a {@link DerivedVia}. Pairs already joined by an AUTHORED
+   * relationship are excluded (authored always wins). Deterministic order:
+   * target importance desc, then target name, then via kind, then via id. One
+   * entry per (target, via) — the same target reached two ways keeps both vias.
+   */
+  derivedNeighbors(id: string): DerivedNeighbor[];
 }
 
 /**
@@ -109,11 +136,73 @@ export function buildGraph(kb: KnowledgeBase): Graph {
     return score;
   };
 
+  const nameOf = (id: string): string => kb.entities.get(id)?.entity.name ?? id;
+
+  const derivedNeighbors = (id: string): DerivedNeighbor[] => {
+    const self = kb.entities.get(id);
+    if (!self) return [];
+
+    // Authored neighbors always win: never derive a pair already authored.
+    const authored = new Set(neighbors(id).map((n) => n.entity.entity.id));
+
+    // Collect one (targetId, via) per distinct co-occurrence, deduped by the
+    // triple target+kind+viaId so a repeated participant list can't double-count.
+    const seen = new Set<string>();
+    const raw: { targetId: string; via: DerivedVia }[] = [];
+    const add = (targetId: string, via: DerivedVia) => {
+      if (targetId === id || authored.has(targetId)) return;
+      if (!kb.entities.get(targetId)) return;
+      const key = `${targetId}|${via.kind}|${via.id}`;
+      if (seen.has(key)) return;
+      seen.add(key);
+      raw.push({ targetId, via });
+    };
+
+    for (const le of all) {
+      const ev = le.entity;
+      if (ev.type !== "event") continue;
+      const laneVia: DerivedVia = { kind: "lane", id: ev.lane, title: nameOf(ev.lane) };
+      if (ev.participants.includes(id)) {
+        // (a) co-participants of this event.
+        const eventVia: DerivedVia = { kind: "event", id: ev.id, title: ev.name };
+        for (const pid of ev.participants) add(pid, eventVia);
+        // (c) the lane (people) this event belongs to.
+        add(ev.lane, laneVia);
+      }
+      // (c) symmetric: a people gains the persons in its lane's events.
+      if (ev.lane === id) {
+        for (const pid of ev.participants) {
+          if (kb.entities.get(pid)?.entity.type === "person") add(pid, laneVia);
+        }
+      }
+    }
+
+    // (b) co-cast of a shared story.
+    for (const ls of kb.stories.values()) {
+      const cast = ls.story.cast.map((c) => c.entity);
+      if (!cast.includes(id)) continue;
+      const storyVia: DerivedVia = { kind: "story", id: ls.story.id, title: ls.story.title };
+      for (const cid of cast) add(cid, storyVia);
+    }
+
+    const kindRank: Record<DerivedVia["kind"], number> = { event: 0, story: 1, lane: 2 };
+    return raw
+      .map((r) => ({ entity: kb.entities.get(r.targetId)!, via: r.via }))
+      .sort(
+        (a, b) =>
+          importanceOf(b.entity.entity.id) - importanceOf(a.entity.entity.id) ||
+          a.entity.entity.name.localeCompare(b.entity.entity.name) ||
+          kindRank[a.via.kind] - kindRank[b.via.kind] ||
+          a.via.id.localeCompare(b.via.id),
+      );
+  };
+
   return {
     get: (id) => kb.entities.get(id),
     byType: (type) => all.filter((le) => le.entity.type === type),
     neighbors,
     importanceOf,
+    derivedNeighbors,
     byTypeRanked(type) {
       return all
         .filter((le) => le.entity.type === type)

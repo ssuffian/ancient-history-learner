@@ -7,9 +7,10 @@
  * output (deterministic ordering throughout).
  */
 import type { KnowledgeBase } from "../content";
-import type { Graph } from "../graph";
+import type { DerivedVia, Graph } from "../graph";
 import type { Claim, Entity } from "../schema";
 import type {
+  DerivedConnection,
   EntityRef,
   EraProjection,
   EraRef,
@@ -109,6 +110,18 @@ function mapClaim(kb: KnowledgeBase, claim: Claim): ProfileClaim {
     relatedClaims: claim.relatedClaims.map((r) => ({ relation: r.relation, claim: r.claim })),
     framework: claim.framework,
   };
+}
+
+/** Max rows in a profile's derived "Appears alongside" section. */
+export const MAX_APPEARS_ALONGSIDE = 8;
+
+/**
+ * Plain-English gloss for a derived connection's source — the "appears together
+ * in …" phrasing that keeps derived edges honest (never worded as a claim).
+ */
+export function derivedGloss(via: DerivedVia): string {
+  if (via.kind === "lane") return `in the ${via.title} story`;
+  return `in ${via.title}`;
 }
 
 export function buildTimeline(kb: KnowledgeBase, graph: Graph): TimelineProjection {
@@ -257,6 +270,28 @@ export function buildWeb(kb: KnowledgeBase, graph: Graph): WebProjection {
       edges.push({ from: le.entity.id, to: rel.to, type: rel.type, label: rel.label, stories });
     }
   }
+
+  // Derived (computed) edges join the graph as second-class citizens: dashed,
+  // faded, no claims, behind a "Shared history" toggle. Undirected-dedupe by
+  // unordered pair + via kind so each co-occurrence draws at most one spoke.
+  const derivedSeen = new Set<string>();
+  for (const le of kb.entities.values()) {
+    for (const d of graph.derivedNeighbors(le.entity.id)) {
+      const a = le.entity.id;
+      const b = d.entity.entity.id;
+      const key = a < b ? `${a}|${b}|${d.via.kind}` : `${b}|${a}|${d.via.kind}`;
+      if (derivedSeen.has(key)) continue;
+      derivedSeen.add(key);
+      edges.push({
+        from: a,
+        to: b,
+        type: d.via.kind,
+        stories: [],
+        derived: true,
+        via: d.via,
+      });
+    }
+  }
   return { nodes, edges };
 }
 
@@ -287,6 +322,24 @@ export function buildProfile(
     direction: n.direction,
     claims: n.rel.claims.map((c) => mapClaim(kb, c)),
   }));
+
+  // Derived "Appears alongside": one row per target (first via wins the gloss,
+  // since derivedNeighbors is already importance-ordered), capped.
+  const derivedSeen = new Set<string>();
+  const appearsAlongside: DerivedConnection[] = [];
+  for (const d of graph.derivedNeighbors(id)) {
+    const tid = d.entity.entity.id;
+    if (derivedSeen.has(tid)) continue;
+    derivedSeen.add(tid);
+    appearsAlongside.push({
+      id: tid,
+      name: d.entity.entity.name,
+      type: d.entity.entity.type,
+      via: d.via,
+      gloss: derivedGloss(d.via),
+    });
+    if (appearsAlongside.length >= MAX_APPEARS_ALONGSIDE) break;
+  }
 
   // Distinct sources cited anywhere in this profile (own claims, relationship
   // claims, and a place's modernIdentification claim), resolved and sorted by
@@ -348,6 +401,7 @@ export function buildProfile(
     externalIds: entity.externalIds,
     claims,
     relationships,
+    appearsAlongside,
     sources,
     miniTimeline,
     stories,

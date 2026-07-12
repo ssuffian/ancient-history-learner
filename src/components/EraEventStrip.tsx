@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { EraProjection } from "@/lib/projections/types";
 import { DATING_HATCH } from "@/lib/dating";
+import { certaintyDefinition } from "@/lib/provenance-copy";
 import { cn } from "@/lib/utils";
 import { YearChip } from "@/components/YearChip";
 
@@ -12,10 +13,15 @@ const CERT_CLASS: Record<string, string> = {
   unattested: "border border-dashed border-current/50 text-foreground/60",
 };
 
-/** A minimal certainty pill — the event-strip echo of ClaimBadge's ink scale. */
+/**
+ * A minimal certainty pill — the event-strip echo of ClaimBadge's ink scale.
+ * The strip's overflow-x container clips absolute popovers, so the definition
+ * rides on `title` here; the full disclosure lives on the event page's badges.
+ */
 function CertaintyPill({ certainty }: { certainty: string }) {
   return (
     <span
+      title={certaintyDefinition(certainty)}
       className={cn(
         "inline-flex items-center rounded-[3px] px-1.5 py-0.5 text-[0.6875rem] font-medium leading-none capitalize",
         CERT_CLASS[certainty] ?? CERT_CLASS.textual,

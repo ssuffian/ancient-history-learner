@@ -42,12 +42,17 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
           )}
           <ProfileStories stories={profile.stories} />
           <FamilyStrip id={slug} graph={g} />
-          {profile.relationships.length > 0 && (
+          {(profile.relationships.length > 0 || profile.appearsAlongside.length > 0) && (
             <section>
               <h2 className="mb-5 font-display text-xl font-semibold tracking-tight text-foreground">
                 Connections
               </h2>
-              <RelationshipList relationships={profile.relationships} graph={g} />
+              <RelationshipList
+                relationships={profile.relationships}
+                graph={g}
+                subjectType="person"
+                derived={profile.appearsAlongside}
+              />
             </section>
           )}
         </div>

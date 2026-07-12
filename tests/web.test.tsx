@@ -256,3 +256,61 @@ describe("Connections page", () => {
     ).toBeTruthy();
   });
 });
+
+// --- Track W1: derived "Shared history" edges ------------------------------
+
+describe("WebGraph derived edges (Shared history)", () => {
+  const derivedFixture: WebProjection = {
+    nodes: [
+      { id: "moses", type: "person", name: "Moses" },
+      { id: "aaron", type: "person", name: "Aaron" },
+      { id: "miriam", type: "person", name: "Miriam" },
+    ],
+    edges: [
+      { from: "moses", to: "aaron", type: "alliance", stories: [] },
+      {
+        from: "moses",
+        to: "miriam",
+        type: "event",
+        stories: [],
+        derived: true,
+        via: { kind: "event", id: "the-crossing", title: "The Crossing" },
+      },
+    ],
+  };
+
+  it("renders derived edges dashed with a data-derived marker, on by default", () => {
+    render(<WebGraph projection={derivedFixture} />);
+    const spoke = document.querySelector('[data-spoke][data-derived]') as HTMLElement;
+    expect(spoke).toBeTruthy();
+    const line = spoke.querySelector("line")!;
+    expect(line.getAttribute("stroke-dasharray")).toBeTruthy();
+    // The ledger row is marked derived and phrased as co-occurrence, not a claim.
+    const row = document.querySelector('[data-ledger-row][data-derived]') as HTMLElement;
+    expect(row).toBeTruthy();
+    expect(row.textContent).toContain("appears together in The Crossing");
+  });
+
+  it("offers a 'Shared history' chip that hides derived edges when toggled off", () => {
+    render(<WebGraph projection={derivedFixture} />);
+    const chip = screen.getByRole("button", { name: /shared history/i });
+    expect(chip.getAttribute("aria-pressed")).toBe("true"); // on by default
+    fireEvent.click(chip);
+    expect(chip.getAttribute("aria-pressed")).toBe("false");
+    // The derived neighbor (Miriam) disappears; the authored one (Aaron) stays.
+    expect(document.querySelector('[data-node-id="miriam"]')).toBeFalsy();
+    expect(document.querySelector('[data-node-id="aaron"]')).toBeTruthy();
+    // Toggle back on: Miriam returns.
+    fireEvent.click(chip);
+    expect(document.querySelector('[data-node-id="miriam"]')).toBeTruthy();
+  });
+
+  it("keeps derived types out of the authored thread chips and shows a legend entry", () => {
+    render(<WebGraph projection={derivedFixture} />);
+    // No isolate chip named after the derived pseudo-type "event".
+    const chips = screen.getAllByRole("button", { name: /^(alliance|event)$/i });
+    expect(chips.map((c) => c.textContent)).toEqual(["alliance"]);
+    // Legend names the dashed computed tie.
+    expect(screen.getByText(/shared history \(computed\)/i)).toBeTruthy();
+  });
+});

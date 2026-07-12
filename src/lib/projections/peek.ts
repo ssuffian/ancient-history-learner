@@ -7,12 +7,14 @@
 import type { KnowledgeBase } from "../content";
 import type { Graph } from "../graph";
 import { hrefFor } from "../routes";
-import { computeEraMembership } from "./build";
+import { computeEraMembership, derivedGloss } from "./build";
 
 export interface PeekConnection {
   id: string;
   name: string;
   gloss: string;
+  /** True when this connection is a DERIVED co-occurrence, not an authored tie. */
+  derived?: boolean;
 }
 export interface Peek {
   id: string;
@@ -62,6 +64,25 @@ export function buildPeek(kb: KnowledgeBase, graph: Graph, id: string): Peek | n
         graph.importanceOf(b.id) - graph.importanceOf(a.id) || a.name.localeCompare(b.name),
     )
     .slice(0, 3);
+
+  // Backfill from derived co-occurrences when authored ties are thin (< 3), so
+  // no peek looks like a dead end. Derived rows are flagged and glossed by where
+  // the two entities appear together — never dressed up as authored ties.
+  if (topConnections.length < 3) {
+    const present = new Set(topConnections.map((c) => c.id));
+    for (const d of graph.derivedNeighbors(id)) {
+      const tid = d.entity.entity.id;
+      if (present.has(tid)) continue;
+      present.add(tid);
+      topConnections.push({
+        id: tid,
+        name: d.entity.entity.name,
+        gloss: derivedGloss(d.via),
+        derived: true,
+      });
+      if (topConnections.length >= 3) break;
+    }
+  }
 
   // Stories whose cast includes this entity, sorted by title, capped at 3.
   const stories = [...kb.stories.values()]

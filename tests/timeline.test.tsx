@@ -439,3 +439,134 @@ describe("TimelineBoard", () => {
     expect(document.querySelector('[data-era-zoom="monarchy"]')).toBeNull();
   });
 });
+
+// --- Mobile: era-paged vertical layout ------------------------------------
+//
+// Below `md` the horizontal-scroll board is replaced by an era picker + a
+// vertical, per-lane event list. The swap is gated on `matchMedia` (SSR-safe:
+// the desktop board is what renders when no `matchMedia` says otherwise), so
+// these tests install a matchMedia shim and restore it afterward — the shim
+// must never leak into the desktop suite above.
+describe("TimelineBoard — mobile (era-paged vertical layout)", () => {
+  const realMatchMedia = window.matchMedia;
+
+  function setViewport(mobile: boolean) {
+    window.matchMedia = ((query: string) => ({
+      matches: mobile,
+      media: query,
+      onchange: null,
+      addEventListener: () => {},
+      removeEventListener: () => {},
+      addListener: () => {},
+      removeListener: () => {},
+      dispatchEvent: () => false,
+    })) as unknown as typeof window.matchMedia;
+  }
+
+  afterEach(() => {
+    if (realMatchMedia) window.matchMedia = realMatchMedia;
+    else delete (window as { matchMedia?: unknown }).matchMedia;
+  });
+
+  // Two eras that each contain events, so the era picker actually pages the
+  // list. Spine order is by `order` (Settlement, then United Monarchy).
+  const mobileFixture: TimelineProjection = {
+    lanes: [
+      { id: "israelites", name: "Israelites" },
+      { id: "philistines", name: "Philistines" },
+    ],
+    events: [
+      {
+        id: "settlement",
+        name: "Highland settlement",
+        laneId: "israelites",
+        from: -1200,
+        to: -1150,
+        certainty: "textual",
+        provenance: "biblical",
+        participants: [],
+      },
+      {
+        id: "david-anointed",
+        name: "David anointed",
+        laneId: "israelites",
+        from: -1025,
+        to: -1005,
+        certainty: "textual",
+        provenance: "biblical",
+        participants: [],
+      },
+      {
+        id: "battle-aphek",
+        name: "Battle at Aphek",
+        laneId: "philistines",
+        from: -1050,
+        to: -1050,
+        certainty: "attested",
+        provenance: "archaeological",
+        participants: [],
+      },
+    ],
+    frameworks: [],
+    eras: [
+      { id: "settlement-era", title: "Settlement", from: -1250, to: -1100, dating: "debated", order: 1 },
+      { id: "monarchy", title: "United Monarchy", from: -1100, to: -1000, dating: "anchored", order: 2 },
+    ],
+  };
+
+  it("renders era chips and a per-era, per-lane vertical event list", () => {
+    setViewport(true);
+    const { container } = render(<TimelineBoard projection={mobileFixture} />);
+    const mobile = container.querySelector<HTMLElement>("[data-timeline-mobile]");
+    expect(mobile).toBeTruthy();
+
+    // Era picker chips, in spine order.
+    expect(within(mobile!).getByRole("button", { name: "Settlement" })).toBeTruthy();
+    expect(within(mobile!).getByRole("button", { name: "United Monarchy" })).toBeTruthy();
+
+    // Default era (Settlement, -1250..-1100) → its lane header, event, and a
+    // left-aligned year chip. The events of the other era are not listed.
+    expect(within(mobile!).getByText("Israelites")).toBeTruthy();
+    expect(within(mobile!).getByText("Highland settlement")).toBeTruthy();
+    expect(within(mobile!).getByText("1200 BCE")).toBeTruthy();
+    expect(within(mobile!).queryByText("David anointed")).toBeNull();
+    expect(within(mobile!).queryByText("Battle at Aphek")).toBeNull();
+
+    // Paging to the next era swaps the list.
+    fireEvent.click(within(mobile!).getByRole("button", { name: "United Monarchy" }));
+    expect(within(mobile!).getByText("David anointed")).toBeTruthy();
+    expect(within(mobile!).getByText("Battle at Aphek")).toBeTruthy();
+    expect(within(mobile!).queryByText("Highland settlement")).toBeNull();
+  });
+
+  it("does not augment the desktop DOM when the viewport is not mobile", () => {
+    setViewport(false);
+    const { container } = render(<TimelineBoard projection={mobileFixture} />);
+    // The mobile variant is absent entirely — the desktop board is untouched.
+    expect(container.querySelector("[data-timeline-mobile]")).toBeNull();
+    expect(container.querySelector("[data-timeline-track]")).toBeTruthy();
+    // Every lane name still resolves uniquely, exactly as the desktop suite expects.
+    expect(screen.getByText("Israelites")).toBeTruthy();
+    expect(screen.getByText("Highland settlement")).toBeTruthy();
+  });
+
+  it("tapping an event's 'what else, then?' drops the same cursor as a board click", () => {
+    setViewport(true);
+    const { container } = render(<TimelineBoard projection={mobileFixture} />);
+    const mobile = container.querySelector<HTMLElement>("[data-timeline-mobile]")!;
+
+    // No cursor yet → no Meanwhile panel.
+    expect(screen.queryByRole("region", { name: /meanwhile/i })).toBeNull();
+
+    // Tap the meanwhile affordance on the default-era event (midpoint -1175).
+    fireEvent.click(within(mobile).getByRole("button", { name: /what else, then/i }));
+
+    // The single shared answer panel appears, cursored at the event's midpoint,
+    // showing the tapped event as happening now — identical to a board click at
+    // -1175 (both route through the board's cursor-drop).
+    const panel = screen.getByRole("region", { name: /meanwhile/i });
+    expect(within(panel).getByText("1175 BCE")).toBeTruthy();
+    expect(within(panel).getByText("Highland settlement")).toBeTruthy();
+    expect(within(panel).getByText(/happening now/i)).toBeTruthy();
+  });
+});

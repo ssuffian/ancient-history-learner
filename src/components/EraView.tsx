@@ -8,6 +8,7 @@ import { YearChip } from "@/components/YearChip";
 import { EntityCard } from "@/components/EntityCard";
 import { EraEventStrip } from "@/components/EraEventStrip";
 import { StoryCard } from "@/components/StoryCard";
+import { Breadcrumbs, eraCrumbs } from "@/components/Breadcrumbs";
 
 /** An era is "thin" when almost nothing has been written into it yet. */
 export function eraEntryCount(era: EraProjection): number {
@@ -161,6 +162,7 @@ export function EraView({
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-10 sm:py-14 space-y-12">
+      <Breadcrumbs items={eraCrumbs(era.title)} className="mb-0" />
       <PageHeader
         eyebrow={`Era ${era.order} of ${total} · ${datingLabel(era.dating)}`}
         title={era.title}

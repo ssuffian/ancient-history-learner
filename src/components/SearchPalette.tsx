@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
-import { searchDocs, type SearchDoc, type SearchDocType } from "@/lib/search";
+import { runSearch, type SearchDoc, type SearchDocType } from "@/lib/search";
 import { cn } from "@/lib/utils";
 
 /** How many suggestions the empty-query zero-state offers. */
@@ -52,28 +52,80 @@ export function SearchPalette({ docs }: { docs: SearchDoc[] }) {
   );
 
   const trimmed = query.trim();
-  const results = useMemo(
-    () => (trimmed ? searchDocs(docs, trimmed) : zeroState),
-    [trimmed, docs, zeroState],
+  const search = useMemo(
+    () => (trimmed ? runSearch(docs, trimmed) : null),
+    [trimmed, docs],
   );
 
-  // Group in display order; keep a parallel flat list so the highlight index is
-  // stable across the grouped layout. For an ACTIVE query the groups are then
+  // Type-group a doc list in display order. For an ACTIVE query the groups are
   // reordered by their best (earliest-ranked) hit, so the top overall result
   // leads rather than always deferring to the People group — otherwise an exact
   // name match in a later group (e.g. the deity "Baal") gets buried under
   // aka-substring people matches. The zero-state keeps the fixed taxonomy order.
-  const groups = useMemo(() => {
-    const built = TYPE_GROUPS.map((g) => ({
-      ...g,
-      items: results.filter((r) => r.type === g.type),
-    })).filter((g) => g.items.length > 0);
-    if (!trimmed) return built;
-    return built.sort(
-      (a, b) => results.indexOf(a.items[0]) - results.indexOf(b.items[0]),
-    );
-  }, [results, trimmed]);
-  const flat = useMemo(() => groups.flatMap((g) => g.items), [groups]);
+  const groupByType = useCallback(
+    (list: SearchDoc[], reorder: boolean) => {
+      const built = TYPE_GROUPS.map((g) => ({
+        key: g.type as string,
+        eyebrow: g.label,
+        concept: false,
+        items: list.filter((r) => r.type === g.type),
+      })).filter((g) => g.items.length > 0);
+      if (!reorder) return built;
+      return built.sort(
+        (a, b) => list.indexOf(a.items[0]) - list.indexOf(b.items[0]),
+      );
+    },
+    [],
+  );
+
+  // A section is one labelled block in the palette. Concept + did-you-mean hits
+  // carry a distinct eyebrow; literal + zero-state hits reuse the type labels.
+  // `sections` is the render order; `flat` mirrors it for stable keyboard nav.
+  const { sections, leadNote } = useMemo((): {
+    sections: { key: string; eyebrow: string; concept: boolean; items: SearchDoc[] }[];
+    leadNote?: string;
+  } => {
+    if (!search) {
+      // Blank query: highest-importance docs, fixed taxonomy order.
+      return { sections: groupByType(zeroState, false) };
+    }
+    const secs: { key: string; eyebrow: string; concept: boolean; items: SearchDoc[] }[] = [];
+    const conceptIds = new Set<string>();
+    if (search.concept && search.concept.docs.length > 0) {
+      for (const d of search.concept.docs) conceptIds.add(d.id);
+      secs.push({
+        key: "concept",
+        eyebrow: `Concept · ${search.concept.term} → ${search.concept.note}`,
+        concept: true,
+        items: search.concept.docs,
+      });
+    }
+    // Drop any literal hit already shown in the concept block so a doc never
+    // renders (or takes a nav slot) twice.
+    secs.push(...groupByType(search.results.filter((d) => !conceptIds.has(d.id)), true));
+    if (search.results.length === 0 && !search.concept) {
+      if (search.didYouMean && search.didYouMean.docs.length > 0) {
+        const { term, note } = search.didYouMean;
+        secs.push({
+          key: "did-you-mean",
+          eyebrow: `Did you mean — ${term}${note ? ` (${note})` : ""}`,
+          concept: true,
+          items: search.didYouMean.docs,
+        });
+      } else if (search.suggestions.length > 0) {
+        secs.push({
+          key: "suggestions",
+          eyebrow: "Closest matches",
+          concept: false,
+          items: search.suggestions,
+        });
+        return { sections: secs, leadNote: `Nothing matches “${trimmed}”. Did you mean:` };
+      }
+    }
+    return { sections: secs };
+  }, [search, zeroState, groupByType, trimmed]);
+
+  const flat = useMemo(() => sections.flatMap((s) => s.items), [sections]);
 
   const close = useCallback(() => setOpen(false), []);
 
@@ -205,10 +257,20 @@ export function SearchPalette({ docs }: { docs: SearchDoc[] }) {
               {!trimmed && (
                 <p className="eyebrow px-4 pb-1 pt-2">Suggestions</p>
               )}
-              {groups.map((group) => (
-                <div key={group.type} className="pb-1">
-                  <p className="eyebrow px-4 pb-1 pt-2 text-foreground/45">
-                    {group.label}
+              {leadNote && (
+                <p className="px-4 pb-1 pt-2 font-prose text-sm italic text-foreground/60">
+                  {leadNote}
+                </p>
+              )}
+              {sections.map((group) => (
+                <div key={group.key} className="pb-1">
+                  <p
+                    className={cn(
+                      "eyebrow px-4 pb-1 pt-2",
+                      group.concept ? "text-lapis" : "text-foreground/45",
+                    )}
+                  >
+                    {group.eyebrow}
                   </p>
                   {group.items.map((doc) => {
                     const idx = flat.indexOf(doc);

@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import path from "node:path";
-import { buildSearchIndex, searchDocs, type SearchDoc } from "@/lib/search";
+import { buildSearchIndex, searchDocs, runSearch, type SearchDoc } from "@/lib/search";
 import { buildGraph } from "@/lib/graph";
 import { loadKnowledgeBase } from "@/lib/content";
 
@@ -134,5 +134,74 @@ describe("searchDocs ranking", () => {
     ];
     const res = searchDocs(docs, "baal");
     expect(res[0].name).toBe("Baal");
+  });
+});
+
+describe("runSearch concept + fuzzy pipeline", () => {
+  // Synthetic docs whose ids mirror the real KB ids the concept map targets.
+  const kb = [
+    doc("Out of Egypt", { id: "out-of-egypt", type: "story", importance: 5 }),
+    doc("The Egypt and Exodus Era", { id: "egypt-and-exodus", type: "era" }),
+    doc("The Covenant at Sinai", { id: "sinai-covenant", type: "event", importance: 4 }),
+    doc("The Rededication of the Temple", { id: "rededication-of-the-temple", type: "event" }),
+    doc("David", { id: "david", type: "person", importance: 99 }),
+    doc("Jesus", { id: "jesus", type: "person", importance: 90 }),
+    doc("Goliath", { id: "goliath", type: "person", importance: 20 }),
+  ];
+
+  it("splices concept hits at the top for a whole-query alias match", () => {
+    const res = runSearch(kb, "passover");
+    expect(res.concept).toBeDefined();
+    expect(res.concept!.term).toBe("Passover");
+    expect(res.concept!.note).toBe("The Exodus");
+    expect(res.concept!.docs.map((d) => d.id)).toEqual(["out-of-egypt", "egypt-and-exodus"]);
+  });
+
+  it("resolves a multiword concept alias case-insensitively", () => {
+    const res = runSearch(kb, "Ten Commandments");
+    expect(res.concept!.docs.map((d) => d.id)).toContain("sinai-covenant");
+  });
+
+  it("offers a did-you-mean when a misspelled concept alias dead-ends", () => {
+    const res = runSearch(kb, "hannukah");
+    expect(res.results).toHaveLength(0);
+    expect(res.concept).toBeUndefined();
+    expect(res.didYouMean).toBeDefined();
+    expect(res.didYouMean!.term).toBe("Hanukkah");
+    expect(res.didYouMean!.docs.map((d) => d.id)).toContain("rededication-of-the-temple");
+  });
+
+  it("offers a did-you-mean when a name is fat-fingered within two edits", () => {
+    const res = runSearch(kb, "goliatt");
+    expect(res.results).toHaveLength(0);
+    expect(res.didYouMean).toBeDefined();
+    expect(res.didYouMean!.term).toBe("Goliath");
+  });
+
+  it("does NOT fire fuzzy when literal results exist", () => {
+    const res = runSearch(kb, "davi"); // clean prefix match on David
+    expect(res.results[0].name).toBe("David");
+    expect(res.didYouMean).toBeUndefined();
+  });
+
+  it("does NOT fire fuzzy when a concept alias matches", () => {
+    const res = runSearch(kb, "menorah");
+    expect(res.concept).toBeDefined();
+    expect(res.didYouMean).toBeUndefined();
+  });
+
+  it("falls back to nearest suggestions (≤5) for a total dead end", () => {
+    const res = runSearch(kb, "qzxwvmkjp");
+    expect(res.results).toHaveLength(0);
+    expect(res.didYouMean).toBeUndefined();
+    expect(res.suggestions.length).toBeGreaterThan(0);
+    expect(res.suggestions.length).toBeLessThanOrEqual(5);
+  });
+
+  it("returns an empty, suggestion-free result for a blank query", () => {
+    const res = runSearch(kb, "   ");
+    expect(res.results).toEqual([]);
+    expect(res.suggestions).toEqual([]);
+    expect(res.concept).toBeUndefined();
   });
 });

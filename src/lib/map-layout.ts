@@ -1,15 +1,21 @@
 import type { MapPlace } from "@/lib/projections/types";
+import {
+  FRAME_BOTTOM,
+  FRAME_LEFT,
+  FRAME_RIGHT,
+  FRAME_TOP,
+  inFrame,
+  project,
+} from "@/lib/geo/levant";
 
 /**
- * Deterministic geometry for the map tablet: lat/lng → SVG x/y, and a simple
- * label de-collision pass. NO randomness anywhere — the same places always
- * produce the same layout, so the render is stable and unit-testable.
+ * Deterministic layout for the map: real places → SVG marks on the fixed
+ * Levant frame, plus a simple label de-collision pass. NO randomness anywhere
+ * — the same places always produce the same layout, so the render is stable and
+ * unit-testable. Projection lives in geo/levant.ts; this module positions marks
+ * and resolves label collisions on top of it.
  */
 
-// Layout constants (pixels).
-export const WIDTH = 820;
-export const HEIGHT = 600;
-const PADDING_FRACTION = 0.06;
 export const MARKER_RADIUS = 5;
 export const MARKER_RADIUS_DEBATED = 6;
 
@@ -26,13 +32,6 @@ export interface Box {
   y: number;
   width: number;
   height: number;
-}
-
-export interface Bounds {
-  minLat: number;
-  maxLat: number;
-  minLng: number;
-  maxLng: number;
 }
 
 export type LabelAnchor = "right" | "left" | "above" | "below" | "leader";
@@ -65,43 +64,34 @@ export interface MapLayout {
 }
 
 /**
- * Bounding box over the places, padded ~6% each side. Degenerate spans (single
- * place, or all sharing a lat/lng) collapse to zero — guarded so downstream
- * division never divides by zero.
+ * Split places into those that fall inside the geographic frame and those that
+ * lie beyond it (rendered in the gutter, never dropped). Order is preserved.
  */
-export function boundingBox(places: MapPlace[]): Bounds {
-  if (places.length === 0) {
-    return { minLat: -1, maxLat: 1, minLng: -1, maxLng: 1 };
-  }
-  let minLat = Infinity;
-  let maxLat = -Infinity;
-  let minLng = Infinity;
-  let maxLng = -Infinity;
+export function partitionPlaces(places: MapPlace[]): {
+  within: MapPlace[];
+  beyond: MapPlace[];
+} {
+  const within: MapPlace[] = [];
+  const beyond: MapPlace[] = [];
   for (const p of places) {
-    minLat = Math.min(minLat, p.lat);
-    maxLat = Math.max(maxLat, p.lat);
-    minLng = Math.min(minLng, p.lng);
-    maxLng = Math.max(maxLng, p.lng);
+    (inFrame(p.lat, p.lng) ? within : beyond).push(p);
   }
-  const latSpan = maxLat - minLat;
-  const lngSpan = maxLng - minLng;
-  const latPad = latSpan > 0 ? latSpan * PADDING_FRACTION : 0.5;
-  const lngPad = lngSpan > 0 ? lngSpan * PADDING_FRACTION : 0.5;
-  return {
-    minLat: minLat - latPad,
-    maxLat: maxLat + latPad,
-    minLng: minLng - lngPad,
-    maxLng: maxLng + lngPad,
-  };
+  return { within, beyond };
 }
 
-/** Project lat/lng into SVG x/y within [0,W]x[0,H]. Latitude inverts for screen y. */
-export function project(p: { lat: number; lng: number }, box: Bounds): { x: number; y: number } {
-  const latSpan = box.maxLat - box.minLat;
-  const lngSpan = box.maxLng - box.minLng;
-  const x = lngSpan > 0 ? ((p.lng - box.minLng) / lngSpan) * WIDTH : WIDTH / 2;
-  const y = latSpan > 0 ? ((box.maxLat - p.lat) / latSpan) * HEIGHT : HEIGHT / 2;
-  return { x, y };
+/**
+ * Filter places to those referenced by an era. `eraId` of "all" (or falsy)
+ * returns every place. Otherwise only places listed in `placesByEra[eraId]`
+ * (the era's inherited-via-events place membership) survive. PURE.
+ */
+export function filterPlacesByEra(
+  places: MapPlace[],
+  eraId: string | null | undefined,
+  placesByEra: Record<string, string[]>,
+): MapPlace[] {
+  if (!eraId || eraId === "all") return places;
+  const allowed = new Set(placesByEra[eraId] ?? []);
+  return places.filter((p) => allowed.has(p.id));
 }
 
 function estimateLabelWidth(text: string): number {
@@ -201,15 +191,19 @@ function candidatesFor(m: PlacedMarker, width: number): Candidate[] {
 }
 
 /**
- * Place each place's label so it overlaps neither any marker nor an
- * already-placed label. Markers are visited in the given (deterministic) order;
- * each label takes the first collision-free candidate. If — pathologically —
- * every candidate collides, the last (furthest) candidate is used so the
- * function is total.
+ * Lay out marks + labels for the IN-FRAME places. Each place is projected to
+ * the fixed Levant frame; each label takes the first collision-free candidate
+ * (visited in the given deterministic order) so it overlaps neither any marker
+ * nor an already-placed label. If — pathologically — every candidate collides,
+ * the last (furthest) candidate is used so the function is total.
+ *
+ * Beyond-frame places are NOT laid out here; the view docks them in the gutter.
  */
-export function computeLabelLayout(places: MapPlace[], box: Bounds): MapLayout {
-  const markers: PlacedMarker[] = places.map((place) => {
-    const { x, y } = project(place, box);
+export function computeLabelLayout(places: MapPlace[]): MapLayout {
+  const within = places.filter((p) => inFrame(p.lat, p.lng));
+
+  const markers: PlacedMarker[] = within.map((place) => {
+    const { x, y } = project(place.lat, place.lng);
     return { place, x, y, r: place.debated ? MARKER_RADIUS_DEBATED : MARKER_RADIUS };
   });
 
@@ -225,7 +219,14 @@ export function computeLabelLayout(places: MapPlace[], box: Bounds): MapLayout {
     for (const cand of candidates) {
       const hitsMarker = markerBoxes.some((mb) => intersects(cand.box, mb));
       const hitsLabel = placedBoxes.some((lb) => intersects(cand.box, lb));
-      if (!hitsMarker && !hitsLabel) {
+      // Keep labels off the frame's outer edges where they would spill into the
+      // gutter; treat that as a soft collision so the fan finds a better spot.
+      const spills =
+        cand.box.x < FRAME_LEFT - 4 ||
+        cand.box.x + cand.box.width > FRAME_RIGHT + 4 ||
+        cand.box.y < FRAME_TOP - 4 ||
+        cand.box.y + cand.box.height > FRAME_BOTTOM + 4;
+      if (!hitsMarker && !hitsLabel && !spills) {
         chosen = cand;
         break;
       }

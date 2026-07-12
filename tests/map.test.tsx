@@ -2,8 +2,12 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen } from "@testing-library/react";
 import { MapView } from "@/components/MapView";
-import type { MapProjection } from "@/lib/projections/types";
-import { boundingBox, computeLabelLayout, project } from "@/lib/map-layout";
+import { loadKnowledgeBase } from "@/lib/content";
+import { buildGraph } from "@/lib/graph";
+import { buildMap } from "@/lib/projections/build";
+import type { MapPlace, MapProjection } from "@/lib/projections/types";
+import { computeLabelLayout, filterPlacesByEra, partitionPlaces } from "@/lib/map-layout";
+import { inFrame } from "@/lib/geo/levant";
 
 afterEach(cleanup);
 
@@ -99,7 +103,14 @@ describe("MapView", () => {
     expect(pleiadesLink).toBeTruthy();
   });
 
-  it("handles a single-point / zero-span projection without throwing", () => {
+  it("renders the water basemap labels (the map reads as the Levant)", () => {
+    render(<MapView projection={fixture} />);
+    expect(screen.getByText("The Great Sea")).toBeTruthy();
+    expect(screen.getByText("Dead Sea")).toBeTruthy();
+    expect(screen.getByText("Sea of Galilee")).toBeTruthy();
+  });
+
+  it("handles a single-point projection without throwing", () => {
     const single: MapProjection = {
       places: [
         {
@@ -129,67 +140,121 @@ describe("MapView", () => {
   });
 });
 
-describe("map-layout de-collision", () => {
-  // Three tightly-clustered places with near-identical coordinates — the
-  // Benjamin-hill-country failure mode — PLUS a fourth, far-away anchor place
-  // (beth-shan-like, several degrees north-east). The anchor dominates the
-  // bounding box so that after boundingBox() + project() the tight trio still
-  // projects to a handful of pixels apart, genuinely forcing the de-collision
-  // pass to walk past the default "right" anchor for at least one of them.
-  // Without the anchor place, the trio's tiny lat/lng deltas get stretched
-  // across the full 820×600 canvas by the auto-fit and never collide — which
-  // is exactly the vacuous-test failure mode this fixture fixes.
-  const clustered: MapProjection = {
+describe("beyond-the-frame gutter", () => {
+  const spread: MapProjection = {
     places: [
-      { id: "gibeah", name: "Gibeah", lat: 31.824, lng: 35.231, debated: true, eventIds: [], scenes: [] },
-      { id: "ramah", name: "Ramah", lat: 31.825, lng: 35.232, debated: true, eventIds: [], scenes: [] },
-      { id: "mizpah", name: "Mizpah", lat: 31.826, lng: 35.23, debated: true, eventIds: [], scenes: [] },
-      { id: "beth-shan", name: "Beth-shan", lat: 33.5, lng: 37.5, debated: false, eventIds: [], scenes: [] },
+      { id: "jerusalem", name: "Jerusalem", lat: 31.7767, lng: 35.2345, debated: false, eventIds: ["e1"], scenes: [] },
+      { id: "babylon", name: "Babylon", lat: 32.5424, lng: 44.4211, debated: false, eventIds: ["e2"], scenes: [] },
+      { id: "mount-sinai", name: "Mount Sinai", lat: 28.5395, lng: 33.9751, debated: false, eventIds: [], scenes: [] },
     ],
   };
-  const trioIds = ["gibeah", "ramah", "mizpah"];
 
-  it("proves the fixture forces collisions: the trio projects within one label-width of each other", () => {
-    const box = boundingBox(clustered.places);
-    const trio = clustered.places.filter((p) => trioIds.includes(p.id));
-    const projected = trio.map((p) => ({ id: p.id, ...project(p, box) }));
+  it("docks out-of-frame places at the edge instead of dropping them", () => {
+    const { container } = render(<MapView projection={spread} />);
+    const babylon = container.querySelector('[data-place-id="babylon"]');
+    const sinai = container.querySelector('[data-place-id="mount-sinai"]');
+    expect(babylon?.getAttribute("data-beyond")).toBe("true");
+    expect(sinai?.getAttribute("data-beyond")).toBe("true");
+    // The in-frame place is a plain marker, not a gutter chip.
+    const jerusalem = container.querySelector('[data-place-id="jerusalem"]');
+    expect(jerusalem?.getAttribute("data-beyond")).toBeNull();
+    // Bearing + distance surface on the gutter chip.
+    expect(screen.getAllByText(/km east/).length).toBeGreaterThan(0);
+  });
 
-    // A generous single-label-width estimate (see CHAR_W in map-layout.ts):
-    // "Gibeah"/"Mizpah" ≈ 6 chars ≈ 50px wide. Any pairwise distance under
-    // that, on a 4-degree-plus-spanning canvas, is only possible because the
-    // far-away anchor place dominates the bounding box and compresses the
-    // trio into a tight pixel cluster.
-    const labelWidthEstimate = 50;
-    for (let i = 0; i < projected.length; i++) {
-      for (let j = i + 1; j < projected.length; j++) {
-        const a = projected[i];
-        const b = projected[j];
-        const dist = Math.hypot(a.x - b.x, a.y - b.y);
-        expect(dist).toBeLessThan(labelWidthEstimate);
+  it("CORPUS: every place with coordinates renders somewhere (none silently dropped)", async () => {
+    const kb = await loadKnowledgeBase(process.cwd());
+    const graph = buildGraph(kb);
+    const projection = buildMap(kb, graph);
+    expect(projection.places.length).toBeGreaterThan(0);
+
+    const { container } = render(<MapView projection={projection} />);
+    for (const place of projection.places) {
+      const el = container.querySelector(`[data-place-id="${place.id}"]`);
+      expect(el, `place "${place.id}" must render as a marker or a gutter chip`).toBeTruthy();
+      // Beyond-frame places carry the gutter flag; in-frame ones do not.
+      const beyond = inFrame(place.lat, place.lng) ? null : "true";
+      expect(el?.getAttribute("data-beyond")).toBe(beyond);
+    }
+  });
+});
+
+describe("era filter", () => {
+  const places: MapPlace[] = fixture.places;
+  const placesByEra: Record<string, string[]> = {
+    judges: ["shiloh"],
+    "united-monarchy": ["hebron"],
+  };
+
+  it('"all" (or falsy) returns every place', () => {
+    expect(filterPlacesByEra(places, "all", placesByEra)).toHaveLength(3);
+    expect(filterPlacesByEra(places, null, placesByEra)).toHaveLength(3);
+    expect(filterPlacesByEra(places, undefined, placesByEra)).toHaveLength(3);
+  });
+
+  it("keeps only the places an era reaches", () => {
+    const judges = filterPlacesByEra(places, "judges", placesByEra);
+    expect(judges.map((p) => p.id)).toEqual(["shiloh"]);
+    const monarchy = filterPlacesByEra(places, "united-monarchy", placesByEra);
+    expect(monarchy.map((p) => p.id)).toEqual(["hebron"]);
+  });
+
+  it("an era with no places yields an empty list", () => {
+    expect(filterPlacesByEra(places, "exile", placesByEra)).toHaveLength(0);
+  });
+
+  it("renders era filter chips when eras are supplied", () => {
+    render(
+      <MapView
+        projection={fixture}
+        eras={[{ id: "judges", title: "The Judges" }]}
+        placesByEra={placesByEra}
+      />,
+    );
+    expect(screen.getByText("All eras")).toBeTruthy();
+    expect(screen.getByText("The Judges")).toBeTruthy();
+  });
+});
+
+describe("map-layout de-collision (fixed Levant frame)", () => {
+  // The Benjamin-hill-country failure mode: Jerusalem and its close northern
+  // neighbours sit within ~0.1° of each other. On the FIXED frame that is a
+  // handful of pixels, genuinely forcing the de-collision pass to walk past the
+  // default "right" anchor — no auto-fit trickery needed.
+  const clustered: MapProjection = {
+    places: [
+      { id: "jerusalem", name: "Jerusalem", lat: 31.7767, lng: 35.2345, debated: false, eventIds: [], scenes: [] },
+      { id: "gibeah", name: "Gibeah", lat: 31.824, lng: 35.231, debated: true, eventIds: [], scenes: [] },
+      { id: "ramah", name: "Ramah", lat: 31.85, lng: 35.232, debated: true, eventIds: [], scenes: [] },
+      { id: "mizpah", name: "Mizpah", lat: 31.885, lng: 35.216, debated: true, eventIds: [], scenes: [] },
+    ],
+  };
+  const ids = clustered.places.map((p) => p.id);
+
+  it("proves the fixture forces collisions: the cluster projects within a label-width", () => {
+    const { markers } = computeLabelLayout(clustered.places);
+    expect(markers).toHaveLength(4);
+    for (let i = 0; i < markers.length; i++) {
+      for (let j = i + 1; j < markers.length; j++) {
+        const dist = Math.hypot(markers[i].x - markers[j].x, markers[i].y - markers[j].y);
+        expect(dist).toBeLessThan(50);
       }
     }
   });
 
-  it("gives clustered labels distinct anchor coordinates and resolves the forced collision", () => {
-    const box = boundingBox(clustered.places);
-    const { labels } = computeLabelLayout(clustered.places, box);
+  it("gives clustered labels distinct anchor coordinates and resolves the collision", () => {
+    const { labels } = computeLabelLayout(clustered.places);
     expect(labels).toHaveLength(4);
     const keys = labels.map((l) => `${Math.round(l.textX)},${Math.round(l.textY)}`);
     expect(new Set(keys).size).toBe(labels.length);
 
-    // The collision-avoidance branch is provably exercised: at least one of
-    // the tightly-clustered trio could not take its default "right" anchor
-    // (the first candidate in candidatesFor) and had to fall back to another
-    // adjacent anchor or a leader line.
-    const trioLabels = labels.filter((l) => trioIds.includes(l.placeId));
-    const nonDefaultAnchor = trioLabels.some((l) => l.anchor !== "right");
-    const usesLeader = trioLabels.some((l) => l.leader);
+    const nonDefaultAnchor = labels.some((l) => l.anchor !== "right");
+    const usesLeader = labels.some((l) => l.leader);
     expect(nonDefaultAnchor || usesLeader).toBe(true);
   });
 
   it("produces no overlapping label boxes and no label/marker overlaps", () => {
-    const box = boundingBox(clustered.places);
-    const { markers, labels } = computeLabelLayout(clustered.places, box);
+    const { markers, labels } = computeLabelLayout(clustered.places);
     const overlap = (a: { x: number; y: number; width: number; height: number }, b: typeof a) =>
       a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y;
 
@@ -204,17 +269,22 @@ describe("map-layout de-collision", () => {
     }
   });
 
+  it("partitions in-frame vs beyond-frame places", () => {
+    const { within, beyond } = partitionPlaces([
+      ...clustered.places,
+      { id: "babylon", name: "Babylon", lat: 32.5424, lng: 44.4211, debated: false, eventIds: [], scenes: [] },
+    ]);
+    expect(within.map((p) => p.id).sort()).toEqual([...ids].sort());
+    expect(beyond.map((p) => p.id)).toEqual(["babylon"]);
+  });
+
   it("exposes the de-collided anchors through the rendered component", () => {
     const { container } = render(<MapView projection={clustered} />);
-    const trioTexts = trioIds.map(
+    const texts = ids.map(
       (id) => container.querySelector(`text[data-label-for="${id}"]`) as SVGTextElement | null,
     );
-    for (const el of trioTexts) {
-      expect(el).toBeTruthy();
-    }
-    const anchors = trioTexts.map((el) => el?.getAttribute("data-anchor"));
-    // Real proof the branch fired end-to-end: not every trio label rendered
-    // with the default "right" anchor, and/or a leader line was drawn.
+    for (const el of texts) expect(el).toBeTruthy();
+    const anchors = texts.map((el) => el?.getAttribute("data-anchor"));
     const nonDefault = anchors.some((a) => a !== "right");
     const leaderLines = container.querySelectorAll("line");
     expect(nonDefault || leaderLines.length > 0).toBe(true);

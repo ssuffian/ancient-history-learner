@@ -59,12 +59,20 @@ interface AnchorSpec {
   kind: "era" | "event";
   id: string;
   label: string;
+  /**
+   * Overrides the resolved span midpoint as the reference year. The id must
+   * still resolve in the KB (so a trimmed corpus skips the anchor cleanly).
+   */
+  referenceYear?: number;
 }
 const ANCHOR_SPECS: AnchorSpec[] = [
   { kind: "era", id: "egypt-and-exodus", label: "the Exodus" },
   { kind: "event", id: "fall-of-jerusalem-586", label: "the fall of Jerusalem" },
   { kind: "event", id: "maccabean-revolt", label: "the Maccabean revolt" },
-  { kind: "event", id: "crucifixion-of-jesus", label: "Jesus" },
+  // "N years before Jesus" must read as before his LIFETIME, not before the
+  // crucifixion — so the reference year is the traditional birth (under Herod,
+  // who died 4 BCE), not the crucifixion event's own midpoint.
+  { kind: "event", id: "crucifixion-of-jesus", label: "Jesus", referenceYear: -4 },
 ];
 
 function midpointOf(span: TimeSpan): number {
@@ -140,11 +148,11 @@ function anchorYear(kb: KnowledgeBase, graph: Graph, spec: AnchorSpec): number |
   if (spec.kind === "era") {
     const le = kb.eras.get(spec.id);
     if (!le) return null;
-    return midpointOf({ from: le.era.from, to: le.era.to });
+    return spec.referenceYear ?? midpointOf({ from: le.era.from, to: le.era.to });
   }
   const le = graph.get(spec.id);
   if (!le || le.entity.type !== "event") return null;
-  return midpointOf(le.entity.date.default);
+  return spec.referenceYear ?? midpointOf(le.entity.date.default);
 }
 
 /** Build the delta phrase from an entity midpoint to an anchor year. */

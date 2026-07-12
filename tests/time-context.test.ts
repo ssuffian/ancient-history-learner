@@ -211,7 +211,12 @@ describe("timeContext — corpus: Judah Maccabee ↔ Jesus", () => {
     // Judah lived. The anchor must be present, on the "before" side, in years.
     expect(jesus).toBeDefined();
     expect(jesus!.direction).toBe("before");
-    expect(jesus!.years).toBeGreaterThan(100);
+    // Anchored to the traditional BIRTH year (-4), not the crucifixion: "before
+    // Jesus" must mean before his lifetime. Judah's midpoint (-163) puts the
+    // rounded delta at ~160 — assert the magnitude so a regression to
+    // crucifixion-anchored math (~200) fails loudly.
+    expect(jesus!.years).toBeGreaterThanOrEqual(140);
+    expect(jesus!.years).toBeLessThanOrEqual(180);
     expect(jesus!.deltaText).toMatch(/^~\d+ years before Jesus$/);
   });
 });

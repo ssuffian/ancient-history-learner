@@ -262,6 +262,8 @@ export interface WaterLabel {
 export const WATER_LABELS: WaterLabel[] = [
   { text: "The Great Sea", lat: 32.7, lng: 33.5 },
   { text: "Sea of Galilee", lat: 32.99, lng: 35.63 },
+  // East of the river's mid-course, clear of the Judea label cluster.
+  { text: "Jordan", lat: 32.25, lng: 35.75 },
   { text: "Dead Sea", lat: 31.35, lng: 35.85 },
 ];
 

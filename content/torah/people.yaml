@@ -1,0 +1,85 @@
+# Everyone in the family tree. `born` counts years from Adam, by the ages in the Hebrew text.
+# basis: stated = added up from ages the text gives; tradition = needs a rabbinic reading.
+- { id: adam, name: Adam, gender: m, partners: [eve], born: 0, span: 930, basis: stated, note: "The first human, made from the ground.", cites: ["gen|Gen 2:7", "gen|Gen 5:3-5"] }
+- { id: eve, name: Eve, gender: f, partners: [adam], note: "The first woman, “mother of all living.”", cites: ["gen|Gen 3:20"] }
+- { id: cain, name: Cain, gender: m, father: adam, mother: eve, note: "The farmer who killed his brother.", cites: ["gen|Gen 4:1-2"] }
+- { id: abel, name: Abel, gender: m, father: adam, mother: eve, note: "The shepherd, killed by Cain.", cites: ["gen|Gen 4:1-2"] }
+- { id: seth, name: Seth, gender: m, father: adam, mother: eve, born: 130, span: 912, basis: stated, note: "Born after Abel’s death. The line to Noah runs through him.", cites: ["gen|Gen 4:25", "gen|Gen 5:3-8"] }
+- { id: enosh, name: Enosh, gender: m, father: seth, born: 235, span: 905, basis: stated, note: "In his time people began to call on the name of the LORD.", cites: ["gen|Gen 4:26", "gen|Gen 5:6-11"] }
+- { id: kenan, name: Kenan, gender: m, father: enosh, born: 325, span: 910, basis: stated, cites: ["gen|Gen 5:9-14"] }
+- { id: mahalalel, name: Mahalalel, gender: m, father: kenan, born: 395, span: 895, basis: stated, cites: ["gen|Gen 5:12-17"] }
+- { id: jared, name: Jared, gender: m, father: mahalalel, born: 460, span: 962, basis: stated, cites: ["gen|Gen 5:15-20"] }
+- { id: enoch, name: Enoch, gender: m, father: jared, born: 622, span: 365, basis: stated, note: "He “walked with God,” and then “he was not; for God took him.” His death is never described.", cites: ["gen|Gen 5:18-24"] }
+- { id: methuselah, name: Methuselah, gender: m, father: enoch, born: 687, span: 969, basis: stated, note: "The longest life in the Torah. By the text’s own ages he dies in the year of the flood.", cites: ["gen|Gen 5:21-27"] }
+- { id: lamech, name: Lamech, gender: m, father: methuselah, born: 874, span: 777, basis: stated, note: "Noah’s father. He dies five years before the flood.", cites: ["gen|Gen 5:25-31"] }
+- { id: noah, name: Noah, gender: m, father: lamech, born: 1056, span: 950, basis: stated, note: "He built the ark and brought his family through the flood.", cites: ["gen|Gen 5:28-32", "gen|Gen 9:28-29"] }
+- { id: shem, name: Shem, gender: m, father: noah, born: 1558, span: 600, basis: stated, note: "Abraham’s ancestor. By the text’s ages he outlives Abraham by 35 years.", cites: ["gen|Gen 11:10-11"] }
+- { id: ham, name: Ham, gender: m, father: noah, note: "Father of Cush, Egypt, Put and Canaan.", cites: ["gen|Gen 9:18", "gen|Gen 10:6"] }
+- { id: japheth, name: Japheth, gender: m, father: noah, note: "One of the three sons from whom, the text says, the earth was filled.", cites: ["gen|Gen 9:18-19"] }
+- { id: canaan, name: Canaan, gender: m, father: ham, note: "Cursed by Noah for something his father did. The Canaanites are traced to him.", cites: ["gen|Gen 9:25", "gen|Gen 10:15-19"] }
+- { id: arpachshad, name: Arpachshad, gender: m, father: shem, born: 1658, span: 438, basis: stated, note: "Born two years after the flood.", cites: ["gen|Gen 11:10-13"] }
+- { id: shelah, name: Shelah, gender: m, father: arpachshad, born: 1693, span: 433, basis: stated, cites: ["gen|Gen 11:12-15"] }
+- { id: eber, name: Eber, gender: m, father: shelah, born: 1723, span: 464, basis: stated, note: "The word “Hebrew” may be linked to his name.", cites: ["gen|Gen 10:21", "gen|Gen 11:14-17"] }
+- { id: peleg, name: Peleg, gender: m, father: eber, born: 1757, span: 239, basis: stated, note: "“In his days was the earth divided.”", cites: ["gen|Gen 10:25", "gen|Gen 11:16-19"] }
+- { id: reu, name: Reu, gender: m, father: peleg, born: 1787, span: 239, basis: stated, cites: ["gen|Gen 11:18-21"] }
+- { id: serug, name: Serug, gender: m, father: reu, born: 1819, span: 230, basis: stated, cites: ["gen|Gen 11:20-23"] }
+- { id: nahor-elder, name: Nahor (the elder), gender: m, father: serug, born: 1849, span: 148, basis: stated, note: "Abraham’s grandfather. Abraham’s brother has the same name.", cites: ["gen|Gen 11:22-25"] }
+- { id: terah, name: Terah, gender: m, father: nahor-elder, born: 1878, span: 205, basis: stated, note: "He set out from Ur for Canaan with his family, but stopped at Haran.", cites: ["gen|Gen 11:24-32"] }
+- { id: abraham, name: Abraham, gender: m, father: terah, partners: [sarah, hagar, keturah], born: 1948, span: 175, basis: stated, note: "The first to be promised a land and a nation. Jews, Christians and Muslims all look back to him.", cites: ["gen|Gen 11:26", "gen|Gen 17:5", "gen|Gen 25:7"] }
+- { id: nahor, name: Nahor, gender: m, father: terah, partners: [milcah], note: "Abraham’s brother and Rebekah’s grandfather.", cites: ["gen|Gen 11:27-29", "gen|Gen 22:20-23"] }
+- { id: haran, name: Haran, gender: m, father: terah, note: "Abraham’s brother. He died young in Ur, leaving Lot.", cites: ["gen|Gen 11:27-28"] }
+- { id: lot, name: Lot, gender: m, father: haran, note: "Abraham’s nephew, who came with him to Canaan.", cites: ["gen|Gen 11:27", "gen|Gen 11:31"] }
+- { id: milcah, name: Milcah, gender: f, father: haran, partners: [nahor], note: "She married her uncle Nahor.", cites: ["gen|Gen 11:29"] }
+- { id: moab, name: Moab, gender: m, father: lot, note: "Son of Lot by his elder daughter. The Moabites are traced to him.", cites: ["gen|Gen 19:36-37"] }
+- { id: ben-ammi, name: Ben-ammi, gender: m, father: lot, note: "Son of Lot by his younger daughter. The Ammonites are traced to him.", cites: ["gen|Gen 19:38"] }
+- { id: sarah, name: Sarah, gender: f, father: terah, halfOf: [abraham], partners: [abraham], born: 1958, span: 127, basis: stated, note: "She had Isaac at 90. Abraham calls her his father’s daughter by another mother.", cites: ["gen|Gen 17:15-17", "gen|Gen 20:12", "gen|Gen 23:1"] }
+- { id: hagar, name: Hagar, gender: f, partners: [abraham], note: "Sarah’s Egyptian servant and the mother of Ishmael.", cites: ["gen|Gen 16:1-3", "gen|Gen 21:14-21"] }
+- { id: keturah, name: Keturah, gender: f, partners: [abraham], note: "Abraham’s wife after Sarah.", cites: ["gen|Gen 25:1-2"] }
+- { id: midian, name: Midian, gender: m, father: abraham, mother: keturah, note: "The Midianites are traced to him. Moses later marries one.", cites: ["gen|Gen 25:2"] }
+- { id: ishmael, name: Ishmael, gender: m, father: abraham, mother: hagar, born: 2034, span: 137, basis: stated, note: "Abraham’s first son, promised a nation of his own.", cites: ["gen|Gen 16:15-16", "gen|Gen 17:20", "gen|Gen 25:17"] }
+- { id: bethuel, name: Bethuel, gender: m, father: nahor, mother: milcah, note: "Father of Rebekah and Laban.", cites: ["gen|Gen 22:20-23"] }
+- { id: laban, name: Laban, gender: m, father: bethuel, note: "Rebekah’s brother. He tricks Jacob into marrying Leah first.", cites: ["gen|Gen 24:29", "gen|Gen 29:16-28"] }
+- { id: rebekah, name: Rebekah, gender: f, father: bethuel, partners: [isaac], note: "Mother of the twins Jacob and Esau.", cites: ["gen|Gen 24:15", "gen|Gen 25:20-24"] }
+- { id: isaac, name: Isaac, gender: m, father: abraham, mother: sarah, partners: [rebekah], born: 2048, span: 180, basis: stated, note: "The promised son, bound on the altar and spared.", cites: ["gen|Gen 21:1-5", "gen|Gen 35:28"] }
+- { id: esau, name: Esau, gender: m, father: isaac, mother: rebekah, born: 2108, basis: stated, note: "The elder twin, who sold his birthright. The Edomites are traced to him.", cites: ["gen|Gen 25:24-26", "gen|Gen 36:1"] }
+- { id: jacob, name: Jacob (Israel), short: Jacob, gender: m, father: isaac, mother: rebekah, partners: [leah, rachel, bilhah, zilpah], born: 2108, span: 147, basis: stated, note: "The younger twin, renamed Israel. The twelve tribes are traced to his sons.", cites: ["gen|Gen 25:26", "gen|Gen 32:28", "gen|Gen 47:28"] }
+- { id: leah, name: Leah, gender: f, father: laban, partners: [jacob], note: "Jacob’s first wife, married by her father’s trick.", cites: ["gen|Gen 29:16-35"] }
+- { id: rachel, name: Rachel, gender: f, father: laban, partners: [jacob], note: "The wife Jacob loved. She died giving birth to Benjamin.", cites: ["gen|Gen 29:16-18", "gen|Gen 35:16-19"] }
+- { id: bilhah, name: Bilhah, gender: f, partners: [jacob], note: "Rachel’s servant and the mother of two tribes.", cites: ["gen|Gen 30:3-8", "gen|Gen 35:25"] }
+- { id: zilpah, name: Zilpah, gender: f, partners: [jacob], note: "Leah’s servant and the mother of two tribes.", cites: ["gen|Gen 30:9-13", "gen|Gen 35:26"] }
+- { id: reuben, name: Reuben, gender: m, father: jacob, mother: leah, tribe: true, note: "Jacob’s firstborn, who lost his first place.", cites: ["gen|Gen 29:32", "gen|Gen 49:3-4"] }
+- { id: simeon, name: Simeon, gender: m, father: jacob, mother: leah, tribe: true, cites: ["gen|Gen 29:33"] }
+- { id: levi, name: Levi, gender: m, father: jacob, mother: leah, tribe: true, span: 137, note: "Moses, Aaron and the priests come from his tribe.", cites: ["gen|Gen 29:34", "exod|Exod 6:16"] }
+- { id: judah, name: Judah, gender: m, father: jacob, mother: leah, tribe: true, note: "His dying father promises him the scepter. King David’s tribe.", cites: ["gen|Gen 29:35", "gen|Gen 49:8-10"] }
+- { id: issachar, name: Issachar, gender: m, father: jacob, mother: leah, tribe: true, cites: ["gen|Gen 35:23"] }
+- { id: zebulun, name: Zebulun, gender: m, father: jacob, mother: leah, tribe: true, cites: ["gen|Gen 35:23"] }
+- { id: dinah, name: Dinah, gender: f, father: jacob, mother: leah, note: "The only daughter of Jacob who is named.", cites: ["gen|Gen 30:21"] }
+- { id: dan, name: Dan, gender: m, father: jacob, mother: bilhah, tribe: true, cites: ["gen|Gen 30:6"] }
+- { id: naphtali, name: Naphtali, gender: m, father: jacob, mother: bilhah, tribe: true, cites: ["gen|Gen 30:8"] }
+- { id: gad, name: Gad, gender: m, father: jacob, mother: zilpah, tribe: true, cites: ["gen|Gen 30:11"] }
+- { id: asher, name: Asher, gender: m, father: jacob, mother: zilpah, tribe: true, cites: ["gen|Gen 30:13"] }
+- { id: joseph, name: Joseph, gender: m, father: jacob, mother: rachel, partners: [asenath], tribe: true, born: 2199, span: 110, basis: stated, note: "Sold into Egypt by his brothers, then second only to Pharaoh. He is why the family moves to Egypt.", cites: ["gen|Gen 41:46", "gen|Gen 47:9", "gen|Gen 50:26"] }
+- { id: benjamin, name: Benjamin, gender: m, father: jacob, mother: rachel, tribe: true, note: "The youngest. His mother died at his birth.", cites: ["gen|Gen 35:16-19"] }
+- { id: asenath, name: Asenath, gender: f, partners: [joseph], note: "Joseph’s Egyptian wife, a priest’s daughter.", cites: ["gen|Gen 41:45"] }
+- { id: manasseh, name: Manasseh, gender: m, father: joseph, mother: asenath, note: "Joseph’s elder son. His descendants count as a half-tribe.", cites: ["gen|Gen 41:51", "gen|Gen 46:20"] }
+- { id: ephraim, name: Ephraim, gender: m, father: joseph, mother: asenath, note: "Joseph’s younger son. His descendants also count as a tribe.", cites: ["gen|Gen 41:52", "gen|Gen 46:20"] }
+- { id: gershon, name: Gershon, gender: m, father: levi, cites: ["exod|Exod 6:16"] }
+- { id: kohath, name: Kohath, gender: m, father: levi, span: 133, note: "Moses’ grandfather.", cites: ["exod|Exod 6:16-18"] }
+- { id: merari, name: Merari, gender: m, father: levi, cites: ["exod|Exod 6:16"] }
+- { id: amram, name: Amram, gender: m, father: kohath, partners: [jochebed], span: 137, note: "Moses’ father.", cites: ["exod|Exod 6:18-20"] }
+- { id: izhar, name: Izhar, gender: m, father: kohath, cites: ["exod|Exod 6:18"] }
+- { id: korah, name: Korah, gender: m, father: izhar, note: "Moses’ first cousin, who later led a revolt against him.", cites: ["exod|Exod 6:21"] }
+- { id: jochebed, name: Jochebed, gender: f, father: levi, partners: [amram], note: "She hid the baby Moses, then was paid to nurse him.", cites: ["exod|Exod 6:20", "num|Num 26:59", "exod|Exod 2:1-9"] }
+- { id: miriam, name: Miriam, gender: f, father: amram, mother: jochebed, note: "A prophet. She led the women’s song after the sea.", cites: ["exod|Exod 15:20-21", "num|Num 26:59"] }
+- { id: aaron, name: Aaron, gender: m, father: amram, mother: jochebed, partners: [elisheba], born: 2365, span: 123, basis: tradition, note: "Moses’ elder brother and spokesman. The priests are traced to him.", cites: ["exod|Exod 6:20", "exod|Exod 7:7", "num|Num 33:38-39"] }
+- { id: moses, name: Moses, gender: m, father: amram, mother: jochebed, partners: [zipporah], born: 2368, span: 120, basis: tradition, note: "Raised in Pharaoh’s house, he led Israel out of Egypt and died within sight of the land.", cites: ["exod|Exod 2:1-10", "exod|Exod 7:7", "deut|Deut 34:1-7"] }
+- { id: jethro, name: Jethro, gender: m, note: "Priest of Midian and Moses’ father-in-law. He is also called Reuel.", cites: ["exod|Exod 2:16-21", "exod|Exod 3:1"] }
+- { id: zipporah, name: Zipporah, gender: f, father: jethro, partners: [moses], note: "Moses’ wife, from Midian.", cites: ["exod|Exod 2:21"] }
+- { id: gershom, name: Gershom, gender: m, father: moses, mother: zipporah, cites: ["exod|Exod 2:22"] }
+- { id: eliezer, name: Eliezer, gender: m, father: moses, mother: zipporah, cites: ["exod|Exod 18:4"] }
+- { id: elisheba, name: Elisheba, gender: f, partners: [aaron], cites: ["exod|Exod 6:23"] }
+- { id: nadab, name: Nadab, gender: m, father: aaron, mother: elisheba, cites: ["exod|Exod 6:23"] }
+- { id: abihu, name: Abihu, gender: m, father: aaron, mother: elisheba, cites: ["exod|Exod 6:23"] }
+- { id: eleazar, name: Eleazar, gender: m, father: aaron, mother: elisheba, cites: ["exod|Exod 6:23"] }
+- { id: ithamar, name: Ithamar, gender: m, father: aaron, mother: elisheba, cites: ["exod|Exod 6:23"] }
+- { id: phinehas, name: Phinehas, gender: m, father: eleazar, cites: ["exod|Exod 6:25"] }

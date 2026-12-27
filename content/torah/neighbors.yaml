@@ -1,0 +1,87 @@
+- id: egyptians
+  name: Egyptians
+  where: The Nile valley and delta
+  line: The great power to the south, a refuge in famine and later the house of slavery.
+  stories: [joseph, out-of-egypt]
+  entity: egyptians
+  says:
+    - { voice: torah, title: Kin to Canaan, text: "Genesis lists Egypt (Mizraim) as a son of Ham and brother of Canaan. Hagar and Joseph’s wife are Egyptian. Israel is told not to hate Egyptians, “because you were a stranger in his land.”", cites: ["gen|Gen 10:6", "gen|Gen 16:1", "gen|Gen 41:45", "deut|Deut 23:7"] }
+    - { voice: neighbors, title: Egypt mentions Israel once, text: "King Merneptah’s monument of about 1208 BCE claims that Israel is destroyed. It is the oldest known mention of Israel.", cites: [merneptah-stele] }
+    - { voice: islamic, title: Pharaoh the tyrant, text: "In the Qur’an Pharaoh is the model of a ruler who sets himself up against God. His wife is a model of faith.", cites: ["quran|Q 28:4", "quran|Q 66:11"] }
+    - { voice: scholars, title: Ruler of Canaan, text: "For much of the period when the Exodus is usually placed, Egypt controlled Canaan through local kings and garrisons.", cites: [finkelstein-silberman-2001] }
+- id: canaanites
+  name: Canaanites
+  where: The land promised to Abraham
+  line: The people already living in the land.
+  ancestor: canaan
+  stories: [the-flood, abrahams-call]
+  entity: canaanites
+  says:
+    - { voice: torah, title: Grandchildren of Noah, text: "They are traced to Canaan, son of Ham, whom Noah curses. Their land runs from Sidon to Gaza.", cites: ["gen|Gen 9:25", "gen|Gen 10:15-19"] }
+    - { voice: neighbors, title: Their gods, text: "Tablets from Ugarit, on the coast to the north, tell stories of El, the father of the gods, and Baal, the god of storms.", cites: ["ugaritic-texts|KTU 1.4"] }
+    - { voice: scholars, title: Closer than the Torah suggests, text: "Early Israelite villages look very like Canaanite ones, and Hebrew is a Canaanite language. Many scholars think most early Israelites came from within Canaan.", cites: [finkelstein-silberman-2001, dever-2003] }
+- id: mesopotamians
+  name: Peoples of Mesopotamia
+  where: Between the Tigris and Euphrates, in modern Iraq and Syria
+  line: The land Abraham’s family comes from, with stories older than Genesis.
+  stories: [the-flood, babel, abrahams-call]
+  entity: babylonians
+  says:
+    - { voice: torah, title: The old home, text: "Abraham’s family sets out from Ur and stops at Haran. Isaac and Jacob both find wives among the relatives who stayed in the north.", cites: ["gen|Gen 11:31", "gen|Gen 24:15", "gen|Gen 28:5"] }
+    - { voice: neighbors, title: The flood, text: "In Atrahasis and Gilgamesh a man warned by a god builds a boat, saves his family and animals, and offers a sacrifice when he lands.", cites: ["atrahasis|Tablet III", "gilgamesh|Tablet XI"] }
+    - { voice: neighbors, title: The baby on the river, text: "King Sargon’s mother is said to have put him in the river in a sealed basket.", cites: [sargon-birth-legend] }
+    - { voice: scholars, title: How the stories met, text: "The stories were copied for centuries and known well beyond Babylon. Some scholars think Judeans learned them in exile there; others think earlier.", cites: [finkel-2014] }
+- id: moabites
+  name: Moabites
+  where: East of the Dead Sea
+  line: Cousins through Lot, and hosts at the end of the journey.
+  ancestor: moab
+  stories: [sodom, the-wilderness, death-of-moses]
+  says:
+    - { voice: torah, title: Lot’s descendants, text: "They come from Lot’s elder daughter. God tells Israel to leave their land alone. Their king later hires Balaam to curse Israel. Moses dies in their country.", cites: ["gen|Gen 19:36-37", "deut|Deut 2:9", "num|Num 22:2-6", "deut|Deut 34:5"] }
+    - { voice: neighbors, title: Their own king speaks, text: "On a stone of about 840 BCE, King Mesha of Moab tells how his god Chemosh helped him against Israel. It names Israel’s God.", cites: [mesha-stele] }
+- id: ammonites
+  name: Ammonites
+  where: Around modern Amman, Jordan
+  line: The other line from Lot.
+  ancestor: ben-ammi
+  stories: [sodom]
+  entity: ammonites
+  says:
+    - { voice: torah, title: Lot’s descendants, text: "They come from Lot’s younger daughter. As with Moab, Israel is told not to take their land.", cites: ["gen|Gen 19:38", "deut|Deut 2:19"] }
+- id: edomites
+  name: Edomites
+  where: South and east of the Dead Sea
+  line: The closest relatives of all, from Jacob’s twin.
+  ancestor: esau
+  stories: [jacob-and-esau, the-wilderness]
+  says:
+    - { voice: torah, title: Your brother, text: "They come from Esau. Israel is told “you shall not abhor an Edomite, for he is your brother,” and is not to touch their land.", cites: ["gen|Gen 36:8-9", "deut|Deut 2:4-5", "deut|Deut 23:7"] }
+- id: midianites
+  name: Midianites
+  where: Northwest Arabia, moving into Sinai and beyond
+  line: Moses’ in-laws, and later enemies.
+  ancestor: midian
+  stories: [out-of-egypt, the-wilderness]
+  says:
+    - { voice: torah, title: Refuge and war, text: "They come from Abraham and Keturah. A Midianite priest takes Moses in, and Moses marries his daughter. Later Israel goes to war with Midian.", cites: ["gen|Gen 25:1-2", "exod|Exod 2:15-21", "num|Num 31:1-8"] }
+    - { voice: scholars, title: Did they know the LORD first?, text: "Moses meets God while keeping a Midianite’s sheep. Some scholars suggest Israel’s worship of the LORD began in this southern region. The evidence is thin, and it is debated.", cites: [smith-2002, "exod|Exod 3:1"] }
+- id: ishmaelites
+  name: Ishmaelites
+  where: The deserts from Egypt to Arabia
+  line: The nation promised to Abraham’s first son.
+  ancestor: ishmael
+  stories: [abrahams-call, joseph]
+  says:
+    - { voice: torah, title: Twelve princes, text: "Ishmael has twelve sons, as Jacob does, and they settle in the desert toward Egypt.", cites: ["gen|Gen 17:20", "gen|Gen 25:12-18"] }
+    - { voice: islamic, title: The family of Mecca, text: "Ishmael settles in Mecca and builds the Kaaba with his father. Muslims trace the prophet Muhammad to him.", cites: ["quran|Q 2:125-129", "quran|Q 14:37"] }
+- id: amalekites
+  name: Amalekites
+  where: The desert south of Canaan
+  line: The first to attack Israel after Egypt.
+  ancestor: esau
+  stories: [out-of-egypt, the-wilderness]
+  entity: amalekites
+  says:
+    - { voice: torah, title: The lasting enemy, text: "Amalek is a grandson of Esau. His people attack Israel on the way to Sinai, and become the standing example of an enemy.", cites: ["gen|Gen 36:12", "exod|Exod 17:8-16"] }
+    - { voice: scholars, title: No trace yet, text: "No find or inscription has been firmly linked to them.", cites: [finkelstein-silberman-2001] }

@@ -1,11 +1,18 @@
 import { loadKnowledgeBase } from "../src/lib/content";
 import { lintKnowledgeBase } from "../src/lib/linter";
+import { citedSources, lintTorah } from "../src/lib/torah/lint";
+import { loadTorah } from "../src/lib/torah/load";
 import { emitDataset } from "../src/lib/ontology/compile";
 import { validateDataset, checkInvariants } from "../src/lib/ontology/shacl";
 
 async function main() {
   const kb = await loadKnowledgeBase(process.cwd());
-  const issues = lintKnowledgeBase(kb);
+  const torah = await loadTorah(process.cwd());
+  const cited = citedSources(torah);
+  const issues = [...lintKnowledgeBase(kb), ...lintTorah(torah, kb)].filter(
+    // A source cited only by the Torah pages is in use.
+    (i) => !(i.level === "warning" && cited.has(/^source "(.+)" is not cited/.exec(i.message)?.[1] ?? "")),
+  );
   for (const i of issues) {
     const where = i.entity ? ` [${i.entity}]` : "";
     console.log(`${i.level.toUpperCase()}${where}: ${i.message}`);

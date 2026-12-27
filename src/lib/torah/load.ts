@@ -1,0 +1,39 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+import { cache } from "react";
+import * as yaml from "js-yaml";
+import { z } from "zod";
+import {
+  Neighbor, Question, Teller, TorahName, TorahPerson, TorahPlace, TorahStory, type Torah,
+} from "./schema";
+
+async function readList<T extends z.ZodType>(dir: string, file: string, item: T): Promise<z.output<T>[]> {
+  const parsed = z.array(item).safeParse(yaml.load(await fs.readFile(path.join(dir, file), "utf8")));
+  if (!parsed.success) throw new Error(`Invalid content in ${file}:\n${z.prettifyError(parsed.error)}`);
+  return parsed.data;
+}
+
+async function readStories(dir: string) {
+  const files = (await fs.readdir(path.join(dir, "stories"))).filter((f) => f.endsWith(".yaml"));
+  const ready = await Promise.all(files.map(async (f) => {
+    const parsed = TorahStory.safeParse(yaml.load(await fs.readFile(path.join(dir, "stories", f), "utf8")));
+    if (!parsed.success) throw new Error(`Invalid story in ${f}:\n${z.prettifyError(parsed.error)}`);
+    return parsed.data;
+  }));
+  return [...ready, ...(await readList(dir, "coming.yaml", TorahStory))].sort((a, b) => a.order - b.order);
+}
+
+/** The Torah content layer (content/torah). Read once per request or build worker. */
+export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
+  const dir = path.join(root, "content", "torah");
+  const [stories, people, names, neighbors, questions, tellers, places] = await Promise.all([
+    readStories(dir),
+    readList(dir, "people.yaml", TorahPerson),
+    readList(dir, "names.yaml", TorahName),
+    readList(dir, "neighbors.yaml", Neighbor),
+    readList(dir, "questions.yaml", Question),
+    readList(dir, "tellers.yaml", Teller),
+    readList(dir, "places.yaml", TorahPlace),
+  ]);
+  return { stories, people, names, neighbors, questions, tellers, places };
+});

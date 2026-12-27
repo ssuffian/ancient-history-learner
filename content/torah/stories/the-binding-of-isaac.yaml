@@ -1,0 +1,77 @@
+id: the-binding-of-isaac
+title: The Binding of Isaac
+order: 7
+group: family
+status: ready
+reference: Genesis 22
+line: God asks Abraham for the son he waited a lifetime for, then stops him.
+who:
+  - { person: abraham, name: Abraham, role: "The father, told to give up his son." }
+  - { person: isaac, name: Isaac, role: "The promised son, who carries the wood." }
+  - { person: sarah, name: Sarah, role: "Isaac’s mother. She is not mentioned here, and dies in the next chapter." }
+  - { person: ishmael, name: Ishmael, role: "Abraham’s first son, already sent away. In Islamic tradition, usually the son in the story." }
+places: [beersheba, moriah, hebron, mecca]
+torahTime:
+  label: About year 2085 from Adam
+  year: 2085
+  basis: tradition
+  text: "Isaac is born in year 2048, when Abraham is 100. Genesis does not give his age here. A well-known rabbinic tradition makes him 37, because Sarah dies at 127 in the next chapter and she was 90 at his birth. Other Jewish readings make him 26, or about 13. Many readers picture a boy."
+  cites: ["gen|Gen 21:5", "gen|Gen 23:1", "genesis-rabbah|55:4"]
+history:
+  status: setting
+  label: No outside evidence
+  text: "Nothing outside the Bible mentions Abraham or Isaac. The stories picture herding families moving between walled towns, a way of life known over many centuries, so the setting does not give a date. Many scholars think the stories were written down more than a thousand years after the time they describe."
+  cites: [finkelstein-silberman-2001]
+meanwhile:
+  - { who: Canaan and its neighbors, text: "Some ancient peoples in the region are reported to have sacrificed children, and the Torah itself condemns it. How common it was is disputed.", cites: ["lev|Lev 18:21", levenson-1993] }
+scenes:
+  - title: The command
+    text: "Abraham has waited until he was a hundred for the son God promised. Ishmael, his first son, has already been sent away. Now God calls his name and tells him to take Isaac, “your only son, whom you love,” to the land of Moriah, and offer him there as a burnt offering. The text calls it a test. Abraham is not told that."
+    place: beersheba
+    cites: ["gen|Gen 21:5", "gen|Gen 21:14", "gen|Gen 22:1-2"]
+  - title: Three days’ walk
+    text: "Abraham says nothing. He gets up early, splits the wood, saddles the donkey, and sets out with Isaac and two servants. On the third day he sees the place far off. He leaves the servants behind and tells them, “We will worship, and we will come back to you.” Isaac carries the wood. Abraham carries the fire and the knife."
+    cites: ["gen|Gen 22:3-6"]
+  - title: Where is the lamb?
+    text: "This is the only moment in the story when Isaac speaks. He can see the fire and the wood, he says, but where is the lamb for the offering? Abraham answers that God will provide the lamb. The two of them walk on together. Readers have argued ever since about whether that answer is a hope, an evasion, or something Abraham already knew."
+    place: moriah
+    cites: ["gen|Gen 22:7-8"]
+  - title: The knife
+    text: "Abraham builds the altar, lays out the wood, ties up his son and places him on top. He picks up the knife. An angel calls his name twice and tells him to stop: do nothing to the boy. Abraham looks up, sees a ram with its horns caught in a bush, and offers the ram in his son’s place."
+    place: moriah
+    cites: ["gen|Gen 22:9-13"]
+  - title: Afterward
+    text: "The angel repeats the old promise: descendants like the stars, and a blessing for every nation. Then the text says that Abraham went back to his servants and on to Beersheba. It does not mention Isaac. In Genesis the two never speak again. The next chapter begins with the death of Sarah, at Hebron."
+    place: beersheba
+    cites: ["gen|Gen 22:15-19", "gen|Gen 23:1-2"]
+retellings:
+  - voice: jewish
+    title: The Akedah
+    same: "The story is the one in Genesis 22. Its Hebrew name, Akedah, means “binding.”"
+    different: "In one rabbinic tradition Isaac is a grown man who agrees to it. Rashi links Sarah’s death to hearing how near he came to dying. The story is read at Rosh Hashanah, the new year, when the ram’s horn recalls the ram that took Isaac’s place."
+    cites: ["genesis-rabbah|55:4", "rashi|Genesis 23:2", "talmud-bavli|Rosh Hashanah 16a"]
+  - voice: christian
+    title: A father and an only son
+    same: "Abraham, Isaac, the altar and the last-minute rescue."
+    different: "Hebrews says Abraham trusted that God could raise the dead. James uses the story to show that faith is seen in what people do. Christians have long read the son carrying the wood as a picture of Jesus carrying the cross."
+    cites: ["hebrews|Heb 11:17-19", "james|Jas 2:21-24"]
+  - voice: islamic
+    title: The son who agreed
+    same: "Ibrahim is told to sacrifice his son, and God provides an animal instead."
+    different: "The command comes in a dream. Ibrahim tells his son, who answers that he should do as he is commanded. The Qur’an does not name the son. Early Muslim scholars disagreed; most now say Ismail. The feast of Eid al-Adha remembers the story."
+    cites: ["quran|Q 37:99-113", firestone-1990]
+  - voice: scholars
+    title: A story about child sacrifice
+    same: "Scholars study the same nineteen verses."
+    different: "Some read it as a story that rejects child sacrifice. Jon Levenson argues it is less simple: the text praises Abraham for being willing, and the idea that the firstborn belongs to God runs through the Bible. There is no way to test whether the event happened."
+    cites: [levenson-1993, "gen|Gen 22:16-18"]
+remember:
+  - "Isaac is the whole promise, so the test puts everything at risk."
+  - "The ram takes his place. God does not want the child."
+  - "Jews and Christians say Isaac. Most Muslims say Ishmael. The Qur’an does not say."
+check:
+  - { q: "What is the one thing Isaac asks?", a: "Where is the lamb for the offering?" }
+  - { q: "Which two mountains claim to be Moriah?", a: "The Temple Mount in Jerusalem, and Mount Gerizim in Samaritan tradition." }
+  - { q: "How does the son respond in the Qur’an?", a: "He agrees, and tells his father to do as he is commanded." }
+next: "Isaac marries Rebekah, his cousin’s daughter. She has twins, and they are fighting before they are born."
+essay: the-binding-of-isaac

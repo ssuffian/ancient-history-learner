@@ -1,0 +1,159 @@
+- id: adam
+  name: Adam
+  person: adam
+  group: explained
+  hebrew: אָדָם
+  say: ah-DAHM
+  torah: { text: "“Human.” He is formed from the ground, and the Hebrew for ground is adamah. The two words are a pair.", cites: ["gen|Gen 2:7"] }
+- id: eve
+  name: Eve
+  person: eve
+  group: explained
+  hebrew: חַוָּה
+  say: khah-VAH
+  torah: { text: "“Because she was the mother of all living.” The name sounds like the Hebrew for life.", cites: ["gen|Gen 3:20"] }
+- id: noah
+  name: Noah
+  person: noah
+  group: explained
+  hebrew: נֹחַ
+  say: NO-akh
+  torah: { text: "His father hopes he will bring comfort from hard work. The sound of the name fits a different word, “rest.”", cites: ["gen|Gen 5:29"] }
+  forms:
+    - { voice: islamic, form: Nuh, text: "A prophet with a chapter of the Qur’an named after him.", cites: ["quran|Q 71:1-7"] }
+    - { voice: neighbors, form: "Utnapishtim, Atrahasis", text: "Not the same person, but the man with the same part in the Mesopotamian flood stories.", cites: ["gilgamesh|Tablet XI", "atrahasis|Tablet III"] }
+- id: ishmael
+  name: Ishmael
+  person: ishmael
+  group: explained
+  hebrew: יִשְׁמָעֵאל
+  say: yish-mah-EL
+  torah: { text: "“God hears.” An angel names him when Hagar, pregnant and alone, has run away.", cites: ["gen|Gen 16:11"] }
+  forms:
+    - { voice: islamic, form: Ismail, text: "A prophet, who builds the Kaaba with his father.", cites: ["quran|Q 2:125-127", "quran|Q 19:54-55"] }
+- id: isaac
+  name: Isaac
+  person: isaac
+  group: explained
+  hebrew: יִצְחָק
+  say: yits-KHAHK
+  torah: { text: "“He laughs.” Abraham laughs at the promise of a son, and Sarah laughs again when he is born.", cites: ["gen|Gen 17:17-19", "gen|Gen 21:6"] }
+  forms:
+    - { voice: islamic, form: Ishaq, text: "A prophet. In the Qur’an too his mother laughs when she hears the news.", cites: ["quran|Q 11:71", "quran|Q 37:112"] }
+- id: esau-edom
+  name: Esau, or Edom
+  person: esau
+  group: explained
+  hebrew: עֵשָׂו · אֱדוֹם
+  say: ay-SAHV, eh-DOM
+  torah: { text: "Edom sounds like “red.” Esau is born red, and sells his birthright for red stew.", cites: ["gen|Gen 25:25-30"] }
+- id: judah
+  name: Judah
+  person: judah
+  group: explained
+  hebrew: יְהוּדָה
+  say: yeh-hoo-DAH
+  torah: { text: "“I will praise the LORD,” says Leah. The words Jew and Judaism come from this name.", cites: ["gen|Gen 29:35"] }
+- id: moses
+  name: Moses
+  person: moses
+  group: explained
+  hebrew: מֹשֶׁה
+  say: mo-SHEH
+  torah: { text: "“I drew him out of the water,” says Pharaoh’s daughter. The name sounds like the Hebrew verb for drawing out.", cites: ["exod|Exod 2:10"] }
+  scholars: { text: "It looks Egyptian. The same element, “born of,” ends the names Thutmose and Ramesses.", cites: [hoffmeier-1996] }
+  forms:
+    - { voice: islamic, form: Musa, text: "The person named most often in the Qur’an.", cites: ["quran|Q 28:3-13"] }
+- id: gershom
+  name: Gershom
+  person: gershom
+  group: explained
+  hebrew: גֵּרְשֹׁם
+  say: ger-SHOM
+  torah: { text: "“I have been a stranger in a strange land.” Ger is the Hebrew for a stranger or resident foreigner.", cites: ["exod|Exod 2:22"] }
+- id: yhwh
+  name: The LORD (YHWH)
+  group: explained
+  hebrew: יהוה
+  say: "traditionally not said aloud; Jews say Adonai, “my Lord”"
+  torah: { text: "At the burning bush God says “I am that I am,” then gives this name. It looks like the Hebrew verb “to be.”", cites: ["exod|Exod 3:13-15"] }
+  scholars: { text: "The original sound and meaning are uncertain. Many scholars link it to regions south of Canaan.", cites: [smith-2002] }
+- id: abraham
+  name: Abraham
+  person: abraham
+  group: renamed
+  former: Abram
+  hebrew: אַבְרָהָם
+  say: ahv-rah-HAHM
+  torah: { text: "God changes Abram to Abraham, “father of a multitude of nations.”", cites: ["gen|Gen 17:5"] }
+  forms:
+    - { voice: islamic, form: Ibrahim, text: "“Neither a Jew nor a Christian,” the Qur’an says, but someone who gave himself wholly to God.", cites: ["quran|Q 3:67"] }
+    - { voice: christian, form: Abraham, text: "For Paul, the father of everyone who believes, whatever their family.", cites: ["galatians|Gal 3:7-9"] }
+- id: sarah
+  name: Sarah
+  person: sarah
+  group: renamed
+  former: Sarai
+  hebrew: שָׂרָה
+  say: sah-RAH
+  torah: { text: "God changes Sarai to Sarah and says kings will come from her. Sarah means “princess.”", cites: ["gen|Gen 17:15-16"] }
+- id: jacob
+  name: Jacob, then Israel
+  person: jacob
+  group: renamed
+  former: Jacob
+  hebrew: יַעֲקֹב · יִשְׂרָאֵל
+  say: yah-ah-KOV, yis-rah-EL
+  torah: { text: "He is born holding his twin’s heel, and Jacob sounds like “heel.” Esau hears “cheat” in it. After a night of wrestling he is renamed Israel, “for you have striven with God.”", cites: ["gen|Gen 25:26", "gen|Gen 27:36", "gen|Gen 32:28"] }
+  scholars: { text: "Jacob fits a common ancient name type meaning “may God protect.” The “el” in Israel is a word for God, and also the name of the chief god of Canaan.", cites: [kitchen-2003, smith-2002] }
+  forms:
+    - { voice: islamic, form: Yaqub, text: "A prophet, who asks his sons on his deathbed whom they will worship.", cites: ["quran|Q 2:133"] }
+- id: joshua
+  name: Joshua
+  group: renamed
+  former: Hoshea
+  hebrew: יְהוֹשֻׁעַ
+  say: yeh-ho-SHOO-ah
+  torah: { text: "Moses changes Hoshea to Joshua before sending him to spy out the land. The new name adds God’s: “the LORD saves.”", cites: ["num|Num 13:16"] }
+  forms:
+    - { voice: christian, form: Jesus, text: "Jesus is the Greek form of the same name. Matthew plays on its meaning: “he will save his people.”", cites: ["matthew|Matt 1:21"] }
+- id: benjamin
+  name: Benjamin
+  person: benjamin
+  group: renamed
+  former: Ben-oni
+  hebrew: בִּנְיָמִין
+  say: bin-yah-MEEN
+  torah: { text: "Dying in childbirth, Rachel calls him Ben-oni, “son of my sorrow.” Jacob changes it to “son of the right hand.”", cites: ["gen|Gen 35:18"] }
+- id: babel
+  name: Babel
+  group: places
+  hebrew: בָּבֶל
+  say: bah-VEL
+  torah: { text: "“There the LORD confused the language of all the earth.” The name is played against the Hebrew for “confuse.”", cites: ["gen|Gen 11:9"] }
+  scholars: { text: "This is Babylon. Its own people explained the name as “gate of the god,” though it may come from an older name whose meaning is lost.", cites: [george-1992] }
+- id: beersheba
+  name: Beersheba
+  group: places
+  hebrew: בְּאֵר שֶׁבַע
+  say: beh-AIR SHEH-vah
+  torah: { text: "“Well of the oath.” Abraham swears an oath there. The word also sounds like “seven,” the number of lambs he gives.", cites: ["gen|Gen 21:28-31"] }
+- id: moriah
+  name: "“The LORD will see”"
+  group: places
+  hebrew: יהוה יִרְאֶה
+  say: Adonai yir-EH
+  torah: { text: "Abraham’s name for the place of the Binding. It answers Isaac’s question, because he had said God would “see to” the lamb.", cites: ["gen|Gen 22:8", "gen|Gen 22:14"] }
+- id: bethel
+  name: Bethel
+  group: places
+  former: Luz
+  hebrew: בֵּית־אֵל
+  say: bayt EL
+  torah: { text: "“House of God.” Jacob names it after dreaming of a stairway to heaven.", cites: ["gen|Gen 28:16-19"] }
+- id: peniel
+  name: Peniel
+  group: places
+  hebrew: פְּנִיאֵל
+  say: peh-nee-EL
+  torah: { text: "“Face of God.” Jacob names it after the wrestling: “I have seen God face to face.”", cites: ["gen|Gen 32:30"] }

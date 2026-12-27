@@ -1,0 +1,115 @@
+import type { KnowledgeBase } from "../content";
+import type { LintIssue } from "../linter";
+import type { Cite } from "./cite";
+import { VOICES, type Torah } from "./schema";
+
+const WHOLE_WORK_OK = new Set(["scholarly-work", "archaeological-report", "inscription"]);
+
+/** Every citation in the layer, with the name of the entry that carries it. */
+function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
+  for (const p of t.people) yield { owner: `person "${p.id}"`, cites: p.cites };
+  for (const p of t.places) yield { owner: `place "${p.id}"`, cites: p.cites };
+  for (const v of t.tellers) yield { owner: `teller "${v.voice}"`, cites: v.cites };
+  for (const n of t.names) {
+    yield { owner: `name "${n.id}"`, cites: n.torah.cites };
+    if (n.scholars) yield { owner: `name "${n.id}" (scholars)`, cites: n.scholars.cites };
+    for (const f of n.forms) yield { owner: `name "${n.id}" (${f.voice})`, cites: f.cites };
+  }
+  for (const n of t.neighbors) for (const s of n.says) yield { owner: `neighbor "${n.id}" (${s.title})`, cites: s.cites };
+  for (const q of t.questions) for (const p of q.positions) yield { owner: `question "${q.id}" (${p.title})`, cites: p.cites };
+  for (const s of t.stories) {
+    if (s.status !== "ready") continue;
+    const at = `story "${s.id}"`;
+    yield { owner: `${at} (Torah's count)`, cites: s.torahTime.cites };
+    yield { owner: `${at} (history)`, cites: s.history.cites };
+    for (const w of s.history.windows) yield { owner: `${at} (${w.label})`, cites: w.cites };
+    for (const m of s.meanwhile) yield { owner: `${at} (meanwhile ${m.who})`, cites: m.cites };
+    for (const c of s.scenes) yield { owner: `${at} (${c.title})`, cites: c.cites };
+    for (const r of s.retellings) yield { owner: `${at} (${r.voice})`, cites: r.cites };
+  }
+}
+
+export function citedSources(t: Torah): Set<string> {
+  return new Set([...citations(t)].flatMap((c) => c.cites.map((x) => x.sourceId)));
+}
+
+export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
+  const issues: LintIssue[] = [];
+  const err = (message: string) => issues.push({ level: "error", entity: "torah", message });
+  const need = (set: Set<string> | Map<string, unknown>, id: string | undefined, what: string) => {
+    if (id && !set.has(id)) err(`${what} "${id}" not found`);
+  };
+
+  for (const { owner, cites } of citations(t)) {
+    if (cites.length === 0) err(`${owner} has no citation`);
+    for (const c of cites) {
+      const source = kb.sources.get(c.sourceId);
+      if (!source) err(`${owner}: source "${c.sourceId}" not registered`);
+      else if (!c.locus && !WHOLE_WORK_OK.has(source.type)) err(`${owner} cites "${c.sourceId}" without a passage`);
+    }
+  }
+
+  const unique = (kind: string, ids: string[]) => {
+    const seen = new Set<string>();
+    for (const id of ids) {
+      if (seen.has(id)) err(`duplicate ${kind} "${id}"`);
+      seen.add(id);
+    }
+    return seen;
+  };
+  const people = new Map(t.people.map((p) => [p.id, p]));
+  unique("person", t.people.map((p) => p.id));
+  const places = unique("place", t.places.map((p) => p.id));
+  const stories = unique("story", t.stories.map((s) => s.id));
+  unique("name", t.names.map((n) => n.id));
+  unique("neighbor", t.neighbors.map((n) => n.id));
+  unique("question", t.questions.map((q) => q.id));
+
+  for (const p of t.people) {
+    for (const side of ["father", "mother"] as const) {
+      const id = p[side];
+      if (!id) continue;
+      const parent = people.get(id);
+      if (!parent) err(`person "${p.id}" ${side} "${id}" not found`);
+      else {
+        if (parent.gender !== (side === "father" ? "m" : "f")) err(`person "${p.id}" ${side} "${id}" has the wrong gender`);
+        if (p.born !== undefined && parent.born !== undefined && p.born <= parent.born)
+          err(`"${p.id}" is born before parent "${id}"`);
+      }
+    }
+    for (const id of p.partners) {
+      const other = people.get(id);
+      if (!other) err(`person "${p.id}" partner "${id}" not found`);
+      else if (!other.partners.includes(p.id)) err(`"${p.id}" lists partner "${id}" but not the reverse`);
+    }
+    if (p.born !== undefined && !p.basis) err(`person "${p.id}" has a birth year but no basis`);
+  }
+
+  const orders = new Set<number>();
+  for (const s of t.stories) {
+    if (orders.has(s.order)) err(`duplicate story order ${s.order}`);
+    orders.add(s.order);
+    if (s.status !== "ready") continue;
+    for (const w of s.who) need(people as Map<string, unknown>, w.person, `story "${s.id}" person`);
+    for (const id of [...s.places, ...s.scenes.map((c) => c.place)]) need(places, id, `story "${s.id}" place`);
+    need(kb.stories, s.essay, `story "${s.id}" essay`);
+    unique(`${s.id} retelling`, s.retellings.map((r) => r.voice));
+  }
+  for (const n of t.names) need(people as Map<string, unknown>, n.person, `name "${n.id}" person`);
+  for (const n of t.neighbors) {
+    need(people as Map<string, unknown>, n.ancestor, `neighbor "${n.id}" ancestor`);
+    need(kb.entities, n.entity, `neighbor "${n.id}" entity`);
+    for (const s of n.stories) need(stories, s, `neighbor "${n.id}" story`);
+  }
+  for (const q of t.questions) {
+    need(kb.stories, q.essay, `question "${q.id}" essay`);
+    for (const s of q.stories) need(stories, s, `question "${q.id}" story`);
+  }
+  for (const p of t.places)
+    if ((p.lat === undefined || p.lng === undefined) && p.candidates.length === 0)
+      err(`place "${p.id}" has neither a location nor candidates`);
+  if (t.tellers.length > 0)
+    for (const v of VOICES) if (!t.tellers.some((x) => x.voice === v)) err(`teller "${v}" is missing`);
+
+  return issues;
+}

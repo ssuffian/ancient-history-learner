@@ -26,7 +26,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     for (const m of s.meanwhile) yield { owner: `${at} (meanwhile ${m.who})`, cites: m.cites };
     for (const c of s.scenes) {
       yield { owner: `${at} (${c.title})`, cites: c.cites };
-      for (const a of c.accounts) yield { owner: `${at} (${a.title})`, cites: a.cites };
+      for (const a of c.accounts) yield { owner: `${at} (${a.title})`, cites: [...a.cites, ...(a.more?.cites ?? [])] };
     }
     if (s.strands) {
       for (const r of s.strands.rows) for (const c of r.cells) yield { owner: `${at} (two accounts, ${r.label})`, cites: c.cites };

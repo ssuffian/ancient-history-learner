@@ -46,7 +46,13 @@ export const TorahPlace = z.object({
 export type TorahPlace = z.infer<typeof TorahPlace>;
 
 /** What one teller adds at one step of a story, and where it happens if they say. */
-const Account = z.object({ voice: VoiceEnum.exclude(["torah"]), title: z.string(), text: z.string(), place: z.string().optional(), cites: Cites });
+const Account = z.object({
+  voice: VoiceEnum.exclude(["torah"]), title: z.string(), text: z.string(), place: z.string().optional(), cites: Cites,
+  /** One short paragraph, always shown: what this telling changes. */
+  matters: z.string().optional(),
+  /** Opened in a window: what Genesis says, then the telling in full. */
+  more: z.object({ genesis: z.string(), telling: z.array(z.string()).min(1), cites: Cites }).optional(),
+});
 export type Account = z.infer<typeof Account>;
 
 /** Two accounts woven into one text. Each part says which account its verses belong to. */
@@ -97,7 +103,7 @@ export const ReadyStory = z.object({
     /** The caption under the map while this step is being read. */
     where: z.string().optional(),
     cites: Cites, accounts: z.array(Account).default([]),
-  })).min(3).max(8),
+  })).min(3).max(9),
   retellings: z.array(z.object({
     voice: VoiceEnum.exclude(["torah"]),
     title: z.string(),

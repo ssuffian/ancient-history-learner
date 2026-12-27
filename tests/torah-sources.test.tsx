@@ -126,10 +126,20 @@ describe("the story map", () => {
     expect(screen.getByRole("img").getAttribute("aria-label")).not.toMatch(/Nippur|Judi/);
   });
 
+  it("opens the whole explanation: Genesis, the telling, why it matters, the sources", () => {
+    show();
+    fireEvent.click(screen.getByRole("button", { name: "Read more about “Angels and giants”" }));
+    const box = screen.getByRole("dialog", { name: "Angels and giants" });
+    for (const h of ["What Genesis says", "How it is told here", "Why it matters", "Read the sources"]) expect(within(box).getByRole("heading", { name: h })).toBeTruthy();
+    expect(within(box).getByText("1 Enoch 10:1-8")).toBeTruthy();
+  });
+
   it("gives every step its own place or says where the reader is", () => {
     for (const s of flood.scenes) expect(s.where, s.title).toBeTruthy();
     for (const s of flood.scenes) for (const a of s.accounts) {
       expect(a.text.split(/\s+/).length, a.title).toBeLessThanOrEqual(75);
+      expect(a.matters, a.title).toBeTruthy();
+      expect(a.more!.telling.join(" ").split(/\s+/).length, a.title).toBeGreaterThanOrEqual(60);
       if (a.place) expect(flood.places, a.title).toContain(a.place);
     }
   });

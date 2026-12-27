@@ -527,6 +527,19 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "2peter|2 Pet 2:4-5": {
+  "lines": [
+   {
+    "n": "2:4",
+    "text": "For if God didn’t spare angels when they sinned, but cast them down to Tartarus, and committed them to pits of darkness, to be reserved for judgment;"
+   },
+   {
+    "n": "2:5",
+    "text": "and didn’t spare the ancient world, but preserved Noah with seven others, a preacher of righteousness, when he brought a flood on the world of the ungodly;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "2peter|2 Pet 2:5": {
   "lines": [
    {
@@ -2006,6 +2019,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "exod|Exod 2:3": {
+  "lines": [
+   {
+    "n": "2:3",
+    "text": "And when she could not longer hide him, she took for him an ark of bulrushes, and daubed it with slime and with pitch; and she put the child therein, and laid it in the flags by the river’s brink.",
+    "original": "וְלֹא־יָכְלָ֣ה עוֹד֮ הַצְּפִינוֹ֒ וַתִּֽקַּֽח־לוֹ֙ תֵּ֣בַת גֹּ֔מֶא וַתַּחְמְרָ֥הֿ בַחֵמָ֖ר וּבַזָּ֑פֶת וַתָּ֤שֶׂם בָּהּ֙ אֶת־הַיֶּ֔לֶד וַתָּ֥שֶׂם בַּסּ֖וּף עַל־שְׂפַ֥ת הַיְאֹֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "exod|Exod 20:2": {
   "lines": [
    {
@@ -2732,6 +2755,61 @@
    }
   ],
   "edition": "World English Bible (public domain)."
+ },
+ "gen|Gen 1:1-10": {
+  "lines": [
+   {
+    "n": "1:1",
+    "text": "In the beginning God created the heaven and the earth.",
+    "original": "בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃"
+   },
+   {
+    "n": "1:2",
+    "text": "Now the earth was unformed and void, and darkness was upon the face of the deep; and the spirit of God hovered over the face of the waters.",
+    "original": "וְהָאָ֗רֶץ הָיְתָ֥ה תֹ֙הוּ֙ וָבֹ֔הוּ וְחֹ֖שֶׁךְ עַל־פְּנֵ֣י תְה֑וֹם וְר֣וּחַ אֱלֹהִ֔ים מְרַחֶ֖פֶת עַל־פְּנֵ֥י הַמָּֽיִם׃"
+   },
+   {
+    "n": "1:3",
+    "text": "And God said: ‘Let there be light.’ And there was light.",
+    "original": "וַיֹּ֥אמֶר אֱלֹהִ֖ים יְהִ֣י א֑וֹר וַֽיְהִי־אֽוֹר׃"
+   },
+   {
+    "n": "1:4",
+    "text": "And God saw the light, that it was good; and God divided the light from the darkness.",
+    "original": "וַיַּ֧רְא אֱלֹהִ֛ים אֶת־הָא֖וֹר כִּי־ט֑וֹב וַיַּבְדֵּ֣ל אֱלֹהִ֔ים בֵּ֥ין הָא֖וֹר וּבֵ֥ין הַחֹֽשֶׁךְ׃"
+   },
+   {
+    "n": "1:5",
+    "text": "And God called the light Day, and the darkness He called Night. And there was evening and there was morning, one day.",
+    "original": "וַיִּקְרָ֨א אֱלֹהִ֤ים׀לָאוֹר֙ י֔וֹם וְלַחֹ֖שֶׁךְ קָ֣רָא לָ֑יְלָה וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם אֶחָֽד׃"
+   },
+   {
+    "n": "1:6",
+    "text": "And God said: ‘Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.’",
+    "original": "וַיֹּ֣אמֶר אֱלֹהִ֔ים יְהִ֥י רָקִ֖יעַ בְּת֣וֹךְ הַמָּ֑יִם וִיהִ֣י מַבְדִּ֔יל בֵּ֥ין מַ֖יִם לָמָֽיִם׃"
+   },
+   {
+    "n": "1:7",
+    "text": "And God made the firmament, and divided the waters which were under the firmament from the waters which were above the firmament; and it was so.",
+    "original": "וַיַּ֣עַשׂ אֱלֹהִים֮ אֶת־הָרָקִ֒יעַ֒ וַיַּבְדֵּ֗ל בֵּ֤ין הַמַּ֙יִם֙ אֲשֶׁר֙ מִתַּ֣חַת לָרָקִ֔יעַ וּבֵ֣ין הַמַּ֔יִם אֲשֶׁ֖ר מֵעַ֣ל לָרָקִ֑יעַ וַֽיְהִי־כֵֽן׃"
+   },
+   {
+    "n": "1:8",
+    "text": "And God called the firmament Heaven. And there was evening and there was morning, a second day.",
+    "original": "וַיִּקְרָ֧א אֱלֹהִ֛ים לָֽרָקִ֖יעַ שָׁמָ֑יִם וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם שֵׁנִֽי׃"
+   },
+   {
+    "n": "1:9",
+    "text": "And God said: ‘Let the waters under the heaven be gathered together unto one place, and let the dry land appear.’ And it was so.",
+    "original": "וַיֹּ֣אמֶר אֱלֹהִ֗ים יִקָּו֨וּ הַמַּ֜יִם מִתַּ֤חַת הַשָּׁמַ֙יִם֙ אֶל־מָק֣וֹם אֶחָ֔ד וְתֵרָאֶ֖ה הַיַּבָּשָׁ֑ה וַֽיְהִי־כֵֽן׃"
+   },
+   {
+    "n": "1:10",
+    "text": "And God called the dry land Earth, and the gathering together of the waters called He Seas; and God saw that it was good.",
+    "original": "וַיִּקְרָ֨א אֱלֹהִ֤ים׀לַיַּבָּשָׁה֙ אֶ֔רֶץ וּלְמִקְוֵ֥ה הַמַּ֖יִם קָרָ֣א יַמִּ֑ים וַיַּ֥רְא אֱלֹהִ֖ים כִּי־טֽוֹב׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
  "gen|Gen 1:6-7": {
   "lines": [
@@ -4648,6 +4726,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 4:3-4": {
+  "lines": [
+   {
+    "n": "4:3",
+    "text": "And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the LORD.",
+    "original": "וַֽיְהִ֖י מִקֵּ֣ץ יָמִ֑ים וַיָּבֵ֨א קַ֜יִן מִפְּרִ֧י הָֽאֲדָמָ֛ה מִנְחָ֖ה לַֽיהֹוָֽה׃"
+   },
+   {
+    "n": "4:4",
+    "text": "And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the LORD had respect unto Abel and to his offering;",
+    "original": "וְהֶ֨בֶל הֵבִ֥יא גַם־ה֛וּא מִבְּכֹר֥וֹת צֹאנ֖וֹ וּמֵֽחֶלְבֵהֶ֑ן וַיִּ֣שַׁע יְהֹוָ֔ה אֶל־הֶ֖בֶל וְאֶל־מִנְחָתֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 41:45": {
   "lines": [
    {
@@ -5283,6 +5376,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 6:1-4": {
+  "lines": [
+   {
+    "n": "6:1",
+    "text": "And it came to pass, when men began to multiply on the face of the earth, and daughters were born unto them,",
+    "original": "וַֽיְהִי֙ כִּֽי־הֵחֵ֣ל הָֽאָדָ֔ם לָרֹ֖ב עַל־פְּנֵ֣י הָֽאֲדָמָ֑ה וּבָנ֖וֹת יֻלְּד֥וּ לָהֶֽם׃"
+   },
+   {
+    "n": "6:2",
+    "text": "that the sons of nobles saw the daughters of men that they were fair; and they took them wives, whomsoever they chose.",
+    "original": "וַיִּרְא֤וּ בְנֵי־הָֽאֱלֹהִים֙ אֶת־בְּנ֣וֹת הָֽאָדָ֔ם כִּ֥י טֹבֹ֖ת הֵ֑נָּה וַיִּקְח֤וּ לָהֶם֙ נָשִׁ֔ים מִכֹּ֖ל אֲשֶׁ֥ר בָּחָֽרוּ׃"
+   },
+   {
+    "n": "6:3",
+    "text": "And the LORD said: ‘My spirit shall not abide in man for ever, for that he also is flesh; therefore shall his days be a hundred and twenty years.’",
+    "original": "וַיֹּ֣אמֶר יְהֹוָ֗ה לֹֽא־יָד֨וֹן רוּחִ֤י בָֽאָדָם֙ לְעֹלָ֔ם בְּשַׁגַּ֖ם ה֣וּא בָשָׂ֑ר וְהָי֣וּ יָמָ֔יו מֵאָ֥ה וְעֶשְׂרִ֖ים שָׁנָֽה׃"
+   },
+   {
+    "n": "6:4",
+    "text": "The Nephilim were in the earth in those days, and also after that, when the sons of nobles came in unto the daughters of men, and they bore children to them; the same were the mighty men that were of old, the men of renown.",
+    "original": "הַנְּפִלִ֞ים הָי֣וּ בָאָ֘רֶץ֮ בַּיָּמִ֣ים הָהֵם֒ וְגַ֣ם אַֽחֲרֵי־כֵ֗ן אֲשֶׁ֨ר יָבֹ֜אוּ בְּנֵ֤י הָֽאֱלֹהִים֙ אֶל־בְּנ֣וֹת הָֽאָדָ֔ם וְיָלְד֖וּ לָהֶ֑ם הֵ֧מָּה הַגִּבֹּרִ֛ים אֲשֶׁ֥ר מֵעוֹלָ֖ם אַנְשֵׁ֥י הַשֵּֽׁם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 6:11-13": {
   "lines": [
    {
@@ -5419,6 +5537,16 @@
     "n": "6:21",
     "text": "And take thou unto thee of all food that is eaten, and gather it to thee; and it shall be for food for thee, and for them.’",
     "original": "וְאַתָּ֣ה קַח־לְךָ֗ מִכׇּל־מַֽאֲכָל֙ אֲשֶׁ֣ר יֵֽאָכֵ֔ל וְאָסַפְתָּ֖ אֵלֶ֑יךָ וְהָיָ֥ה לְךָ֛ וְלָהֶ֖ם לְאׇכְלָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 6:4": {
+  "lines": [
+   {
+    "n": "6:4",
+    "text": "The Nephilim were in the earth in those days, and also after that, when the sons of nobles came in unto the daughters of men, and they bore children to them; the same were the mighty men that were of old, the men of renown.",
+    "original": "הַנְּפִלִ֞ים הָי֣וּ בָאָ֘רֶץ֮ בַּיָּמִ֣ים הָהֵם֒ וְגַ֣ם אַֽחֲרֵי־כֵ֗ן אֲשֶׁ֨ר יָבֹ֜אוּ בְּנֵ֤י הָֽאֱלֹהִים֙ אֶל־בְּנ֣וֹת הָֽאָדָ֔ם וְיָלְד֖וּ לָהֶ֑ם הֵ֧מָּה הַגִּבֹּרִ֛ים אֲשֶׁ֥ר מֵעוֹלָ֖ם אַנְשֵׁ֥י הַשֵּֽׁם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -5589,6 +5717,36 @@
     "n": "6:8",
     "text": "But Noah found grace in the eyes of the LORD.",
     "original": "וְנֹ֕חַ מָ֥צָא חֵ֖ן בְּעֵינֵ֥י יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 6:9-13": {
+  "lines": [
+   {
+    "n": "6:9",
+    "text": "These are the generations of Noah. Noah was in his generations a man righteous and wholehearted; Noah walked with God.",
+    "original": "אֵ֚לֶּה תּוֹלְדֹ֣ת נֹ֔חַ נֹ֗חַ אִ֥ישׁ צַדִּ֛יק תָּמִ֥ים הָיָ֖ה בְּדֹֽרֹתָ֑יו אֶת־הָֽאֱלֹהִ֖ים הִֽתְהַלֶּךְ־נֹֽחַ׃"
+   },
+   {
+    "n": "6:10",
+    "text": "And Noah begot three sons, Shem, Ham, and Japheth.",
+    "original": "וַיּ֥וֹלֶד נֹ֖חַ שְׁלֹשָׁ֣ה בָנִ֑ים אֶת־שֵׁ֖ם אֶת־חָ֥ם וְאֶת־יָֽפֶת׃"
+   },
+   {
+    "n": "6:11",
+    "text": "And the earth was corrupt before God, and the earth was filled with violence.",
+    "original": "וַתִּשָּׁחֵ֥ת הָאָ֖רֶץ לִפְנֵ֣י הָֽאֱלֹהִ֑ים וַתִּמָּלֵ֥א הָאָ֖רֶץ חָמָֽס׃"
+   },
+   {
+    "n": "6:12",
+    "text": "And God saw the earth, and, behold, it was corrupt; for all flesh had corrupted their way upon the earth.",
+    "original": "וַיַּ֧רְא אֱלֹהִ֛ים אֶת־הָאָ֖רֶץ וְהִנֵּ֣ה נִשְׁחָ֑תָה כִּֽי־הִשְׁחִ֧ית כׇּל־בָּשָׂ֛ר אֶת־דַּרְכּ֖וֹ עַל־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "6:13",
+    "text": "And God said unto Noah: ‘The end of all flesh is come before Me; for the earth is filled with violence through them; and, behold, I will destroy them with the earth.",
+    "original": "וַיֹּ֨אמֶר אֱלֹהִ֜ים לְנֹ֗חַ קֵ֤ץ כׇּל־בָּשָׂר֙ בָּ֣א לְפָנַ֔י כִּֽי־מָלְאָ֥ה הָאָ֛רֶץ חָמָ֖ס מִפְּנֵיהֶ֑ם וְהִנְנִ֥י מַשְׁחִיתָ֖ם אֶת־הָאָֽרֶץ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -5848,6 +6006,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 7:16": {
+  "lines": [
+   {
+    "n": "7:16",
+    "text": "And they that went in, went in male and female of all flesh, as God commanded him; and the LORD shut him in.",
+    "original": "וְהַבָּאִ֗ים זָכָ֨ר וּנְקֵבָ֤ה מִכׇּל־בָּשָׂר֙ בָּ֔אוּ כַּֽאֲשֶׁ֛ר צִוָּ֥ה אֹת֖וֹ אֱלֹהִ֑ים וַיִּסְגֹּ֥ר יְהֹוָ֖ה בַּֽעֲדֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 7:17": {
   "lines": [
    {
@@ -5969,6 +6137,21 @@
     "n": "8:1",
     "text": "And God remembered Noah, and every living thing, and all the cattle that were with him in the ark; and God made a wind to pass over the earth, and the waters assuaged;",
     "original": "וַיִּזְכֹּ֤ר אֱלֹהִים֙ אֶת־נֹ֔חַ וְאֵ֤ת כׇּל־הַֽחַיָּה֙ וְאֶת־כׇּל־הַבְּהֵמָ֔ה אֲשֶׁ֥ר אִתּ֖וֹ בַּתֵּבָ֑ה וַיַּעֲבֵ֨ר אֱלֹהִ֥ים ר֙וּחַ֙ עַל־הָאָ֔רֶץ וַיָּשֹׁ֖כּוּ הַמָּֽיִם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 8:1-2": {
+  "lines": [
+   {
+    "n": "8:1",
+    "text": "And God remembered Noah, and every living thing, and all the cattle that were with him in the ark; and God made a wind to pass over the earth, and the waters assuaged;",
+    "original": "וַיִּזְכֹּ֤ר אֱלֹהִים֙ אֶת־נֹ֔חַ וְאֵ֤ת כׇּל־הַֽחַיָּה֙ וְאֶת־כׇּל־הַבְּהֵמָ֔ה אֲשֶׁ֥ר אִתּ֖וֹ בַּתֵּבָ֑ה וַיַּעֲבֵ֨ר אֱלֹהִ֥ים ר֙וּחַ֙ עַל־הָאָ֔רֶץ וַיָּשֹׁ֖כּוּ הַמָּֽיִם׃"
+   },
+   {
+    "n": "8:2",
+    "text": "the fountains also of the deep and the windows of heaven were stopped, and the rain from heaven was restrained.",
+    "original": "וַיִּסָּֽכְרוּ֙ מַעְיְנֹ֣ת תְּה֔וֹם וַֽאֲרֻבֹּ֖ת הַשָּׁמָ֑יִם וַיִּכָּלֵ֥א הַגֶּ֖שֶׁם מִן־הַשָּׁמָֽיִם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -6428,6 +6611,46 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 9:1-7": {
+  "lines": [
+   {
+    "n": "9:1",
+    "text": "And God blessed Noah and his sons, and said unto them: ‘Be fruitful and multiply, and replenish the earth.",
+    "original": "וַיְבָ֣רֶךְ אֱלֹהִ֔ים אֶת־נֹ֖חַ וְאֶת־בָּנָ֑יו וַיֹּ֧אמֶר לָהֶ֛ם פְּר֥וּ וּרְב֖וּ וּמִלְא֥וּ אֶת־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "9:2",
+    "text": "And the fear of you and the dread of you shall be upon every beast of the earth, and upon every fowl of the air, and upon all wherewith the ground teemeth, and upon all the fishes of the sea: into your hand are they delivered.",
+    "original": "וּמוֹרַאֲכֶ֤ם וְחִתְּכֶם֙ יִֽהְיֶ֔ה עַ֚ל כׇּל־חַיַּ֣ת הָאָ֔רֶץ וְעַ֖ל כׇּל־ע֣וֹף הַשָּׁמָ֑יִם בְּכֹל֩ אֲשֶׁ֨ר תִּרְמֹ֧שׂ הָֽאֲדָמָ֛ה וּֽבְכׇל־דְּגֵ֥י הַיָּ֖ם בְּיֶדְכֶ֥ם נִתָּֽנוּ׃"
+   },
+   {
+    "n": "9:3",
+    "text": "Every moving thing that liveth shall be for food for you; as the green herb have I given you all.",
+    "original": "כׇּל־רֶ֙מֶשׂ֙ אֲשֶׁ֣ר הוּא־חַ֔י לָכֶ֥ם יִהְיֶ֖ה לְאׇכְלָ֑ה כְּיֶ֣רֶק עֵ֔שֶׂב נָתַ֥תִּי לָכֶ֖ם אֶת־כֹּֽל׃"
+   },
+   {
+    "n": "9:4",
+    "text": "Only flesh with the life thereof, which is the blood thereof, shall ye not eat.",
+    "original": "אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃"
+   },
+   {
+    "n": "9:5",
+    "text": "And surely your blood of your lives will I require; at the hand of every beast will I require it; and at the hand of man, even at the hand of every man’s brother, will I require the life of man.",
+    "original": "וְאַ֨ךְ אֶת־דִּמְכֶ֤ם לְנַפְשֹֽׁתֵיכֶם֙ אֶדְרֹ֔שׁ מִיַּ֥ד כׇּל־חַיָּ֖ה אֶדְרְשֶׁ֑נּוּ וּמִיַּ֣ד הָֽאָדָ֗ם מִיַּד֙ אִ֣ישׁ אָחִ֔יו אֶדְרֹ֖שׁ אֶת־נֶ֥פֶשׁ הָֽאָדָֽם׃"
+   },
+   {
+    "n": "9:6",
+    "text": "Whoso sheddeth man’s blood, by man shall his blood be shed; for in the image of God made He man.",
+    "original": "שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃"
+   },
+   {
+    "n": "9:7",
+    "text": "And you, be ye fruitful, and multiply; swarm in the earth, and multiply therein.’ .",
+    "original": "וְאַתֶּ֖ם פְּר֣וּ וּרְב֑וּ שִׁרְצ֥וּ בָאָ֖רֶץ וּרְבוּ־בָֽהּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 9:11": {
   "lines": [
    {
@@ -6459,6 +6682,36 @@
     "n": "9:19",
     "text": "These three were the sons of Noah, and of these was the whole earth overspread.",
     "original": "שְׁלֹשָׁ֥ה אֵ֖לֶּה בְּנֵי־נֹ֑חַ וּמֵאֵ֖לֶּה נָֽפְצָ֥ה כׇל־הָאָֽרֶץ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 9:18-22": {
+  "lines": [
+   {
+    "n": "9:18",
+    "text": "And the sons of Noah, that went forth from the ark, were Shem, and Ham, and Japheth; and Ham is the father of Canaan.",
+    "original": "וַיִּֽהְי֣וּ בְנֵי־נֹ֗חַ הַיֹּֽצְאִים֙ מִן־הַתֵּבָ֔ה שֵׁ֖ם וְחָ֣ם וָיָ֑פֶת וְחָ֕ם ה֖וּא אֲבִ֥י כְנָֽעַן׃"
+   },
+   {
+    "n": "9:19",
+    "text": "These three were the sons of Noah, and of these was the whole earth overspread.",
+    "original": "שְׁלֹשָׁ֥ה אֵ֖לֶּה בְּנֵי־נֹ֑חַ וּמֵאֵ֖לֶּה נָֽפְצָ֥ה כׇל־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "9:20",
+    "text": "And Noah, the man of the land, began and planted a vineyard.",
+    "original": "וַיָּ֥חֶל נֹ֖חַ אִ֣ישׁ הָֽאֲדָמָ֑ה וַיִּטַּ֖ע כָּֽרֶם׃"
+   },
+   {
+    "n": "9:21",
+    "text": "And he drank of the wine, and was drunken; and he was uncovered within his tent.",
+    "original": "וַיֵּ֥שְׁתְּ מִן־הַיַּ֖יִן וַיִּשְׁכָּ֑ר וַיִּתְגַּ֖ל בְּת֥וֹךְ אׇהֳלֹֽה׃"
+   },
+   {
+    "n": "9:22",
+    "text": "And Ham, the father of Canaan, saw the nakedness of his father, and told his two brethren without.",
+    "original": "וַיַּ֗רְא חָ֚ם אֲבִ֣י כְנַ֔עַן אֵ֖ת עֶרְוַ֣ת אָבִ֑יו וַיַּגֵּ֥ד לִשְׁנֵֽי־אֶחָ֖יו בַּחֽוּץ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -6583,6 +6836,26 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 9:4-6": {
+  "lines": [
+   {
+    "n": "9:4",
+    "text": "Only flesh with the life thereof, which is the blood thereof, shall ye not eat.",
+    "original": "אַךְ־בָּשָׂ֕ר בְּנַפְשׁ֥וֹ דָמ֖וֹ לֹ֥א תֹאכֵֽלוּ׃"
+   },
+   {
+    "n": "9:5",
+    "text": "And surely your blood of your lives will I require; at the hand of every beast will I require it; and at the hand of man, even at the hand of every man’s brother, will I require the life of man.",
+    "original": "וְאַ֨ךְ אֶת־דִּמְכֶ֤ם לְנַפְשֹֽׁתֵיכֶם֙ אֶדְרֹ֔שׁ מִיַּ֥ד כׇּל־חַיָּ֖ה אֶדְרְשֶׁ֑נּוּ וּמִיַּ֣ד הָֽאָדָ֗ם מִיַּד֙ אִ֣ישׁ אָחִ֔יו אֶדְרֹ֖שׁ אֶת־נֶ֥פֶשׁ הָֽאָדָֽם׃"
+   },
+   {
+    "n": "9:6",
+    "text": "Whoso sheddeth man’s blood, by man shall his blood be shed; for in the image of God made He man.",
+    "original": "שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 9:8-17": {
   "lines": [
    {
@@ -6638,6 +6911,15 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "genesis-rabbah|26:5": {
+  "lines": [
+   {
+    "text": "“The children of the great men [benei haelohim] saw the daughters of man, that they were fair, and they took for themselves wives, from whomever they chose” (Genesis 6:2). “The children of the great men [benei haelohim] saw,” Rabbi Shimon ben Yoḥai called them [when translating this verse into Aramaic] “the children of judges.” Rabbi Shimon ben Yoḥai used to curse anyone who would call them [translating the words literally, as] “children of god.” can mean either “God” or “judge” (Exodus 22:8), but in Aramaic Elohaya can only mean “God,” so translating the word in this manner would be blasphemous. Rabbi Shimon ben Yoḥai taught: Any breach [in morals] that is not [begun] by prominent men is not a breach. [The saying goes:] If the priests steal the idols, who will ever take an oath in their names, or who will ever sacrifice to them? Why are these [great men] referred to as benei haelohim? Rabbi Ḥanina and Rabbi Shimon ben Lakish, both of them say: It is because they lived long lives without pain and without suffering. [And why were they granted such extraordinarily long lives?] Rabbi Ḥana said in the name of Rabbi Yosei: In order to track astronomical phenomena and [make the relevant] calculations. The Rabbis say: So that they would receive theirs and that of the coming generations. “That they were fair [tovot]” – Rabbi Yudan said: The word is written tovot [without vavs]. When they would adorn a woman for her [marriage to her] husband, the prominent man would enter and consort with her first, [before her husband]. That is what is written: “That they were fair [tovot]” – these are the unmarried girls. “They took for themselves wives from whomever they chose” – these are married women. “From whomever they chose” – these are males and animals. Rabbi Huna said in the name of Rabbi: The generation of the Flood was not obliterated from the world until they wrote marriage contracts for males and animals. Rabbi Simlai said: Anywhere sexual immorality is found, a chaotic catastrophe comes to the world, which kills the righteous along with the wicked. Rabbi Azarya and Rabbi Yehuda bar Rabbi Simon said in the name of Rabbi Yehoshua ben Levi: The Holy One blessed be He is slow to anger regarding everything except for sexual immorality. What is the source? “The children of the great men [benei haelohim] saw….” What is written [immediately] thereafter? “The Lord said: I will obliterate man” (Genesis 6:7). Rabbi Yehoshua ben Levi said in the name of bar Pedaya [regarding Lot and the people of Sodom]: All night long, Lot was begging [the angels] for mercy for the people of Sodom, and they were receptive to him. [But] once they [the people of Sodom] said: “Bring them out to us, that we may know them” (Genesis 19:5), meaning, by sexual relations, they [the angels] said to him: “Whom else do you have [here] [po]” (Genesis 19:12), [meaning, what else can there possibly be in your mouth [peh]] to plea in their favor?’ From here on, it is impossible for you to plea in their favor.",
+    "original": "וַיִּרְאוּ בְנֵי הָאֱלֹהִים (בראשית ו, ב), רַבִּי שִׁמְעוֹן בֶּן יוֹחָאי קָרֵא לְהוֹן בְּנֵי דַיָּנַיָא, רַבִּי שִׁמְעוֹן בֶּן יוֹחָאי מְקַלֵּל לְכָל מַאן דְּקָרֵא לְהוֹן בְּנֵי אֱלָהַיָּא, תָּנֵי רַבִּי שִׁמְעוֹן בֶּן יוֹחָאי כָּל פִּרְצָה שֶׁאֵינָהּ מִן הַגְּדוֹלִים אֵינָהּ פִּרְצָה, כֻּמְרַיָא גָּנְבוּ אֱלָהַיָּא מַאן מוֹמֵי בֵּיהּ אוֹ מַאן מְקָרֵב. וְלָמָּה קוֹרֵא אוֹתָן בְּנֵי הָאֱלֹהִים, רַבִּי חֲנִינָא וְרַבִּי שִׁמְעוֹן בֶּן לָקִישׁ תַּרְוֵיהוֹן אָמְרִין שֶׁהִרְבּוּ יָמִים בְּלֹא צַעַר וּבְלֹא יִסּוּרִין. רַבִּי חָנָא בְּשֵׁם רַבִּי יוֹסֵי אָמַר כְּדֵי לַעֲמֹד עַל הַתְּקוּפוֹת וְעַל הַחִשְׁבוֹנוֹת. רַבָּנָן אָמְרִין כְּדֵי שֶׁיִּטְלוּ שֶׁלָּהֶם וְשֶׁל דּוֹרוֹת הַבָּאִים אַחֲרֵיהֶם. (בראשית ו, ב): כִּי טֹבֹת הֵנָּה, אָמַר רַבִּי יוּדָן טֹבֹת כְּתִיב, מִשֶּׁהָיוּ מְטִיבִין אִשָּׁה לְבַעֲלָהּ הָיָה גָדוֹל נִכְנַס וּבוֹעֲלָהּ תְּחִלָּה, הֲדָא הוּא דִכְתִיב כִּי טֹבֹת הֵנָּה, אֵלּוּ הַבְּתוּלוֹת, (בראשית ו, ב): וַיִּקְחוּ לָהֶם נָשִׁים מִכֹּל אֲשֶׁר בָּחָרוּ, אֵלּוּ נְשֵׁי אֲנָשִׁים. מִכֹּל אֲשֶׁר בָּחָרוּ, זֶה זָכָר וּבְהֵמָה. רַבִּי הוּנָא בְּשֵׁם רַבִּי אָמַר דּוֹר הַמַּבּוּל לֹא נִמּוֹחוּ מִן הָעוֹלָם עַד שֶׁכָּתְבוּ גִּמּוֹמְסִיּוֹת לְזָכָר וְלִבְהֵמָה. אָמַר רַבִּי שִׂמְלָאי בְּכָל מָקוֹם שֶׁאַתָּה מוֹצֵא זְנוּת, אַנְדְּרוֹלוֹמוּסְיָא בָּאָה לָעוֹלָם וְהוֹרֶגֶת טוֹבִים וְרָעִים. רַבִּי עֲזַרְיָה וְרַבִּי יְהוּדָה בַּר רַבִּי סִימוֹן בְּשֵׁם רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי אָמַר עַל הַכֹּל הַקָּדוֹשׁ בָּרוּךְ הוּא מַאֲרִיךְ אַפּוֹ חוּץ מִן הַזְּנוּת, מַאי טַעְמָא וַיִּרְאוּ בְנֵי הָאֱלֹהִים וגו', וּמַה כְּתִיב בַּתְרֵיהּ (בראשית ו, ז): וַיֹּאמֶר ה' אֶמְחֶה אֶת הָאָדָם, רַבִּי יְהוֹשֻׁעַ בַּר לֵוִי בְּשֵׁם פְּדָיָה אָמַר כָּל אוֹתוֹ הַלַּיְלָה הָיָה לוֹט מְבַקֵּשׁ רַחֲמִים עַל הַסְּדוֹמִיִּים וְהָיוּ מְקַבְּלִין מִיָּדוֹ, כֵּיוָן שֶׁאָמְרוּ לוֹ (בראשית יט, ה): הוֹצִיאֵם אֵלִינוּ וְנֵדְעָה אֹתָם לְתַשְׁמִישׁ, אָמְרוּ לוֹ (בראשית יט, יב): עֹד מִי לְךָ פֹה לְלַמֵּד סָנֵגוֹרְיָא עֲלֵיהֶם, מִכָּאן וָאֵילָךְ אֵין לְךָ לְלַמֵּד עֲלֵיהֶם סָנֵגוֹרְיָא."
+   }
+  ],
+  "edition": "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
+ },
  "genesis-rabbah|30:7": {
   "lines": [
    {
@@ -6661,6 +6943,15 @@
    {
     "text": "“The Lord is good to all, and His mercy is upon all His works [maasav]” (Psalms 145:9) – Rabbi Levi said: “The Lord is good to all, [and His mercy is] upon” everything, because they are “His works.” Rabbi Shmuel said: “The Lord is good to all, and His mercy is upon” everyone, because that is His attribute, that He is merciful. to mean: This is His attribute. Rabbi Yehoshua of Sikhnin said in the name of Rabbi Levi: “The Lord is good to all” and imparts some of His mercy to His creations [maasav]. Rabbi Tanḥuma and Rabbi Abba bar Avin in the name of Rabbi Aḥa: Tomorrow a year of drought may come and [you will see that] people have compassion for one another, and the Holy One blessed be He [in turn] becomes filled with mercy upon them [and grants rain]. In the days of Rabbi Tanḥuma, the people of Israel needed to declare a fast [due to a drought]. They came to him and said to him: ‘Rabbi, decree a fast.’ He decreed a fast one day, a second day and a third day, 1:5). but rain did not fall. He came in [to the synagogue] and preached to them, saying to them: My children, fill yourselves with mercy for one another, and the Holy One blessed be He will then become filled with mercy for you. While they were distributing charity to their poor, they saw someone who was giving money to his divorcée. They came to him [Rabbi Tanḥuma] and said to him: Rabbi, why are we sitting by while there is a transgression taking place here among us? He said to them: What is it that you saw? They said to him: We saw so-and-so giving money to his divorcée. He sent for them and brought them into the congregation. He said to him: What is this woman to you? He said to him: She is my divorcée. He said to him: Why were you giving her money? He said to him: Rabbi, I saw that she was in distress, and I became filled with compassion for her. At that moment, Rabbi Tanḥuma lifted his face heavenward and said: Master of the universe, if this man, who has no obligation to support her [his divorcée], saw her in distress and became filled with compassion for her, then regarding You, of whom it is written: “Gracious and merciful” (Psalms 145:8), and us, who are the descendants of Your beloved ones, the sons of Abraham, Isaac, and Jacob – all the more so that You should become filled with compassion for us. Thereupon rain fell, and the thirst of the world was quenched. Our Rabbi was once occupied in Torah study in front of the synagogue of the Babylonians in Tzippori. A certain calf passed by him. It was going off to be slaughtered, and began lowing, as if to say: Save me. He said to it: ‘What can I do for you? It was for this purpose that you were created.’ Rabbi suffered from toothaches for thirteen years. Rabbi Yosei bar Avin said: All those thirteen years that Rabbi suffered from toothaches, no woman in the land of Israel miscarried, and women in childbirth suffered no pain. Sometime later, a small creeping animal passed in front of his daughter, and she was going to kill it. He said to her: ‘My daughter, leave it, as it is written: “His mercy is upon all His works”’ (Psalms 145:9). Our Rabbi was exceedingly humble, and he would say: Anything a person might ask me to do [to show him deference] I would do, except for what the sons of Beteira did to my ancestor,66a). when they stepped down from their prominent positions and promoted him [in their stead]. But if Rav Huna the Exilarch were to come up to here, I would stand up before him. Why? Because he is from [the tribe of] Judah, and I am from Benjamin; he is from the males of Judah, and I am from the females. Rabbi Ḥiyya the Great said to him: ‘Why, he is standing right outside.’ Rabbi’s face became ashen. When he [Ḥiyya] saw that his face had become ashen, he said to him: ‘It is his coffin.’ He [Rabbi] said to him [Rabbi Ḥiyya]: ‘Someone wants you outside, go out and see who it is.’ He went outside and did not find anyone there. He realized that he had been placed under admonishment [by Rabbi], and admonishment lasts for no fewer than thirty days. Rabbi Yosei bar Rabbi Avin said: All those thirty days during which Rabbi Ḥiyya the Great was under admonishment from our Rabbi, he taught his nephew Rav all the principles of the Torah, and those are the Torah principles that comprise Babylonian halakha. At the conclusion of thirty days, Elijah of blessed memory came to our Rabbi in the guise of Rabbi Ḥiyya the Great, placed his hand on his tooth and it was cured. When Rabbi Ḥiyya the Great came before Our Rabbi, he [Rabbi Ḥiyya] said to him: ‘What did you do to your tooth?’ He said to him: ‘From the time that you placed your hand on it, it was cured.’ He said to him: ‘I do not know anything about that.’ When he [Rabbi] heard this, he began treating him with respect, and when he would gather students, he would position him in the inner circle. Rabbi Yishmael ben Rabbi Yosei said: ‘[Will he be placed] even closer [to you] than I?’ He said to him: ‘God forbid, such a thing shall not be done in Israel.’ Our Rabbi used to relate the praises of Rabbi Ḥiyya the Great before Rabbi Yishmael ben Rabbi Yosei. He said to him: ‘He is a great man, a holy man.’ One time, he saw him in the bathhouse, and he [Rabbi Ḥiyya] did not show him deference. He [Rabbi Yishmael] said to him [Rabbi]: ‘That student of yours whom you praise, I saw him in the bathhouse and he did not show deference to me.’ He said to him [to Rabbi Ḥiyya]: ‘Why did you not show deference to him?’ Rabbi Ḥiyya said to him: ‘I was deep in thought about the aggada of Psalms [and did not notice him].’ When he [Rabbi] heard this, he appointed for him two students who would enter with him to the caldarium, so that he would not tarry there and have his life compromised. Another interpretation: “The Lord is good to all…” (Psalms 145:9); “God remembered Noah….” – Rabbi Shmuel bar Naḥmani said: Woe unto the wicked, as they transform [God’s] attribute of mercy into the attribute of strict justice. Everywhere that “the Lord” is stated, it refers to the attribute of mercy – “the Lord, the Lord, merciful and gracious God” (Exodus 34:6); yet it is written: “The Lord saw that the wickedness of man was great on the earth” (Genesis 6:5); “the Lord regretted that He had made man” (Genesis 6:6); “the Lord said: I will obliterate…” (Genesis 6:7). Fortunate are the righteous, as they transform the attribute of strict justice into the attribute of mercy. Everywhere that God [Elohim] is stated, it refers to the attribute of justice. “You shall not curse judges [elohim]” (Exodus 22:27); “the please of both of them shall come to the judges [elohim]” (Exodus 22:8); yet it is written: “God [Elohim] heard their groan, and God [Elohim] remembered His covenant…” (Exodus 2:24); “God [Elohim] remembered Rachel…” (Genesis 30:22); “God [Elohim] remembered Noah.” What [favorable] memory did [God] remember to his credit? It was that he fed and sustained them [the animals] all twelve months in the ark. “God remembered Noah” – and it is only reasonable that it was [also] due to the merit of the kosher animals that he took with him. Rabbi Eliezer says: He [Noah] got his name from the offering [he made to God], as it is stated: “The Lord smelled the pleasing [niḥoaḥ] aroma” (Genesis 8:21). Rabbi Yosei bar Ḥanina said: He got his name from the resting of the ark, as it is stated: “The ark rested [vatanaḥ] in the seventh month…” (Genesis 8:4). Rabbi Yehoshua says: “[Planting and harvest, and cold and heat, and summer and winter, and day and night] shall not cease” (Genesis 8:22) – the implication is that they had ceased [during the Flood]. Rabbi Yoḥanan said: The constellations did not function all twelve months [of the Flood]. Rabbi Yonatan said to him: They functioned, but their effect was not noticeable.",
     "original": "טוֹב ה' לַכֹּל וְרַחֲמָיו עַל כָּל מַעֲשָׂיו (תהלים קמה, ט), אָמַר רַבִּי לֵוִי טוֹב ה' לַכֹּל, עַל הַכֹּל, שֶׁהוּא מַעֲשָׂיו. אָמַר רַבִּי שְׁמוּאֵל טוֹב ה' לַכֹּל וְרַחֲמָיו עַל הַכֹּל שֶׁהֵן מִדּוֹתָיו הוּא מְרַחֵם. רַבִּי יְהוֹשֻׁעַ דְּסִכְנִין בְּשֵׁם רַבִּי לֵוִי אָמַר טוֹב ה' לַכֹּל, וּמֵרַחֲמָיו הוּא נוֹתֵן לִבְרִיּוֹתָיו. רַבִּי תַּנְחוּמָא וְרַבִּי אַבָּא בַּר אָבִין בְּשֵׁם רַב אַחָא לְמָחָר שְׁנַת בַּצֹּרֶת בָּאָה וְהַבְּרִיּוֹת מְרַחֲמִין אֵלּוּ עַל אֵלּוּ, וְהַקָּדוֹשׁ בָּרוּךְ הוּא מִתְמַלֵּא עֲלֵיהֶן רַחֲמִים. בְּיוֹמֵי דְּרַבִּי תַּנְחוּמָא הָיוּ צְרִיכִין יִשְׂרָאֵל לְתַעֲנִית, אָתוֹן לְגַבֵּיהּ אָמְרִין לֵיהּ רַבִּי גְּזָר תַּעֲנִיתָא, גָּזַר תַּעֲנִיתָא יוֹם קַדְמָאי יוֹם ב' יוֹם ג' וְלָא נְחַת מִטְרָא, עָאל וְדָרַשׁ לְהוֹן אֲמַר לְהוֹן בָּנַי הִתְמַלְּאוּ רַחֲמִים אֵלּוּ עַל אֵלּוּ וְהַקָּדוֹשׁ בָּרוּךְ הוּא מִתְמַלֵּא עֲלֵיכֶם רַחֲמִים. עַד שֶׁהֵן מְחַלְּקִין צְדָקָה לַעֲנִיֵּיהֶם רָאוּ אָדָם אֶחָד נוֹתֵן מָעוֹת לִגְרוּשָׁתוֹ, אָתוֹן לְגַבֵּיהּ וַאֲמַרוּ לֵיהּ, רַבִּי מָה אֲנַן יָתְבִין הָכָא וַעֲבֵרְתָּא הָכָא. אֲמַר לָהֶן מָה רְאִיתֶם, אָמְרוּ לוֹ רָאִינוּ אָדָם פְּלוֹנִי נוֹתֵן מָעוֹת לִגְרוּשָׁתוֹ, שְׁלַח בַּתְרֵיהוֹן וְאַיְיתִינוֹן לְגוֹ צִבּוּרָא. אָמַר לֵיהּ מָה הִיא לָךְ זוֹ, אָמַר לוֹ גְּרוּשָׁתִי הִיא. אָמַר לוֹ מִפְּנֵי מָה נָתַתָּ לָהּ מָעוֹת, אָמַר לוֹ רַבִּי רָאִיתִי אוֹתָהּ בְּצָרָה וְהִתְמַלֵּאתִי עָלֶיהָ רַחֲמִים. בְּאוֹתָהּ שָׁעָה הִגְבִּיהַּ רַבִּי תַּנְחוּמָא פָּנָיו כְּלַפֵּי מַעְלָה וְאָמַר רִבּוֹן כָּל הָעוֹלָמִים מָה אִם זֶה שֶׁאֵין לָהּ עָלָיו מְזוֹנוֹת רָאָה אוֹתָהּ בְּצָרָה וְנִתְמַלֵּא עָלֶיהָ רַחֲמִים, אַתָּה שֶׁכָּתוּב בְּךָ (תהלים קמה, ח): חַנּוּן וְרַחוּם, וְאָנוּ בְּנֵי יְדִידֶיךָ בְּנֵי אַבְרָהָם יִצְחָק וְיַעֲקֹב עַל אַחַת כַּמָּה וְכַמָּה שֶׁתִּתְמַלֵּא עָלֵינוּ רַחֲמִים, מִיָּד יָרְדוּ גְּשָׁמִים וְנִתְרַוָּה הָעוֹלָם. רַבֵּנוּ הֲוָה יָתֵיב לָעֵי בְּאוֹרַיְתָא קַמֵּי כְּנִשְׁתָּא דְּבַבְלָאי בְּצִפּוֹרִין, עֲבַר חַד עֵגֶל קוֹדָמוֹי, אָזֵל לְמִתְנְכָסָה וְשָׁרֵי גָּעֵי כְּמֵימַר שֵׁיזִבְנִי. אֲמַר לֵיהּ וּמָה אֲנִי יָכוֹל לְמֶעְבַּד לָךְ לְכָךְ נוֹצַרְתָּ, וְחָשַׁשׁ רַבִּי אֶת שִׁנָּיו שְׁלשׁ עֶשְׂרֵה שָׁנָה. אָמַר רַבִּי יוֹסֵי בַּר אָבִין כָּל אוֹתָן שְׁלשׁ עֶשְׂרֵה שָׁנָה שֶׁהָיָה חוֹשֵׁשׁ רַבִּי אֶת שִׁנָּיו, לֹא הִפִּילָה עֻבָּרָה בְּאֶרֶץ יִשְׂרָאֵל, וְלֹא נִצְטַעֲרוּ הַיּוֹלְדוֹת, בָּתַר יוֹמִין עֲבַר חַד שֶׁרֶץ קַמֵּי בְּרַתֵּיהּ וּבְעָא לְמִקְטְלָא, אֲמַר לָהּ בְּרַתִּי שַׁבְקֵיהּ, דִּכְתִיב: וְרַחֲמָיו עַל כָּל מַעֲשָׂיו. רַבֵּנוּ הֲוָה עִנְוָתָן סַגֵּי, וַהֲוָה אֲמַר כָּל מַה דְּיֹאמַר לִי בַּר נַשׁ אֲנָא עָבֵיד חוּץ מִמַּה שֶּׁעָשׂוּ בְּנֵי בְתֵירָא לִזְקֵנִי, שֶׁיָּרְדוּ מִגְדֻלָּתָן וְהֶעֱלוּ אוֹתוֹ, וְאִין סָלֵיק רַב הוּנָא רֵישׁ גָּלוּתָא לְהָכָא, אֲנָא קָאֵים לִי מִן קֳדָמוֹהִי, לָמָּה דְּהוּא מִן יְהוּדָה וַאֲנָא מִן בִּנְיָמִין, וְהוּא מִן דִּכְרַיָא דִּיהוּדָה וַאֲנָא מִן נֻקְבְתָא. אֲמַר לֵיהּ רַבִּי חִיָּא רַבָּה וַהֲרֵי הוּא עוֹמֵד בַּחוּץ, נִתְכַּרְכְּמוּ פָּנָיו שֶׁל רַבִּי וְכֵיוָן שֶׁרָאָה שֶׁנִּתְכַּרְכְּמוּ פָּנָיו אָמַר לוֹ אֲרוֹנוֹ הוּא, אֲמַר לֵיהּ פּוֹק חֲזֵי מַאן בָּעֵי לָךְ לְבָרָא, נָפַק וְלָא אַשְׁכַּח בַּר נָשׁ, וְיָדַע דְּהוּא נָזוּף וְאֵין נְזִיפָה פְּחוּתָה מִשְּׁלשִׁים יוֹם. אָמַר רַבִּי יוֹסֵי בַּר רַבִּי אָבִין כָּל אוֹתָן שְׁלשִׁים יוֹם שֶׁהָיָה רַבִּי חִיָּא רַבָּה נָזוּף מֵרַבֵּנוּ, אַלֵּיף לְרַב בַּר אֲחָתֵיהּ כָּל כְּלָלֵי דְאוֹרַיְתָא, וְאִלֵּין אִינוּן כְּלָלַיָיא דְאוֹרַיְתָא הִלְכְתָא דְּבַבְלָאֵי. לְסוֹף תְּלָתִין יוֹמִין אָתָא אֵלִיָּהוּ זָכוּר לַטּוֹב בִּדְמוּתֵיהּ דְּרַבִּי חִיָּא רַבָּה אֵצֶל רַבֵּנוּ וִיְהַב יְדֵיהּ עַל שִׁנֵּיהּ וְאִתְּסֵי, כֵּיוָן דְּאָתָא רַבִּי חִיָּא רַבָּה לְגַבֵּי רַבֵּנוּ אֲמַר לֵיהּ מָה עֲבַדְתְּ בְּשִׁנָּךְ, אֲמַר לֵיהּ מִן עוֹנָתָא דִּיהַבְתְּ יְדָךְ עִלּוֹהִי אִתְנְשֵׁימַת, אֲמַר לֵיהּ לֵית אֲנָא הֲוָה יָדַע מָה הוּא. כֵּיוָן דְּשָׁמַע כֵּן שָׁרֵי נָהֵיג בֵּיהּ יְקָרָא, וְקָרַב תַּלְמִידִים וּמְעַיֵּיל לֵיהּ מִלְּגַאו. אָמַר רַבִּי יִשְׁמָעֵאל בֶּן רַבִּי יוֹסֵי וְלִפְנִים מִמֶּנִּי, אָמַר לֵיהּ חַס וְשָׁלוֹם לֹא יֵעָשֶׂה כֵן בְּיִשְׂרָאֵל. רַבֵּנוּ הֲוָה מְתַנֵּי שִׁבְחֵיהּ דְּרַבִּי חִיָּא רַבָּה קַמֵּיהּ דְּרַבִּי יִשְׁמָעֵאל בֶּן רַבִּי יוֹסֵי, אָמַר לֵיהּ אָדָם גָּדוֹל, אָדָם קָדוֹשׁ. חַד זְמַן חֲמִיתֵיהּ בֵּי בָנֵי וְלָא אִתְכְּנַע מִנֵּיהּ, אֲמַר לֵיהּ הַהוּא תַּלְמִידָךְ דַּהֲוַת מִשְׁתַּבַּח בֵּיהּ חֲמִיתֵּיהּ בֵּי בָנֵי וְלָא אִתְכְּנַע מִנָּאי. אֲמַר לֵיהּ וְלָמָּה לָא אִתְכְּנָעַת מִנֵּיהּ, אָמַר לֵיהּ רַבִּי חִיָּא מִסְתַּכֵּל הָיִיתִי בְּאַגָּדַת תְּהִלִּים, כֵּיוָן דְּשָׁמַע כֵּן מְסַר לֵיהּ תְּרֵין תַּלְמִידוֹי וַהֲווֹ עָיְילִין עִמֵּיהּ לַאֲשׁוּנָה, דְּלָא יִשְׁהֵי וְתִזְעַר נַפְשֵׁיהּ. דָּבָר אַחֵר, טוֹב ה' לַכֹּל וגו', וַיִּזְכֹּר אֱלֹהִים אֶת נֹחַ וגו', אָמַר רַבִּי שְׁמוּאֵל בַּר נַחְמֵנִי אוֹי לָהֶם לָרְשָׁעִים שֶׁהֵם הוֹפְכִים מִדַּת רַחֲמִים לְמִדַּת הַדִין, בְּכָל מָקוֹם שֶׁנֶּאֱמַר ה', מִדַּת רַחֲמִים, (שמות לד, ו): ה' ה' אֵל רַחוּם וְחַנּוּן, וּכְתִיב (בראשית ו, ה): וַיַּרְא ה' כִּי רַבָּה רָעַת הָאָדָם בָּאָרֶץ, (בראשית ו, ו): וַיִּנָּחֶם ה' כִּי עָשָׂה אֶת הָאָדָם (בראשית ו, ז): וַיֹּאמֶר ה' אֶמְחֶה וגו', אַשְׁרֵיהֶם הַצַּדִּיקִים שֶׁהֵן הוֹפְכִים מִדַּת הַדִּין לְמִדַּת רַחֲמִים. בְּכָל מָקוֹם שֶׁנֶּאֱמַר אֱלֹהִים הוּא מִדַּת הַדִּין (שמות כב, כז): אֱלֹהִים לֹא תְקַלֵּל, (שמות כב, ח): עַד הָאֱלֹהִים יָבֹא דְּבַר שְׁנֵיהֶם, וּכְתִיב (שמות ב, כד): וַיִּשְׁמַע אֱלֹהִים אֶת נַאֲקָתָם וַיִּזְכֹּר אֱלֹהִים אֶת בְּרִיתוֹ וגו' (בראשית ל, כב): וַיִּזְכֹּר אֱלֹהִים אֶת רָחֵל וגו', וַיִּזְכֹּר אֱלֹהִים אֶת נֹחַ, מַה זְּכִירָה נִזְכַּר לוֹ שֶׁזָּן וּפִרְנֵס אוֹתָם כָּל שְׁנֵים עָשָׂר חֹדֶשׁ בַּתֵּבָה, וַיִּזְכֹּר אֱלֹהִים אֶת נֹחַ, וְהַדִּין נוֹתֵן מִזְּכוּת הַטְּהוֹרִים שֶׁהִכְנִיס עִמּוֹ בַּתֵּבָה. רַבִּי אֱלִיעֶזֶר אוֹמֵר לְשֵׁם קָרְבָּנוֹ נִקְרָא, שֶׁנֶּאֱמַר (בראשית ח, כא): וַיָּרַח ה' אֶת רֵיחַ הַנִּיחֹחַ. רַבִּי יוֹסֵי בַּר חֲנִינָא לְשֵׁם נַחַת הַתֵּבָה נִקְרָא, שֶׁנֶּאֱמַר (בראשית ח, ד): וַתָּנַח הַתֵּבָה בַּחֹדֶשׁ הַשְּׁבִיעִי וגו'. רַבִּי יְהוֹשֻׁעַ אוֹמֵר (בראשית ח, כב): לֹא יִשְׁבֹּתוּ, מִכְּלַל שֶׁשָּׁבָתוּ. אָמַר רַבִּי יוֹחָנָן לֹא שִׁמְשׁוּ מַזָּלוֹת כָּל שְׁנֵים עָשָׂר חֹדֶשׁ, אָמַר לֵיהּ רַבִּי יוֹנָתָן שִׁמְשׁוּ אֶלָּא שֶׁלֹא הָיָה רִשּׁוּמָן נִכָּר."
+   }
+  ],
+  "edition": "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
+ },
+ "genesis-rabbah|36:7": {
+  "lines": [
+   {
+    "text": "“Noah awoke from his wine, and knew what his youngest son had done to him” (Genesis 9:24). “Noah awoke from his wine” – the effect of his wine ceased from him. “And knew what his youngest [hakatan] son had done to him” – his disqualified son. That is what is written: For the bronze altar that was before the Lord was too small [katan] to contain...” (I Kings 8:64). “He said: Cursed be Canaan; a slave of slaves he shall be to his brothers” (Genesis 9:25). “He said: Cursed be Canaan; a slave of slaves he shall be to his brothers” – Ḥam committed the sin and Canaan was cursed? This is astonishing. Rabbi Yehuda and Rabbi Neḥemya, Rabbi Yehuda said: Because it is written: “God blessed Noah and his sons” (Genesis 9:1), and a curse cannot be in a place where there is blessing. That is why he said: “Cursed is Canaan.” Rabbi Neḥemya says: Canaan saw and told Ḥam; therefore, one ascribes the curse to the corrupt one. Rabbi Berekhya said: Noah endured much suffering in the ark due to the fact that he did not have a young son to attend to him. He said: ‘When I emerge, I will produce a young son for myself to attend to me.’ After Ḥam performed that act [to Noah], he said: ‘You prevented me from producing a young son to attend to me; therefore, that man [your son Canaan] will be a slave to his brothers, who are servants to me.’ Rav Huna said in the name of Rav Yosef: [Noah said:] ‘You prevented me from performing an act that is done in darkness; therefore, that man [Canaan] will be ugly and darkened.’ Rabbi Huna said in the name of Rabbi Yosef: He said to him: ‘You prevented me from producing a fourth son; therefore, I am cursing your fourth son.’ Rabbi Ḥiyya bar Abba said: Both Ḥam and the dog engaged in sexual relations in the ark. That is why Ḥam emerged darkened, and the dog is exposed when mating. Rabbi Levi said: This is analogous to one who imprinted his own coinage [with his image] inside the king’s tent. The king said: ‘I decree that his face should be blackened and his image defaced.’ So, Ḥam and the dog engaged in sexual relations in the ark, and that is why Ḥam emerged darkened, and the dog is exposed when mating.",
+    "original": "וַיִּקֶּץ נֹחַ מִיֵּינוֹ (בראשית ט, כד), נִתְפָּרֵק יֵינוֹ מֵעָלָיו. וַיֵּדַע אֵת אֲשֶׁר עָשָׂה לוֹ בְּנוֹ הַקָּטָן, בְּנוֹ הַפָּסוּל, הֲדָא הוּא דִכְתִיב (מלכים א ח, סד): כִּי מִזְבַּח הַנְּחשֶׁת קָטֹן מֵהָכִיל וגו'. וַיֹּאמֶר אָרוּר כְּנָעַן עֶבֶד עֲבָדִים יִהְיֶה לְאֶחָיו, חָם חָטָא וּכְנַעַן נִתְקַלֵּל, אֶתְמָהָא, רַבִּי יְהוּדָה וְרַבִּי נְחֶמְיָה, רַבִּי יְהוּדָה אָמַר לְפִי שֶׁכָּתוּב (בראשית ט, א): וַיְבָרֶךְ אֱלֹהִים אֶת נֹחַ וְאֶת בָּנָיו, וְאֵין קְלָלָה הֲוָה בִּמְקוֹם בְּרָכָה, לְפִיכָךְ וַיֹּאמֶר אָרוּר כְּנָעַן. רַבִּי נְחֶמְיָה אוֹמֵר כְּנַעַן רָאָה וְהִגִּיד לְחָם, לְפִיכָךְ תּוֹלִין אֶת הַקְּלָלָה בַּמְקֻלָּל. אָמַר רַבִּי בֶּרֶכְיָה הַרְבֵּה צַעַר נִצְטַעֵר נֹחַ בַּתֵּבָה שֶׁלֹא הָיָה לוֹ בֵּן קָטָן שֶׁיְשַׁמְּשֶׁנּוּ, אָמַר לִכְשֶׁאֵצֵא אֲנִי מַעֲמִיד לִי בֵּן קָטָן שֶׁיְשַׁמְּשֵׁנִי, כֵּיוָן שֶׁעָשָׂה לוֹ חָם אוֹתוֹ מַעֲשֶׂה, אָמַר אַתָּה מָנַעְתָּ אוֹתִי מִלְּהַעֲמִיד לִי בֵּן קָטָן שֶׁיְשַׁמְּשֵׁנִי, לְפִיכָךְ יִהְיֶה אוֹתוֹ הָאִישׁ עֶבֶד לְאֶחָיו שֶׁהֵן עֲבָדִים לִי. רַב הוּנָא בְּשֵׁם רַבִּי יוֹסֵף אָמַר אַתָּה מָנַעְתָּ אוֹתִי מִלַּעֲשׂוֹת דָּבָר שֶׁהוּא בַּאֲפֵלָה, לְפִיכָךְ יִהְיֶה אוֹתוֹ הָאִישׁ כָּעוּר וּמְפֻחָם. רַבִּי הוּנָא בְּשֵׁם רַבִּי יוֹסֵף אָמַר לוֹ אַתָּה מָנַעְתָּ אוֹתִי מִלְּהַעֲמִיד בֵּן רְבִיעִי, לְפִיכָךְ אֲנִי מְאָרֵר בֵּן רְבִיעִי שֶׁלְּךָ. אָמַר רַבִּי חִיָּא בַּר אַבָּא חָם וְכֶלֶב שִׁמְּשׁוּ בַּתֵּבָה, לְפִיכָךְ יָצָא חָם מְפֻחָם, וְכֶלֶב מְפֻרְסָם בְּתַשְׁמִישׁוֹ. אָמַר רַבִּי לֵוִי לְאֶחָד שֶׁקָּבַע מוֹנִיטִין שֶׁלּוֹ בְּתוֹךְ אָהֳלוֹ שֶׁל מֶלֶךְ, אָמַר הַמֶּלֶךְ גּוֹזֵר אֲנִי שֶׁיִּתְפַּחֲמוּ פָנָיו וְיִפָּסֵל מַטְבֵּעוֹ, כָּךְ חָם וְכֶלֶב שִׁמְשׁוּ בַּתֵּבָה, לְפִיכָךְ יָצָא חָם מְפֻחָם וְכֶלֶב מְפֻרְסָם בְּתַשְׁמִישׁוֹ."
    }
   ],
   "edition": "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
@@ -7684,6 +7975,80 @@
   "edition": "Translation: E. A. Wallis Budge, 1920 (public domain). It is old: newer editions read Nimush for “Nisir,” and number a few lines differently.",
   "link": "https://www.gutenberg.org/ebooks/7096"
  },
+ "gilgamesh|Tablet XI, lines 130-146": {
+  "lines": [
+   {
+    "n": "130",
+    "text": "When the seventh day approached the cyclone and the raging flood ceased:"
+   },
+   {
+    "n": "131",
+    "text": "--now it had fought like an army."
+   },
+   {
+    "n": "132",
+    "text": "The sea became quiet and went down, and the cyclone and the rain-storm ceased."
+   },
+   {
+    "n": "133",
+    "text": "I looked over the sea and a calm had come,"
+   },
+   {
+    "n": "134",
+    "text": "And all mankind were turned into mud,"
+   },
+   {
+    "n": "135",
+    "text": "The land had been laid flat like a terrace."
+   },
+   {
+    "n": "136",
+    "text": "I opened the air-hole and the light fell upon my face,"
+   },
+   {
+    "n": "137",
+    "text": "I bowed myself, I sat down, I cried,"
+   },
+   {
+    "n": "138",
+    "text": "My tears poured down over my cheeks."
+   },
+   {
+    "n": "139",
+    "text": "I looked over the quarters of the world--open sea!"
+   },
+   {
+    "n": "140",
+    "text": "After twelve days an island appeared."
+   },
+   {
+    "n": "141",
+    "text": "The ship took its course to the land of Nisir."
+   },
+   {
+    "n": "142",
+    "text": "The mountain of Nisir held the ship, it let it not move."
+   },
+   {
+    "n": "143",
+    "text": "The first day, the second day, the mountain of Nisir held the ship and let it not move."
+   },
+   {
+    "n": "144",
+    "text": "The third day, the fourth day, the mountain of Nisir held the ship and let it not move."
+   },
+   {
+    "n": "145",
+    "text": "The fifth day, the sixth day, the mountain of Nisir held the ship and let it not move."
+   },
+   {
+    "n": "146",
+    "text": "When the seventh day had come"
+   }
+  ],
+  "edition": "Translation: E. A. Wallis Budge, 1920 (public domain). It is old: newer editions read Nimush for “Nisir,” and number a few lines differently.",
+  "link": "https://www.gutenberg.org/ebooks/7096"
+ },
  "gilgamesh|Tablet XI, lines 139-146": {
   "lines": [
    {
@@ -8351,6 +8716,28 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "jude|Jude 1:14-15": {
+  "lines": [
+   {
+    "n": "1:14",
+    "text": "About these also Enoch, the seventh from Adam, prophesied, saying, “Behold, the Lord came with ten thousands of his holy ones,"
+   },
+   {
+    "n": "1:15",
+    "text": "to execute judgment on all, and to convict all the ungodly of all their works of ungodliness which they have done in an ungodly way, and of all the hard things which ungodly sinners have spoken against him.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "jude|Jude 1:6": {
+  "lines": [
+   {
+    "n": "1:6",
+    "text": "Angels who didn’t keep their first domain, but deserted their own dwelling place, he has kept in everlasting bonds under darkness for the judgment of the great day."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "lev|Lev 18:21": {
   "lines": [
    {
@@ -8448,6 +8835,16 @@
     "n": "13:16",
     "text": "These are the names of the men that Moses sent to spy out the land. And Moses called Hoshea the son of Nun Joshua.",
     "original": "אֵ֚לֶּה שְׁמ֣וֹת הָֽאֲנָשִׁ֔ים אֲשֶׁר־שָׁלַ֥ח מֹשֶׁ֖ה לָת֣וּר אֶת־הָאָ֑רֶץ וַיִּקְרָ֥א מֹשֶׁ֛ה לְהוֹשֵׁ֥עַ בִּן־נ֖וּן יְהוֹשֻֽׁעַ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "num|Num 13:33": {
+  "lines": [
+   {
+    "n": "13:33",
+    "text": "And there we saw the Nephilim, the sons of Anak, who come of the Nephilim; and we were in our own sight as grasshoppers, and so we were in their sight.’",
+    "original": "וְשָׁ֣ם רָאִ֗ינוּ אֶת־הַנְּפִילִ֛ים בְּנֵ֥י עֲנָ֖ק מִן־הַנְּפִלִ֑ים וַנְּהִ֤י בְעֵינֵ֙ינוּ֙ כַּֽחֲגָבִ֔ים וְכֵ֥ן הָיִ֖ינוּ בְּעֵינֵיהֶֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -8591,6 +8988,26 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 11:25-27": {
+  "lines": [
+   {
+    "n": "11:25",
+    "text": "And We sent Noah unto his folk (and he said): Lo! I am a plain warner unto you.",
+    "original": "وَلَقَدْ أَرْسَلْنَا نُوحًا إِلَىٰ قَوْمِهِۦٓ إِنِّى لَكُمْ نَذِيرٌۭ مُّبِينٌ"
+   },
+   {
+    "n": "11:26",
+    "text": "That ye serve none, save Allah. Lo! I fear for you the retribution of a painful Day.",
+    "original": "أَن لَّا تَعْبُدُوٓا۟ إِلَّا ٱللَّهَ ۖ إِنِّىٓ أَخَافُ عَلَيْكُمْ عَذَابَ يَوْمٍ أَلِيمٍۢ"
+   },
+   {
+    "n": "11:27",
+    "text": "The chieftains of his folk, who disbelieved, said: We see thee but a mortal like us, and we see not that any follow thee save the most abject among us, without reflection. We behold in you no merit above us - nay, we deem you liars.",
+    "original": "فَقَالَ ٱلْمَلَأُ ٱلَّذِينَ كَفَرُوا۟ مِن قَوْمِهِۦ مَا نَرَىٰكَ إِلَّا بَشَرًۭا مِّثْلَنَا وَمَا نَرَىٰكَ ٱتَّبَعَكَ إِلَّا ٱلَّذِينَ هُمْ أَرَاذِلُنَا بَادِىَ ٱلرَّأْىِ وَمَا نَرَىٰ لَكُمْ عَلَيْنَا مِن فَضْلٍۭ بَلْ نَظُنُّكُمْ كَٰذِبِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 11:25-49": {
   "lines": [
    {
@@ -8717,6 +9134,26 @@
     "n": "11:49",
     "text": "This is of the tidings of the Unseen which We inspire in thee (Muhammad). Thou thyself knewest it not, nor did thy folk (know it) before this. Then have patience. Lo! the sequel is for those who ward off (evil).",
     "original": "تِلْكَ مِنْ أَنۢبَآءِ ٱلْغَيْبِ نُوحِيهَآ إِلَيْكَ ۖ مَا كُنتَ تَعْلَمُهَآ أَنتَ وَلَا قَوْمُكَ مِن قَبْلِ هَٰذَا ۖ فَٱصْبِرْ ۖ إِنَّ ٱلْعَٰقِبَةَ لِلْمُتَّقِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 11:32-34": {
+  "lines": [
+   {
+    "n": "11:32",
+    "text": "They said: O Noah! Thou hast disputed with us and multiplied disputation with us; now bring upon us that wherewith thou threatenest us, if thou art of the truthful.",
+    "original": "قَالُوا۟ يَٰنُوحُ قَدْ جَٰدَلْتَنَا فَأَكْثَرْتَ جِدَٰلَنَا فَأْتِنَا بِمَا تَعِدُنَآ إِن كُنتَ مِنَ ٱلصَّٰدِقِينَ"
+   },
+   {
+    "n": "11:33",
+    "text": "He said: Only Allah will bring it upon you if He will, and ye can by no means escape.",
+    "original": "قَالَ إِنَّمَا يَأْتِيكُم بِهِ ٱللَّهُ إِن شَآءَ وَمَآ أَنتُم بِمُعْجِزِينَ"
+   },
+   {
+    "n": "11:34",
+    "text": "My counsel will not profit you if I were minded to advise you, if Allah's will is to keep you astray. He is your Lord and unto Him ye will be brought back.",
+    "original": "وَلَا يَنفَعُكُمْ نُصْحِىٓ إِنْ أَرَدتُّ أَنْ أَنصَحَ لَكُمْ إِن كَانَ ٱللَّهُ يُرِيدُ أَن يُغْوِيَكُمْ ۚ هُوَ رَبُّكُمْ وَإِلَيْهِ تُرْجَعُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -9281,6 +9718,46 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 71:21-27": {
+  "lines": [
+   {
+    "n": "71:21",
+    "text": "Noah said: My Lord! Lo! they have disobeyed me and followed one whose wealth and children increase him in naught save ruin;",
+    "original": "قَالَ نُوحٌۭ رَّبِّ إِنَّهُمْ عَصَوْنِى وَٱتَّبَعُوا۟ مَن لَّمْ يَزِدْهُ مَالُهُۥ وَوَلَدُهُۥٓ إِلَّا خَسَارًۭا"
+   },
+   {
+    "n": "71:22",
+    "text": "And they have plotted a mighty plot,",
+    "original": "وَمَكَرُوا۟ مَكْرًۭا كُبَّارًۭا"
+   },
+   {
+    "n": "71:23",
+    "text": "And they have said: Forsake not your gods. Forsake not Wadd, nor Suwa', nor Yaghuth and Ya'uq and Nasr.",
+    "original": "وَقَالُوا۟ لَا تَذَرُنَّ ءَالِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّۭا وَلَا سُوَاعًۭا وَلَا يَغُوثَ وَيَعُوقَ وَنَسْرًۭا"
+   },
+   {
+    "n": "71:24",
+    "text": "And they have led many astray, and Thou increasest the wrong-doers in naught save error.",
+    "original": "وَقَدْ أَضَلُّوا۟ كَثِيرًۭا ۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا ضَلَٰلًۭا"
+   },
+   {
+    "n": "71:25",
+    "text": "Because of their sins they were drowned, then made to enter a Fire. And they found they had no helpers in place of Allah.",
+    "original": "مِّمَّا خَطِيٓـَٰٔتِهِمْ أُغْرِقُوا۟ فَأُدْخِلُوا۟ نَارًۭا فَلَمْ يَجِدُوا۟ لَهُم مِّن دُونِ ٱللَّهِ أَنصَارًۭا"
+   },
+   {
+    "n": "71:26",
+    "text": "And Noah said: My Lord! Leave not one of the disbelievers in the land.",
+    "original": "وَقَالَ نُوحٌۭ رَّبِّ لَا تَذَرْ عَلَى ٱلْأَرْضِ مِنَ ٱلْكَٰفِرِينَ دَيَّارًا"
+   },
+   {
+    "n": "71:27",
+    "text": "If Thou shouldst leave them, they will mislead Thy slaves and will beget none save lewd ingrates.",
+    "original": "إِنَّكَ إِن تَذَرْهُمْ يُضِلُّوا۟ عِبَادَكَ وَلَا يَلِدُوٓا۟ إِلَّا فَاجِرًۭا كَفَّارًۭا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 71:23-25": {
   "lines": [
    {
@@ -9347,6 +9824,44 @@
    {
     "text": "לספוד לשרה ולבכותה TO BEWAIL SARAH AND TO WEEP FOR HER — The narrative of the death of Sarah follows immediately on that of the Binding of Isaac, because through the announcement of the Binding — that her son had been made ready for sacrifice and had almost been sacrificed — she received a great shock (literally, her soul flew from her) and she died (Pirkei DeRabbi Eliezer 32).",
     "original": "לספוד לשרה ולבכתה. וְנִסְמְכָה מִיתַת שָׂרָה לַעֲקֵדַת יִצְחָק לְפִי שֶׁעַל יְדֵי בְּשׂוֹרַת הָעֲקֵדָה, שֶׁנִּזְדַּמֵּן בְּנָהּ לִשְׁחִיטָה וְכִמְעַט שֶׁלֹּא נִשְׁחַט, פָּרְחָה נִשְׁמָתָהּ מִמֶּנָּה וּמֵתָה:"
+   }
+  ],
+  "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
+ },
+ "rashi|Genesis 6:14": {
+  "lines": [
+   {
+    "text": "עשה לך תבת MAKE THEE AN ARK — There are numerous ways by which God could have saved Noah; why, then, did he burden him with this construction of the Ark? So that the men of the generation of the Flood might see him employed on it for 120 years and might ask him, “What do you need this for”? and so that he might answer them, “The Holy One, blessed be He, is about to bring a flood upon the world” — perhaps they might repent (literally, return to God) (Sanhedrin 108b).",
+    "original": "עשה לך תבת. הַרְבֵּה רֶוַח וְהַצָּלָה לְפָנָיו, וְלָמָּה הִטְרִיחוֹ בְּבִנְיָן זֶה? כְּדֵי שֶׁיִּרְאוּהוּ אַנְשֵׁי דוֹר הַמַּבּוּל עוֹסֵק בָּהּ ק\"כ שָׁנָה, וְשׁוֹאֲלִין אוֹתוֹ מַה זֹּאת לְךָ, וְהוּא אוֹמֵר לָהֶם עָתִיד הַקָּבָּ\"ה לְהָבִיא מַבּוּל לָעוֹלָם, אוּלַי יָשׁוּבוּ:"
+   },
+   {
+    "text": "עצי גופר GOPHER WOOD — Thus is its name. Why of this species (גפר)? Because of the (גפרית) “sulphur” by which it was decreed that they were to be blotted out.",
+    "original": "עצי גופר. כָּךְ שְׁמוֹ. וְלָמָּה מִמִּין זֶה? עַל שֵׁם גָּפְרִית שֶׁנִּגְזַר עֲלֵיהֶם לִמָּחוֹת בּוֹ:"
+   },
+   {
+    "text": "קנים ROOMS — Separate cabins for each kind of cattle and beast.",
+    "original": "קנים. מְדוֹרִים מְדוֹרִים לְכָל בְּהֵמָה וְחַיָּה:"
+   },
+   {
+    "text": "בכפר WITH כפר — This is an Aramaic term for the Hebrew זפת “pitch’’, and in the Talmud (Shabbat 67a) we find the noun כופרא “pitch”. In the case of the ark (cradle) in which Moses was placed, since the waters were not rapid it sufficed that it should be daubed with slime inside and with pitch outside; and a further reason for this was that this righteous person (Moses) should not smell the bad odour of the pitch (Sotah 12a). Here, however, because of the rough waters he had to cover it with pitch inside as well as outside.",
+    "original": "בכפר. זֶפֶת בְלָשׁוֹן אֲרַמִּי, וּמָצִינוּ בַּתַּלְמוּד כּוּפְרָא בְּתֵבָתוֹ שֶׁל משֶׁה, עַל יְדֵי שֶׁהָיוּ הַמַּיִם תָּשִׁים דַּיָּהּ בְּחֹמֶר מִבִּפְנִים וְזֶפֶת מִבַּחוּץ; וְעוֹד, כְּדֵי שֶׁלֹּא יָרִיחַ אוֹתוֹ צַדִּיק רֵיחַ רַע שֶׁל זֶפֶת, אֲבָל כָּאן מִפְּנֵי חֹזֶק הַמַּיִם זִפְּתָהּ מִבַּיִת וּמִחוּץ:"
+   }
+  ],
+  "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
+ },
+ "rashi|Genesis 6:2": {
+  "lines": [
+   {
+    "text": "בני האלהים THE SONS OF ELOHIM — The sons of princes and rulers (Genesis Rabbah 26:15). Another explanation of בני האלהים is that these were princely angels who came as messengers from God: they, too, intermingled with them (the daughters of men). Wherever the word אלהים occurs in the Scriptures it signifies authority, and the following passages prove this: (Exodus 4:16) “and thou shalt be his (אלהים) master”, and (Exodus 7:1) “See, I have made the (אלהים) a master.”",
+    "original": "בני האלהים. בְּנֵי הַשָּׂרִים וְהַשּׁוֹפְטִים. דָּבָר אַחֵר בְּנֵי הָאֱלֹהִים, הֵם הַשָּׂרִים הַהוֹלְכִים בִּשְׁלִיחוּתוֹ שֶׁל מָקוֹם, אַף הֵם הָיוּ מִתְעָרְבִים בָּהֶם; כָּל אֱלֹהִים שֶׁבַּמִּקְרָא לְשׁוֹן מָרוּת, וְזֶה יוֹכִיחַ וְאַתָּה תִּהְיֶה לּוֹ לֵאלֹהִים (שמות ד'), רְאֵה נְתַתִּיךָ אֱלֹהִים (שם ז'):"
+   },
+   {
+    "text": "כי טבת הנה THAT THEY WERE FAIR — Rabbi Judan said, “It is written here טבת, for when they were being made to appear “good” by being decked out to be taken beneath the marriage canopy one of the lords would come and carry her off first (Genesis Rabbah 26:5).",
+    "original": "כי טבת הנה. אָמַר רַבִּי יוּדָן טבת כְּתִיב, כְּשֶׁהָיוּ מְטִיבִין אוֹתָהּ מְקֻשֶּׁטֶת לִכָּנֵס לַחֻפָּה, הָיָה גָּדוֹל נִכְנָס וּבוֹעֲלָהּ תְּחִלָּה (בראשית רבה):"
+   },
+   {
+    "text": "מכל אשר בחרו OF ALL WHOM THEY CHOOSE — even if it were a married woman or a man or an animal (Genesis Rabbah 26:5).",
+    "original": "מכל אשר בחרו. אַף בְּעוּלַת בַּעַל, אַף הַזָּכָר וְהַבְּהֵמָה:"
    }
   ],
   "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
@@ -9831,6 +10346,19 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Sanhedrin 108a:7-8": {
+  "lines": [
+   {
+    "text": "The Sages taught in a baraita (Tosefta, Sota 3:10): The generation of the flood became haughty and sinned due only to the excessive goodness that the Holy One, Blessed be He, bestowed upon them. And what is written concerning them, indicating that goodness? “Their houses are safe without fear, nor is the rod of God upon them” (Job 21:9). And it is written: “Their bull sires, and will not fall; their cow calves, and does not cast her calf” (Job 21:10). And it is written: “They send forth their little ones like a flock, and their children dance” (Job 21:11). And it is written: “They sing to the timbrel and harp, and rejoice at the sound of the pipe” (Job 21:12). And it is written: “They shall spend their days in prosperity, and their years in pleasures” (Job 36:11). And it is written: “And peacefully they go down to the grave” (Job 21:13).",
+    "original": "תָּנוּ רַבָּנַן: דּוֹר הַמַּבּוּל לֹא נִתְגָּאוּ אֶלָּא בִּשְׁבִיל טוֹבָה שֶׁהִשְׁפִּיעַ לָהֶם הַקָּדוֹשׁ בָּרוּךְ הוּא, וּמָה כְּתִיב בָּהֶם? ״בָּתֵּיהֶם שָׁלוֹם מִפָּחַד וְלֹא שֵׁבֶט אֱלוֹהַּ עֲלֵיהֶם״, וּכְתִיב: ״שׁוֹרוֹ עִבַּר וְלֹא יַגְעִל תְּפַלֵּט פָּרָתוֹ וְלֹא תְשַׁכֵּל״, וּכְתִיב: ״יְשַׁלְּחוּ כַצֹּאן עֲוִילֵיהֶם וְיַלְדֵיהֶם יְרַקֵּדוּן״, וּכְתִיב: ״יִשְׂאוּ בְּתֹף וְכִנּוֹר וְיִשְׂמְחוּ לְקוֹל עוּגָב״, וּכְתִיב: ״יְכַלּוּ יְמֵיהֶם בַּטּוֹב וּשְׁנֵיהֶם בַּנְּעִימִים״, וּכְתִיב: ״וּבְרֶגַע שְׁאוֹל יֵחָתּוּ״."
+   },
+   {
+    "text": "And that success caused them to say to God: “Depart from us; for we desire not the knowledge of Your ways. What is the Almighty, that we should serve Him, and what profit should we have if we pray unto Him” (Job 21:14-15). The members of the generation of the flood said: Do we need Him for anything, even for the drop of rain that He causes to fall? We have rivers and springs from which we take our supply of water; we do not fear Him. The Holy One, Blessed be He, said: With the goodness that I bestowed upon them, with that they infuriate Me and with it I will sentence them, as it is stated: “And behold I will bring the flood of water” (Genesis 6:17).",
+    "original": "וְהִיא גָּרְמָה שֶׁאָמְרוּ לָאֵל: ״סוּר מִמֶּנּוּ וְדַעַת דְּרָכֶיךָ לֹא חָפָצְנוּ. מַה שַׁדַּי כִּי נַעַבְדֶנּוּ וּמַה נּוֹעִיל כִּי נִפְגַּע בּוֹ״. אָמְרוּ: כְּלוּם צְרִיכִין אָנוּ לוֹ אֶלָּא לְטִיפָּה שֶׁל גְּשָׁמִים? יֵשׁ לָנוּ נְהָרוֹת וּמַעֲיָנוֹת שֶׁאָנוּ מִסְתַּפְּקִין מֵהֶן. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: בַּטּוֹבָה שֶׁהִשְׁפַּעְתִּי לָהֶן, בָּהּ מַכְעִיסִין אוֹתִי, וּבָהּ אֲנִי דָּן אוֹתָם, שֶׁנֶּאֱמַר: ״וַאֲנִי הִנְנִי מֵבִיא אֶת הַמַּבּוּל מַיִם״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Sanhedrin 108b:12": {
   "lines": [
    {
@@ -9854,6 +10382,19 @@
    {
     "text": "Rav Ḥana bar Bizna says: Eliezer, servant of Abraham, said to Shem the Great, son of Noah: It is written: “After their kinds, they emerged from the ark,” indicating that the different types of animals were not intermingled while in the ark. Where were you and what did you do to care for them while they were in the ark? Shem said to him: We experienced great suffering in the ark caring for the animals. Where there was a creature that one typically feeds during the day, we fed it during the day, and where there was a creature that one typically feeds at night, we fed it at night. With regard to that chameleon, my father did not know what it eats. One day, my father was sitting and peeling a pomegranate. A worm fell from it and the chameleon ate it. From that point forward my father would knead bran with water, and when it became overrun with worms, the chameleon would eat it.",
     "original": "אָמַר רַב חָנָא בַּר בִּיזְנָא: אָמַר לֵיהּ אֱלִיעֶזֶר לְשֵׁם רַבָּא, כְּתִיב: ״לְמִשְׁפְּחֹתֵיהֶם יָצְאוּ מִן הַתֵּבָה״. אַתּוּן הֵיכָן הֲוֵיתוּן? אֲמַרוּ לֵיהּ: צַעַר גָּדוֹל הָיָה לָנוּ בַּתֵּיבָה. בְּרִיָּה שֶׁדַּרְכָּהּ לְהַאֲכִילָהּ בַּיּוֹם – הֶאֱכַלְנוּהָ בַּיּוֹם, שֶׁדַּרְכָּהּ לְהַאֲכִילָהּ בַּלַּיְלָה – הֶאֱכַלְנוּהָ בַּלַּיְלָה. הַאי זְקִיתָא לָא הֲוָה יָדַע אַבָּא מָה אָכְלָה. יוֹמָא חַד הֲוָה יָתֵיב וְקָא פָאלֵי רִמּוֹנָא, נְפַל תּוֹלַעְתָּא מִינַּהּ אֲכַלָה. מִיכָּן וְאֵילָךְ הֲוָה גָּבֵיל לַהּ חִיזְרָא, כִּי מַתְלַע אָכְלָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sanhedrin 108b:19-20": {
+  "lines": [
+   {
+    "text": "Rav Ḥana bar Bizna says: Eliezer, servant of Abraham, said to Shem the Great, son of Noah: It is written: “After their kinds, they emerged from the ark,” indicating that the different types of animals were not intermingled while in the ark. Where were you and what did you do to care for them while they were in the ark? Shem said to him: We experienced great suffering in the ark caring for the animals. Where there was a creature that one typically feeds during the day, we fed it during the day, and where there was a creature that one typically feeds at night, we fed it at night. With regard to that chameleon, my father did not know what it eats. One day, my father was sitting and peeling a pomegranate. A worm fell from it and the chameleon ate it. From that point forward my father would knead bran with water, and when it became overrun with worms, the chameleon would eat it.",
+    "original": "אָמַר רַב חָנָא בַּר בִּיזְנָא: אָמַר לֵיהּ אֱלִיעֶזֶר לְשֵׁם רַבָּא, כְּתִיב: ״לְמִשְׁפְּחֹתֵיהֶם יָצְאוּ מִן הַתֵּבָה״. אַתּוּן הֵיכָן הֲוֵיתוּן? אֲמַרוּ לֵיהּ: צַעַר גָּדוֹל הָיָה לָנוּ בַּתֵּיבָה. בְּרִיָּה שֶׁדַּרְכָּהּ לְהַאֲכִילָהּ בַּיּוֹם – הֶאֱכַלְנוּהָ בַּיּוֹם, שֶׁדַּרְכָּהּ לְהַאֲכִילָהּ בַּלַּיְלָה – הֶאֱכַלְנוּהָ בַּלַּיְלָה. הַאי זְקִיתָא לָא הֲוָה יָדַע אַבָּא מָה אָכְלָה. יוֹמָא חַד הֲוָה יָתֵיב וְקָא פָאלֵי רִמּוֹנָא, נְפַל תּוֹלַעְתָּא מִינַּהּ אֲכַלָה. מִיכָּן וְאֵילָךְ הֲוָה גָּבֵיל לַהּ חִיזְרָא, כִּי מַתְלַע אָכְלָה."
+   },
+   {
+    "text": "With regard to the lion, a fever sustained it, since when it suffered from a fever, it did not need to eat; as Rav said: For no fewer than six days and no more than twelve days, fever sustains a person; he need not eat and is sustained from his own fats. Shem continued: With regard to the phoenix [avarshina], my father found it lying in its compartment on the side of the ark. He said to the bird: Do you not want food? The bird said to him: I saw that you were busy, and I said I would not trouble you by requesting food. Noah said to the bird: May it be God’s will that you shall not die, and through that bird the verse was fulfilled, as it is stated: “And I said, I shall die in my nest, and I shall multiply my days as the phoenix” (Job 29:18).",
+    "original": "אַרְיָא – אֶישָּׁתָא זַנְתֵּיהּ, דְּאָמַר רַב: לָא בְּצִיר מִשִּׁיתָּא וְלָא טְפֵי מִתְּרֵיסַר זָיְנָא אִישָּׁתָא. אוּרְשִׁינָה – אַשְׁכְּחֵיהּ אַבָּא דְּגָנֵי בְּסַפְנָא דְּתֵיבוֹתָא. אֲמַר לֵיהּ: לָא בָּעֵית מְזוֹנֵי? אֲמַר לֵיהּ: חֲזֵיתָיךְ דַּהֲוֵת טְרִידַתְּ, אָמֵינָא לָא אֲצַעֲרָךְ. אֲמַר לֵיהּ: יְהֵא רַעֲוָא דְּלָא תְּמוּת, שֶׁנֶּאֱמַר: ״וָאֹמַר עִם קִנִּי אֶגְוָע וְכַחוֹל אַרְבֶּה יָמִים״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

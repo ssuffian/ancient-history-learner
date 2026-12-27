@@ -5,6 +5,7 @@ import { MapPin } from "lucide-react";
 import type { ReadyStory, TorahPlace } from "@/lib/torah/schema";
 import { shows } from "@/lib/torah/voices";
 import { useVoice } from "@/lib/torah/voice-store";
+import { AccountMore } from "./AccountMore";
 import { Cites, type SourceNames } from "./Cites";
 import { NearEastMap } from "./NearEastMap";
 import { VoiceMark } from "./VoiceMark";
@@ -89,6 +90,8 @@ export function Scenes({ story, places, sources }: { story: ReadyStory; places: 
                         </div>
                         <h4 className="font-semibold">{a.title}</h4>
                         <p className="leading-relaxed text-foreground/85">{a.text}</p>
+                        {a.matters && <p className="leading-relaxed text-foreground/85"><strong className="font-semibold text-foreground">Why it matters: </strong>{a.matters}</p>}
+                        <AccountMore account={a} sources={sources} />
                         <Cites cites={a.cites} sources={sources} />
                       </li>
                     );

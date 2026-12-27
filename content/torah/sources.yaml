@@ -19,6 +19,8 @@ about:
     about: "An early Christian letter in Peter’s name, to believers under pressure."
   "2peter":
     about: "A short early Christian letter in Peter’s name. Many scholars date it to the early 2nd century CE."
+  jude:
+    about: "A one-page early Christian letter warning against false teachers. It quotes the Book of Enoch."
   quran:
     about: "The scripture of Islam. Muslims hold that God revealed it in Arabic to Muhammad, between about 610 and 632 CE."
   talmud-bavli:
@@ -123,7 +125,8 @@ passages:
       - { n: "240", text: "“I have done away with your heavy forced labor, I have imposed your drudgery on man." }
       - { text: "You have bestowed clamor upon mankind.”" }
   "atrahasis|Tablet II":
-    note: "The noise, and the sickness, drought and famine before the flood, are told at the end of Tablet I and on Tablet II. The free translation linked below leaves these parts out. They are in W. G. Lambert and A. R. Millard, Atra-hasis (Oxford, 1969)."
+    note: "The noise, and the sickness, drought and famine before the flood, are told at the end of Tablet I and on Tablet II. The free translation used elsewhere here leaves these parts out. The page linked below retells them, with quotations from Stephanie Dalley’s translation."
+    link: "https://faculty.gvsu.edu/websterm/Atrahasi.htm"
   "atrahasis|Tablet III, the warning":
     edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
     link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/?level=32"
@@ -221,3 +224,25 @@ passages:
       - { n: "1.92", text: "However, the Armenians call this place, The Place of Descent; for the ark being saved in that place, its remains are shown there by the inhabitants to this day." }
       - { n: "1.93", text: "Now all the writers of barbarian histories make mention of this flood, and of this ark; among whom is Berosus the Chaldean. For when he is describing the circumstances of the flood, he goes on thus: \"It is said there is still some part of this ship in Armenia, at the mountain of the Cordyaeans; and that some people carry off pieces of the bitumen, which they take away, and use chiefly as amulets for the averting of mischiefs.\"" }
       - { n: "1.95", text: "Nicolaus of Damascus, in his ninety-sixth book, hath a particular relation about them; where he speaks thus: \"There is a great mountain in Armenia, over Minyas, called Baris, upon which it is reported that many who fled at the time of the Deluge were saved; and that one who was carried in an ark came on shore upon the top of it; and that the remains of the timber were a great while preserved. This might be the man about whom Moses the legislator of the Jews wrote.\"" }
+  "1-enoch|6:1-6":
+    edition: "Translation: R. H. Charles, 1917 (public domain)."
+    link: "https://pseudepigrapha.com/pseudepigrapha/enoch.htm"
+    lines:
+      - { n: "6:1", text: "And it came to pass when the children of men had multiplied that in those days were born unto them beautiful and comely daughters." }
+      - { n: "6:2", text: "And the angels, the children of the heaven, saw and lusted after them, and said to one another: 'Come, let us choose us wives from among the children of men and beget us children.'" }
+      - { n: "6:3", text: "And Semjaza, who was their leader, said unto them: 'I fear ye will not indeed agree to do this deed, and I alone shall have to pay the penalty of a great sin.'" }
+      - { n: "6:4", text: "And they all answered him and said: 'Let us all swear an oath, and all bind ourselves by mutual imprecations not to abandon this plan but to do this thing.'" }
+      - { n: "6:5", text: "Then sware they all together and bound themselves by mutual imprecations upon it." }
+      - { n: "6:6", text: "And they were in all two hundred; who descended in the days of Jared on the summit of Mount Hermon, and they called it Mount Hermon, because they had sworn and bound themselves by mutual imprecations upon it." }
+  "1-enoch|10:1-8":
+    edition: "Translation: R. H. Charles, 1917 (public domain)."
+    link: "https://pseudepigrapha.com/pseudepigrapha/enoch.htm"
+    lines:
+      - { n: "10:1", text: "Then said the Most High, the Holy and Great One spake, and sent Uriel to the son of Lamech, and said to him:" }
+      - { n: "10:2", text: "'Go to Noah and tell him in my name \"Hide thyself!\" and reveal to him the end that is approaching: that the whole earth will be destroyed, and a deluge is about to come upon the whole earth, and will destroy all that is on it." }
+      - { n: "10:3", text: "And now instruct him that he may escape and his seed may be preserved for all the generations of the world.'" }
+      - { n: "10:4", text: "And again the Lord said to Raphael: 'Bind Azazel hand and foot, and cast him into the darkness: and make an opening in the desert, which is in Dudael, and cast him therein." }
+      - { n: "10:5", text: "And place upon him rough and jagged rocks, and cover him with darkness, and let him abide there for ever, and cover his face that he may not see light." }
+      - { n: "10:6", text: "And on the day of the great judgement he shall be cast into the fire." }
+      - { n: "10:7", text: "And heal the earth which the angels have corrupted, and proclaim the healing of the earth, that they may heal the plague, and that all the children of men may not perish through all the secret things that the Watchers have disclosed and have taught their sons." }
+      - { n: "10:8", text: "And the whole earth has been corrupted through the works that were taught by Azazel: to him ascribe all sin.'" }

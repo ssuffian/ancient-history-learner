@@ -16,7 +16,7 @@ export const HEBREW: Record<string, string> = {
 };
 export const NEW_TESTAMENT: Record<string, string> = {
   matthew: "Matthew", hebrews: "Hebrews", james: "James", "1peter": "1 Peter", "1corinthians": "1 Corinthians",
-  galatians: "Galatians", "2peter": "2 Peter",
+  galatians: "Galatians", "2peter": "2 Peter", jude: "Jude",
 };
 const TALMUD = "talmud-bavli";
 

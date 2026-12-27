@@ -83,6 +83,8 @@ const SHORT: Record<string, string> = {
   gilgamesh: "Epic of Gilgamesh,", atrahasis: "Atrahasis,", "sargon-birth-legend": "Sargon birth legend",
   "merneptah-stele": "Merneptah Stele", "ugaritic-texts": "Ugaritic tablets,", "amarna-letters": "Amarna letters",
   "mesha-stele": "Mesha Stele", "seder-olam": "Seder Olam Rabbah", mishnah: "Mishnah,", bukhari: "Sahih al-Bukhari",
+  "durupinar-2026": "Durupınar carbon dates, 2026", "giosan-2009": "Giosan and others, on the Black Sea",
+  "megiddo-gilgamesh": "Gilgamesh fragment from Megiddo",
   onkelos: "Targum Onkelos,", jubilees: "Jubilees", "1-enoch": "1 Enoch", berossus: "Berossus", "sumerian-flood": "Sumerian flood story",
 };
 

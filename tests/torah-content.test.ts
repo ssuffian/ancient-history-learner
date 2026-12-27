@@ -39,6 +39,9 @@ describe("citations", () => {
   it("labels passages in words", () => {
     expect(citeLabel("quran", "Q 11:42")).toBe("Qur’an 11:42");
     expect(citeLabel("gen", "Gen 6:9")).toBe("Genesis 6:9");
+    expect(citeLabel("talmud-bavli", "Sanhedrin 108a:12")).toBe("Talmud, Sanhedrin 108a");
+    expect(citeLabel("durupinar-2026")).toBe("Durupınar carbon dates, 2026");
+    expect(citeLabel("berossus", "the flood")).toBe("Berossus");
   });
 });
 

@@ -54,7 +54,7 @@ Everything below is the designer's call unless listed above.
 | After the Torah | `/after` | Existing stories and eras, Joshua to 70 CE; linked from the footer and the end of the Torah path |
 | Sources | `/sources` | Existing page, linked from the footer |
 
-Existing entity pages (`/people/…`, `/places/…`, `/events/…`, `/peoples/…`, `/deities/…`) and `/eras/[slug]` keep their URLs. `/web`, `/connections`, `/browse`, `/timeline`, `/map` and `/eras` are removed and redirect to the nearest new page (`/tree`, `/tree`, `/after`, `/when-where`, `/when-where`, `/after`). Search stays, and also covers questions.
+Existing entity pages (`/people/…`, `/places/…`, `/events/…`, `/peoples/…`, `/deities/…`) and `/eras/[slug]` keep their URLs. `/timeline` and `/map` stay as tools for the later period, linked from `/after`. `/web`, `/connections`, `/browse` and `/eras` are removed and redirect (`/tree`, `/tree`, `/after`, `/after`). `/after` lists all ten eras; the first two are marked as background to the Torah. Search stays, and also covers questions.
 
 ### Story page
 
@@ -74,7 +74,7 @@ CHECK YOURSELF  three questions; tap to reveal
 <- previous story     how it leads to the next ->
 ```
 
-Each scene is 40–90 words. The long essays that already exist stay available as "Read more".
+Each scene is 40–90 words. The essays that already exist stay available, folded, as "Read the longer essay", with any line that jokes at a tradition's expense reworded.
 
 ### Family tree
 
@@ -107,7 +107,7 @@ Each card has the question, a two-sentence answer, how settled it is (*widely ag
 
 ## The filter
 
-A control at the top of Stories, Tree, When & where, Names, Neighbors and Questions: **Torah alone**, **Torah and one other voice**, or **All**. The Torah is always shown. The choice is kept in the URL (`?voice=`) and follows internal links. Default: All.
+A control at the top of Stories, Tree, When & where, Names, Neighbors and Questions: **Torah alone**, **Torah and one other voice**, or **All**. The Torah is always shown. "Torah alone" hides the others; choosing one voice hides the rest; a page with nothing for that voice says so. The choice is kept in the URL (`?voice=`) and remembered between pages. Entity pages and `/after` ignore it. Default: All.
 
 - Stories: which retelling is open.
 - Tree: adds that tradition's name for a person and its differences (Ibrahim; the line through Ishmael).
@@ -120,20 +120,13 @@ A control at the top of Stories, Tree, When & where, Names, Neighbors and Questi
 
 ## Data
 
-Extends the current schema; nothing existing is dropped.
+The Torah pages get their own small content layer in `content/torah/` (YAML, checked by a schema and the content lint). The existing knowledge base is kept as it is and supplies sources, places, entity pages and everything after the Torah.
 
-- **Voice** is derived for every claim, with an optional explicit `voice` to override:
-  1. `assertedBy: tradition:x` gives that tradition.
-  2. Provenance `scholarly` or `archaeology` gives scholars.
-  3. Any citation to the five Torah books, with provenance `biblical`, gives Torah.
-  4. New Testament sources give Christian; the rest of the Hebrew Bible, Josephus and the Talmud give Jewish; the Qur'an gives Islamic.
-  5. Extra-biblical claims citing an inscription or ancient neighbor text give Neighbors.
-  6. Anything else is a lint warning and needs an explicit value.
-- **Story** gains optional Torah fields: order, group, reference, one-line version, narrated scenes, torah-year, retellings, remember, check-yourself, link to the next story. Stories still hold no facts of their own: each scene and retelling lists the claim ids it rests on, and the linter rejects one with none or an unknown id.
-- **Person** gains optional gender, and Torah birth year and lifespan with a verse and a stated/tradition marker. Parent links use the existing `descent` relationship with `kinship`, which existing edges such as Abraham to Isaac lack and need.
-- **Names**: people and places gain an optional name entry (Hebrew, pronunciation, the Torah's meaning with its verse, the linguistic view with its source, former names, names in other traditions). This replaces a bare "name meaning" field.
-- **Question** is a new content type in `content/questions/`.
-- New sources are added for neighbor texts, New Testament books and rabbinic works as cited. A citation is only added after its passage has been checked. Quotations use public-domain translations (JPS 1917, KJV, Pickthall) or paraphrase.
+- **Direct citations.** Every scene, retelling, position, name, neighbor and tree entry carries at least one citation: a registered source plus a passage. The lint rejects an entry without one. Biblical, Talmud and Qur'an citations link to the passage. This replaces an earlier idea of routing each statement through claim records, which added work without helping the reader.
+- **Voice** is written on each retelling or position by its author, not guessed from claim metadata.
+- **Undated stories.** A story has a separate `history` entry with a status: no agreed date; a setting only; or debated, with named windows. No year is ever derived from biblical arithmetic. The Binding shows "no outside evidence; the setting resembles roughly 2000-1500 BCE" and not a date.
+- **Competing counts.** The headline count is the traditional rabbinic one. Alternatives (Terah's age at Abraham's birth, the 430 years) are stated beside it.
+- **Uncertain places** list candidate locations and are drawn as such.
 
 ## Look and voice
 
@@ -141,7 +134,7 @@ Keep the existing limestone, lapis and bronze palette and typefaces. Each voice 
 
 ## Order of work
 
-1. **First slice:** data changes, filter, all the pages in the site map, the tree from Adam to Moses, and the Flood, Binding and Exodus stories. The other 11 stories appear on the path as "coming". Four questions: which son, was there an Exodus, is the flood story older, how did El become God.
+1. **First slice:** data changes, filter, all the pages in the site map, the tree from Adam to Moses, and the Flood, Binding and Exodus stories. The tree and The tellers are complete; Names has about 20 entries and Neighbors about 8, enough for these stories. The other 11 stories appear on the path as "coming". Four questions: which son, was there an Exodus, is the flood story older, how did El become God.
    **Stop for the owner to use it.**
 2. **The rest:** Creation and Eden; Cain and Abel; Babel; Abraham's call with Hagar and Ishmael; Sodom; Jacob and Esau; Jacob, Leah and Rachel; Joseph; Sinai and the golden calf; the wilderness (spies, Korah, Balaam); the death of Moses. Remaining questions.
 3. **Clean up:** delete replaced pages and components and their tests; update the README and the `/ask` skill.

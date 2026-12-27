@@ -201,7 +201,33 @@ export const Teller = z.object({
 });
 export type Teller = z.infer<typeof Teller>;
 
+const Part = z.object({ title: z.string(), text: z.string(), cites: Cites });
+const reading = {
+  id: z.string(), name: z.string(), hebrew: z.string(), means: z.string(), line: z.string(),
+  parts: z.array(Part).min(2),
+  matters: z.string(),
+  /** Something to argue about at the table. */
+  ask: z.object({ q: z.string(), text: z.string(), cites: Cites }),
+};
+/** One of the 54 weekly portions. `reading` counts verses as the Hebrew text does. */
+export const Portion = z.object({ ...reading, reading: z.string() });
+export type Portion = z.infer<typeof Portion>;
+export const Holiday = z.object({
+  ...reading, when: z.string(),
+  stories: z.array(z.string()).default([]), portions: z.array(z.string()).default([]), questions: z.array(z.string()).default([]),
+});
+export type Holiday = z.infer<typeof Holiday>;
+export const Calendar = z.object({
+  source: z.string(),
+  weeks: z.array(z.object({ date: z.iso.date(), portions: z.array(z.string()).min(1).max(2), reading: z.string(), haftarah: z.string(), special: z.string().optional() })),
+  holidays: z.array(z.object({ holiday: z.string(), start: z.iso.date(), end: z.iso.date() })),
+});
+export type Calendar = z.infer<typeof Calendar>;
+
 export interface Torah {
+  portions: Portion[];
+  holidays: Holiday[];
+  calendar: Calendar;
   stories: TorahStory[];
   /** What came after: Joshua to 70 CE. */
   later: LaterPeriod[];

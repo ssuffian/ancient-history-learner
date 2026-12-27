@@ -1,0 +1,80 @@
+import { HEBREW, hebrewVerses, type Cite } from "./cite";
+import type { Calendar, Torah } from "./schema";
+
+type At = [chapter: number, verse: number];
+export interface Range { book: string; from: At; to: At }
+
+const bookId = (name: string) => Object.keys(HEBREW).find((id) => HEBREW[id] === name);
+const before = (a: At, b: At) => a[0] < b[0] || (a[0] === b[0] && a[1] <= b[1]);
+
+/** "Exodus 1:1-6:1", or whole chapters as a story gives them: "Genesis 6–9". */
+export function parseRange(text: string): Range | undefined {
+  const m = /^(.+?) (\d+)(?::(\d+))?(?:[-–](?:(\d+):)?(\d+))?$/.exec(text);
+  const book = m && bookId(m[1]);
+  if (!m || !book) return undefined;
+  const chapter = Number(m[2]);
+  if (!m[3]) return { book, from: [chapter, 1], to: [Number(m[5] ?? chapter), 999] };
+  return { book, from: [chapter, Number(m[3])], to: [Number(m[4] ?? chapter), Number(m[5] ?? m[3])] };
+}
+
+export const overlaps = (a: Range, b: Range) => a.book === b.book && before(a.from, b.to) && before(b.from, a.to);
+
+/** A citation as a range, in the Hebrew text's own numbering. */
+function citeRange({ sourceId, locus }: Cite): Range | undefined {
+  const m = locus ? /(\d+):(\d+)(?:-(\d+))?$/.exec(locus) : null;
+  if (!m || !HEBREW[sourceId]) return undefined;
+  const [chapter, from, to] = [Number(m[1]), Number(m[2]), Number(m[3] ?? m[2])];
+  return { book: sourceId, from: hebrewVerses(sourceId, chapter, from), to: hebrewVerses(sourceId, chapter, to) };
+}
+
+/** Everything on the site that comes from the same verses as a reading. */
+export function related(torah: Torah, reading: string) {
+  const range = parseRange(reading);
+  if (!range) throw new Error(`Unreadable reading: ${reading}`);
+  const here = (cites: Cite[]) => cites.some((c) => { const r = citeRange(c); return r !== undefined && overlaps(r, range); });
+  return {
+    stories: torah.stories.filter((s) => { const r = parseRange(s.reference); return r !== undefined && overlaps(r, range); }),
+    people: torah.people.filter((p) => here(p.cites)),
+    names: torah.names.filter((n) => here(n.torah.cites)),
+    neighbors: torah.neighbors.filter((n) => n.says.some((s) => here(s.cites))),
+    questions: torah.questions.filter((q) => q.positions.some((p) => here(p.cites))),
+  };
+}
+
+/** The portions and holidays when a story is read aloud. */
+export function readWhen(torah: Torah, story: string) {
+  const s = torah.stories.find((x) => x.id === story);
+  const range = s && parseRange(s.reference);
+  return {
+    portions: range ? torah.portions.filter((p) => overlaps(parseRange(p.reading)!, range)) : [],
+    holidays: torah.holidays.filter((h) => h.stories.includes(story)),
+  };
+}
+
+const DAY = 86_400_000;
+const at = (iso: string) => Date.parse(`${iso}T00:00:00Z`);
+export const addDays = (iso: string, n: number) => new Date(at(iso) + n * DAY).toISOString().slice(0, 10);
+export const daysBetween = (a: string, b: string) => Math.round((at(b) - at(a)) / DAY);
+export const longDate = (iso: string) =>
+  new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(at(iso));
+export const shortDate = (iso: string) =>
+  new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(at(iso));
+
+/** Today where the server is, as a calendar date. */
+export function today(now = new Date()): string {
+  return [now.getFullYear(), String(now.getMonth() + 1).padStart(2, "0"), String(now.getDate()).padStart(2, "0")].join("-");
+}
+
+/** The coming Sabbath, unless a holiday takes the portion's place that week. */
+export function thisWeek(calendar: Calendar, day: string) {
+  const sabbath = addDays(day, 6 - new Date(at(day)).getUTCDay());
+  return { sabbath, week: calendar.weeks.find((w) => w.date === sabbath), holiday: calendar.holidays.find((h) => h.start <= sabbath && sabbath <= h.end) };
+}
+export const weeksAfter = (calendar: Calendar, day: string, count: number) => calendar.weeks.filter((w) => w.date > day).slice(0, count);
+export const holidaysFrom = (calendar: Calendar, day: string) => calendar.holidays.filter((h) => h.end >= day);
+
+export function inDays(n: number): string {
+  if (n <= 0) return "now";
+  if (n === 1) return "tomorrow";
+  return n < 14 ? `in ${n} days` : n < 60 ? `in ${Math.round(n / 7)} weeks` : `in ${Math.round(n / 30.4)} months`;
+}

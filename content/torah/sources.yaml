@@ -85,6 +85,20 @@ about:
     about: "The words of a prophet who saw Jerusalem fall to Babylon in 586 BCE."
   ezek:
     about: "A priest and prophet taken to Babylon before Jerusalem fell. The book dates many of its messages by year."
+  jonah:
+    about: "A short book about a prophet who runs away from his job."
+  esth:
+    about: "The story behind Purim, set at the Persian court."
+  lam:
+    about: "Five poems of grief over Jerusalem, burned in 586 BCE."
+  ruth:
+    about: "A short story about a woman from Moab who becomes King David’s great-grandmother."
+  1kgs:
+    about: "The history of Solomon and the kings after him."
+  1-maccabees:
+    about: "A history of the revolt that led to Hanukkah, written about two generations later. It is in Catholic and Orthodox Bibles but not in the Jewish one."
+  josephus-wars:
+    about: "An account of the war with Rome by a Jewish commander who had gone over to the Roman side and saw Jerusalem fall."
   ussher-1650:
     about: "An Irish archbishop who added up the Bible’s numbers and put creation in 4004 BCE. His dates were printed in the margins of many English Bibles."
   livius-flood:
@@ -260,3 +274,17 @@ passages:
       - { n: "10:6", text: "And on the day of the great judgement he shall be cast into the fire." }
       - { n: "10:7", text: "And heal the earth which the angels have corrupted, and proclaim the healing of the earth, that they may heal the plague, and that all the children of men may not perish through all the secret things that the Watchers have disclosed and have taught their sons." }
       - { n: "10:8", text: "And the whole earth has been corrupted through the works that were taught by Azazel: to him ascribe all sin.'" }
+  "josephus-wars|6.252-253":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { n: "6.252", text: "At which time one of the soldiers, without staying for any orders, and without any concern or dread upon him at so great an undertaking, and being hurried on by a certain divine fury, snatched somewhat out of the materials that were on fire, and being lifted up by another soldier, he set fire to a golden window, through which there was a passage to the rooms that were round about the holy house, on the north side of it." }
+      - { n: "6.253", text: "As the flames went upward, the Jews made a great clamor, such as so mighty an affliction required, and ran together to prevent it; and now they spared not their lives any longer, nor suffered any thing to restrain their force, since that holy house was perishing, for whose sake it was that they kept such a guard about it." }
+  "jubilees|6:17-18":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/6.htm"
+    lines:
+      - { n: "6:17", text: "For this reason it is ordained and written on the heavenly tablets, that they should celebrate the feast of weeks in this month once a year, to renew the covenant every year." }
+      - { n: "6:18", text: "And this whole festival was celebrated in heaven from the day of creation till the days of Noah -twenty-six jubilees and five weeks of years [1309-1659 A.M.]: and Noah and his sons observed it for seven jubilees and one week of years, till the day of Noah's death, and from the day of Noah's death his sons did away with (it) until the days of Abraham, and they eat blood." }
+  "4qdeutj|Deut 32:8":
+    note: "A small piece of a Deuteronomy scroll, found in Cave 4 at Qumran. Where the later Hebrew text says “the children of Israel,” this one says “the sons of God.” The old Greek translation is close to it."

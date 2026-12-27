@@ -11,12 +11,13 @@ export const citeKey = (c: Cite) => (c.locus ? `${c.sourceId}|${c.locus}` : c.so
 /** Hebrew Bible books, spelled as Sefaria spells them. */
 export const HEBREW: Record<string, string> = {
   gen: "Genesis", exod: "Exodus", lev: "Leviticus", num: "Numbers", deut: "Deuteronomy", josh: "Joshua",
-  judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", jer: "Jeremiah", ezek: "Ezekiel", ps: "Psalms",
+  judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", jer: "Jeremiah", ezek: "Ezekiel", jonah: "Jonah", esth: "Esther", lam: "Lamentations", ps: "Psalms",
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
 };
+/** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
   matthew: "Matthew", hebrews: "Hebrews", james: "James", "1peter": "1 Peter", "1corinthians": "1 Corinthians",
-  galatians: "Galatians", "2peter": "2 Peter", jude: "Jude",
+  galatians: "Galatians", "2peter": "2 Peter", jude: "Jude", "1-maccabees": "1 Maccabees",
 };
 const TALMUD = "talmud-bavli";
 
@@ -83,7 +84,8 @@ const SHORT: Record<string, string> = {
   gilgamesh: "Epic of Gilgamesh,", atrahasis: "Atrahasis,", "sargon-birth-legend": "Sargon birth legend",
   "merneptah-stele": "Merneptah Stele", "ugaritic-texts": "Ugaritic tablets,", "amarna-letters": "Amarna letters",
   "mesha-stele": "Mesha Stele", "seder-olam": "Seder Olam Rabbah", mishnah: "Mishnah,", bukhari: "Sahih al-Bukhari",
-  "ussher-1650": "Ussher’s dates", "livius-flood": "Livius, the flood layers",
+  "4qdeutj": "Dead Sea Scroll of", "josephus-wars": "Josephus, The Jewish War",
+  "van-seters-2015": "Van Seters, Dating the Yahwist’s History", "ussher-1650": "Ussher’s dates", "livius-flood": "Livius, the flood layers",
   "durupinar-2026": "Durupınar carbon dates, 2026", "giosan-2009": "Giosan and others, on the Black Sea",
   "megiddo-gilgamesh": "Gilgamesh fragment from Megiddo",
   onkelos: "Targum Onkelos,", jubilees: "Jubilees", "1-enoch": "1 Enoch", berossus: "Berossus", "sumerian-flood": "Sumerian flood story",

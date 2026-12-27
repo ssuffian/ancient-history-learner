@@ -4,7 +4,7 @@ import { cache } from "react";
 import * as yaml from "js-yaml";
 import { z } from "zod";
 import {
-  LaterPeriod, Neighbor, Question, Teller, TorahName, TorahPerson, TorahPlace, TorahStory, type Torah,
+  Calendar, Holiday, LaterPeriod, Neighbor, Portion, Question, Teller, TorahName, TorahPerson, TorahPlace, TorahStory, type Torah,
 } from "./schema";
 
 async function readList<T extends z.ZodType>(dir: string, file: string, item: T): Promise<z.output<T>[]> {
@@ -26,7 +26,7 @@ async function readStories(dir: string) {
 /** The Torah content layer (content/torah). Read once per request or build worker. */
 export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
-  const [stories, later, people, names, neighbors, questions, tellers, places] = await Promise.all([
+  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, calendar] = await Promise.all([
     readStories(dir),
     readList(dir, "later.yaml", LaterPeriod),
     readList(dir, "people.yaml", TorahPerson),
@@ -35,6 +35,9 @@ export const loadTorah = cache(async (root: string = process.cwd()): Promise<Tor
     readList(dir, "questions.yaml", Question),
     readList(dir, "tellers.yaml", Teller),
     readList(dir, "places.yaml", TorahPlace),
+    readList(dir, "portions.yaml", Portion),
+    readList(dir, "holidays.yaml", Holiday),
+    fs.readFile(path.join(dir, "calendar.json"), "utf8").then((t) => Calendar.parse(JSON.parse(t))),
   ]);
-  return { stories, later, people, names, neighbors, questions, tellers, places };
+  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, calendar };
 });

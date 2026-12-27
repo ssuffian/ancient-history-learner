@@ -10,6 +10,7 @@ import { CastCard } from "@/components/CastCard";
 import { StoryCard } from "@/components/StoryCard";
 import { EraChips } from "@/components/EraChip";
 import { Breadcrumbs, storyCrumbs } from "@/components/Breadcrumbs";
+import { readWhen } from "@/lib/torah/calendar";
 import { StoryView } from "@/components/torah/StoryView";
 import { StoryNeighbors } from "@/components/torah/StoryNeighbors";
 import { storyLine } from "@/lib/torah/line";
@@ -47,6 +48,7 @@ async function torahStory(slug: string) {
   const essay = story.essay ? kb.stories.get(story.essay)?.body : undefined;
   return (
     <StoryView
+      read={readWhen(torah, story.id)}
       story={story}
       places={story.places.map((id) => torah.places.find((p) => p.id === id)!)}
       sources={sources}

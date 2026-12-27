@@ -17,6 +17,10 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
   }
   for (const n of t.neighbors) for (const s of n.says) yield { owner: `neighbor "${n.id}" (${s.title})`, cites: s.cites };
   for (const q of t.questions) for (const p of q.positions) yield { owner: `question "${q.id}" (${p.title})`, cites: p.cites };
+  for (const p of [...t.portions, ...t.holidays]) {
+    for (const x of p.parts) yield { owner: `reading "${p.id}" (${x.title})`, cites: x.cites };
+    yield { owner: `reading "${p.id}" (question)`, cites: p.ask.cites };
+  }
   for (const s of t.stories) {
     if (s.status !== "ready") continue;
     const at = `story "${s.id}"`;
@@ -57,6 +61,16 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   const need = (set: Set<string> | Map<string, unknown>, id: string | undefined, what: string) => {
     if (id && !set.has(id)) err(`${what} "${id}" not found`);
   };
+
+  const portions = new Set(t.portions.map((p) => p.id));
+  const holidays = new Set(t.holidays.map((h) => h.id));
+  for (const w of t.calendar.weeks) for (const id of w.portions) need(portions, id, `calendar ${w.date} portion`);
+  for (const h of t.calendar.holidays) need(holidays, h.holiday, `calendar ${h.start} holiday`);
+  for (const h of t.holidays) {
+    for (const id of h.portions) need(portions, id, `holiday "${h.id}" portion`);
+    for (const id of h.stories) if (!t.stories.some((s) => s.id === id)) need(kb.stories, id, `holiday "${h.id}" story`);
+    for (const id of h.questions) need(new Set(t.questions.map((q) => q.id)), id, `holiday "${h.id}" question`);
+  }
 
   for (const { owner, cites } of citations(t)) {
     if (cites.length === 0) err(`${owner} has no citation`);

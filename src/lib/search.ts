@@ -89,6 +89,8 @@ export function buildSearchIndex(kb: KnowledgeBase, graph: Graph, torah?: Torah)
     for (const s of torah.stories)
       if (s.status === "ready" && !kb.stories.has(s.id))
         docs.push({ id: s.id, href: `/stories/${s.id}`, name: s.title, aka: [], type: "story", tagline: s.line, importance: s.who.length });
+    for (const p of [...torah.portions, ...torah.holidays])
+      docs.push({ id: `reading-${p.id}`, href: `/calendar/${p.id}`, name: p.name, aka: [p.hebrew, p.means], type: "story", tagline: p.line, importance: 1 });
     for (const q of torah.questions)
       docs.push({ id: `question-${q.id}`, href: `/questions/${q.id}`, name: q.question, aka: [], type: "question", tagline: q.short, importance: 2 });
   }

@@ -43,7 +43,7 @@ describe("source passages", () => {
   });
 
   it("describes every source the Flood uses", async () => {
-    const only = { ...data.torah, stories: [flood], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [] };
+    const only = { ...data.torah, stories: [flood], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [], portions: [], holidays: [] };
     for (const c of citedPassages(only)) {
       const v = await passageView(c, data.kb.sources);
       expect(v?.about, c).toBeTruthy();

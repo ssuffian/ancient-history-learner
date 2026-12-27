@@ -1,0 +1,150 @@
+# The main holidays. Dates are in calendar.json.
+- id: rosh-hashanah
+  name: "Rosh Hashanah"
+  hebrew: "רֹאשׁ הַשָּׁנָה"
+  means: "Head of the year"
+  when: "The first two days of Tishrei, in early autumn"
+  line: "The Jewish new year, and a day of judgment."
+  parts:
+    - { title: "A day of the horn", text: "The Torah gives it one short paragraph and does not call it a new year. It calls for rest and the blast of a horn.", cites: ["lev|Lev 23:23-25"] }
+    - { title: "Two sons in danger", text: "On the first day Hagar and Ishmael are sent into the desert. On the second Isaac is bound on the altar. An angel saves each boy.", cites: ["gen|Gen 21:14-19"] }
+    - { title: "The ram’s horn", text: "The ram caught by its horns in the Isaac story is one reason for blowing a ram’s horn, the shofar.", cites: ["gen|Gen 22:13-14"] }
+  matters: "On the day when people ask to be judged kindly, the readings are about children who are nearly lost and are seen by God in time."
+  ask: { q: "How is the seventh month the new year?", text: "The Torah counts months from spring, when Israel left Egypt. The rabbis debated whether the world was made in the autumn or the spring. The year number goes up in the autumn.", cites: ["exod|Exod 12:1-2"] }
+  stories: [the-binding-of-isaac]
+  portions: [vayera]
+  questions: [which-son]
+- id: yom-kippur
+  name: "Yom Kippur"
+  hebrew: "יוֹם כִּפּוּר"
+  means: "Day of atonement"
+  when: "10 Tishrei, ten days after the new year begins"
+  line: "A day of fasting, to be forgiven and to forgive."
+  parts:
+    - { title: "The day itself", text: "The high priest enters the innermost room, and a goat carries the people’s sins into the wilderness.", cites: ["lev|Lev 16:7-10"] }
+    - { title: "Afflict your souls", text: "The Torah tells everyone to stop work and “afflict your souls.” It has long been taken to mean fasting.", cites: ["lev|Lev 16:29-31"] }
+    - { title: "Jonah", text: "In the afternoon the Book of Jonah is read. A whole enemy city changes its ways and is spared, and the prophet is annoyed about it.", cites: ["jonah|Jonah 3:4-10"] }
+  matters: "The rabbis taught that the day clears what is between a person and God. For what you did to another person, you have to ask that person first."
+  ask: { q: "Why read about Azazel’s goat now?", text: "The Temple is gone, so the service is remembered and not done. The odd part stays: one goat for God, and one “for Azazel,” who in the Book of Enoch is a leader of the fallen angels.", cites: ["lev|Lev 16:7-10", "1-enoch|10:1-8"] }
+  stories: [the-flood]
+  portions: [acharei-mot]
+  questions: []
+- id: sukkot
+  name: "Sukkot"
+  hebrew: "סֻכּוֹת"
+  means: "Huts"
+  when: "15 Tishrei, for seven days, at the autumn harvest"
+  line: "A week of eating, and sometimes sleeping, in a hut with a leafy roof."
+  parts:
+    - { title: "The harvest", text: "It comes when the crops are in. People take branches and fruit and celebrate for seven days.", cites: ["lev|Lev 23:39-41"] }
+    - { title: "The huts", text: "“That your generations may know that I made the children of Israel to dwell in booths, when I brought them out.”", cites: ["lev|Lev 23:42-43"] }
+    - { title: "Everyone is invited", text: "Your children, servants, the stranger, the orphan and the widow are all to be there.", cites: ["deut|Deut 16:13-15"] }
+  matters: "Just when your barns are full, you leave your solid house for a shaky one. It reminds you what the forty years felt like."
+  ask: { q: "Were there huts in the desert?", text: "In the Exodus story the people live in tents. Rabbi Akiva and Rabbi Eliezer disagreed. One said they were real huts, and the other said they were the clouds of glory that protected Israel.", cites: ["lev|Lev 23:42-43", "talmud-bavli|Sukkah 11b"] }
+  stories: [out-of-egypt]
+  portions: [emor]
+  questions: []
+- id: simchat-torah
+  name: "Shemini Atzeret and Simchat Torah"
+  hebrew: "שִׂמְחַת תּוֹרָה"
+  means: "Joy of the Torah"
+  when: "Right after Sukkot"
+  line: "The last lines of the Torah are read, and then the first."
+  parts:
+    - { title: "An extra day", text: "The Torah adds an eighth day after Sukkot and does not say why.", cites: ["num|Num 29:35-38"] }
+    - { title: "The end", text: "Moses dies on the mountain, in sight of the land.", cites: ["deut|Deut 34:1-6"] }
+    - { title: "The beginning", text: "Without a break: “In the beginning God created.”", cites: ["gen|Gen 1:1-5"] }
+  matters: "The story stops before it reaches the land, and starts again. You are meant to notice something new each time round."
+  ask: { q: "Is it in the Torah?", text: "The eighth day is. The dancing with the scrolls is not. It grew up in the Middle Ages, along with the custom of reading the whole Torah in one year.", cites: ["num|Num 29:35-38"] }
+  stories: []
+  portions: [vezot-haberachah, bereshit]
+  questions: []
+- id: hanukkah
+  name: "Hanukkah"
+  hebrew: "חֲנֻכָּה"
+  means: "Dedication"
+  when: "25 Kislev, for eight days"
+  line: "A small army takes back the Temple and lights the lamp again."
+  parts:
+    - { title: "The ban", text: "In 167 BCE King Antiochus IV bans Jewish practice and turns the Temple over to Greek worship.", cites: ["1-maccabees|1 Macc 1:41-50"] }
+    - { title: "The revolt", text: "The Maccabees, a family of priests, fight back and retake Jerusalem.", cites: ["1-maccabees|1 Macc 2:23-28"] }
+    - { title: "The lamp", text: "They clean the Temple and dedicate it again for eight days, in 164 BCE.", cites: ["1-maccabees|1 Macc 4:52-59"] }
+  matters: "It is the only major Jewish holiday about events that history can date well. It is not in the Hebrew Bible, though its story is told in the books of Maccabees."
+  ask: { q: "Where is the miracle of the oil?", text: "It is not in the books of Maccabees, written soon after. It appears in the Talmud, centuries later: one jar of oil, enough for a day, burns for eight.", cites: ["talmud-bavli|Shabbat 21b"] }
+  stories: [the-hammer, the-roman-handshake]
+  portions: [miketz]
+  questions: []
+- id: tu-bishvat
+  name: "Tu BiShvat"
+  hebrew: "ט״וּ בִּשְׁבָט"
+  means: "The 15th of Shvat"
+  when: "In mid-winter, when almond trees bloom in Israel"
+  line: "The new year for trees."
+  parts:
+    - { title: "Counting a tree’s age", text: "The Torah says not to eat a tree’s fruit for its first three years. So you need a date to count from.", cites: ["lev|Lev 19:23-25"] }
+    - { title: "The seven kinds", text: "Many people eat the crops the Torah praises: wheat, barley, grapes, figs, pomegranates, olives and dates.", cites: ["deut|Deut 8:7-10"] }
+  matters: "It started as a date for farmers, like a tax year. Mystics in the 16th century gave it a meal of its own, and today it is often about caring for the earth."
+  ask: { q: "Is a tree like a person?", text: "A law about war asks, “is the tree of the field man, that it should be besieged of thee?” The Hebrew can be read as a question, or as a statement: a person is a tree of the field.", cites: ["deut|Deut 20:19-20"] }
+  stories: [creation-and-eden]
+  portions: [shoftim, bereshit]
+  questions: []
+- id: purim
+  name: "Purim"
+  hebrew: "פּוּרִים"
+  means: "Lots"
+  when: "14 Adar, a month before Passover"
+  line: "A plot to kill the Jews of Persia is turned upside down."
+  parts:
+    - { title: "The plot", text: "Haman, the king’s minister, draws lots to pick a day to destroy the Jews.", cites: ["esth|Esth 3:5-11"] }
+    - { title: "Esther", text: "She is the queen, and nobody knows she is Jewish. “If I perish, I perish.”", cites: ["esth|Esth 4:13-16"] }
+    - { title: "Turned around", text: "The day meant for killing becomes a day of feasting, with gifts to friends and to the poor.", cites: ["esth|Esth 9:20-22"] }
+  matters: "Haman is called an Agagite, from the line of the king of Amalek. The week before, Jews read the command to remember what Amalek did."
+  ask: { q: "Where is God?", text: "The Book of Esther never mentions God. Some see a hidden hand in all the lucky accidents. Many scholars think it is a story and not a record, since Persian sources know no Queen Esther.", cites: ["esth|Esth 4:13-16"] }
+  stories: [to-obey-is-better]
+  portions: [beshalach, ki-teitzei]
+  questions: []
+- id: passover
+  name: "Passover"
+  hebrew: "פֶּסַח"
+  means: "Pass over"
+  when: "15 Nisan, in spring, for seven or eight days"
+  line: "The night Israel left Egypt, told again at the table."
+  parts:
+    - { title: "The meal", text: "Eat it quickly, with your shoes on: lamb, flat bread and bitter herbs.", cites: ["exod|Exod 12:8-14"] }
+    - { title: "No time to rise", text: "They left so fast that the dough had no time to rise. So there is no bread made with yeast all week.", cites: ["exod|Exod 12:33-39"] }
+    - { title: "Tell your child", text: "“It is because of that which the LORD did for me when I came forth out of Egypt.”", cites: ["exod|Exod 13:6-10"] }
+  matters: "The Seder says that everyone must see themselves as if they had come out of Egypt. It is a memory you are supposed to have personally."
+  ask: { q: "Was it once two holidays?", text: "Many scholars think a shepherds’ spring lamb and a farmers’ new barley bread were joined, and then tied to the Exodus. The Torah itself often lists them with two names.", cites: ["lev|Lev 23:4-8"] }
+  stories: [out-of-egypt]
+  portions: [bo, beshalach]
+  questions: [was-there-an-exodus]
+- id: shavuot
+  name: "Shavuot"
+  hebrew: "שָׁבוּעוֹת"
+  means: "Weeks"
+  when: "Seven weeks after Passover, in late spring"
+  line: "The wheat harvest, and the day the Torah was given."
+  parts:
+    - { title: "Fifty days", text: "Count seven weeks from Passover, and on the fiftieth day bring two loaves of new bread.", cites: ["lev|Lev 23:15-17"] }
+    - { title: "Sinai", text: "The reading is the thunder on the mountain and the Ten Commandments.", cites: ["exod|Exod 19:16-19"] }
+    - { title: "Ruth", text: "A woman from Moab joins Israel at harvest time and becomes King David’s great-grandmother.", cites: ["ruth|Ruth 1:16-17"] }
+  matters: "Passover is about getting free, and Shavuot is about what you do with it. Counting the days between ties the two together."
+  ask: { q: "Does the Torah say this was the day?", text: "No. It calls Shavuot a harvest festival and never links it to Sinai. The rabbis worked out the date. The Book of Jubilees links it to Noah’s covenant after the flood.", cites: ["jubilees|6:17-18"] }
+  stories: [sinai-and-the-calf]
+  portions: [yitro, emor]
+  questions: []
+- id: tisha-bav
+  name: "Tisha B’Av"
+  hebrew: "תִּשְׁעָה בְּאָב"
+  means: "The 9th of Av"
+  when: "In mid-summer"
+  line: "A fast for the two Temples, both destroyed."
+  parts:
+    - { title: "The first Temple", text: "In 586 BCE Babylon burns Jerusalem and takes its people away.", cites: ["2kgs|2 Kgs 25:8-11"] }
+    - { title: "The second Temple", text: "In 70 CE Rome does it again.", cites: ["josephus-wars|6.252-253"] }
+    - { title: "Lamentations", text: "People sit on the floor and read: “How doth the city sit solitary, that was full of people!”", cites: ["lam|Lam 1:1-3"] }
+  matters: "The end of the Temple could have been the end of the people. The exile in Babylon may be when much of the Torah was finished, and after Rome came the Talmud."
+  ask: { q: "Were both on the same day?", text: "The Bible gives the 7th and the 10th of Av for the first. The rabbis settled on the 9th, and added other disasters to it, starting with the night Israel wept over the spies’ report.", cites: ["num|Num 14:1-4"] }
+  stories: [by-the-rivers-of-babylon, the-temple-falls, the-flood]
+  portions: [shelach, devarim]
+  questions: []

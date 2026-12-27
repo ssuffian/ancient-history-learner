@@ -17,13 +17,15 @@ const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
   <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
 );
 
-export function StoryView({ story, places, sources, before, after, essay, runs }: {
+export function StoryView({ story, places, sources, before, after, essay, runs, read }: {
   story: ReadyStory;
   places: TorahPlace[];
   sources: SourceNames;
   before?: LineStop;
   after?: LineStop;
   essay?: ReactNode;
+  /** The weekly portions and holidays when this story is read. */
+  read?: { portions: { id: string; name: string }[]; holidays: { id: string; name: string }[] };
   /** The text cut into its accounts, for a story that has `strands`. */
   runs?: StrandRun[];
 }) {
@@ -85,6 +87,14 @@ export function StoryView({ story, places, sources, before, after, essay, runs }
             <Link href={`/when-where?story=${story.id}`} className="inline-block text-sm text-lapis underline underline-offset-2">
               See who was alive and what else was happening
             </Link>
+            {read && read.portions.length + read.holidays.length > 0 && (
+              <div className="space-y-1.5">
+                <p className="eyebrow">Read aloud each year</p>
+                <p className="flex flex-wrap gap-x-4 gap-y-1">
+                  {[...read.portions, ...read.holidays].map((x) => <Link key={x.id} href={`/calendar/${x.id}`} className="text-lapis underline underline-offset-2">{x.name}</Link>)}
+                </p>
+              </div>
+            )}
           </div>
         </div>
       </section>

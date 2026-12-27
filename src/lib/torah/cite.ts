@@ -97,7 +97,7 @@ export function citeLabel(sourceId: string, locus?: string, reference?: string):
   if (SHORT[sourceId]) return locus && locus !== "the flood" ? `${SHORT[sourceId]} ${locus}` : SHORT[sourceId].replace(/,$/, "");
   // Scholarly works: "Mark S. Smith, The Early History of God: …" -> "Smith, The Early History of God"
   const [author, title] = (reference ?? sourceId).split(", ");
-  const name = author.split(" and ").map((a) => a.split(" ").at(-1)).join(" and ");
+  const name = author.split(" and ").map((a) => a.replace(/ Jr\.$/, "").split(" ").at(-1)).join(" and ");
   const short = title ? `${name}, ${title.split(/[:(]/)[0].trim()}` : name;
   return locus ? `${short}, ${locus}` : short;
 }

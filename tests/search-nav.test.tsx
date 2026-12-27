@@ -150,6 +150,7 @@ describe("not-found recovery", () => {
 describe("ProfileHeader aka spacing", () => {
   it("reads 'David aka Dawud' with a literal space in textContent", () => {
     const profile: Profile = {
+      appearsAlongside: [],
       id: "david",
       type: "person",
       name: "David",

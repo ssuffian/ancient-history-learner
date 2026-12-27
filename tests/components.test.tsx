@@ -186,6 +186,7 @@ describe("components", () => {
 
   it("ProfileHeader renders the tagline in italic under the title", () => {
     const profile: Profile = {
+      appearsAlongside: [],
       id: "david",
       type: "person",
       name: "David",

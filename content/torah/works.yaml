@@ -1,0 +1,83 @@
+# The ancient works behind the stories: what each one is, who told it, and how we have it.
+- id: "atrahasis"
+  name: "Atrahasis"
+  who: "Babylonia, in what is now southern Iraq"
+  when: "Best copy about 1640 BCE; the story is older"
+  neighbor: "mesopotamians"
+  about:
+    - "A long poem on three clay tablets, in Akkadian, the language of Babylonia. The name is the hero’s and means “very wise.” It is the fullest old version of the flood that survives."
+    - "It starts before there are people. The lesser gods are tired of digging canals, so humans are made to do the work. Humans multiply and make so much noise that Enlil, the chief god, cannot sleep. He sends sickness, drought and hunger, and at last a flood. Another god, Enki, warns Atrahasis, who builds a boat and lives."
+    - "The best copy was signed and dated by the scribe who wrote it. It is about a thousand years older than most estimates for Genesis. A piece of the poem was also found at Ugarit in Syria, much closer to Israel, so the story traveled."
+    - "Genesis has the same outline: people are made, they multiply, a god is troubled, a flood comes, one man is saved, and there is a new beginning. What differs most is the reason."
+  cites: ["atrahasis|Tablet III, the warning", "finkel-2014"]
+- id: "gilgamesh"
+  name: "The Epic of Gilgamesh"
+  who: "Babylonia, in what is now southern Iraq"
+  when: "Poems from about 2100 BCE; the long version took shape by about 1100 BCE; best copies from the 7th century BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "The most famous poem of ancient Iraq. Gilgamesh, king of Uruk, is two-thirds god and treats his people badly. The gods make Enkidu, a wild man, to stand up to him. They become friends. Then Enkidu dies, and Gilgamesh sets out to find a way never to die."
+    - "He travels to the end of the world to meet Uta-napishti, the one man the gods made immortal. That man tells him how it happened, and his story is the flood. It fills most of the eleventh tablet."
+    - "So the flood here is a story inside a story. Its point is that this happened once and will not happen again. Gilgamesh must go home and die like everyone else."
+    - "The best copies come from the library of an Assyrian king at Nineveh, in northern Iraq. People far away knew the poem too. A piece of it was found at Megiddo, in what is now Israel."
+  cites: ["gilgamesh|Tablet XI", "megiddo-gilgamesh"]
+- id: "ark-tablet"
+  name: "The Ark Tablet"
+  who: "Babylonia, in what is now southern Iraq"
+  when: "About 1900–1700 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "A clay tablet about 3,800 years old and small enough to hold in one hand. It is one of the oldest pieces of the flood story known anywhere."
+    - "It has only sixty lines, and most are building instructions. A god tells Atrahasis to draw a circle and build a round boat of coiled rope, covered with pitch. It is a huge version of the coracle, a basket boat used on the rivers of Iraq."
+    - "It also seems to say that the animals went in “two by two.” Before this, that detail was known only from the Bible. The tablet is damaged at that place, and the reading is the translator’s."
+  cites: ["finkel-2014"]
+- id: "berossus"
+  name: "Berossus"
+  who: "Babylon, when Greeks ruled it"
+  when: "About 290–280 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "Berossus was a priest of the god Marduk in Babylon. Alexander the Great had conquered the country, and Greek kings now ruled it. He wrote a history of his people in Greek, so that the new rulers would know how old their country was."
+    - "His flood hero is Xisuthros. That is a Greek spelling of Ziusudra, the hero’s name in the oldest language of Iraq, Sumerian. The story had been told for well over a thousand years by then."
+    - "His book is lost. We have only parts that later writers copied out, some of them Christians who wanted to compare it with Genesis."
+  cites: ["berossus|the flood"]
+- id: "1-enoch"
+  name: "The Book of Enoch"
+  who: "Jews in the land of Israel"
+  when: "The part about the angels: about 300–200 BCE"
+  about:
+    - "A collection of Jewish writings in the name of Enoch, Noah’s great-grandfather. Genesis says of him only that he walked with God, and “God took him.” The writers imagined what he saw in heaven."
+    - "The first part, the Book of the Watchers, grows out of the four verses about the sons of God. It tells how two hundred angels came down, what their giant children did, and how God cleaned the earth."
+    - "Pieces in Aramaic were found among the Dead Sea Scrolls, so it was read in the time of Jesus. The Letter of Jude in the New Testament quotes it. Later, rabbis and most churches left it out. The Ethiopian Orthodox Church kept it as scripture, and the whole book survives only in Ethiopia’s old church language, Ge’ez."
+    - "One part, the Parables, is later than the rest, from around the 1st century BCE or CE. The angels who build the ark are in that part."
+  cites: ["1-enoch|6:1-6", "1-enoch|67:1-3", "jude|Jude 1:14-15"]
+- id: "jubilees"
+  name: "The Book of Jubilees"
+  who: "Jews in the land of Israel"
+  when: "About 150 BCE"
+  about:
+    - "A Jewish retelling of Genesis and the start of Exodus, as told to Moses by an angel. It divides all history into “jubilees” of 49 years, and it gives nearly everything a date."
+    - "The writer wants the stories to have no loose ends. If Genesis leaves a gap, Jubilees fills it. If a law comes later, with Moses, Jubilees shows Noah or Abraham already keeping it."
+    - "Many copies were found among the Dead Sea Scrolls, so the people who kept those scrolls valued it. It is not in the Jewish Bible. The Ethiopian Church keeps it as scripture."
+  cites: ["jubilees|5:1-5", "jubilees|6:17-18"]
+- id: "ugaritic-tablets"
+  name: "The tablets of Ugarit"
+  who: "Ugarit, a city on the coast of Syria"
+  when: "About 1400–1190 BCE"
+  neighbor: "canaanites"
+  about:
+    - "Ugarit was a rich trading city north of Israel. It was destroyed in about 1190 BCE and forgotten, until a farmer’s plow hit a tomb in 1928. Its clay tablets are the best source for the gods of the region before the Bible."
+    - "The chief god is El, an old and wise father. The other gods are his children. The tablets call them “the sons of El.” Baal, the storm god, is the most active of them."
+    - "Hebrew is a close relative of the language of Ugarit. In Hebrew, El also means God, and the “sons of God” in Genesis is almost the same phrase. That is why many scholars think Genesis 6 first meant lesser gods, or members of God’s court."
+    - "No tablet from Ugarit tells the story in Genesis 6. What they share is the name."
+  cites: ["ugaritic-texts|KTU 1.65", "ugaritic-texts|KTU 1.4"]
+- id: "catalogue-of-women"
+  name: "The Catalogue of Women"
+  who: "Greece"
+  when: "Usually dated to the 600s or 500s BCE"
+  about:
+    - "A Greek poem that the ancients believed was by Hesiod. It goes through the families of the heroes, one mother after another. Again and again a god has a child with a human woman, and the child is a hero."
+    - "The whole poem is lost. Pieces of it have been found on papyrus in Egypt."
+    - "One piece comes near the end, when the kings of Greece compete to marry Helen. Zeus is planning to destroy the half-gods, “that the children of the gods should not mate with wretched mortals.” From then on gods and people will live apart. The Trojan War will do the killing."
+    - "It has the same parts as Genesis 6: gods and women, famous heroes, and a decision in heaven that ends it with mass death. Few scholars think one copied the other. They may be cousins, both going back to older stories told around the eastern Mediterranean."
+  cites: ["hesiod-catalogue|the end of the half-gods", "hendel-1987", "melvin-2011"]

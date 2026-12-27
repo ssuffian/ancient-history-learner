@@ -21,7 +21,7 @@
   torah: { text: "His father hopes he will bring comfort from hard work. The sound of the name fits a different word, “rest.”", cites: ["gen|Gen 5:29"] }
   forms:
     - { voice: islamic, form: Nuh, text: "A prophet with a chapter of the Qur’an named after him.", cites: ["quran|Q 71:1-7"] }
-    - { voice: neighbors, form: "Utnapishtim, Atrahasis", text: "Not the same person, but the man with the same part in the Mesopotamian flood stories.", cites: ["gilgamesh|Tablet XI", "atrahasis|Tablet III"] }
+    - { voice: neighbors, from: Babylonia, form: "Utnapishtim, Atrahasis", text: "Not the same person, but the man with the same part in the Mesopotamian flood stories.", cites: ["gilgamesh|Tablet XI", "atrahasis|Tablet III"] }
 - id: ishmael
   name: Ishmael
   person: ishmael

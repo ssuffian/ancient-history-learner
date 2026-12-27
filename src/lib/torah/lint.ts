@@ -16,6 +16,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     for (const f of n.forms) yield { owner: `name "${n.id}" (${f.voice})`, cites: f.cites };
   }
   for (const n of t.neighbors) for (const s of n.says) yield { owner: `neighbor "${n.id}" (${s.title})`, cites: s.cites };
+  for (const w of t.works) yield { owner: `work "${w.id}"`, cites: w.cites };
   for (const q of t.questions) for (const p of q.positions) yield { owner: `question "${q.id}" (${p.title})`, cites: p.cites };
   for (const p of [...t.portions, ...t.holidays]) {
     for (const x of p.parts) yield { owner: `reading "${p.id}" (${x.title})`, cites: x.cites };
@@ -32,6 +33,8 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     for (const c of s.scenes) {
       yield { owner: `${at} (${c.title})`, cites: c.cites };
       for (const a of c.accounts) yield { owner: `${at} (${a.title})`, cites: [...a.cites, ...(a.more?.cites ?? [])] };
+      // "It does not say" needs no source.
+      for (const b of c.brief) if (b.cites.length > 0) yield { owner: `${at} (${c.title}, ${b.teller})`, cites: b.cites };
     }
     if (s.strands) {
       for (const r of s.strands.rows) for (const c of r.cells) yield { owner: `${at} (two accounts, ${r.label})`, cites: c.cites };
@@ -93,6 +96,9 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   unique("person", t.people.map((p) => p.id));
   const places = unique("place", t.places.map((p) => p.id));
   const stories = unique("story", t.stories.map((s) => s.id));
+  const works = unique("work", t.works.map((w) => w.id));
+  for (const w of t.works) if (w.neighbor && !t.neighbors.some((n) => n.id === w.neighbor)) err(`work "${w.id}" neighbor "${w.neighbor}" not found`);
+  unique("glossary word", t.glossary.flatMap((g) => g.match ?? [g.term]));
   unique("name", t.names.map((n) => n.id));
   unique("neighbor", t.neighbors.map((n) => n.id));
   unique("question", t.questions.map((q) => q.id));
@@ -125,6 +131,18 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     for (const w of s.who) need(people as Map<string, unknown>, w.person, `story "${s.id}" person`);
     for (const id of [...s.places, ...s.scenes.flatMap((c) => [c.place, ...c.accounts.map((a) => a.place)])]) need(places, id, `story "${s.id}" place`);
     need(kb.stories, s.essay, `story "${s.id}" essay`);
+    for (const w of [...s.cast, ...s.scenes.flatMap((c) => c.accounts)].flatMap((x) => x.works)) need(works, w, `story "${s.id}" work`);
+    if (s.cast.length > 0) for (const c of s.scenes) {
+      // Everyone in the cast is heard at every step, in the same order.
+      const heard = c.accounts.map((a) => s.cast.findIndex((m) => m.id === a.teller && m.voice === a.voice));
+      if (heard.some((x, i) => x < 0 || x < (heard[i - 1] ?? 0))) err(`story "${s.id}" (${c.title}) has a teller outside the cast or out of order`);
+      for (const m of s.cast) {
+        const times = Number(c.accounts.some((a) => a.teller === m.id)) + c.brief.filter((b) => b.teller === m.id).length;
+        if (times !== 1) err(`story "${s.id}" (${c.title}) should hear "${m.id}" once, in full or in brief`);
+      }
+    }
+    for (const x of [...s.retellings, ...(s.compare?.texts ?? []), ...(s.fuller ? [s.fuller] : [])])
+      if (x.voice === "neighbors" && !x.from) err(`story "${s.id}" does not say which neighbor`);
     for (const r of s.compare?.rows ?? [])
       if (r.cells.length !== s.compare!.texts.length) err(`story "${s.id}" compares "${r.label}" with ${r.cells.length} cells for ${s.compare!.texts.length} texts`);
     unique(`${s.id} retelling`, s.retellings.map((r) => r.voice));
@@ -150,6 +168,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   for (const q of t.questions) {
     need(kb.stories, q.essay, `question "${q.id}" essay`);
     for (const s of q.stories) need(stories, s, `question "${q.id}" story`);
+    for (const p of q.positions) if (p.voice === "neighbors" && !p.from) err(`question "${q.id}" does not say which neighbor`);
   }
   for (const p of t.places)
     if ((p.lat === undefined || p.lng === undefined) && p.candidates.length === 0)

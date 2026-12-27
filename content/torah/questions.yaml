@@ -17,7 +17,7 @@
   positions:
     - { voice: torah, title: The event everything rests on, text: "The Torah counts 600,000 men on foot, besides children. God is introduced at Sinai as the one “who brought you out of the land of Egypt.”", cites: ["exod|Exod 12:37", "exod|Exod 20:2"] }
     - { voice: jewish, title: A memory to live inside, text: "At the Passover meal the question is less whether it happened then than whether you see yourself as having been there.", cites: ["mishnah|Pesachim 10:5"] }
-    - { voice: neighbors, title: Egypt is silent, text: "No known Egyptian text describes it. About 1208 BCE an Egyptian king does mention Israel, already in Canaan.", cites: [merneptah-stele] }
+    - { voice: neighbors, from: Egypt, title: Egypt is silent, text: "No known Egyptian text describes it. About 1208 BCE an Egyptian king does mention Israel, already in Canaan.", cites: [merneptah-stele] }
     - { voice: scholars, title: Probably not as told, text: "Sinai has been searched and no trace of a huge camp has been found. The highland villages of early Israel look local. On this view the story took shape much later.", cites: [finkelstein-silberman-2001] }
     - { voice: scholars, title: Perhaps a smaller escape, text: "Several details fit Egypt well: the city of Rameses, foreign workers in the Delta, and Egyptian names such as Moses. And nations do not usually invent a past as slaves.", cites: [hoffmeier-1996, "exod|Exod 1:11"] }
 - id: is-the-flood-older
@@ -27,7 +27,7 @@
   stories: [the-flood]
   positions:
     - { voice: torah, title: Told as the start of everyone’s story, text: "Genesis presents the flood as the history of all peoples, long before there was an Israel.", cites: ["gen|Gen 9:18-19"] }
-    - { voice: neighbors, title: The older copies, text: "A copy of Atrahasis from about the 17th century BCE has the warning, the boat, the animals and the sacrifice. The version in Gilgamesh adds the birds and the mountain.", cites: ["atrahasis|Tablet III", "gilgamesh|Tablet XI"] }
+    - { voice: neighbors, from: Babylonia, title: The older copies, text: "A copy of Atrahasis from about the 17th century BCE has the warning, the boat, the animals and the sacrifice. The version in Gilgamesh adds the birds and the mountain.", cites: ["atrahasis|Tablet III", "gilgamesh|Tablet XI"] }
     - { voice: scholars, title: "Same plot, new meaning", text: "The details are too close to be chance. What changes is the reason. Many gods annoyed by noise become one God grieved by violence, and the ending becomes a promise.", cites: [finkel-2014, "gen|Gen 6:11-13", "gen|Gen 9:11"] }
     - { voice: islamic, title: "One true event, retold", text: "The Qur’an presents the story as knowledge given by revelation, not learned from other peoples.", cites: ["quran|Q 11:49"] }
 - id: how-did-el-become-god
@@ -39,6 +39,6 @@
   positions:
     - { voice: torah, title: "One God, more than one name", text: "Abraham meets a priest of El Elyon, “God Most High,” and says this is the LORD. God later tells Moses that Abraham knew him as El Shaddai, and not by the name LORD.", cites: ["gen|Gen 14:18-22", "exod|Exod 6:2-3"] }
     - { voice: jewish, title: Names for different sides, text: "In rabbinic tradition the names show different sides of the one God: mercy in one, justice in another.", cites: ["genesis-rabbah|33:3"] }
-    - { voice: neighbors, title: El before Israel, text: "At Ugarit, El is the aged father of the gods, with Asherah beside him. Baal, the storm god, is the active younger power.", cites: ["ugaritic-texts|KTU 1.4"] }
+    - { voice: neighbors, from: "Ugarit, in Syria", title: El before Israel, text: "At Ugarit, El is the aged father of the gods, with Asherah beside him. Baal, the storm god, is the active younger power.", cites: ["ugaritic-texts|KTU 1.4"] }
     - { voice: scholars, title: Two become one, text: "The Bible attacks Baal and never attacks El. Israel’s own name contains El, not the LORD. Many scholars conclude that the LORD was first worshipped in the south and was later identified with El.", cites: [smith-2002, cross-1973] }
     - { voice: scholars, title: When there was only one, text: "“You shall have no other gods before me” asks for loyalty and does not say other gods are unreal. A flat statement that there is no other God comes clearly in Isaiah, around the exile.", cites: [smith-2002, "exod|Exod 20:3", "isa|Isa 45:5"] }

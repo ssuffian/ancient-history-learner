@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Words } from "@/components/torah/Words";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import type { ReactNode } from "react";
@@ -69,7 +70,7 @@ export default async function ReadingPage({ params }: Props) {
           {r.parts.map((p) => (
             <li key={p.title} className="space-y-2 border-t-2 border-bronze pt-3">
               <h3 className="font-display text-xl font-semibold">{p.title}</h3>
-              <p className="font-prose text-lg leading-relaxed">{p.text}</p>
+              <p className="font-prose text-lg leading-relaxed"><Words text={p.text} /></p>
               <Cites cites={p.cites} sources={sources} />
             </li>
           ))}
@@ -84,7 +85,7 @@ export default async function ReadingPage({ params }: Props) {
       <section aria-labelledby="ask" className="max-w-2xl space-y-3">
         <h2 id="ask" className="eyebrow">To talk about</h2>
         <h3 className={H2}>{r.ask.q}</h3>
-        <p className="font-prose text-lg leading-relaxed">{r.ask.text}</p>
+        <p className="font-prose text-lg leading-relaxed"><Words text={r.ask.text} /></p>
         <Cites cites={r.ask.cites} sources={sources} />
       </section>
 

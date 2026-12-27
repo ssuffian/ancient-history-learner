@@ -5,6 +5,7 @@ import { Positions } from "./Positions";
 import { ShownFor } from "./ShownFor";
 import { StrandReader } from "./StrandReader";
 import { VoiceMark } from "./VoiceMark";
+import { Words } from "./Words";
 
 const LINE = "border-[var(--limestone-line)]";
 const H2 = "font-display text-2xl font-semibold tracking-tight";
@@ -36,7 +37,7 @@ export function TwoAccounts({ strands, runs, sources }: { strands: NonNullable<R
                 {r.cells.map((c, i) => (
                   <div key={strands.accounts[i].id} className={`space-y-1 border-l-2 pl-3 ${i === 0 ? "border-lapis" : "border-bronze"}`}>
                     <p className="text-sm text-foreground/70 sm:sr-only">{strands.accounts[i].name}</p>
-                    <p className="leading-relaxed">{c.text}</p>
+                    <p className="leading-relaxed"><Words text={c.text} /></p>
                     <Cites cites={c.cites} sources={sources} />
                   </div>
                 ))}
@@ -61,7 +62,7 @@ export function Written({ written, sources }: { written: NonNullable<ReadyStory[
     <section aria-labelledby="written" className="space-y-8">
       <div className="max-w-2xl space-y-3">
         <h2 id="written" className={`${H2} scroll-mt-6`}>When it was written, and why</h2>
-        <p className="font-prose text-lg leading-relaxed">{written.short}</p>
+        <p className="font-prose text-lg leading-relaxed"><Words text={written.short} /></p>
       </div>
       <ol className="max-w-3xl border-l-2 border-bronze">
         {written.line.map((s) => (
@@ -69,7 +70,7 @@ export function Written({ written, sources }: { written: NonNullable<ReadyStory[
             <p className="text-sm text-foreground/70 sm:pt-0.5">{s.when}</p>
             <div className="space-y-1">
               <h3 className="font-semibold">{s.title}</h3>
-              <p className="leading-relaxed text-foreground/85">{s.text}</p>
+              <p className="leading-relaxed text-foreground/85"><Words text={s.text} /></p>
               <Cites cites={s.cites} sources={sources} />
             </div>
           </li>
@@ -85,7 +86,7 @@ export function Written({ written, sources }: { written: NonNullable<ReadyStory[
           {written.clues.map((c) => (
             <li key={c.title} className={`space-y-1.5 border-t pt-3 ${LINE}`}>
               <h4 className="font-semibold">{c.title}</h4>
-              <p className="leading-relaxed text-foreground/85">{c.text}</p>
+              <p className="leading-relaxed text-foreground/85"><Words text={c.text} /></p>
               <Cites cites={c.cites} sources={sources} />
             </li>
           ))}
@@ -110,8 +111,8 @@ export function Compare({ compare, sources }: { compare: NonNullable<ReadyStory[
                 {compare.texts.map((t, i) => {
                   const cell = (
                     <div className="space-y-1 border-l-2 pl-3" style={{ borderColor: `var(--voice-${t.voice})` }}>
-                      <dt className="text-sm text-foreground/70">{t.name}</dt>
-                      <dd className="space-y-1.5"><p className="leading-relaxed">{r.cells[i].text}</p><Cites cites={r.cells[i].cites} sources={sources} /></dd>
+                      <dt className="text-sm text-foreground/70">{t.from ? `${t.from}: ${t.name}` : t.name}</dt>
+                      <dd className="space-y-1.5"><p className="leading-relaxed"><Words text={r.cells[i].text} /></p><Cites cites={r.cells[i].cites} sources={sources} /></dd>
                     </div>
                   );
                   return t.voice === "torah" ? <div key={t.name}>{cell}</div> : <ShownFor key={t.name} voices={[t.voice]}>{cell}</ShownFor>;
@@ -133,15 +134,15 @@ export function Fuller({ fuller, sources }: { fuller: NonNullable<ReadyStory["fu
       <section aria-labelledby="fuller" className="space-y-6">
         <div className="max-w-2xl space-y-3">
           <h2 id="fuller" className={H2}>{fuller.title}</h2>
-          <VoiceMark voice={fuller.voice} />
-          <p className="font-prose text-lg leading-relaxed">{fuller.intro}</p>
+          <VoiceMark voice={fuller.voice} from={fuller.from} />
+          <p className="font-prose text-lg leading-relaxed"><Words text={fuller.intro} /></p>
         </div>
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:gap-14">
           <div className="space-y-6">
             {fuller.parts.map((p) => (
               <div key={p.title} className="space-y-1.5">
                 <h3 className="font-display text-lg font-semibold">{p.title}</h3>
-                <p className="font-prose text-lg leading-relaxed">{p.text}</p>
+                <p className="font-prose text-lg leading-relaxed"><Words text={p.text} /></p>
                 <Cites cites={p.cites} sources={sources} />
               </div>
             ))}
@@ -154,7 +155,7 @@ export function Fuller({ fuller, sources }: { fuller: NonNullable<ReadyStory["fu
                   <li key={v.name} className="space-y-1 py-3">
                     <p className="text-sm text-foreground/70">{v.when}</p>
                     <p className="font-semibold">{v.name}</p>
-                    <p className="text-sm leading-relaxed text-foreground/85">{v.text}</p>
+                    <p className="text-sm leading-relaxed text-foreground/85"><Words text={v.text} /></p>
                     <Cites cites={v.cites} sources={sources} />
                   </li>
                 ))}

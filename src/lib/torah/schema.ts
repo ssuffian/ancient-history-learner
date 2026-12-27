@@ -8,6 +8,8 @@ const VoiceEnum = z.enum(VOICES);
 
 /** Written as "source" or "source|passage" in YAML. */
 const Cites = z.array(z.string().transform(parseCite)).default([]);
+/** Which neighbor, for the voice "neighbors". */
+const From = z.string().optional();
 const Sourced = z.object({ text: z.string(), cites: Cites });
 
 export const TorahPerson = z.object({
@@ -47,6 +49,10 @@ export type TorahPlace = z.infer<typeof TorahPlace>;
 
 /** What one teller adds at one step of a story, and where it happens if they say. */
 const Account = z.object({
+  /** The member of the story's cast who tells it, and the ancient works it comes from. */
+  teller: z.string().optional(), works: z.array(z.string()).default([]),
+  /** Set when this is something scholars work out, not a text anyone has: says what kind. */
+  theory: z.string().optional(),
   voice: VoiceEnum.exclude(["torah"]), title: z.string(), text: z.string(), place: z.string().optional(), cites: Cites,
   /** One short paragraph, always shown: what this telling changes. */
   matters: z.string().optional(),
@@ -106,14 +112,19 @@ export const ReadyStory = z.object({
     caution: z.string(),
   }).optional(),
   meanwhile: z.array(z.object({ who: z.string(), text: z.string(), cites: Cites })).default([]),
+  /** Everyone who is heard at each step, in the order they are heard. */
+  cast: z.array(z.object({ id: z.string(), voice: VoiceEnum.exclude(["torah"]), name: z.string(), when: z.string(), line: z.string(), works: z.array(z.string()).default([]) })).default([]),
   scenes: z.array(z.object({
     title: z.string(), text: z.string(), place: z.string().optional(),
     /** The caption under the map while this step is being read. */
     where: z.string().optional(),
     cites: Cites, accounts: z.array(Account).default([]),
+    /** One line each for tellers with little or nothing to say at this step. */
+    brief: z.array(z.object({ teller: z.string(), text: z.string(), cites: Cites })).default([]),
   })).min(3).max(9),
   retellings: z.array(z.object({
     voice: VoiceEnum.exclude(["torah"]),
+    from: From,
     title: z.string(),
     same: z.string(),
     different: z.string(),
@@ -122,12 +133,12 @@ export const ReadyStory = z.object({
   strands: Strands.optional(),
   /** The same questions put to several texts. */
   compare: z.object({
-    texts: z.array(z.object({ voice: VoiceEnum, name: z.string(), when: z.string() })).min(2),
+    texts: z.array(z.object({ voice: VoiceEnum, from: From, name: z.string(), when: z.string() })).min(2),
     rows: z.array(z.object({ label: z.string(), cells: z.array(Sourced) })).min(1),
   }).optional(),
   /** One other telling, from start to finish. */
   fuller: z.object({
-    voice: VoiceEnum, title: z.string(), intro: z.string(),
+    voice: VoiceEnum, from: From, title: z.string(), intro: z.string(),
     parts: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).min(2),
     versions: z.array(z.object({ when: z.string(), name: z.string(), text: z.string(), cites: Cites })).default([]),
   }).optional(),
@@ -163,7 +174,7 @@ export const TorahName = z.object({
   former: z.string().optional(),
   torah: Sourced,
   scholars: Sourced.optional(),
-  forms: z.array(z.object({ voice: VoiceEnum.exclude(["torah"]), form: z.string(), text: z.string(), cites: Cites })).default([]),
+  forms: z.array(z.object({ voice: VoiceEnum.exclude(["torah"]), from: From, form: z.string(), text: z.string(), cites: Cites })).default([]),
 });
 export type TorahName = z.infer<typeof TorahName>;
 
@@ -179,6 +190,19 @@ export const Neighbor = z.object({
 });
 export type Neighbor = z.infer<typeof Neighbor>;
 
+/** An ancient work, or a set of tablets, that a telling comes from. */
+export const Work = z.object({
+  id: z.string(), name: z.string(), who: z.string(), when: z.string(),
+  /** Id of the people in neighbors.yaml it belongs to. */
+  neighbor: z.string().optional(),
+  about: z.array(z.string()).min(1), cites: Cites,
+});
+export type Work = z.infer<typeof Work>;
+
+/** A word readers can tap. `match` lists the spellings to look for; the term itself if left out. */
+export const Word = z.object({ term: z.string(), match: z.array(z.string()).optional(), text: z.string() });
+export type Word = z.infer<typeof Word>;
+
 export const SETTLED = ["widely agreed", "debated", "cannot be known", "a matter of faith"] as const;
 export const Question = z.object({
   id: z.string(),
@@ -187,7 +211,7 @@ export const Question = z.object({
   settled: z.enum(SETTLED),
   stories: z.array(z.string()).default([]),
   essay: z.string().optional(),
-  positions: z.array(z.object({ voice: VoiceEnum, title: z.string(), text: z.string(), cites: Cites })).min(2),
+  positions: z.array(z.object({ voice: VoiceEnum, from: From, title: z.string(), text: z.string(), cites: Cites })).min(2),
 });
 export type Question = z.infer<typeof Question>;
 
@@ -225,6 +249,8 @@ export const Calendar = z.object({
 export type Calendar = z.infer<typeof Calendar>;
 
 export interface Torah {
+  works: Work[];
+  glossary: Word[];
   portions: Portion[];
   holidays: Holiday[];
   calendar: Calendar;

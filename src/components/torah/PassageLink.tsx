@@ -4,6 +4,7 @@ import { useEffect, useState, type MouseEvent } from "react";
 import Image from "next/image";
 import type { PassageView } from "@/lib/torah/passages";
 import { Modal } from "./Modal";
+import { Words } from "./Words";
 
 const seen = new Map<string, PassageView>();
 
@@ -28,13 +29,13 @@ function Passage({ cite, href }: { cite: string; href?: string }) {
   const words = view.lines.length > 0;
   return (
     <div className="space-y-5">
-      {view.about && <p className="leading-relaxed text-foreground/85">{view.about}</p>}
+      {view.about && <p className="leading-relaxed text-foreground/85"><Words text={view.about} /></p>}
       {words ? (
         <ol className="space-y-4 border-l-2 border-bronze pl-4">
           {view.lines.map((l, i) => (
             <li key={i} className="space-y-1.5">
               <p className="font-prose text-lg leading-relaxed">
-                {l.n && <span className="mr-2 align-[0.1em] font-sans text-xs text-foreground/65">{l.n}</span>}{l.text}
+                {l.n && <span className="mr-2 align-[0.1em] font-sans text-xs text-foreground/65">{l.n}</span>}<Words text={l.text} />
               </p>
               {l.original && <p lang={lang} dir="rtl" className="text-lg leading-loose text-foreground/80">{l.original}</p>}
             </li>

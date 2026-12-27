@@ -2,19 +2,21 @@
 
 import { useEffect, useRef, useState } from "react";
 import { MapPin } from "lucide-react";
-import type { ReadyStory, TorahPlace } from "@/lib/torah/schema";
+import type { ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
 import { shows } from "@/lib/torah/voices";
 import { useVoice } from "@/lib/torah/voice-store";
+import { cn } from "@/lib/utils";
 import { AccountMore } from "./AccountMore";
 import { Cites, type SourceNames } from "./Cites";
 import { NearEastMap } from "./NearEastMap";
 import { VoiceMark } from "./VoiceMark";
+import { Words } from "./Words";
 
 /** What is being read: a step of the story, or one teller's addition to it. */
 interface Beat { scene: number; account?: number; place?: string }
 
 /** The story in steps, with what other tellers add at each. The map follows the part in view. */
-export function Scenes({ story, places, sources }: { story: ReadyStory; places: TorahPlace[]; sources: SourceNames }) {
+export function Scenes({ story, places, sources, works = [] }: { story: ReadyStory; places: TorahPlace[]; sources: SourceNames; works?: Work[] }) {
   const filter = useVoice();
   const [beat, setBeat] = useState<Beat>({ scene: 0 });
   const list = useRef<HTMLOListElement>(null);
@@ -37,6 +39,8 @@ export function Scenes({ story, places, sources }: { story: ReadyStory; places: 
     return () => seen.disconnect();
   }, [filter]);
 
+  const brief = (s: ReadyStory["scenes"][number]) =>
+    story.cast.flatMap((m) => (shows(filter, m.voice) ? s.brief.filter((b) => b.teller === m.id).map((b) => ({ ...b, voice: m.voice, name: m.name })) : []));
   const visible = story.scenes.map((s) => s.accounts.filter((a) => shows(filter, a.voice)));
   const spots = story.scenes.map((s, i) => [s.place, ...visible[i].map((a) => a.place)].filter((p) => p !== undefined));
   const used = new Set(spots.flat());
@@ -49,6 +53,13 @@ export function Scenes({ story, places, sources }: { story: ReadyStory; places: 
   // The first step always shows the whole region. A step with no place keeps the view before it.
   const near = beat.scene === 0 ? [] : spots.slice(1, beat.scene + 1).findLast((s) => s.length > 0) ?? [];
   const told = beat.place === undefined && account?.place === undefined ? scene.where : undefined;
+
+  /** The teller's name, and for a neighbor the work it comes from: "Babylonia: Atrahasis". */
+  const from = (a: ReadyStory["scenes"][number]["accounts"][number]) => {
+    const name = story.cast.find((m) => m.id === a.teller)?.name;
+    const titles = works.filter((w) => a.works.includes(w.id)).map((w) => w.name.replace(/^The /, "")).join(" and ");
+    return name && a.voice === "neighbors" && titles ? `${name}: ${titles}` : name;
+  };
 
   const Pin = ({ id, at }: { id?: string; at: Beat }) => {
     const p = places.find((x) => x.id === id);
@@ -74,7 +85,8 @@ export function Scenes({ story, places, sources }: { story: ReadyStory; places: 
             <div className="space-y-6">
               <div data-scene={i} className="space-y-2">
                 <h3 className="font-display text-xl font-semibold tracking-tight">{s.title}</h3>
-                <p className="font-prose text-lg leading-relaxed">{s.text}</p>
+                {story.cast.length > 0 && <VoiceMark voice="torah" from="The Torah" />}
+                <p className="font-prose text-lg leading-relaxed"><Words text={s.text} /></p>
                 <Pin id={s.place} at={{ scene: i }} />
                 <Cites cites={s.cites} sources={sources} />
               </div>
@@ -83,20 +95,31 @@ export function Scenes({ story, places, sources }: { story: ReadyStory; places: 
                   {visible[i].map((a) => {
                     const n = s.accounts.indexOf(a);
                     return (
-                      <li key={a.title} data-scene={i} data-account={n} className="space-y-1.5 border-l-2 pl-4" style={{ borderColor: `var(--voice-${a.voice})` }}>
+                      <li key={a.title} data-scene={i} data-account={n} className={cn("space-y-1.5 border-l-2 pl-4", a.theory && "border-dashed")} style={{ borderColor: `var(--voice-${a.voice})` }}>
                         <div className="flex flex-wrap items-center gap-x-4">
-                          <VoiceMark voice={a.voice} />
+                          <VoiceMark voice={a.voice} from={from(a)} />
                           <Pin id={a.place} at={{ scene: i, account: n }} />
                         </div>
+                        {a.theory && <p className="text-sm text-foreground/70"><strong className="font-semibold">Theory:</strong> {a.theory.toLowerCase()}</p>}
                         <h4 className="font-semibold">{a.title}</h4>
-                        <p className="leading-relaxed text-foreground/85">{a.text}</p>
-                        {a.matters && <p className="leading-relaxed text-foreground/85"><strong className="font-semibold text-foreground">Why it matters: </strong>{a.matters}</p>}
-                        <AccountMore account={a} sources={sources} />
+                        <p className="leading-relaxed text-foreground/85"><Words text={a.text} /></p>
+                        {a.matters && <p className="leading-relaxed text-foreground/85"><strong className="font-semibold text-foreground">Why it matters: </strong><Words text={a.matters} /></p>}
+                        <AccountMore account={a} from={from(a)} sources={sources} works={works} />
                         <Cites cites={a.cites} sources={sources} />
                       </li>
                     );
                   })}
                 </ul>
+              )}
+              {brief(s).length > 0 && (
+                <dl aria-label={`In brief on “${s.title}”`} className="space-y-3 border-t border-[var(--limestone-line)] pt-4 text-sm leading-relaxed">
+                  {brief(s).map((b) => (
+                    <div key={b.teller} className="space-y-1">
+                      <dt><VoiceMark voice={b.voice} from={b.name} /></dt>
+                      <dd className="space-y-1 text-foreground/80"><p><Words text={b.text} /></p><Cites cites={b.cites} sources={sources} /></dd>
+                    </div>
+                  ))}
+                </dl>
               )}
             </div>
           </li>

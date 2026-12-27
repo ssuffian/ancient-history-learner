@@ -103,11 +103,11 @@ async function gilgamesh(_: string, locus: string): Promise<Passage> {
   };
 }
 
-function reader(source: string) {
+function reader(source: string, locus?: string) {
   if (HEBREW[source]) return hebrewBible;
   if (NEW_TESTAMENT[source]) return newTestament;
   if (source === "quran") return quran;
-  if (source === "gilgamesh") return gilgamesh;
+  if (source === "gilgamesh") return locus?.startsWith("Tablet XI") ? gilgamesh : undefined; // only XI is kept here
   return RABBINIC[source] ? rabbinic : undefined;
 }
 
@@ -120,7 +120,7 @@ async function main() {
   const work = async () => {
     for (let raw = queue.shift(); raw; raw = queue.shift()) {
       const { sourceId, locus } = parseCite(raw);
-      const read = reader(sourceId);
+      const read = reader(sourceId, locus);
       if (old[raw]) got[raw] = old[raw];
       else if (read && locus) {
         try {

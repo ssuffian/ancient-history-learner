@@ -14,6 +14,7 @@ const NAV: { href: string; label: string }[] = [
   { href: "/neighbors", label: "Neighbors" },
   { href: "/questions", label: "Questions" },
   { href: "/tellers", label: "The tellers" },
+  { href: "/glossary", label: "Glossary" },
 ];
 
 /** Ask the always-mounted SearchPalette (in the root layout) to open. */

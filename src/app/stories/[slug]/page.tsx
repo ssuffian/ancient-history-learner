@@ -52,6 +52,7 @@ async function torahStory(slug: string) {
       story={story}
       places={story.places.map((id) => torah.places.find((p) => p.id === id)!)}
       sources={sources}
+      works={torah.works}
       {...(await neighbors(slug))}
       runs={await storyRuns(story)}
       essay={essay && <MDXRemote source={essay} />}

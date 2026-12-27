@@ -74,7 +74,7 @@ about:
   wenham-1978:
     about: "An article arguing that the flood story is one careful, mirror-shaped composition."
   finkel-2014:
-    about: "By a curator of cuneiform at the British Museum. It publishes the Ark Tablet, and argues that Judeans met the story in Babylon."
+    about: "By a curator of cuneiform at the British Museum. It translates the Ark Tablet, which is about 3,800 years old, and argues that Judeans met the story in Babylon."
   crawford-1991:
     about: "An introduction to the archaeology of early Iraq. It discusses the flood layers at Shuruppak, Uruk and Kish."
   2kgs:
@@ -132,6 +132,12 @@ about:
       href: "https://commons.wikimedia.org/wiki/File:The_Structure_Claimed_to_be_the_Noah%27s_Ark_near_the_Mount_Ararat_in_Turkey.jpg"
   goldenberg-2003:
     about: "A history of how a curse on Canaan was turned into a defense of slavery."
+  hendel-1987:
+    about: "It argues that the marriages of gods and women were once the reason for the flood, and compares them with a Greek poem about the Trojan War."
+  melvin-2011:
+    about: "It reviews the ideas about an older story behind Genesis 6, doubts the link to the flood, and argues for one with Gilgamesh."
+  hesiod-catalogue:
+    about: "A Greek poem about the women who had children with gods. Only pieces survive, most of them on papyrus."
 passages:
   "atrahasis|Tablet I, the strike":
     edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
@@ -311,3 +317,61 @@ passages:
       - { n: "5:3", text: "And God looked upon the earth, and behold it was corrupt, and all flesh had corrupted its orders, and all that were upon the earth had wrought all manner of evil before His eyes." }
       - { n: "5:4", text: "And He said that He would destroy man and all flesh upon the face of the earth which He had created." }
       - { n: "5:5", text: "But Noah found grace before the eyes of the Lord." }
+  "jubilees|5:21-22":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/5.htm"
+    lines:
+      - { n: "5:21", text: "beasts, and fowls of the air, and that which moveth on the earth. And He commanded Noah to make him an ark, that he might save himself from the waters of the flood." }
+      - { n: "5:22", text: "And Noah made the ark in all respects as He commanded him, in the twenty-seventh jubilee of years, in the fifth week in the fifth year (on the new moon of the first month). [1307 A.M.]" }
+  "jubilees|5:23":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/5.htm"
+    lines:
+      - { n: "5:23", text: "And he entered in the sixth (year) thereof, [1308 A.M.] in the second month, on the new moon of the second month, till the sixteenth; and he entered, and all that we brought to him, into the ark, and the Lord closed it from without on the seventeenth evening." }
+  "jubilees|5:24-27":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/5.htm"
+    lines:
+      - { n: "5:24", text: "And the Lord opened seven flood-gates of heaven, And the mouths of the fountains of the great deep, seven mouths in number." }
+      - { n: "5:25", text: "And the flood-gates began to pour down water from the heaven forty days and forty nights, And the fountains of the deep also sent up waters, until the whole world was full of water." }
+      - { n: "5:26", text: "And the waters increased upon the earth: Fifteen cubits did the waters rise above all the high mountains, And the ark was lift up above the earth, And it moved upon the face of the waters." }
+      - { n: "5:27", text: "And the water prevailed on the face of the earth five months -one hundred and fifty days." }
+  "jubilees|5:29-32":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/5.htm"
+    lines:
+      - { n: "5:29", text: "And (on the new moon) in the fourth month the fountains of the great deep were closed and the flood-gates of heaven were restrained; and on the new moon of the seventh month all the mouths of the abysses of the earth were opened, and the water began to descend into the deep below." }
+      - { n: "5:30", text: "And on the new moon of the tenth month the tops of the mountains were seen, and on the new moon of the first month the earth became visible." }
+      - { n: "5:31", text: "And the waters disappeared from above the earth in the fifth week in the seventh year [1309 A.M.] thereof, and on the seventeenth day in the second month the earth was dry." }
+      - { n: "5:32", text: "And on the twenty-seventh thereof he opened the ark, and sent forth from it beasts, and cattle, and birds, and every moving thing." }
+  "jubilees|7:1-6":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/7.htm"
+    lines:
+      - { n: "7:1", text: "And in the seventh week in the first year [1317 A.M.] thereof, in this jubilee, Noah planted vines on the mountain on which the ark had rested, named Lubar, one of the Ararat Mountains, and they produced fruit in the fourth year, [1320 A.M.] and he guarded their fruit, and gathered it in this year in the seventh month." }
+      - { n: "7:2", text: "And he made wine therefrom and put it into a vessel, and kept it until the fifth year, [1321 A.M.] until the first day, on the new moon of the first month." }
+      - { n: "7:3", text: "And he celebrated with joy the day of this feast, and he made a burnt sacrifice unto the Lord, one young ox and one ram, and seven sheep, each a year old, and a kid of the goats, that he might make atonement thereby for himself and his sons." }
+      - { n: "7:4", text: "And he prepared the kid first, and placed some of its blood on the flesh that was on the altar which he had made, and all the fat he laid on the altar where he made the burnt sacrifice, and the ox and the ram and the sheep, and he laid all their flesh upon the altar." }
+      - { n: "7:5", text: "And he placed all their offerings mingled with oil upon it, and afterwards he sprinkled wine on the fire which he had previously made on the altar, and he placed incense on the altar and caused a sweet savour to ascend acceptable before the Lord his God." }
+      - { n: "7:6", text: "And he rejoiced and drank of this wine, he and his children with joy." }
+  "1-enoch|67:1-3":
+    edition: "Translation: R. H. Charles, 1917 (public domain)."
+    link: "https://pseudepigrapha.com/pseudepigrapha/enoch.htm"
+    lines:
+      - { n: "67:1", text: "And in those days the word of God came unto me, and He said unto me: ' Noah, thy lot has come Up before Me, a lot without blame, a lot of love and uprightness." }
+      - { n: "67:2", text: "And now the angels are making a wooden (building), and when they have completed that task I will place My hand upon it and preserve it, and there shall come forth from it the seed of life, and a change shall set in so that the earth will not remain without inhabitant." }
+      - { n: "67:3", text: "And I will make fast thy sed before me for ever and ever, and I will spread abroad those who dwell with thee: it shall not be unfruitful on the face of the earth, but it shall be blessed and multiply on the earth in the name of the Lord.'" }
+  "hesiod-catalogue|the end of the half-gods":
+    edition: "Translation: H. G. Evelyn-White, 1914 (public domain)."
+    link: "https://www.theoi.com/Text/HesiodCatalogues.html"
+    lines:
+      - { text: "Now all the gods were divided through strife; for at that very time Zeus who thunders on high was meditating marvellous deeds, even to mingle storm and tempest over the boundless earth, and already he was hastening to make an utter end of the race of mortal men, declaring that he would destroy the lives of the demi-gods, that the children of the gods should not mate with wretched mortals, seeing their fate with their own eyes; but that the blessed gods henceforth even as aforetime should have their living and their habitations apart from men. But on those who were born of immortals and of mankind verily Zeus laid toil and sorrow upon sorrow." }
+  "gilgamesh|Tablet I":
+    note: "The poem introduces Gilgamesh as two-thirds god and one-third human. His people complain that he leaves no girl to her mother and no bride to her young man. The translation is still in copyright, so read it at the link."
+    link: "http://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab1.htm"
+  "gilgamesh|Tablet II":
+    note: "A young man on his way to a wedding tells Enkidu the king’s custom: Gilgamesh lies with the bride first, and the husband afterward. Enkidu blocks his way and they fight. The translation is still in copyright, so read it at the link."
+    link: "http://www.ancienttexts.org/library/mesopotamian/gilgamesh/tab2.htm"
+  "ugaritic-texts|KTU 1.65":
+    note: "A short tablet, perhaps a scribe’s practice piece. It repeats the Ugaritic words bn il, “sons of El” or “sons of the gods,” three times in a row. The Hebrew of Genesis 6 has bene ha-elohim."
+    link: "https://en.wikipedia.org/wiki/Sons_of_God"

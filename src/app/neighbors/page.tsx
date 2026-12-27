@@ -21,7 +21,7 @@ export default async function NeighborsPage() {
               <p className="text-sm text-foreground/70">{n.where}</p>
               <p className="max-w-2xl font-prose text-lg leading-relaxed">{n.line}</p>
             </div>
-            <Positions items={n.says} sources={sources} />
+            <Positions items={n.says.map((x) => (x.voice === "neighbors" ? { ...x, from: n.name } : x))} sources={sources} />
             <p className="flex flex-wrap gap-x-6 gap-y-1 text-sm">
               {n.ancestor && <span>Ancestor: <Link href={`/tree?person=${n.ancestor}`} className="text-lapis underline underline-offset-2">{person(n.ancestor).name}</Link></span>}
               {torah.stories.filter((s) => n.stories.includes(s.id)).map((s) =>

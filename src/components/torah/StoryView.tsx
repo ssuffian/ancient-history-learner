@@ -1,9 +1,10 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import type { ReadyStory, TorahPlace } from "@/lib/torah/schema";
+import type { ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
 import type { LineStop } from "@/lib/torah/line";
 import type { StrandRun } from "@/lib/torah/strands";
 import { Basis } from "./Basis";
+import { Cast } from "./Cast";
 import { Cites, type SourceNames } from "./Cites";
 import { Compare, Debates, Fuller, TwoAccounts, Written } from "./Deeper";
 import { PlaceList } from "./PlaceList";
@@ -12,15 +13,17 @@ import { StoryNeighbors } from "./StoryNeighbors";
 import { VoiceGroup } from "./VoiceGroup";
 import { VoiceMark } from "./VoiceMark";
 import { VoiceSwitch } from "./VoiceSwitch";
+import { Words } from "./Words";
 
 const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
   <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
 );
 
-export function StoryView({ story, places, sources, before, after, essay, runs, read }: {
+export function StoryView({ story, places, sources, works = [], before, after, essay, runs, read }: {
   story: ReadyStory;
   places: TorahPlace[];
   sources: SourceNames;
+  works?: Work[];
   before?: LineStop;
   after?: LineStop;
   essay?: ReactNode;
@@ -60,18 +63,18 @@ export function StoryView({ story, places, sources, before, after, essay, runs, 
             <div className="space-y-1.5">
               <p className="eyebrow">By the Torah’s own count</p>
               <p className="text-lg font-semibold">{story.torahTime.label} <Basis basis={story.torahTime.basis} /></p>
-              <p className="text-sm leading-relaxed text-foreground/80">{story.torahTime.text}</p>
+              <p className="text-sm leading-relaxed text-foreground/80"><Words text={story.torahTime.text} /></p>
               <Cites cites={story.torahTime.cites} sources={sources} />
             </div>
             <div className="space-y-1.5">
               <p className="eyebrow">By history</p>
               <p className="text-lg font-semibold">{story.history.label}</p>
-              <p className="text-sm leading-relaxed text-foreground/80">{story.history.text}</p>
+              <p className="text-sm leading-relaxed text-foreground/80"><Words text={story.history.text} /></p>
               <Cites cites={story.history.cites} sources={sources} />
               {story.history.windows.map((w) => (
                 <div key={w.label} className="space-y-1 border-l-2 border-bronze pl-3 pt-1">
                   <p className="font-semibold">{w.label}</p>
-                  <p className="text-sm leading-relaxed text-foreground/80">{w.text}</p>
+                  <p className="text-sm leading-relaxed text-foreground/80"><Words text={w.text} /></p>
                   <Cites cites={w.cites} sources={sources} />
                 </div>
               ))}
@@ -80,7 +83,7 @@ export function StoryView({ story, places, sources, before, after, essay, runs, 
               <div className="space-y-1.5">
                 <p className="eyebrow">Written down</p>
                 <p className="text-lg font-semibold">{story.written.label}</p>
-                <p className="text-sm leading-relaxed text-foreground/80">{story.written.short}</p>
+                <p className="text-sm leading-relaxed text-foreground/80"><Words text={story.written.short} /></p>
                 <a href="#written" className="inline-block text-sm text-lapis underline underline-offset-2">Who might have written it, and why</a>
               </div>
             )}
@@ -101,7 +104,8 @@ export function StoryView({ story, places, sources, before, after, essay, runs, 
 
       <section aria-labelledby="what" className="space-y-8">
         <H2 id="what">What happens</H2>
-        <Scenes story={story} places={places} sources={sources} />
+        {story.cast.length > 0 && <Cast cast={story.cast} works={works} sources={sources} />}
+        <Scenes story={story} places={places} sources={sources} works={works} />
       </section>
 
       {story.strands && runs && <TwoAccounts strands={story.strands} runs={runs} sources={sources} />}
@@ -119,12 +123,12 @@ export function StoryView({ story, places, sources, before, after, essay, runs, 
             node: (
               <article className="grid gap-x-8 gap-y-3 border-t border-[var(--limestone-line)] pt-5 lg:grid-cols-[14rem_minmax(0,1fr)]">
                 <div className="space-y-1">
-                  <VoiceMark voice={r.voice} />
+                  <VoiceMark voice={r.voice} from={r.from} />
                   <h3 className="font-display text-xl font-semibold leading-snug">{r.title}</h3>
                 </div>
                 <div className="max-w-2xl space-y-3">
-                  <p className="font-prose text-lg leading-relaxed"><strong className="font-sans text-sm font-semibold">The same: </strong>{r.same}</p>
-                  <p className="font-prose text-lg leading-relaxed"><strong className="font-sans text-sm font-semibold">Different: </strong>{r.different}</p>
+                  <p className="font-prose text-lg leading-relaxed"><strong className="font-sans text-sm font-semibold">The same: </strong><Words text={r.same} /></p>
+                  <p className="font-prose text-lg leading-relaxed"><strong className="font-sans text-sm font-semibold">Different: </strong><Words text={r.different} /></p>
                   <Cites cites={r.cites} sources={sources} />
                 </div>
               </article>

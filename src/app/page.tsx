@@ -54,9 +54,9 @@ export default async function Home() {
             </p>
           </div>
           <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
-            {[{ voice: "torah" as const, title: flood.line }, ...flood.retellings].map((r) => (
+            {[{ voice: "torah" as const, from: undefined, title: flood.line }, ...flood.retellings].map((r) => (
               <li key={r.voice} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[13rem_minmax(0,1fr)]">
-                <VoiceMark voice={r.voice} />
+                <VoiceMark voice={r.voice} from={r.from} />
                 <span className="font-prose text-lg leading-snug">{r.title}</span>
               </li>
             ))}

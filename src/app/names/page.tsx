@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Words } from "@/components/torah/Words";
 import { Cites } from "@/components/torah/Cites";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { VoiceGroup, VoiceNote } from "@/components/torah/VoiceGroup";
@@ -38,20 +39,20 @@ export default async function NamesPage() {
                 </div>
                 <div className="max-w-2xl space-y-4">
                   <div className="space-y-1.5">
-                    <p className="font-prose text-lg leading-relaxed">{n.torah.text}</p>
+                    <p className="font-prose text-lg leading-relaxed"><Words text={n.torah.text} /></p>
                     <Cites cites={n.torah.cites} sources={sources} />
                   </div>
                   {(n.scholars || n.forms.length > 0) && (
                     <VoiceGroup
                       entries={[
-                        ...n.forms.map((f) => ({ voice: f.voice, title: f.form, text: f.text, cites: f.cites })),
-                        ...(n.scholars ? [{ voice: "scholars" as const, title: "", text: n.scholars.text, cites: n.scholars.cites }] : []),
+                        ...n.forms.map((f) => ({ voice: f.voice, from: f.from, title: f.form, text: f.text, cites: f.cites })),
+                        ...(n.scholars ? [{ voice: "scholars" as const, from: undefined, title: "", text: n.scholars.text, cites: n.scholars.cites }] : []),
                       ].map((x) => ({
                         key: x.voice, voice: x.voice,
                         node: (
                           <div className="space-y-1">
-                            <VoiceMark voice={x.voice} />
-                            <p className="leading-relaxed text-foreground/85">{x.title && <strong className="font-semibold text-foreground">{x.title}. </strong>}{x.text}</p>
+                            <VoiceMark voice={x.voice} from={x.from} />
+                            <p className="leading-relaxed text-foreground/85">{x.title && <strong className="font-semibold text-foreground">{x.title}. </strong>}<Words text={x.text} /></p>
                             <Cites cites={x.cites} sources={sources} />
                           </div>
                         ),

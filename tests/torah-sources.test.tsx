@@ -43,7 +43,7 @@ describe("source passages", () => {
   });
 
   it("describes every source the Flood uses", async () => {
-    const only = { ...data.torah, stories: [flood], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [], portions: [], holidays: [] };
+    const only = { ...data.torah, works: data.torah.works, stories: [flood], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [], portions: [], holidays: [] };
     for (const c of citedPassages(only)) {
       const v = await passageView(c, data.kb.sources);
       expect(v?.about, c).toBeTruthy();
@@ -102,7 +102,7 @@ describe("the two accounts", () => {
 });
 
 describe("the story map", () => {
-  const show = () => render(<Scenes story={flood} places={flood.places.map((id) => data.torah.places.find((p) => p.id === id)!)} sources={data.sources} />);
+  const show = () => render(<Scenes story={flood} places={flood.places.map((id) => data.torah.places.find((p) => p.id === id)!)} sources={data.sources} works={data.torah.works} />);
 
   it("starts with the whole region and names today’s countries", () => {
     show();

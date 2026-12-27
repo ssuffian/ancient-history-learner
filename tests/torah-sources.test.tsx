@@ -44,9 +44,11 @@ describe("source passages", () => {
 
   it("describes every source the Flood uses", async () => {
     const only = { ...data.torah, works: data.torah.works, stories: [flood], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [], portions: [], holidays: [] };
+    const { about } = await loadPassages();
     for (const c of citedPassages(only)) {
-      const v = await passageView(c, data.kb.sources);
-      expect(v?.about, c).toBeTruthy();
+      const { sourceId } = parseCite(c);
+      expect(data.kb.sources.has(sourceId), c).toBe(true);
+      expect(about[sourceId]?.about, c).toBeTruthy();
     }
   });
 

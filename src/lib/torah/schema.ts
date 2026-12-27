@@ -97,6 +97,14 @@ export const ReadyStory = z.object({
     cites: Cites,
     windows: z.array(z.object({ label: z.string(), text: z.string(), cites: Cites })).default([]),
   }),
+  /** When, and in what setting, the story was written down. */
+  written: z.object({
+    label: z.string(), short: z.string(),
+    line: z.array(z.object({ when: z.string(), title: z.string(), text: z.string(), cites: Cites })).min(2),
+    settings: z.array(z.object({ voice: VoiceEnum, title: z.string(), text: z.string(), cites: Cites })).min(2),
+    clues: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).min(1),
+    caution: z.string(),
+  }).optional(),
   meanwhile: z.array(z.object({ who: z.string(), text: z.string(), cites: Cites })).default([]),
   scenes: z.array(z.object({
     title: z.string(), text: z.string(), place: z.string().optional(),

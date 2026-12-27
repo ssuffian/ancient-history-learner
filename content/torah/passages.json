@@ -527,6 +527,41 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "2kgs|2 Kgs 19:37": {
+  "lines": [
+   {
+    "n": "19:37",
+    "text": "And it came to pass, as he was worshipping in the house of Nisroch his god, that Adrammelech and Sarezer his sons smote him with the sword; and they escaped into the land of Ararat. And Esarhaddon his son reigned in his stead.",
+    "original": "וַיְהִי֩ ה֨וּא מִֽשְׁתַּחֲוֶ֜ה בֵּ֣ית׀ נִסְרֹ֣ךְ אֱלֹהָ֗יו וְֽאַדְרַמֶּ֨לֶךְ וְשַׂרְאֶ֤צֶר [בָּנָיו֙] הִכֻּ֣הוּ בַחֶ֔רֶב וְהֵ֥מָּה נִמְלְט֖וּ אֶ֣רֶץ אֲרָרָ֑ט וַיִּמְלֹ֛ךְ אֵסַר־חַדֹּ֥ן בְּנ֖וֹ תַּחְתָּֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2kgs|2 Kgs 25:8-11": {
+  "lines": [
+   {
+    "n": "25:8",
+    "text": "Now in the fifth month, on the seventh day of the month, which was the nineteenth year of king Nebuchadnezzar, king of Babylon, came Nebuzaradan the captain of the guard, a servant of the king of Babylon, unto Jerusalem.",
+    "original": "וּבַחֹ֤דֶשׁ הַחֲמִישִׁי֙ בְּשִׁבְעָ֣ה לַחֹ֔דֶשׁ הִ֗יא שְׁנַת֙ תְּשַֽׁע־עֶשְׂרֵ֣ה שָׁנָ֔ה לַמֶּ֖לֶךְ נְבֻכַדְנֶאצַּ֣ר מֶֽלֶךְ־בָּבֶ֑ל בָּ֞א נְבוּזַרְאֲדָ֧ן רַב־טַבָּחִ֛ים עֶ֥בֶד מֶלֶךְ־בָּבֶ֖ל יְרוּשָׁלָֽ͏ִם׃"
+   },
+   {
+    "n": "25:9",
+    "text": "And he burnt the house of the LORD, and the king’s house; and all the houses of Jerusalem, even every great man’s house, burnt he with fire.",
+    "original": "וַיִּשְׂרֹ֥ף אֶת־בֵּית־יְהֹוָ֖ה וְאֶת־בֵּ֣ית הַמֶּ֑לֶךְ וְאֵ֨ת כׇּל־בָּתֵּ֧י יְרוּשָׁלַ֛͏ִם וְאֶת־כׇּל־בֵּ֥ית גָּד֖וֹל שָׂרַ֥ף בָּאֵֽשׁ׃"
+   },
+   {
+    "n": "25:10",
+    "text": "And all the army of the Chaldeans, that were with the captain of the guard, broke down the walls of Jerusalem round about.",
+    "original": "וְאֶת־חוֹמֹ֥ת יְרוּשָׁלַ֖͏ִם סָבִ֑יב נָֽתְצוּ֙ כׇּל־חֵ֣יל כַּשְׂדִּ֔ים אֲשֶׁ֖ר רַב־טַבָּחִֽים׃"
+   },
+   {
+    "n": "25:11",
+    "text": "And the residue of the people that were left in the city, and those that fell away, that fell to the king of Babylon, and the residue of the multitude, did Nebuzaradan the captain of the guard carry away captive.",
+    "original": "וְאֵת֩ יֶ֨תֶר הָעָ֜ם הַנִּשְׁאָרִ֣ים בָּעִ֗יר וְאֶת־הַנֹּֽפְלִים֙ אֲשֶׁ֤ר נָֽפְלוּ֙ עַל־הַמֶּ֣לֶךְ בָּבֶ֔ל וְאֵ֖ת יֶ֣תֶר הֶהָמ֑וֹן הֶגְלָ֕ה נְבוּזַרְאֲדָ֖ן רַב־טַבָּחִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "2peter|2 Pet 2:4-5": {
   "lines": [
    {
@@ -2735,6 +2770,21 @@
     "n": "9:35",
     "text": "And the heart of Pharaoh was hardened, and he did not let the children of Israel go; as the LORD had spoken by Moses.",
     "original": "וַיֶּֽחֱזַק֙ לֵ֣ב פַּרְעֹ֔ה וְלֹ֥א שִׁלַּ֖ח אֶת־בְּנֵ֣י יִשְׂרָאֵ֑ל כַּאֲשֶׁ֛ר דִּבֶּ֥ר יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "ezek|Ezek 14:13-14": {
+  "lines": [
+   {
+    "n": "14:13",
+    "text": "’Son of man, when a land sinneth against Me by trespassing grievously, and I stretch out My hand upon it, and break the staff of the bread thereof, and send famine upon it, and cut off from it man and beast;",
+    "original": "בֶּן־אָדָ֗ם אֶ֚רֶץ כִּ֤י תֶֽחֱטָא־לִי֙ לִמְעׇל־מַ֔עַל וְנָטִ֤יתִי יָדִי֙ עָלֶ֔יהָ וְשָׁבַ֥רְתִּי לָ֖הּ מַטֵּה־לָ֑חֶם וְהִשְׁלַחְתִּי־בָ֣הּ רָעָ֔ב וְהִכְרַתִּ֥י מִמֶּ֖נָּה אָדָ֥ם וּבְהֵמָֽה׃"
+   },
+   {
+    "n": "14:14",
+    "text": "though these three men, Noah, Daniel, and Job, were in it, they should deliver but their own souls by their righteousness, saith the Lord GOD.",
+    "original": "וְ֠הָי֠וּ שְׁלֹ֨שֶׁת הָאֲנָשִׁ֤ים הָאֵ֙לֶּה֙ בְּתוֹכָ֔הּ נֹ֖חַ (דנאל) [דָּנִיֵּ֣אל] וְאִיּ֑וֹב הֵ֤מָּה בְצִדְקָתָם֙ יְנַצְּל֣וּ נַפְשָׁ֔ם נְאֻ֖ם אֲדֹנָ֥י יֱהֹוִֽה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -6411,6 +6461,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 8:21": {
+  "lines": [
+   {
+    "n": "8:21",
+    "text": "And the LORD smelled the sweet savour; and the LORD said in His heart: ‘I will not again curse the ground any more for man’s sake; for the imagination of man’s heart is evil from his youth; neither will I again smite any more every thing living, as I have done.",
+    "original": "וַיָּ֣רַח יְהֹוָה֮ אֶת־רֵ֣יחַ הַנִּיחֹ֒חַ֒ וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־לִבּ֗וֹ לֹֽא־אֹ֠סִ֠ף לְקַלֵּ֨ל ע֤וֹד אֶת־הָֽאֲדָמָה֙ בַּעֲב֣וּר הָֽאָדָ֔ם כִּ֠י יֵ֣צֶר לֵ֧ב הָאָדָ֛ם רַ֖ע מִנְּעֻרָ֑יו וְלֹֽא־אֹסִ֥ף ע֛וֹד לְהַכּ֥וֹת אֶת־כׇּל־חַ֖י כַּֽאֲשֶׁ֥ר עָשִֽׂיתִי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 8:4": {
   "lines": [
    {
@@ -6852,6 +6912,31 @@
     "n": "9:6",
     "text": "Whoso sheddeth man’s blood, by man shall his blood be shed; for in the image of God made He man.",
     "original": "שֹׁפֵךְ֙ דַּ֣ם הָֽאָדָ֔ם בָּֽאָדָ֖ם דָּמ֣וֹ יִשָּׁפֵ֑ךְ כִּ֚י בְּצֶ֣לֶם אֱלֹהִ֔ים עָשָׂ֖ה אֶת־הָאָדָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 9:8-11": {
+  "lines": [
+   {
+    "n": "9:8",
+    "text": "And God spoke unto Noah, and to his sons with him, saying:",
+    "original": "וַיֹּ֤אמֶר אֱלֹהִים֙ אֶל־נֹ֔חַ וְאֶל־בָּנָ֥יו אִתּ֖וֹ לֵאמֹֽר׃"
+   },
+   {
+    "n": "9:9",
+    "text": "’As for Me, behold, I establish My covenant with you, and with your seed after you;",
+    "original": "וַאֲנִ֕י הִנְנִ֥י מֵקִ֛ים אֶת־בְּרִיתִ֖י אִתְּכֶ֑ם וְאֶֽת־זַרְעֲכֶ֖ם אַֽחֲרֵיכֶֽם׃"
+   },
+   {
+    "n": "9:10",
+    "text": "and with every living creature that is with you, the fowl, the cattle, and every beast of the earth with you; of all that go out of the ark, even every beast of the earth.",
+    "original": "וְאֵ֨ת כׇּל־נֶ֤פֶשׁ הַֽחַיָּה֙ אֲשֶׁ֣ר אִתְּכֶ֔ם בָּע֧וֹף בַּבְּהֵמָ֛ה וּֽבְכׇל־חַיַּ֥ת הָאָ֖רֶץ אִתְּכֶ֑ם מִכֹּל֙ יֹצְאֵ֣י הַתֵּבָ֔ה לְכֹ֖ל חַיַּ֥ת הָאָֽרֶץ׃"
+   },
+   {
+    "n": "9:11",
+    "text": "And I will establish My covenant with you; neither shall all flesh be cut off any more by the waters of the flood; neither shall there any more be a flood to destroy the earth.’",
+    "original": "וַהֲקִמֹתִ֤י אֶת־בְּרִיתִי֙ אִתְּכֶ֔ם וְלֹֽא־יִכָּרֵ֧ת כׇּל־בָּשָׂ֛ר ע֖וֹד מִמֵּ֣י הַמַּבּ֑וּל וְלֹֽא־יִהְיֶ֥ה ע֛וֹד מַבּ֖וּל לְשַׁחֵ֥ת הָאָֽרֶץ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -8686,6 +8771,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "isa|Isa 54:7-10": {
+  "lines": [
+   {
+    "n": "54:7",
+    "text": "For a small moment have I forsaken thee; But with great compassion will I gather thee.",
+    "original": "בְּרֶ֥גַע קָטֹ֖ן עֲזַבְתִּ֑יךְ וּבְרַחֲמִ֥ים גְּדֹלִ֖ים אֲקַבְּצֵֽךְ׃"
+   },
+   {
+    "n": "54:8",
+    "text": "In a little wrath I hid My face from thee for a moment; But with everlasting kindness will I have compassion on thee, Saith the LORD thy Redeemer.",
+    "original": "בְּשֶׁ֣צֶף קֶ֗צֶף הִסְתַּ֨רְתִּי פָנַ֥י רֶ֙גַע֙ מִמֵּ֔ךְ וּבְחֶ֥סֶד עוֹלָ֖ם רִחַמְתִּ֑יךְ אָמַ֥ר גֹּאֲלֵ֖ךְ יְהֹוָֽה׃"
+   },
+   {
+    "n": "54:9",
+    "text": "For this is as the waters of Noah unto Me; for as I have sworn that the waters of Noah should no more go over the earth, so have I sworn that I would not be wroth with thee, nor rebuke thee.",
+    "original": "כִּֽי־מֵ֥י נֹ֙חַ֙ זֹ֣את לִ֔י אֲשֶׁ֣ר נִשְׁבַּ֗עְתִּי מֵעֲבֹ֥ר מֵי־נֹ֛חַ ע֖וֹד עַל־הָאָ֑רֶץ כֵּ֥ן נִשְׁבַּ֛עְתִּי מִקְּצֹ֥ף עָלַ֖יִךְ וּמִגְּעׇר־בָּֽךְ׃"
+   },
+   {
+    "n": "54:10",
+    "text": "For the mountains may depart, and the hills be removed; but My kindness shall not depart from thee, neither shall My covenant of peace be removed, saith the LORD that hath compassion on thee.",
+    "original": "כִּ֤י הֶהָרִים֙ יָמ֔וּשׁוּ וְהַגְּבָע֖וֹת תְּמוּטֶ֑ינָה וְחַסְדִּ֞י מֵאִתֵּ֣ךְ לֹא־יָמ֗וּשׁ וּבְרִ֤ית שְׁלוֹמִי֙ לֹ֣א תָמ֔וּט אָמַ֥ר מְרַחֲמֵ֖ךְ יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "james|Jas 2:21": {
   "lines": [
    {
@@ -8715,6 +8825,16 @@
    }
   ],
   "edition": "World English Bible (public domain)."
+ },
+ "jer|Jer 51:27": {
+  "lines": [
+   {
+    "n": "51:27",
+    "text": "Set ye up a standard in the land, Blow the horn among the nations, Prepare the nations against her, Call together against her the kingdoms of Ararat, Minni, and Ashkenaz; Appoint a marshal against her; Cause the horses to come up as the rough canker-worm.",
+    "original": "שְׂאוּ־נֵ֣ס בָּאָ֗רֶץ תִּקְע֨וּ שׁוֹפָ֤ר בַּגּוֹיִם֙ קַדְּשׁ֤וּ עָלֶ֙יהָ֙ גּוֹיִ֔ם הַשְׁמִ֧יעוּ עָלֶ֛יהָ מַמְלְכ֥וֹת אֲרָרַ֖ט מִנִּ֣י וְאַשְׁכְּנָ֑ז פִּקְד֤וּ עָלֶ֙יהָ֙ טִפְסָ֔ר הַעֲלוּ־ס֖וּס כְּיֶ֥לֶק סָמָֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
  "jude|Jude 1:14-15": {
   "lines": [

@@ -54,6 +54,48 @@ export function TwoAccounts({ strands, runs, sources }: { strands: NonNullable<R
   );
 }
 
+/** When the story was written down, in what setting, and how anyone can tell. */
+export function Written({ written, sources }: { written: NonNullable<ReadyStory["written"]>; sources: SourceNames }) {
+  const h3 = "font-display text-xl font-semibold";
+  return (
+    <section aria-labelledby="written" className="space-y-8">
+      <div className="max-w-2xl space-y-3">
+        <h2 id="written" className={`${H2} scroll-mt-6`}>When it was written, and why</h2>
+        <p className="font-prose text-lg leading-relaxed">{written.short}</p>
+      </div>
+      <ol className="max-w-3xl border-l-2 border-bronze">
+        {written.line.map((s) => (
+          <li key={s.title} className="grid gap-x-6 gap-y-1 py-3 pl-4 sm:grid-cols-[13rem_minmax(0,1fr)]">
+            <p className="text-sm text-foreground/70 sm:pt-0.5">{s.when}</p>
+            <div className="space-y-1">
+              <h3 className="font-semibold">{s.title}</h3>
+              <p className="leading-relaxed text-foreground/85">{s.text}</p>
+              <Cites cites={s.cites} sources={sources} />
+            </div>
+          </li>
+        ))}
+      </ol>
+      <div className="space-y-5">
+        <h3 className={h3}>What was going on around the writer</h3>
+        <Positions items={written.settings} sources={sources} />
+      </div>
+      <div className="space-y-4">
+        <h3 className={h3}>How anyone can tell</h3>
+        <ul className="grid gap-6 lg:grid-cols-3">
+          {written.clues.map((c) => (
+            <li key={c.title} className={`space-y-1.5 border-t pt-3 ${LINE}`}>
+              <h4 className="font-semibold">{c.title}</h4>
+              <p className="leading-relaxed text-foreground/85">{c.text}</p>
+              <Cites cites={c.cites} sources={sources} />
+            </li>
+          ))}
+        </ul>
+        <p className="max-w-2xl text-sm leading-relaxed text-foreground/80">{written.caution}</p>
+      </div>
+    </section>
+  );
+}
+
 /** The same questions put to several texts. */
 export function Compare({ compare, sources }: { compare: NonNullable<ReadyStory["compare"]>; sources: SourceNames }) {
   return (

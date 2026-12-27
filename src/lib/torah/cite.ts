@@ -11,7 +11,7 @@ export const citeKey = (c: Cite) => (c.locus ? `${c.sourceId}|${c.locus}` : c.so
 /** Hebrew Bible books, spelled as Sefaria spells them. */
 export const HEBREW: Record<string, string> = {
   gen: "Genesis", exod: "Exodus", lev: "Leviticus", num: "Numbers", deut: "Deuteronomy", josh: "Joshua",
-  judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", ps: "Psalms",
+  judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", jer: "Jeremiah", ezek: "Ezekiel", ps: "Psalms",
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
 };
 export const NEW_TESTAMENT: Record<string, string> = {
@@ -83,6 +83,7 @@ const SHORT: Record<string, string> = {
   gilgamesh: "Epic of Gilgamesh,", atrahasis: "Atrahasis,", "sargon-birth-legend": "Sargon birth legend",
   "merneptah-stele": "Merneptah Stele", "ugaritic-texts": "Ugaritic tablets,", "amarna-letters": "Amarna letters",
   "mesha-stele": "Mesha Stele", "seder-olam": "Seder Olam Rabbah", mishnah: "Mishnah,", bukhari: "Sahih al-Bukhari",
+  "ussher-1650": "Ussher’s dates", "livius-flood": "Livius, the flood layers",
   "durupinar-2026": "Durupınar carbon dates, 2026", "giosan-2009": "Giosan and others, on the Black Sea",
   "megiddo-gilgamesh": "Gilgamesh fragment from Megiddo",
   onkelos: "Targum Onkelos,", jubilees: "Jubilees", "1-enoch": "1 Enoch", berossus: "Berossus", "sumerian-flood": "Sumerian flood story",

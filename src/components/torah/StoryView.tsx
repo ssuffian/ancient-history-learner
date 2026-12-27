@@ -5,7 +5,7 @@ import type { LineStop } from "@/lib/torah/line";
 import type { StrandRun } from "@/lib/torah/strands";
 import { Basis } from "./Basis";
 import { Cites, type SourceNames } from "./Cites";
-import { Compare, Debates, Fuller, TwoAccounts } from "./Deeper";
+import { Compare, Debates, Fuller, TwoAccounts, Written } from "./Deeper";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
 import { StoryNeighbors } from "./StoryNeighbors";
@@ -66,7 +66,22 @@ export function StoryView({ story, places, sources, before, after, essay, runs }
               <p className="text-lg font-semibold">{story.history.label}</p>
               <p className="text-sm leading-relaxed text-foreground/80">{story.history.text}</p>
               <Cites cites={story.history.cites} sources={sources} />
+              {story.history.windows.map((w) => (
+                <div key={w.label} className="space-y-1 border-l-2 border-bronze pl-3 pt-1">
+                  <p className="font-semibold">{w.label}</p>
+                  <p className="text-sm leading-relaxed text-foreground/80">{w.text}</p>
+                  <Cites cites={w.cites} sources={sources} />
+                </div>
+              ))}
             </div>
+            {story.written && (
+              <div className="space-y-1.5">
+                <p className="eyebrow">Written down</p>
+                <p className="text-lg font-semibold">{story.written.label}</p>
+                <p className="text-sm leading-relaxed text-foreground/80">{story.written.short}</p>
+                <a href="#written" className="inline-block text-sm text-lapis underline underline-offset-2">Who might have written it, and why</a>
+              </div>
+            )}
             <Link href={`/when-where?story=${story.id}`} className="inline-block text-sm text-lapis underline underline-offset-2">
               See who was alive and what else was happening
             </Link>
@@ -80,6 +95,7 @@ export function StoryView({ story, places, sources, before, after, essay, runs }
       </section>
 
       {story.strands && runs && <TwoAccounts strands={story.strands} runs={runs} sources={sources} />}
+      {story.written && <Written written={story.written} sources={sources} />}
       {story.compare && <Compare compare={story.compare} sources={sources} />}
       {story.fuller && <Fuller fuller={story.fuller} sources={sources} />}
 

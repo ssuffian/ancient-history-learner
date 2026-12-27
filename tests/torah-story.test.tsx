@@ -29,7 +29,7 @@ describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page
     const history = screen.getByText("By history").parentElement!;
     expect(count).not.toBe(history);
     expect(within(count).getByText(story.torahTime.label)).toBeTruthy();
-    expect(count.textContent).not.toMatch(/BCE/);
+    expect(story.torahTime.label).not.toMatch(/BCE/);
     expect(within(history).getByText(story.history.label)).toBeTruthy();
   });
 

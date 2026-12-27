@@ -11,6 +11,12 @@ export function GlossaryProvider({ words, children }: { words: Word[]; children:
   return <Glossary value={words}>{children}</Glossary>;
 }
 
+const HEBREW = /([\u0590-\u05FF]+(?:\s[\u0590-\u05FF]+)*)/;
+/** Text with any Hebrew in it marked, so it is shown and read aloud correctly. */
+export function Hebrew({ text }: { text: string }) {
+  return <>{text.split(HEBREW).map((s, i) => (i % 2 ? <span key={i} lang="he" dir="rtl" className="whitespace-nowrap font-serif">{s}</span> : s))}</>;
+}
+
 function Tap({ word, children }: { word: Word; children: string }) {
   const [open, setOpen] = useState(false);
   return (
@@ -18,7 +24,7 @@ function Tap({ word, children }: { word: Word; children: string }) {
       <button type="button" aria-haspopup="dialog" onClick={() => setOpen(true)} className="inline text-left underline decoration-foreground/50 decoration-dotted decoration-1 underline-offset-4 hover:decoration-solid">
         {children}
       </button>
-      {open && <Modal title={word.term} onClose={() => setOpen(false)}><p className="font-prose text-lg leading-relaxed text-foreground">{word.text}</p></Modal>}
+      {open && <Modal title={word.term} onClose={() => setOpen(false)}><div className="space-y-2 text-foreground">{word.hebrew && <p lang="he" dir="rtl" className="text-left font-serif text-3xl">{word.hebrew}</p>}<p className="font-prose text-lg leading-relaxed"><Hebrew text={word.text} /></p></div></Modal>}
     </>
   );
 }
@@ -27,5 +33,5 @@ function Tap({ word, children }: { word: Word; children: string }) {
 export function Words({ text }: { text: string }) {
   const words = useContext(Glossary);
   const parts = useMemo(() => splitWords(text, words), [text, words]);
-  return <>{parts.map((p, i) => (p.word ? <Tap key={i} word={p.word}>{p.text}</Tap> : p.text))}</>;
+  return <>{parts.map((p, i) => (p.word ? <Tap key={i} word={p.word}>{p.text}</Tap> : <Hebrew key={i} text={p.text} />))}</>;
 }

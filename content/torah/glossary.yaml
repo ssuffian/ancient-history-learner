@@ -1,8 +1,8 @@
 # Words readers can tap. `match` lists the spellings to look for in the text.
-- { term: "Pitch", match: ["pitch"], text: "A thick, sticky black tar. In Iraq it seeps out of the ground by itself. People spread it on boats, baskets and roofs to keep water out." }
-- { term: "Cubit", match: ["cubit", "cubits"], text: "An old measure of length: from the elbow to the tip of the middle finger, about 45 centimeters or 18 inches." }
-- { term: "Nephilim", text: "Giants, or mighty beings, in Genesis 6 and Numbers 13. The Hebrew word may mean “the fallen ones,” but nobody is sure." }
-- { term: "Sons of God", match: ["sons of God"], text: "In Hebrew, bene ha-elohim. Genesis does not explain who they are. Readers have said angels, lesser gods, powerful men, or the family of Seth." }
+- { term: "Pitch", hebrew: "כֹּפֶר", match: ["pitch"], text: "A thick, sticky black tar. In Iraq it seeps out of the ground by itself. People spread it on boats, baskets and roofs to keep water out." }
+- { term: "Cubit", hebrew: "אַמָּה", match: ["cubit", "cubits"], text: "An old measure of length: from the elbow to the tip of the middle finger, about 45 centimeters or 18 inches." }
+- { term: "Nephilim", hebrew: "נְפִלִים", text: "Giants, or mighty beings, in Genesis 6 and Numbers 13. The Hebrew word may mean “the fallen ones,” but nobody is sure." }
+- { term: "Sons of God", hebrew: "בְּנֵי הָאֱלֹהִים", match: ["sons of God"], text: "Bene ha-elohim in Hebrew. Genesis does not explain who they are. Readers have said angels, lesser gods, powerful men, or the family of Seth." }
 - { term: "Atrahasis", match: ["Atrahasis", "Atra-hasis"], text: "The hero of a Babylonian flood poem, and the name of the poem. It means “very wise.” The best copy was made about 1640 BCE." }
 - { term: "Gilgamesh", match: ["Gilgamesh", "Gilgamish"], text: "A king of Uruk in southern Iraq, and the hero of the most famous poem of the ancient Near East. The poem includes a flood story." }
 - { term: "Uta-napishti", match: ["Uta-napishti", "Utnapishtim", "Uta-Napishtim"], text: "The man who survives the flood in the Epic of Gilgamesh. He plays the part Noah plays in Genesis. Also spelled Utnapishtim." }
@@ -20,29 +20,29 @@
 - { term: "Cuneiform", match: ["cuneiform"], text: "Writing made by pressing a cut reed into wet clay, which leaves small wedge shapes. It was used in the Near East for about 3,000 years." }
 - { term: "Coracle", match: ["coracle", "coracles"], text: "A small round boat, like a big basket, covered with skin or pitch." }
 - { term: "Ugarit", text: "A trading city on the coast of Syria, destroyed in about 1190 BCE. Its clay tablets tell stories of El and Baal." }
-- { term: "El", text: "The father of the gods in the stories of Ugarit and Canaan. In Hebrew, el is also a word for God." }
-- { term: "Baal", text: "The storm god of Canaan. The Bible often attacks his worship." }
-- { term: "Canaan", match: ["Canaanite", "Canaanites"], text: "The land that is now Israel, the Palestinian territories and Lebanon, and its people before and beside Israel. In Genesis, Canaan is also the name of Noah’s grandson." }
+- { term: "El", hebrew: "אֵל", text: "The father of the gods in the stories of Ugarit and Canaan. It is also a Hebrew word for God." }
+- { term: "Baal", hebrew: "בַּעַל", text: "The storm god of Canaan. The Bible often attacks his worship." }
+- { term: "Canaan", hebrew: "כְּנַעַן", match: ["Canaanite", "Canaanites"], text: "The land that is now Israel, the Palestinian territories and Lebanon, and its people before and beside Israel. In Genesis, Canaan is also the name of Noah’s grandson." }
 - { term: "Megiddo", text: "An ancient city in what is now northern Israel." }
 - { term: "Shuruppak", match: ["Shuruppak", "Shurippak"], text: "A very old city in southern Iraq. In the Babylonian stories it is the flood hero’s home." }
-- { term: "Urartu", text: "A kingdom around Lake Van, in what is now eastern Turkey, strong from about 850 to 600 BCE. In Hebrew it is Ararat." }
-- { term: "Genesis Rabbah", text: "A rabbinic collection that comments on Genesis line by line, put together around the 5th century CE." }
-- { term: "Midrash", match: ["midrash"], text: "The rabbis’ way of reading the Bible closely: they ask questions of the text and answer with stories. Also a book of such readings." }
-- { term: "Talmud", text: "The great record of rabbinic debate about law and stories. The main one was put together in Babylonia by about 500 to 600 CE." }
-- { term: "Rashi", text: "Rabbi Shlomo Yitzchaki of Troyes, France (1040–1105). His short notes are printed beside the Torah in most Jewish editions." }
-- { term: "Onkelos", text: "The best-known translation of the Torah into Aramaic, made for Jews who no longer spoke Hebrew every day." }
+- { term: "Urartu", hebrew: "אֲרָרָט", text: "A kingdom around Lake Van, in what is now eastern Turkey, strong from about 850 to 600 BCE. In Hebrew it is Ararat." }
+- { term: "Genesis Rabbah", hebrew: "בראשית רבה", text: "A rabbinic collection that comments on Genesis line by line, put together around the 5th century CE." }
+- { term: "Midrash", hebrew: "מִדְרָשׁ", match: ["midrash"], text: "The rabbis’ way of reading the Bible closely: they ask questions of the text and answer with stories. Also a book of such readings." }
+- { term: "Talmud", hebrew: "תַּלְמוּד", text: "The great record of rabbinic debate about law and stories. The main one was put together in Babylonia by about 500 to 600 CE." }
+- { term: "Rashi", hebrew: "רש״י", text: "Rabbi Shlomo Yitzchaki of Troyes, France (1040–1105). His short notes are printed beside the Torah in most Jewish editions." }
+- { term: "Onkelos", hebrew: "אונקלוס", text: "The best-known translation of the Torah into Aramaic, made for Jews who no longer spoke Hebrew every day." }
 - { term: "Aramaic", text: "A close relative of Hebrew. For many centuries it was the everyday language of the Near East, and of many Jews." }
 - { term: "Syriac", text: "A form of Aramaic used by many Christians of the Near East." }
-- { term: "Enoch", text: "In Genesis, Noah’s great-grandfather, who “walked with God” and was taken. Later Jewish books were written in his name." }
+- { term: "Enoch", hebrew: "חֲנוֹךְ", text: "In Genesis, Noah’s great-grandfather, who “walked with God” and was taken. Later Jewish books were written in his name." }
 - { term: "Book of Jubilees", match: ["Book of Jubilees", "Jubilees"], text: "A Jewish retelling of Genesis from the 2nd century BCE, full of exact dates. It is not in the Jewish Bible." }
 - { term: "Dead Sea Scrolls", text: "Hundreds of Jewish scrolls from about 250 BCE to 70 CE, found in caves near the Dead Sea from 1947 on. They include the oldest copies of most books of the Hebrew Bible." }
 - { term: "Book of Giants", text: "A Jewish story about the giants before the flood. Pieces of it were found among the Dead Sea Scrolls." }
 - { term: "Josephus", text: "A Jewish historian who wrote in Rome in the late 1st century CE. He retold the Bible for Greek and Roman readers." }
-- { term: "Covenant", match: ["covenant"], text: "A solemn agreement or promise that binds both sides. God makes one with Noah, with Abraham, and with Israel at Sinai." }
+- { term: "Covenant", hebrew: "בְּרִית", match: ["covenant"], text: "A solemn agreement or promise that binds both sides. God makes one with Noah, with Abraham, and with Israel at Sinai." }
 - { term: "Clean animals", match: ["clean animals", "clean birds"], text: "Animals fit for sacrifice, and later for eating. It has nothing to do with dirt." }
-- { term: "Exile", match: ["exile", "exiles"], text: "The years after 586 BCE, when Babylon destroyed Jerusalem and took many of its people away. Persia let them go home from 539 BCE." }
-- { term: "Sinai", text: "The mountain where, in the Torah, God gives Israel the law. Nobody is sure which mountain it was." }
-- { term: "J", text: "Scholars’ letter for one of the writers they find in the Torah. This one calls God by his name, printed “the LORD.” The letter comes from the German spelling, Jahwe." }
+- { term: "Exile", hebrew: "גָּלוּת", match: ["exile", "exiles"], text: "The years after 586 BCE, when Babylon destroyed Jerusalem and took many of its people away. Persia let them go home from 539 BCE." }
+- { term: "Sinai", hebrew: "סִינַי", text: "The mountain where, in the Torah, God gives Israel the law. Nobody is sure which mountain it was." }
+- { term: "J", text: "Scholars’ letter for one of the writers they find in the Torah. This one calls God by his name, יהוה, printed “the LORD.” The letter comes from the German spelling, Jahwe." }
 - { term: "P", text: "Scholars’ letter for the priestly writer or writers they find in the Torah. They like dates, lists and measurements." }
 - { term: "Baptism", match: ["baptism"], text: "The Christian ceremony of joining, with water. It stands for leaving an old life and starting a new one." }
 - { term: "Nuh", text: "Noah’s name in Arabic. In the Qur’an he is a prophet." }
@@ -50,9 +50,9 @@
 - { term: "Zeus", text: "The chief god of the Greeks." }
 - { term: "Trojan War", text: "The long war of the Greeks against the city of Troy, the great subject of Greek poetry." }
 - { term: "Papyrus", match: ["papyrus"], text: "Paper made from a reed that grows by the Nile. It lasts well in Egypt’s dry sand." }
-- { term: "Pharaoh", text: "The title of the king of Egypt." }
-- { term: "Passover", text: "The spring holiday that remembers the escape from Egypt." }
-- { term: "Shavuot", match: ["Shavuot", "Feast of Weeks"], text: "A holiday seven weeks after Passover. Jewish tradition says the Torah was given on that day." }
+- { term: "Pharaoh", hebrew: "פַּרְעֹה", text: "The title of the king of Egypt." }
+- { term: "Passover", hebrew: "פֶּסַח", text: "The spring holiday that remembers the escape from Egypt." }
+- { term: "Shavuot", hebrew: "שָׁבוּעוֹת", match: ["Shavuot", "Feast of Weeks"], text: "A holiday seven weeks after Passover. Jewish tradition says the Torah was given on that day." }
 - { term: "Stele", match: ["stele", "Stele"], text: "A standing stone with writing or pictures cut into it." }
 - { term: "Adad", text: "The storm god of Babylonia and Assyria. In the flood stories he brings the thunder and dark clouds. Baal is his cousin in Syria and Canaan." }
 - { term: "Anu", text: "The sky god of ancient Iraq, and father of the gods. He is the highest in rank but does little himself." }
@@ -61,16 +61,16 @@
 - { term: "Utu, or Shamash", match: ["Utu", "Shamash"], text: "The sun god of ancient Iraq, and the god of justice. Utu is his Sumerian name and Shamash his Babylonian one. Sippar was his city." }
 - { term: "Marduk", match: ["Marduk"], text: "The god of the city of Babylon. As Babylon grew powerful, he became king of the gods." }
 - { term: "Igigi", match: ["Igigi", "Igigi-gods"], text: "The lesser gods in the old stories of Iraq. They did the hard work until humans were made to do it." }
-- { term: "Asherah", text: "A great goddess of Ugarit and Canaan, and the wife of El. The Bible condemns her worship." }
-- { term: "Chemosh", text: "The chief god of Moab, Israel’s neighbor east of the Dead Sea." }
+- { term: "Asherah", hebrew: "אֲשֵׁרָה", text: "A great goddess of Ugarit and Canaan, and the wife of El. The Bible condemns her worship." }
+- { term: "Chemosh", hebrew: "כְּמוֹשׁ", text: "The chief god of Moab, Israel’s neighbor east of the Dead Sea." }
 - { term: "Cronus", match: ["Cronus", "Cronos"], text: "In Greek stories, the father of Zeus. Berossus uses the name for the Babylonian god Ea, so that Greeks would follow." }
 - { term: "Harut and Marut", match: ["Harut", "Harut and Marut"], text: "Two angels in Babylon, named once in the Qur’an, who taught people magic but warned them first." }
 - { term: "Nuh’s people’s idols", match: ["Wadd"], text: "Wadd, Suwa, Yaghuth, Yauq and Nasr are five gods named in the Qur’an, worshipped by Nuh’s people. Muslim writers say that some Arab tribes worshipped them too." }
-- { term: "Azazel", text: "In the Book of Enoch, a leader of the rebel angels. He teaches people to make weapons and makeup. In Leviticus the name appears in the ritual of the goat sent into the desert." }
+- { term: "Azazel", hebrew: "עֲזָאזֵל", text: "In the Book of Enoch, a leader of the rebel angels. He teaches people to make weapons and makeup. In Leviticus the name appears in the ritual of the goat sent into the desert." }
 - { term: "Semjaza", text: "In the Book of Enoch, the chief of the two hundred angels who came down to marry women." }
 - { term: "Ennugi", text: "A minor god in the old stories of Iraq, in charge of canals and ditches." }
 - { term: "Anunnaki", text: "A group of great gods in the old stories of Iraq. In some stories they are the judges of the underworld." }
 - { term: "Nabu", match: ["Nabu", "Nabû"], text: "The Babylonian god of writing and scribes, and the son of Marduk." }
 - { term: "Nergal", match: ["Nergal", "Irragal", "Urra"], text: "The god of plague and the underworld in ancient Iraq. Irragal and Urra are used in the flood tablet for him or for a god much like him." }
-- { term: "Euphrates", match: ["Euphrates", "Puratti"], text: "One of the two great rivers of Iraq. The other is the Tigris." }
+- { term: "Euphrates", hebrew: "פְּרָת", match: ["Euphrates", "Puratti"], text: "One of the two great rivers of Iraq. The other is the Tigris." }
 - { term: "Mount Nimush", match: ["Mount Nimush", "Nimush", "Nisir"], text: "The mountain where the boat lands in the Epic of Gilgamesh, probably in Iraqi Kurdistan. Old translations spell it Nisir." }

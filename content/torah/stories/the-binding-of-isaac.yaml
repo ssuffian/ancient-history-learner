@@ -47,7 +47,7 @@ scenes:
 retellings:
   - voice: jewish
     title: The Akedah
-    same: "The story is the one in Genesis 22. Its Hebrew name, Akedah, means “binding.”"
+    same: "The story is the one in Genesis 22. Its Hebrew name, Akedah (עֲקֵדָה), means “binding.”"
     different: "In one rabbinic tradition Isaac is a grown man who agrees to it. Rashi links Sarah’s death to hearing how near he came to dying. The story is read at Rosh Hashanah, the new year, when the ram’s horn recalls the ram that took Isaac’s place."
     cites: ["genesis-rabbah|55:4", "rashi|Genesis 23:2", "talmud-bavli|Rosh Hashanah 16a"]
   - voice: christian

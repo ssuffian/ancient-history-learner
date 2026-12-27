@@ -19,7 +19,7 @@
 - { id: canaan, name: Canaan, gender: m, father: ham, note: "Cursed by Noah for something his father did. The Canaanites are traced to him.", cites: ["gen|Gen 9:25", "gen|Gen 10:15-19"] }
 - { id: arpachshad, name: Arpachshad, gender: m, father: shem, born: 1658, span: 438, basis: stated, note: "Born two years after the flood.", cites: ["gen|Gen 11:10-13"] }
 - { id: shelah, name: Shelah, gender: m, father: arpachshad, born: 1693, span: 433, basis: stated, cites: ["gen|Gen 11:12-15"] }
-- { id: eber, name: Eber, gender: m, father: shelah, born: 1723, span: 464, basis: stated, note: "The word “Hebrew” may be linked to his name.", cites: ["gen|Gen 10:21", "gen|Gen 11:14-17"] }
+- { id: eber, name: Eber, gender: m, father: shelah, born: 1723, span: 464, basis: stated, note: "The word “Hebrew,” ivri (עִבְרִי), may be linked to his name, Ever (עֵבֶר).", cites: ["gen|Gen 10:21", "gen|Gen 11:14-17"] }
 - { id: peleg, name: Peleg, gender: m, father: eber, born: 1757, span: 239, basis: stated, note: "“In his days was the earth divided.”", cites: ["gen|Gen 10:25", "gen|Gen 11:16-19"] }
 - { id: reu, name: Reu, gender: m, father: peleg, born: 1787, span: 239, basis: stated, cites: ["gen|Gen 11:18-21"] }
 - { id: serug, name: Serug, gender: m, father: reu, born: 1819, span: 230, basis: stated, cites: ["gen|Gen 11:20-23"] }

@@ -84,7 +84,7 @@
     - { title: "Counting a tree’s age", text: "The Torah says not to eat a tree’s fruit for its first three years. So you need a date to count from.", cites: ["lev|Lev 19:23-25"] }
     - { title: "The seven kinds", text: "Many people eat the crops the Torah praises: wheat, barley, grapes, figs, pomegranates, olives and dates.", cites: ["deut|Deut 8:7-10"] }
   matters: "It started as a date for farmers, like a tax year. Mystics in the 16th century gave it a meal of its own, and today it is often about caring for the earth."
-  ask: { q: "Is a tree like a person?", text: "A law about war asks, “is the tree of the field man, that it should be besieged of thee?” The Hebrew can be read as a question, or as a statement: a person is a tree of the field.", cites: ["deut|Deut 20:19-20"] }
+  ask: { q: "Is a tree like a person?", text: "A law about war asks, “is the tree of the field man, that it should be besieged of thee?” The Hebrew, ki ha-adam etz ha-sadeh (כִּי הָאָדָם עֵץ הַשָּׂדֶה), can be read as a question, or as a statement: a person is a tree of the field.", cites: ["deut|Deut 20:19-20"] }
   stories: [creation-and-eden]
   portions: [shoftim, bereshit]
   questions: []

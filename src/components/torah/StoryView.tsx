@@ -10,6 +10,7 @@ import { Compare, Debates, Fuller, TwoAccounts, Written } from "./Deeper";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
 import { StoryNeighbors } from "./StoryNeighbors";
+import { Timeline } from "./Timeline";
 import { VoiceGroup } from "./VoiceGroup";
 import { VoiceMark } from "./VoiceMark";
 import { VoiceSwitch } from "./VoiceSwitch";
@@ -101,6 +102,8 @@ export function StoryView({ story, places, sources, works = [], before, after, e
           </div>
         </div>
       </section>
+
+      {story.timeline && <Timeline timeline={story.timeline} works={works} sources={sources} />}
 
       <section aria-labelledby="what" className="space-y-8">
         <H2 id="what">What happens</H2>

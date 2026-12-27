@@ -112,6 +112,17 @@ export const ReadyStory = z.object({
     caution: z.string(),
   }).optional(),
   meanwhile: z.array(z.object({ who: z.string(), text: z.string(), cites: Cites })).default([]),
+  /** When it is set, written and retold, on one scale. Years BCE are negative. */
+  timeline: z.object({
+    title: z.string(), line: z.string(),
+    band: z.object({ from: z.number().int(), to: z.number().int(), label: z.string() }),
+    groups: z.array(z.object({ title: z.string(), items: z.array(z.object({
+      title: z.string(), from: z.number().int(), to: z.number().int(), when: z.string(), voice: VoiceEnum,
+      /** The dates are a best guess. */
+      guess: z.boolean().default(false),
+      works: z.array(z.string()).default([]), text: z.string(), cites: Cites,
+    }).refine((x) => x.from <= x.to, "ends before it starts")).min(1) })).min(1),
+  }).optional(),
   /** Everyone who is heard at each step, in the order they are heard. */
   cast: z.array(z.object({ id: z.string(), voice: VoiceEnum.exclude(["torah"]), name: z.string(), when: z.string(), line: z.string(), works: z.array(z.string()).default([]) })).default([]),
   scenes: z.array(z.object({
@@ -200,7 +211,7 @@ export const Work = z.object({
 export type Work = z.infer<typeof Work>;
 
 /** A word readers can tap. `match` lists the spellings to look for; the term itself if left out. */
-export const Word = z.object({ term: z.string(), match: z.array(z.string()).optional(), text: z.string() });
+export const Word = z.object({ term: z.string(), match: z.array(z.string()).optional(), hebrew: z.string().optional(), text: z.string() });
 export type Word = z.infer<typeof Word>;
 
 export const SETTLED = ["widely agreed", "debated", "cannot be known", "a matter of faith"] as const;

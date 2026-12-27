@@ -154,7 +154,7 @@
     - { title: "The basket", text: "A mother hides her son in a basket on the Nile. Pharaoh’s own daughter finds him and names him Moses.", cites: ["exod|Exod 2:1-10"] }
     - { title: "The burning bush", text: "God calls Moses from a bush that burns and is not burned up. Moses finds five ways to say no.", cites: ["exod|Exod 3:1-14"] }
   matters: "The rescue starts with women who break the law: two midwives, a mother, a sister and a princess. Moses would not be alive without any of them."
-  ask: { q: "Were the midwives Hebrews?", text: "The Hebrew can mean “the Hebrew midwives” or “the midwives of the Hebrews.” If they were Egyptian, the first people to defy Pharaoh did it for strangers.", cites: ["exod|Exod 1:15-21"] }
+  ask: { q: "Were the midwives Hebrews?", text: "The Hebrew, ha-meyaldot ha-ivriyot (הַמְיַלְּדֹת הָעִבְרִיֹּת), can mean “the Hebrew midwives” or “the midwives of the Hebrews.” If they were Egyptian, the first people to defy Pharaoh did it for strangers.", cites: ["exod|Exod 1:15-21"] }
 - id: vaera
   name: "Va’era"
   hebrew: "וארא"
@@ -322,7 +322,7 @@
     - { title: "The priest looks", text: "A mark on the skin is shown to a priest. He does not treat it. He decides what it is, and may wait a week.", cites: ["lev|Lev 13:1-6"] }
     - { title: "Outside the camp", text: "A person with the disease lives alone outside and calls out, “Unclean.”", cites: ["lev|Lev 13:45-46"] }
   matters: "“Unclean” here does not mean dirty or bad. Birth, sickness and death all make a person unclean for a while. These are the edges of life, where people feel helpless."
-  ask: { q: "Was it leprosy?", text: "Probably not. The Hebrew word, tzaraat, also covers mold on clothes and houses. The old translation “leprosy” has caused a lot of harm to people with that illness.", cites: ["lev|Lev 13:47-52"] }
+  ask: { q: "Was it leprosy?", text: "Probably not. The Hebrew word, tzaraat (צָרַעַת), also covers mold on clothes and houses. The old translation “leprosy” has caused a lot of harm to people with that illness.", cites: ["lev|Lev 13:47-52"] }
 - id: metzora
   name: "Metzora"
   hebrew: "מצרע"
@@ -405,7 +405,7 @@
     - { title: "The count", text: "The men old enough to fight are counted by tribe: 603,550.", cites: ["num|Num 1:1-4"] }
     - { title: "The camp", text: "The tribes camp in a square with the tent in the middle, three on each side.", cites: ["num|Num 2:1-9"] }
     - { title: "The Levites", text: "They are not counted with the army. They carry the tent and camp around it.", cites: ["num|Num 3:5-13"] }
-  matters: "The English name, Numbers, is about the count. The Hebrew name is about the place. It is always read shortly before Shavuot, the holiday of receiving the Torah in the desert."
+  matters: "The English name, Numbers, is about the count. The Hebrew name, Bemidbar (בְּמִדְבַּר), “in the wilderness,” is about the place. It is always read shortly before Shavuot, the holiday of receiving the Torah in the desert."
   ask: { q: "Were there really 600,000 men?", text: "That would mean over two million people. The desert shows no sign of so many. Some scholars think the word for “thousand,” elef, once meant a clan or a fighting unit.", cites: ["num|Num 1:45-47"] }
 - id: nasso
   name: "Nasso"

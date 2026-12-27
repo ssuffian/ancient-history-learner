@@ -4,6 +4,7 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { AccountMore } from "@/components/torah/AccountMore";
 import { Scenes } from "@/components/torah/Scenes";
 import { GlossaryProvider, Words } from "@/components/torah/Words";
+import { Timeline } from "@/components/torah/Timeline";
 import { splitWords } from "@/lib/torah/glossary";
 import { lintTorah } from "@/lib/torah/lint";
 import { torahPageData } from "@/lib/torah/page-data";
@@ -61,5 +62,21 @@ describe("the tellers of the Flood", () => {
     const box = screen.getByRole("dialog", { name: account.title });
     fireEvent.click(within(box).getByRole("button", { name: "The Catalogue of Women" }));
     expect(screen.getByRole("dialog", { name: "The Catalogue of Women" }).textContent).toMatch(/Zeus/);
+  });
+});
+
+describe("the timeline", () => {
+  it("shows every date in words, and opens the source of each", () => {
+    render(<Timeline timeline={flood.timeline!} works={data.torah.works} sources={data.sources} />);
+    for (const x of flood.timeline!.groups.flatMap((g) => g.items)) expect(screen.getByRole("button", { name: new RegExp(`^${x.title}`) }).textContent).toContain(x.when);
+    fireEvent.click(screen.getByRole("button", { name: /^The Ark Tablet/ }));
+    expect(within(screen.getByRole("dialog", { name: "The Ark Tablet" })).getByRole("list", { name: "Sources" })).toBeTruthy();
+  });
+});
+
+describe("Hebrew words", () => {
+  it("are marked as Hebrew", () => {
+    render(<p><Words text="The word, tevah (תֵּבָה), means a box." /></p>);
+    expect(screen.getByText("תֵּבָה").getAttribute("lang")).toBe("he");
   });
 });

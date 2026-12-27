@@ -32,7 +32,7 @@
     - { voice: islamic, title: "One true event, retold", text: "The Qur’an presents the story as knowledge given by revelation, not learned from other peoples.", cites: ["quran|Q 11:49"] }
 - id: how-did-el-become-god
   question: How did El become God?
-  short: "El was the chief god of Canaan, and it is also a Hebrew word for God. Many scholars think Israel came to see El and the LORD as one."
+  short: "El was the chief god of Canaan, and it is also a Hebrew word for God (אֵל). Many scholars think Israel came to see El and the LORD as one."
   settled: debated
   stories: [abrahams-call, out-of-egypt]
   essay: how-el-became-god

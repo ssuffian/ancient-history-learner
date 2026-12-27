@@ -77,9 +77,55 @@
 - { id: zipporah, name: Zipporah, gender: f, father: jethro, partners: [moses], note: "Moses’ wife, from Midian.", cites: ["exod|Exod 2:21"] }
 - { id: gershom, name: Gershom, gender: m, father: moses, mother: zipporah, cites: ["exod|Exod 2:22"] }
 - { id: eliezer, name: Eliezer, gender: m, father: moses, mother: zipporah, cites: ["exod|Exod 18:4"] }
-- { id: elisheba, name: Elisheba, gender: f, partners: [aaron], cites: ["exod|Exod 6:23"] }
+- { id: elisheba, name: Elisheba, gender: f, father: amminadab, partners: [aaron], note: "Aaron’s wife, and sister of Nahshon, a chief of Judah.", cites: ["exod|Exod 6:23"] }
 - { id: nadab, name: Nadab, gender: m, father: aaron, mother: elisheba, cites: ["exod|Exod 6:23"] }
 - { id: abihu, name: Abihu, gender: m, father: aaron, mother: elisheba, cites: ["exod|Exod 6:23"] }
 - { id: eleazar, name: Eleazar, gender: m, father: aaron, mother: elisheba, cites: ["exod|Exod 6:23"] }
 - { id: ithamar, name: Ithamar, gender: m, father: aaron, mother: elisheba, cites: ["exod|Exod 6:23"] }
 - { id: phinehas, name: Phinehas, gender: m, father: eleazar, cites: ["exod|Exod 6:25"] }
+# After Moses: Judah's line to the kings, and Saul's house.
+- { id: er, name: Er, gender: m, father: judah, partners: [tamar], halfOf: [perez, zerah], note: "Judah’s firstborn. He died young.", cites: ["gen|Gen 38:3-7"] }
+- { id: tamar, name: Tamar, gender: f, partners: [er], note: "Judah’s daughter-in-law. Denied her rights as a widow, she tricks him into fathering her twins.", cites: ["gen|Gen 38:24-30"] }
+- { id: perez, name: Perez, gender: m, father: judah, mother: tamar, note: "He pushed out ahead of his twin. King David’s line runs through him.", cites: ["gen|Gen 38:29", "ruth|Ruth 4:18"] }
+- { id: zerah, name: Zerah, gender: m, father: judah, mother: tamar, cites: ["gen|Gen 38:30"] }
+- { id: hezron, name: Hezron, gender: m, father: perez, cites: ["gen|Gen 46:12", "ruth|Ruth 4:18"] }
+- { id: ram, name: Ram, gender: m, father: hezron, cites: ["ruth|Ruth 4:19"] }
+- { id: amminadab, name: Amminadab, gender: m, father: ram, note: "Aaron’s father-in-law, so the priests and the kings share him as an ancestor.", cites: ["ruth|Ruth 4:19", "exod|Exod 6:23"] }
+- { id: nahshon, name: Nahshon, gender: m, father: amminadab, note: "Chief of Judah in the wilderness, and Aaron’s brother-in-law.", cites: ["num|Num 2:3", "exod|Exod 6:23"] }
+- { id: salmon, name: Salmon, gender: m, father: nahshon, note: "Matthew’s Gospel says he married Rahab. The Hebrew Bible does not.", cites: ["ruth|Ruth 4:20", "matthew|Matt 1:5"] }
+- { id: boaz, name: Boaz, gender: m, father: salmon, partners: [ruth], note: "A landowner of Bethlehem who married the widow Ruth.", cites: ["ruth|Ruth 4:13", "ruth|Ruth 4:21"] }
+- { id: ruth, name: Ruth, gender: f, partners: [boaz], note: "A Moabite widow who followed her mother-in-law to Bethlehem, and became King David’s great-grandmother.", cites: ["ruth|Ruth 1:4", "ruth|Ruth 1:16", "ruth|Ruth 4:13"] }
+- { id: obed, name: Obed, gender: m, father: boaz, mother: ruth, cites: ["ruth|Ruth 4:17"] }
+- { id: jesse, name: Jesse, gender: m, father: obed, note: "A farmer of Bethlehem. Samuel came to his house looking for a king.", cites: ["ruth|Ruth 4:17", "1sam|1 Sam 16:1"] }
+- { id: eliab, name: Eliab, gender: m, father: jesse, note: "The tall eldest son, whom Samuel took for the next king.", cites: ["1sam|1 Sam 16:6-7", "1sam|1 Sam 17:13"] }
+- { id: zeruiah, name: Zeruiah, gender: f, father: jesse, note: "David’s sister. Her three sons were his fighters.", cites: ["1chr|1 Chr 2:16"] }
+- { id: joab, name: Joab, gender: m, mother: zeruiah, note: "David’s nephew and army commander.", cites: ["1chr|1 Chr 2:16", "2sam|2 Sam 8:16"] }
+- { id: abishai, name: Abishai, gender: m, mother: zeruiah, cites: ["1chr|1 Chr 2:16"] }
+- { id: asahel, name: Asahel, gender: m, mother: zeruiah, note: "A fast runner, killed by Abner.", cites: ["1chr|1 Chr 2:16", "2sam|2 Sam 2:18-23"] }
+- { id: david, name: David, gender: m, father: jesse, partners: [michal, ahinoam-of-jezreel, abigail, maacah, haggith, bathsheba], note: "The youngest son, a shepherd, who became king of all Israel and took Jerusalem.", cites: ["1sam|1 Sam 16:11-13", "2sam|2 Sam 5:3-7"] }
+- { id: ahinoam-of-jezreel, name: Ahinoam of Jezreel, gender: f, partners: [david], cites: ["2sam|2 Sam 3:2"] }
+- { id: abigail, name: Abigail, gender: f, partners: [david], note: "She talked David out of a massacre, and later married him.", cites: ["1sam|1 Sam 25:32-42"] }
+- { id: maacah, name: Maacah, gender: f, partners: [david], note: "Daughter of the king of Geshur.", cites: ["2sam|2 Sam 3:3"] }
+- { id: haggith, name: Haggith, gender: f, partners: [david], cites: ["2sam|2 Sam 3:4"] }
+- { id: bathsheba, name: Bathsheba, gender: f, partners: [david], note: "David took her while she was married to Uriah, and had Uriah killed. She lived to see her son crowned.", cites: ["2sam|2 Sam 11:2-27", "1kgs|1 Kgs 1:28-31"] }
+- { id: amnon, name: Amnon, gender: m, father: david, mother: ahinoam-of-jezreel, note: "David’s firstborn. He raped his half-sister Tamar, and Absalom had him killed.", cites: ["2sam|2 Sam 3:2", "2sam|2 Sam 13:14", "2sam|2 Sam 13:28-29"] }
+- { id: absalom, name: Absalom, gender: m, father: david, mother: maacah, note: "He rebelled, took Jerusalem from his father, and was killed by Joab.", cites: ["2sam|2 Sam 3:3", "2sam|2 Sam 15:10-14", "2sam|2 Sam 18:14"] }
+- { id: tamar-of-david, name: "Tamar (David’s daughter)", short: Tamar, gender: f, father: david, mother: maacah, cites: ["2sam|2 Sam 13:1", "1chr|1 Chr 3:9"] }
+- { id: adonijah, name: Adonijah, gender: m, father: david, mother: haggith, note: "He tried to take the throne while David was still alive.", cites: ["2sam|2 Sam 3:4", "1kgs|1 Kgs 1:5"] }
+- { id: solomon, name: Solomon, gender: m, father: david, mother: bathsheba, partners: [naamah], note: "He followed David as king and built the Temple.", cites: ["2sam|2 Sam 12:24", "1kgs|1 Kgs 6:1"] }
+- { id: naamah, name: Naamah, gender: f, partners: [solomon], note: "An Ammonite, and mother of the next king.", cites: ["1kgs|1 Kgs 14:21"] }
+- { id: rehoboam, name: Rehoboam, gender: m, father: solomon, mother: naamah, note: "Under him the northern tribes broke away. He kept Judah.", cites: ["1kgs|1 Kgs 12:16-17", "1kgs|1 Kgs 14:21"] }
+- { id: abiel, name: Abiel, gender: m, note: "Of the tribe of Benjamin. Saul’s grandfather.", cites: ["1sam|1 Sam 9:1", "1sam|1 Sam 14:51"] }
+- { id: kish, name: Kish, gender: m, father: abiel, note: "His lost donkeys sent Saul to Samuel. Chronicles gives him a different father, Ner.", cites: ["1sam|1 Sam 9:1-3", "1chr|1 Chr 8:33"] }
+- { id: ner, name: Ner, gender: m, father: abiel, cites: ["1sam|1 Sam 14:50-51"] }
+- { id: abner, name: Abner, gender: m, father: ner, note: "Commander of Saul’s army.", cites: ["1sam|1 Sam 14:50-51"] }
+- { id: saul, name: Saul, gender: m, father: kish, partners: [ahinoam], note: "Israel’s first king, from the tribe of Benjamin.", cites: ["1sam|1 Sam 9:1-2", "1sam|1 Sam 11:15"] }
+- { id: ahinoam, name: "Ahinoam (Saul’s wife)", short: Ahinoam, gender: f, partners: [saul], cites: ["1sam|1 Sam 14:50"] }
+- { id: jonathan, name: Jonathan, gender: m, father: saul, mother: ahinoam, note: "Saul’s heir, and David’s closest friend.", cites: ["1sam|1 Sam 14:49", "1sam|1 Sam 18:3"] }
+- { id: merab, name: Merab, gender: f, father: saul, mother: ahinoam, note: "Saul’s elder daughter, promised to David and given to someone else.", cites: ["1sam|1 Sam 14:49", "1sam|1 Sam 18:17-19"] }
+- { id: michal, name: Michal, gender: f, father: saul, mother: ahinoam, partners: [david], note: "She loved David, married him, and helped him escape her father.", cites: ["1sam|1 Sam 14:49", "1sam|1 Sam 18:20-27", "1sam|1 Sam 19:11-12"] }
+- { id: ish-bosheth, name: Ish-bosheth, gender: m, father: saul, note: "Saul’s son, made king of the north by Abner after Saul died.", cites: ["2sam|2 Sam 2:8-10"] }
+- { id: mephibosheth, name: Mephibosheth, gender: m, father: jonathan, note: "Jonathan’s son, disabled from the age of five. David gave him a place at his table.", cites: ["2sam|2 Sam 4:4", "2sam|2 Sam 9:6-7"] }
+- { id: elkanah, name: Elkanah, gender: m, partners: [hannah], cites: ["1sam|1 Sam 1:1-2"] }
+- { id: hannah, name: Hannah, gender: f, partners: [elkanah], note: "Childless, she prayed for a son and promised him to God.", cites: ["1sam|1 Sam 1:10-11", "1sam|1 Sam 1:20"] }
+- { id: samuel, name: Samuel, gender: m, father: elkanah, mother: hannah, note: "Prophet and judge, who made both Saul and David king.", cites: ["1sam|1 Sam 1:20", "1sam|1 Sam 10:1", "1sam|1 Sam 16:13"] }

@@ -9,6 +9,7 @@ export function parseCite(raw: string): Cite {
 const HEBREW: Record<string, string> = {
   gen: "Genesis", exod: "Exodus", lev: "Leviticus", num: "Numbers", deut: "Deuteronomy", josh: "Joshua",
   judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", ps: "Psalms",
+  ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
 };
 const NEW_TESTAMENT: Record<string, string> = {
   matthew: "Matthew", hebrews: "Hebrews", james: "James", "1peter": "1 Peter", "1corinthians": "1 Corinthians",

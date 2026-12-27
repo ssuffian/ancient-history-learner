@@ -11,6 +11,8 @@ import { StoryCard } from "@/components/StoryCard";
 import { EraChips } from "@/components/EraChip";
 import { Breadcrumbs, storyCrumbs } from "@/components/Breadcrumbs";
 import { StoryView } from "@/components/torah/StoryView";
+import { StoryNeighbors } from "@/components/torah/StoryNeighbors";
+import { storyLine } from "@/lib/torah/line";
 import { loadTorah } from "@/lib/torah/load";
 import { torahPageData } from "@/lib/torah/page-data";
 
@@ -29,11 +31,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return later ? { title: later.title, description: later.hook } : {};
 }
 
+async function neighbors(slug: string) {
+  const { torah, kb } = await torahPageData();
+  const line = storyLine(torah, kb).flatMap((g) => g.stories);
+  const i = line.findIndex((s) => s.id === slug);
+  return i < 0 ? {} : { before: line[i - 1], after: line[i + 1] };
+}
+
 /** A Torah story in the shared teaching format; undefined for later stories. */
 async function torahStory(slug: string) {
   const { torah, kb, sources } = await torahPageData();
-  const i = torah.stories.findIndex((s) => s.id === slug);
-  const story = torah.stories[i];
+  const story = torah.stories.find((s) => s.id === slug);
   if (story?.status !== "ready") return undefined;
   const essay = story.essay ? kb.stories.get(story.essay)?.body : undefined;
   return (
@@ -41,8 +49,7 @@ async function torahStory(slug: string) {
       story={story}
       places={story.places.map((id) => torah.places.find((p) => p.id === id)!)}
       sources={sources}
-      before={torah.stories[i - 1]}
-      after={torah.stories[i + 1]}
+      {...(await neighbors(slug))}
       essay={essay && <MDXRemote source={essay} />}
     />
   );
@@ -142,6 +149,10 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           </ul>
         </section>
       )}
+
+      <nav aria-label="Story path" className="border-t border-[var(--limestone-line)] pt-6">
+        <StoryNeighbors {...(await neighbors(slug))} />
+      </nav>
     </main>
   );
 }

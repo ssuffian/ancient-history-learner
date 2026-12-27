@@ -1,17 +1,20 @@
 import Link from "next/link";
 import { StoryPath } from "@/components/torah/StoryPath";
 import { VoiceMark } from "@/components/torah/VoiceMark";
+import { storyLine } from "@/lib/torah/line";
 import { torahPageData } from "@/lib/torah/page-data";
 
 const DOORS = [
-  { href: "/tree", label: "Family tree", text: "Everyone from Adam to Moses, and how any two are related." },
-  { href: "/when-where", label: "When & where", text: "The map, who was alive, and what else was going on." },
+  { href: "/tree", label: "Family tree", text: "Adam to Moses to King David, and how any two are related." },
+  { href: "/when-where", label: "When & where", text: "Maps, who was alive, and what else was going on, up to 70 CE." },
   { href: "/names", label: "Names", text: "What they mean, and who gets a new one." },
   { href: "/neighbors", label: "Neighbors", text: "Egypt, Canaan, Moab, Midian and the rest." },
 ];
 
 export default async function Home() {
-  const { torah } = await torahPageData();
+  const { torah, kb } = await torahPageData();
+  const line = storyLine(torah, kb);
+  const later = line.slice(-torah.later.length);
   const flood = torah.stories.find((s) => s.id === "the-flood");
   const question = torah.questions[0];
   return (
@@ -19,12 +22,27 @@ export default async function Home() {
       <header className="max-w-3xl space-y-6">
         <h1 className="font-display text-5xl font-semibold leading-[1.02] tracking-tight text-balance sm:text-6xl">Who, what and when in the Torah</h1>
         <p className="font-prose text-xl leading-relaxed text-foreground/85">
-          The Torah follows one family from Adam to Moses. Read it here as fourteen stories in order, with the people, the places, and how other traditions tell it.
+          The Torah follows one family from Adam to Moses. Read it here as fourteen stories in order, with the people, the places, and how other traditions tell it. Then keep going, to the kings, the exile and Rome.
         </p>
         <Link href="/stories/the-flood" className="inline-flex min-h-11 items-center rounded-sm bg-foreground px-5 font-medium text-background hover:opacity-90">Start with the Flood</Link>
       </header>
 
-      <section aria-label="The fourteen stories"><StoryPath stories={torah.stories} /></section>
+      <section aria-label="The fourteen stories"><StoryPath groups={line.slice(0, -later.length)} /></section>
+
+      <section aria-labelledby="later" className="space-y-5">
+        <div className="max-w-2xl space-y-2">
+          <h2 id="later" className="font-display text-3xl font-semibold tracking-tight">Then the story goes on</h2>
+          <p className="font-prose text-lg leading-relaxed text-foreground/85">Moses dies in sight of the land. What came next, from Joshua to the fall of the Second Temple:</p>
+        </div>
+        <ol className="grid gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-4">
+          {later.map((g) => (
+            <li key={g.id} className="border-t border-[var(--limestone-line)] pt-3">
+              <Link href={g.stories.length > 0 ? `/stories#${g.id}` : `/when-where?period=${g.id}`} className="font-display text-lg font-semibold text-lapis hover:underline">{g.label}</Link>
+              <span className="block text-sm text-foreground/70">{g.note}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
 
       {flood?.status === "ready" && (
         <section aria-labelledby="tellers" className="space-y-6">

@@ -71,7 +71,7 @@ export default async function PeoplePage({ params }: { params: Promise<{ slug: s
                   const from = ev.type === "event" ? ev.date.default.from : 0;
                   return (
                     <li key={ev.id} className="flex items-baseline gap-2.5">
-                      <YearChip year={from} href className="shrink-0" />
+                      <YearChip year={from} className="shrink-0" />
                       <span className="font-prose text-sm leading-snug">
                         <EntityLink id={ev.id} graph={g} />
                       </span>

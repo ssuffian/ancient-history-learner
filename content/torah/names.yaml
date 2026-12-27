@@ -157,3 +157,24 @@
   hebrew: פְּנִיאֵל
   say: peh-nee-EL
   torah: { text: "“Face of God.” Jacob names it after the wrestling: “I have seen God face to face.”", cites: ["gen|Gen 32:30"] }
+- id: samuel
+  name: Samuel
+  person: samuel
+  group: explained
+  hebrew: שְׁמוּאֵל
+  say: shmoo-EL
+  torah: { text: "Hannah names him because “I asked the LORD for him.”", cites: ["1sam|1 Sam 1:20"] }
+  scholars: { text: "The word “asked” fits a different name better: Saul, which means “asked for.” Some think the birth story was once about him.", cites: [mccarter-1980] }
+- id: solomon
+  name: Solomon
+  person: solomon
+  group: renamed
+  hebrew: שְׁלֹמֹה
+  say: shlo-MOH
+  torah: { text: "The prophet Nathan gives the newborn a second name, Jedidiah, “beloved of the LORD.” It is never used again. Chronicles ties Solomon to shalom, peace.", cites: ["2sam|2 Sam 12:24-25", "1chr|1 Chr 22:9"] }
+- id: ebenezer
+  name: Ebenezer
+  group: places
+  hebrew: אֶבֶן הָעֵזֶר
+  say: EH-ven ha-EH-zer
+  torah: { text: "“Stone of help.” Samuel sets up a stone after a victory over the Philistines and says, “Thus far the LORD has helped us.”", cites: ["1sam|1 Sam 7:12"] }

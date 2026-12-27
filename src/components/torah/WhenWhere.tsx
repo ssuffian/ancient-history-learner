@@ -5,7 +5,6 @@ import { aliveAt } from "@/lib/torah/kin";
 import type { ReadyStory, TorahPerson, TorahPlace, TorahStory } from "@/lib/torah/schema";
 import { shows } from "@/lib/torah/voices";
 import { useVoice } from "@/lib/torah/voice-store";
-import { cn } from "@/lib/utils";
 import { Cites, type SourceNames } from "./Cites";
 import { LifespanChart } from "./LifespanChart";
 import { NearEastMap } from "./NearEastMap";
@@ -26,32 +25,6 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
 
   return (
     <div className="space-y-14">
-      <nav aria-label="Choose a story">
-        <ol className="flex flex-wrap gap-2">
-          {stories.map((s) => (
-            <li key={s.id}>
-              {s.status === "ready" ? (
-                <Link
-                  href={`/when-where?story=${s.id}`}
-                  scroll={false}
-                  aria-current={s.id === story.id ? "true" : undefined}
-                  className={cn(
-                    "inline-flex min-h-10 items-center rounded-sm border px-3 text-sm font-medium",
-                    s.id === story.id ? "border-foreground bg-foreground text-background" : "border-foreground/30 bg-card hover:border-lapis",
-                  )}
-                >
-                  {s.title}
-                </Link>
-              ) : (
-                <span title="Not written yet" className="inline-flex min-h-10 items-center rounded-sm border border-dashed border-[var(--limestone-line)] px-3 text-sm text-foreground/65">
-                  {s.title}<span className="sr-only"> (not written yet)</span>
-                </span>
-              )}
-            </li>
-          ))}
-        </ol>
-      </nav>
-
       <VoiceNote has={[...places.filter((p) => story.places.includes(p.id)).map((p) => p.voice), "neighbors", "scholars"]} />
 
       <section aria-labelledby="where" className="space-y-5">

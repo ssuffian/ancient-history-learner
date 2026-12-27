@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { StoryPath } from "@/components/torah/StoryPath";
 import { TorahPage } from "@/components/torah/TorahPage";
-import { loadTorah } from "@/lib/torah/load";
+import { storyLine } from "@/lib/torah/line";
+import { torahPageData } from "@/lib/torah/page-data";
 
-export const metadata: Metadata = { title: "Stories", description: "The Torah in fourteen stories, in order." };
+export const metadata: Metadata = { title: "Stories", description: "The Torah in fourteen stories, and what came next, in order." };
 
 export default async function StoriesIndexPage() {
-  const { stories } = await loadTorah();
+  const { torah, kb } = await torahPageData();
   return (
-    <TorahPage title="Stories" intro="The Torah in fourteen stories, in order. Each one leads to the next." filter={false}>
-      <StoryPath stories={stories} />
-      <p>What happens next, from Joshua to Rome, is in <Link href="/after" className="text-lapis underline underline-offset-2">After the Torah</Link>.</p>
+    <TorahPage title="Stories" intro="One long story, in order: the Torah in fourteen parts, then Joshua, the kings, the exile, and on to the fall of the Second Temple in 70 CE." filter={false}>
+      <StoryPath groups={storyLine(torah, kb)} />
     </TorahPage>
   );
 }

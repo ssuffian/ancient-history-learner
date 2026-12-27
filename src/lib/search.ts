@@ -72,7 +72,7 @@ export function buildSearchIndex(kb: KnowledgeBase, graph: Graph, torah?: Torah)
   for (const { era } of kb.eras.values()) {
     docs.push({
       id: era.id,
-      href: `/eras/${era.id}`,
+      href: `/when-where?period=${era.id}`,
       name: era.title,
       aka: [],
       type: "era",

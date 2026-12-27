@@ -1,6 +1,6 @@
 # Canaan Academy
 
-A site for learning the who, what and when of the Torah. It tells the Torah as fourteen stories in order, with the family tree, the places, the names and the neighbors. A filter, "Who's telling it?", compares the Torah with Jewish, Christian and Islamic tradition, with the neighbors' own texts, and with scholars.
+A site for learning the who, what and when of the Torah. It tells the Torah as fourteen stories in order, then follows what came next, from Joshua to 70 CE, with the family tree, the places, the names and the neighbors. A filter, "Who's telling it?", compares the Torah with Jewish, Christian and Islamic tradition, with the neighbors' own texts, and with scholars.
 
 ## Run it
 
@@ -17,7 +17,7 @@ Then open http://localhost:3000.
 |---|---|
 | `content/torah/` | The Torah pages' content: people, places, names, neighbors, questions, tellers, and `stories/` |
 | `content/sources/` | Every source the site cites |
-| `content/` (other folders) | The wider history, Joshua to 70 CE, shown under "After the Torah" |
+| `content/` (other folders) | The wider history to 70 CE. `content/torah/later.yaml` puts its stories in order after the Torah's own; its periods are shown on When & where |
 | `src/lib/torah/` | Schema, loader, checks and family-relationship logic for the Torah content |
 | `src/components/torah/` | The Torah pages' components |
 

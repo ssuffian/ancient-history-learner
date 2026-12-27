@@ -169,7 +169,7 @@ export function RelationFinder({ people }: { people: TorahPerson[] }) {
         <PersonSelect label="Second person" value={b} people={sorted} onChange={setB} />
       </div>
       <div aria-live="polite" className="max-w-2xl space-y-3">
-        <p className="font-prose text-2xl leading-snug">{r?.phrase ?? `The Torah does not say how ${nameOf(a)} and ${nameOf(b)} are related.`}</p>
+        <p className="font-prose text-2xl leading-snug">{r?.phrase ?? `The text does not say how ${nameOf(a)} and ${nameOf(b)} are related.`}</p>
         {r && r.path.length > 2 && (
           <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-foreground/75">
             {r.path.map((id, i) => <li key={id}>{i > 0 && <span aria-hidden className="mr-2">–</span>}{nameOf(id)}</li>)}

@@ -21,14 +21,7 @@ describe("YearChip", () => {
     expect(screen.getByText("1010 BCE")).toBeTruthy();
   });
 
-  it("links to /timeline?at=<year> when href-enabled", () => {
-    render(<YearChip year={-1010} href />);
-    const link = screen.getByRole("link");
-    expect(link.getAttribute("href")).toBe("/timeline?at=-1010");
-    expect(link.textContent).toContain("1010 BCE");
-  });
-
-  it("renders no link when href is not enabled", () => {
+  it("is not a link", () => {
     render(<YearChip year={-1010} />);
     expect(screen.queryByRole("link")).toBeNull();
   });

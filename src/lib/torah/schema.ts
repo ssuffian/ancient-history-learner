@@ -93,6 +93,14 @@ export const TorahStory = z.discriminatedUnion("status", [ComingStory, ReadyStor
 export type ReadyStory = z.infer<typeof ReadyStory>;
 export type TorahStory = z.infer<typeof TorahStory>;
 
+/** One period after Moses: which stories belong to it, in reading order. */
+export const LaterPeriod = z.object({
+  period: z.string(),
+  stories: z.array(z.string()),
+  places: z.array(z.string()).default([]),
+});
+export type LaterPeriod = z.infer<typeof LaterPeriod>;
+
 export const TorahName = z.object({
   id: z.string(),
   name: z.string(),
@@ -143,6 +151,8 @@ export type Teller = z.infer<typeof Teller>;
 
 export interface Torah {
   stories: TorahStory[];
+  /** What came after: Joshua to 70 CE. */
+  later: LaterPeriod[];
   people: TorahPerson[];
   names: TorahName[];
   neighbors: Neighbor[];

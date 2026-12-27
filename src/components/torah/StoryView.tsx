@@ -1,10 +1,12 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import type { ReadyStory, TorahPlace, TorahStory } from "@/lib/torah/schema";
+import type { ReadyStory, TorahPlace } from "@/lib/torah/schema";
+import type { LineStop } from "@/lib/torah/line";
 import { Basis } from "./Basis";
 import { Cites, type SourceNames } from "./Cites";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
+import { StoryNeighbors } from "./StoryNeighbors";
 import { VoiceGroup } from "./VoiceGroup";
 import { VoiceMark } from "./VoiceMark";
 import { VoiceSwitch } from "./VoiceSwitch";
@@ -13,25 +15,12 @@ const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
   <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
 );
 
-function Neighbor({ story, dir }: { story?: TorahStory; dir: "Before" | "Next" }) {
-  if (!story) return <span />;
-  const body = (
-    <>
-      <span className="eyebrow block">{dir}</span>
-      <span className="font-display text-lg font-semibold">{story.title}</span>
-    </>
-  );
-  return story.status === "ready"
-    ? <Link href={`/stories/${story.id}`} className="block text-lapis hover:underline">{body}</Link>
-    : <span className="block text-foreground/70">{body}<span className="block text-sm">Not written yet</span></span>;
-}
-
 export function StoryView({ story, places, sources, before, after, essay }: {
   story: ReadyStory;
   places: TorahPlace[];
   sources: SourceNames;
-  before?: TorahStory;
-  after?: TorahStory;
+  before?: LineStop;
+  after?: LineStop;
   essay?: ReactNode;
 }) {
   return (
@@ -144,10 +133,7 @@ export function StoryView({ story, places, sources, before, after, essay }: {
 
       <nav aria-label="Story path" className="space-y-5 border-t border-[var(--limestone-line)] pt-6">
         <p className="max-w-2xl font-prose text-lg text-foreground/85">{story.next}</p>
-        <div className="grid grid-cols-2 gap-6">
-          <Neighbor story={before} dir="Before" />
-          <div className="text-right"><Neighbor story={after} dir="Next" /></div>
-        </div>
+        <StoryNeighbors before={before} after={after} />
       </nav>
     </main>
   );

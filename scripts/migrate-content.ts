@@ -349,7 +349,6 @@ export async function main(root = process.cwd()): Promise<void> {
     scholarAnomalies,
   }), "utf8");
 
-  // eslint-disable-next-line no-console
   console.log(
     `Migration complete: ${counts.claimsGivenIds} ids generated, ` +
       `${counts.claimsPreservedIds} preserved, ${counts.modernIdConversions} modernIdentification conversions, ` +
@@ -423,7 +422,6 @@ const invokedDirectly =
   process.argv[1].endsWith("migrate-content.ts");
 if (invokedDirectly) {
   main().catch((e) => {
-    // eslint-disable-next-line no-console
     console.error(e);
     process.exit(1);
   });

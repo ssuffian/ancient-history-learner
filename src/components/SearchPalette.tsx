@@ -17,7 +17,7 @@ const TYPE_GROUPS: { type: SearchDocType; label: string }[] = [
   { type: "place", label: "Places" },
   { type: "event", label: "Events" },
   { type: "story", label: "Stories" },
-  { type: "era", label: "Eras" },
+  { type: "era", label: "Periods" },
   { type: "question", label: "Questions" },
 ];
 

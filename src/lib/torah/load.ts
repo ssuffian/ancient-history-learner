@@ -4,7 +4,7 @@ import { cache } from "react";
 import * as yaml from "js-yaml";
 import { z } from "zod";
 import {
-  Neighbor, Question, Teller, TorahName, TorahPerson, TorahPlace, TorahStory, type Torah,
+  LaterPeriod, Neighbor, Question, Teller, TorahName, TorahPerson, TorahPlace, TorahStory, type Torah,
 } from "./schema";
 
 async function readList<T extends z.ZodType>(dir: string, file: string, item: T): Promise<z.output<T>[]> {
@@ -26,8 +26,9 @@ async function readStories(dir: string) {
 /** The Torah content layer (content/torah). Read once per request or build worker. */
 export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
-  const [stories, people, names, neighbors, questions, tellers, places] = await Promise.all([
+  const [stories, later, people, names, neighbors, questions, tellers, places] = await Promise.all([
     readStories(dir),
+    readList(dir, "later.yaml", LaterPeriod),
     readList(dir, "people.yaml", TorahPerson),
     readList(dir, "names.yaml", TorahName),
     readList(dir, "neighbors.yaml", Neighbor),
@@ -35,5 +36,5 @@ export const loadTorah = cache(async (root: string = process.cwd()): Promise<Tor
     readList(dir, "tellers.yaml", Teller),
     readList(dir, "places.yaml", TorahPlace),
   ]);
-  return { stories, people, names, neighbors, questions, tellers, places };
+  return { stories, later, people, names, neighbors, questions, tellers, places };
 });

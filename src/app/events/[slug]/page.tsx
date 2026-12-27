@@ -28,17 +28,16 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
   const e = le.entity;
   const laneName = g.get(e.lane)?.entity.name ?? e.lane;
   const { from, to } = e.date.default;
-  const midpoint = Math.round((from + to) / 2);
 
   const meta = (
     <span className="inline-flex items-center gap-1.5">
-      <YearChip year={from} href />
+      <YearChip year={from} />
       {to !== from && (
         <>
           <span className="text-foreground/40" aria-hidden>
             –
           </span>
-          <YearChip year={to} href />
+          <YearChip year={to} />
         </>
       )}
     </span>
@@ -100,7 +99,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
           )}
         </div>
 
-        <ProfileRail profile={profile} graph={g} eventsTimelineCta={{ midpoint }} />
+        <ProfileRail profile={profile} graph={g} meanwhile={profile.eras[0]?.id} />
       </div>
     </main>
   );

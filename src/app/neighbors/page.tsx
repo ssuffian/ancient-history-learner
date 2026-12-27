@@ -7,8 +7,10 @@ import { torahPageData } from "@/lib/torah/page-data";
 export const metadata: Metadata = { title: "Neighbors", description: "Who else was around, and how the Torah says they are related." };
 
 export default async function NeighborsPage() {
-  const { torah, sources } = await torahPageData();
+  const { torah, kb, sources } = await torahPageData();
   const person = (id: string) => torah.people.find((p) => p.id === id)!;
+  const told = new Set([...torah.neighbors.map((n) => n.entity), "israelites"]);
+  const later = [...kb.entities.values()].map((e) => e.entity).filter((e) => e.type === "people" && !told.has(e.id));
   return (
     <TorahPage title="Neighbors" intro="Who else was around. In the Torah most of Israel’s neighbors are relatives, and that is part of the point.">
       <ul className="space-y-14">
@@ -32,6 +34,17 @@ export default async function NeighborsPage() {
           </li>
         ))}
       </ul>
+      <section aria-labelledby="later" className="space-y-5 border-t border-[var(--limestone-line)] pt-6">
+        <h2 id="later" className="font-display text-2xl font-semibold tracking-tight">Neighbors after Moses</h2>
+        <ul className="grid gap-x-10 gap-y-4 sm:grid-cols-2">
+          {later.map((e) => (
+            <li key={e.id}>
+              <Link href={`/peoples/${e.id}`} className="font-display text-lg font-semibold text-lapis hover:underline">{e.name}</Link>
+              <span className="block leading-relaxed text-foreground/80">{e.tagline}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
     </TorahPage>
   );
 }

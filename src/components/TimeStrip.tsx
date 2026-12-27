@@ -1,5 +1,4 @@
 import { Fragment } from "react";
-import Link from "next/link";
 import type { Graph } from "@/lib/graph";
 import type { TimeContext } from "@/lib/projections/time-context";
 import { EraChip } from "./EraChip";
@@ -8,8 +7,7 @@ import { EntityLink } from "./EntityLink";
 /**
  * One quiet line under the profile header that places an entity in time:
  *
- *   [era chip] · ~160 years before Jesus · contemporary with X, Y · see this
- *   moment on the timeline →
+ *   [era chip] · ~160 years before Jesus · contemporary with X, Y
  *
  * It answers the questions a bare profile never does ("how long before Jesus
  * was this?"). Renders NOTHING when `context` is null — an entity with no
@@ -25,7 +23,7 @@ export function TimeStrip({
   graph: Graph;
 }) {
   if (!context) return null;
-  const { era, anchors, contemporaries, midpoint } = context;
+  const { era, anchors, contemporaries } = context;
 
   const segments: React.ReactNode[] = [];
 
@@ -55,16 +53,7 @@ export function TimeStrip({
     );
   }
 
-  segments.push(
-    <Link
-      key="timeline"
-      href={`/timeline?at=${midpoint}`}
-      className="whitespace-nowrap text-lapis underline underline-offset-2"
-    >
-      see this moment on the timeline →
-    </Link>,
-  );
-
+  if (segments.length === 0) return null;
   return (
     <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 font-prose text-sm text-foreground/60">
       {segments.map((seg, i) => (

@@ -172,7 +172,7 @@ describe("components", () => {
     expect(html).not.toContain("In the stories");
   });
 
-  it("MiniTimeline links each YearChip to /timeline?at=<from>", async () => {
+  it("MiniTimeline pairs each year with its event", async () => {
     const g = buildGraph(await loadKnowledgeBase(fixtureDir));
     const html = renderToStaticMarkup(
       <MiniTimeline
@@ -180,7 +180,7 @@ describe("components", () => {
         graph={g}
       />,
     );
-    expect(html).toContain("/timeline?at=-1010");
+    expect(html).toContain("1010 BCE");
     expect(html).toContain("David anointed");
   });
 

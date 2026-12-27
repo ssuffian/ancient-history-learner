@@ -95,6 +95,18 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     need(kb.stories, s.essay, `story "${s.id}" essay`);
     unique(`${s.id} retelling`, s.retellings.map((r) => r.voice));
   }
+  if (t.later.length > 0) {
+    // Every story outside the Torah's own has one place on the line.
+    const later = unique("later story", t.later.flatMap((p) => p.stories));
+    unique("period", t.later.map((p) => p.period));
+    for (const p of t.later) {
+      need(kb.eras, p.period, "period");
+      for (const s of p.stories) need(kb.stories, s, `period "${p.period}" story`);
+      for (const x of p.places) need(kb.entities, x, `period "${p.period}" place`);
+    }
+    for (const id of kb.stories.keys())
+      if (!stories.has(id) && !later.has(id)) err(`story "${id}" is missing from later.yaml`);
+  }
   for (const n of t.names) need(people as Map<string, unknown>, n.person, `name "${n.id}" person`);
   for (const n of t.neighbors) {
     need(people as Map<string, unknown>, n.ancestor, `neighbor "${n.id}" ancestor`);

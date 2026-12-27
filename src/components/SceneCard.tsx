@@ -6,12 +6,10 @@ import { YearChip } from "@/components/YearChip";
  * One numbered scene of a story. The number is real information — scene order
  * IS the story — so it is rendered prominently as a sequence marker. Carries
  * the event name (Fraunces), its YearChip range, an optional place link, the
- * event summary, and two portals: "Read the evidence" into the event profile,
- * and "Meanwhile" into the timeline at the scene's rounded midpoint year.
+ * event summary, and a link into the event profile.
  */
 export function SceneCard({ scene, number }: { scene: StoryScene; number: number }) {
   const { eventId, name, from, to, placeId, placeName, summary } = scene;
-  const midpoint = Math.round((from + to) / 2);
 
   return (
     <article className="relative rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5 sm:p-6">
@@ -30,13 +28,13 @@ export function SceneCard({ scene, number }: { scene: StoryScene; number: number
             </h3>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
               <span className="inline-flex items-center gap-1.5">
-                <YearChip year={from} href />
+                <YearChip year={from} />
                 {to !== from && (
                   <>
                     <span className="text-foreground/40" aria-hidden>
                       –
                     </span>
-                    <YearChip year={to} href />
+                    <YearChip year={to} />
                   </>
                 )}
               </span>
@@ -66,12 +64,6 @@ export function SceneCard({ scene, number }: { scene: StoryScene; number: number
               className="text-lapis underline underline-offset-2"
             >
               Read the evidence →
-            </Link>
-            <Link
-              href={`/timeline?at=${midpoint}`}
-              className="text-foreground/70 underline underline-offset-2 hover:text-lapis"
-            >
-              Meanwhile →
             </Link>
           </div>
         </div>

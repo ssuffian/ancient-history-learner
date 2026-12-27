@@ -19,7 +19,7 @@ const sceneWithPlace: StoryScene = {
 };
 
 describe("SceneCard", () => {
-  it("renders the evidence link, place link, year chips and the Meanwhile link", () => {
+  it("renders the evidence link, place link and year chips", () => {
     render(<SceneCard scene={sceneWithPlace} number={2} />);
 
     // Read-the-evidence CTA → the event profile.
@@ -34,11 +34,6 @@ describe("SceneCard", () => {
     expect(screen.getByText("1025 BCE")).toBeTruthy();
     expect(screen.getByText("1015 BCE")).toBeTruthy();
 
-    // Meanwhile → the timeline at the rounded midpoint of from..to.
-    // midpoint of -1025..-1015 = round(-1020) = -1020.
-    const meanwhile = screen.getByRole("link", { name: /meanwhile/i });
-    expect(meanwhile.getAttribute("href")).toBe("/timeline?at=-1020");
-
     // The scene number is shown.
     expect(screen.getByText("2")).toBeTruthy();
     // The event name is shown.
@@ -49,9 +44,8 @@ describe("SceneCard", () => {
     const noPlace: StoryScene = { ...sceneWithPlace, placeId: undefined, placeName: undefined };
     render(<SceneCard scene={noPlace} number={1} />);
     expect(screen.queryByRole("link", { name: /valley of elah/i })).toBeNull();
-    // Evidence + Meanwhile links still present.
+    // The evidence link is still present.
     expect(screen.getByRole("link", { name: /read the evidence/i })).toBeTruthy();
-    expect(screen.getByRole("link", { name: /meanwhile/i })).toBeTruthy();
   });
 });
 

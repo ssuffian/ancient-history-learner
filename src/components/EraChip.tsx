@@ -6,12 +6,12 @@ import { cn } from "@/lib/utils";
 /**
  * A small chip standing for one era — its title carried in a hairline box with
  * the dating ink treatment (hatched when the dating is not externally
- * anchored), linking to the era page. Used on profile/story headers.
+ * anchored), linking to that period on When & where. Used on profile/story headers.
  */
 export function EraChip({ era, className }: { era: EraRef; className?: string }) {
   return (
     <Link
-      href={`/eras/${era.id}`}
+      href={`/when-where?period=${era.id}`}
       data-dating={era.dating}
       className={cn(
         "inline-flex items-center rounded-sm border px-2 py-0.5 text-xs transition-colors",
@@ -20,7 +20,7 @@ export function EraChip({ era, className }: { era: EraRef; className?: string })
         className,
       )}
       style={datingIsUncertain(era.dating) ? DATING_HATCH : undefined}
-      title={`Era: ${era.title}`}
+      title={`Period: ${era.title}`}
     >
       {era.title}
     </Link>

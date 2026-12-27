@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Cites } from "@/components/torah/Cites";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { VoiceMark } from "@/components/torah/VoiceMark";
@@ -23,6 +24,7 @@ export default async function TellersPage() {
           </li>
         ))}
       </ul>
+      <p>Every work this site cites is listed in <Link href="/sources" className="text-lapis underline underline-offset-2">Sources</Link>.</p>
     </TorahPage>
   );
 }

@@ -1,4 +1,5 @@
 import { HEIGHT, LAKES, LAND, project, RIVERS, WIDTH } from "@/lib/geo/near-east";
+import { cn } from "@/lib/utils";
 import type { TorahPlace } from "@/lib/torah/schema";
 
 interface Mark { key: string; label: string; x: number; y: number; unsure: boolean; placeId: string; voice: string }
@@ -49,7 +50,7 @@ function split(marks: Mark[]): { near: Mark[]; far: Mark[] } {
 }
 
 /** Places on real outlines. Places nobody is sure of are dashed and carry a question mark. */
-export function NearEastMap({ places, active, title }: { places: TorahPlace[]; active?: string; title: string }) {
+export function NearEastMap({ places, active, title, className }: { places: TorahPlace[]; active?: string; title: string; className?: string }) {
   if (places.length === 0) return null;
   const all = marksFor(places);
   const { near: marks, far } = split(all);
@@ -102,7 +103,7 @@ export function NearEastMap({ places, active, title }: { places: TorahPlace[]; a
       viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`}
       role="img"
       aria-label={`${title}: ${all.map((m) => m.label).join(", ")}`}
-      className="block h-auto w-full rounded-sm border border-[var(--limestone-line)] bg-[var(--map-water)]"
+      className={cn("block h-auto w-full rounded-sm border border-[var(--limestone-line)] bg-[var(--map-water)]", className)}
     >
       <path d={LAND} fill="var(--map-land)" fillRule="evenodd" stroke="var(--map-line)" strokeWidth={0.8 * unit} />
       <path d={LAKES} fill="var(--map-water)" stroke="var(--map-line)" strokeWidth={0.5 * unit} />

@@ -26,6 +26,9 @@ import {
   storyIri,
 } from "@/lib/ontology/compile";
 
+/** A JSON-LD node, read by key. */
+type Node = Record<string, unknown>;
+
 const ISO = "2026-07-06T00:00:00.000Z";
 
 // ---- small in-memory fixture ----
@@ -192,23 +195,23 @@ describe("compileEntityNode", () => {
 
 describe("compileClaimNanopub", () => {
   it("returns all three named graphs", () => {
-    const np = compileClaimNanopub("david", davidClaim, ISO) as Record<string, any>;
+    const np = compileClaimNanopub("david", davidClaim, ISO) as Node;
     expect(np["@id"]).toBe(npIri("david-fought-goliath"));
     expect(np["@type"]).toBe("np:Nanopublication");
-    expect(np["np:hasAssertion"]["@graph"]).toBeDefined();
-    expect(np["np:hasProvenance"]["@graph"]).toBeDefined();
-    expect(np["np:hasPublicationInfo"]["@graph"]).toBeDefined();
+    expect((np["np:hasAssertion"] as Node)["@graph"]).toBeDefined();
+    expect((np["np:hasProvenance"] as Node)["@graph"]).toBeDefined();
+    expect((np["np:hasPublicationInfo"] as Node)["@graph"]).toBeDefined();
   });
   it("provenance carries attribution, derivation and belief", () => {
-    const np = compileClaimNanopub("david", davidClaim, ISO) as Record<string, any>;
-    const prov = np["np:hasProvenance"]["@graph"][0];
+    const np = compileClaimNanopub("david", davidClaim, ISO) as Node;
+    const prov = (np["np:hasProvenance"] as { "@graph": Node[] })["@graph"][0];
     expect(prov["prov:wasAttributedTo"]).toEqual({ "@id": "kb:agent/mccarter-1980" });
     expect(prov["prov:wasDerivedFrom"]).toEqual([{ "@id": "kb:source/1sam" }]);
     expect(prov["crminf:belief"]).toEqual({ "@id": CERTAINTY_BELIEF.attested });
   });
   it("assertion links the claim to its owning entity", () => {
-    const np = compileClaimNanopub("david", davidClaim, ISO) as Record<string, any>;
-    const assertion = np["np:hasAssertion"]["@graph"][0];
+    const np = compileClaimNanopub("david", davidClaim, ISO) as Node;
+    const assertion = (np["np:hasAssertion"] as { "@graph": Node[] })["@graph"][0];
     expect(assertion["@type"]).toBe("crm:E13_Attribute_Assignment");
     expect(assertion["rdf:value"]).toBe("David fought Goliath.");
     expect(assertion["crm:P140_assigned_attribute_to"]).toEqual({ "@id": "kb:david" });
@@ -228,7 +231,7 @@ describe("compileToNanopubs", () => {
   });
 
   it("emits exactly one nanopub for a place modernIdentification claim", () => {
-    const nps = compileToNanopubs(fixtureKB(), ISO) as Record<string, any>[];
+    const nps = compileToNanopubs(fixtureKB(), ISO) as Node[];
     const modernIdNps = nps.filter((np) => np["@id"] === npIri("bethlehem-modern-id"));
     expect(modernIdNps).toHaveLength(1);
   });
@@ -238,14 +241,14 @@ describe("compileRelationshipNanopubs", () => {
   const rel = david.relationships[0];
 
   it("emits one nanopub per relationship claim", () => {
-    const nps = compileRelationshipNanopubs("david", rel, ISO) as Record<string, any>[];
+    const nps = compileRelationshipNanopubs("david", rel, ISO) as Node[];
     expect(nps).toHaveLength(1);
     expect(nps[0]["@id"]).toBe(npIri("david-succeeded-saul"));
   });
 
   it("expresses the edge predicate linking owner → rel.to in the assertion graph", () => {
-    const np = compileRelationshipNanopubs("david", rel, ISO)[0] as Record<string, any>;
-    const graph = np["np:hasAssertion"]["@graph"] as Record<string, any>[];
+    const np = compileRelationshipNanopubs("david", rel, ISO)[0] as Node;
+    const graph = (np["np:hasAssertion"] as Node)["@graph"] as Node[];
     const edge = graph.find((n) => n["@id"] === entityIri("david") && RELATION_PROP[rel.type] in n);
     expect(edge).toBeDefined();
     expect(edge![RELATION_PROP[rel.type]]).toEqual({ "@id": entityIri("saul") });
@@ -254,8 +257,8 @@ describe("compileRelationshipNanopubs", () => {
 
 describe("relatedClaims (Fix 1)", () => {
   it("emits the RELATED_PROP triple to the target claim IRI", () => {
-    const np = compileClaimNanopub("david", davidMaximalistClaim, ISO) as Record<string, any>;
-    const graph = np["np:hasAssertion"]["@graph"] as Record<string, any>[];
+    const np = compileClaimNanopub("david", davidMaximalistClaim, ISO) as Node;
+    const graph = (np["np:hasAssertion"] as Node)["@graph"] as Node[];
     const related = graph.find(
       (n) => n["@id"] === claimIri("david-maximalist") && RELATED_PROP.contradicts in n,
     );
@@ -264,8 +267,8 @@ describe("relatedClaims (Fix 1)", () => {
   });
 
   it("emits no related-claim node when relatedClaims is empty", () => {
-    const np = compileClaimNanopub("david", davidClaim, ISO) as Record<string, any>;
-    const graph = np["np:hasAssertion"]["@graph"] as Record<string, any>[];
+    const np = compileClaimNanopub("david", davidClaim, ISO) as Node;
+    const graph = (np["np:hasAssertion"] as Node)["@graph"] as Node[];
     const related = graph.filter((n) => RELATED_PROP.contradicts in n);
     expect(related).toHaveLength(0);
   });
@@ -273,7 +276,7 @@ describe("relatedClaims (Fix 1)", () => {
 
 describe("compileStoryNode", () => {
   it("emits a lightweight kb:Story node with ordered scene and cast refs", () => {
-    const node = compileStoryNode(anointingStoryLE) as Record<string, any>;
+    const node = compileStoryNode(anointingStoryLE) as Node;
     expect(node["@id"]).toBe(storyIri("anointing-story"));
     expect(node["@type"]).toBe("kb:Story");
     expect(node["rdfs:label"]).toBe("The Anointing of David");
@@ -297,7 +300,7 @@ describe("compileStoryNode", () => {
 
 describe("compileEraNode", () => {
   it("emits a lightweight kb:Era node with label, range and dating", () => {
-    const node = compileEraNode(unitedMonarchyEraLE) as Record<string, any>;
+    const node = compileEraNode(unitedMonarchyEraLE) as Node;
     expect(node["@id"]).toBe(eraIri("united-monarchy"));
     expect(node["@type"]).toBe("kb:Era");
     expect(node["rdfs:label"]).toBe("The United Monarchy");
@@ -347,8 +350,8 @@ describe("emitDataset round-trip", () => {
   });
 
   it("includes the story node in the assembled dataset", () => {
-    const dataset = emitDataset(fixtureKB(), ISO) as Record<string, any>;
-    const storyNode = (dataset["@graph"] as Record<string, any>[]).find(
+    const dataset = emitDataset(fixtureKB(), ISO) as Node;
+    const storyNode = (dataset["@graph"] as Node[]).find(
       (n) => n["@id"] === storyIri("anointing-story"),
     );
     expect(storyNode).toBeDefined();
@@ -356,8 +359,8 @@ describe("emitDataset round-trip", () => {
   });
 
   it("includes the era node in the assembled dataset", () => {
-    const dataset = emitDataset(fixtureKB(), ISO) as Record<string, any>;
-    const eraNode = (dataset["@graph"] as Record<string, any>[]).find(
+    const dataset = emitDataset(fixtureKB(), ISO) as Node;
+    const eraNode = (dataset["@graph"] as Node[]).find(
       (n) => n["@id"] === eraIri("united-monarchy"),
     );
     expect(eraNode).toBeDefined();

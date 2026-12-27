@@ -4,6 +4,9 @@ import type { Agent, Claim, Entity, Source } from "@/lib/schema";
 import { emitDataset } from "@/lib/ontology/compile";
 import { validateDataset, checkInvariants } from "@/lib/ontology/shacl";
 
+type Node = Record<string, unknown>;
+type Doc = { "@graph": Node[] };
+
 const ISO = "2026-07-06T00:00:00.000Z";
 
 // ---- small in-memory fixture (mirrors tests/compile.test.ts) ----
@@ -44,7 +47,7 @@ const fixtureKB = (): KnowledgeBase => ({
 });
 
 // A well-formed dataset object (deep clone so tests can mutate freely).
-const wellFormed = (): Record<string, any> =>
+const wellFormed = (): Doc =>
   JSON.parse(JSON.stringify(emitDataset(fixtureKB(), ISO)));
 
 describe("validateDataset (SHACL)", () => {
@@ -82,7 +85,7 @@ describe("validateDataset (SHACL)", () => {
 
   it("catches a nanopub stripped of its np:hasProvenance graph", async () => {
     const doc = wellFormed();
-    const np = doc["@graph"].find((n: any) => n["@type"] === "np:Nanopublication");
+    const np = doc["@graph"].find((n) => n["@type"] === "np:Nanopublication")!;
     expect(np).toBeDefined();
     delete np["np:hasProvenance"];
 
@@ -100,7 +103,7 @@ describe("checkInvariants", () => {
 
   it("(#1) catches a nanopub missing np:hasProvenance", () => {
     const doc = wellFormed();
-    const np = doc["@graph"].find((n: any) => n["@type"] === "np:Nanopublication");
+    const np = doc["@graph"].find((n) => n["@type"] === "np:Nanopublication")!;
     delete np["np:hasProvenance"];
     const violations = checkInvariants(doc);
     expect(violations.some((v) => v.includes("np:hasProvenance"))).toBe(true);
@@ -110,7 +113,7 @@ describe("checkInvariants", () => {
     const doc = wellFormed();
     // Remove the emitted scholar agent node, leaving the attribution dangling.
     doc["@graph"] = doc["@graph"].filter(
-      (n: any) => n["@id"] !== "kb:agent/mccarter-1980",
+      (n) => n["@id"] !== "kb:agent/mccarter-1980",
     );
     const violations = checkInvariants(doc);
     expect(
@@ -122,15 +125,15 @@ describe("checkInvariants", () => {
 
   it("(#2) does NOT flag conceptual system agents (biblical/tradition/project)", () => {
     const doc = wellFormed();
-    const np = doc["@graph"].find((n: any) => n["@type"] === "np:Nanopublication");
-    const prov = np["np:hasProvenance"]["@graph"][0];
+    const np = doc["@graph"].find((n) => n["@type"] === "np:Nanopublication")!;
+    const prov = (np["np:hasProvenance"] as Doc)["@graph"][0];
     prov["prov:wasAttributedTo"] = { "@id": "kb:agent/biblical" };
     expect(checkInvariants(doc)).toEqual([]);
   });
 
   it("(#3) catches a dangling prov:wasDerivedFrom source with no source node", () => {
     const doc = wellFormed();
-    doc["@graph"] = doc["@graph"].filter((n: any) => n["@id"] !== "kb:source/1sam");
+    doc["@graph"] = doc["@graph"].filter((n) => n["@id"] !== "kb:source/1sam");
     const violations = checkInvariants(doc);
     expect(
       violations.some(
@@ -141,7 +144,7 @@ describe("checkInvariants", () => {
 
   it("(#4) catches duplicate nanopub @id", () => {
     const doc = wellFormed();
-    const np = doc["@graph"].find((n: any) => n["@type"] === "np:Nanopublication");
+    const np = doc["@graph"].find((n) => n["@type"] === "np:Nanopublication")!;
     doc["@graph"].push(JSON.parse(JSON.stringify(np)));
     const violations = checkInvariants(doc);
     expect(violations.some((v) => v.includes("Duplicate nanopublication @id"))).toBe(true);

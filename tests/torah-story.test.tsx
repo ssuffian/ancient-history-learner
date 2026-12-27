@@ -2,19 +2,23 @@
 import { afterEach, beforeAll, describe, expect, it } from "vitest";
 import { cleanup, render, screen, within } from "@testing-library/react";
 import { StoryView } from "@/components/torah/StoryView";
+import type { KnowledgeBase } from "@/lib/content";
+import { storyLine } from "@/lib/torah/line";
 import { torahPageData } from "@/lib/torah/page-data";
 import type { ReadyStory, Torah } from "@/lib/torah/schema";
 
 let torah: Torah;
+let kb: KnowledgeBase;
 let sources: Record<string, string>;
-beforeAll(async () => { ({ torah, sources } = await torahPageData()); });
+beforeAll(async () => { ({ torah, kb, sources } = await torahPageData()); });
 afterEach(cleanup);
 
 function open(id: string) {
-  const i = torah.stories.findIndex((s) => s.id === id);
-  const story = torah.stories[i] as ReadyStory;
+  const line = storyLine(torah, kb).flatMap((g) => g.stories);
+  const i = line.findIndex((s) => s.id === id);
+  const story = torah.stories.find((s) => s.id === id) as ReadyStory;
   const places = story.places.map((p) => torah.places.find((x) => x.id === p)!);
-  render(<StoryView story={story} places={places} sources={sources} before={torah.stories[i - 1]} after={torah.stories[i + 1]} />);
+  render(<StoryView story={story} places={places} sources={sources} before={line[i - 1]} after={line[i + 1]} />);
   return story;
 }
 

@@ -1,0 +1,10 @@
+# After Moses: the periods from Joshua to 70 CE, with their stories in reading order.
+# `places` adds places that belong to a period but to none of its dated events.
+- { period: conquest, stories: [the-walls-of-jericho] }
+- { period: judges, stories: [deborah-and-jael, hannahs-vow, the-ark-in-enemy-hands], places: [mizpah, ramah] }
+- { period: united-monarchy, stories: [the-reluctant-king, jonathans-gambit, to-obey-is-better, david-and-goliath, the-bride-price, the-informer, the-night-at-endor, the-fall-of-the-house-of-saul, the-succession], places: [beth-shan] }
+- { period: divided-kingdom, stories: [fire-on-carmel, sennacherib-at-the-gates] }
+- { period: exile, stories: [by-the-rivers-of-babylon, how-el-became-god] }
+- { period: return-and-second-temple, stories: [] }
+- { period: hellenistic, stories: [the-hammer, the-roman-handshake] }
+- { period: roman, stories: [the-temple-falls] }

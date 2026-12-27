@@ -5,8 +5,7 @@ import { YearChip } from "./YearChip";
 
 /**
  * Mini-timeline: the events this entity participates in (or, for a place,
- * hosts), ascending by start year. Each row pairs a meanwhile-portal
- * {@link YearChip} (linking `/timeline?at=<from>`) with the event name link.
+ * hosts), ascending by start year. Each row pairs a {@link YearChip} with the event name link.
  */
 export function MiniTimeline({
   items,
@@ -20,7 +19,7 @@ export function MiniTimeline({
     <ol className="space-y-2.5">
       {items.map((it) => (
         <li key={it.id} className="flex items-baseline gap-2.5">
-          <YearChip year={it.from} href className="shrink-0" />
+          <YearChip year={it.from} className="shrink-0" />
           <span className="font-prose text-sm leading-snug">
             <EntityLink id={it.id} name={it.name} graph={graph} />
           </span>

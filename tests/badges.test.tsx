@@ -109,25 +109,3 @@ describe("ClaimBadge explains itself in place", () => {
     expect(container.querySelectorAll("details").length).toBe(2);
   });
 });
-
-describe("EraEventStrip certainty pill (overflow-strip fallback)", () => {
-  it("carries the certainty definition as a title, since the scroll strip clips popovers", async () => {
-    const { EraEventStrip } = await import("@/components/EraEventStrip");
-    const { render, screen } = await import("@testing-library/react");
-    const { certaintyDefinition } = await import("@/lib/provenance-copy");
-    render(
-      <EraEventStrip
-        events={[
-          {
-            id: "test-ev",
-            name: "Test Event",
-            from: -900,
-            to: -890,
-            certainty: "debated",
-          },
-        ]}
-      />,
-    );
-    expect(screen.getByTitle(certaintyDefinition("debated"))).toBeTruthy();
-  });
-});

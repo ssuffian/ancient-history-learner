@@ -9,7 +9,7 @@ import { MiniTimeline } from "./MiniTimeline";
  * The right-rail Claims/Sources/Timeline stack shared by all four profile
  * page types (person, people, place, event). Claims and Sources are gated on
  * non-empty content; Timeline is gated the same way EXCEPT on the event page
- * (pass `eventsTimelineCta`), where the section always renders — with its
+ * (pass `meanwhile`), where the section always renders — with its
  * "Meanwhile, elsewhere →" portal link — even when there is no mini-timeline
  * content, so the CTA stays reachable.
  */
@@ -18,17 +18,16 @@ export function ProfileRail({
   graph,
   timelineHeading = "Timeline",
   timelineSubtitle,
-  eventsTimelineCta,
+  meanwhile,
 }: {
   profile: Profile;
   graph: Graph;
   timelineHeading?: string;
   timelineSubtitle?: string;
-  /** Event page only: renders the Timeline section unconditionally, with a
-   *  "Meanwhile, elsewhere →" link to this midpoint year. */
-  eventsTimelineCta?: { midpoint: number };
+  /** Event page only: the period to link to as "Meanwhile, elsewhere →". */
+  meanwhile?: string;
 }) {
-  const showTimeline = Boolean(eventsTimelineCta) || profile.miniTimeline.length > 0;
+  const showTimeline = Boolean(meanwhile) || profile.miniTimeline.length > 0;
 
   return (
     <aside className="space-y-8 lg:sticky lg:top-8 lg:self-start">
@@ -60,9 +59,9 @@ export function ProfileRail({
             <MiniTimeline items={profile.miniTimeline} graph={graph} />
           )}
           {/* Events-only: this CTA (and, above, the section wrapper itself) renders even when miniTimeline is empty — the other three profile types gate the whole section on non-empty content instead. */}
-          {eventsTimelineCta && (
+          {meanwhile && (
             <Link
-              href={`/timeline?at=${eventsTimelineCta.midpoint}`}
+              href={`/when-where?period=${meanwhile}`}
               className="mt-4 inline-flex items-center gap-1 font-prose text-sm text-lapis underline underline-offset-2"
             >
               Meanwhile, elsewhere →

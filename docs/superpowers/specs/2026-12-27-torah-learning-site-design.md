@@ -1,5 +1,7 @@
 # Canaan Academy: a learning site for the Torah
 
+> **Changed later the same day, at the user's request.** There is no separate "After the Torah" section, no footer and no redirects. `/after`, `/eras`, `/timeline` and `/map` are gone. Their stories continue the one numbered line on `/stories` (order in `content/torah/later.yaml`), and their dates, places, people and essays are periods on `/when-where?period=`. The family tree goes on to David and his sons.
+
 ## Intent
 
 The owner wants a better grasp of the who, what and when of the Torah: the major stories, their context, and who else was around. It is for one person's own learning. They like how a family-history site they own is organised (family tree, map-and-text stories, a "mysteries" page, places and a timeline) and want those ideas here, without copying them exactly.

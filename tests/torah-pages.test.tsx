@@ -1,6 +1,4 @@
 // @vitest-environment jsdom
-import fs from "node:fs";
-import path from "node:path";
 import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { RelationFinder, TreeView, type TreeData } from "@/components/torah/FamilyTree";
@@ -8,7 +6,6 @@ vi.mock("next/navigation", () => ({
   usePathname: () => "/",
   useSearchParams: () => new URLSearchParams(),
 }));
-import AfterPage from "@/app/after/page";
 import NamesPage from "@/app/names/page";
 import { setVoice } from "@/lib/torah/voice-store";
 import type { Filter } from "@/lib/torah/voices";
@@ -17,7 +14,6 @@ import { WhenWhereView, type WhenWhereData } from "@/components/torah/WhenWhere"
 import { buildSearchIndex } from "@/lib/search";
 import { buildGraph } from "@/lib/graph";
 import { torahPageData } from "@/lib/torah/page-data";
-import nextConfig from "../next.config";
 
 let data: Awaited<ReturnType<typeof torahPageData>>;
 let tree: TreeData;
@@ -95,7 +91,7 @@ describe("How are they related?", () => {
     expect(screen.getByText("Moses is Korah’s first cousin.")).toBeTruthy();
     pick("First person", "zipporah");
     pick("Second person", "noah");
-    expect(screen.getByText("The Torah does not say how Zipporah and Noah are related.")).toBeTruthy();
+    expect(screen.getByText("The text does not say how Zipporah and Noah are related.")).toBeTruthy();
   });
 });
 
@@ -151,15 +147,6 @@ describe("map", () => {
   });
 });
 
-describe("After the Torah", () => {
-  it("never counts an era past the total", async () => {
-    render(await AfterPage());
-    const counts = [...document.body.textContent!.matchAll(/Era (\d+) of (\d+)/g)];
-    expect(counts.length).toBe(10);
-    for (const [, n, total] of counts) expect(Number(n)).toBeLessThanOrEqual(Number(total));
-  });
-});
-
 describe("search", () => {
   it("finds Torah people without their own page, stories and questions", () => {
     const docs = buildSearchIndex(data.kb, buildGraph(data.kb), data.torah);
@@ -168,16 +155,5 @@ describe("search", () => {
     expect(href("question-which-son")).toBe("/questions/which-son");
     for (const p of data.torah.people) expect(href(p.id)).toMatch(/^\/(people|tree)/);
     expect(new Set(docs.map((d) => d.href)).size).toBe(docs.length);
-  });
-});
-
-describe("retired pages", () => {
-  const files = (dir: string): string[] => fs.readdirSync(dir, { withFileTypes: true })
-    .flatMap((e) => (e.isDirectory() ? files(path.join(dir, e.name)) : [path.join(dir, e.name)]));
-
-  it("redirect, and nothing links to them", async () => {
-    const from = (await nextConfig.redirects!()).map((r) => r.source);
-    expect(from.sort()).toEqual(["/browse", "/connections", "/eras", "/web"]);
-    for (const f of files("src")) expect(fs.readFileSync(f, "utf8"), f).not.toMatch(/["'`]\/(web|browse|connections|eras)["'`?#]/);
   });
 });

@@ -288,3 +288,26 @@ passages:
       - { n: "6:18", text: "And this whole festival was celebrated in heaven from the day of creation till the days of Noah -twenty-six jubilees and five weeks of years [1309-1659 A.M.]: and Noah and his sons observed it for seven jubilees and one week of years, till the day of Noah's death, and from the day of Noah's death his sons did away with (it) until the days of Abraham, and they eat blood." }
   "4qdeutj|Deut 32:8":
     note: "A small piece of a Deuteronomy scroll, found in Cave 4 at Qumran. Where the later Hebrew text says “the children of Israel,” this one says “the sons of God.” The old Greek translation is close to it."
+  "1-enoch|9:1-10":
+    edition: "Translation: R. H. Charles, 1917 (public domain)."
+    link: "https://pseudepigrapha.com/pseudepigrapha/enoch.htm"
+    lines:
+      - { n: "9:1", text: "And then Michael, Uriel, Raphael, and Gabriel looked down from heaven and saw much blood being shed upon the earth, and all lawlessness being wrought upon the earth." }
+      - { n: "9:2", text: "And they said one to another: 'The earth made without inhabitant cries the voice of their crying up to the gates of heaven." }
+      - { n: "9:3", text: "And now to you, the holy ones of heaven, the souls of men make their suit, saying, \"Bring our cause before the Most High.\"'" }
+      - { n: "9:4", text: "And they said to the Lord of the ages: ' Lord of lords, God of gods, King of kings, and God of the ages, the throne of Thy glory (standeth) unto all the generations of the ages, and Thy name holy and glorious and blessed unto all the ages!" }
+      - { n: "9:5", text: "Thou hast made all things, and power over all things hast Thou: and all things are naked and open in Thy sight, and Thou seest all things, and nothing can hide itself from Thee." }
+      - { n: "9:6", text: "Thou seest what Azazel hath done, who hath taught all unrighteousness on earth and revealed the eternal secrets which were (preserved) in heaven, which men were striving to learn:" }
+      - { n: "9:7", text: "And Semjaza, to whom Thou hast given authority to bear rule over his associates." }
+      - { n: "9:8", text: "And they have gone to the daughters of men upon the earth, and have slept with the women, and have defiled themselves, and revealed to them all kinds of sins." }
+      - { n: "9:9", text: "And the women have borne giants, and the whole earth has thereby been filled with blood and unrighteousness." }
+      - { n: "9:10", text: "And now, behold, the souls of those who have died are crying and making their suit to the gates of heaven, and their lamentations have ascended: and cannot cease because of the lawless deeds which are wrought on the earth." }
+  "jubilees|5:1-5":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/5.htm"
+    lines:
+      - { n: "5:1", text: "And it came to pass when the children of men began to multiply on the face of the earth and daughters were born unto them, that the angels of God saw them on a certain year of this jubilee, that they were beautiful to look upon; and they took themselves wives of all whom they chose, and they bare unto them sons and they were giants." }
+      - { n: "5:2", text: "And lawlessness increased on the earth and all flesh corrupted its way, alike men and cattle and beasts and birds and everything that walks on the earth -all of them corrupted their ways and their orders, and they began to devour each other, and lawlessness increased on the earth and every imagination of the thoughts of all men (was) thus evil continually." }
+      - { n: "5:3", text: "And God looked upon the earth, and behold it was corrupt, and all flesh had corrupted its orders, and all that were upon the earth had wrought all manner of evil before His eyes." }
+      - { n: "5:4", text: "And He said that He would destroy man and all flesh upon the face of the earth which He had created." }
+      - { n: "5:5", text: "But Noah found grace before the eyes of the Lord." }

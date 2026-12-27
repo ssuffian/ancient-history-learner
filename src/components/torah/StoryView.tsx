@@ -2,8 +2,10 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import type { ReadyStory, TorahPlace } from "@/lib/torah/schema";
 import type { LineStop } from "@/lib/torah/line";
+import type { StrandRun } from "@/lib/torah/strands";
 import { Basis } from "./Basis";
 import { Cites, type SourceNames } from "./Cites";
+import { Compare, Debates, Fuller, TwoAccounts } from "./Deeper";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
 import { StoryNeighbors } from "./StoryNeighbors";
@@ -15,13 +17,15 @@ const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
   <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
 );
 
-export function StoryView({ story, places, sources, before, after, essay }: {
+export function StoryView({ story, places, sources, before, after, essay, runs }: {
   story: ReadyStory;
   places: TorahPlace[];
   sources: SourceNames;
   before?: LineStop;
   after?: LineStop;
   essay?: ReactNode;
+  /** The text cut into its accounts, for a story that has `strands`. */
+  runs?: StrandRun[];
 }) {
   return (
     <main className="mx-auto max-w-6xl space-y-16 px-4 py-10 sm:py-14">
@@ -75,8 +79,12 @@ export function StoryView({ story, places, sources, before, after, essay }: {
         <Scenes story={story} places={places} sources={sources} />
       </section>
 
+      {story.strands && runs && <TwoAccounts strands={story.strands} runs={runs} sources={sources} />}
+      {story.compare && <Compare compare={story.compare} sources={sources} />}
+      {story.fuller && <Fuller fuller={story.fuller} sources={sources} />}
+
       <section aria-labelledby="others" className="space-y-6">
-        <H2 id="others">How others tell it</H2>
+        <H2 id="others">{story.compare ? "What each one makes of it" : "How others tell it"}</H2>
         <VoiceGroup
           className="space-y-8"
           entries={story.retellings.map((r) => ({
@@ -98,6 +106,8 @@ export function StoryView({ story, places, sources, before, after, essay }: {
           }))}
         />
       </section>
+
+      {story.debates.length > 0 && <Debates debates={story.debates} sources={sources} />}
 
       <div className="grid gap-12 lg:grid-cols-2">
         <section aria-labelledby="remember" className="space-y-4">

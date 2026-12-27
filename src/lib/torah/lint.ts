@@ -1,6 +1,6 @@
 import type { KnowledgeBase } from "../content";
 import type { LintIssue } from "../linter";
-import type { Cite } from "./cite";
+import { citeKey, type Cite } from "./cite";
 import { VOICES, type Torah } from "./schema";
 
 const WHOLE_WORK_OK = new Set(["scholarly-work", "archaeological-report", "inscription"]);
@@ -24,9 +24,26 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     yield { owner: `${at} (history)`, cites: s.history.cites };
     for (const w of s.history.windows) yield { owner: `${at} (${w.label})`, cites: w.cites };
     for (const m of s.meanwhile) yield { owner: `${at} (meanwhile ${m.who})`, cites: m.cites };
-    for (const c of s.scenes) yield { owner: `${at} (${c.title})`, cites: c.cites };
+    for (const c of s.scenes) {
+      yield { owner: `${at} (${c.title})`, cites: c.cites };
+      for (const a of c.accounts) yield { owner: `${at} (${a.title})`, cites: a.cites };
+    }
+    if (s.strands) {
+      for (const r of s.strands.rows) for (const c of r.cells) yield { owner: `${at} (two accounts, ${r.label})`, cites: c.cites };
+      yield { owner: `${at} (two accounts, caution)`, cites: s.strands.caution.cites };
+      yield { owner: `${at} (two accounts, text)`, cites: s.strands.text };
+    }
+    for (const r of s.compare?.rows ?? []) for (const c of r.cells) yield { owner: `${at} (compare ${r.label})`, cites: c.cites };
+    for (const p of s.fuller?.parts ?? []) yield { owner: `${at} (${p.title})`, cites: p.cites };
+    for (const v of s.fuller?.versions ?? []) yield { owner: `${at} (${v.name})`, cites: v.cites };
+    for (const d of s.debates) for (const x of d.sides) yield { owner: `${at} (${x.title})`, cites: x.cites };
     for (const r of s.retellings) yield { owner: `${at} (${r.voice})`, cites: r.cites };
   }
+}
+
+/** Every cited passage, written as it is in the content: "source|passage". */
+export function citedPassages(t: Torah): Set<string> {
+  return new Set([...citations(t)].flatMap((c) => c.cites.map(citeKey)));
 }
 
 export function citedSources(t: Torah): Set<string> {
@@ -91,8 +108,10 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     orders.add(s.order);
     if (s.status !== "ready") continue;
     for (const w of s.who) need(people as Map<string, unknown>, w.person, `story "${s.id}" person`);
-    for (const id of [...s.places, ...s.scenes.map((c) => c.place)]) need(places, id, `story "${s.id}" place`);
+    for (const id of [...s.places, ...s.scenes.flatMap((c) => [c.place, ...c.accounts.map((a) => a.place)])]) need(places, id, `story "${s.id}" place`);
     need(kb.stories, s.essay, `story "${s.id}" essay`);
+    for (const r of s.compare?.rows ?? [])
+      if (r.cells.length !== s.compare!.texts.length) err(`story "${s.id}" compares "${r.label}" with ${r.cells.length} cells for ${s.compare!.texts.length} texts`);
     unique(`${s.id} retelling`, s.retellings.map((r) => r.voice));
   }
   if (t.later.length > 0) {

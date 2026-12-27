@@ -45,6 +45,23 @@ export const TorahPlace = z.object({
 });
 export type TorahPlace = z.infer<typeof TorahPlace>;
 
+/** What one teller adds at one step of a story, and where it happens if they say. */
+const Account = z.object({ voice: VoiceEnum.exclude(["torah"]), title: z.string(), text: z.string(), place: z.string().optional(), cites: Cites });
+export type Account = z.infer<typeof Account>;
+
+/** Two accounts woven into one text. Each part says which account its verses belong to. */
+const Strands = z.object({
+  intro: z.array(z.string()).min(1),
+  accounts: z.array(z.object({ id: z.string(), name: z.string(), known: z.string(), note: z.string() })).length(2),
+  rows: z.array(z.object({ label: z.string(), cells: z.array(Sourced).length(2) })).min(1),
+  caution: Sourced,
+  /** Which chapters to read, as citations. */
+  text: z.array(z.string().transform(parseCite)).min(1),
+  /** `from` and `to` cut a verse that is shared: they are its first or last words. */
+  parts: z.array(z.object({ in: z.string(), verses: z.string(), from: z.string().optional(), to: z.string().optional() })).min(2),
+});
+export type Strands = z.infer<typeof Strands>;
+
 export const GROUPS = ["beginnings", "family", "egypt", "wilderness"] as const;
 const storyBase = {
   id: z.string(),
@@ -75,7 +92,12 @@ export const ReadyStory = z.object({
     windows: z.array(z.object({ label: z.string(), text: z.string(), cites: Cites })).default([]),
   }),
   meanwhile: z.array(z.object({ who: z.string(), text: z.string(), cites: Cites })).default([]),
-  scenes: z.array(z.object({ title: z.string(), text: z.string(), place: z.string().optional(), cites: Cites })).min(3).max(6),
+  scenes: z.array(z.object({
+    title: z.string(), text: z.string(), place: z.string().optional(),
+    /** The caption under the map while this step is being read. */
+    where: z.string().optional(),
+    cites: Cites, accounts: z.array(Account).default([]),
+  })).min(3).max(8),
   retellings: z.array(z.object({
     voice: VoiceEnum.exclude(["torah"]),
     title: z.string(),
@@ -83,6 +105,22 @@ export const ReadyStory = z.object({
     different: z.string(),
     cites: Cites,
   })),
+  strands: Strands.optional(),
+  /** The same questions put to several texts. */
+  compare: z.object({
+    texts: z.array(z.object({ voice: VoiceEnum, name: z.string(), when: z.string() })).min(2),
+    rows: z.array(z.object({ label: z.string(), cells: z.array(Sourced) })).min(1),
+  }).optional(),
+  /** One other telling, from start to finish. */
+  fuller: z.object({
+    voice: VoiceEnum, title: z.string(), intro: z.string(),
+    parts: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).min(2),
+    versions: z.array(z.object({ when: z.string(), name: z.string(), text: z.string(), cites: Cites })).default([]),
+  }).optional(),
+  debates: z.array(z.object({
+    question: z.string(), short: z.string(),
+    sides: z.array(z.object({ voice: VoiceEnum, title: z.string(), text: z.string(), cites: Cites })).min(2),
+  })).default([]),
   remember: z.array(z.string()).length(3),
   check: z.array(z.object({ q: z.string(), a: z.string() })).length(3),
   next: z.string(),

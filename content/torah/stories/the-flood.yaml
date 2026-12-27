@@ -11,7 +11,7 @@ who:
   - { person: ham, name: Ham, role: "Noah’s son, and the father of Canaan." }
   - { person: japheth, name: Japheth, role: "Noah’s son." }
   - { name: Noah’s wife, role: "On board, but never named in the Torah." }
-places: [ararat, judi, nimush, shuruppak]
+places: [shuruppak, nippur, hermon, sippar, ararat, judi, nimush, canaan-land]
 torahTime:
   label: Year 1656 from Adam
   year: 1656
@@ -27,54 +27,273 @@ meanwhile:
   - { who: Mesopotamia, text: "Flood stories were being copied on clay by about the 17th century BCE. This is the date of a surviving copy, not of a flood.", cites: ["atrahasis|Tablet III"] }
 scenes:
   - title: A violent world
-    text: "By the tenth generation from Adam, the earth is full of violence, and God decides to end it. One man stands out. Noah is called righteous, and he walks with God. God tells him what is coming and gives him exact plans: a wooden box, sealed with pitch, three decks high. Noah does not argue or ask a question. The text says only that he did everything he was told."
-    cites: ["gen|Gen 6:9-22"]
+    text: "By the tenth generation from Adam, the earth is full of violence, and God decides to end it. It is told with feeling: God is sorry to have made people, and it grieves him to his heart. One man stands out. Noah is called righteous, and he walks with God."
+    where: "Genesis names no place yet. The older versions of the story are set in the cities of southern Iraq."
+    cites: ["gen|Gen 6:5-13"]
+    accounts:
+      - { voice: scholars, title: "Two reasons, told twice", text: "The decision is made two times. First the LORD sees that every thought in the human heart is evil, and is sorry he made them. Then, a few lines later, God sees that the earth is ruined and full of violence, and tells Noah the end has come. Many scholars hear two writers here.", cites: ["gen|Gen 6:5-8", "gen|Gen 6:11-13", friedman-1987] }
+      - { voice: neighbors, title: Too much noise, place: nippur, text: "In Atrahasis the gods made humans to dig their canals for them, out of clay and the blood of a slain god. Humans multiplied, and the din kept Enlil, the chief god, awake. He tried sickness, drought and famine to thin them out. When nothing worked, he chose a flood.", cites: ["atrahasis|Tablet I, making humans", "atrahasis|Tablet II"] }
+      - { voice: jewish, title: Angels and giants, place: hermon, text: "The Book of Enoch, an old Jewish work, blames heaven. Angels came down on Mount Hermon and married human women. Their children were giants who ate everything, and then ate people. One angel taught men to make swords.", cites: ["1-enoch|6:6", "1-enoch|7:2-8:1"] }
+      - { voice: jewish, title: It was robbery, text: "The Talmud says that generation broke every law, but the sentence was sealed only when they turned to robbery. Two rabbis also argue over “righteous in his generation.” One says Noah looked good only beside bad neighbors. The other says that being good among them was harder.", cites: ["talmud-bavli|Sanhedrin 108a:12", "talmud-bavli|Sanhedrin 108a:17"] }
+  - title: The plans
+    text: "God tells Noah what is coming and gives him exact plans: a wooden box, sealed inside and out with pitch, with rooms, a door and three decks. It is three hundred cubits long, fifty wide and thirty high, or roughly 135 meters long. Noah does not argue or ask a question. The text says only that he did everything he was told."
+    where: "Genesis does not say where Noah builds. In Gilgamesh, the boat is built at Shuruppak, on the Euphrates."
+    cites: ["gen|Gen 6:14-22"]
+    accounts:
+      - { voice: neighbors, title: A secret told to a wall, place: shuruppak, text: "The gods swear to keep the flood secret. Ea gets around his oath by talking to the wall of a reed house, knowing who is asleep behind it: tear down the house, build a boat, leave your things, save your life. He also gives the man a cover story for the neighbors, a promise that good things are about to rain down.", cites: ["gilgamesh|Tablet XI, lines 11-31", "gilgamesh|Tablet XI, lines 35-47", "atrahasis|Tablet III, the warning"] }
+      - { voice: neighbors, title: "A cube, or a circle", place: shuruppak, text: "The boat in Gilgamesh is as wide as it is tall, 120 cubits each way, with six decks and nine rooms to a floor. An older tablet, published in 2014, describes a round one: a giant version of the basket boats used on the rivers of Iraq.", cites: ["gilgamesh|Tablet XI, lines 57-67", finkel-2014] }
+      - { voice: jewish, title: Old man, what are you building?, text: "In the rabbis’ telling he takes 120 years, cutting cedars, so that people will ask why and have time to change. They mock him instead. The odd word for the ark’s light, tzohar, sets off another debate. One rabbi says it was a window; another says a glowing jewel.", cites: ["genesis-rabbah|30:7", "talmud-bavli|Sanhedrin 108b:2", "genesis-rabbah|31:11"] }
+      - { voice: islamic, title: Mocked as he builds, text: "Nuh has already preached for 950 years. People put their fingers in their ears. The leaders laugh each time they pass the ship, and he answers that he will laugh at them in turn.", cites: ["quran|Q 29:14", "quran|Q 71:5-7", "quran|Q 11:37-39"] }
+      - { voice: christian, title: Trust in something unseen, text: "The Letter to the Hebrews makes Noah an example of faith: he built because he was warned about something nobody had seen. Another letter calls him a preacher of righteousness.", cites: ["hebrews|Heb 11:7", "2peter|2 Pet 2:5"] }
   - title: Into the ark
-    text: "Noah brings his wife, his three sons and their wives, and the animals. One passage says two of every kind. Another says seven pairs of the clean animals and one pair of the rest. Then the text says the LORD shut him in. The water comes from both directions: the springs of the deep burst open below, and the windows of heaven open above."
-    cites: ["gen|Gen 6:19-20", "gen|Gen 7:2-3", "gen|Gen 7:11-16"]
+    text: "Noah brings his wife, his three sons and their wives, and the animals. One passage says two of every kind. Another says seven pairs of the clean animals and one pair of the rest. Noah is six hundred years old. When everyone is inside, the LORD shuts the door behind him."
+    where: "Still no place in Genesis. The boats of Atrahasis and Gilgamesh are loaded beside the Euphrates."
+    cites: ["gen|Gen 6:18-20", "gen|Gen 7:1-9", "gen|Gen 7:13-16"]
+    accounts:
+      - { voice: scholars, title: "Two of each, or seven pairs?", text: "The numbers may fit two different endings. In one account Noah lands and sacrifices clean animals, so he needs spares. The other account has no sacrifice, because for that writer sacrifice begins later, with Moses. There, two of each is enough.", cites: ["gen|Gen 6:19-20", "gen|Gen 7:2-3", "gen|Gen 8:20", friedman-1987] }
+      - { voice: neighbors, title: The feast he could not eat, place: shuruppak, text: "Atrahasis gives his people a last banquet. They eat and drink. He goes in and out, unable to sit down, because his heart is broken and he is sick with dread. Then the sky changes, and he seals the door with pitch.", cites: ["atrahasis|Tablet III, boarding"] }
+      - { voice: neighbors, title: "Silver, gold and craftsmen", place: shuruppak, text: "Uta-napishti, the hero in Gilgamesh, loads his silver, his gold, grain, family, animals wild and tame, and every kind of craftsman. It is a whole city’s worth of skills. Noah takes only his family, the animals and food.", cites: ["gilgamesh|Tablet XI, lines 81-94", "gen|Gen 6:21"] }
+      - { voice: neighbors, title: Save the books, place: sippar, text: "Berossus, a Babylonian priest writing in Greek, says the hero was first told to write down the beginning, middle and end of all things, and bury it in Sippar. After the flood the survivors dig the writings up again.", cites: ["berossus|the flood"] }
+      - { voice: jewish, title: Noah had doubts too, text: "The Torah says they went in “because of the waters of the flood.” Rashi reads this as a small criticism. Noah half believed and half did not, and went in only when the water forced him.", cites: ["rashi|Genesis 7:7"] }
   - title: Water over everything
-    text: "It rains for forty days and nights. The water rises above the mountains, and everything that breathes on dry land dies. It stays high for a hundred and fifty days. The story turns on one short line: God remembered Noah. A wind blows, the water starts to fall, and the ark comes to rest on the mountains of Ararat."
+    text: "The water comes from both directions. The springs of the deep burst open below, and the windows of heaven open above. It rains for forty days and nights. The water rises above the mountains, and everything that breathes on dry land dies. Only Noah is left, and those with him in the ark. The water stays high for a hundred and fifty days."
+    where: "In Genesis the water covers the whole earth. The mud of real floods has been found in the river plain of southern Iraq."
+    cites: ["gen|Gen 7:11-12", "gen|Gen 7:17-24"]
+    accounts:
+      - { voice: scholars, title: "Rain, or the world undone", text: "One account has a rainstorm of forty days. In the other, the waters above the sky and below the earth pour back in, which reverses the second day of creation. That one lasts a hundred and fifty days before it starts to fall.", cites: ["gen|Gen 7:4", "gen|Gen 7:11", "gen|Gen 7:24", "gen|Gen 1:6-7"] }
+      - { voice: scholars, title: A layer of mud, place: shuruppak, text: "Digging at Shuruppak found mud laid down by a flood in about 2900 BCE. Other cities have flood layers too. They come from different floods, and none covers the whole region. Still, the hero’s home town did once drown.", cites: [crawford-1991] }
+      - { voice: neighbors, title: Even the gods are afraid, text: "The gods who sent the storm are terrified by it. They run up to the highest heaven and cower like dogs against its wall. Ishtar screams like a woman giving birth, because she agreed to destroy her own people and now they fill the sea like fish. It lasts six days and seven nights.", cites: ["gilgamesh|Tablet XI, lines 113-129", "atrahasis|Tablet III, the storm"] }
+      - { voice: islamic, title: The son who would not come, text: "Waves rise like mountains. Nuh calls to a son who has stayed apart: come aboard with us. The son says he will climb a mountain and be safe. A wave comes between them. Nuh pleads for him, and God answers that he is not of your family. Genesis has no such scene.", cites: ["quran|Q 11:42-43", "quran|Q 11:45-47"] }
+      - { voice: jewish, title: Zookeeping for a year, text: "In the Talmud, Noah’s son Shem is asked how they managed. It was very hard, he says. Animals that eat by day had to be fed by day, and those that eat by night, by night.", cites: ["talmud-bavli|Sanhedrin 108b:19"] }
+  - title: Landing on a mountain
+    text: "The story turns on one short line: God remembered Noah. A wind blows over the earth, the springs and the windows close, and the water starts to fall. In the seventh month the ark comes to rest on the mountains of Ararat. Months pass before other mountaintops can be seen."
     place: ararat
-    cites: ["gen|Gen 7:12-24", "gen|Gen 8:1-4"]
+    where: "“The mountains of Ararat” is a region, later called Urartu. The peak called Mount Ararat got its name afterward."
+    cites: ["gen|Gen 8:1-5"]
+    accounts:
+      - { voice: islamic, title: Mount Judi, place: judi, text: "The Qur’an names a different mountain. God tells the earth to swallow its water and the sky to stop, and the ship comes to rest on al-Judi. It is usually placed near the Tigris in southeast Turkey.", cites: ["quran|Q 11:44"] }
+      - { voice: jewish, title: The mountains of Kardu, place: judi, text: "Onkelos, the old Aramaic translation read beside the Torah, does not say Ararat. It says “the mountains of Kardu,” the hill country around Mount Judi. So one Jewish tradition and the Qur’an point to the same area. The Book of Jubilees gives the peak a name found nowhere else, Lubar.", cites: ["onkelos|Genesis 8:4", "jubilees|5:28"] }
+      - { voice: neighbors, title: Mount Nimush, place: nimush, text: "In Gilgamesh the boat catches on Mount Nimush, east of the Tigris, and the mountain holds it for seven days. If this is the peak most scholars think it is, it can be seen from the plains of northern Iraq.", cites: ["gilgamesh|Tablet XI, lines 139-146"] }
+      - { voice: neighbors, title: Souvenirs, place: judi, text: "Berossus lands his hero in Armenia. Josephus, a Jewish historian in Rome, quotes him as saying that part of the ship was still there in the mountains of the Cordyaeans, and that people scraped off the pitch to wear as charms.", cites: ["berossus|the flood", "josephus-antiquities|1.93-95"] }
   - title: The raven and the dove
-    text: "Noah opens a window and sends out a raven, then a dove. The dove finds nowhere to land and comes back. A week later he sends her again, and she returns in the evening with a fresh olive leaf. The third time she does not come back at all. The ground is dry, a little over a year after the flood began."
+    text: "Noah opens a window and sends out a raven, which flies back and forth. Then he sends a dove. She finds nowhere to land and comes back to his hand. A week later he sends her again, and she returns in the evening with a fresh olive leaf. The third time she does not come back. A little over a year after the flood began, the ground is dry."
     place: ararat
+    where: "The ark sits in the mountains while Noah waits for the land below to dry."
     cites: ["gen|Gen 8:6-14"]
+    accounts:
+      - { voice: neighbors, title: "Dove, swallow, raven", place: nimush, text: "This is the closest match between the two stories. In Gilgamesh the dove comes back, then the swallow. The raven finds food, caws, and does not return. In Genesis the raven goes first, and the dove brings the news.", cites: ["gilgamesh|Tablet XI, lines 146-155"] }
+      - { voice: neighbors, title: Muddy feet, text: "In Berossus the birds go out three times. The first time they find nowhere to land. The second time they come back with mud on their feet. The third time they stay away.", cites: ["berossus|the flood"] }
+      - { voice: scholars, title: One bird each?, text: "The raven gets a single verse, and the dove gets a whole scene. Some scholars give the raven to one account and the dove to the other. Others think one writer wanted both birds, as in the older stories.", cites: ["gen|Gen 8:7", "gen|Gen 8:8-12", friedman-1987] }
+      - { voice: jewish, title: The raven argues back, text: "In the Talmud the raven does not want to go. Your master hates me, it says, and so do you. There are seven of the clean birds but only two of us. If I die out there, the world will have no ravens.", cites: ["talmud-bavli|Sanhedrin 108b:12"] }
   - title: The promise
-    text: "Noah builds an altar and offers a sacrifice. God promises never again to destroy the earth by flood, even though people have not changed. The sign of the promise is the rainbow, and it covers every living creature, not only Noah’s family. The last scene is less happy: Noah plants a vineyard, gets drunk, and ends up cursing his grandson Canaan."
-    cites: ["gen|Gen 8:20-22", "gen|Gen 9:8-27"]
+    text: "Noah builds an altar and offers a sacrifice. God promises never again to destroy the earth by flood, even though people have not changed. He tells them to have children and fill the earth, and forbids murder. The sign of the promise is the rainbow. It covers every living creature, not only Noah’s family."
+    place: ararat
+    where: "The altar stands wherever the ark landed. In Gilgamesh the sacrifice is made on the mountaintop too."
+    cites: ["gen|Gen 8:15-22", "gen|Gen 9:1-17"]
+    accounts:
+      - { voice: scholars, title: Two endings, text: "In one account the LORD smells the sacrifice and promises, speaking to himself, not to curse the ground again. In the other there is no sacrifice. God speaks to Noah, makes a covenant and hangs his bow in the clouds.", cites: ["gen|Gen 8:20-22", "gen|Gen 9:8-17", friedman-1987] }
+      - { voice: neighbors, title: Gods like flies, place: nimush, text: "Nobody has fed the gods during the flood. When the sacrifice is lit they smell it and crowd around like flies. Ishtar swears by her blue necklace never to forget these days. Enlil is furious that anyone survived. Ea answers him: punish the guilty, not everyone. Then the hero and his wife are made immortal.", cites: ["gilgamesh|Tablet XI, lines 156-170", "gilgamesh|Tablet XI, lines 171-204"] }
+      - { voice: neighbors, title: Fewer people this time, text: "Atrahasis ends the opposite way from Genesis. To keep the noise down, the gods decide that some women will not bear children, that a demon will take babies from their mothers, and that some priestesses must stay childless. In Genesis, God says to be fruitful and multiply.", cites: ["atrahasis|Tablet III, the new rules", "gen|Gen 9:1"] }
+      - { voice: jewish, title: Seven laws for everyone, text: "The rabbis count seven laws given to all of Noah’s descendants, which means everyone. Six are bans: cursing God, idols, forbidden sex, murder, robbery, and eating from a living animal. The seventh is to set up courts.", cites: ["talmud-bavli|Sanhedrin 56a:24"] }
+      - { voice: christian, title: Water that saves, text: "The First Letter of Peter compares the eight people brought through the water to baptism. In Matthew, Jesus uses the flood as a warning: people were eating, drinking and marrying until the day it came.", cites: ["1peter|1 Pet 3:20-21", "matthew|Matt 24:37-39"] }
+  - title: The vineyard
+    text: "The last scene is less happy. Noah plants a vineyard, drinks the wine, and lies uncovered in his tent. His son Ham sees him and tells his brothers. Shem and Japheth walk in backward and cover him. When Noah wakes, he does not curse Ham. He curses Ham’s son Canaan, to be a servant to his brothers."
+    place: canaan-land
+    where: "Genesis does not say where the vineyard was. The curse points to Canaan, the land where Israel will later live."
+    cites: ["gen|Gen 9:18-29"]
+    accounts:
+      - { voice: jewish, title: What did Ham do?, text: "Seeing his father seems too small a crime for such a curse. In the Talmud, one rabbi says Ham castrated Noah, and another says he sexually assaulted him. The first view explains why Canaan is cursed. He is Ham’s fourth son, and Ham had stopped Noah from having a fourth of his own.", cites: ["talmud-bavli|Sanhedrin 70a:18-20"] }
+      - { voice: scholars, title: Why Canaan?, place: canaan-land, text: "Many scholars think the scene explains the writer’s own world. The Israelites lived among Canaanites and came to rule them. The story puts the reason far back, in the family of Noah.", cites: ["gen|Gen 9:25-27", goldenberg-2003] }
+strands:
+  intro:
+    - "If you read Genesis 6–9 slowly, things happen twice. God decides on the flood twice. Noah goes into the ark twice. The animals come in different numbers, and the water lasts two different lengths of time."
+    - "Since the 18th century, many scholars have explained this as two complete accounts, cut up and woven together by a later editor. Pull them apart, and each one reads as a story by itself."
+  accounts:
+    - { id: first, name: The LORD’s account, known: "Scholars call it J", note: "It uses God’s personal name, printed as “the LORD.” God has feelings, regrets things, shuts the door by hand, and smells the sacrifice." }
+    - { id: second, name: The priests’ account, known: "Scholars call it P", note: "It says “God.” It likes exact dates, measurements and lists. God plans, commands and makes a formal covenant." }
+  rows:
+    - label: Why the flood comes
+      cells:
+        - { text: "Every human thought is evil. The LORD is sorry and grieved.", cites: ["gen|Gen 6:5-8"] }
+        - { text: "The earth is ruined and filled with violence.", cites: ["gen|Gen 6:11-13"] }
+    - label: Animals
+      cells:
+        - { text: "Seven pairs of the clean ones, one pair of the rest.", cites: ["gen|Gen 7:2-3"] }
+        - { text: "Two of every kind.", cites: ["gen|Gen 6:19-20"] }
+    - label: Where the water comes from
+      cells:
+        - { text: "Rain.", cites: ["gen|Gen 7:4", "gen|Gen 7:12"] }
+        - { text: "The deep below and the windows of heaven above.", cites: ["gen|Gen 7:11"] }
+    - label: How long
+      cells:
+        - { text: "Forty days and forty nights of rain.", cites: ["gen|Gen 7:12", "gen|Gen 7:17"] }
+        - { text: "A hundred and fifty days, and just over a year in all.", cites: ["gen|Gen 7:24", "gen|Gen 8:13-14"] }
+    - label: Finding dry land
+      cells:
+        - { text: "A dove, sent three times.", cites: ["gen|Gen 8:8-12"] }
+        - { text: "A raven, on Friedman’s reading. Then God tells Noah to leave.", cites: ["gen|Gen 8:7", "gen|Gen 8:15-17"] }
+    - label: The ending
+      cells:
+        - { text: "An altar, a sacrifice, and a promise the LORD makes to himself.", cites: ["gen|Gen 8:20-22"] }
+        - { text: "A covenant with every living thing, and the rainbow.", cites: ["gen|Gen 9:8-17"] }
+  caution:
+    text: "This split follows Richard Friedman’s, with small differences possible at almost every seam. Scholars disagree about single verses, such as the raven and Genesis 7:6-9 and 7:17-23. Some doubt that there were two complete accounts at all. See the first debate below."
+    cites: [friedman-1987, baden-2012, schmid-2021]
+  text: ["gen|Gen 6:5-22", "gen|Gen 7:1-24", "gen|Gen 8:1-22", "gen|Gen 9:1-17"]
+  parts:
+    - { in: first, verses: "6:5-8" }
+    - { in: second, verses: "6:9-22" }
+    - { in: first, verses: "7:1-5" }
+    - { in: second, verses: "7:6" }
+    - { in: first, verses: "7:7" }
+    - { in: second, verses: "7:8-9" }
+    - { in: first, verses: "7:10" }
+    - { in: second, verses: "7:11" }
+    - { in: first, verses: "7:12" }
+    - { in: second, verses: "7:13-15" }
+    - { in: second, verses: "7:16", to: "as God commanded him;" }
+    - { in: first, verses: "7:16", from: "and the LORD shut him in." }
+    - { in: first, verses: "7:17-20" }
+    - { in: second, verses: "7:21" }
+    - { in: first, verses: "7:22-23" }
+    - { in: second, verses: "7:24" }
+    - { in: second, verses: "8:1" }
+    - { in: second, verses: "8:2", to: "were stopped," }
+    - { in: first, verses: "8:2", from: "and the rain from heaven was restrained." }
+    - { in: first, verses: "8:3", to: "continually;" }
+    - { in: second, verses: "8:3", from: "and after the end of a hundred and fifty days" }
+    - { in: second, verses: "8:4-5" }
+    - { in: first, verses: "8:6" }
+    - { in: second, verses: "8:7" }
+    - { in: first, verses: "8:8-12" }
+    - { in: second, verses: "8:13", to: "from off the earth;" }
+    - { in: first, verses: "8:13", from: "and Noah removed the covering" }
+    - { in: second, verses: "8:14-19" }
+    - { in: first, verses: "8:20-22" }
+    - { in: second, verses: "9:1-17" }
+compare:
+  texts:
+    - { voice: neighbors, name: Atrahasis, when: "Copied about 1640 BCE" }
+    - { voice: neighbors, name: Gilgamesh, when: "Copy from the 7th century BCE" }
+    - { voice: torah, name: Genesis, when: "Usually dated between the 9th and 5th centuries BCE" }
+    - { voice: islamic, name: The Qur’an, when: "7th century CE" }
+  rows:
+    - label: Why it happens
+      cells:
+        - { text: "Humans are too noisy for Enlil to sleep.", cites: ["atrahasis|Tablet II"] }
+        - { text: "No reason is given. The gods simply decide.", cites: ["gilgamesh|Tablet XI, lines 11-20"] }
+        - { text: "Evil thoughts and violence.", cites: ["gen|Gen 6:5-13"] }
+        - { text: "People refuse to give up their idols and obey God.", cites: ["quran|Q 71:23-25"] }
+    - label: How the hero is warned
+      cells:
+        - { text: "Enki speaks to a reed wall, behind the other gods’ backs.", cites: ["atrahasis|Tablet III, the warning"] }
+        - { text: "Ea does the same.", cites: ["gilgamesh|Tablet XI, lines 19-31"] }
+        - { text: "The God who sends the flood also gives the warning.", cites: ["gen|Gen 6:13-14"] }
+        - { text: "The same God sends both, after Nuh has warned the people for 950 years.", cites: ["quran|Q 11:36-37", "quran|Q 29:14"] }
+    - label: Who comes aboard
+      cells:
+        - { text: "His family, birds, cattle and wild animals.", cites: ["atrahasis|Tablet III, boarding"] }
+        - { text: "Family, animals, craftsmen, silver and gold.", cites: ["gilgamesh|Tablet XI, lines 81-86"] }
+        - { text: "Eight people, and animals of every kind.", cites: ["gen|Gen 7:13-15"] }
+        - { text: "His family, except those already condemned, a few believers, and a pair of every kind.", cites: ["quran|Q 11:40"] }
+    - label: How long
+      cells:
+        - { text: "Seven days and nights.", cites: ["atrahasis|Tablet III, the warning"] }
+        - { text: "Six days and seven nights.", cites: ["gilgamesh|Tablet XI, lines 128-132"] }
+        - { text: "Forty days of rain, and about a year in the ark.", cites: ["gen|Gen 7:11-12", "gen|Gen 8:13-14"] }
+        - { text: "It does not say.", cites: ["quran|Q 11:44"] }
+    - label: Where it lands
+      cells:
+        - { text: "The part of the tablet that would tell us is broken off.", cites: ["atrahasis|Tablet III, the storm"] }
+        - { text: "Mount Nimush.", cites: ["gilgamesh|Tablet XI, lines 139-146"] }
+        - { text: "The mountains of Ararat.", cites: ["gen|Gen 8:4"] }
+        - { text: "Mount Judi.", cites: ["quran|Q 11:44"] }
+    - label: What happens afterward
+      cells:
+        - { text: "The gods limit human births.", cites: ["atrahasis|Tablet III, the new rules"] }
+        - { text: "The hero and his wife live forever, far away.", cites: ["gilgamesh|Tablet XI, lines 198-205"] }
+        - { text: "A promise to all life. Noah still dies, at 950.", cites: ["gen|Gen 9:8-17", "gen|Gen 9:29"] }
+        - { text: "Nuh goes ashore in peace. He learns that belief, not blood, makes a family.", cites: ["quran|Q 11:46-48"] }
+fuller:
+  voice: neighbors
+  title: "The neighbors’ story, from start to finish"
+  intro: "Atrahasis means “very wise.” The poem was already being copied in Babylonia about 1640 BCE. Parts of the clay are broken, so some of what follows is pieced together from several copies."
+  parts:
+    - { title: The gods go on strike, text: "Before there are people, the lesser gods do all the digging. They cut the canals and the beds of the Tigris and Euphrates, and they complain for years. One night they burn their tools and surround the house of Enlil, their ruler.", cites: ["atrahasis|Tablet I, the strike"] }
+    - { title: Humans are made to do the work, text: "The gods’ answer is to make a worker. The birth goddess mixes clay with the flesh and blood of a slain god, so something of the god stays in every person. “I have imposed your drudgery on man,” she tells them.", cites: ["atrahasis|Tablet I, making humans"] }
+    - { title: The noise, text: "People multiply, and the land bellows like a bull. Enlil cannot sleep. He sends sickness, then drought, then hunger, with long gaps between. Each time Enki, the god of water and cleverness, tells a man called Atrahasis how to end it.", cites: ["atrahasis|Tablet II"] }
+    - { title: The warning, text: "Enlil makes all the gods swear to a flood and to silence. Enki talks to a wall instead of a man: “Flee the house, build a boat, forsake possessions, and save life.” He sets a water clock for seven days.", cites: ["atrahasis|Tablet III, the warning"] }
+    - { title: The storm, text: "Rich and poor help to build. Atrahasis feeds his people a last meal and cannot eat it himself. The storm god roars, and he cuts the rope. The flood bellows like a bull, and people cannot recognize each other in the dark.", cites: ["atrahasis|Tablet III, boarding", "atrahasis|Tablet III, the storm"] }
+    - { title: Hungry gods, text: "With no farmers left there are no offerings, and the gods go hungry. When Atrahasis survives and sacrifices, they gather to eat. Enlil is angry, then gives in. Humans may live, but there must be fewer of them: some women will be barren, some babies will die, and some priestesses will not have children.", cites: ["atrahasis|Tablet III, the new rules"] }
+  versions:
+    - { when: About 1900–1700 BCE, name: The Ark Tablet, text: "Sixty lines, mostly on how to build a round boat. Irving Finkel of the British Museum published it in 2014.", cites: [finkel-2014] }
+    - { when: About 1640 BCE, name: Atrahasis, text: "The fullest version, on three tablets, dated by the scribe to the reign of a Babylonian king.", cites: ["atrahasis|Tablet III, the warning"] }
+    - { when: About the 17th century BCE, name: The Sumerian flood story, text: "The hero is King Ziusudra. He bows to the sun god after seven days, and is sent to live forever in Dilmun, “where the sun rises.”", cites: ["sumerian-flood|the flood"] }
+    - { when: "7th century BCE copy, of a text some centuries older", name: "Gilgamesh, Tablet XI", text: "Here the survivor tells his story to Gilgamesh, who is looking for a way not to die. George Smith translated it in 1872, and Victorian London was astonished.", cites: ["gilgamesh|Tablet XI"] }
+    - { when: Early 3rd century BCE, name: Berossus, text: "A Babylonian priest retells it in Greek. The hero’s name, Xisuthros, is the old Sumerian Ziusudra.", cites: ["berossus|the flood"] }
+debates:
+  - question: "One writer or two?"
+    short: "Most critical scholars see more than one hand. They argue about how the pieces came together."
+    sides:
+      - { voice: scholars, title: Two complete accounts, text: "The doubles, the two names for God and the clashing numbers sort themselves into two stories that each make sense alone. Joel Baden and others have defended this view again in recent years.", cites: [friedman-1987, baden-2012] }
+      - { voice: scholars, title: "One account, added to later", text: "Many scholars, especially in Europe, no longer think there was a second full flood story. They see one basic account that later writers expanded. Konrad Schmid has argued against the newer two-source approach.", cites: [schmid-2021] }
+      - { voice: scholars, title: One careful design, text: "Gordon Wenham pointed out that the story is a mirror. Seven days, forty days and a hundred and fifty go up; a hundred and fifty, forty and seven come down. “God remembered Noah” sits in the middle. To him that looks like one author. Others answer that a good editor could do it too.", cites: [wenham-1978, "gen|Gen 8:1"] }
+      - { voice: jewish, title: Moses wrote it, text: "In Jewish tradition Moses wrote the Torah. Repetition is not a seam but a sign that there is something more to learn.", cites: ["talmud-bavli|Bava Batra 14b"] }
+  - question: "How did a Babylonian story reach Israel?"
+    short: "Almost everyone agrees the stories are related. When they met is open."
+    sides:
+      - { voice: scholars, title: In exile, text: "After 586 BCE, Judeans lived in Babylonia. Irving Finkel thinks some learned to read cuneiform there, met the flood story at school, and rewrote it.", cites: [finkel-2014] }
+      - { voice: scholars, title: Centuries earlier, text: "A piece of Gilgamesh from the Late Bronze Age turned up at Megiddo, in what is now northern Israel. It is not the flood part. But it shows that scribes in Canaan could read the epic long before the exile.", cites: [megiddo-gilgamesh] }
+      - { voice: islamic, title: "One event, remembered by many", text: "The Qur’an presents the story as news from God, unknown to Muhammad and his people. On this view, similar stories elsewhere are echoes of something that happened.", cites: ["quran|Q 11:49"] }
+  - question: "Was there a real flood behind it?"
+    short: "Not a worldwide one, geologists say. Whether a big local flood started the story cannot be shown."
+    sides:
+      - { voice: scholars, title: River floods, text: "Southern Iraq is flat, and its rivers flood. Shuruppak was hit in about 2900 BCE. A story could easily grow in such a place without any single great disaster.", cites: [crawford-1991, montgomery-2012] }
+      - { voice: scholars, title: The Black Sea, text: "In 1997 William Ryan and Walter Pitman proposed that the Mediterranean burst into the Black Sea about 9,400 years ago and drowned its shores.", cites: [ryan-pitman-1998] }
+      - { voice: scholars, title: "The Black Sea, but smaller", text: "In 2009 Liviu Giosan’s team drilled in the Danube delta and concluded that the sea rose 5 to 10 meters, not 50 to 60. A link to Noah was always a guess.", cites: [giosan-2009] }
+      - { voice: torah, title: The whole earth, text: "Genesis itself says that all the high mountains under heaven were covered. Many Jews and Christians today read this as poetry or as teaching. Others hold that it happened as written.", cites: ["gen|Gen 7:19-20"] }
+  - question: "Has the ark been found?"
+    short: "No. A boat-shaped hill in Turkey is in the news again, and the claim is unproven."
+    sides:
+      - { voice: scholars, title: What was announced in 2026, text: "A team drilled into the Durupınar formation, near Mount Ararat. In November it said charred wood from about nine meters down is some 4,300 years old. Its leader says this does not prove the hill is the ark. We found no peer-reviewed study as of December 2026.", cites: [durupinar-2026] }
+      - { voice: scholars, title: A natural hill, text: "Geologists have studied the site before and called it an ordinary rock formation. One author of the 1996 paper, David Fasold, had once believed in the ark there. Old wood shows when a tree grew. It does not show that anyone built a ship.", cites: [collins-fasold-1996] }
+  - question: "How was Noah’s curse used?"
+    short: "For centuries it was used to defend slavery. The text does not support that."
+    sides:
+      - { voice: scholars, title: The curse of Ham, text: "Slaveholders claimed that Black Africans were Ham’s children, cursed to serve. In Genesis, Noah curses Canaan and not Ham, and nothing is said about skin color. David Goldenberg traces how the idea grew in Jewish, Christian and Muslim writing.", cites: [goldenberg-2003, "gen|Gen 9:25-27"] }
+      - { voice: jewish, title: A troubling line, text: "One passage in the Talmud says Ham was punished in his skin for what he did on the ark. It is a separate tale and does not mention slavery, but later writers put the two together.", cites: ["talmud-bavli|Sanhedrin 108b:15"] }
 retellings:
   - voice: jewish
     title: How good was Noah?
     same: "The story is the one in Genesis."
-    different: "The rabbis ask what “in his generation” means. Some say he would have been even greater among good people; others say he only stood out among bad ones. In one tradition he spends 120 years on the ark so that people will ask why, and change. The rabbis also count seven laws that bind all of Noah’s descendants, which means everyone."
-    cites: ["talmud-bavli|Sanhedrin 108a", "genesis-rabbah|30:7", "talmud-bavli|Sanhedrin 56a"]
+    different: "The rabbis are interested in Noah as a person. He obeys, but he never argues for anyone else’s life, as Abraham later will. So they ask how good he really was, and imagine what he said to his neighbors and what a year of feeding animals was like. From the ending they draw laws for all peoples."
+    cites: ["talmud-bavli|Sanhedrin 108a:17", "rashi|Genesis 6:9", "gen|Gen 18:23-25"]
   - voice: christian
     title: A picture of rescue
     same: "Noah, the ark, and eight people saved."
-    different: "The New Testament uses the story to talk about its own time. Noah is an example of faith in something not yet seen. The flood coming without warning is a picture of the return of Christ. The rescue through water is a picture of baptism."
+    different: "The New Testament uses the story to talk about its own time. Noah stands for faith, the water for baptism, and the sudden flood for the return of Christ. What Noah felt or did afterward gets no attention."
     cites: ["hebrews|Heb 11:7", "matthew|Matt 24:37-39", "1peter|1 Pet 3:20-21"]
   - voice: islamic
     title: Nuh, the prophet who warned
     same: "The ship, the pairs of animals, the drowning, and the landing on a mountain."
-    different: "Nuh is above all a messenger. He preaches for 950 years and is mocked while he builds. One of his sons refuses to board and drowns, a scene Genesis does not have. His wife is named among those who did not believe. The ship rests on Mount Judi."
-    cites: ["quran|Q 11:25-49", "quran|Q 29:14", "quran|Q 66:10"]
+    different: "Nuh is above all a messenger, and the heart of the story is his preaching. It speaks to Muhammad’s own situation, mocked in Mecca. Being family does not save anyone: a son drowns, and Nuh’s wife is named among those who did not believe. There is no drunkenness and no curse."
+    cites: ["quran|Q 11:25-49", "quran|Q 66:10"]
   - voice: neighbors
-    title: Utnapishtim’s boat
-    same: "A god warns one man. He builds a boat sealed with pitch, loads animals and family, lands on a mountain, sends out birds, and offers a sacrifice."
-    different: "There are many gods, and they disagree. In Atrahasis the flood comes because human noise keeps the god Enlil awake, not because of violence. In Gilgamesh the storm lasts about a week, the birds are a dove, a swallow and a raven, and the survivor is made immortal."
-    cites: ["gilgamesh|Tablet XI", "atrahasis|Tablets II–III"]
+    title: Gods who disagree
+    same: "A warning, a sealed boat, animals, a mountain, birds, and a sacrifice."
+    different: "Many gods share the blame. One orders the flood, one leaks it, and one weeps over it. The story asks how humans survive powers that do not agree, and why we die young. The hero is saved by cleverness and a loyal god, and nobody says he was good."
+    cites: ["gilgamesh|Tablet XI, lines 113-129", "gilgamesh|Tablet XI, lines 171-204"]
   - voice: scholars
-    title: Two versions in one
-    same: "Scholars study the same text of Genesis 6–9."
-    different: "Many see two older accounts woven together. That would explain why there are two animals of each kind in one passage and seven pairs of some in another, and both forty days and a hundred and fifty. Most also think Genesis is retelling a story that was already old in Mesopotamia, and changing what it means."
-    cites: [friedman-1987, "gen|Gen 6:19", "gen|Gen 7:2"]
+    title: "Old plot, new meaning"
+    same: "Scholars study the same text of Genesis 6–9, beside the tablets."
+    different: "They look at what Genesis changed. Noise becomes violence. Quarreling gods become one God who is both angry and grieving. A limit on births becomes “fill the earth.” For many scholars, those changes are the point of telling it again."
+    cites: [finkel-2014, friedman-1987, "gen|Gen 9:1"]
 remember:
   - "The reason is violence, and the ending is a promise to every living thing."
   - "Everyone after this descends from Noah, so all peoples are one family."
   - "Mesopotamia told a very similar story earlier. Genesis changes the reason for it."
 check:
-  - { q: "Why does the flood come, according to Genesis?", a: "Because the earth was filled with violence." }
-  - { q: "Which of Noah’s sons leads to Abraham?", a: "Shem." }
+  - { q: "Why does the flood come in Genesis, and why in Atrahasis?", a: "In Genesis, because of human evil and violence. In Atrahasis, because people are too noisy." }
+  - { q: "What makes scholars think Genesis joins two accounts?", a: "Things are told twice and do not match: two animals or seven pairs, 40 days or 150, two names for God, two endings." }
   - { q: "What happens in the Qur’an that does not happen in Genesis?", a: "One of Noah’s sons refuses to board and drowns." }
 next: "Noah’s grandchildren spread out and fill the earth. Next, they gather in one place and try to build a tower to heaven."

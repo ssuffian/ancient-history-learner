@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
 import { HEIGHT, LAKES, LAND, project, RIVERS, WIDTH } from "@/lib/geo/near-east";
 import { cn } from "@/lib/utils";
 import type { TorahPlace } from "@/lib/torah/schema";
@@ -17,6 +20,17 @@ const REGIONS = [
   { name: "Euphrates", lat: 34.1, lng: 40.5 }, { name: "Tigris", lat: 34.3, lng: 44.4 }, { name: "Mesopotamia", lat: 32.9, lng: 43.6 },
 ].map((r) => ({ name: r.name, ...project(r.lat, r.lng) }));
 
+/** Today's countries, to say where this is. */
+const TODAY = [
+  { name: "TURKEY", lat: 38.9, lng: 33.2 }, { name: "SYRIA", lat: 35, lng: 38.6 }, { name: "IRAQ", lat: 33.2, lng: 42.6 },
+  { name: "IRAN", lat: 34.4, lng: 48 }, { name: "EGYPT", lat: 28.3, lng: 30.2 }, { name: "SAUDI ARABIA", lat: 27.6, lng: 41.5 },
+  { name: "JORDAN", lat: 31.2, lng: 37 }, { name: "ISRAEL", lat: 31, lng: 34.8 }, { name: "CYPRUS", lat: 35.1, lng: 33.2 },
+  { name: "KUWAIT", lat: 29.35, lng: 47.6 }, { name: "ARMENIA", lat: 40.5, lng: 45 },
+  // Second positions, for close views that miss the first. Each country is named once.
+  { name: "TURKEY", lat: 38.6, lng: 41 }, { name: "IRAQ", lat: 36.1, lng: 43.4 }, { name: "IRAN", lat: 37, lng: 46.4 }, { name: "IRAQ", lat: 31, lng: 44 },
+].map((r) => ({ name: r.name, today: true, ...project(r.lat, r.lng) }));
+const SEAS = ["Mediterranean Sea", "Red Sea", "Euphrates", "Tigris"];
+
 const overlaps = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 
 function marksFor(places: TorahPlace[]): Mark[] {
@@ -29,15 +43,49 @@ function marksFor(places: TorahPlace[]): Mark[] {
   );
 }
 
-/** The window onto the map that holds these marks, never tighter than about 300 km. */
-function frame(marks: Mark[]): Box {
+/** The window onto the map that holds these marks, never tighter than `least` (110 is about 300 km). */
+function frame(marks: Mark[], least = 110): Box {
   const xs = marks.map((m) => m.x);
   const ys = marks.map((m) => m.y);
   const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-  const w = Math.min(WIDTH, Math.max(110, (x1 - x0) * 1.75, (y1 - y0) * 1.3 * SHAPE));
+  const w = Math.min(WIDTH, Math.max(least, (x1 - x0) * 1.75, (y1 - y0) * 1.3 * SHAPE));
   const h = Math.min(HEIGHT, w / SHAPE);
   const clamp = (v: number, max: number) => Math.max(0, Math.min(v, max));
   return { x: clamp((x0 + x1) / 2 - w / 2, WIDTH - w), y: clamp((y0 + y1) / 2 - h / 2, HEIGHT - h), w, h };
+}
+
+/** The whole Near East, moved south only if a mark needs it. */
+function wide(marks: Mark[]): Box {
+  const h = WIDTH / SHAPE;
+  const low = Math.max(...marks.map((m) => m.y)) + 40;
+  return { x: 0, y: Math.max(0, Math.min(low - h, HEIGHT - h)), w: WIDTH, h };
+}
+
+/** Moves the window smoothly to its next target. Jumps for readers who ask for less motion. */
+function useGlide(target: Box): Box {
+  const [view, setView] = useState(target);
+  const now = useRef(target);
+  const { x, y, w, h } = target;
+  useEffect(() => {
+    const from = now.current;
+    const to = { x, y, w, h };
+    if (from.x === x && from.y === y && from.w === w && from.h === h) return;
+    const still = !window.matchMedia || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let id = 0;
+    let start: number | undefined;
+    const step = (t: number) => {
+      start ??= t;
+      const p = still ? 1 : Math.min(1, (t - start) / 800);
+      const e = 1 - (1 - p) ** 3;
+      const mix = (a: number, b: number) => a + (b - a) * e;
+      now.current = p === 1 ? to : { x: mix(from.x, x), y: mix(from.y, y), w: mix(from.w, w), h: mix(from.h, h) };
+      setView(now.current);
+      if (p < 1) id = requestAnimationFrame(step);
+    };
+    id = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(id);
+  }, [x, y, w, h]);
+  return view;
 }
 
 /** Splits off places so distant that showing them would shrink the Torah's own places to a dot. */
@@ -49,14 +97,25 @@ function split(marks: Mark[]): { near: Mark[]; far: Mark[] } {
   return { near, far: marks.filter((m) => !near.includes(m)) };
 }
 
-/** Places on real outlines. Places nobody is sure of are dashed and carry a question mark. */
-export function NearEastMap({ places, active, title, className }: { places: TorahPlace[]; active?: string; title: string; className?: string }) {
-  if (places.length === 0) return null;
+/**
+ * Places on real outlines. Places nobody is sure of are dashed and carry a question mark.
+ * With `focus`, the map shows the whole region ("wide") or closes in on the named places.
+ */
+export function NearEastMap({ places, active, title, className, focus }: {
+  places: TorahPlace[]; active?: string; title: string; className?: string; focus?: "wide" | string[];
+}) {
   const all = marksFor(places);
-  const { near: marks, far } = split(all);
-  const view = frame(marks);
+  const aim = Array.isArray(focus) ? all.filter((m) => focus.includes(m.placeId)) : [];
+  const { near, far } = focus ? { near: all, far: [] } : split(all);
+  // The target window decides where labels go, so they hold still while the map moves.
+  const view = all.length === 0 ? { x: 0, y: 0, w: WIDTH, h: WIDTH / SHAPE } : !focus ? frame(near) : aim.length === 0 ? wide(all) : frame(aim, 300);
+  const seen = useGlide(view);
+  if (all.length === 0) return null;
   const unit = view.w / 460; // one CSS pixel at the usual width
   const font = 13 * unit;
+  const grow = seen.w / view.w; // keeps text and dots the same size on screen while moving
+  const inView = (m: Mark) => m.x > view.x && m.x < view.x + view.w && m.y > view.y && m.y < view.y + view.h;
+  const marks = near.filter(inView);
 
   const taken: Box[] = marks.map((m) => ({ x: m.x - 6 * unit, y: m.y - 6 * unit, w: 12 * unit, h: 12 * unit }));
   const labels = marks.map((m) => {
@@ -88,19 +147,26 @@ export function NearEastMap({ places, active, title, className }: { places: Tora
     return { key: m.key, voice: m.voice, on: active === m.placeId, label, x, y, textX: spot.x, turn: (Math.atan2(m.y - cy, m.x - cx) * 180) / Math.PI };
   });
 
-  const regions = REGIONS.flatMap((r) => {
+  const whole = focus !== undefined && aim.length === 0;
+  const names: { name: string; x: number; y: number; today?: boolean }[] = whole
+    ? [...TODAY, ...REGIONS.filter((r) => SEAS.includes(r.name))]
+    : focus ? [...REGIONS, ...TODAY] : REGIONS;
+  const named = new Set<string>();
+  const regions = names.flatMap((r) => {
+    if (named.has(r.name)) return [];
     const size = font * 0.92;
-    const w = r.name.length * size * 0.56;
+    const w = r.name.length * size * (r.today ? 0.74 : 0.56);
     const box = { x: r.x - w / 2, y: r.y - size * 0.62, w, h: size * 1.25 };
     const inside = box.x > view.x && box.x + w < view.x + view.w && box.y > view.y && box.y + box.h < view.y + view.h;
     if (!inside || taken.some((t) => overlaps(box, t))) return [];
     taken.push(box);
+    named.add(r.name);
     return [{ ...r, size }];
   });
 
   return (
     <svg
-      viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`}
+      viewBox={`${seen.x} ${seen.y} ${seen.w} ${seen.h}`}
       role="img"
       aria-label={`${title}: ${all.map((m) => m.label).join(", ")}`}
       className={cn("block h-auto w-full rounded-sm border border-[var(--limestone-line)] bg-[var(--map-water)]", className)}
@@ -109,7 +175,7 @@ export function NearEastMap({ places, active, title, className }: { places: Tora
       <path d={LAKES} fill="var(--map-water)" stroke="var(--map-line)" strokeWidth={0.5 * unit} />
       <path d={RIVERS} fill="none" stroke="var(--map-river)" strokeWidth={1.4 * unit} strokeLinejoin="round" />
       {regions.map((r) => (
-        <text key={r.name} x={r.x} y={r.y} textAnchor="middle" dominantBaseline="central" fontSize={r.size} fontStyle="italic" fill="var(--foreground)" opacity={0.62}>
+        <text key={r.name} transform={grow === 1 ? undefined : `translate(${r.x} ${r.y}) scale(${grow}) translate(${-r.x} ${-r.y})`} x={r.x} y={r.y} textAnchor="middle" dominantBaseline="central" fontSize={r.size * (r.today ? 0.9 : 1)} fontStyle={r.today ? undefined : "italic"} letterSpacing={r.today ? r.size * 0.08 : undefined} fill="var(--foreground)" opacity={0.62}>
           {r.name}
         </text>
       ))}
@@ -130,8 +196,9 @@ export function NearEastMap({ places, active, title, className }: { places: Tora
         const on = active === m.placeId;
         const color = `var(--voice-${m.voice})`;
         const right = l.x > m.x;
+        const quiet = aim.length > 0 && !aim.includes(m);
         return (
-          <g key={m.key}>
+          <g key={m.key} opacity={quiet ? 0.5 : undefined} transform={grow === 1 ? undefined : `translate(${m.x} ${m.y}) scale(${grow}) translate(${-m.x} ${-m.y})`}>
             {l.moved && (
               <line x1={m.x} y1={m.y} x2={right ? l.x : l.x + l.w} y2={l.y + l.h / 2} stroke={color} strokeWidth={0.8 * unit} opacity={0.6} />
             )}

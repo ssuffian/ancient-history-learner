@@ -5,15 +5,18 @@ export function parseCite(raw: string): Cite {
   return i < 0 ? { sourceId: raw.trim() } : { sourceId: raw.slice(0, i).trim(), locus: raw.slice(i + 1).trim() };
 }
 
+/** The same citation as written in the content; it is also the key of its passage. */
+export const citeKey = (c: Cite) => (c.locus ? `${c.sourceId}|${c.locus}` : c.sourceId);
+
 /** Hebrew Bible books, spelled as Sefaria spells them. */
-const HEBREW: Record<string, string> = {
+export const HEBREW: Record<string, string> = {
   gen: "Genesis", exod: "Exodus", lev: "Leviticus", num: "Numbers", deut: "Deuteronomy", josh: "Joshua",
   judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", ps: "Psalms",
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
 };
-const NEW_TESTAMENT: Record<string, string> = {
+export const NEW_TESTAMENT: Record<string, string> = {
   matthew: "Matthew", hebrews: "Hebrews", james: "James", "1peter": "1 Peter", "1corinthians": "1 Corinthians",
-  galatians: "Galatians",
+  galatians: "Galatians", "2peter": "2 Peter",
 };
 const TALMUD = "talmud-bavli";
 
@@ -33,27 +36,37 @@ const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   deut: [[12, 32, 32, 13, -31], [13, 1, 18, 13, 1], [22, 30, 30, 23, -29], [23, 1, 25, 23, 1], [29, 1, 1, 28, 68], [29, 2, 29, 29, -1]],
 };
 
-function hebrewVerse(book: string, chapter: number, verse: number): [number, number] {
+export function hebrewVerses(book: string, chapter: number, verse: number): [number, number] {
   const row = RENUMBERED[book]?.find(([c, from, to]) => c === chapter && from <= verse && verse <= to);
   return row ? [row[3], verse + row[4]] : [chapter, verse];
 }
 
 function sefaria(book: string, chapter: number, from: number, to?: number): string {
-  const [c1, v1] = hebrewVerse(book, chapter, from);
+  const [c1, v1] = hebrewVerses(book, chapter, from);
   let at = `${c1}.${v1}`;
   if (to !== undefined) {
-    const [c2, v2] = hebrewVerse(book, chapter, to);
+    const [c2, v2] = hebrewVerses(book, chapter, to);
     at += c1 === c2 ? `-${v2}` : `-${c2}.${v2}`;
   }
   return `https://www.sefaria.org/${HEBREW[book].replace(/ /g, "_")}.${at}`;
 }
 
+/** How Sefaria names a rabbinic passage. A Talmud page may be narrowed to paragraphs: "Sanhedrin 108a:12-13". */
+export function sefariaRef(sourceId: string, locus: string): string | undefined {
+  const spaced = locus.replace(/ /g, "_");
+  if (sourceId === TALMUD) return spaced.replace(/_(\d+[ab])(?::([\d-]+))?$/, (_, page, part) => `.${page}${part ? `.${part}` : ""}`);
+  if (sourceId === "mishnah") return `Mishnah_${spaced.replace(/_(\d+):([\d-]+)$/, ".$1.$2")}`;
+  if (sourceId === "rashi") return `Rashi_on_${spaced.replace(/_(\d+):(\d+)$/, ".$1.$2")}`;
+  if (sourceId === "onkelos") return `Onkelos_${spaced.replace(/_(\d+):([\d-]+)$/, ".$1.$2")}`;
+  if (sourceId === "genesis-rabbah") return `Bereshit_Rabbah.${locus.replace(":", ".")}`;
+  return undefined;
+}
+
 /** A link to the passage itself, when a free text of it is online. */
 export function citeHref(sourceId: string, locus?: string): string | undefined {
   if (!locus) return undefined;
-  if (sourceId === TALMUD) return `https://www.sefaria.org/${locus.replace(/ /g, "_").replace(/_(\d+[ab])$/, ".$1")}`;
-  if (sourceId === "rashi") return `https://www.sefaria.org/Rashi_on_${locus.replace(/ /g, "_").replace(/_(\d+):(\d+)$/, ".$1.$2")}`;
-  if (sourceId === "genesis-rabbah") return `https://www.sefaria.org/Bereshit_Rabbah.${locus.replace(":", ".")}`;
+  const ref = sefariaRef(sourceId, locus);
+  if (ref) return `https://www.sefaria.org/${ref}`;
   const m = verses(locus);
   if (!m) return undefined;
   const [, chapter, from, to] = m;
@@ -70,6 +83,7 @@ const SHORT: Record<string, string> = {
   gilgamesh: "Epic of Gilgamesh,", atrahasis: "Atrahasis,", "sargon-birth-legend": "Sargon birth legend",
   "merneptah-stele": "Merneptah Stele", "ugaritic-texts": "Ugaritic tablets,", "amarna-letters": "Amarna letters",
   "mesha-stele": "Mesha Stele", "seder-olam": "Seder Olam Rabbah", mishnah: "Mishnah,", bukhari: "Sahih al-Bukhari",
+  onkelos: "Targum Onkelos,", jubilees: "Jubilees", "1-enoch": "1 Enoch", berossus: "Berossus", "sumerian-flood": "Sumerian flood story",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {
@@ -77,7 +91,8 @@ export function citeLabel(sourceId: string, locus?: string, reference?: string):
   const m = locus ? verses(locus) : null;
   if (book && m) return `${book.replace(/^II /, "2 ").replace(/^I /, "1 ")} ${m[1]}:${m[2]}${m[3] ? `-${m[3]}` : ""}`;
   if (sourceId === "quran" && locus) return locus.replace(/^Q /, "Qur’an ");
-  if (SHORT[sourceId]) return locus ? `${SHORT[sourceId]} ${locus}` : SHORT[sourceId].replace(/,$/, "");
+  if (sourceId === TALMUD && locus) return `Talmud, ${locus.replace(/:[\d-]+$/, "")}`;
+  if (SHORT[sourceId]) return locus && locus !== "the flood" ? `${SHORT[sourceId]} ${locus}` : SHORT[sourceId].replace(/,$/, "");
   // Scholarly works: "Mark S. Smith, The Early History of God: …" -> "Smith, The Early History of God"
   const [author, title] = (reference ?? sourceId).split(", ");
   const name = author.split(" and ").map((a) => a.split(" ").at(-1)).join(" and ");

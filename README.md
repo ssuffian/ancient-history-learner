@@ -21,6 +21,8 @@ Then open http://localhost:3000.
 | `src/lib/torah/` | Schema, loader, checks and family-relationship logic for the Torah content |
 | `src/components/torah/` | The Torah pages' components |
 
+Every citation on a Torah page opens a window with the words of the passage. `npm run fetch:passages` collects them into `content/torah/passages.json`; run it after adding citations. Descriptions of sources, and passages the script cannot reach, are written by hand in `content/torah/sources.yaml`.
+
 To add a story, copy a file in `content/torah/stories/`, and remove that story's entry from `content/torah/coming.yaml`.
 
 ## Check it

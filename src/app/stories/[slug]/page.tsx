@@ -15,6 +15,7 @@ import { StoryNeighbors } from "@/components/torah/StoryNeighbors";
 import { storyLine } from "@/lib/torah/line";
 import { loadTorah } from "@/lib/torah/load";
 import { torahPageData } from "@/lib/torah/page-data";
+import { storyRuns } from "@/lib/torah/passages";
 
 export async function generateStaticParams() {
   const [kb, torah] = await Promise.all([loadKnowledgeBase(process.cwd()), loadTorah()]);
@@ -50,6 +51,7 @@ async function torahStory(slug: string) {
       places={story.places.map((id) => torah.places.find((p) => p.id === id)!)}
       sources={sources}
       {...(await neighbors(slug))}
+      runs={await storyRuns(story)}
       essay={essay && <MDXRemote source={essay} />}
     />
   );

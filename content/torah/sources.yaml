@@ -1,0 +1,223 @@
+# What each source is, and passages chosen by hand from texts that
+# scripts/fetch-passages.ts cannot reach. Everything else is in passages.json.
+about:
+  gen:
+    about: "The first book of the Torah: creation, the flood, and the family of Abraham."
+  exod:
+    about: "The second book of the Torah: slavery in Egypt, the escape, and Sinai."
+  lev:
+    about: "The third book of the Torah: sacrifices, purity and holiness."
+  num:
+    about: "The fourth book of the Torah: forty years in the wilderness."
+  deut:
+    about: "The fifth book of the Torah: Moses’ last speeches, across the river from Canaan."
+  matthew:
+    about: "One of the four Gospels, on the life of Jesus. Late 1st century CE."
+  hebrews:
+    about: "An early Christian letter, or sermon, that reads the Hebrew Bible as pointing to Jesus. 1st century CE."
+  "1peter":
+    about: "An early Christian letter in Peter’s name, to believers under pressure."
+  "2peter":
+    about: "A short early Christian letter in Peter’s name. Many scholars date it to the early 2nd century CE."
+  quran:
+    about: "The scripture of Islam. Muslims hold that God revealed it in Arabic to Muhammad, between about 610 and 632 CE."
+  talmud-bavli:
+    about: "The great record of rabbinic debate, put together in Babylonia by about 500 to 600 CE. Words added by the translator to explain the Aramaic are mixed in here."
+  mishnah:
+    about: "The first written collection of rabbinic law, about 200 CE. The Talmud is built around it."
+  rashi:
+    about: "Rabbi Shlomo Yitzchaki of Troyes, France (1040–1105). His notes are printed beside the Torah in most Jewish editions."
+  genesis-rabbah:
+    about: "A rabbinic collection that comments on Genesis line by line, put together around the 5th century CE."
+  onkelos:
+    about: "The standard Aramaic translation of the Torah, from the early centuries CE. It was read aloud beside the Hebrew."
+  gilgamesh:
+    about: "A Babylonian poem about a king who looks for a way not to die. On Tablet XI he meets the survivor of the flood. This copy comes from the library of King Ashurbanipal at Nineveh."
+    link: "https://www.gutenberg.org/ebooks/7096"
+    linkText: "Read all of Tablet XI at Project Gutenberg"
+    photo:
+      src: /sources/flood-tablet.jpg
+      alt: "A broken clay tablet covered in small wedge-shaped writing"
+      credit: "The Flood Tablet, 7th century BCE. British Museum, K.3375. Photo: Wikimedia Commons, CC0"
+      href: "https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg"
+  atrahasis:
+    about: "A Babylonian poem on three clay tablets, from the making of humans to the flood. The best copy is dated to the reign of King Ammi-saduqa, in the 17th century BCE."
+    link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/"
+    linkText: "Read what survives at Livius.org"
+  berossus:
+    about: "A Babylonian priest who wrote his people’s history in Greek, early in the 3rd century BCE. The book is lost. Later writers copied out parts of it."
+  sumerian-flood:
+    about: "The flood story in Sumerian, the oldest written language of Iraq. Only about a third of the tablet survives."
+    link: "https://etcsl.orinst.ox.ac.uk/section1/tr174.htm"
+    linkText: "Read the whole translation at Oxford’s Sumerian library"
+  "1-enoch":
+    about: "An ancient Jewish work that expands the short, strange story of Genesis 6:1-4. It is not in the Jewish Bible. The Ethiopian Church keeps it as scripture, and pieces were found among the Dead Sea Scrolls."
+  jubilees:
+    about: "A Jewish retelling of Genesis from the 2nd century BCE. Copies were found among the Dead Sea Scrolls. It is not in the Jewish Bible."
+  josephus-antiquities:
+    about: "A history of the Jews, written in Greek for Roman readers by a Jewish historian, about 93 CE."
+  ugaritic-texts:
+    about: "Clay tablets found at Ugarit, on the coast of Syria, in an alphabet of wedge-shaped signs. KTU 1.4 is part of the cycle of poems about the storm god Baal."
+    link: "https://en.wikipedia.org/wiki/Ugaritic_texts"
+    linkText: "Read about the tablets"
+  friedman-1987:
+    about: "A readable introduction to the idea that the Torah joins four older sources. It prints the two flood accounts side by side."
+  baden-2012:
+    about: "A recent defense of the idea that the Torah was made from four complete documents."
+    link: "https://religiousstudies.yale.edu/publications/composition-pentateuch-renewing-documentary-hypothesis"
+  schmid-2021:
+    about: "A critical answer, from Zurich, to scholars who defend the four documents."
+    link: "https://www.divlaw.uzh.ch/dam/jcr:e5504a99-6c03-4f12-97c9-a36421fc1ad7/Schmid2021_Neo_Documentarian_Manifesto.pdf"
+    linkText: "Read the article (PDF)"
+  wenham-1978:
+    about: "An article arguing that the flood story is one careful, mirror-shaped composition."
+  finkel-2014:
+    about: "By a curator of cuneiform at the British Museum. It publishes the Ark Tablet, and argues that Judeans met the story in Babylon."
+  crawford-1991:
+    about: "An introduction to the archaeology of early Iraq. It discusses the flood layers at Shuruppak, Uruk and Kish."
+  montgomery-2012:
+    about: "A geologist’s history of how people have looked for Noah’s flood in the rocks."
+  megiddo-gilgamesh:
+    about: "A broken piece of a Gilgamesh tablet, found by a shepherd in earth thrown out by the diggers at Megiddo. It is dated by its handwriting to the Late Bronze Age."
+    link: "https://cojs.org/babylonian_flood_story-_15th_century_bce/"
+    linkText: "Read about the find"
+  ryan-pitman-1998:
+    about: "Two marine geologists make the case that a sudden flood filled the Black Sea."
+  giosan-2009:
+    about: "A study of a core drilled in the Danube delta. It found a much smaller rise than Ryan and Pitman did."
+    link: "https://www.whoi.edu/oceanus/feature/noahs-not-so-big-flood"
+    linkText: "Read a plain account from Woods Hole"
+  collins-fasold-1996:
+    about: "A geologist and a former believer in the site explain why the boat shape is natural rock."
+    link: "https://doi.org/10.5408/1089-9995-44.4.439"
+    linkText: "See the article"
+  durupinar-2026:
+    about: "A news report on carbon dates announced by the team drilling at Durupınar. It is not a peer-reviewed study."
+    link: "https://arkeonews.net/wood-samples-from-noahs-ark-research-site-dated-to-4300-years-ago/"
+    linkText: "Read the news report"
+    photo:
+      src: /sources/durupinar.jpg
+      alt: "A long, boat-shaped ridge of earth in a green hillside"
+      credit: "The Durupınar formation, Turkey. Photo: Mfikretyilmaz, CC BY 3.0"
+      href: "https://commons.wikimedia.org/wiki/File:The_Structure_Claimed_to_be_the_Noah%27s_Ark_near_the_Mount_Ararat_in_Turkey.jpg"
+  goldenberg-2003:
+    about: "A history of how a curse on Canaan was turned into a defense of slavery."
+passages:
+  "atrahasis|Tablet I, the strike":
+    edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
+    link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/?level=4"
+    lines:
+      - { n: "25", text: "The Igigi-gods dug the Tigris river and the Euphrates thereafter." }
+      - { n: "35", text: "They counted years of drudgery, … and forty years, too much!" }
+      - { text: "… forced labor they bore night and day. They were complaining, denouncing, muttering down in the ditch:" }
+      - { n: "61", text: "“Now then, call for battle, battle let us join, warfare!”" }
+      - { text: "The gods heard his words: they set fire to their tools," }
+      - { n: "70", text: "It was night, half-way through the watch, the house was surrounded, but the god did not know." }
+  "atrahasis|Tablet I, making humans":
+    edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
+    link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/?level=24"
+    lines:
+      - { n: "205", text: "“… Let one god be slaughtered, then let the gods be cleansed by immersion." }
+      - { n: "210", text: "Let Nintu mix clay with his flesh and blood. Let that same god and man be thoroughly mixed in the clay." }
+      - { n: "215", text: "From the flesh of the god let a spirit remain …”" }
+      - { n: "240", text: "“I have done away with your heavy forced labor, I have imposed your drudgery on man." }
+      - { text: "You have bestowed clamor upon mankind.”" }
+  "atrahasis|Tablet II":
+    note: "The noise, and the sickness, drought and famine before the flood, are told at the end of Tablet I and on Tablet II. The free translation linked below leaves these parts out. They are in W. G. Lambert and A. R. Millard, Atra-hasis (Oxford, 1969)."
+  "atrahasis|Tablet III, the warning":
+    edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
+    link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/?level=32"
+    lines:
+      - { n: "i.20", text: "“Wall, listen to me! Reed wall, pay attention to all my words!" }
+      - { text: "Flee the house, build a boat, forsake possessions, and save life." }
+      - { n: "i.25", text: "The boat which you build … be equal …" }
+      - { text: "Roof her over like the depth, so that the sun shall not see inside her." }
+      - { text: "… the pitch should be firm, and so give the boat strength." }
+      - { text: "I will shower down upon you later a windfall of birds, a spate of fishes.”" }
+      - { text: "He opened the water clock and filled it, he told it of the coming of the seven-day deluge." }
+  "atrahasis|Tablet III, boarding":
+    edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
+    link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/?level=33"
+    lines:
+      - { n: "ii.35", text: "The birds flying in the heavens, the cattle … the creatures of the steppe, … he brought on board" }
+      - { n: "ii.40", text: "he invited his people … to a feast" }
+      - { text: "… his family was brought on board. While one was eating and another was drinking," }
+      - { n: "ii.45", text: "he went in and out; he could not sit, could not kneel, for his heart was broken, he was retching gall." }
+      - { text: "The outlook of the weather changed. Adad began to roar in the clouds." }
+      - { n: "ii.50", text: "… He brought pitch to seal his door." }
+      - { n: "ii.55", text: "He cut the mooring rope and released the boat." }
+  "atrahasis|Tablet III, the storm":
+    edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
+    link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/?level=34"
+    lines:
+      - { n: "iii.10", text: "… the flood came forth. Its power came upon the peoples like a battle," }
+      - { text: "one person did not see another, they could not recognize each other in the catastrophe." }
+      - { n: "iii.15", text: "The deluge bellowed like a bull, the wind resounded like a screaming eagle." }
+      - { text: "The darkness was dense, the sun was gone," }
+      - { text: "[The next part of the tablet is broken.]" }
+  "atrahasis|Tablet III, the new rules":
+    edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
+    link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/?level=34"
+    lines:
+      - { n: "iii.45", text: "Enki made ready to speak, and said to Nintu the birth goddess: “You, birth goddess, creatress of destinies, establish death for all peoples!" }
+      - { n: "d1", text: "Now then, let there be a third woman among the people, among the people are the woman who has borne and the woman who has not borne." }
+      - { text: "Let there be also among the people the pasittu (she-demon): let her snatch the baby from the lap who bore it." }
+      - { n: "d5", text: "And establish high priestesses and priestesses, let them be taboo, and so cut down childbirth.”" }
+  "atrahasis|Tablet III":
+    edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
+    link: "https://www.livius.org/sources/content/anet/104-106-the-epic-of-atrahasis/?level=32"
+    lines:
+      - { n: "i.20", text: "“Wall, listen to me! Reed wall, pay attention to all my words!" }
+      - { text: "Flee the house, build a boat, forsake possessions, and save life." }
+      - { n: "ii.45", text: "he went in and out; he could not sit, could not kneel, for his heart was broken, he was retching gall." }
+      - { text: "The outlook of the weather changed. Adad began to roar in the clouds." }
+      - { n: "ii.50", text: "… He brought pitch to seal his door." }
+      - { n: "ii.55", text: "He cut the mooring rope and released the boat." }
+      - { n: "iii.10", text: "… the flood came forth. Its power came upon the peoples like a battle," }
+      - { text: "one person did not see another, they could not recognize each other in the catastrophe." }
+      - { n: "iii.15", text: "The deluge bellowed like a bull, the wind resounded like a screaming eagle." }
+  "berossus|the flood":
+    edition: "Translation: I. P. Cory, 1832 (public domain). “Cronus” is the Greek name used here for the god Ea or Enki."
+    link: "https://www.gutenberg.org/ebooks/7096"
+    lines:
+      - { text: "After the death of Ardates, his son Xisuthrus reigned eighteen sari. In his time happened a great Deluge; the history of which is thus described. The Deity, Cronus, appeared to him in a vision, and warned him that upon the 15th day of the month Daesius there would be a flood, by which mankind would be destroyed." }
+      - { text: "He therefore enjoined him to write a history of the beginning, procedure and conclusion of all things; and to bury it in the city of the Sun at Sippara; and to build a vessel, and take with him into it his friends and relations; and to convey on board everything necessary to sustain life, together with all the different animals, both birds and quadrupeds, and trust himself fearlessly to the deep. Having asked the Deity, whither he was to sail? he was answered, 'To the Gods': upon which he offered up a prayer for the good of mankind." }
+      - { text: "He then obeyed the divine admonition; and built a vessel 5 stadia in length, and 2 in breadth. Into this he put everything which he had prepared; and last of all conveyed into it his wife, his children, and his friends." }
+      - { text: "After the flood had been upon the earth, and was in time abated, Xisuthrus sent out birds from the vessel; which, not finding any food nor any place whereupon they might rest their feet, returned to him again. After an interval of some days, he sent them forth a second time; and they now returned with their feet tinged with mud. He made a trial a third time with these birds; but they returned to him no more: from whence he judged that the surface of the earth had appeared above the waters." }
+      - { text: "He therefore made an opening in the vessel, and upon looking out found that it was stranded upon the side of some mountain; upon which he immediately quitted it with his wife, his daughter, and the pilot. Xisuthrus then paid his adoration to the earth, and, having constructed an altar, offered sacrifices to the gods, and, with those who had come out of the vessel with him, disappeared." }
+      - { text: "They, who remained within, finding that their companions did not return, quitted the vessel with many lamentations, and called continually on the name of Xisuthrus. Him they saw no more; but they could distinguish his voice in the air, and could hear him admonish them to pay due regard to religion; and likewise informed them that it was upon account of his piety that he was translated to live with the gods; that his wife and daughter, and the pilot, had obtained the same honour." }
+      - { text: "To this he added that they should return to Babylonia; and, it was ordained, search for the writings at Sippara, which they were to make known to mankind: moreover that the place, wherein they then were, was the land of Armenia." }
+      - { text: "The rest having heard these words, offered sacrifices to the gods; and taking a circuit journeyed towards Babylonia." }
+  "sumerian-flood|the flood":
+    edition: "Translation: Electronic Text Corpus of Sumerian Literature, Oxford. A short extract."
+    link: "https://etcsl.orinst.ox.ac.uk/section1/tr174.htm"
+    lines:
+      - { n: "C", text: "“… Side-wall, I will speak words to you; take heed of my words, pay attention to my instructions. A flood will sweep over the … in all the …”" }
+      - { n: "D", text: "After the flood had swept over the land, and waves and windstorms had rocked the huge boat for seven days and seven nights, Utu the sun-god came out, illuminating heaven and earth." }
+      - { n: "E", text: "At that time, because of preserving the animals and the seed of mankind, they settled Zi-ud-sura the king in an overseas country, in the land Dilmun, where the sun rises." }
+  "1-enoch|7:2-8:1":
+    edition: "Translation: R. H. Charles, 1917 (public domain)."
+    link: "https://pseudepigrapha.com/pseudepigrapha/enoch.htm"
+    lines:
+      - { n: "7:2", text: "And they became pregnant, and they bare great giants, whose height was three thousand ells:" }
+      - { n: "7:3", text: "Who consumed all the acquisitions of men. And when men could no longer sustain them," }
+      - { n: "7:4", text: "the giants turned against them and devoured mankind." }
+      - { n: "7:5", text: "And they began to sin against birds, and beasts, and reptiles, and fish, and to devour one another's flesh, and drink the blood." }
+      - { n: "8:1", text: "And Azazel taught men to make swords, and knives, and shields, and breastplates, and made known to them the metals of the earth and the art of working them, and bracelets, and ornaments, and the use of antimony, and the beautifying of the eyelids, and all kinds of costly stones, and all colouring tinctures." }
+  "1-enoch|6:6":
+    edition: "Translation: R. H. Charles, 1917 (public domain)."
+    link: "https://pseudepigrapha.com/pseudepigrapha/enoch.htm"
+    lines:
+      - { n: "6:6", text: "And they were in all two hundred; who descended in the days of Jared on the summit of Mount Hermon, and they called it Mount Hermon, because they had sworn and bound themselves by mutual imprecations upon it." }
+  "jubilees|5:28":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/5.htm"
+    lines:
+      - { n: "5:28", text: "And the ark went and rested on the top of Lubar, one of the mountains of Ararat." }
+  "josephus-antiquities|1.93-95":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.92", text: "However, the Armenians call this place, The Place of Descent; for the ark being saved in that place, its remains are shown there by the inhabitants to this day." }
+      - { n: "1.93", text: "Now all the writers of barbarian histories make mention of this flood, and of this ark; among whom is Berosus the Chaldean. For when he is describing the circumstances of the flood, he goes on thus: \"It is said there is still some part of this ship in Armenia, at the mountain of the Cordyaeans; and that some people carry off pieces of the bitumen, which they take away, and use chiefly as amulets for the averting of mischiefs.\"" }
+      - { n: "1.95", text: "Nicolaus of Damascus, in his ninety-sixth book, hath a particular relation about them; where he speaks thus: \"There is a great mountain in Armenia, over Minyas, called Baris, upon which it is reported that many who fled at the time of the Deluge were saved; and that one who was carried in an ark came on shore upon the top of it; and that the remains of the timber were a great while preserved. This might be the man about whom Moses the legislator of the Jews wrote.\"" }

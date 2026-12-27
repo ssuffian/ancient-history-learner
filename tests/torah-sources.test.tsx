@@ -1,0 +1,136 @@
+// @vitest-environment jsdom
+import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
+import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { PassageLink } from "@/components/torah/PassageLink";
+import { Scenes } from "@/components/torah/Scenes";
+import { StrandReader } from "@/components/torah/StrandReader";
+import { citedPassages } from "@/lib/torah/lint";
+import { torahPageData } from "@/lib/torah/page-data";
+import { loadPassages, passageView, storyRuns } from "@/lib/torah/passages";
+import { parseCite } from "@/lib/torah/cite";
+import type { ReadyStory } from "@/lib/torah/schema";
+import { setVoice } from "@/lib/torah/voice-store";
+
+let data: Awaited<ReturnType<typeof torahPageData>>;
+let flood: ReadyStory;
+beforeAll(async () => {
+  data = await torahPageData();
+  flood = data.torah.stories.find((s) => s.id === "the-flood") as ReadyStory;
+});
+afterEach(() => { cleanup(); act(() => setVoice("all")); vi.unstubAllGlobals(); });
+
+/** Texts with a passage named, whose words no free source offers. Each still opens with a description and a link. */
+const WORDLESS = new Set(["ugaritic-texts|KTU 1.4"]);
+
+describe("source passages", () => {
+  it("has the words, or says why not, for every passage cited", async () => {
+    const { passages } = await loadPassages();
+    const missing = [...citedPassages(data.torah)].filter((c) => parseCite(c).locus && !WORDLESS.has(c) && !(passages[c]?.lines.length || passages[c]?.note));
+    expect(missing).toEqual([]);
+  });
+
+  it("keeps no empty or marked-up line", async () => {
+    const { passages } = await loadPassages();
+    for (const [key, p] of Object.entries(passages)) for (const l of p.lines) expect(l.text, key).toMatch(/^[^<>]+$/);
+  });
+
+  it("quotes the verse cited, using English numbers", async () => {
+    const { passages } = await loadPassages();
+    expect(passages["gen|Gen 6:5-8"].lines.map((l) => l.n)).toEqual(["6:5", "6:6", "6:7", "6:8"]);
+    expect(passages["gen|Gen 6:5-8"].lines[3].text).toMatch(/Noah found grace/);
+    expect(passages["gilgamesh|Tablet XI, lines 113-129"].lines.find((l) => l.n === "116")!.text).toMatch(/crouched like a dog/);
+    expect(passages["quran|Q 11:44"].lines[0].text).toMatch(/Al-Judi/);
+  });
+
+  it("describes every source the Flood uses", async () => {
+    const only = { ...data.torah, stories: [flood], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [] };
+    for (const c of citedPassages(only)) {
+      const v = await passageView(c, data.kb.sources);
+      expect(v?.about, c).toBeTruthy();
+    }
+  });
+
+  it("knows nothing of a source that is not registered", async () => {
+    expect(await passageView("nope|1:1", data.kb.sources)).toBeUndefined();
+  });
+
+  it("opens the words in a window, and closes again", async () => {
+    const view = await passageView("gen|Gen 6:14-22", data.kb.sources);
+    vi.stubGlobal("fetch", vi.fn(async () => Response.json(view)));
+    render(<PassageLink cite="gen|Gen 6:14-22" label="Genesis 6:14-22" href="https://www.sefaria.org/Genesis.6.14-22" />);
+    fireEvent.click(screen.getByText("Genesis 6:14-22"));
+    const box = await screen.findByRole("dialog", { name: "Genesis 6:14-22" });
+    expect(await within(box).findByText(/Make thee an ark of gopher wood/)).toBeTruthy();
+    expect(within(box).getByRole("link", { name: /sefaria/ }).getAttribute("href")).toContain("Genesis.6.14-22");
+    fireEvent.click(within(box).getByRole("button", { name: "Close" }));
+    expect(screen.queryByRole("dialog")).toBeNull();
+  });
+
+  it("offers the original when the words cannot load", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response("", { status: 500 })));
+    render(<PassageLink cite="gen|Gen 1:1" label="Genesis 1:1" href="https://www.sefaria.org/Genesis.1.1" />);
+    fireEvent.click(screen.getByText("Genesis 1:1"));
+    expect(await screen.findByRole("link", { name: "Open the original instead" })).toBeTruthy();
+  });
+});
+
+describe("sources with no words here", () => {
+  it("still link to the work, when its page is known", async () => {
+    expect((await passageView("goldenberg-2003", data.kb.sources))?.lines).toEqual([]);
+    expect((await passageView("ugaritic-texts|KTU 1.4", data.kb.sources))?.link).toMatch(/^https/);
+  });
+});
+
+describe("the two accounts", () => {
+  it("covers Genesis 6:5–9:17 once, in order, with nothing left out", async () => {
+    const { passages } = await loadPassages();
+    const text = flood.strands!.text.flatMap((c) => passages[`${c.sourceId}|${c.locus}`].lines.map((l) => l.text)).join(" ");
+    const runs = (await storyRuns(flood))!;
+    expect(runs.flatMap((r) => r.lines.map((l) => l.text)).join(" ")).toBe(text);
+  });
+
+  it("reads one account at a time", async () => {
+    render(<StrandReader runs={(await storyRuns(flood))!} accounts={flood.strands!.accounts} />);
+    fireEvent.click(screen.getByRole("button", { name: "The LORD’s account" }));
+    const box = screen.getByRole("dialog");
+    expect(box.textContent).toMatch(/seven and seven/);
+    expect(box.textContent).not.toMatch(/gopher wood/);
+    fireEvent.click(within(box).getByRole("button", { name: "The priests’ account" }));
+    expect(box.textContent).toMatch(/gopher wood/);
+    expect(box.textContent).not.toMatch(/seven and seven/);
+  });
+});
+
+describe("the story map", () => {
+  const show = () => render(<Scenes story={flood} places={flood.places.map((id) => data.torah.places.find((p) => p.id === id)!)} sources={data.sources} />);
+
+  it("starts with the whole region and names today’s countries", () => {
+    show();
+    const map = screen.getByRole("img");
+    expect(Number(map.getAttribute("viewBox")!.split(" ")[2])).toBeGreaterThan(780);
+    for (const c of ["TURKEY", "IRAQ", "EGYPT", "Mediterranean Sea"]) expect(map.textContent).toContain(c);
+  });
+
+  it("moves to a place when its button is pressed", async () => {
+    show();
+    fireEvent.click(screen.getAllByRole("button", { name: /^Mount Judi/ })[0]);
+    expect(screen.getByRole("figure").textContent).toMatch(/Mount Judi\..*Qur’an/);
+    await vi.waitFor(() => expect(Number(screen.getByRole("img").getAttribute("viewBox")!.split(" ")[2])).toBeLessThan(500));
+  });
+
+  it("hides other tellers’ parts and places when the Torah is read alone", () => {
+    show();
+    expect(screen.getByText("Too much noise")).toBeTruthy();
+    act(() => setVoice("torah"));
+    expect(screen.queryByText("Too much noise")).toBeNull();
+    expect(screen.getByRole("img").getAttribute("aria-label")).not.toMatch(/Nippur|Judi/);
+  });
+
+  it("gives every step its own place or says where the reader is", () => {
+    for (const s of flood.scenes) expect(s.where, s.title).toBeTruthy();
+    for (const s of flood.scenes) for (const a of s.accounts) {
+      expect(a.text.split(/\s+/).length, a.title).toBeLessThanOrEqual(75);
+      if (a.place) expect(flood.places, a.title).toContain(a.place);
+    }
+  });
+});

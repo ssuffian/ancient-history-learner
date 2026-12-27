@@ -1,13 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { familyOf, lineTo, relationship } from "@/lib/torah/kin";
 import type { TorahName, TorahPerson } from "@/lib/torah/schema";
 import { cn } from "@/lib/utils";
 import { Cites, type SourceNames } from "./Cites";
-import { VoiceGroup } from "./VoiceGroup";
+import { VoiceGroup, VoiceNote } from "./VoiceGroup";
 import { VoiceMark } from "./VoiceMark";
 
 export interface TreeData {
@@ -63,6 +62,7 @@ export function TreeView({ data, personId }: { data: TreeData; personId?: string
   const name = names.find((n) => n.person === me.id);
   const mothers = [...new Set(f.children.map((c) => (me.gender === "m" ? c.mother : c.father)))];
   const byId = (id?: string) => people.find((p) => p.id === id);
+  const said = name ? [...name.forms, ...(name.scholars ? [{ voice: "scholars" as const, form: "", ...name.scholars }] : [])] : [];
   const line = lineTo(people, me.id);
   const trail = useRef<HTMLElement>(null);
   // The line can be longer than the screen; keep the chosen person, at its end, in view.
@@ -104,15 +104,15 @@ export function TreeView({ data, personId }: { data: TreeData; personId?: string
             </p>
           )}
           <Cites cites={me.cites} sources={sources} />
-          {name && name.forms.length > 0 && (
+          {said.length > 0 && (
             <div className="border-t border-[var(--limestone-line)] pt-4">
               <VoiceGroup
-                entries={name.forms.map((x) => ({
+                entries={said.map((x) => ({
                   key: x.voice, voice: x.voice,
                   node: (
                     <div className="space-y-1">
                       <VoiceMark voice={x.voice} />
-                      <p className="text-[0.95rem] leading-relaxed"><strong className="font-semibold">{x.form}.</strong> {x.text}</p>
+                      <p className="text-[0.95rem] leading-relaxed">{x.form && <strong className="font-semibold">{x.form}. </strong>}{x.text}</p>
                       <Cites cites={x.cites} sources={sources} />
                     </div>
                   ),
@@ -121,6 +121,7 @@ export function TreeView({ data, personId }: { data: TreeData; personId?: string
               />
             </div>
           )}
+          <VoiceNote has={said.map((x) => x.voice)} />
           {pages.includes(me.id) && <Link href={`/people/${me.id}`} className="inline-block text-sm text-lapis underline underline-offset-2">Everything recorded about {me.short ?? me.name}</Link>}
         </article>
         <div className="mt-6 grid gap-6 sm:grid-cols-2">
@@ -139,10 +140,6 @@ export function TreeView({ data, personId }: { data: TreeData; personId?: string
       </div>
     </div>
   );
-}
-
-export function TreeFromUrl({ data }: { data: TreeData }) {
-  return <TreeView data={data} personId={useSearchParams().get("person")} />;
 }
 
 function PersonSelect({ label, value, people, onChange }: {
@@ -172,7 +169,7 @@ export function RelationFinder({ people }: { people: TorahPerson[] }) {
         <PersonSelect label="Second person" value={b} people={sorted} onChange={setB} />
       </div>
       <div aria-live="polite" className="max-w-2xl space-y-3">
-        <p className="font-prose text-2xl leading-snug">{r?.phrase ?? `The Torah gives no family link between ${nameOf(a)} and ${nameOf(b)}.`}</p>
+        <p className="font-prose text-2xl leading-snug">{r?.phrase ?? `The Torah does not say how ${nameOf(a)} and ${nameOf(b)} are related.`}</p>
         {r && r.path.length > 2 && (
           <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-foreground/75">
             {r.path.map((id, i) => <li key={id}>{i > 0 && <span aria-hidden className="mr-2">–</span>}{nameOf(id)}</li>)}

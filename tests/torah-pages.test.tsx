@@ -1,10 +1,17 @@
 // @vitest-environment jsdom
 import fs from "node:fs";
 import path from "node:path";
-import { afterEach, beforeAll, describe, expect, it } from "vitest";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
+import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { RelationFinder, TreeView, type TreeData } from "@/components/torah/FamilyTree";
+vi.mock("next/navigation", () => ({
+  usePathname: () => "/",
+  useSearchParams: () => new URLSearchParams(),
+}));
 import AfterPage from "@/app/after/page";
+import NamesPage from "@/app/names/page";
+import { setVoice } from "@/lib/torah/voice-store";
+import type { Filter } from "@/lib/torah/voices";
 import { NearEastMap } from "@/components/torah/NearEastMap";
 import { WhenWhereView, type WhenWhereData } from "@/components/torah/WhenWhere";
 import { buildSearchIndex } from "@/lib/search";
@@ -40,6 +47,47 @@ describe("family tree", () => {
   });
 });
 
+describe("a voice with nothing to add says so", () => {
+  const only = (voice: Filter) => act(() => setVoice(voice));
+  afterEach(() => only("all"));
+  const note = (name: string) => screen.queryByText(`Nothing here yet from: ${name}.`);
+
+  it("on the names page", async () => {
+    render(await NamesPage());
+    only("jewish");
+    expect(note("Jewish tradition")).toBeTruthy();
+    only("scholars");
+    expect(note("Scholars")).toBeNull();
+  });
+
+  it("on a person’s card, which also shows what scholars say of the name", () => {
+    render(<TreeView data={tree} personId="moses" />);
+    only("scholars");
+    expect(screen.getByText(/It looks Egyptian/)).toBeTruthy();
+    only("christian");
+    expect(note("Christian Bible")).toBeTruthy();
+  });
+
+  it("on when and where, where the Torah alone hides the neighbors", () => {
+    render(<WhenWhereView data={when} storyId="out-of-egypt" />);
+    expect(screen.getByText("Meanwhile, nearby")).toBeTruthy();
+    only("torah");
+    expect(screen.queryByText("Meanwhile, nearby")).toBeNull();
+    only("christian");
+    expect(note("Christian Bible")).toBeTruthy();
+  });
+});
+
+describe("the count of years", () => {
+  it("marks the rabbinic years and gives the other reading of Terah’s age", () => {
+    render(<WhenWhereView data={when} storyId="out-of-egypt" />);
+    const figure = screen.getByRole("figure");
+    expect(figure.textContent).toMatch(/Aaron\*/);
+    expect(figure.textContent).toMatch(/Terah was 130/);
+    expect(screen.getByText("Rabbinic count")).toBeTruthy();
+  });
+});
+
 describe("How are they related?", () => {
   const pick = (label: string, value: string) => fireEvent.change(screen.getByLabelText(label), { target: { value } });
   it("answers in a sentence, for any two people", () => {
@@ -47,7 +95,7 @@ describe("How are they related?", () => {
     expect(screen.getByText("Moses is Korah’s first cousin.")).toBeTruthy();
     pick("First person", "zipporah");
     pick("Second person", "noah");
-    expect(screen.getByText("The Torah gives no family link between Zipporah and Noah.")).toBeTruthy();
+    expect(screen.getByText("The Torah does not say how Zipporah and Noah are related.")).toBeTruthy();
   });
 });
 

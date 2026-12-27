@@ -1,17 +1,26 @@
 "use client";
 
-import { useEffect } from "react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { Suspense, useEffect } from "react";
 import { FILTERS } from "@/lib/torah/voices";
 import { setVoice, useVoice, writeVoiceToUrl } from "@/lib/torah/voice-store";
 import { cn } from "@/lib/utils";
 import { VOICE_ICON } from "./VoiceMark";
 
+/** Links do not carry the voice, so put it back after each navigation. */
+function VoiceInUrl() {
+  const voice = useVoice();
+  const at = `${usePathname()}?${useSearchParams()}`;
+  useEffect(() => writeVoiceToUrl(voice), [voice, at]);
+  return null;
+}
+
 /** “Who’s telling it?” One choice, shared by every Torah page. */
 export function VoiceSwitch({ className }: { className?: string }) {
   const voice = useVoice();
-  useEffect(() => writeVoiceToUrl(voice), [voice]);
   return (
     <div role="group" aria-label="Who’s telling it?" className={cn("space-y-2", className)}>
+      <Suspense><VoiceInUrl /></Suspense>
       <p className="eyebrow">Who’s telling it?</p>
       <div className="flex flex-wrap gap-1.5">
         {FILTERS.map(({ id, label }) => {

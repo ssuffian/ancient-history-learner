@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Cites } from "@/components/torah/Cites";
 import { TorahPage } from "@/components/torah/TorahPage";
-import { VoiceGroup } from "@/components/torah/VoiceGroup";
+import { VoiceGroup, VoiceNote } from "@/components/torah/VoiceGroup";
 import { VoiceMark } from "@/components/torah/VoiceMark";
 import { torahPageData } from "@/lib/torah/page-data";
 
@@ -18,6 +18,7 @@ export default async function NamesPage() {
   const { torah, sources } = await torahPageData();
   return (
     <TorahPage title="Names" intro="The Torah likes to explain its names. Learn what a name means and you often have the story.">
+      <VoiceNote has={torah.names.flatMap((n) => [...n.forms.map((f) => f.voice), ...(n.scholars ? ["scholars" as const] : [])])} />
       {GROUPS.map((g) => (
         <section key={g.id} aria-labelledby={g.id} className="space-y-6">
           <div className="space-y-1">

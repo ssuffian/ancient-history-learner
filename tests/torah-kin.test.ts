@@ -20,6 +20,13 @@ describe("relationship", () => {
     ["sarah", "isaac", "Sarah is Isaac’s mother."],
     ["moses", "miriam", "Moses is Miriam’s brother."],
     ["levi", "moses", "Levi is Moses’ grandfather."],
+    ["moab", "ben-ammi", "Moab is Ben-ammi’s half-brother."],
+    ["jethro", "moses", "Jethro is the father of Zipporah, who is Moses’ wife."],
+    ["moses", "jethro", "Moses is the husband of Zipporah, who is Jethro’s daughter."],
+    ["zipporah", "aaron", "Zipporah is the wife of Moses, who is Aaron’s brother."],
+    ["hagar", "isaac", "Hagar is the wife of Abraham, who is Isaac’s father."],
+    ["hagar", "sarah", "Hagar and Sarah are both wives of Abraham."],
+    ["bilhah", "leah", "Bilhah and Leah are both wives of Jacob."],
   ])("%s and %s", (a, b, want) => expect(phrase(a, b)).toBe(want));
 
   it("describes a distant ancestor by generations", () => {

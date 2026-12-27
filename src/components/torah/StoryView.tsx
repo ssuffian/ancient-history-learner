@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { ReadyStory, TorahPlace, TorahStory } from "@/lib/torah/schema";
+import { Basis } from "./Basis";
 import { Cites, type SourceNames } from "./Cites";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
@@ -63,7 +64,7 @@ export function StoryView({ story, places, sources, before, after, essay }: {
           <div className="space-y-5">
             <div className="space-y-1.5">
               <p className="eyebrow">By the Torah’s own count</p>
-              <p className="text-lg font-semibold">{story.torahTime.label}</p>
+              <p className="text-lg font-semibold">{story.torahTime.label} <Basis basis={story.torahTime.basis} /></p>
               <p className="text-sm leading-relaxed text-foreground/80">{story.torahTime.text}</p>
               <Cites cites={story.torahTime.cites} sources={sources} />
             </div>

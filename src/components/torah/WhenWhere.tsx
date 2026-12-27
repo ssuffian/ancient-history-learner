@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { aliveAt } from "@/lib/torah/kin";
 import type { ReadyStory, TorahPerson, TorahPlace, TorahStory } from "@/lib/torah/schema";
 import { shows } from "@/lib/torah/voices";
@@ -10,6 +9,8 @@ import { cn } from "@/lib/utils";
 import { Cites, type SourceNames } from "./Cites";
 import { LifespanChart } from "./LifespanChart";
 import { NearEastMap } from "./NearEastMap";
+import { Basis } from "./Basis";
+import { VoiceNote } from "./VoiceGroup";
 import { PlaceList } from "./PlaceList";
 
 export interface WhenWhereData { stories: TorahStory[]; people: TorahPerson[]; places: TorahPlace[]; sources: SourceNames }
@@ -51,6 +52,8 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
         </ol>
       </nav>
 
+      <VoiceNote has={[...places.filter((p) => story.places.includes(p.id)).map((p) => p.voice), "neighbors", "scholars"]} />
+
       <section aria-labelledby="where" className="space-y-5">
         <h2 id="where" className="font-display text-2xl font-semibold tracking-tight">Where: {story.title}</h2>
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
@@ -62,14 +65,14 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
       <section aria-labelledby="count" className="space-y-5">
         <div className="max-w-2xl space-y-2">
           <h2 id="count" className="font-display text-2xl font-semibold tracking-tight">Who was alive, by the Torah’s own count</h2>
-          <p className="text-lg font-semibold">{story.torahTime.label}</p>
+          <p className="text-lg font-semibold">{story.torahTime.label} <Basis basis={story.torahTime.basis} /></p>
           <p className="leading-relaxed text-foreground/80">{story.torahTime.text}</p>
           {year !== undefined && alive.length > 0 && (
             <p className="leading-relaxed"><strong className="font-semibold">Alive in year {year}:</strong> {alive.map((p) => p.name).join(", ")}.</p>
           )}
           <Cites cites={story.torahTime.cites} sources={sources} />
         </div>
-        <LifespanChart people={people} year={year} yearLabel={year === undefined ? undefined : `year ${year}, ${story.title}`} />
+        <LifespanChart sources={sources} people={people} year={year} yearLabel={year === undefined ? undefined : `year ${year}, ${story.title}`} />
       </section>
 
       <section aria-labelledby="history" className="space-y-6">
@@ -90,7 +93,7 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
             ))}
           </div>
         )}
-        {story.meanwhile.length > 0 && (
+        {story.meanwhile.length > 0 && (shows(filter, "neighbors") || shows(filter, "scholars")) && (
           <div className="space-y-4">
             <h3 className="font-display text-xl font-semibold">Meanwhile, nearby</h3>
             <dl className="max-w-3xl divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
@@ -109,6 +112,3 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
   );
 }
 
-export function WhenWhereFromUrl({ data }: { data: WhenWhereData }) {
-  return <WhenWhereView data={data} storyId={useSearchParams().get("story")} />;
-}

@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Suspense } from "react";
-import { RelationFinder, TreeFromUrl, TreeView, type TreeData } from "@/components/torah/FamilyTree";
+import { RelationFinder, TreeView, type TreeData } from "@/components/torah/FamilyTree";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { lineTo } from "@/lib/torah/kin";
-import { torahPageData } from "@/lib/torah/page-data";
+import { one, torahPageData, type Query } from "@/lib/torah/page-data";
 
 export const metadata: Metadata = { title: "Family tree", description: "Everyone from Adam to Moses, and how they are related." };
 
-export default async function TreePage() {
+/**
+ * The server reads the query, which makes this page dynamic, on purpose. As a
+ * prerendered page, opening one link with a query made Next.js 16.2 send every
+ * later link to this page back to that first query.
+ */
+export default async function TreePage({ searchParams }: { searchParams: Promise<Query> }) {
   const { torah, kb, sources } = await torahPageData();
   const { people, names } = torah;
   const stories: TreeData["stories"] = {};
@@ -22,7 +26,7 @@ export default async function TreePage() {
 
   return (
     <TorahPage title="Family tree" intro="The Torah is one family’s story, from Adam to Moses. Choose a name to move through it.">
-      <Suspense fallback={<TreeView data={data} />}><TreeFromUrl data={data} /></Suspense>
+      <TreeView data={data} personId={one((await searchParams).person)} />
       <RelationFinder people={people} />
       <section aria-labelledby="line" className="space-y-5 border-t border-[var(--limestone-line)] pt-8">
         <h2 id="line" className="font-display text-2xl font-semibold tracking-tight">Adam to Moses in {line.length} generations</h2>

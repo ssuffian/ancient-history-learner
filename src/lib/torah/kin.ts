@@ -82,6 +82,54 @@ const callName = (p: TorahPerson) => p.short ?? p.name;
 
 export interface Relation { phrase: string; path: string[] }
 
+/** The blood tie between two people: its name, and the way up to the shared ancestor and down again. */
+function kinTerm(by: Map<string, TorahPerson>, a: TorahPerson, b: TorahPerson): { term: string; path: string[]; shared: string } | undefined {
+  const ub = climb(by, b.id);
+  let best: { shared: string; up: string[]; down: string[] } | undefined;
+  for (const [shared, up] of climb(by, a.id)) {
+    const down = ub.get(shared);
+    if (down && (!best || up.length + down.length < best.up.length + best.down.length)) best = { shared, up, down };
+  }
+  if (!best) return undefined;
+  // Full siblings share both parents; an unnamed parent leaves that open.
+  const half = a.halfOf.includes(b.id) || b.halfOf.includes(a.id) || Boolean(
+    (a.father && b.father && a.father !== b.father) || (a.mother && b.mother && a.mother !== b.mother),
+  );
+  return {
+    term: bloodTerm(a, best.up.length - 1, best.down.length - 1, half),
+    path: [...best.up, ...best.down.slice(0, -1).reverse()],
+    shared: best.shared,
+  };
+}
+
+const spouseWord = (p: TorahPerson) => (p.gender === "m" ? "husband" : "wife");
+/** Beyond this many steps by blood, an in-law is not a relation anyone would name. */
+const CLOSE = 3;
+
+/** In-laws, step-parents and co-wives: people linked through one marriage. */
+function byMarriage(people: TorahPerson[], a: TorahPerson, b: TorahPerson): Relation | null {
+  const by = index(people);
+  const shared = a.partners.find((id) => b.partners.includes(id));
+  if (shared)
+    return { phrase: `${callName(a)} and ${callName(b)} are both ${a.gender === "m" ? "husbands" : "wives"} of ${callName(by.get(shared)!)}.`, path: [a.id, shared, b.id] };
+
+  const found: Relation[] = [];
+  const add = (link: string, first: TorahPerson, second: TorahPerson, phrase: (term: string) => string, before: boolean) => {
+    const blood = kinTerm(by, first, second);
+    if (!blood || blood.path.length > CLOSE + 1) return;
+    found.push({ phrase: phrase(blood.term), path: before ? [link, ...blood.path] : [...blood.path, link] });
+  };
+  for (const id of a.partners) {
+    const p = by.get(id)!;
+    add(a.id, p, b, (term) => `${callName(a)} is the ${spouseWord(a)} of ${callName(p)}, who is ${possessive(callName(b))} ${term}.`, true);
+  }
+  for (const id of b.partners) {
+    const p = by.get(id)!;
+    add(b.id, a, p, (term) => `${callName(a)} is the ${term} of ${callName(p)}, who is ${possessive(callName(b))} ${spouseWord(p)}.`, false);
+  }
+  return found.sort((x, y) => x.path.length - y.path.length)[0] ?? null;
+}
+
 /** How `a` is related to `b`, in words; null when the text gives no link. */
 export function relationship(people: TorahPerson[], a: string, b: string): Relation | null {
   const by = index(people);
@@ -90,33 +138,17 @@ export function relationship(people: TorahPerson[], a: string, b: string): Relat
   if (!pa || !pb) return null;
   if (a === b) return { phrase: "That is the same person.", path: [a] };
 
-  const ua = climb(by, a);
-  const ub = climb(by, b);
-  let best: { shared: string; up: string[]; down: string[] } | undefined;
-  for (const [shared, up] of ua) {
-    const down = ub.get(shared);
-    if (down && (!best || up.length + down.length < best.up.length + best.down.length)) best = { shared, up, down };
-  }
-
-  let term: string | undefined;
-  let path: string[] = [a, b];
-  if (best) {
-    // Full siblings share both parents; an unnamed parent leaves that open.
-    const half = pa.halfOf.includes(b) || pb.halfOf.includes(a) || Boolean(
-      (pa.father && pb.father && pa.father !== pb.father) || (pa.mother && pb.mother && pa.mother !== pb.mother),
-    );
-    term = bloodTerm(pa, best.up.length - 1, best.down.length - 1, half);
-    path = [...best.up, ...best.down.slice(0, -1).reverse()];
-  }
+  const blood = kinTerm(by, pa, pb);
+  const term = blood?.term;
+  const path = blood?.path ?? [a, b];
 
   const owner = possessive(callName(pb));
   if (pa.partners.includes(b)) {
-    const spouse = pa.gender === "m" ? "husband" : "wife";
-    const also = term && term !== "distant relative" ? `, and also ${pb.gender === "m" ? "his" : "her"} ${term}` : "";
-    return { phrase: `${callName(pa)} is ${owner} ${spouse}${also}.`, path: also ? path : [a, b] };
+        const also = term && term !== "distant relative" ? `, and also ${pb.gender === "m" ? "his" : "her"} ${term}` : "";
+    return { phrase: `${callName(pa)} is ${owner} ${spouseWord(pa)}${also}.`, path: also ? path : [a, b] };
   }
-  if (!best || !term) return null;
+  if (!blood) return byMarriage(people, pa, pb);
   if (term === "distant relative")
-    return { phrase: `${callName(pa)} and ${callName(pb)} are distant relatives. Both descend from ${callName(by.get(best.shared)!)}.`, path };
+    return { phrase: `${callName(pa)} and ${callName(pb)} are distant relatives. Both descend from ${callName(by.get(blood.shared)!)}.`, path };
   return { phrase: `${callName(pa)} is ${owner} ${term}.`, path };
 }

@@ -48,7 +48,7 @@ scenes:
   - title: Ten plagues
     text: "Moses and Aaron ask Pharaoh to let the people go. He refuses, and plague follows plague: blood, frogs, lice, swarms, dying cattle, boils, hail, locusts, darkness. The last is the death of every firstborn in Egypt. Israelite homes marked with the blood of a lamb are passed over. In the night Pharaoh tells them to leave, so fast that their bread has no time to rise."
     place: rameses
-    cites: ["exod|Exod 7:14-25", "exod|Exod 12:21-39"]
+    cites: ["exod|Exod 7:14-25", "exod|Exod 8:1-32", "exod|Exod 9:1-35", "exod|Exod 10:1-23", "exod|Exod 12:21-39"]
   - title: The sea
     text: "Pharaoh changes his mind and sends his chariots. Israel is trapped at the water. Moses stretches out his hand, a strong east wind blows all night, and the people cross on dry ground with water on both sides. When the Egyptians follow, the sea comes back. Moses and Israel sing. Miriam takes a drum and leads the women in the song."
     place: sea
@@ -68,7 +68,7 @@ retellings:
     title: Musa and Firawn
     same: "The baby on the river, the fire, the staff, the plagues and the parted sea."
     different: "It is Pharaoh’s wife, not his daughter, who saves the baby. She is honored as a believer, and tradition calls her Asiya. As he drowns, Pharaoh says he believes. It is too late, but his body is kept as a sign for those who come after."
-    cites: ["quran|Q 28:3-13", "quran|Q 26:60-68", "quran|Q 10:90-92", "quran|Q 66:11"]
+    cites: ["quran|Q 28:3-13", "quran|Q 28:29-32", "quran|Q 7:133", "quran|Q 26:60-68", "quran|Q 10:90-92", "quran|Q 66:11"]
   - voice: neighbors
     title: Another baby in a basket
     same: "In a Mesopotamian legend, King Sargon’s mother hides her baby in a basket sealed with pitch and puts it in a river. A water-drawer finds and raises him."

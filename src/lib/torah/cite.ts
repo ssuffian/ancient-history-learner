@@ -19,6 +19,34 @@ const TALMUD = "talmud-bavli";
 /** Chapter and verse, with the book's abbreviation removed. */
 const verses = (locus: string) => /(\d+):(\d+)(?:-(\d+))?$/.exec(locus);
 
+/**
+ * Where English Bibles and the Hebrew text number the Torah differently. The
+ * content uses English numbers; Sefaria uses the Hebrew ones.
+ * [English chapter, from, to, Hebrew chapter, amount to add to the verse]
+ */
+const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
+  gen: [[31, 55, 55, 32, -54], [32, 1, 32, 32, 1]],
+  exod: [[8, 1, 4, 7, 25], [8, 5, 32, 8, -4], [22, 1, 1, 21, 36], [22, 2, 31, 22, -1]],
+  lev: [[6, 1, 7, 5, 19], [6, 8, 30, 6, -7]],
+  num: [[16, 36, 50, 17, -35], [17, 1, 13, 17, 15], [29, 40, 40, 30, -39], [30, 1, 16, 30, 1]],
+  deut: [[12, 32, 32, 13, -31], [13, 1, 18, 13, 1], [22, 30, 30, 23, -29], [23, 1, 25, 23, 1], [29, 1, 1, 28, 68], [29, 2, 29, 29, -1]],
+};
+
+function hebrewVerse(book: string, chapter: number, verse: number): [number, number] {
+  const row = RENUMBERED[book]?.find(([c, from, to]) => c === chapter && from <= verse && verse <= to);
+  return row ? [row[3], verse + row[4]] : [chapter, verse];
+}
+
+function sefaria(book: string, chapter: number, from: number, to?: number): string {
+  const [c1, v1] = hebrewVerse(book, chapter, from);
+  let at = `${c1}.${v1}`;
+  if (to !== undefined) {
+    const [c2, v2] = hebrewVerse(book, chapter, to);
+    at += c1 === c2 ? `-${v2}` : `-${c2}.${v2}`;
+  }
+  return `https://www.sefaria.org/${HEBREW[book].replace(/ /g, "_")}.${at}`;
+}
+
 /** A link to the passage itself, when a free text of it is online. */
 export function citeHref(sourceId: string, locus?: string): string | undefined {
   if (!locus) return undefined;
@@ -29,7 +57,7 @@ export function citeHref(sourceId: string, locus?: string): string | undefined {
   if (!m) return undefined;
   const [, chapter, from, to] = m;
   const range = to ? `${from}-${to}` : from;
-  if (HEBREW[sourceId]) return `https://www.sefaria.org/${HEBREW[sourceId].replace(/ /g, "_")}.${chapter}.${range}`;
+  if (HEBREW[sourceId]) return sefaria(sourceId, Number(chapter), Number(from), to ? Number(to) : undefined);
   if (NEW_TESTAMENT[sourceId])
     return `https://www.biblegateway.com/passage/?search=${encodeURIComponent(`${NEW_TESTAMENT[sourceId]} ${chapter}:${range}`)}&version=NRSVUE`;
   if (sourceId === "quran") return `https://quran.com/${chapter}/${range}`;

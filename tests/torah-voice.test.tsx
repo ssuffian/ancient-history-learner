@@ -1,6 +1,12 @@
 // @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { Suspense } from "react";
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
+
+vi.mock("next/navigation", () => ({
+  usePathname: () => window.location.pathname,
+  useSearchParams: () => new URLSearchParams(window.location.search),
+}));
 
 const ENTRIES = [
   { key: "t", voice: "torah" as const, node: "torah text" },
@@ -14,7 +20,9 @@ async function open(search = "") {
   window.history.replaceState(null, "", `/names${search}`);
   const { VoiceSwitch } = await import("@/components/torah/VoiceSwitch");
   const { VoiceGroup } = await import("@/components/torah/VoiceGroup");
-  render(<><VoiceSwitch /><VoiceGroup entries={ENTRIES} /></>);
+  const page = () => <Suspense><VoiceSwitch /><VoiceGroup entries={ENTRIES} /></Suspense>;
+  const { rerender } = render(page());
+  return () => rerender(page());
 }
 const pressed = () => screen.getAllByRole("button").filter((b) => b.getAttribute("aria-pressed") === "true").map((b) => b.textContent);
 const choose = (name: string) => act(() => { fireEvent.click(screen.getByRole("button", { name })); });
@@ -50,6 +58,30 @@ describe("Who’s telling it?", () => {
     await open("?voice=martian");
     expect(pressed()).toEqual(["Everyone"]);
     expect(window.location.search).toBe("");
+  });
+
+  it("treats an unknown voice in the link as everyone, whatever was chosen before", async () => {
+    sessionStorage.setItem("voice", "jewish");
+    await open("?voice=martian");
+    expect(pressed()).toEqual(["Everyone"]);
+  });
+
+  // Next.js ignores a replaceState call that carries its own state object: its
+  // router then holds the old address, and the next link click goes nowhere.
+  it("changes the address in the way the Next.js router can see", async () => {
+    await open();
+    window.history.replaceState({ __NA: true }, "", "/names"); // as Next.js leaves it
+    const replace = vi.spyOn(window.history, "replaceState");
+    choose("Scholars");
+    expect(replace).toHaveBeenCalledWith(null, "", expect.anything());
+    replace.mockRestore();
+  });
+
+  it("puts the voice back in the address after a link drops it", async () => {
+    const next = await open("?person=jacob&voice=jewish");
+    window.history.replaceState(null, "", "/tree?person=joseph");
+    next();
+    expect(window.location.search).toBe("?person=joseph&voice=jewish");
   });
 
   it("says so when the chosen voice has nothing", async () => {

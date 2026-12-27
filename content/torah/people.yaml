@@ -27,11 +27,11 @@
 - { id: terah, name: Terah, gender: m, father: nahor-elder, born: 1878, span: 205, basis: stated, note: "He set out from Ur for Canaan with his family, but stopped at Haran.", cites: ["gen|Gen 11:24-32"] }
 - { id: abraham, name: Abraham, gender: m, father: terah, partners: [sarah, hagar, keturah], born: 1948, span: 175, basis: stated, note: "The first to be promised a land and a nation. Jews, Christians and Muslims all look back to him.", cites: ["gen|Gen 11:26", "gen|Gen 17:5", "gen|Gen 25:7"] }
 - { id: nahor, name: Nahor, gender: m, father: terah, partners: [milcah], note: "Abraham’s brother and Rebekah’s grandfather.", cites: ["gen|Gen 11:27-29", "gen|Gen 22:20-23"] }
-- { id: haran, name: Haran, gender: m, father: terah, note: "Abraham’s brother. He died young in Ur, leaving Lot.", cites: ["gen|Gen 11:27-28"] }
+- { id: haran, name: Haran, gender: m, father: terah, note: "Abraham’s brother. He died in Ur, before his father, and left a son, Lot.", cites: ["gen|Gen 11:27-28"] }
 - { id: lot, name: Lot, gender: m, father: haran, note: "Abraham’s nephew, who came with him to Canaan.", cites: ["gen|Gen 11:27", "gen|Gen 11:31"] }
 - { id: milcah, name: Milcah, gender: f, father: haran, partners: [nahor], note: "She married her uncle Nahor.", cites: ["gen|Gen 11:29"] }
 - { id: moab, name: Moab, gender: m, father: lot, note: "Son of Lot by his elder daughter. The Moabites are traced to him.", cites: ["gen|Gen 19:36-37"] }
-- { id: ben-ammi, name: Ben-ammi, gender: m, father: lot, note: "Son of Lot by his younger daughter. The Ammonites are traced to him.", cites: ["gen|Gen 19:38"] }
+- { id: ben-ammi, name: Ben-ammi, gender: m, father: lot, halfOf: [moab], note: "Son of Lot by his younger daughter. The Ammonites are traced to him.", cites: ["gen|Gen 19:38"] }
 - { id: sarah, name: Sarah, gender: f, father: terah, halfOf: [abraham], partners: [abraham], born: 1958, span: 127, basis: stated, note: "She had Isaac at 90. Abraham calls her his father’s daughter by another mother.", cites: ["gen|Gen 17:15-17", "gen|Gen 20:12", "gen|Gen 23:1"] }
 - { id: hagar, name: Hagar, gender: f, partners: [abraham], note: "Sarah’s Egyptian servant and the mother of Ishmael.", cites: ["gen|Gen 16:1-3", "gen|Gen 21:14-21"] }
 - { id: keturah, name: Keturah, gender: f, partners: [abraham], note: "Abraham’s wife after Sarah.", cites: ["gen|Gen 25:1-2"] }

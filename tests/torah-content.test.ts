@@ -25,6 +25,17 @@ describe("citations", () => {
     expect(citeHref("hebrews", "Heb 11:7")).toContain("Hebrews");
     expect(citeHref("smith-2002")).toBeUndefined();
   });
+
+  // English and Hebrew Bibles number some chapters differently; Sefaria uses the Hebrew.
+  it.each([
+    ["gen", "Gen 32:28", "Genesis.32.29"], ["gen", "Gen 32:30", "Genesis.32.31"], ["gen", "Gen 31:55", "Genesis.32.1"],
+    ["deut", "Deut 23:7", "Deuteronomy.23.8"], ["deut", "Deut 29:1", "Deuteronomy.28.69"], ["deut", "Deut 12:32", "Deuteronomy.13.1"],
+    ["exod", "Exod 8:1-32", "Exodus.7.26-8.28"], ["exod", "Exod 22:1", "Exodus.21.37"], ["exod", "Exod 8:16-19", "Exodus.8.12-15"],
+    ["num", "Num 16:36-40", "Numbers.17.1-5"], ["num", "Num 17:8", "Numbers.17.23"], ["lev", "Lev 6:1", "Leviticus.5.20"],
+    ["gen", "Gen 31:54", "Genesis.31.54"], ["deut", "Deut 34:1-7", "Deuteronomy.34.1-7"],
+  ])("opens the Hebrew verse for %s %s", (source, locus, want) => {
+    expect(citeHref(source, locus)).toBe(`https://www.sefaria.org/${want}`);
+  });
   it("labels passages in words", () => {
     expect(citeLabel("quran", "Q 11:42")).toBe("Qur’an 11:42");
     expect(citeLabel("gen", "Gen 6:9")).toBe("Genesis 6:9");

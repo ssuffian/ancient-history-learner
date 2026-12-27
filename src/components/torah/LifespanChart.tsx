@@ -1,12 +1,15 @@
 import Link from "next/link";
 import type { TorahPerson } from "@/lib/torah/schema";
+import { Cites, type SourceNames } from "./Cites";
 import { cn } from "@/lib/utils";
 
 const END = 2500;
 const pct = (year: number) => `${(year / END) * 100}%`;
 
 /** Lives on the Torah's own count of years. Everyone alive in the marked year is filled in. */
-export function LifespanChart({ people, year, yearLabel }: { people: TorahPerson[]; year?: number; yearLabel?: string }) {
+export function LifespanChart({ people, sources, year, yearLabel }: {
+  people: TorahPerson[]; sources: SourceNames; year?: number; yearLabel?: string;
+}) {
   const rows = people.filter((p) => p.born !== undefined && p.span !== undefined).sort((a, b) => a.born! - b.born!);
   const ticks = [0, 500, 1000, 1500, 2000, 2500];
   return (
@@ -29,7 +32,7 @@ export function LifespanChart({ people, year, yearLabel }: { people: TorahPerson
                   href={`/tree?person=${p.id}`}
                   className={cn("truncate py-0.5 pr-2 text-sm hover:underline", on ? "font-semibold text-foreground" : "text-foreground/65")}
                 >
-                  {p.name}
+                  {p.name}{p.basis === "tradition" && "*"}
                 </Link>
                 <span className="relative block h-5">
                   <span
@@ -48,9 +51,17 @@ export function LifespanChart({ people, year, yearLabel }: { people: TorahPerson
           ))}
         </div>
       </div>
-      <figcaption className="text-sm leading-relaxed text-foreground/70">
-        Years from Adam, added up from the ages in the Hebrew text. {yearLabel && `The upright line is ${yearLabel}. `}
-        Only people whose age the Torah gives are shown.
+      <figcaption className="max-w-2xl space-y-2 text-sm leading-relaxed text-foreground/75">
+        <p>
+          Years from Adam, added up from the ages in the Hebrew text. {yearLabel && `The upright line is ${yearLabel}. `}
+          Only people whose birth year can be worked out are shown.
+        </p>
+        <p>* The rabbinic count, which gives Israel 210 years in Egypt. Read as 430 years in Egypt, these lives start 220 years later.</p>
+        <p>
+          Abraham’s birth can also move. Terah was 70 when he began having sons. But if Abraham left Haran only after his father’s death,
+          Terah was 130 at his birth, and every year from Abraham on is 60 years later.
+        </p>
+        <Cites cites={[{ sourceId: "gen", locus: "Gen 11:26-32" }, { sourceId: "gen", locus: "Gen 12:4" }]} sources={sources} />
       </figcaption>
     </figure>
   );

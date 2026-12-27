@@ -12,7 +12,10 @@ function remembered(): Filter | undefined {
 }
 
 function read(): Filter {
-  current ??= asFilter(new URLSearchParams(window.location.search).get(KEY)) ?? remembered() ?? "all";
+  if (current === undefined) {
+    const linked = new URLSearchParams(window.location.search).get(KEY);
+    current = (linked === null ? remembered() : asFilter(linked)) ?? "all";
+  }
   return current;
 }
 
@@ -22,12 +25,16 @@ export function setVoice(next: Filter) {
   listeners.forEach((l) => l());
 }
 
-/** Keep the address bar in step, so a copied link opens the same view. */
+/**
+ * Keep the address bar in step, so a copied link opens the same view. The state
+ * must be null: Next.js skips calls that carry its own state, and its router
+ * would then disagree with the address bar.
+ */
 export function writeVoiceToUrl(filter: Filter) {
   const url = new URL(window.location.href);
   if (filter === "all") url.searchParams.delete(KEY);
   else url.searchParams.set(KEY, filter);
-  if (url.href !== window.location.href) window.history.replaceState(window.history.state, "", url);
+  if (url.href !== window.location.href) window.history.replaceState(null, "", url);
 }
 
 function subscribe(l: () => void) {

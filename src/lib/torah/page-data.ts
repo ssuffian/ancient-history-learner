@@ -7,3 +7,7 @@ export async function torahPageData() {
   const sources = Object.fromEntries([...kb.sources.values()].map((s) => [s.id, s.reference]));
   return { torah, kb, sources };
 }
+
+export type Query = Record<string, string | string[] | undefined>;
+/** One value from the query; the first, if a link repeats it. */
+export const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);

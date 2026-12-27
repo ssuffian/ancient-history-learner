@@ -6,6 +6,13 @@ import { shows, VOICE_LABEL } from "@/lib/torah/voices";
 import { useVoice } from "@/lib/torah/voice-store";
 import { cn } from "@/lib/utils";
 
+/** Says so when the chosen voice has nothing among the voices present. */
+export function VoiceNote({ has }: { has: Voice[] }) {
+  const filter = useVoice();
+  if (filter === "all" || filter === "torah" || has.includes(filter)) return null;
+  return <p role="status" className="text-sm text-foreground/70">Nothing here yet from: {VOICE_LABEL[filter]}.</p>;
+}
+
 /** Shows the entries the chosen voice allows, and says so when there are none. */
 export function VoiceGroup({ entries, className, quiet }: {
   entries: { key: string; voice: Voice; node: ReactNode }[];
@@ -15,11 +22,10 @@ export function VoiceGroup({ entries, className, quiet }: {
 }) {
   const filter = useVoice();
   const shown = entries.filter((e) => shows(filter, e.voice));
-  const missing = filter !== "all" && filter !== "torah" && !entries.some((e) => e.voice === filter);
   return (
     <div className={cn("space-y-4", className)}>
       {shown.map((e) => <div key={e.key}>{e.node}</div>)}
-      {missing && !quiet && <p className="text-sm text-foreground/70">Nothing here yet from: {VOICE_LABEL[filter]}.</p>}
+      {!quiet && <VoiceNote has={entries.map((e) => e.voice)} />}
       {!quiet && filter === "torah" && shown.length === 0 && (
         <p className="text-sm text-foreground/70">You are reading the Torah alone. Choose another voice to compare.</p>
       )}

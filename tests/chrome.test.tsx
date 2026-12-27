@@ -31,20 +31,20 @@ describe("Breadcrumbs", () => {
     expect(renderToStaticMarkup(<Breadcrumbs items={[]} />)).toBe("");
   });
 
-  it("entity trail with an era: Home › Eras › <Era> › <Entity>", () => {
+  it("entity trail with an era: Home › After the Torah › <Era> › <Entity>", () => {
     const era: EraRef = { id: "united-monarchy", title: "United Monarchy", dating: "anchored" };
     const crumbs = entityCrumbs("David", era);
-    expect(crumbs.map((c) => c.label)).toEqual(["Home", "Eras", "United Monarchy", "David"]);
-    expect(crumbs[1].href).toBe("/eras");
+    expect(crumbs.map((c) => c.label)).toEqual(["Home", "After the Torah", "United Monarchy", "David"]);
+    expect(crumbs[1].href).toBe("/after");
     expect(crumbs[2].href).toBe("/eras/united-monarchy");
     // Last crumb (the entity) is unlinked.
     expect(crumbs[3].href).toBeUndefined();
   });
 
-  it("entity trail without an era: Home › Browse › <Entity>", () => {
+  it("entity trail without an era: Home › After the Torah › <Entity>", () => {
     const crumbs = entityCrumbs("Melchizedek");
-    expect(crumbs.map((c) => c.label)).toEqual(["Home", "Browse", "Melchizedek"]);
-    expect(crumbs[1].href).toBe("/browse");
+    expect(crumbs.map((c) => c.label)).toEqual(["Home", "After the Torah", "Melchizedek"]);
+    expect(crumbs[1].href).toBe("/after");
   });
 
   it("story trail: Home › Stories › <Story>", () => {
@@ -54,10 +54,10 @@ describe("Breadcrumbs", () => {
     expect(crumbs[2].href).toBeUndefined();
   });
 
-  it("era trail: Home › Eras › <Era>", () => {
+  it("era trail: Home › After the Torah › <Era>", () => {
     const crumbs = eraCrumbs("The Exile");
-    expect(crumbs.map((c) => c.label)).toEqual(["Home", "Eras", "The Exile"]);
-    expect(crumbs[1].href).toBe("/eras");
+    expect(crumbs.map((c) => c.label)).toEqual(["Home", "After the Torah", "The Exile"]);
+    expect(crumbs[1].href).toBe("/after");
     expect(crumbs[2].href).toBeUndefined();
   });
 });

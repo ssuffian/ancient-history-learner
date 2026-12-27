@@ -1,45 +1,17 @@
-import { loadKnowledgeBase } from "@/lib/content";
-import { buildGraph } from "@/lib/graph";
-import { buildProjections } from "@/lib/projections/build";
-import { PageHeader } from "@/components/PageHeader";
-import { StoryCard } from "@/components/StoryCard";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { StoryPath } from "@/components/torah/StoryPath";
+import { TorahPage } from "@/components/torah/TorahPage";
+import { loadTorah } from "@/lib/torah/load";
+
+export const metadata: Metadata = { title: "Stories", description: "The Torah in fourteen stories, in order." };
 
 export default async function StoriesIndexPage() {
-  const kb = await loadKnowledgeBase(process.cwd());
-  const g = buildGraph(kb);
-  const stories = Object.values(buildProjections(kb, g).stories);
-
+  const { stories } = await loadTorah();
   return (
-    <main className="mx-auto max-w-6xl px-4 py-10 sm:py-14 space-y-10">
-      <PageHeader
-        eyebrow="The famous ones"
-        title="Stories"
-        tagline="The narratives everyone half-knows — each one walked scene by scene, with the evidence attached."
-      />
-
-      {stories.length === 0 ? (
-        <p className="font-prose text-lg italic text-foreground/60">
-          No stories yet — check back once the record grows.
-        </p>
-      ) : (
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {stories.map((story) => (
-            <li key={story.id}>
-              <StoryCard
-                id={story.id}
-                title={story.title}
-                hook={story.hook}
-                meta={
-                  <span className="eyebrow mt-auto pt-2">
-                    {story.scenes.length} {story.scenes.length === 1 ? "scene" : "scenes"} ·{" "}
-                    {story.cast.length} {story.cast.length === 1 ? "character" : "characters"}
-                  </span>
-                }
-              />
-            </li>
-          ))}
-        </ul>
-      )}
-    </main>
+    <TorahPage title="Stories" intro="The Torah in fourteen stories, in order. Each one leads to the next." filter={false}>
+      <StoryPath stories={stories} />
+      <p>What happens next, from Joshua to Rome, is in <Link href="/after" className="text-lapis underline underline-offset-2">After the Torah</Link>.</p>
+    </TorahPage>
   );
 }

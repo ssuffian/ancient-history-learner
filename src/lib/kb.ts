@@ -1,6 +1,7 @@
 import { cache } from "react";
 import { loadKnowledgeBase, type KnowledgeBase } from "./content";
 import { buildGraph, type Graph } from "./graph";
+import { loadTorah } from "./torah/load";
 import { buildSearchIndex, type SearchDoc } from "./search";
 
 export const getKB = cache(async (): Promise<KnowledgeBase> => {
@@ -15,5 +16,5 @@ export const getGraph = cache(async (): Promise<Graph> => {
  *  (search palette) and the not-found net. */
 export const getSearchIndex = cache(async (): Promise<SearchDoc[]> => {
   const kb = await getKB();
-  return buildSearchIndex(kb, await getGraph());
+  return buildSearchIndex(kb, await getGraph(), await loadTorah());
 });

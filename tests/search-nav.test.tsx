@@ -107,19 +107,7 @@ describe("SearchPalette", () => {
   });
 });
 
-describe("SiteHeader nav truth", () => {
-  it("carries the renamed nav (Connections, Eras, Browse) and drops the #browse anchor", () => {
-    render(<SiteHeader />);
-    const links = [...document.querySelectorAll("nav a")];
-    const byLabel = new Map(links.map((a) => [a.textContent?.trim(), a.getAttribute("href")]));
-    expect(byLabel.get("Connections")).toBe("/web");
-    expect(byLabel.get("Eras")).toBe("/eras");
-    expect(byLabel.get("Browse")).toBe("/browse");
-    expect(byLabel.get("Sources")).toBe("/sources");
-    expect([...byLabel.keys()]).not.toContain("Web");
-    expect([...byLabel.values()].some((h) => h?.includes("#browse"))).toBe(false);
-  });
-
+describe("SiteHeader search", () => {
   it("exposes a Search control that opens the palette via the open-search event", () => {
     render(
       <>
@@ -138,9 +126,9 @@ describe("not-found recovery", () => {
     const ui = await NotFound();
     render(ui);
     expect(screen.getByText(/Nothing at this address/i)).toBeTruthy();
-    // Escape hatches: browse everything and go home.
+    // Ways out: all stories, and home.
     const hrefs = [...document.querySelectorAll("a")].map((a) => a.getAttribute("href"));
-    expect(hrefs).toContain("/browse");
+    expect(hrefs).toContain("/stories");
     expect(hrefs).toContain("/");
     // At least one profile suggestion link.
     expect(hrefs.some((h) => /^\/(people|peoples|places|events|deities)\//.test(h ?? ""))).toBe(true);

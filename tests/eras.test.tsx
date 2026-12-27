@@ -337,6 +337,6 @@ describe("EraNotFound", () => {
     // And a route back to the full index exists.
     expect(
       screen.getByRole("link", { name: /all eras/i }).getAttribute("href"),
-    ).toBe("/eras");
+    ).toBe("/after");
   });
 });

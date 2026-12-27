@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { loadKnowledgeBase } from "@/lib/content";
@@ -9,14 +10,48 @@ import { CastCard } from "@/components/CastCard";
 import { StoryCard } from "@/components/StoryCard";
 import { EraChips } from "@/components/EraChip";
 import { Breadcrumbs, storyCrumbs } from "@/components/Breadcrumbs";
+import { StoryView } from "@/components/torah/StoryView";
+import { loadTorah } from "@/lib/torah/load";
+import { torahPageData } from "@/lib/torah/page-data";
 
 export async function generateStaticParams() {
-  const kb = await loadKnowledgeBase(process.cwd());
-  return [...kb.stories.keys()].map((slug) => ({ slug }));
+  const [kb, torah] = await Promise.all([loadKnowledgeBase(process.cwd()), loadTorah()]);
+  const written = torah.stories.filter((s) => s.status === "ready").map((s) => s.id);
+  return [...new Set([...kb.stories.keys(), ...written])].map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const [kb, torah] = await Promise.all([loadKnowledgeBase(process.cwd()), loadTorah()]);
+  const told = torah.stories.find((s) => s.id === slug);
+  if (told) return { title: told.title, description: told.line };
+  const later = kb.stories.get(slug)?.story;
+  return later ? { title: later.title, description: later.hook } : {};
+}
+
+/** A Torah story in the shared teaching format; undefined for later stories. */
+async function torahStory(slug: string) {
+  const { torah, kb, sources } = await torahPageData();
+  const i = torah.stories.findIndex((s) => s.id === slug);
+  const story = torah.stories[i];
+  if (story?.status !== "ready") return undefined;
+  const essay = story.essay ? kb.stories.get(story.essay)?.body : undefined;
+  return (
+    <StoryView
+      story={story}
+      places={story.places.map((id) => torah.places.find((p) => p.id === id)!)}
+      sources={sources}
+      before={torah.stories[i - 1]}
+      after={torah.stories[i + 1]}
+      essay={essay && <MDXRemote source={essay} />}
+    />
+  );
 }
 
 export default async function StoryPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const told = await torahStory(slug);
+  if (told) return told;
   const kb = await loadKnowledgeBase(process.cwd());
   if (!kb.stories.has(slug)) notFound();
 

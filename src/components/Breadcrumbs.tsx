@@ -57,14 +57,14 @@ export function entityCrumbs(name: string, primaryEra?: EraRef): Crumb[] {
   if (primaryEra) {
     return [
       { label: "Home", href: "/" },
-      { label: "Eras", href: "/eras" },
+      { label: "After the Torah", href: "/after" },
       { label: primaryEra.title, href: `/eras/${primaryEra.id}` },
       { label: name },
     ];
   }
   return [
     { label: "Home", href: "/" },
-    { label: "Browse", href: "/browse" },
+    { label: "After the Torah", href: "/after" },
     { label: name },
   ];
 }
@@ -82,7 +82,7 @@ export function storyCrumbs(title: string): Crumb[] {
 export function eraCrumbs(title: string): Crumb[] {
   return [
     { label: "Home", href: "/" },
-    { label: "Eras", href: "/eras" },
+    { label: "After the Torah", href: "/after" },
     { label: title },
   ];
 }

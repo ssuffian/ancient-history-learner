@@ -2,7 +2,7 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (@media (prefers-color-scheme: dark));
 
 @theme inline {
   --color-background: var(--background);
@@ -70,6 +70,18 @@
   --bronze: #8c6a2f; /* sparing secondary */
   --limestone-line: #dedcd3; /* hairline on limestone */
 
+  /* Who's telling it: one ink per voice, always paired with an icon and a name. */
+  --voice-torah: #1c1b18;
+  --voice-jewish: #1f5f86;
+  --voice-christian: #8a3535;
+  --voice-islamic: #2a6647;
+  --voice-neighbors: #7a5a20;
+  --voice-scholars: #5a4a8c;
+  --map-land: #e9e5d8;
+  --map-water: #cfdadb;
+  --map-line: #b3b8ae;
+  --map-river: #8fb0b8;
+
   --background: var(--limestone);
   --foreground: var(--ink);
   --card: oklch(1 0 0);
@@ -104,10 +116,23 @@
   --sidebar-ring: oklch(0.708 0 0);
 }
 
-.dark {
+/* Dark mode follows the reader's system setting. */
+@media (prefers-color-scheme: dark) {
+:root {
+  color-scheme: dark;
   /* Basalt stays dark; the page ground drops to basalt-deep, lapis brightens. */
   --lapis: #7c9ad6;
   --limestone-line: #34383d;
+  --voice-torah: #f2f1ec;
+  --voice-jewish: #82bbdd;
+  --voice-christian: #e39a95;
+  --voice-islamic: #86c7a3;
+  --voice-neighbors: #d6b06c;
+  --voice-scholars: #b7a8e6;
+  --map-land: #2b2f33;
+  --map-water: #1a2226;
+  --map-line: #4a5156;
+  --map-river: #4f7078;
 
   --background: var(--basalt-deep);
   --foreground: var(--limestone);
@@ -140,6 +165,7 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
+}
 }
 
 @layer base {

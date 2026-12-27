@@ -128,19 +128,10 @@ describe("ClaimCard", () => {
 });
 
 describe("SiteHeader", () => {
-  it("renders all seven nav targets (real routes, no anchors)", () => {
+  it("links the seven Torah pages, in reading order", () => {
     render(<SiteHeader />);
-    const hrefs = [...document.querySelectorAll("nav a")].map((a) =>
-      a.getAttribute("href"),
-    );
-    expect(hrefs).toContain("/stories");
-    expect(hrefs).toContain("/timeline");
-    expect(hrefs).toContain("/map");
-    expect(hrefs).toContain("/web");
-    expect(hrefs).toContain("/eras");
-    expect(hrefs).toContain("/browse");
-    expect(hrefs).toContain("/sources");
-    expect(hrefs.some((h) => h?.includes("#browse"))).toBe(false);
+    const hrefs = [...document.querySelectorAll("nav a")].map((a) => a.getAttribute("href"));
+    expect(hrefs).toEqual(["/stories", "/tree", "/when-where", "/names", "/neighbors", "/questions", "/tellers"]);
   });
 });
 

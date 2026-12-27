@@ -5,16 +5,14 @@ import { usePathname } from "next/navigation";
 import { Search } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-// Plain-word chrome labels. "Connections" fronts /web; "Browse" is now a real
-// page (/browse), not an in-page anchor; "Eras" lands in T5.
 const NAV: { href: string; label: string }[] = [
   { href: "/stories", label: "Stories" },
-  { href: "/timeline", label: "Timeline" },
-  { href: "/map", label: "Map" },
-  { href: "/web", label: "Connections" },
-  { href: "/eras", label: "Eras" },
-  { href: "/browse", label: "Browse" },
-  { href: "/sources", label: "Sources" },
+  { href: "/tree", label: "Family tree" },
+  { href: "/when-where", label: "When & where" },
+  { href: "/names", label: "Names" },
+  { href: "/neighbors", label: "Neighbors" },
+  { href: "/questions", label: "Questions" },
+  { href: "/tellers", label: "The tellers" },
 ];
 
 /** Ask the always-mounted SearchPalette (in the root layout) to open. */
@@ -32,7 +30,7 @@ export function SiteHeader() {
           href="/"
           className="font-display text-xl font-semibold tracking-tight text-foreground"
         >
-          Ancient Israel
+          Canaan Academy
         </Link>
         <div className="flex flex-wrap items-baseline gap-x-5 gap-y-1">
           <nav aria-label="Primary" className="flex flex-wrap items-baseline gap-x-5 gap-y-1 text-sm">

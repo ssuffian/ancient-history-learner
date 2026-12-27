@@ -1,160 +1,68 @@
 import Link from "next/link";
-import { loadKnowledgeBase } from "@/lib/content";
-import { buildGraph } from "@/lib/graph";
-import { buildTimeline, buildSpine, computeEraMembership } from "@/lib/projections/build";
-import { EntityCard } from "@/components/EntityCard";
-import { HomeHero, type Lens, type LensExample } from "@/components/HomeHero";
+import { StoryPath } from "@/components/torah/StoryPath";
+import { VoiceMark } from "@/components/torah/VoiceMark";
+import { torahPageData } from "@/lib/torah/page-data";
 
-// How many people the curated home grid shows before deferring to /browse.
-const CURATED_PEOPLE = 8;
-
-// Candidate example links, authored against real content ids. Each is grounded
-// against the loaded KB at build time; any whose id is absent is dropped rather
-// than emitted as a dead link. Meanwhile years are NEVER hardcoded — they are
-// looked up from the timeline projection so they stay correct.
-const MEANWHILE_CANDIDATES: { eventId: string; label: string }[] = [
-  { eventId: "saul-made-king", label: "While Saul was made king, what were the Philistines doing?" },
-  { eventId: "capture-of-the-ark", label: "When the Ark was captured, what else was in motion?" },
-];
-const CONNECTION_CANDIDATES: { entityId: string; label: string }[] = [
-  { entityId: "michal", label: "How does Michal connect to David?" },
-  { entityId: "saul", label: "Who surrounds Saul?" },
-];
-const STORY_CANDIDATES: string[] = [
-  "david-and-goliath",
-  "the-night-at-endor",
-  "the-bride-price",
+const DOORS = [
+  { href: "/tree", label: "Family tree", text: "Everyone from Adam to Moses, and how any two are related." },
+  { href: "/when-where", label: "When & where", text: "The map, who was alive, and what else was going on." },
+  { href: "/names", label: "Names", text: "What they mean, and who gets a new one." },
+  { href: "/neighbors", label: "Neighbors", text: "Egypt, Canaan, Moab, Midian and the rest." },
 ];
 
 export default async function Home() {
-  const kb = await loadKnowledgeBase(process.cwd());
-  const g = buildGraph(kb);
-  const timeline = buildTimeline(kb, g);
-  const spine = buildSpine(kb, computeEraMembership(kb, g));
-  const stories = [...kb.stories.values()].slice(0, 6);
-  const curatedPeople = g.byTypeRanked("person").slice(0, CURATED_PEOPLE);
-
-  // Meanwhile: resolve each event's start year from the projection (not the KB
-  // front-matter, so the displayed link always matches the timeline's math).
-  const meanwhileExamples: LensExample[] = MEANWHILE_CANDIDATES.flatMap(
-    ({ eventId, label }) => {
-      const ev = timeline.events.find((e) => e.id === eventId);
-      return ev ? [{ label, href: `/timeline?at=${ev.from}` }] : [];
-    },
-  );
-
-  // Connections: only for entities that actually exist as graph nodes.
-  const connectionExamples: LensExample[] = CONNECTION_CANDIDATES.flatMap(
-    ({ entityId, label }) =>
-      g.get(entityId) ? [{ label, href: `/web?focus=${entityId}` }] : [],
-  );
-
-  // Stories: title + hook, only for stories present in the KB.
-  const storyExamples: LensExample[] = STORY_CANDIDATES.flatMap((id) => {
-    const ls = kb.stories.get(id);
-    return ls
-      ? [{ label: ls.story.title, href: `/stories/${ls.story.id}`, hint: ls.story.hook }]
-      : [];
-  });
-
-  const lenses: Lens[] = [
-    {
-      eyebrow: "Meanwhile",
-      href: "/timeline",
-      description:
-        "Drop a year on the tablet and every people answers at once: what was happening then.",
-      examples: meanwhileExamples,
-    },
-    {
-      eyebrow: "Connections",
-      href: "/web",
-      description:
-        "Pick anyone and see who stands around them — descent, marriage, conflict, covenant.",
-      examples: connectionExamples,
-    },
-    {
-      eyebrow: "Stories",
-      href: "/stories",
-      description: "Walk the famous narratives scene by scene, pinned to place and time.",
-      examples: storyExamples,
-    },
-  ];
-
-  const counts = {
-    people: g.byType("person").length,
-    places: g.byType("place").length,
-    events: g.byType("event").length,
-    stories: kb.stories.size,
-  };
-
+  const { torah } = await torahPageData();
+  const flood = torah.stories.find((s) => s.id === "the-flood");
+  const question = torah.questions[0];
   return (
-    <main className="mx-auto max-w-6xl px-4 py-12 sm:py-16 space-y-20">
-      <HomeHero counts={counts} lenses={lenses} spine={spine} />
+    <main className="mx-auto max-w-6xl space-y-20 px-4 py-12 sm:py-20">
+      <header className="max-w-3xl space-y-6">
+        <h1 className="font-display text-5xl font-semibold leading-[1.02] tracking-tight text-balance sm:text-6xl">Who, what and when in the Torah</h1>
+        <p className="font-prose text-xl leading-relaxed text-foreground/85">
+          The Torah follows one family from Adam to Moses. Read it here as fourteen stories in order, with the people, the places, and how other traditions tell it.
+        </p>
+        <Link href="/stories/the-flood" className="inline-flex min-h-11 items-center rounded-sm bg-foreground px-5 font-medium text-background hover:opacity-90">Start with the Flood</Link>
+      </header>
 
-      {/* Featured stories — only when there are any. */}
-      {stories.length > 0 && (
-        <section aria-label="Featured stories" className="space-y-5">
-          <div className="flex items-baseline justify-between gap-4">
-            <h2 className="font-display text-2xl font-semibold tracking-tight">
-              Famous stories
-            </h2>
-            <Link
-              href="/stories"
-              className="text-sm text-lapis underline underline-offset-2"
-            >
-              All stories →
-            </Link>
+      <section aria-label="The fourteen stories"><StoryPath stories={torah.stories} /></section>
+
+      {flood?.status === "ready" && (
+        <section aria-labelledby="tellers" className="space-y-6">
+          <div className="max-w-2xl space-y-2">
+            <h2 id="tellers" className="font-display text-3xl font-semibold tracking-tight">One story, many tellers</h2>
+            <p className="font-prose text-lg leading-relaxed text-foreground/85">
+              Most pages ask who’s telling it. Read the Torah alone, or set another voice beside it. Here is the Flood, six ways.
+            </p>
           </div>
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {stories.map(({ story }) => (
-              <li key={story.id}>
-                <Link
-                  href={`/stories/${story.id}`}
-                  className="group flex h-full flex-col gap-2 rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5 transition-colors hover:border-bronze/50 hover:bg-bronze/5"
-                >
-                  <span className="font-display text-lg font-medium leading-tight text-foreground group-hover:text-bronze">
-                    {story.title}
-                  </span>
-                  <span className="font-prose text-sm italic leading-relaxed text-foreground/70">
-                    {story.hook}
-                  </span>
-                  <span className="eyebrow mt-auto pt-2">
-                    {story.cast.length} in the cast
-                  </span>
-                </Link>
+          <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
+            {[{ voice: "torah" as const, title: flood.line }, ...flood.retellings].map((r) => (
+              <li key={r.voice} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[13rem_minmax(0,1fr)]">
+                <VoiceMark voice={r.voice} />
+                <span className="font-prose text-lg leading-snug">{r.title}</span>
               </li>
             ))}
           </ul>
+          <Link href="/tellers" className="text-lapis underline underline-offset-2">Who these voices are</Link>
         </section>
       )}
 
-      {/* Curated start grid — the most important people; the full record lives at /browse. */}
-      {curatedPeople.length > 0 && (
-        <section aria-label="Start with the central figures" className="space-y-5">
-          <div className="flex items-baseline justify-between gap-4">
-            <h2 className="font-display text-2xl font-semibold tracking-tight">
-              Start with the central figures
-            </h2>
-            <Link
-              href="/browse"
-              className="text-sm text-lapis underline underline-offset-2"
-            >
-              Browse everything →
-            </Link>
+      <section aria-label="Other ways in" className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+        {DOORS.map((d) => (
+          <div key={d.href} className="space-y-1 border-t-2 border-foreground/70 pt-3">
+            <h2 className="font-display text-xl font-semibold"><Link href={d.href} className="text-lapis hover:underline">{d.label}</Link></h2>
+            <p className="leading-relaxed text-foreground/80">{d.text}</p>
           </div>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {curatedPeople.map((le) => (
-              <EntityCard
-                key={le.entity.id}
-                id={le.entity.id}
-                name={le.entity.name}
-                type={le.entity.type}
-                tagline={le.entity.tagline}
-              />
-            ))}
-          </div>
-        </section>
-      )}
+        ))}
+      </section>
+
+      <section aria-labelledby="question" className="max-w-2xl space-y-3">
+        <p className="eyebrow">An open question</p>
+        <h2 id="question" className="font-display text-3xl font-semibold tracking-tight">
+          <Link href={`/questions/${question.id}`} className="text-lapis hover:underline">{question.question}</Link>
+        </h2>
+        <p className="font-prose text-lg leading-relaxed text-foreground/85">{question.short}</p>
+        <Link href="/questions" className="text-lapis underline underline-offset-2">All questions</Link>
+      </section>
     </main>
   );
 }

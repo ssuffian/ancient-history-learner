@@ -44,10 +44,13 @@ function CastChip({ member }: { member: EntityRef }) {
  * marquee cast, and story count. Pure/presentational: the route computes the
  * ranked cast and passes finished rows in.
  */
-export function EraIndex({ entries }: { entries: EraIndexEntry[] }) {
+export function EraIndex({ entries, total = entries.length }: {
+  entries: EraIndexEntry[];
+  /** All eras, when only some are listed. */
+  total?: number;
+}) {
   if (entries.length === 0) return null;
   const ordered = [...entries].sort((a, b) => a.order - b.order);
-  const total = ordered.length;
   return (
     <ol className="space-y-4">
       {ordered.map((era) => {

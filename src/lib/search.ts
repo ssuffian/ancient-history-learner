@@ -1,5 +1,6 @@
 import type { KnowledgeBase } from "./content";
 import type { Graph } from "./graph";
+import type { Torah } from "./torah/schema";
 import { CONCEPTS, CONCEPT_KEYS, type ConceptTarget } from "./concepts";
 
 /** The type tags a search hit can carry — entity types plus the two editorial
@@ -11,7 +12,8 @@ export type SearchDocType =
   | "event"
   | "deity"
   | "story"
-  | "era";
+  | "era"
+  | "question";
 
 /** A single searchable record. Plain JSON — serialized into the client palette. */
 export interface SearchDoc {
@@ -39,7 +41,7 @@ const ENTITY_ROUTE: Record<string, string> = {
  * stories are weighted by cast size and eras sit at the floor (they surface by
  * name match, not by ranking into the zero-state).
  */
-export function buildSearchIndex(kb: KnowledgeBase, graph: Graph): SearchDoc[] {
+export function buildSearchIndex(kb: KnowledgeBase, graph: Graph, torah?: Torah): SearchDoc[] {
   const docs: SearchDoc[] = [];
 
   for (const { entity } of kb.entities.values()) {
@@ -77,6 +79,18 @@ export function buildSearchIndex(kb: KnowledgeBase, graph: Graph): SearchDoc[] {
       tagline: era.hook,
       importance: 0,
     });
+  }
+
+  if (torah) {
+    const known = new Set(docs.map((d) => d.id));
+    for (const p of torah.people)
+      if (!known.has(p.id))
+        docs.push({ id: p.id, href: `/tree?person=${p.id}`, name: p.name, aka: [], type: "person", tagline: p.note, importance: 1 });
+    for (const s of torah.stories)
+      if (s.status === "ready" && !kb.stories.has(s.id))
+        docs.push({ id: s.id, href: `/stories/${s.id}`, name: s.title, aka: [], type: "story", tagline: s.line, importance: s.who.length });
+    for (const q of torah.questions)
+      docs.push({ id: `question-${q.id}`, href: `/questions/${q.id}`, name: q.question, aka: [], type: "question", tagline: q.short, importance: 2 });
   }
 
   return docs;

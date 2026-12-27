@@ -1,0 +1,24 @@
+import { VOICES, type Voice } from "./schema";
+
+export type Filter = "all" | Voice;
+
+export const VOICE_LABEL: Record<Voice, string> = {
+  torah: "Torah",
+  jewish: "Jewish tradition",
+  christian: "Christian Bible",
+  islamic: "Qur’an and Islam",
+  neighbors: "Neighbors’ stories",
+  scholars: "Scholars",
+};
+
+export const FILTERS: { id: Filter; label: string }[] = [
+  { id: "all", label: "Everyone" },
+  { id: "torah", label: "Torah alone" },
+  ...VOICES.filter((v) => v !== "torah").map((v) => ({ id: v, label: VOICE_LABEL[v] })),
+];
+
+export const asFilter = (raw: string | null | undefined): Filter | undefined =>
+  FILTERS.find((f) => f.id === raw)?.id;
+
+/** The Torah is always shown; one chosen voice hides the others. */
+export const shows = (filter: Filter, voice: Voice) => filter === "all" || voice === "torah" || voice === filter;

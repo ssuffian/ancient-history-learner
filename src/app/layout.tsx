@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Fraunces, Spectral } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
 import { SearchPalette } from "@/components/SearchPalette";
 import { getSearchIndex } from "@/lib/kb";
 
@@ -32,9 +33,8 @@ const spectral = Spectral({
 });
 
 export const metadata: Metadata = {
-  title: "Ancient Israel",
-  description:
-    "Famous stories of Iron Age Israel, cross-examined by archaeology, rival chronologies, and four traditions.",
+  title: { default: "Canaan Academy", template: "%s · Canaan Academy" },
+  description: "Who, what and when in the Torah: the stories, the family, the places, and how other traditions tell it.",
 };
 
 export default async function RootLayout({
@@ -52,6 +52,7 @@ export default async function RootLayout({
         <SiteHeader />
         <SearchPalette docs={searchIndex} />
         <div className="flex-1">{children}</div>
+        <SiteFooter />
       </body>
     </html>
   );

@@ -1,0 +1,53 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import type { ReadyStory, TorahPlace } from "@/lib/torah/schema";
+import { shows } from "@/lib/torah/voices";
+import { useVoice } from "@/lib/torah/voice-store";
+import { Cites, type SourceNames } from "./Cites";
+import { NearEastMap } from "./NearEastMap";
+
+/** The story in steps. The map beside it marks where the step in view happens. */
+export function Scenes({ story, places, sources }: { story: ReadyStory; places: TorahPlace[]; sources: SourceNames }) {
+  const filter = useVoice();
+  const [at, setAt] = useState(0);
+  const list = useRef<HTMLOListElement>(null);
+
+  useEffect(() => {
+    const items = list.current?.children;
+    if (!items || typeof IntersectionObserver === "undefined") return;
+    const seen = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) if (e.isIntersecting) setAt(Number((e.target as HTMLElement).dataset.i));
+      },
+      { rootMargin: "-40% 0px -45% 0px" },
+    );
+    for (const item of items) seen.observe(item);
+    return () => seen.disconnect();
+  }, []);
+
+  const here = story.scenes[at]?.place;
+  const active = places.find((p) => p.id === here);
+  return (
+    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:gap-12">
+      <ol ref={list} className="order-2 space-y-10 lg:order-1">
+        {story.scenes.map((s, i) => (
+          <li key={s.title} data-i={i} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-x-3">
+            <span aria-hidden className="pt-0.5 font-display text-2xl leading-none text-bronze">{i + 1}</span>
+            <div className="space-y-2">
+              <h3 className="font-display text-xl font-semibold tracking-tight">{s.title}</h3>
+              <p className="font-prose text-lg leading-relaxed">{s.text}</p>
+              <Cites cites={s.cites} sources={sources} />
+            </div>
+          </li>
+        ))}
+      </ol>
+      <figure className="order-1 space-y-2 lg:sticky lg:top-6 lg:order-2 lg:self-start">
+        <NearEastMap places={places.filter((p) => shows(filter, p.voice))} active={here} title={`Map for ${story.title}`} />
+        <figcaption className="min-h-10 text-sm text-foreground/70">
+          {active ? <><strong className="font-medium text-foreground">{active.name}.</strong> {active.note}</> : "A dashed circle marks a place nobody is sure of."}
+        </figcaption>
+      </figure>
+    </div>
+  );
+}

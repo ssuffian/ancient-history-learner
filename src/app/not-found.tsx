@@ -20,14 +20,14 @@ export default async function NotFound() {
       <PageHeader
         eyebrow="404"
         title="Nothing at this address."
-        tagline="The page you asked for isn’t here — but the record is wide. Start from one of these, or browse everything."
+        tagline="The page you asked for isn’t here — but you can start from one of these."
         meta={
           <>
             <Link
-              href="/browse"
+              href="/stories"
               className="inline-flex items-center rounded-full border border-lapis/50 px-4 py-1.5 text-sm text-lapis transition-colors hover:bg-lapis/10"
             >
-              Browse everything →
+              All stories
             </Link>
             <Link
               href="/"

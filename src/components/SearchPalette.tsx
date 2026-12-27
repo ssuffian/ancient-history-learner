@@ -18,6 +18,7 @@ const TYPE_GROUPS: { type: SearchDocType; label: string }[] = [
   { type: "event", label: "Events" },
   { type: "story", label: "Stories" },
   { type: "era", label: "Eras" },
+  { type: "question", label: "Questions" },
 ];
 
 function isTypingTarget(el: EventTarget | null): boolean {

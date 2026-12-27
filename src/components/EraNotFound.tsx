@@ -18,7 +18,7 @@ export function EraNotFound({ spine }: { spine: EraSpineSegment[] }) {
       />
       <EraSpine spine={spine} />
       <p className="font-prose text-sm text-foreground/70">
-        <Link href="/eras" className="text-lapis underline underline-offset-2">
+        <Link href="/after" className="text-lapis underline underline-offset-2">
           Browse all eras →
         </Link>
       </p>

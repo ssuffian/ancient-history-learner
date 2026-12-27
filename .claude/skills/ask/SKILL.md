@@ -5,7 +5,7 @@ description: Turn a historical question into permanent, gate-checked knowledge-b
 
 # /ask — question-driven knowledge growth
 
-The user asked a historical question. Your job is NOT just to answer it in chat — it is to make the **site** able to answer it forever, by landing the answer as schema-valid, cited content that flows into the era spine, timeline, map, web, and story surfaces automatically.
+The user asked a historical question. Your job is NOT just to answer it in chat — it is to make the **site** able to answer it forever, by landing the answer as schema-valid, cited content that flows into the era spine, timeline, map, and story surfaces automatically.
 
 ## The contract
 
@@ -32,6 +32,15 @@ The user asked a historical question. Your job is NOT just to answer it in chat 
    - What you added/changed (entities, claims, sources, agents) and why.
    - Where it now lives on the site: which era pages, timeline moments (`/timeline?at=<year>`), profiles, and stories now answer the question.
    - Any external ids added, each with the URL you verified it against.
+
+## Questions about the Torah (Genesis to Deuteronomy)
+
+These belong in the Torah layer, `content/torah/`, not in entity claims.
+
+- An open question goes in `questions.yaml`, with one position per voice that has something to say. People, places, names and neighbors have their own files; stories are in `stories/`.
+- The shapes are in `src/lib/torah/schema.ts`. Cite as `"source|passage"`, for example `"genesis|22:1-19"`. New sources go in `content/sources/`.
+- Read each passage before you cite it. State each voice's view fairly, in its own terms.
+- Keep the Torah's own count of years apart from BCE dates.
 
 ## Guardrails
 

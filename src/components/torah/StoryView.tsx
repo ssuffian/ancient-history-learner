@@ -1,0 +1,153 @@
+import Link from "next/link";
+import type { ReactNode } from "react";
+import type { ReadyStory, TorahPlace, TorahStory } from "@/lib/torah/schema";
+import { Cites, type SourceNames } from "./Cites";
+import { PlaceList } from "./PlaceList";
+import { Scenes } from "./Scenes";
+import { VoiceGroup } from "./VoiceGroup";
+import { VoiceMark } from "./VoiceMark";
+import { VoiceSwitch } from "./VoiceSwitch";
+
+const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
+  <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
+);
+
+function Neighbor({ story, dir }: { story?: TorahStory; dir: "Before" | "Next" }) {
+  if (!story) return <span />;
+  const body = (
+    <>
+      <span className="eyebrow block">{dir}</span>
+      <span className="font-display text-lg font-semibold">{story.title}</span>
+    </>
+  );
+  return story.status === "ready"
+    ? <Link href={`/stories/${story.id}`} className="block text-lapis hover:underline">{body}</Link>
+    : <span className="block text-foreground/70">{body}<span className="block text-sm">Not written yet</span></span>;
+}
+
+export function StoryView({ story, places, sources, before, after, essay }: {
+  story: ReadyStory;
+  places: TorahPlace[];
+  sources: SourceNames;
+  before?: TorahStory;
+  after?: TorahStory;
+  essay?: ReactNode;
+}) {
+  return (
+    <main className="mx-auto max-w-6xl space-y-16 px-4 py-10 sm:py-14">
+      <header className="space-y-6">
+        <div className="space-y-3">
+          <p className="eyebrow">{story.reference}</p>
+          <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">{story.title}</h1>
+          <p className="max-w-2xl font-prose text-xl leading-relaxed text-foreground/85">{story.line}</p>
+        </div>
+        <VoiceSwitch />
+      </header>
+
+      <section aria-label="Who and when" className="grid gap-10 border-y border-[var(--limestone-line)] py-8 lg:grid-cols-2">
+        <div className="space-y-3">
+          <h2 className="font-display text-xl font-semibold">Who</h2>
+          <dl className="space-y-2 text-[0.95rem] leading-relaxed">
+            {story.who.map((w) => (
+              <div key={w.name}>
+                <dt className="inline font-semibold">
+                  {w.person ? <Link href={`/tree?person=${w.person}`} className="text-lapis underline underline-offset-2">{w.name}</Link> : w.name}
+                </dt>{" "}
+                <dd className="inline text-foreground/80">{w.role}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <div className="space-y-3">
+          <h2 className="font-display text-xl font-semibold">When</h2>
+          <div className="space-y-5">
+            <div className="space-y-1.5">
+              <p className="eyebrow">By the Torah’s own count</p>
+              <p className="text-lg font-semibold">{story.torahTime.label}</p>
+              <p className="text-sm leading-relaxed text-foreground/80">{story.torahTime.text}</p>
+              <Cites cites={story.torahTime.cites} sources={sources} />
+            </div>
+            <div className="space-y-1.5">
+              <p className="eyebrow">By history</p>
+              <p className="text-lg font-semibold">{story.history.label}</p>
+              <p className="text-sm leading-relaxed text-foreground/80">{story.history.text}</p>
+              <Cites cites={story.history.cites} sources={sources} />
+            </div>
+            <Link href={`/when-where?story=${story.id}`} className="inline-block text-sm text-lapis underline underline-offset-2">
+              See who was alive and what else was happening
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="what" className="space-y-8">
+        <H2 id="what">What happens</H2>
+        <Scenes story={story} places={places} sources={sources} />
+      </section>
+
+      <section aria-labelledby="others" className="space-y-6">
+        <H2 id="others">How others tell it</H2>
+        <VoiceGroup
+          className="space-y-8"
+          entries={story.retellings.map((r) => ({
+            key: r.voice,
+            voice: r.voice,
+            node: (
+              <article className="grid gap-x-8 gap-y-3 border-t border-[var(--limestone-line)] pt-5 lg:grid-cols-[14rem_minmax(0,1fr)]">
+                <div className="space-y-1">
+                  <VoiceMark voice={r.voice} />
+                  <h3 className="font-display text-xl font-semibold leading-snug">{r.title}</h3>
+                </div>
+                <div className="max-w-2xl space-y-3">
+                  <p className="font-prose text-lg leading-relaxed"><strong className="font-sans text-sm font-semibold">The same: </strong>{r.same}</p>
+                  <p className="font-prose text-lg leading-relaxed"><strong className="font-sans text-sm font-semibold">Different: </strong>{r.different}</p>
+                  <Cites cites={r.cites} sources={sources} />
+                </div>
+              </article>
+            ),
+          }))}
+        />
+      </section>
+
+      <div className="grid gap-12 lg:grid-cols-2">
+        <section aria-labelledby="remember" className="space-y-4">
+          <H2 id="remember">Remember</H2>
+          <ul className="space-y-3 font-prose text-lg leading-relaxed">
+            {story.remember.map((r) => <li key={r} className="border-l-2 border-bronze pl-4">{r}</li>)}
+          </ul>
+        </section>
+        <section aria-labelledby="check" className="space-y-4">
+          <H2 id="check">Check yourself</H2>
+          <div className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
+            {story.check.map((c) => (
+              <details key={c.q} className="group py-3">
+                <summary className="cursor-pointer font-medium">{c.q}</summary>
+                <p className="pt-2 pl-4 font-prose text-lg text-foreground/85">{c.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      </div>
+
+      <section aria-labelledby="places" className="max-w-2xl space-y-4">
+        <H2 id="places">Places</H2>
+        <VoiceGroup entries={places.map((p) => ({ key: p.id, voice: p.voice, node: <PlaceList places={[p]} sources={sources} /> }))} />
+      </section>
+
+      {essay && (
+        <details className="border-t border-[var(--limestone-line)] pt-4">
+          <summary className="cursor-pointer font-medium">Read the longer essay</summary>
+          <div className="prose-editorial pt-4">{essay}</div>
+        </details>
+      )}
+
+      <nav aria-label="Story path" className="space-y-5 border-t border-[var(--limestone-line)] pt-6">
+        <p className="max-w-2xl font-prose text-lg text-foreground/85">{story.next}</p>
+        <div className="grid grid-cols-2 gap-6">
+          <Neighbor story={before} dir="Before" />
+          <div className="text-right"><Neighbor story={after} dir="Next" /></div>
+        </div>
+      </nav>
+    </main>
+  );
+}

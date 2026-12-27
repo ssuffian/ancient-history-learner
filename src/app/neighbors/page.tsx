@@ -12,7 +12,7 @@ export default async function NeighborsPage() {
   const told = new Set([...torah.neighbors.map((n) => n.entity), "israelites"]);
   const later = [...kb.entities.values()].map((e) => e.entity).filter((e) => e.type === "people" && !told.has(e.id));
   return (
-    <TorahPage title="Neighbors" intro="Who else was around. In the Torah most of Israel’s neighbors are relatives, and that is part of the point.">
+    <TorahPage title="Neighbors" intro="Who else was around. In the Torah, most of Israel’s neighbors are relatives.">
       <ul className="space-y-14">
         {torah.neighbors.map((n) => (
           <li key={n.id} id={n.id} className="space-y-6 border-t border-[var(--limestone-line)] pt-6">

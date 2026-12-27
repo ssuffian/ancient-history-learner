@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Questions", description: "The myster
 export default async function QuestionsPage() {
   const { torah } = await torahPageData();
   return (
-    <TorahPage title="Questions" intro="The things people keep asking. Each has a short answer, how settled it is, and who says what." filter={false}>
+    <TorahPage title="Questions" intro="Each has a short answer, how settled it is, and who says what." filter={false}>
       <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
         {torah.questions.map((q) => (
           <li key={q.id}>

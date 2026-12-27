@@ -21,7 +21,7 @@ export default async function WhenWherePage({ searchParams }: { searchParams: Pr
   return (
     <TorahPage
       title="When & where"
-      intro="The Torah counts its own years. History counts differently, and often cannot say. This page keeps the two apart."
+      intro="The Torah counts its own years. History counts differently, and often cannot say."
       filter={!period}
     >
       <WhenWhereNav stories={torah.stories} periods={periods} story={period ? undefined : story.id} period={period?.id} />

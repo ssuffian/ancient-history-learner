@@ -50,7 +50,7 @@ export default async function Home() {
           <div className="max-w-2xl space-y-2">
             <h2 id="tellers" className="font-display text-3xl font-semibold tracking-tight">One story, many tellers</h2>
             <p className="font-prose text-lg leading-relaxed text-foreground/85">
-              Most pages ask who’s telling it. Read the Torah alone, or set another voice beside it. Here is the Flood, six ways.
+              The Flood, six ways. Read the Torah alone, or set another voice beside it.
             </p>
           </div>
           <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">

@@ -16,3 +16,7 @@
 - { id: sippar, name: Sippar, voice: neighbors, lat: 33.06, lng: 44.25, note: "City of the sun god. In Berossus the flood hero buries the world’s writings here before he sails.", cites: ["berossus|the flood"] }
 - { id: hermon, name: Mount Hermon, voice: jewish, lat: 33.42, lng: 35.86, note: "Where the rebel angels come down in the Book of Enoch.", cites: ["1-enoch|6:6"] }
 - { id: canaan-land, name: Canaan, lat: 32.2, lng: 35.2, note: "The land named after Noah’s grandson, whom Noah curses.", cites: ["gen|Gen 9:25-27", "gen|Gen 10:15-19"] }
+- { id: ugarit, name: Ugarit, voice: neighbors, lat: 35.60, lng: 35.78, note: "City on the coast of Syria whose tablets tell how Baal beat the Sea. His mountain stood just to the north.", cites: ["ugaritic-texts|KTU 1.2"] }
+- { id: memphis, name: Memphis, voice: jewish, lat: 29.85, lng: 31.25, note: "Old capital of Egypt. Artapanus says its people explained the crossing of the sea by the low tide.", cites: ["artapanus|the sea"] }
+- { id: byblos, name: Byblos, voice: neighbors, lat: 34.12, lng: 35.65, note: "Phoenician port in Lebanon, home of Philo, who wrote down the story of El and his only son.", cites: ["philo-byblos|El and his son"] }
+- { id: kir-moab, name: Kir of Moab, voice: neighbors, lat: 31.18, lng: 35.70, note: "The city, probably today’s Kerak in Jordan, where the king of Moab offered his son on the wall.", cites: ["2kgs|2 Kgs 3:26-27"] }

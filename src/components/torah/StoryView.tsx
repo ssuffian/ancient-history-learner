@@ -1,14 +1,16 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import type { ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
+import type { Podcast, ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
 import type { LineStop } from "@/lib/torah/line";
 import type { StrandRun } from "@/lib/torah/strands";
 import { Basis } from "./Basis";
 import { Cast } from "./Cast";
 import { Cites, type SourceNames } from "./Cites";
+import { bookOf } from "@/lib/torah/book";
 import { Compare, Debates, Fuller, TwoAccounts, Written } from "./Deeper";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
+import { Podcasts } from "./Podcasts";
 import { StoryNeighbors } from "./StoryNeighbors";
 import { Timeline } from "./Timeline";
 import { VoiceGroup } from "./VoiceGroup";
@@ -20,7 +22,7 @@ const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
   <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
 );
 
-export function StoryView({ story, places, sources, works = [], before, after, essay, runs, read }: {
+export function StoryView({ story, places, sources, works = [], before, after, essay, runs, read, podcasts = [] }: {
   story: ReadyStory;
   places: TorahPlace[];
   sources: SourceNames;
@@ -28,6 +30,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
   before?: LineStop;
   after?: LineStop;
   essay?: ReactNode;
+  podcasts?: Podcast[];
   /** The weekly portions and holidays when this story is read. */
   read?: { portions: { id: string; name: string }[]; holidays: { id: string; name: string }[] };
   /** The text cut into its accounts, for a story that has `strands`. */
@@ -111,7 +114,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
         <Scenes story={story} places={places} sources={sources} works={works} />
       </section>
 
-      {story.strands && runs && <TwoAccounts strands={story.strands} runs={runs} sources={sources} />}
+      {story.strands && runs && <TwoAccounts book={bookOf(story)} strands={story.strands} runs={runs} sources={sources} />}
       {story.written && <Written written={story.written} sources={sources} />}
       {story.compare && <Compare compare={story.compare} sources={sources} />}
       {story.fuller && <Fuller fuller={story.fuller} sources={sources} />}
@@ -166,6 +169,8 @@ export function StoryView({ story, places, sources, works = [], before, after, e
         <H2 id="places">Places</H2>
         <VoiceGroup entries={places.map((p) => ({ key: p.id, voice: p.voice, node: <PlaceList places={[p]} sources={sources} /> }))} />
       </section>
+
+      <Podcasts episodes={podcasts} />
 
       {essay && (
         <details className="border-t border-[var(--limestone-line)] pt-4">

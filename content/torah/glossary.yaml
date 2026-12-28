@@ -3,6 +3,7 @@
 - { term: "Cubit", hebrew: "אַמָּה", match: ["cubit", "cubits"], text: "An old measure of length: from the elbow to the tip of the middle finger, about 45 centimeters or 18 inches." }
 - { term: "Nephilim", hebrew: "נְפִלִים", text: "Giants, or mighty beings, in Genesis 6 and Numbers 13. The Hebrew word may mean “the fallen ones,” but nobody is sure." }
 - { term: "Sons of God", hebrew: "בְּנֵי הָאֱלֹהִים", match: ["sons of God"], text: "Bene ha-elohim in Hebrew. Genesis does not explain who they are. Readers have said angels, lesser gods, powerful men, or the family of Seth." }
+- { term: "Chamas", hebrew: "חָמָס", match: ["chamas"], text: "A biblical Hebrew word for violence, or for wronging people by force. It has nothing to do with the modern group Hamas, whose name is made from the first letters of its Arabic title." }
 - { term: "Atrahasis", match: ["Atrahasis", "Atra-hasis"], text: "The hero of a Babylonian flood poem, and the name of the poem. It means “very wise.” The best copy was made about 1640 BCE." }
 - { term: "Gilgamesh", match: ["Gilgamesh", "Gilgamish"], text: "A king of Uruk in southern Iraq, and the hero of the most famous poem of the ancient Near East. The poem includes a flood story." }
 - { term: "Uta-napishti", match: ["Uta-napishti", "Utnapishtim", "Uta-Napishtim"], text: "The man who survives the flood in the Epic of Gilgamesh. He plays the part Noah plays in Genesis. Also spelled Utnapishtim." }
@@ -74,3 +75,30 @@
 - { term: "Nergal", match: ["Nergal", "Irragal", "Urra"], text: "The god of plague and the underworld in ancient Iraq. Irragal and Urra are used in the flood tablet for him or for a god much like him." }
 - { term: "Euphrates", hebrew: "פְּרָת", match: ["Euphrates", "Puratti"], text: "One of the two great rivers of Iraq. The other is the Tigris." }
 - { term: "Mount Nimush", match: ["Mount Nimush", "Nimush", "Nisir"], text: "The mountain where the boat lands in the Epic of Gilgamesh, probably in Iraqi Kurdistan. Old translations spell it Nisir." }
+- { term: "Rameses", hebrew: "רַעְמְסֵס", match: ["Rameses", "Raamses", "Pi-Ramesses"], text: "A city in the eastern Nile Delta. King Ramesses II made it his capital in the 13th century BCE." }
+- { term: "Hebrew midwives", match: ["Shiphrah", "Puah"], text: "Shiphrah and Puah are the two midwives in Exodus 1 who refuse to kill the baby boys." }
+- { term: "Midian", hebrew: "מִדְיָן", match: ["Midian", "Midianite", "Midianites"], text: "A desert people and their land, probably in northwest Arabia. Moses marries the daughter of its priest." }
+- { term: "Hyksos", match: ["Hyksos"], text: "Rulers from Canaan who held northern Egypt from about 1650 to 1550 BCE. The name is Egyptian for “rulers of foreign lands.”" }
+- { term: "Akhenaten", match: ["Akhenaten"], text: "A king of Egypt, about 1350 BCE, who closed the temples and worshipped only the disk of the sun. After his death Egypt went back to the old gods." }
+- { term: "Mastema", hebrew: "מַשְׂטֵמָה", match: ["Mastema"], text: "The prince of evil spirits in the Book of Jubilees, much like Satan. The name comes from a Hebrew word for hatred." }
+- { term: "Yam", hebrew: "יָם", match: ["Yam"], text: "The god of the sea in the stories of Ugarit, and Baal’s rival. The word simply means “sea,” in Hebrew too." }
+- { term: "Inana, or Ishtar", match: ["Inana"], text: "The great goddess of love and war in Sumer. Babylonians called her Ishtar." }
+- { term: "Shasu", match: ["Shasu"], text: "The Egyptian name for herders who moved with their animals in the dry lands around Canaan." }
+- { term: "Artapanus", match: ["Artapanus"], text: "A Jew in Egypt who retold the Bible in Greek, about 250 to 100 BCE." }
+- { term: "Manetho", match: ["Manetho"], text: "An Egyptian priest who wrote a history of his country in Greek, about 280 BCE." }
+- { term: "Musa", match: ["Musa"], text: "The name of Moses in Arabic. In the Qur’an he is a great prophet." }
+- { term: "Harun", match: ["Harun"], text: "The name of Aaron in Arabic." }
+- { term: "Firawn", match: ["Firawn"], text: "Pharaoh in Arabic. The Qur’an uses it like a name." }
+- { term: "Ibrahim", match: ["Ibrahim"], text: "The name of Abraham in Arabic. In the Qur’an he is a prophet." }
+- { term: "Ismail", match: ["Ismail"], text: "The name of Ishmael in Arabic. In the Qur’an he is a prophet." }
+- { term: "Seder", hebrew: "סֵדֶר", match: ["Seder"], text: "The Passover meal at home, where the story of the Exodus is told. The word means “order.”" }
+- { term: "Mishnah", hebrew: "מִשְׁנָה", match: ["Mishnah"], text: "The first written collection of rabbinic law, about 200 CE." }
+- { term: "Akedah", hebrew: "עֲקֵדָה", match: ["Akedah"], text: "“Binding.” The Hebrew name for the story of Abraham and Isaac in Genesis 22." }
+- { term: "El Shaddai", hebrew: "אֵל שַׁדַּי", match: ["El Shaddai"], text: "An old name for God in Genesis and Exodus, usually translated “God Almighty.” Nobody is sure what Shaddai means." }
+- { term: "Phoenicia", match: ["Phoenicia", "Phoenician", "Phoenicians"], text: "The coast of what is now Lebanon, and its seafaring people. They were Canaanites, and their language was close to Hebrew." }
+- { term: "Moab", hebrew: "מוֹאָב", match: ["Moab"], text: "A kingdom east of the Dead Sea, in what is now Jordan. The Bible says its people came from Abraham’s nephew Lot." }
+- { term: "Samaritans", match: ["Samaritan", "Samaritans"], text: "A people who keep the Torah and whose holy mountain is Gerizim, near today’s Nablus. A few hundred live there and near Tel Aviv." }
+- { term: "E", match: ["E"], text: "Scholars’ letter for a writer they find in the Torah who says “God,” Elohim, and not the LORD. Many scholars doubt that E was a separate book." }
+- { term: "Artemis", match: ["Artemis"], text: "The Greek goddess of hunting and wild animals." }
+- { term: "Euripides", match: ["Euripides"], text: "One of the great writers of tragedies in Athens. He died about 406 BCE." }
+- { term: "Eid al-Adha", match: ["Eid al-Adha"], text: "“The feast of the sacrifice,” the biggest holiday of the Muslim year. It remembers Ibrahim and his son." }

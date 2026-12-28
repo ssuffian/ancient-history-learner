@@ -5,8 +5,9 @@ import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import type { ReactNode } from "react";
 import { Cites } from "@/components/torah/Cites";
+import { Podcasts } from "@/components/torah/Podcasts";
 import { TorahPage } from "@/components/torah/TorahPage";
-import { addDays, holidaysFrom, longDate, related, today } from "@/lib/torah/calendar";
+import { addDays, holidaysFrom, longDate, podcastsFor, related, today } from "@/lib/torah/calendar";
 import { loadTorah } from "@/lib/torah/load";
 import { torahPageData } from "@/lib/torah/page-data";
 
@@ -108,6 +109,8 @@ export default async function ReadingPage({ params }: Props) {
           {portions.length > 0 && <Row label="Weekly portions">{portions.map((p) => <Link key={p.id} href={`/calendar/${p.id}`} className={LINK}>{p.name}</Link>)}</Row>}
         </dl>
       </section>
+
+      <Podcasts episodes={podcastsFor(torah, portion ? { portions: [id] } : { holidays: [id] })} />
 
       <nav aria-label="More readings" className="flex flex-wrap justify-between gap-x-8 gap-y-2 border-t border-[var(--limestone-line)] pt-6">
         {i > 0 && <Link href={`/calendar/${torah.portions[i - 1].id}`} className={LINK}>Before: {torah.portions[i - 1].name}</Link>}

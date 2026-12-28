@@ -10,7 +10,7 @@ import { CastCard } from "@/components/CastCard";
 import { StoryCard } from "@/components/StoryCard";
 import { EraChips } from "@/components/EraChip";
 import { Breadcrumbs, storyCrumbs } from "@/components/Breadcrumbs";
-import { readWhen } from "@/lib/torah/calendar";
+import { podcastsFor, readWhen } from "@/lib/torah/calendar";
 import { StoryView } from "@/components/torah/StoryView";
 import { StoryNeighbors } from "@/components/torah/StoryNeighbors";
 import { storyLine } from "@/lib/torah/line";
@@ -49,6 +49,7 @@ async function torahStory(slug: string) {
   return (
     <StoryView
       read={readWhen(torah, story.id)}
+      podcasts={podcastsFor(torah, { story: story.id })}
       story={story}
       places={story.places.map((id) => torah.places.find((p) => p.id === id)!)}
       sources={sources}

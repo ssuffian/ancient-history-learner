@@ -99,6 +99,13 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   const stories = unique("story", t.stories.map((s) => s.id));
   const works = unique("work", t.works.map((w) => w.id));
   for (const w of t.works) if (w.neighbor && !t.neighbors.some((n) => n.id === w.neighbor)) err(`work "${w.id}" neighbor "${w.neighbor}" not found`);
+  unique("podcast", t.podcasts.map((p) => p.url));
+  for (const p of t.podcasts) {
+    for (const id of p.portions) need(portions, id, `podcast "${p.title}" portion`);
+    for (const id of p.holidays) need(holidays, id, `podcast "${p.title}" holiday`);
+    for (const id of p.stories) need(stories, id, `podcast "${p.title}" story`);
+    if (p.portions.length + p.holidays.length + p.stories.length === 0) err(`podcast "${p.title}" is not tied to anything`);
+  }
   unique("glossary word", t.glossary.flatMap((g) => g.match ?? [g.term]));
   unique("name", t.names.map((n) => n.id));
   unique("neighbor", t.neighbors.map((n) => n.id));

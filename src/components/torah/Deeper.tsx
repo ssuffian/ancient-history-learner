@@ -11,12 +11,12 @@ const LINE = "border-[var(--limestone-line)]";
 const H2 = "font-display text-2xl font-semibold tracking-tight";
 
 /** The two accounts scholars find inside one text, side by side. */
-export function TwoAccounts({ strands, runs, sources }: { strands: NonNullable<ReadyStory["strands"]>; runs: StrandRun[]; sources: SourceNames }) {
+export function TwoAccounts({ book, strands, runs, sources }: { book: string; strands: NonNullable<ReadyStory["strands"]>; runs: StrandRun[]; sources: SourceNames }) {
   return (
     <ShownFor voices={["scholars"]}>
       <section aria-labelledby="two" className="space-y-6">
         <div className="max-w-2xl space-y-3">
-          <h2 id="two" className={H2}>The two accounts inside Genesis</h2>
+          <h2 id="two" className={H2}>The two accounts inside {book}</h2>
           <VoiceMark voice="scholars" />
           {strands.intro.map((p) => <p key={p} className="font-prose text-lg leading-relaxed">{p}</p>)}
         </div>

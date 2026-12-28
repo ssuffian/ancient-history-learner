@@ -51,6 +51,12 @@ export function readWhen(torah: Torah, story: string) {
   };
 }
 
+/** Podcast episodes on a weekly portion, a holiday or a story, newest first. */
+export const podcastsFor = (torah: Torah, on: { portions?: string[]; holidays?: string[]; story?: string }) =>
+  torah.podcasts
+    .filter((p) => p.portions.some((x) => on.portions?.includes(x)) || p.holidays.some((x) => on.holidays?.includes(x)) || (on.story !== undefined && p.stories.includes(on.story)))
+    .sort((a, b) => b.date.localeCompare(a.date));
+
 const DAY = 86_400_000;
 const at = (iso: string) => Date.parse(`${iso}T00:00:00Z`);
 export const addDays = (iso: string, n: number) => new Date(at(iso) + n * DAY).toISOString().slice(0, 10);

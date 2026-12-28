@@ -1,0 +1,500 @@
+# Episodes of the podcast Data Over Dogma, tied to what each one covers.
+# Titles, dates and links come from the show’s own feed. `about` was written from the
+# episode’s own description: nobody here has listened to them.
+
+- title: "In the Beginning*"
+  date: "2023-04-08"
+  minutes: 70
+  url: "https://podcasts.apple.com/us/podcast/in-the-beginning/id1681418502?i=1000608004343"
+  about: "The two creation stories in Genesis 1–3, and what the Bible says about God’s name."
+  portions: [bereshit]
+  holidays: [simchat-torah]
+  stories: [creation-and-eden]
+- title: "God's Wife with Francesca Stavrakopoulou"
+  date: "2023-04-17"
+  minutes: 55
+  url: "https://podcasts.apple.com/us/podcast/gods-wife-with-francesca-stavrakopoulou/id1681418502?i=1000609241923"
+  about: "Francesca Stavrakopoulou on God’s body, a wife for God, and child sacrifice."
+  portions: [vayera]
+  holidays: []
+  stories: [the-binding-of-isaac]
+- title: "Why Is She Salt?"
+  date: "2023-04-24"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/why-is-she-salt/id1681418502?i=1000610355678"
+  about: "Lot, the angels, and Sodom and Gomorrah."
+  portions: [vayera]
+  holidays: []
+  stories: [sodom]
+- title: "So Many Gods!"
+  date: "2023-05-22"
+  minutes: 68
+  url: "https://podcasts.apple.com/us/podcast/so-many-gods/id1681418502?i=1000613946324"
+  about: "Psalm 82 and the council of gods, the background to “sons of God” in Deuteronomy 32."
+  portions: [haazinu]
+  holidays: []
+  stories: []
+- title: "Adam and Steve (what the Bible says about homosexuality)"
+  date: "2023-06-12"
+  minutes: 76
+  url: "https://podcasts.apple.com/us/podcast/adam-and-steve-what-the-bible-says-about-homosexuality/id1681418502?i=1000616596254"
+  about: "What the Bible does and does not say about homosexuality."
+  portions: [acharei-mot, kedoshim]
+  holidays: []
+  stories: []
+- title: "Does God Regret this Podcast?"
+  date: "2023-07-03"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/does-god-regret-this-podcast/id1681418502?i=1000619094958"
+  about: "Does God regret making people, as Genesis 6 seems to say?"
+  portions: [bereshit]
+  holidays: []
+  stories: [the-flood]
+- title: "Lilith Unfair"
+  date: "2023-07-10"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/lilith-unfair/id1681418502?i=1000620449783"
+  about: "Lilith, and the legend that she was Adam’s first wife."
+  portions: [bereshit]
+  holidays: []
+  stories: [creation-and-eden]
+- title: "The Devil Made Us Do It"
+  date: "2023-08-07"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/the-devil-made-us-do-it/id1681418502?i=1000623645460"
+  about: "Balaam and his talking donkey, and who “the satan” is in that story."
+  portions: [balak]
+  holidays: []
+  stories: [the-wilderness]
+- title: "I Knew a Guy Who Was SO OLD..."
+  date: "2023-08-21"
+  minutes: 60
+  url: "https://podcasts.apple.com/us/podcast/i-knew-a-guy-who-was-so-old/id1681418502?i=1000625094434"
+  about: "Why people in Genesis live for hundreds of years."
+  portions: [bereshit, noach]
+  holidays: []
+  stories: [the-flood]
+- title: "Did the Exodus Really Happen?"
+  date: "2023-08-28"
+  minutes: 66
+  url: "https://podcasts.apple.com/us/podcast/did-the-exodus-really-happen/id1681418502?i=1000625899558"
+  about: "Did the Exodus happen? Then Exodus 22:29, which seems to demand firstborn sons."
+  portions: [shemot, bo, beshalach, mishpatim]
+  holidays: [passover]
+  stories: [out-of-egypt, the-binding-of-isaac]
+- title: "Connecting With Source"
+  date: "2023-09-04"
+  minutes: 67
+  url: "https://podcasts.apple.com/us/podcast/connecting-with-source/id1681418502?i=1000626662309"
+  about: "Liane Feldman on the separate sources inside the Torah, with the Joseph story as an example."
+  portions: [vayeshev, miketz, vayigash]
+  holidays: []
+  stories: [joseph]
+- title: "Where Angels Fear to Swim"
+  date: "2023-10-09"
+  minutes: 60
+  url: "https://podcasts.apple.com/us/podcast/where-angels-fear-to-swim/id1681418502?i=1000630646730"
+  about: "The Nephilim: did divine beings have children with human women?"
+  portions: [bereshit]
+  holidays: []
+  stories: [the-flood]
+- title: "God's Big Fish Story"
+  date: "2023-10-23"
+  minutes: 58
+  url: "https://podcasts.apple.com/us/podcast/gods-big-fish-story/id1681418502?i=1000632231263"
+  about: "Jonah, the prophet who runs away, and whether God ever lies."
+  portions: []
+  holidays: [yom-kippur]
+  stories: []
+- title: "The Ten (ish) Commandments"
+  date: "2023-11-06"
+  minutes: 67
+  url: "https://podcasts.apple.com/us/podcast/the-ten-ish-commandments/id1681418502?i=1000633802580"
+  about: "The Ten Commandments: how many there are, and which list the Bible calls by that name."
+  portions: [yitro, ki-tisa, vaetchanan]
+  holidays: [shavuot]
+  stories: [sinai-and-the-calf]
+- title: "The Why Question- With Jacob Wright"
+  date: "2023-12-11"
+  minutes: 67
+  url: "https://podcasts.apple.com/us/podcast/the-why-question-with-jacob-wright/id1681418502?i=1000638139165"
+  about: "Jacob Wright on why the Bible was written: a people that lost its kingdom."
+  portions: []
+  holidays: [tisha-bav]
+  stories: []
+- title: "Modest is Hottest?"
+  date: "2024-01-15"
+  minutes: 67
+  url: "https://podcasts.apple.com/us/podcast/modest-is-hottest/id1681418502?i=1000641684941"
+  about: "What Ham did in Noah’s tent, and the curse that followed."
+  portions: [noach]
+  holidays: []
+  stories: [the-flood]
+- title: "GENOCIDE!"
+  date: "2024-02-19"
+  minutes: 68
+  url: "https://podcasts.apple.com/us/podcast/genocide/id1681418502?i=1000645842041"
+  about: "Does the Bible command genocide? Amalek, Sodom and the flood."
+  portions: [beshalach, ki-teitzei]
+  holidays: [purim]
+  stories: [sodom]
+- title: "The Genesis of Genesis with Dr David Carr"
+  date: "2024-04-29"
+  minutes: 70
+  url: "https://podcasts.apple.com/us/podcast/the-genesis-of-genesis-with-dr-david-carr/id1681418502?i=1000653891718"
+  about: "David Carr on the sources behind Genesis 1–11."
+  portions: [bereshit, noach]
+  holidays: []
+  stories: [creation-and-eden, the-flood, babel]
+- title: "The Book of Enoch"
+  date: "2024-06-10"
+  minutes: 60
+  url: "https://podcasts.apple.com/us/podcast/the-book-of-enoch/id1681418502?i=1000658431063"
+  about: "The Book of Enoch: what it is, and why most Bibles leave it out."
+  portions: [bereshit]
+  holidays: []
+  stories: [the-flood]
+- title: "Wrastlin' With God"
+  date: "2024-06-17"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/wrastlin-with-god/id1681418502?i=1000659246080"
+  about: "Jacob the trickster: the striped sticks, the cruel tricks, and the wrestling match that gives him a new name."
+  portions: [toldot, vayetzei, vayishlach]
+  holidays: []
+  stories: [jacob-and-esau, jacob-leah-and-rachel]
+- title: "Thou Shalt Not"
+  date: "2024-07-08"
+  minutes: 64
+  url: "https://podcasts.apple.com/us/podcast/thou-shalt-not/id1681418502?i=1000661507889"
+  about: "The Ten Commandments in schools, and whether they are the root of modern law."
+  portions: [yitro, vaetchanan]
+  holidays: [shavuot]
+  stories: [sinai-and-the-calf]
+- title: "Take My Wife... Please!"
+  date: "2024-07-22"
+  minutes: 66
+  url: "https://podcasts.apple.com/us/podcast/take-my-wife-please/id1681418502?i=1000662960492"
+  about: "Tamar, the daughter-in-law who tricks Judah. Then the harsh marriage laws of Deuteronomy 22."
+  portions: [vayeshev, ki-teitzei]
+  holidays: []
+  stories: [joseph]
+- title: "Out of Nothing"
+  date: "2024-08-05"
+  minutes: 59
+  url: "https://podcasts.apple.com/us/podcast/out-of-nothing/id1681418502?i=1000664348661"
+  about: "Did God make the world out of nothing? Where that idea came from."
+  portions: [bereshit]
+  holidays: []
+  stories: [creation-and-eden]
+- title: "The Truth About Ruth"
+  date: "2024-08-19"
+  minutes: 65
+  url: "https://podcasts.apple.com/us/podcast/the-truth-about-ruth/id1681418502?i=1000665863898"
+  about: "Ruth: schemer, hero, or both?"
+  portions: []
+  holidays: [shavuot]
+  stories: []
+- title: "Bible Magic!"
+  date: "2024-08-26"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/bible-magic/id1681418502?i=1000666626460"
+  about: "The Urim and Thummim, which the priest used to ask God questions. Then the oldest Bible text ever found, a silver charm."
+  portions: [tetzaveh, nasso]
+  holidays: []
+  stories: []
+- title: "The Fabric Conspiracies"
+  date: "2024-09-02"
+  minutes: 55
+  url: "https://podcasts.apple.com/us/podcast/the-fabric-conspiracies/id1681418502?i=1000668079267"
+  about: "Joseph’s coat, and why Leviticus bans mixing wool and linen."
+  portions: [vayeshev, kedoshim, ki-teitzei]
+  holidays: []
+  stories: [joseph]
+- title: "Shrouded in Mystery"
+  date: "2024-09-09"
+  minutes: 63
+  url: "https://podcasts.apple.com/us/podcast/shrouded-in-mystery/id1681418502?i=1000668855365"
+  about: "The ten plagues: could they have happened?"
+  portions: [vaera, bo]
+  holidays: [passover]
+  stories: [out-of-egypt]
+- title: "Pay Your Tithing!"
+  date: "2024-09-16"
+  minutes: 60
+  url: "https://podcasts.apple.com/us/podcast/pay-your-tithing/id1681418502?i=1000669677274"
+  about: "Tithing: what the Torah says about giving a tenth."
+  portions: [behar, reeh]
+  holidays: []
+  stories: []
+- title: "You're Speaking My Language!"
+  date: "2024-10-21"
+  minutes: 64
+  url: "https://podcasts.apple.com/us/podcast/youre-speaking-my-language/id1681418502?i=1000673819583"
+  about: "The Tower of Babel, and what the story was meant to explain."
+  portions: [noach]
+  holidays: []
+  stories: [babel]
+- title: "Purify This! With Logan Williams"
+  date: "2024-11-18"
+  minutes: 71
+  url: "https://podcasts.apple.com/us/podcast/purify-this-with-logan-williams/id1681418502?i=1000677303244"
+  about: "Logan Williams on the food laws, and whether Jesus ended them."
+  portions: [shemini]
+  holidays: []
+  stories: []
+- title: "Josiah the Cult Killer"
+  date: "2024-12-09"
+  minutes: 58
+  url: "https://podcasts.apple.com/us/podcast/josiah-the-cult-killer/id1681418502?i=1000679731962"
+  about: "King Josiah closes every temple but one, as Deuteronomy demands."
+  portions: [reeh]
+  holidays: [tisha-bav]
+  stories: []
+- title: "The Curses of Cain and Ham"
+  date: "2025-01-06"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/the-curses-of-cain-and-ham/id1681418502?i=1000682940652"
+  about: "The mark of Cain and the curse of Ham, and how both were used to support racism."
+  portions: [bereshit, noach]
+  holidays: []
+  stories: [cain-and-abel, the-flood]
+- title: "Banning the Bible?"
+  date: "2025-01-13"
+  minutes: 69
+  url: "https://podcasts.apple.com/us/podcast/banning-the-bible/id1681418502?i=1000683761074"
+  about: "The laws that follow the Ten Commandments, and why modern law does not come from them."
+  portions: [mishpatim]
+  holidays: []
+  stories: [sinai-and-the-calf]
+- title: "Uh-Oh, Jericho"
+  date: "2025-01-27"
+  minutes: 56
+  url: "https://podcasts.apple.com/us/podcast/uh-oh-jericho/id1681418502?i=1000685609259"
+  about: "Noah and the vineyard, and signs that his story once looked different."
+  portions: [noach]
+  holidays: []
+  stories: [the-flood]
+- title: "Wandering in the Wilderness with Angela Roskop Erisman"
+  date: "2025-04-07"
+  minutes: 64
+  url: "https://podcasts.apple.com/us/podcast/wandering-in-the-wilderness-with-angela-roskop-erisman/id1681418502?i=1000702496092"
+  about: "Angela Roskop Erisman on the exodus and wilderness stories as political writing."
+  portions: [shemot, beshalach, behaalotcha]
+  holidays: [passover]
+  stories: [out-of-egypt, the-wilderness]
+- title: "Usurer Error"
+  date: "2025-04-14"
+  minutes: 59
+  url: "https://podcasts.apple.com/us/podcast/usurer-error/id1681418502?i=1000703439820"
+  about: "Lending at interest: what the Torah bans, and for whom."
+  portions: [mishpatim, behar, ki-teitzei]
+  holidays: []
+  stories: []
+- title: "The Heart of Pharaoh"
+  date: "2025-05-05"
+  minutes: 54
+  url: "https://podcasts.apple.com/us/podcast/the-heart-of-pharaoh/id1681418502?i=1000706336521"
+  about: "Pharaoh’s heart: why does God harden it, and is that fair?"
+  portions: [vaera, bo]
+  holidays: [passover]
+  stories: [out-of-egypt]
+- title: "Just the Tip?"
+  date: "2025-05-19"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/just-the-tip/id1681418502?i=1000708972342"
+  about: "Circumcision: where it came from, and why God commands it."
+  portions: [lech-lecha, tazria]
+  holidays: []
+  stories: [abrahams-call]
+- title: "Did the Bible Steal its Stories?"
+  date: "2025-06-16"
+  minutes: 63
+  url: "https://podcasts.apple.com/us/podcast/did-the-bible-steal-its-stories/id1681418502?i=1000713071127"
+  about: "Bible stories and their relatives in the ancient Near East."
+  portions: [bereshit, noach]
+  holidays: []
+  stories: [the-flood]
+- title: "Ethnicity and the Bible"
+  date: "2025-06-23"
+  minutes: 66
+  url: "https://podcasts.apple.com/us/podcast/ethnicity-and-the-bible/id1681418502?i=1000714162233"
+  about: "Were the Israelites Canaanites? Then the laws about food and sex, side by side."
+  portions: [shemini, acharei-mot]
+  holidays: []
+  stories: []
+- title: "Sister Wives"
+  date: "2025-07-28"
+  minutes: 65
+  url: "https://podcasts.apple.com/us/podcast/sister-wives/id1681418502?i=1000719474155"
+  about: "Abraham passes his wife off as his sister. Also the teraphim, the small household gods that Rachel steals."
+  portions: [lech-lecha, vayera, vayetzei]
+  holidays: []
+  stories: [abrahams-call, jacob-leah-and-rachel]
+- title: "Hear, O Israel!"
+  date: "2025-09-01"
+  minutes: 64
+  url: "https://podcasts.apple.com/us/podcast/hear-o-israel/id1681418502?i=1000724361773"
+  about: "The Shema, “Hear, O Israel”: six Hebrew words that are hard to translate."
+  portions: [vaetchanan]
+  holidays: []
+  stories: []
+- title: "You Want a Boat? I Noah Guy"
+  date: "2025-10-06"
+  minutes: 56
+  url: "https://podcasts.apple.com/us/podcast/you-want-a-boat-i-noah-guy/id1681418502?i=1000730387451"
+  about: "The two ark stories inside Genesis, and how they were joined."
+  portions: [noach]
+  holidays: []
+  stories: [the-flood]
+- title: "The Adult(ery) Episode"
+  date: "2025-10-20"
+  minutes: 72
+  url: "https://podcasts.apple.com/us/podcast/the-adult-ery-episode/id1681418502?i=1000732627412"
+  about: "What “you shall not commit adultery” meant when it was written."
+  portions: [yitro, vaetchanan]
+  holidays: []
+  stories: [sinai-and-the-calf]
+- title: "It's a Jubilee!"
+  date: "2025-11-17"
+  minutes: 59
+  url: "https://podcasts.apple.com/us/podcast/its-a-jubilee/id1681418502?i=1000737070955"
+  about: "The Book of Jubilees, which retells Genesis with angels and exact dates."
+  portions: [bereshit, noach]
+  holidays: [shavuot]
+  stories: [the-flood]
+- title: "Not Original, Not Sin"
+  date: "2025-12-22"
+  minutes: 69
+  url: "https://podcasts.apple.com/us/podcast/not-original-not-sin/id1681418502?i=1000742300054"
+  about: "What happens in Eden, who lies and who tells the truth, and where “original sin” comes from."
+  portions: [bereshit]
+  holidays: []
+  stories: [creation-and-eden]
+- title: "Hiding God"
+  date: "2026-01-26"
+  minutes: 76
+  url: "https://podcasts.apple.com/us/podcast/hiding-god/id1681418502?i=1000746675958"
+  about: "The Book of Esther, and why God is never mentioned in it."
+  portions: []
+  holidays: [purim]
+  stories: []
+- title: "The Legend of the Septuagint"
+  date: "2026-03-23"
+  minutes: 62
+  url: "https://podcasts.apple.com/us/podcast/the-legend-of-the-septuagint/id1681418502?i=1000756729642"
+  about: "How people were to “come before God” to settle who owned what."
+  portions: [mishpatim]
+  holidays: []
+  stories: []
+- title: "Killing in the Name Of"
+  date: "2026-03-30"
+  minutes: 59
+  url: "https://podcasts.apple.com/us/podcast/killing-in-the-name-of/id1681418502?i=1000758184624"
+  about: "Amalek: who they were, and why Israel must never forget them."
+  portions: [beshalach, ki-teitzei]
+  holidays: [purim]
+  stories: []
+- title: "In Chains: Slaves and Angels"
+  date: "2026-04-06"
+  minutes: 64
+  url: "https://podcasts.apple.com/us/podcast/in-chains-slaves-and-angels/id1681418502?i=1000759508411"
+  about: "Hagar: enslaved, used to have a child, and sent away."
+  portions: [lech-lecha, vayera]
+  holidays: [rosh-hashanah]
+  stories: [abrahams-call]
+- title: "I Will Have Mercy, Not Dogma"
+  date: "2026-04-13"
+  minutes: 65
+  url: "https://podcasts.apple.com/us/podcast/i-will-have-mercy-not-dogma/id1681418502?i=1000761070337"
+  about: "Who the Maccabees were, in history and in the books about them."
+  portions: []
+  holidays: [hanukkah]
+  stories: []
+- title: "Sins of the (Grand)father"
+  date: "2026-06-15"
+  minutes: 63
+  url: "https://podcasts.apple.com/us/podcast/sins-of-the-grand-father/id1681418502?i=1000772768841"
+  about: "Bible against Bible: are children punished for what their parents did?"
+  portions: [yitro, ki-tisa, ki-teitzei]
+  holidays: []
+  stories: [sinai-and-the-calf]
+- title: "Moloch, Mormons, and Mike Lee"
+  date: "2026-06-22"
+  minutes: 61
+  url: "https://podcasts.apple.com/us/podcast/moloch-mormons-and-mike-lee/id1681418502?i=1000773706708"
+  about: "Who or what Moloch was, and where child sacrifice turns up in the Hebrew Bible."
+  portions: [vayera, acharei-mot, kedoshim]
+  holidays: []
+  stories: [the-binding-of-isaac]
+- title: "The Twelve Tribes of Israel (Give or Take)"
+  date: "2026-06-29"
+  minutes: 59
+  url: "https://podcasts.apple.com/us/podcast/the-twelve-tribes-of-israel-give-or-take/id1681418502?i=1000774694001"
+  about: "The twelve tribes, and why the lists do not match."
+  portions: [vayetzei, vayechi, bamidbar]
+  holidays: []
+  stories: [jacob-leah-and-rachel]
+- title: "The Grandfather of the Hebrew Bible (and What Is Zion?)"
+  date: "2026-08-17"
+  minutes: 63
+  url: "https://podcasts.apple.com/us/podcast/the-grandfather-of-the-hebrew-bible-and-what-is-zion/id1681418502?i=1000783771461"
+  about: "The tablets of Ugarit: El, Baal, and Baal’s fight with the Sea."
+  portions: [beshalach]
+  holidays: []
+  stories: [out-of-egypt]
+- title: "Rod Almighty!"
+  date: "2026-08-24"
+  minutes: 60
+  url: "https://podcasts.apple.com/us/podcast/rod-almighty/id1681418502?i=1000785450478"
+  about: "Aaron’s staff that flowers overnight, and why Moses lost the promised land."
+  portions: [korach, chukat]
+  holidays: []
+  stories: [the-wilderness]
+- title: "You Starve ... Glory Be To God?"
+  date: "2026-08-31"
+  minutes: 64
+  url: "https://podcasts.apple.com/us/podcast/you-starve-glory-be-to-god/id1681418502?i=1000786942567"
+  about: "Korah’s revolt: the earth opens, and the story cannot agree on who was there."
+  portions: [korach]
+  holidays: []
+  stories: [the-wilderness]
+- title: "Old Testament God Bad, New Testament God Good?"
+  date: "2026-09-28"
+  minutes: 62
+  url: "https://podcasts.apple.com/us/podcast/old-testament-god-bad-new-testament-god-good/id1681418502?i=1000791993143"
+  about: "The names for God in Hebrew, and why Deuteronomy prefers one of them."
+  portions: [vaetchanan]
+  holidays: []
+  stories: []
+- title: "Noah's Ark: 100% Unconfirmed"
+  date: "2026-10-05"
+  minutes: 64
+  url: "https://podcasts.apple.com/us/podcast/noahs-ark-100-unconfirmed/id1681418502?i=1000793215107"
+  about: "The 2026 claim that the ark was found in Turkey, checked."
+  portions: [noach]
+  holidays: []
+  stories: [the-flood]
+- title: "Hexegesis and Sexist Jesus?"
+  date: "2026-10-12"
+  minutes: 64
+  url: "https://podcasts.apple.com/us/podcast/hexegesis-and-sexist-jesus/id1681418502?i=1000795918265"
+  about: "“You shall not suffer a witch to live”: what the Hebrew says."
+  portions: [mishpatim, shoftim]
+  holidays: []
+  stories: []
+- title: "You Can't Out-Bible the Pope"
+  date: "2026-10-26"
+  minutes: 63
+  url: "https://podcasts.apple.com/us/podcast/you-cant-out-bible-the-pope/id1681418502?i=1000798206821"
+  about: "Why animals were sacrificed, and what the blood was for."
+  portions: [vayikra, tzav, acharei-mot]
+  holidays: [yom-kippur]
+  stories: []
+- title: "No One Can See God and Live… Except These 74 Guys"
+  date: "2026-11-02"
+  minutes: 68
+  url: "https://podcasts.apple.com/us/podcast/no-one-can-see-god-and-live-except-these-74-guys/id1681418502?i=1000799381855"
+  about: "Exodus 24, verse by verse: seventy-four people see God and live."
+  portions: [mishpatim]
+  holidays: [shavuot]
+  stories: [sinai-and-the-calf]

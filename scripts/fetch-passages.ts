@@ -34,7 +34,7 @@ const once = <T>(key: string, get: () => Promise<T>) => {
 const ENTITY: Record<string, string> = { nbsp: " ", thinsp: "", amp: "&", quot: "\"", lt: "<", gt: ">" };
 const plain = (s: string) =>
   s.replace(/<sup[^>]*>.*?<\/sup>|<i class="footnote">.*?<\/i>/g, "").replace(/<br\s*\/?>/g, " ").replace(/<[^>]+>/g, "")
-    .replace(/&(nbsp|thinsp|amp|quot|lt|gt);/g, (_, e) => ENTITY[e]).replace(/\{[פס]\}/g, "").replace(/</g, "[").replace(/>/g, "]").replace(/\s+/g, " ").replace(/\. \.$/, ".").trim();
+    .replace(/&(nbsp|thinsp|amp|quot|lt|gt);/g, (_, e) => ENTITY[e]).replace(/\{[פס]\}/g, "").replace(/\baprovide\b/g, "provide").replace(/</g, "[").replace(/>/g, "]").replace(/\s+/g, " ").replace(/\. \.$/, ".").trim();
 
 interface Version { language: string; versionTitle: string; license?: string; text: string | string[] }
 async function sefaria(ref: string, english: string) {
@@ -82,6 +82,7 @@ const RABBINIC: Record<string, string> = {
   mishnah: "William Davidson Edition - English",
   rashi: "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
   "genesis-rabbah": "The Sefaria Midrash Rabbah, 2022",
+  "exodus-rabbah": "The Sefaria Midrash Rabbah, 2022",
   onkelos: "J.W. Etheridge. The Targums of Onkelos and Jonathan Ben Uzziel on the Pentateuch. London: Longmans, Green, 1862",
 };
 async function rabbinic(source: string, locus: string): Promise<Passage> {

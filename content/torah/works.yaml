@@ -81,3 +81,148 @@
     - "One piece comes near the end, when the kings of Greece compete to marry Helen. Zeus is planning to destroy the half-gods, “that the children of the gods should not mate with wretched mortals.” From then on gods and people will live apart. The Trojan War will do the killing."
     - "It has the same parts as Genesis 6: gods and women, famous heroes, and a decision in heaven that ends it with mass death. Few scholars think one copied the other. They may be cousins, both going back to older stories told around the eastern Mediterranean."
   cites: ["hesiod-catalogue|the end of the half-gods", "hendel-1987", "melvin-2011"]
+- id: "rekhmire-tomb"
+  name: "The tomb of Rekhmire"
+  who: "Thebes, in southern Egypt"
+  when: "About 1450 BCE"
+  neighbor: "egyptians"
+  about:
+    - "The tomb of a vizier, the highest official under the king. Its walls are painted with the work he was in charge of: tax, trade, crafts and building."
+    - "In one scene captives from Syria and Nubia make bricks for a temple. You can follow every step, from fetching the water to stacking the dry bricks, and see the overseers with their sticks."
+    - "It is the best picture we have of the work Exodus describes. The people in it are not called Israelites."
+  cites: ["rekhmire-tomb", "hoffmeier-1996"]
+- id: "sinuhe"
+  name: "The Story of Sinuhe"
+  who: "Egypt"
+  when: "About 1900 BCE"
+  neighbor: "egyptians"
+  about:
+    - "The most admired story of ancient Egypt. Schoolboys copied it for hundreds of years, so many copies survive."
+    - "Sinuhe, an official, overhears that the king has been killed. He panics and runs, crosses the desert, and makes a new life in Syria. He becomes rich and respected there, but he longs to be buried at home. In the end the new king invites him back."
+    - "It gives a lively picture of Canaan and Syria, as an Egyptian imagined them, many centuries before Israel."
+  cites: ["sinuhe"]
+- id: "shasu-lists"
+  name: "The Shasu lists"
+  who: "Egyptian temples at Soleb and Amara, in what is now Sudan"
+  when: "About 1390–1220 BCE"
+  neighbor: "egyptians"
+  about:
+    - "Kings of Egypt liked to carve the names of the peoples they claimed to rule. Among them are the Shasu, herders who lived in the dry lands east and south of Canaan."
+    - "One group is called “the Shasu of Yhw.” Yhw is spelled like the start of God’s name in the Bible, יהוה. If it is the same name, it is the oldest record of it by about five hundred years."
+    - "The lists say nothing about a god, and scholars are careful with them. But they put the name in the region where the Bible has Moses learn it."
+  cites: ["shasu-lists", "smith-2002"]
+- id: "ipuwer"
+  name: "The Admonitions of Ipuwer"
+  who: "Egypt"
+  when: "Probably composed about 2000–1700 BCE; the one copy is from about the 13th century BCE"
+  neighbor: "egyptians"
+  about:
+    - "A long poem of complaint. A wise man called Ipuwer tells a king that the country has fallen apart: the river is blood, the poor wear fine linen, nobody plants, and strangers have come in."
+    - "It is often said to be an Egyptian account of the plagues. Most scholars disagree. It is probably far older than any exodus, and it belongs to a kind of writing that Egyptians enjoyed, about a world without a proper king."
+  cites: ["ipuwer"]
+- id: "westcar"
+  name: "The Westcar Papyrus"
+  who: "Egypt"
+  when: "Written down about 1600 BCE"
+  neighbor: "egyptians"
+  about:
+    - "A set of tales told to King Khufu, who built the Great Pyramid, by his sons. Each is about a wonder done by a magician."
+    - "In one of them a wax crocodile comes to life. In another a lake is folded in half to find a lost charm. In a third a magician puts a goose’s head back on."
+    - "Exodus has the same kind of world, in which Pharaoh keeps magicians and staffs turn into snakes."
+  cites: ["westcar"]
+- id: "manetho"
+  name: "Manetho’s history of Egypt"
+  who: "Egypt, when Greeks ruled it"
+  when: "About 280 BCE"
+  neighbor: "egyptians"
+  about:
+    - "Manetho was an Egyptian priest who wrote his country’s history in Greek for its new rulers. We still use his way of dividing the kings into dynasties."
+    - "His book is lost. Josephus quotes two parts of it that he thought were about the Jews. In one the Hyksos, “shepherd kings” from the east, are driven out and build Jerusalem. In the other a crowd of sick people rebels, under a priest who takes the name Moses."
+    - "The second story was repeated for centuries by people who disliked Jews."
+  cites: ["against-apion|1.26", "assmann-1997"]
+- id: "merneptah-monument"
+  name: "The Merneptah Stele"
+  who: "Egypt"
+  when: "About 1208 BCE"
+  neighbor: "egyptians"
+  about:
+    - "A tall black stone on which King Merneptah, the son of Ramesses II, celebrates his victories."
+    - "Near the end he lists places in Canaan that he has beaten. One of them is written as a people and not a city: Israel. “Israel is laid waste—its seed is no more.”"
+    - "It is the oldest mention of Israel anywhere, and the only one from Egypt in this period. It shows that a people of that name was living in Canaan by about 1208 BCE."
+  cites: ["merneptah-stele"]
+- id: "sargon-legend"
+  name: "The Birth Legend of Sargon"
+  who: "Assyria and Babylonia, in what is now Iraq"
+  when: "Copies from the 7th century BCE; the king himself lived about 2300 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "A short text in which Sargon of Akkad, the first great conqueror of Iraq, tells of his own childhood. His mother puts him in a reed basket on the Euphrates, and a man who draws water brings him up."
+    - "Sargon was a real king. This story was written long after him, and nobody knows how old it is."
+  cites: ["sargon-birth-legend"]
+- id: "inana-gardener"
+  name: "Inana and Shukaletuda"
+  who: "Sumer, in what is now southern Iraq"
+  when: "Copies from about 1800 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "A Sumerian poem about Inana, the goddess of love and war, whom Babylonians called Ishtar."
+    - "A gardener’s boy finds her asleep and rapes her. She turns the water of the whole land to blood while she looks for him, then sends storms, and then closes the roads."
+    - "The tablet is damaged, and some lines are uncertain. The part about the blood is clear."
+  cites: ["inana-shukaletuda|the blood"]
+- id: "idrimi"
+  name: "The statue of Idrimi"
+  who: "Alalakh, in what is now southern Turkey, near Syria"
+  when: "About 1450 BCE"
+  neighbor: "canaanites"
+  about:
+    - "A stone statue of a seated king, with his life story written all over it, even across his face."
+    - "He lost his home when he was young, crossed the desert, and lived among wandering people in Canaan for seven years. Then he gathered ships and men and won a throne."
+    - "It is one of the oldest texts to use the name Canaan."
+  cites: ["idrimi"]
+- id: "artapanus"
+  name: "Artapanus’ book on the Jews"
+  who: "Jews in Egypt, writing in Greek"
+  when: "About 250–100 BCE"
+  about:
+    - "A cheerful retelling of the Bible in which the Jews taught Egypt everything it knows. Abraham teaches the king the stars, Joseph teaches farming, and Moses does the rest."
+    - "His Moses even sets up the worship of Egypt’s animal gods, which later Jews would hardly have liked. He was answering Egyptians who said that Moses had been a leper and an enemy of the gods."
+    - "Only pieces survive, copied by the Christian bishop Eusebius in the 4th century CE from an earlier collector."
+  cites: ["artapanus|the general", "against-apion|1.26"]
+- id: "josephus"
+  name: "Josephus’ Jewish Antiquities"
+  who: "A Jew in Rome"
+  when: "About 94 CE"
+  about:
+    - "A history of the Jews in twenty books, from creation to his own time, written in Greek. Josephus had fought against Rome, surrendered, and lived on in Rome under the emperor’s protection."
+    - "He says that he has added nothing to the Bible and left nothing out. He does both all the time. His heroes are calm and noble, like the great men that Romans admired, and embarrassing stories are missing."
+    - "He also knew many Jewish stories that are not in the Bible, and sometimes he is the oldest writer to tell them."
+  cites: ["josephus-antiquities|2.9.7", "josephus-antiquities|2.16.5"]
+- id: "philo-byblos"
+  name: "Philo of Byblos"
+  who: "Phoenicia, on the coast of Lebanon"
+  when: "About 100 CE; he says his source is much older"
+  neighbor: "canaanites"
+  about:
+    - "A scholar who wrote about the gods of his people in Greek. He says that he is translating Sanchuniathon, a priest who lived before the Trojan War."
+    - "In his book the gods are kings of long ago whom people later worshipped. El is one of them."
+    - "The tablets of Ugarit showed that some of his stories really are old. But they have passed through many hands, and it is hard to say how old each one is."
+  cites: ["philo-byblos|El and his son", "ugaritic-texts|KTU 1.4"]
+- id: "mesha-of-moab"
+  name: "Mesha, king of Moab"
+  who: "Moab, east of the Dead Sea, in what is now Jordan"
+  when: "About 850–840 BCE"
+  neighbor: "moabites"
+  about:
+    - "We know him from two sides. The Bible tells how Israel attacked him and he sacrificed his son. He tells his own story on a black stone set up in his city."
+    - "On the stone his god Chemosh was angry with his land and let Israel rule it. Then Chemosh told him to fight, and he won. It sounds very much like the Bible, with another god."
+    - "The stone was found in 1868 and broken into pieces soon after. Most of it was put together again, and it is in the Louvre in Paris."
+  cites: ["mesha-stele", "2kgs|2 Kgs 3:26-27"]
+- id: "iphigenia"
+  name: "The stories of Iphigenia"
+  who: "Greece"
+  when: "About 650–400 BCE"
+  about:
+    - "Iphigenia is the daughter of Agamemnon, who leads the Greeks against Troy. The goddess Artemis will not let his ships sail until he sacrifices her."
+    - "In some versions she dies. In others Artemis puts a deer in her place and takes her away. Three great plays from the 400s BCE use the story."
+    - "There is no sign that the writer of Genesis knew it, or that the Greeks knew Genesis."
+  cites: ["iphigenia"]

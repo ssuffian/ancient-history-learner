@@ -13,11 +13,13 @@ export const HEBREW: Record<string, string> = {
   gen: "Genesis", exod: "Exodus", lev: "Leviticus", num: "Numbers", deut: "Deuteronomy", josh: "Joshua",
   judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", jer: "Jeremiah", ezek: "Ezekiel", jonah: "Jonah", esth: "Esther", lam: "Lamentations", ps: "Psalms",
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
+  hosea: "Hosea", amos: "Amos", micah: "Micah",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
   matthew: "Matthew", hebrews: "Hebrews", james: "James", "1peter": "1 Peter", "1corinthians": "1 Corinthians",
-  galatians: "Galatians", "2peter": "2 Peter", jude: "Jude", "1-maccabees": "1 Maccabees",
+  galatians: "Galatians", "2peter": "2 Peter", jude: "Jude", mark: "Mark", luke: "Luke", john: "John",
+  acts: "Acts", romans: "Romans", revelation: "Revelation", "1-maccabees": "1 Maccabees",
 };
 const TALMUD = "talmud-bavli";
 
@@ -25,7 +27,7 @@ const TALMUD = "talmud-bavli";
 const verses = (locus: string) => /(\d+):(\d+)(?:-(\d+))?$/.exec(locus);
 
 /**
- * Where English Bibles and the Hebrew text number the Torah differently. The
+ * Where English Bibles and the Hebrew text number the Torah and Hosea differently. The
  * content uses English numbers; Sefaria uses the Hebrew ones.
  * [English chapter, from, to, Hebrew chapter, amount to add to the verse]
  */
@@ -34,6 +36,7 @@ const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   exod: [[8, 1, 4, 7, 25], [8, 5, 32, 8, -4], [22, 1, 1, 21, 36], [22, 2, 31, 22, -1]],
   lev: [[6, 1, 7, 5, 19], [6, 8, 30, 6, -7]],
   num: [[16, 36, 50, 17, -35], [17, 1, 13, 17, 15], [29, 40, 40, 30, -39], [30, 1, 16, 30, 1]],
+  hosea: [[1, 10, 11, 2, -9], [2, 1, 23, 2, 2], [11, 12, 12, 12, -11], [12, 1, 14, 12, 1], [13, 16, 16, 14, -15], [14, 1, 9, 14, 1]],
   deut: [[12, 32, 32, 13, -31], [13, 1, 18, 13, 1], [22, 30, 30, 23, -29], [23, 1, 25, 23, 1], [29, 1, 1, 28, 68], [29, 2, 29, 29, -1]],
 };
 
@@ -60,6 +63,7 @@ export function sefariaRef(sourceId: string, locus: string): string | undefined 
   if (sourceId === "rashi") return `Rashi_on_${spaced.replace(/_(\d+):(\d+)$/, ".$1.$2")}`;
   if (sourceId === "onkelos") return `Onkelos_${spaced.replace(/_(\d+):([\d-]+)$/, ".$1.$2")}`;
   if (sourceId === "genesis-rabbah") return `Bereshit_Rabbah.${locus.replace(":", ".")}`;
+  if (sourceId === "exodus-rabbah") return `Shemot_Rabbah.${locus.replace(":", ".")}`;
   return undefined;
 }
 
@@ -90,6 +94,9 @@ const SHORT: Record<string, string> = {
   "megiddo-gilgamesh": "Gilgamesh fragment from Megiddo",
   "hesiod-catalogue": "Catalogue of Women,", "hendel-1987": "Hendel, Of Demigods and the Deluge", "melvin-2011": "Melvin, on Gilgamesh and Genesis 6",
   onkelos: "Targum Onkelos,", jubilees: "Jubilees", "1-enoch": "1 Enoch", berossus: "Berossus", "sumerian-flood": "Sumerian flood story",
+  "exodus-rabbah": "Exodus Rabbah", artapanus: "Artapanus,", "against-apion": "Josephus, Against Apion", "philo-byblos": "Philo of Byblos,",
+  "ezekiel-tragedian": "Ezekiel the Tragedian,", "inana-shukaletuda": "Inana and Shukaletuda,", ipuwer: "Admonitions of Ipuwer", sinuhe: "Story of Sinuhe",
+  westcar: "Westcar Papyrus", "rekhmire-tomb": "Tomb of Rekhmire", "shasu-lists": "Shasu lists", idrimi: "Statue of Idrimi", iphigenia: "The Iphigenia stories",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
 import { afterEach, beforeAll, describe, expect, it } from "vitest";
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { StoryView } from "@/components/torah/StoryView";
 import type { KnowledgeBase } from "@/lib/content";
 import { storyLine } from "@/lib/torah/line";
+import { podcastsFor } from "@/lib/torah/calendar";
 import { torahPageData } from "@/lib/torah/page-data";
 import type { ReadyStory, Torah } from "@/lib/torah/schema";
 
@@ -18,7 +19,7 @@ function open(id: string) {
   const i = line.findIndex((s) => s.id === id);
   const story = torah.stories.find((s) => s.id === id) as ReadyStory;
   const places = story.places.map((p) => torah.places.find((x) => x.id === p)!);
-  render(<StoryView story={story} places={places} sources={sources} before={line[i - 1]} after={line[i + 1]} />);
+  render(<StoryView story={story} places={places} sources={sources} podcasts={podcastsFor(torah, { story: id })} before={line[i - 1]} after={line[i + 1]} />);
   return story;
 }
 
@@ -52,5 +53,30 @@ describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page
       const article = screen.getByRole("heading", { name: r.title }).closest("article")!;
       expect(within(article).getByRole("list", { name: "Sources" })).toBeTruthy();
     }
+  });
+});
+
+describe("relevant podcasts", () => {
+  it("lists the episodes about a story, newest first, each with its link", () => {
+    open("out-of-egypt");
+    const box = screen.getByRole("region", { name: "Relevant podcasts" });
+    expect(within(box).getByText("Did the Exodus Really Happen?")).toBeTruthy();
+    for (const a of within(box).getAllByRole("link")) expect(a.getAttribute("href")).toMatch(/^https:\/\/podcasts\.apple\.com\//);
+    const dates = podcastsFor(torah, { story: "out-of-egypt" }).map((p) => p.date);
+    expect(dates).toEqual([...dates].sort().reverse());
+  });
+  it("shows no empty section", () => {
+    const story = torah.stories.find((s) => s.id === "the-flood") as ReadyStory;
+    render(<StoryView story={story} places={[]} sources={sources} podcasts={[]} />);
+    expect(screen.queryByText("Relevant podcasts")).toBeNull();
+  });
+});
+
+describe("headings", () => {
+  it("name the book the story is in", () => {
+    open("out-of-egypt");
+    fireEvent.click(screen.getByRole("button", { name: "Read more about “General Moses”" }));
+    expect(screen.getByRole("heading", { name: "What Exodus says" })).toBeTruthy();
+    expect(document.body.textContent).not.toMatch(/two accounts inside Genesis/);
   });
 });

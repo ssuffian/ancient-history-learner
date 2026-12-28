@@ -138,6 +138,98 @@ about:
     about: "It reviews the ideas about an older story behind Genesis 6, doubts the link to the flood, and argues for one with Gilgamesh."
   hesiod-catalogue:
     about: "A Greek poem about the women who had children with gods. Only pieces survive, most of them on papyrus."
+  "acts":
+    about: "The story of the first Christians after Jesus, by the writer of the Gospel of Luke. Late 1st or early 2nd century CE."
+  "romans":
+    about: "Paul’s longest letter, to the Christians of Rome, about 57 CE."
+  "revelation":
+    about: "The last book of the New Testament: visions of the end of the world. Late 1st century CE."
+  "john":
+    about: "One of the four Gospels, on the life of Jesus, and usually thought to be the latest of them. About 90 to 110 CE."
+  "mark":
+    about: "One of the four Gospels, on the life of Jesus. Usually thought to be the oldest, from about 70 CE."
+  "james":
+    about: "A short, practical early Christian letter in the name of James. Usually dated to the late 1st century CE."
+  "galatians":
+    about: "One of Paul’s earliest letters, from about 50 to 55 CE."
+  "1corinthians":
+    about: "Paul’s letter to the Christians of Corinth, in Greece, about 54 CE."
+  "hosea":
+    about: "A prophet of the northern kingdom, who spoke about 750 to 725 BCE."
+  "amos":
+    about: "A shepherd from Judah who spoke out in the northern kingdom, about 760 BCE."
+  "micah":
+    about: "A prophet from a small town in Judah, who spoke in the late 8th century BCE."
+  "judg":
+    about: "Stories of Israel’s leaders before there were kings. The Song of Deborah, in chapter 5, is often thought to be one of the oldest poems in the Bible."
+  "ps":
+    about: "A collection of 150 poems and prayers, written over several centuries."
+  "2chr":
+    about: "A retelling of the history of Judah’s kings from around the 4th century BCE."
+  "exodus-rabbah":
+    about: "A rabbinic collection of stories and comments on Exodus. The first part was put together around the 10th century CE, from older material."
+  "artapanus":
+    about: "A Jew in Egypt who retold the Bible in Greek, about 250 to 100 BCE. His book is lost. A bishop, Eusebius, copied parts of it in the 4th century CE."
+  "ezekiel-tragedian":
+    about: "A Jewish poet, probably in Egypt in the 2nd century BCE, who wrote a Greek play about the Exodus. About 270 lines survive."
+  "against-apion":
+    about: "Josephus’ defense of the Jews against the people who attacked them, written about 95 CE. It quotes at length from books that are now lost, among them Manetho’s history of Egypt."
+  "philo-byblos":
+    about: "A scholar from Byblos, on the coast of Lebanon, about 100 CE. He wrote in Greek about the old gods of Phoenicia. Only the parts that later writers quoted survive."
+  "inana-shukaletuda":
+    about: "A poem in Sumerian, the oldest written language of Iraq, from copies of about 1800 BCE."
+  "ipuwer":
+    about: "An Egyptian poem about a country in chaos. The one copy is from about the 13th century BCE. The poem is usually dated to between about 2000 and 1700 BCE."
+  "sinuhe":
+    about: "The most famous story of ancient Egypt, from about 1900 BCE. An official runs away from the court and lives among the people of Syria."
+  "westcar":
+    about: "A papyrus from about 1600 BCE with stories of magicians, told to King Khufu by his sons."
+  "rekhmire-tomb":
+    about: "The tomb of an official who ran Egypt under Thutmose III, about 1450 BCE. Its walls show the work he was in charge of, brickmaking included."
+  "shasu-lists":
+    about: "Lists of foreign peoples, carved in two Egyptian temples in Nubia between about 1390 and 1220 BCE."
+  "idrimi":
+    about: "A stone statue of a king of Alalakh, covered with the story of his life. About 1450 BCE."
+  "sargon-birth-legend":
+    about: "A short text in Akkadian in which King Sargon tells of his birth. The copies are from the 7th century BCE. Sargon himself ruled about 2300 BCE."
+  "merneptah-stele":
+    about: "A stone on which King Merneptah of Egypt boasts of his victories, from about 1208 BCE. It is the oldest known mention of Israel: “Israel is laid waste—its seed is no more.”"
+  "mesha-stele":
+    about: "A stone on which King Mesha of Moab tells how he threw off Israel’s rule, from about 840 BCE."
+  "amarna-letters":
+    about: "Clay letters from about 1350 BCE, found in Egypt. Many are from the rulers of cities in Canaan, writing to Pharaoh."
+  "iphigenia":
+    about: "The daughter of King Agamemnon. Greeks told her story in many ways between about 650 and 400 BCE. The page linked here compares them."
+  "friedman-2017":
+    about: "It argues that a small group, the Levites, really did leave Egypt, and that their story became everyone’s."
+  "finkelstein-silberman-2001":
+    about: "An archaeologist and a historian compare the Bible with what has been dug up. They date much of the Bible’s history writing to the 7th century BCE."
+  "hoffmeier-1996":
+    about: "An Egyptologist argues that the Bible’s picture of Israel in Egypt fits what is known of the country."
+  "kitchen-2003":
+    about: "An Egyptologist’s long defense of the Bible as history."
+  "dever-2003":
+    about: "An archaeologist on where the first Israelites came from. He thinks most were people of Canaan."
+  "assmann-1997":
+    about: "A historian follows how Egypt was remembered in the West, and how Moses and Akhenaten came to be mixed together."
+  "freud-1939":
+    about: "Freud’s last book, Moses and Monotheism. It makes Moses an Egyptian."
+  "cross-1973":
+    about: "Essays by a Harvard scholar on how Israel’s religion grew out of that of Canaan. One of them is on the song at the sea."
+  "smith-2002":
+    about: "A history of how the God of Israel came to be seen as the only one, using the tablets of Ugarit."
+  "levenson-1993":
+    about: "By a Jewish scholar of the Bible. It argues that giving the beloved son to God is an idea that runs from Exodus through Judaism and Christianity."
+  "firestone-1990":
+    about: "A study of the Abraham stories in Islamic tradition, including a count of the early views on which son it was."
+  "kierkegaard-1843":
+    about: "A short book, written under another name, by someone who keeps trying to understand Abraham and cannot."
+  "kant-1798":
+    about: "A late book by the German philosopher. The remark on Abraham is in a footnote."
+  "auerbach-1946":
+    about: "A classic of literary criticism. The first chapter compares Homer with Genesis 22."
+  "spiegel-1967":
+    about: "A study of the Jewish legends in which Isaac was wounded, or died and came back."
 passages:
   "atrahasis|Tablet I, the strike":
     edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
@@ -377,4 +469,300 @@ passages:
     link: "https://en.wikipedia.org/wiki/Sons_of_God"
   "ugaritic-texts|KTU 1.4":
     note: "Part of the long poem about Baal. He complains that he has no house like the other gods. The goddess Asherah goes to El, the father of the gods, and asks him to let Baal build one, and El agrees."
+    link: "https://en.wikipedia.org/wiki/Baal_Cycle"
+  "jubilees|17:15-18":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/17.htm"
+    lines:
+      - { n: "17:15", text: "And it came to pass in the seventh week, in the first year thereof, in the first month in this jubilee, on the twelfth of this month, there were voices in heaven regarding Abraham, that he was faithful in all that He told him, and that he loved the Lord, and that in every affliction he was faithful." }
+      - { n: "17:16", text: "And the prince Mastêmâ came and said before God, 'Behold, Abraham loves Isaac his son, and he delights in him above all things else; bid him offer him as a burnt-offering on the altar, and Thou wilt see if he will do this command, and Thou wilt know if he is faithful in everything wherein Thou dost try him." }
+      - { n: "17:17", text: "And the Lord knew that Abraham was faithful in all his afflictions; for He had tried him through his country and with famine, and had tried him with the wealth of kings, and had tried him again through his wife, when she was torn (from him), and with circumcision; and had tried him through Ishmael and Hagar, his maid-servant, when he sent them away." }
+      - { n: "17:18", text: "And in everything wherein He had tried him, he was found faithful, and his soul was not impatient, and he was not slow to act; for he was faithful and a lover of the Lord." }
+  "jubilees|18:5-8":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/18.htm"
+    lines:
+      - { n: "18:5", text: "And he took the wood of the burnt-offering and laid it on Isaac his son, and he took in his hand the fire and the knife, and they went both of them together to that place." }
+      - { n: "18:6", text: "And Isaac said to his father, 'Father;' and he said, 'Here am I, my son.' And he said unto him, 'Behold the fire, and the knife, and the wood; but where is the sheep for the burnt-offering, father?'" }
+      - { n: "18:7", text: "And he said, 'God will provide for himself a sheep for a burnt-offering, my son.' And he drew near to the place of the mount of God." }
+      - { n: "18:8", text: "And he built an altar, and he placed the wood on the altar, and bound Isaac his son, and placed him on the wood which was upon the altar, and stretched forth his hand to take the knife to slay Isaac his son." }
+  "jubilees|18:9-12":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/18.htm"
+    lines:
+      - { n: "18:9", text: "And I stood before him, and before the prince Mastêmâ, and the Lord said, 'Bid him not to lay his hand on the lad, nor to do anything to him, for I have shown that he fears the Lord.'" }
+      - { n: "18:10", text: "And I called to him from heaven, and said unto him: 'Abraham, Abraham;' and he was terrified and said: 'Behold, (here) am I.'" }
+      - { n: "18:11", text: "And I said unto him: 'Lay not thy hand upon the lad, neither do thou anything to him; for now I have shown that thou fearest the Lord, and hast not withheld thy son, thy first-born son, from me.'" }
+      - { n: "18:12", text: "And the prince Mastêmâ was put to shame; and Abraham lifted up his eyes and looked, and, behold a ram caught . . . by his horns, and Abraham went and took the ram and offered it for a burnt-offering in the stead of his son." }
+  "jubilees|18:13":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/18.htm"
+    lines:
+      - { n: "18:13", text: "And Abraham called that place 'The Lord hath seen', so that it is said in the mount the Lord hath seen: that is Mount Sion." }
+  "jubilees|18:17-19":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/18.htm"
+    lines:
+      - { n: "18:17", text: "And Abraham went to his young men, and they arose and went together to Beersheba, and Abraham dwelt by the Well of the Oath." }
+      - { n: "18:18", text: "And he celebrated this festival every year, seven days with joy, and he called it the festival of the Lord according to the seven days during which he went and returned in peace." }
+      - { n: "18:19", text: "And accordingly has it been ordained and written on the heavenly tablets regarding Israel and its seed that they should observe this festival seven days with the joy of festival." }
+  "jubilees|46:11-13":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/46.htm"
+    lines:
+      - { n: "46:11", text: "And the king of Canaan was victorious over the king of Egypt, and he closed the gates of Egypt." }
+      - { n: "46:12", text: "And he devised an evil device against the children of Israel of afflicting them and he said unto the people of Egypt: 'Behold the people of the children of Israel have increased and multiplied more than we." }
+      - { n: "46:13", text: "Come and let us deal wisely with them before they become too many, and let us afflict them with slavery before war come upon us and before they too fight against us; else they will join themselves unto our enemies and get them up out of our land, for their hearts and faces are towards the land of Canaan.'" }
+  "jubilees|47:3-5":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/47.htm"
+    lines:
+      - { n: "47:3", text: "And they cast them in for seven months until the day that thou wast born And thy mother hid thee for three months, and they told regarding her." }
+      - { n: "47:4", text: "And she made an ark for thee, and covered it with pitch and asphalt, and placed it in the flags on the bank of the river, and she placed thee in it seven days, and thy mother came by night and suckled thee, and by day Miriam, thy sister, guarded thee from the birds." }
+      - { n: "47:5", text: "And in those days Tharmuth, the daughter of Pharaoh, came to bathe in the river, and she heard thy voice crying, and she told her maidens to bring thee forth, and they brought thee unto her." }
+  "jubilees|47:10-12":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/47.htm"
+    lines:
+      - { n: "47:10", text: "And thou wast three weeks of years at court until the time when thou didst go forth from the royal court and didst see an Egyptian smiting thy friend who was of the children of Israel, and thou didst slay him and hide him in the sand." }
+      - { n: "47:11", text: "And on the second day thou didst and two of the children of Israel striving together, and thou didst say to him who was doing the wrong: 'Why dost thou smite thy brother?'" }
+      - { n: "47:12", text: "And he was angry and indignant, and said: 'Who made thee a prince and a judge over us? Thinkest thou to kill me as thou killedst the Egyptian yesterday?' And thou didst fear and flee on account of these words." }
+  "jubilees|48:2-4":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/48.htm"
+    lines:
+      - { n: "48:2", text: "And thou thyself knowest what He spake unto thee on Mount Sinai, and what prince Mastêmâ desired to do with thee when thou wast returning into Egypt [on the way when thou didst meet him at the lodging-place]." }
+      - { n: "48:3", text: "Did he not with all his power seek to slay thee and deliver the Egyptians out of thy hand when he saw that thou wast sent to execute judgment and vengeance on the Egyptians?" }
+      - { n: "48:4", text: "And I delivered thee out of his hand, and thou didst perform the signs and wonders which thou wast sent to perform in Egypt against Pharaoh, and against all his house, and against his servants and his people." }
+  "jubilees|48:9-12":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/48.htm"
+    lines:
+      - { n: "48:9", text: "And the prince Mastêmâ stood up against thee, and sought to cast thee into the hands of Pharaoh, and he helped the Egyptian sorcerers, and they stood up and wrought before thee" }
+      - { n: "48:10", text: "the evils indeed we permitted them to work, but the remedies we did not allow to be wrought by their hands." }
+      - { n: "48:11", text: "And the Lord smote them with malignant ulcers, and they were not able to stand, for we destroyed them so that they could not perform a single sign." }
+      - { n: "48:12", text: "And notwithstanding all (these) signs and wonders the prince Mastêmâ was not put to shame because he took courage and cried to the Egyptians to pursue after thee with all the powers of the Egyptians, with their chariots, and with their horses, and with all the hosts of the peoples of Egypt." }
+  "jubilees|48:13-14":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/48.htm"
+    lines:
+      - { n: "48:13", text: "And I stood between the Egyptians and Israel, and we delivered Israel out of his hand, and out of the hand of his people, and the Lord brought them through the midst of the sea as if it were dry land." }
+      - { n: "48:14", text: "And all the peoples whom he brought to pursue after Israel, the Lord our God cast them into the midst of the sea, into the depths of the abyss beneath the children of Israel, even as the people of Egypt had cast their children into the river He took vengeance on 1,000,000 of them, and one thousand strong and energetic men were destroyed on account of one suckling of the children of thy people which they had thrown into the river." }
+  "jubilees|49:2-6":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/49.htm"
+    lines:
+      - { n: "49:2", text: "For on this night -the beginning of the festival and the beginning of the joy- ye were eating the passover in Egypt, when all the powers of Mastêmâ had been let loose to slay all the first-born in the land of Egypt, from the first-born of Pharaoh to the first-born of the captive maid-servant in the mill, and to the cattle." }
+      - { n: "49:3", text: "And this is the sign which the Lord gave them: Into every house on the lintels of which they saw the blood of a lamb of the first year, into (that) house they should not enter to slay, but should pass by (it), that all those should be saved that were in the house because the sign of the blood was on its lintels." }
+      - { n: "49:4", text: "And the powers of the Lord did everything according as the Lord commanded them, and they passed by all the children of Israel, and the plague came not upon them to destroy from amongst them any soul either of cattle, or man, or dog." }
+      - { n: "49:5", text: "And the plague was very grievous in Egypt, and there was no house in Egypt where there was not one dead, and weeping and lamentation." }
+      - { n: "49:6", text: "And all Israel was eating the flesh of the paschal lamb, and drinking the wine, and was lauding, and blessing, and giving thanks to the Lord God of their fathers, and was ready to go forth from under the yoke of Egypt, and from the evil bondage." }
+  "josephus-antiquities|1.13.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.13.1", text: "Now Abraham greatly loved Isaac, as being his only begotten and given to him at the borders of old age, by the favor of God. The child also endeared himself to his parents still more, by the exercise of every virtue, and adhering to his duty to his parents, and being zealous in the worship of God." }
+      - { text: "Abraham also placed his own happiness in this prospect, that, when he should die, he should leave this his son in a safe and secure condition; which accordingly he obtained by the will of God: who being desirous to make an experiment of Abraham's religious disposition towards himself, appeared to him, and enumerated all the blessings he had bestowed on him; how he had made him superior to his enemies; and that his son Isaac, who was the principal part of his present happiness, was derived from him; and he said that he required this son of his as a sacrifice and holy oblation." }
+      - { text: "Accordingly he commanded him to carry him to the mountain Moriah, and to build an altar, and offer him for a burnt-offering upon it for that this would best manifest his religious disposition towards him, if he preferred what was pleasing to God, before the preservation of his own son." }
+  "josephus-antiquities|1.13.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.13.2", text: "Now Abraham thought that it was not right to disobey God in any thing, but that he was obliged to serve him in every circumstance of life, since all creatures that live enjoy their life by his providence, and the kindness he bestows on them. Accordingly he concealed this command of God, and his own intentions about the slaughter of his son, from his wife, as also from every one of his servants, otherwise he should have been hindered from his obedience to God; and he took Isaac, together with two of his servants, and laying what things were necessary for a sacrifice upon an ass, he went away to the mountain." }
+      - { text: "Now the two servants went along with him two days; but on the third day, as soon as he saw the mountain, he left those servants that were with him till then in the plain, and, having his son alone with him, he came to the mountain. It was that mountain upon which king David afterwards built the temple. Now they had brought with them every thing necessary for a sacrifice, excepting the animal that was to be offered only. Now Isaac was twenty-five years old." }
+      - { text: "And as he was building the altar, he asked his father what he was about to offer, since there was no animal there for an oblation : - to which it was answered, \"That God would provide himself an oblation, he being able to make a plentiful provision for men out of what they have not, and to deprive others of what they already have, when they put too much trust therein; that therefore, if God pleased to be present and propitious at this sacrifice, he would provide himself an oblation.\"" }
+  "josephus-antiquities|1.13.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.13.3", text: "As soon as the altar was prepared, and Abraham had laid on the wood, and all things were entirely ready, he said to his son, \"O son, I poured out a vast number of prayers that I might have thee for my son; when thou wast come into the world, there was nothing that could contribute to thy support for which I was not greatly solicitous, nor any thing wherein I thought myself happier than to see thee grown up to man's estate, and that I might leave thee at my death the successor to my dominion; but since it was by God's will that I became thy father, and it is now his will that I relinquish thee, bear this consecration to God with a generous mind; for I resign thee up to God who has thought fit now to require this testimony of honor to himself, on account of the favors he hath conferred on me, in being to me a supporter and defender." }
+      - { text: "Accordingly thou, my son, wilt now die, not in any common way of going out of the world, but sent to God, the Father of all men, beforehand, by thy own father, in the nature of a sacrifice." }
+      - { text: "I suppose he thinks thee worthy to get clear of this world neither by disease, neither by war, nor by any other severe way, by which death usually comes upon men, but so that he will receive thy soul with prayers and holy offices of religion, and will place thee near to himself, and thou wilt there be to me a succorer and supporter in my old age; on which account I principally brought thee up, and thou wilt thereby procure me God for my Comforter instead of thyself.\"" }
+  "josephus-antiquities|1.13.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.13.4", text: "Now Isaac was of such a generous disposition as became the son of such a father, and was pleased with this discourse; and said, \"That he was not worthy to be born at first, if he should reject the determination of God and of his father, and should not resign himself up readily to both their pleasures; since it would have been unjust if he had not obeyed, even if his father alone had so resolved.\" So he went immediately to the altar to be sacrificed." }
+      - { text: "And the deed had been done if God had not opposed it; for he called loudly to Abraham by his name, and forbade him to slay his son; and said, \"It was not out of a desire of human blood that he was commanded to slay his son, nor was he willing that he should be taken away from him whom he had made his father, but to try the temper of his mind, whether he would be obedient to such a command." }
+      - { text: "Since therefore he now was satisfied as to that his alacrity, and the surprising readiness he showed in this his piety, he was delighted in having bestowed such blessings upon him; and that he would not be wanting in all sort of concern about him, and in bestowing other children upon him; and that his son should live to a very great age; that he should live a happy life, and bequeath a large principality to his children, who should be good and legitimate.\"" }
+      - { text: "He foretold also, that his family should increase into many nations and that those patriarchs should leave behind them an everlasting name; that they should obtain the possession of the land of Canaan, and be envied by all men. When God had said this, he produced to them a ram, which did not appear before, for the sacrifice. So Abraham and Isaac receiving each other unexpectedly, and having obtained the promises of such great blessings, embraced one another; and when they had sacrificed, they returned to Sarah, and lived happily together, God affording them his assistance in all things they desired." }
+  "josephus-antiquities|1.14":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.14", text: "Sarah died a little while after, having lived one hundred and twenty-seven years. They buried her in Hebron; the Canaanites publicly allowing them a burying-place; which piece of ground Abraham bought for four hundred shekels, of Ephron, an inhabitant of Hebron. And both Abraham and his descendants built themselves sepulchers in that place." }
+  "josephus-antiquities|2.9.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.9.2", text: "While the affairs of the Hebrews were in this condition, there was this occasion offered itself to the Egyptians, which made them more solicitous for the extinction of our nation. One of those sacred scribes, who are very sagacious in foretelling future events truly, told the king, that about this time there would a child be born to the Israelites, who, if he were reared, would bring the Egyptian dominion low, and would raise the Israelites; that he would excel all men in virtue, and obtain a glory that would be remembered through all ages." }
+      - { text: "Which thing was so feared by the king, that, according to this man's opinion, he commanded that they should cast every male child, which was born to the Israelites, into the river, and destroy it; that besides this, the Egyptian midwives should watch the labors of the Hebrew women, and observe what is born, for those were the women who were enjoined to do the office of midwives to them; and by reason of their relation to the king, would not transgress his commands. He enjoined also, that if any parents should disobey him, and venture to save their male children alive, they and their families should be destroyed." }
+      - { text: "This was a severe affliction indeed to those that suffered it, not only as they were deprived of their sons, and while they were the parents themselves, they were obliged to be subservient to the destruction of their own children, but as it was to be supposed to tend to the extirpation of their nation, while upon the destruction of their children, and their own gradual dissolution, the calamity would become very hard and inconsolable to them. And this was the ill state they were in." }
+      - { text: "But no one can be too hard for the purpose of God, though he contrive ten thousand subtle devices for that end; for this child, whom the sacred scribe foretold, was brought up and concealed from the observers appointed by the king; and he that foretold him did not mistake in the consequences of his preservation, which were brought to pass after the manner following: -" }
+  "josephus-antiquities|2.9.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.9.5", text: "Thermuthis was the king's daughter. She was now diverting herself by the banks of the river; and seeing a cradle borne along by the current, she sent some that could swim, and bid them bring the cradle to her." }
+      - { text: "When those that were sent on this errand came to her with the cradle, and she saw the little child, she was greatly in love with it, on account of its largeness and beauty; for God had taken such great care in the formation of Moses, that he caused him to be thought worthy of bringing up, and providing for, by all those that had taken the most fatal resolutions, on account of the dread of his nativity, for the destruction of the rest of the Hebrew nation." }
+      - { text: "Thermuthis bid them bring her a woman that might afford her breast to the child; yet would not the child admit of her breast, but turned away from it, and did the like to many other women. Now Miriam was by when this happened, not to appear to be there on purpose, but only as staying to see the child; and she said, \"It is in vain that thou, O queen, callest for these women for the nourishing of the child, who are no way of kin to it; but still, if thou wilt order one of the Hebrew women to be brought, perhaps it may admit the breast of one of its own nation.\"" }
+      - { text: "Now since she seemed to speak well, Thermuthis bid her procure such a one, and to bring one of those Hebrew women that gave suck. So when she had such authority given her, she came back and brought the mother, who was known to nobody there. And now the child gladly admitted the breast, and seemed to stick close to it; and so it was, that, at the queen's desire, the nursing of the child was entirely intrusted to the mother." }
+  "josephus-antiquities|2.9.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.9.7", text: "Thermuthis therefore perceiving him to be so remarkable a child, adopted him for her son, having no child of her own. And when one time had carried Moses to her father, she showed him to him, and said she thought to make him her successor, if it should please God she should have no legitimate child of her own; and to him, \"I have brought up a child who is of a divine form, and of a generous mind; and as I have received him from the bounty of the river, in , I thought proper to adopt him my son, and the heir of thy kingdom.\"" }
+      - { text: "And she had said this, she put the infant into her father's hands: so he took him, and hugged him to his breast; and on his daughter's account, in a pleasant way, put his diadem upon his head; but Moses threw it down to the ground, and, in a puerile mood, he wreathed it round, and trod upon his feet, which seemed to bring along with evil presage concerning the kingdom of Egypt." }
+      - { text: "But when the sacred scribe saw this, (he was the person who foretold that his nativity would the dominion of that kingdom low,) he made a violent attempt to kill him; and crying out in a frightful manner, he said, \"This, O king! this child is he of whom God foretold, that if we kill him we shall be in no danger; he himself affords an attestation to the prediction of the same thing, by his trampling upon thy government, and treading upon thy diadem." }
+      - { text: "Take him, therefore, out of the way, and deliver the Egyptians from the fear they are in about him; and deprive the Hebrews of the hope they have of being encouraged by him.\" But Thermuthis prevented him, and snatched the child away. And the king was not hasty to slay him, God himself, whose providence protected Moses, inclining the king to spare him. He was, therefore, educated with great care. So the Hebrews depended on him, and were of good hopes great things would be done by him; but the Egyptians were suspicious of what would follow such his education." }
+      - { text: "Yet because, if Moses had been slain, there was no one, either akin or adopted, that had any oracle on his side for pretending to the crown of Egypt, and likely to be of greater advantage to them, they abstained from killing him." }
+  "josephus-antiquities|2.10.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.10.2", text: "So Moses, at the persuasion both of Thermuthis and the king himself, cheerfully undertook the business: and the sacred scribes of both nations were glad; those of the Egyptians, that they should at once overcome their enemies by his valor, and that by the same piece of management Moses would be slain; but those of the Hebrews, that they should escape from the Egyptians, because Moses was to be their general." }
+      - { text: "But Moses prevented the enemies, and took and led his army before those enemies were apprized of his attacking them; for he did not march by the river, but by land, where he gave a wonderful demonstration of his sagacity; for when the ground was difficult to be passed over, because of the multitude of serpents, (which it produces in vast numbers, and, indeed, is singular in some of those productions, which other countries do not breed, and yet such as are worse than others in power and mischief, and an unusual fierceness of sight, some of which ascend out of the ground unseen, and also fly in the air, and so come upon men at unawares, and do them a mischief,) Moses invented a wonderful stratagem to preserve the army safe, and without hurt; for he made baskets, like unto arks, of sedge, and filled them with ibes, and carried them along with them; which animal is the greatest enemy to serpents imaginable, for they fly from them when they come near them; and as they fly they are caught and devoured by them, as if it were done by the harts; but the ibes are tame creatures, and only enemies to the serpentine kind: but about these ibes I say no more at present, since the Greeks themselves are not unacquainted with this sort of bird." }
+      - { text: "As soon, therefore, as Moses was come to the land which was the breeder of these serpents, he let loose the ibes, and by their means repelled the serpentine kind, and used them for his assistants before the army came upon that ground. When he had therefore proceeded thus on his journey, he came upon the Ethiopians before they expected him; and, joining battle with them, he beat them, and deprived them of the hopes they had of success against the Egyptians, and went on in overthrowing their cities, and indeed made a great slaughter of these Ethiopians." }
+      - { text: "Now when the Egyptian army had once tasted of this prosperous success, by the means of Moses, they did not slacken their diligence, insomuch that the Ethiopians were in danger of being reduced to slavery, and all sorts of destruction; and at length they retired to Saba, which was a royal city of Ethiopia, which Cambyses afterwards named Mero, after the name of his own sister." }
+      - { text: "The place was to be besieged with very great difficulty, since it was both encompassed by the Nile quite round, and the other rivers, Astapus and Astaboras, made it a very difficult thing for such as attempted to pass over them; for the city was situate in a retired place, and was inhabited after the manner of an island, being encompassed with a strong wall, and having the rivers to guard them from their enemies, and having great ramparts between the wall and the rivers, insomuch, that when the waters come with the greatest violence, it can never be drowned; which ramparts make it next to impossible for even such as are gotten over the rivers to take the city." }
+      - { text: "However, while Moses was uneasy at the army's lying idle, (for the enemies durst not come to a battle,) this accident happened: - Tharbis was the daughter of the king of the Ethiopians: she happened to see Moses as he led the army near the walls, and fought with great courage; and admiring the subtility of his undertakings, and believing him to be the author of the Egyptians' success, when they had before despaired of recovering their liberty, and to be the occasion of the great danger the Ethiopians were in, when they had before boasted of their great achievements, she fell deeply in love with him; and upon the prevalency of that passion, sent to him the most faithful of all her servants to discourse with him about their marriage." }
+      - { text: "He thereupon accepted the offer, on condition she would procure the delivering up of the city; and gave her the assurance of an oath to take her to his wife; and that when he had once taken possession of the city, he would not break his oath to her. No sooner was the agreement made, but it took effect immediately; and when Moses had cut off the Ethiopians, he gave thanks to God, and consummated his marriage, and led the Egyptians back to their own land." }
+  "josephus-antiquities|2.11.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.11.1", text: "Now the Egyptians, after they had been preserved by Moses, entertained a hatred to him, and were very eager in compassing their designs against him, as suspecting that he would take occasion, from his good success, to raise a sedition, and bring innovations into Egypt; and told the king he ought to be slain." }
+      - { text: "The king had also some intentions of himself to the same purpose, and this as well out of envy at his glorious expedition at the head of his army, as out of fear of being brought low by him and being instigated by the sacred scribes, he was ready to undertake to kill Moses: but when he had learned beforehand what plots there were against him, he went away privately; and because the public roads were watched, he took his flight through the deserts, and where his enemies could not suspect he would travel; and, though he was destitute of food, he went on, and despised that difficulty courageously; and when he came to the city Midian, which lay upon the Red Sea, and was so denominated from one of Abraham's sons by Keturah, he sat upon a certain well, and rested himself there after his laborious journey, and the affliction he had been in." }
+      - { text: "It was not far from the city, and the time of the day was noon, where he had an occasion offered him by the custom of the country of doing what recommended his virtue, and afforded him an opportunity of bettering his circumstances." }
+  "josephus-antiquities|2.12.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.12.1", text: "NOW Moses, when he had obtained the favor of Jethro, for that was one of the names of Raguel, staid there and fed his flock; but some time afterward, taking his station at the mountain called Sinai, he drove his flocks thither to feed them." }
+      - { text: "Now this is the highest of all the mountains thereabout, and the best for pasturage, the herbage being there good; and it had not been before fed upon, because of the opinion men had that God dwelt there, the shepherds not daring to ascend up to it; and here it was that a wonderful prodigy happened to Moses; for a fire fed upon a thorn bush, yet did the green leaves and the flowers continue untouched, and the fire did not at all consume the fruit branches, although the flame was great and fierce." }
+      - { text: "Moses was aftrighted at this strange sight, as it was to him; but he was still more astonished when the fire uttered a voice, and called to him by name, and spake words to him, by which it signified how bold he had been in venturing to come into a place whither no man had ever come before, because the place was divine; and advised him to remove a great way off from the flame, and to be contented with what he had seen; and though he were himself a good man, and the offspring of great men, yet that he should not pry any further; and he foretold to him, that he should have glory and honor among men, by the blessing of God upon him." }
+      - { text: "He also commanded him to go away thence with confidence to Egypt, in order to his being the commander and conductor of the body of the Hebrews, and to his delivering his own people from the injuries they suffered there: \"For,\" said God, \"they shall inhabit this happy land which your forefather Abraham inhabited, and shall have the enjoyment of all good things.\" But still he enjoined them, when he brought the Hebrews out of the land of Egypt, to come to that place, and to offer sacrifices of thanksgiving there, Such were the divine oracles which were delivered out of the fire." }
+  "josephus-antiquities|2.12.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.12.4", text: "Moses having now seen and heard these wonders that assured him of the truth of these promises of God, had no room left him to disbelieve them: he entreated him to grant him that power when he should be in Egypt; and besought him to vouchsafe him the knowledge of his own name; and since he had heard and seen him, that he would also tell him his name, that when he offered sacrifice he might invoke him by such his name in his oblations." }
+      - { text: "Whereupon God declared to him his holy name, which had never been discovered to men before; concerning which it is not lawful for me to say any more Now these signs accompanied Moses, not then only, but always when he prayed for them: of all which signs he attributed the firmest assent to the fire in the bush; and believing that God would be a gracious supporter to him, he hoped he should be able to deliver his own nation, and bring calamities on the Egyptians." }
+  "josephus-antiquities|2.16.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.16.5", text: "As for myself, I have delivered every part of this history as I found it in the sacred books; nor let any one wonder at the strangeness of the narration if a way were discovered to those men of old time, who were free from the wickedness of the modern ages, whether it happened by the will of God or whether it happened of its own accord; - while, for the sake of those that accompanied Alexander, king of Macedonia, who yet lived, comparatively but a little while ago, the Pamphylian Sea retired and afforded them a passage through itself, had no other way to go;" }
+      - { text: "I mean, when it was the will of God to destroy the monarchy of the Persians: and this is confessed to be true by all that have written about the actions of Alexander. But as to these events, let every one determine as he pleases." }
+  "josephus-antiquities|2.14.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.14.1", text: "BUT when the king despised the words of Moses , and had no regard at all to them, grievous plagues seized the Egyptians; every one of which I will describe, both because no such plagues did ever happen to any other nation as the Egyptians now felt, and because I would demonstrate that Moses did not fail in any one thing that he foretold them; and because it is for the good of mankind, that they may learn this caution - Not to do anything that may displease God, lest he be provoked to wrath, and avenge their iniquities upon them." }
+      - { text: "For the Egyptian river ran with bloody water at the command of God, insomuch that it could not be drunk, and they had no other spring of water neither; for the water was not only of the color of blood, but it brought upon those that ventured to drink of it, great pains and bitter torment. Such was the river to the Egyptians; but it was sweet and fit for drinking to the Hebrews, and no way different from what it naturally used to be." }
+      - { text: "As the king therefore knew not what to do in these surprising circumstances, and was in fear for the Egyptians, he gave the Hebrews leave to go away; but when the plague ceased, he changed his mind again, end would not suffer them to go." }
+  "josephus-antiquities|2.14.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.14.2", text: "But when God saw that he was ungrateful, and upon the ceasing of this calamity would not grow wiser, he sent another plague upon the Egyptians: - An innumerable multitude of frogs consumed the fruit of the ground; the river was also full of them, insomuch that those who drew water had it spoiled by the blood of these animals, as they died in, and were destroyed by, the water; and the country was full of filthy slime, as they were born, and as they died: they also spoiled their vessels in their houses which they used, and were found among what they eat and what they drank, and came in great numbers upon their beds." }
+      - { text: "There was also an ungrateful smell, and a stink arose from them, as they were born, and as they died therein. Now, when the Egyptians were under the oppression of these miseries, the king ordered Moses to take the Hebrews with him, and be gone. Upon which the whole multitude of the frogs vanished away; and both the land and the river returned to their former natures." }
+      - { text: "But as soon as Pharaoh saw the land freed from this plague, he forgot the cause of it, and retained the Hebrews; and, as though he had a mind to try the nature of more such judgments, he would not yet suffer Moses and his people to depart, having granted that liberty rather out of fear than out of any good consideration." }
+  "josephus-antiquities|2.16.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.16.2", text: "When Moses had thus addressed himself to God, he smote the sea with his rod, which parted asunder at the stroke, and receiving those waters into itself, left the ground dry, as a road and a place of flight for the Hebrews. Now when Moses saw this appearance of God, and that the sea went out of its own place, and left dry land, he went first of all into it, and bid the Hebrews to follow him along that divine road, and to rejoice at the danger their enemies that followed them were in; and gave thanks to God for this so surprising a deliverance which appeared from him." }
+  "josephus-antiquities|2.16.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { n: "2.16.3", text: "Now, while these Hebrews made no stay, but went on earnestly, as led by God's presence with them, the Egyptians supposed first that they were distracted, and were going rashly upon manifest destruction. But when they saw that they were going a great way without any harm, and that no obstacle or difficulty fell in their journey, they made haste to pursue them, hoping that the sea would be calm for them also. They put their horse foremost, and went down themselves into the sea." }
+      - { text: "Now the Hebrews, while these were putting on their armor, and therein spending their time, were beforehand with them, and escaped them, and got first over to the land on the other side without any hurt. Whence the others were encouraged, and more courageously pursued them, as hoping no harm would come to them neither: but the Egyptians were not aware that they went into a road made for the Hebrews, and not for others; that this road was made for the deliverance of those in danger, but not for those that were earnest to make use of it for the others' destruction." }
+      - { text: "As soon, therefore, as ever the whole Egyptian army was within it, the sea flowed to its own place, and came down with a torrent raised by storms of wind, and encompassed the Egyptians. Showers of rain also came down from the sky, and dreadful thunders and lightning, with flashes of fire. Thunderbolts also were darted upon them. Nor was there any thing which used to be sent by God upon men, as indications of his wrath, which did not happen at this time, for a dark and dismal night oppressed them." }
+      - { text: "And thus did all these men perish, so that there was not one man left to be a messenger of this calamity to the rest of the Egyptians." }
+  "artapanus|the princess":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). Eusebius is copying Artapanus from an earlier writer."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm"
+    lines:
+      - { text: "He begat a daughter Merris, whom he betrothed to a certain Chenephres, king of the regions above Memphis (for there were at that time many kings in Egypt); and she being barren took a supposititious child from one of the Jews, and called him Mouses (Moses): but by the Greeks he was called, when grown to manhood, Musaeus. 'And this Moses, they said, was the teacher of Orpheus; and when grown up he taught mankind many useful things. For he was the inventor of ships, and machines for laying stones, and Egyptian arms, and engines for drawing water and for war, and invented philosophy." }
+      - { text: "Further he divided the State into thirty-six Nomes, and. appointed the god to be worshipped by each Nome, and the sacred writing for the priests, and their gods were cats, and dogs, and ibises: he also apportioned an especial district for the priests." }
+  "artapanus|the general":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). Eusebius is copying Artapanus from an earlier writer."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm"
+    lines:
+      - { text: "And this Moses, they said, was the teacher of Orpheus; and when grown up he taught mankind many useful things. For he was the inventor of ships, and machines for laying stones, and Egyptian arms, and engines for drawing water and for war, and invented philosophy. Further he divided the State into thirty-six Nomes, and. appointed the god to be worshipped by each Nome, and the sacred writing for the priests, and their gods were cats, and dogs, and ibises: he also apportioned an especial district for the priests. 'All these things he did for the sake of keeping the sovereignty firm and safe for Chenepbres." }
+      - { text: "For previously the multitudes, being under no order, now expelled and now set up kings, often the same persons, but sometimes others. 'For these reasons then Moses was beloved by the multitudes, and being deemed by the priests worthy to be honoured like a god, was named Hermes, because of his interpretation of the Hieroglyphics. 'But when Chenephres perceived the excellence of Moses he envied him, and sought to slay him on some plausible pretext." }
+      - { text: "And so when the Aethiopians invaded Egypt, Chenephres supposed that he had found a convenient opportunity, and sent Moses in command of a force against them, and enrolled the body of husbandmen for him, supposing that through the weakness of his troops he would easily be destroyed by the enemy. 'But Moses with about a hundred thousand of the husbandmen came to the so-called Nome of Hermopolis, and there encamped; and sent generals to pre-occupy the country, who gained remarkable successes in their battles. He adds that the people of Heliopolis say that this war went on for ten years." }
+      - { text: "So Moses, because of the greatness of his army, built a city in this place, and therein consecrated the ibis, because this bird kills the animals that are noxious to man. And he called it Hermes' city. 'Thus then the Aethiopians, though they were enemies, became so fond of Moses, that they even learned from him the custom of circumcision: and not they only, but also all the priests." }
+  "artapanus|the escape":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). Eusebius is copying Artapanus from an earlier writer."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm"
+    lines:
+      - { text: "Then Aaron the brother of Moses, having learned about the plot, advised his brother to flee into Arabia; and he took the advice, and sailed across the Nile from Memphis, intending to escape into Arabia. 'But when Chanethothes was informed of the flight of Moses, he lay in ambush intending to kill him; and when he saw him coming, he drew his sword against him, but Moses was too quick for him, and seized his hand, and drew his sword and slew Chanethothes. 'So he made his escape into Arabia, and lived with Raguel the ruler of the district, having married his daughter." }
+      - { text: "And Raguel wished to make an expedition against the Egyptians in order to restore Moses, and procure the government for his daughter and son-in-law; but Moses prevented it, out of regard for his own nation: and Raguel forbidding him to march against the Arabs, ordered him to plunder Egypt." }
+  "artapanus|the fire":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). Eusebius is copying Artapanus from an earlier writer."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm"
+    lines:
+      - { text: "But Moses prayed to God now at last to put an end to the sufferings of the tribes. And God being propitiated, fire, it is said, suddenly blazed up out of the earth, and went on burning though there was no wood nor any other fuel in the place. And Moses was frightened at the occurrence and took to flight; but a divine voice spake to him, to march against Egypt, and rescue the Jews and lead them into their old country." }
+  "artapanus|the name":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). Eusebius is copying Artapanus from an earlier writer."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm"
+    lines:
+      - { text: "And when the king heard this, he shut him up in prison. But when it was night, all the doors of the prison-house opened of their own accord, and of the guards some died, and some were sunk in sleep, and their weapons broken in pieces. 'So Moses passed out and came to the palace; and finding the doors opened he went in, and the guards here also being sunk in sleep he woke up the king." }
+      - { text: "And he being dismayed at what had happened bade Moses tell him the name of the God who sent him, scoffing at him: but Moses bent down and whispered in his ear, and when the king heard it he fell speechless, but was held fast by Moses and came to life again. 'And he wrote the name in a tablet and sealed it up; and one of the priests who made light of what was written in the tablet was seized with a convulsion and died." }
+  "artapanus|the rod":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). Eusebius is copying Artapanus from an earlier writer."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm"
+    lines:
+      - { text: "Then he went forth a little, and smote the Nile with the rod, and the river became flooded and deluged the whole of Egypt, and it was from that time its inundation began: and the water became stagnant, and stank, and killed all living things in the river, and the people were perishing of thirst. 'But when these wonders had been wrought, the king said that after a month he would let the people go, if Moses would restore the river to its proper state; and he smote the water again with his rod, and checked the stream." }
+      - { text: "When this was done, the king summoned the priests from above Memphis, and said that he would kill them all, and demolish the temples, unless they also would work some wonder. And then they by some witchcraft and incantations made a serpent, and changed the colour of the river. 'And the king, being puffed up with pride at what was done, began to maltreat the Jews with every kind of vengeance and punishment. Then Moses, seeing this, both wrought other signs, and also smote the earth with his rod, and brought up a kind of winged animal to harass the Egyptians, and all their bodies broke out in boils." }
+      - { text: "And as the physicians were unable to heal the sufferers, the Jews thus again gained relief. 'Again Moses by his rod brought up frogs, and besides them locusts and lice. And for this reason the Egyptians dedicate the rod in every temple, and to Isis likewise, because the earth is Isis, and sent up these wonders when smitten by the rod. 'But as the king still persisted in his folly, Moses caused hail and earthquakes by night, so that those who fled from the earthquake were killed by the hail, and those who sought shelter from the hail were destroyed by the earthquakes." }
+      - { text: "And at that time all the houses fell in, and most of the temples." }
+  "artapanus|the sea":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). Eusebius is copying Artapanus from an earlier writer."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm"
+    lines:
+      - { text: "Now the people of Memphis say, that Moses being acquainted with the country waited for the ebb, and took the people across the sea when dry. But the people of Heliopolis say, that the king hastened after them with a great force, having also with him the consecrated animals, because the Jews were carrying off the property which they had borrowed from the Egyptians. 'There came, however, to Moses a divine voice bidding him to smite the sea with the rod [and that it should divide]: and when Moses heard it, he touched the water with the rod, and so the stream divided, and the force passed over by a dry path." }
+      - { text: "But when the Egyptians went in with them and were pursuing them, a fire, it is said, shone out upon them from the front, and the sea overflowed the path again, and the Egyptians were all destroyed by the fire and the flood: but the Jews having escaped this danger spent forty years in the wilderness, God raining down meal for them like millet, similar in colour to snow. And Moses they say was tall and ruddy, with long white hair, and dignified: and he performed these deeds when he was about eighty-nine years old." }
+  "ezekiel-tragedian|the play":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). The start of the first speech, by Moses."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_09_book9.htm"
+    lines:
+      - { text: "\"When Jacob from the land of Canaan down To Egypt came, with threescore souls and ten, He there begat a multitudinous race, Who much endured and long, by wicked men And tyrant's hand to this our day crushed down. For when he saw our people had waxed strong, The king with subtle craft our fathers ruled, And some in making bricks ho sore oppressed, And some in raising heavy stones to build His lofty towers, for their despite contrived. Next he commands that all the Hebrew race Cast every man-child in the Nile's deep flood. And I have often heard my mother tell, How at that time she hid me for three months: Fearing detection then, she wrapped me close In rough attire, and laid me secretly 'Mid the thick rushes by the river's bank. My sister Miriam close at hand kept watch, Till Pharaoh's daughter with her maids came down To bathe her shining limbs in the cool stream. She saw the babe, and straightway took it up, And knew its Hebrew birth." }
+  "against-apion|1.26":
+    edition: "Translation: William Whiston, 1737 (public domain). An extract. Josephus is quoting Manetho."
+    link: "https://pseudepigrapha.com/josephus/apion-1.html"
+    lines:
+      - { n: "1.26", text: "\"This king was desirous to become a spectator of the gods, as had Orus, one of his predecessors in that kingdom, desired the same before him; he also communicated that his desire to his namesake Amenophis, who was the son of Papis, and one that seemed to partake of a divine nature, both as to wisdom and the knowledge of futurities.\"" }
+      - { n: "1.26", text: "Manethe adds, \"how this namesake of his told him that he might see the gods, if he would clear the whole country of the lepers and of the other impure people; that the king was pleased with this injunction, and got together all that had any defect in their bodies out of Egypt; and that their number was eighty thousand; whom he sent to those quarries which are on the east side of the Nile, that they might work in them, and might be separated from the rest of the Egyptians.\"" }
+      - { n: "1.26", text: "He says further, that \"there were some of the learned priests that were polluted with the leprosy; but that still this Amenophis, the wise man and the prophet, was afraid that the gods would be angry at him and at the king, if there should appear to have been violence offered them; who also added this further, [out of his sagacity about futurities,] that certain people would come to the assistance of these polluted wretches, and would conquer Egypt, and keep it in their possession thirteen years; that, however, he durst not tell the king of these things, but that he left a writing behind him about all those matters, and then slew himself, which made the king disconsolate.\"" }
+      - { n: "1.26", text: "After which he writes thus verbatim : \"After those that were sent to work in the quarries had continued in that miserable state for a long while, the king was desired that he would set apart the city Avaris, which was then left desolate of the shepherds, for their habitation and protection; which desire he granted them. Now this city, according to the ancient theology, was Typho's city." }
+      - { n: "1.26", text: "But when these men were gotten into it, and found the place fit for a revolt, they appointed themselves a ruler out of the priests of Hellopolis, whose name was Osarsiph, and they took their oaths that they would be obedient to him in all things. He then, in the first place, made this law for them, That they should neither worship the Egyptian gods, nor should abstain from any one of those sacred animals which they have in the highest esteem, but kill and destroy them all;" }
+      - { text: "He then, in the first place, made this law for them, That they should neither worship the Egyptian gods, nor should abstain from any one of those sacred animals which they have in the highest esteem, but kill and destroy them all; that they should join themselves to nobody but to those that were of this confederacy." }
+      - { text: "[…]" }
+      - { text: "But for the people of Jerusalem, when they came down together with the polluted Egyptians, they treated the men in such a barbarous manner, that those who saw how they subdued the forementioned country, and the horrid wickedness they were guilty of, thought it a most dreadful thing; for they did not only set the cities and villages on fire but were not satisfied till they had been guilty of sacrilege, and destroyed the images of the gods, and used them in roasting those sacred animals that used to be worshipped, and forced the priests and prophets to be the executioners and murderers of those animals, and then ejected them naked out of the country." }
+      - { text: "It was also reported that the priest, who ordained their polity and their laws, was by birth of Hellopolls, and his name Osarsiph, from Osyris, who was the god of Hellopolls; but that when he was gone over to these people, his name was changed, and he was called Moses." }
+  "against-apion|1.28":
+    edition: "Translation: William Whiston, 1737 (public domain). The start of Josephus’ answer."
+    link: "https://pseudepigrapha.com/josephus/apion-1.html"
+    lines:
+      - { n: "1.28", text: "Now, for the first occasion of this fiction, Manetho supposes what is no better than a ridiculous thing; for he says that\" king Amenophis desired to see the gods.\" What gods, I pray, did he desire to see? If he meant the gods whom their laws ordained to be worshipped, the ox, the goat, the crocodile, and the baboon, he saw them already; but for the heavenly gods, how could he see them, and what should occasion this his desire? To be sure? it was because another king before him had already seen them." }
+      - { text: "He had then been informed what sort of gods they were, and after what manner they had been seen, insomuch that he did not stand in need of any new artifice for obtaining this sight. However, the prophet by whose means the king thought to compass his design was a wise man. If so, how came he not to know that such his desire was impossible to be accomplished? for the event did not succeed." }
+      - { text: "And what pretense could there be to suppose that the gods would not be seen by reason of the people's maims in their bodies, or leprosy? for the gods are not angry at the imperfection of bodies, but at wicked practices; and as to eighty thousand lepers, and those in an ill state also, how is it possible to have them gathered together in one day? nay, how came the king not to comply with the prophet? for his injunction was, that those that were maimed should be expelled out of Egypt, while the king only sent them to work in the quarries, as if he were rather in want of laborers, than intended to purge his country." }
+      - { text: "He says further, that\" this prophet slew himself, as foreseeing the anger of the gods, and those events which were to come upon Egypt afterward; and that he left this prediction for the king in writing." }
+  "philo-byblos|El and his son":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). “Kronos” is the Greek name used here for El."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_04_book4.htm"
+    lines:
+      - { text: "It was a custom of the ancients in the great crises of danger for the rulers of a city or nation, in order to avert the general destruction, to give up the most beloved of their children for sacrifice as a ransom to the avenging daemons: and those who were so given up were slain with mystic rites." }
+      - { text: "Kronos, therefore, whom the Phoenicians call El, who was king of the country, and subsequently, after his decease, was deified and changed into the star Saturn, had by a nymph of the same country called Anobret an only-begotten son (whom on this account they called Jeiid, the only-begotten being still so called among the Phoenicians); and when extreme dangers from war had befallen the country, he arrayed his son in royal apparel, and prepared an altar and sacrificed him." }
+  "inana-shukaletuda|the blood":
+    edition: "Translation: Electronic Text Corpus of Sumerian Literature, Oxford. A short extract. “The black-headed people” is what the Sumerians called themselves."
+    link: "https://etcsl.orinst.ox.ac.uk/section1/tr133.htm"
+    lines:
+      - { n: "129-138", text: "She filled the wells of the Land with blood, so it was blood that the irrigated orchards of the Land yielded, it was blood that the slave who went to collect firewood drank, it was blood that the slavegirl who went out to draw water drew, and it was blood that the black-headed people drank. No one knew when this would end. She said: \"I will search everywhere for the man who had intercourse with me\". But nowhere in all the lands could she find the man who had had intercourse with her." }
+  "ugaritic-texts|KTU 1.2":
+    note: "The part of the long poem about Baal in which the Sea, Yam, asks the gods to hand Baal over. The craftsman god Kothar makes two clubs, names them, and Yam is brought down. A cry goes up that Yam is dead and that Baal will be king."
     link: "https://en.wikipedia.org/wiki/Baal_Cycle"

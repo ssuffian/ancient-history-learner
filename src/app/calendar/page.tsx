@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { connection } from "next/server";
+import { Podcasts } from "@/components/torah/Podcasts";
 import { TorahPage } from "@/components/torah/TorahPage";
-import { addDays, daysBetween, holidaysFrom, inDays, longDate, related, shortDate, thisWeek, today, weeksAfter } from "@/lib/torah/calendar";
+import { addDays, daysBetween, holidaysFrom, inDays, longDate, podcastsFor, related, shortDate, thisWeek, today, weeksAfter } from "@/lib/torah/calendar";
 import { loadTorah } from "@/lib/torah/load";
 
 export const metadata: Metadata = { title: "Calendar", description: "This week’s Torah portion and the next holidays, tied to the stories." };
@@ -55,6 +56,8 @@ export default async function CalendarPage() {
           <p className="max-w-2xl font-prose text-xl leading-relaxed">The weekly portion waits for <Link href={`/calendar/${now.holiday.holiday}`} className={LINK}>{holiday(now.holiday.holiday).name}</Link>, which has readings of its own.</p>
         ) : <p>No reading is listed for this week.</p>}
       </section>
+
+      <Podcasts episodes={podcastsFor(torah, now.week ? { portions: now.week.portions } : { holidays: now.holiday ? [now.holiday.holiday] : [] })} />
 
       <section aria-labelledby="holidays" className="space-y-4">
         <h2 id="holidays" className={H2}>Holidays coming up</h2>

@@ -6,7 +6,7 @@ import { loadTorah } from "@/lib/torah/load";
 import type { Torah } from "@/lib/torah/schema";
 
 const empty = (): Torah => ({
-  works: [], glossary: [], stories: [], later: [], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [], portions: [], holidays: [], calendar: { source: "", weeks: [], holidays: [] },
+  works: [], glossary: [], podcasts: [], stories: [], later: [], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [], portions: [], holidays: [], calendar: { source: "", weeks: [], holidays: [] },
 });
 const person = (id: string, extra: object = {}) => ({
   id, name: id, gender: "m" as const, partners: [], halfOf: [], cites: [{ sourceId: "gen", locus: "Gen 5:3" }], ...extra,

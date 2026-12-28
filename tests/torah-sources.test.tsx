@@ -13,9 +13,12 @@ import { setVoice } from "@/lib/torah/voice-store";
 
 let data: Awaited<ReturnType<typeof torahPageData>>;
 let flood: ReadyStory;
+/** The stories told by a cast at every step. */
+let full: ReadyStory[];
 beforeAll(async () => {
   data = await torahPageData();
   flood = data.torah.stories.find((s) => s.id === "the-flood") as ReadyStory;
+  full = data.torah.stories.filter((s) => s.status === "ready" && s.cast.length > 0) as ReadyStory[];
 });
 afterEach(() => { cleanup(); act(() => setVoice("all")); vi.unstubAllGlobals(); });
 
@@ -42,8 +45,8 @@ describe("source passages", () => {
     expect(passages["quran|Q 11:44"].lines[0].text).toMatch(/Al-Judi/);
   });
 
-  it("describes every source the Flood uses", async () => {
-    const only = { ...data.torah, works: data.torah.works, stories: [flood], people: [], names: [], neighbors: [], questions: [], tellers: [], places: [], portions: [], holidays: [] };
+  it("describes every source the full stories use", async () => {
+    const only = { ...data.torah, works: data.torah.works, stories: full, people: [], names: [], neighbors: [], questions: [], tellers: [], places: [], portions: [], holidays: [] };
     const { about } = await loadPassages();
     for (const c of citedPassages(only)) {
       const { sourceId } = parseCite(c);
@@ -84,10 +87,11 @@ describe("sources with no words here", () => {
 });
 
 describe("the two accounts", () => {
-  it("covers Genesis 6:5–9:17 once, in order, with nothing left out", async () => {
+  it.each(["the-flood", "out-of-egypt"])("covers the text of %s once, in order, with nothing left out", async (id) => {
     const { passages } = await loadPassages();
-    const text = flood.strands!.text.flatMap((c) => passages[`${c.sourceId}|${c.locus}`].lines.map((l) => l.text)).join(" ");
-    const runs = (await storyRuns(flood))!;
+    const story = full.find((s) => s.id === id)!;
+    const text = story.strands!.text.flatMap((c) => passages[`${c.sourceId}|${c.locus}`].lines.map((l) => l.text)).join(" ");
+    const runs = (await storyRuns(story))!;
     expect(runs.flatMap((r) => r.lines.map((l) => l.text)).join(" ")).toBe(text);
   });
 
@@ -137,12 +141,13 @@ describe("the story map", () => {
   });
 
   it("gives every step its own place or says where the reader is", () => {
-    for (const s of flood.scenes) expect(s.where, s.title).toBeTruthy();
-    for (const s of flood.scenes) for (const a of s.accounts) {
+    expect(full.map((s) => s.id)).toEqual(["the-flood", "the-binding-of-isaac", "out-of-egypt"]);
+    for (const story of full) for (const s of story.scenes) expect(s.where, s.title).toBeTruthy();
+    for (const story of full) for (const s of story.scenes) for (const a of s.accounts) {
       expect(a.text.split(/\s+/).length, a.title).toBeLessThanOrEqual(75);
       expect(a.matters, a.title).toBeTruthy();
       expect(a.more!.telling.join(" ").split(/\s+/).length, a.title).toBeGreaterThanOrEqual(60);
-      if (a.place) expect(flood.places, a.title).toContain(a.place);
+      if (a.place) expect(story.places, a.title).toContain(a.place);
     }
   });
 });

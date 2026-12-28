@@ -57,7 +57,7 @@ describe("the tellers of the Flood", () => {
 
   it("says what the older stories are", () => {
     const account = flood.scenes[0].accounts.find((a) => a.title === "A piece of something older")!;
-    render(<AccountMore account={account} sources={data.sources} works={data.torah.works} />);
+    render(<AccountMore account={account} book="Genesis" sources={data.sources} works={data.torah.works} />);
     fireEvent.click(screen.getByRole("button", { name: /Read more/ }));
     const box = screen.getByRole("dialog", { name: account.title });
     fireEvent.click(within(box).getByRole("button", { name: "The Catalogue of Women" }));

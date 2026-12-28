@@ -252,6 +252,12 @@ export const Holiday = z.object({
   stories: z.array(z.string()).default([]), portions: z.array(z.string()).default([]), questions: z.array(z.string()).default([]),
 });
 export type Holiday = z.infer<typeof Holiday>;
+/** An episode of Data Over Dogma, and what it can be read beside. */
+export const Podcast = z.object({
+  title: z.string(), date: z.iso.date(), minutes: z.number().int().positive(), url: z.url(), about: z.string(),
+  portions: z.array(z.string()).default([]), holidays: z.array(z.string()).default([]), stories: z.array(z.string()).default([]),
+});
+export type Podcast = z.infer<typeof Podcast>;
 export const Calendar = z.object({
   source: z.string(),
   weeks: z.array(z.object({ date: z.iso.date(), portions: z.array(z.string()).min(1).max(2), reading: z.string(), haftarah: z.string(), special: z.string().optional() })),
@@ -260,6 +266,7 @@ export const Calendar = z.object({
 export type Calendar = z.infer<typeof Calendar>;
 
 export interface Torah {
+  podcasts: Podcast[];
   works: Work[];
   glossary: Word[];
   portions: Portion[];

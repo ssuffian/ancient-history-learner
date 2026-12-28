@@ -29,7 +29,7 @@ export function WhenWhereNav({ stories, periods, story, period }: {
           {stories.map((s) => (
             <li key={s.id}>
               {s.status === "ready"
-                ? <Choice href={`/when-where?story=${s.id}`} on={s.id === story} label={s.title} />
+                ? <Choice href={`/when-where/${s.id}`} on={s.id === story} label={s.title} />
                 : <span title="Not written yet" className={cn(chip, "border-dashed border-[var(--limestone-line)] text-foreground/65")}>{s.title}<span className="sr-only"> (not written yet)</span></span>}
             </li>
           ))}
@@ -38,7 +38,7 @@ export function WhenWhereNav({ stories, periods, story, period }: {
       <nav aria-labelledby="pick-period" className="space-y-2">
         <h2 id="pick-period" className="eyebrow">A period of history, to 70 CE</h2>
         <ol className="flex flex-wrap gap-2">
-          {periods.map((p) => <li key={p.id}><Choice href={`/when-where?period=${p.id}`} on={p.id === period} label={p.title} /></li>)}
+          {periods.map((p) => <li key={p.id}><Choice href={`/when-where/${p.id}`} on={p.id === period} label={p.title} /></li>)}
         </ol>
       </nav>
     </div>

@@ -45,7 +45,7 @@ describe("buildSearchIndex", () => {
     });
     expect(byId.get("test-era")).toMatchObject({
       type: "era",
-      href: "/when-where?period=test-era",
+      href: "/when-where/test-era",
       name: "The Testing Era",
     });
   });

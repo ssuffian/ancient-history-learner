@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils";
 export function EraChip({ era, className }: { era: EraRef; className?: string }) {
   return (
     <Link
-      href={`/when-where?period=${era.id}`}
+      href={`/when-where/${era.id}`}
       data-dating={era.dating}
       className={cn(
         "inline-flex items-center rounded-sm border px-2 py-0.5 text-xs transition-colors",

@@ -83,7 +83,7 @@ export function StoryTimeline({ story, works, sources }: { story: ReadyStory; wo
             <p className={eyebrow}>On the timeline</p>
             {entries(seen(timeline.set))}
           </div>
-          <Link href={`/when-where?story=${story.id}`} className="inline-block text-lapis underline underline-offset-2">See who was alive and what else was happening</Link>
+          <Link href={`/when-where/${story.id}`} className="inline-block text-lapis underline underline-offset-2">See who was alive and what else was happening</Link>
         </>
       ),
     },

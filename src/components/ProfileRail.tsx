@@ -61,7 +61,7 @@ export function ProfileRail({
           {/* Events-only: this CTA (and, above, the section wrapper itself) renders even when miniTimeline is empty — the other three profile types gate the whole section on non-empty content instead. */}
           {meanwhile && (
             <Link
-              href={`/when-where?period=${meanwhile}`}
+              href={`/when-where/${meanwhile}`}
               className="mt-4 inline-flex items-center gap-1 font-prose text-sm text-lapis underline underline-offset-2"
             >
               Meanwhile, elsewhere →

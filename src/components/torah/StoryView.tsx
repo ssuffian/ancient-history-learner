@@ -52,7 +52,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
             {story.who.map((w) => (
               <div key={w.name}>
                 <dt className="inline font-semibold">
-                  {w.person ? <Link href={`/tree?person=${w.person}`} className="text-lapis underline underline-offset-2">{w.name}</Link> : w.name}
+                  {w.person ? <Link href={`/tree/${w.person}`} className="text-lapis underline underline-offset-2">{w.name}</Link> : w.name}
                 </dt>{" "}
                 <dd className="inline text-foreground/80">{w.role}</dd>
               </div>

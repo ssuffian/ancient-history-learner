@@ -58,7 +58,7 @@ export function entityCrumbs(name: string, primaryEra?: EraRef): Crumb[] {
     return [
       { label: "Home", href: "/" },
       { label: "When & where", href: "/when-where" },
-      { label: primaryEra.title, href: `/when-where?period=${primaryEra.id}` },
+      { label: primaryEra.title, href: `/when-where/${primaryEra.id}` },
       { label: name },
     ];
   }

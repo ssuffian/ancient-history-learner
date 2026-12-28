@@ -79,9 +79,9 @@ describe("Who’s telling it?", () => {
 
   it("puts the voice back in the address after a link drops it", async () => {
     const next = await open("?person=jacob&voice=jewish");
-    window.history.replaceState(null, "", "/tree?person=joseph");
+    window.history.replaceState(null, "", "/tree/joseph");
     next();
-    expect(window.location.search).toBe("?person=joseph&voice=jewish");
+    expect(window.location.search).toBe("?voice=jewish");
   });
 
   it("says so when the chosen voice has nothing", async () => {

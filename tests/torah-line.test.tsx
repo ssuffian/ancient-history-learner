@@ -103,7 +103,7 @@ describe("retired pages", () => {
   });
   it("leave search pointing at the periods", () => {
     const docs = buildSearchIndex(data.kb, graph, data.torah);
-    expect(docs.find((d) => d.id === "judges")!.href).toBe("/when-where?period=judges");
+    expect(docs.find((d) => d.id === "judges")!.href).toBe("/when-where/judges");
   });
 });
 

@@ -5,13 +5,14 @@
   "scripts": {
     "dev": "next dev",
     "build": "npm run lint:kb && next build",
-    "start": "next start",
+    "start": "wrangler dev",
     "lint": "eslint",
     "lint:kb": "tsx scripts/lint-kb.ts",
     "export:rdf": "tsx scripts/compile-rdf.ts",
     "build:projections": "tsx scripts/build-projections.ts",
     "fetch:passages": "tsx scripts/fetch-passages.ts",
-    "test": "vitest run"
+    "test": "vitest run",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",
@@ -50,6 +51,7 @@
     "tailwindcss": "^4",
     "tsx": "^4.23.0",
     "typescript": "^5",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.10",
+    "wrangler": "^4.177.0"
   }
 }

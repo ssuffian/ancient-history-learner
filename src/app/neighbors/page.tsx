@@ -23,7 +23,7 @@ export default async function NeighborsPage() {
             </div>
             <Positions items={n.says.map((x) => (x.voice === "neighbors" ? { ...x, from: n.name } : x))} sources={sources} />
             <p className="flex flex-wrap gap-x-6 gap-y-1 text-sm">
-              {n.ancestor && <span>Ancestor: <Link href={`/tree?person=${n.ancestor}`} className="text-lapis underline underline-offset-2">{person(n.ancestor).name}</Link></span>}
+              {n.ancestor && <span>Ancestor: <Link href={`/tree/${n.ancestor}`} className="text-lapis underline underline-offset-2">{person(n.ancestor).name}</Link></span>}
               {torah.stories.filter((s) => n.stories.includes(s.id)).map((s) =>
                 s.status === "ready"
                   ? <Link key={s.id} href={`/stories/${s.id}`} className="text-lapis underline underline-offset-2">{s.title}</Link>

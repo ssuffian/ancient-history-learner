@@ -2,18 +2,24 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Words } from "@/components/torah/Words";
 import { notFound } from "next/navigation";
-import { connection } from "next/server";
 import type { ReactNode } from "react";
 import { Cites } from "@/components/torah/Cites";
+import { NextTime } from "@/components/torah/NextTime";
 import { Podcasts } from "@/components/torah/Podcasts";
 import { TorahPage } from "@/components/torah/TorahPage";
-import { addDays, holidaysFrom, longDate, podcastsFor, related, today } from "@/lib/torah/calendar";
+import { podcastsFor, related, today } from "@/lib/torah/calendar";
 import { loadTorah } from "@/lib/torah/load";
 import { torahPageData } from "@/lib/torah/page-data";
 
 type Props = { params: Promise<{ id: string }> };
+export const dynamicParams = false;
 const LINK = "text-lapis underline underline-offset-2";
 const H2 = "font-display text-2xl font-semibold tracking-tight";
+
+export async function generateStaticParams() {
+  const torah = await loadTorah();
+  return [...torah.portions, ...torah.holidays].map((x) => ({ id: x.id }));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
@@ -30,17 +36,12 @@ const Row = ({ label, children }: { label: string; children: ReactNode }) => (
 );
 
 export default async function ReadingPage({ params }: Props) {
-  await connection();
   const { id } = await params;
   const { torah, kb, sources } = await torahPageData();
   const portion = torah.portions.find((p) => p.id === id);
   const holiday = torah.holidays.find((h) => h.id === id);
   const r = portion ?? holiday;
   if (!r) notFound();
-  const day = today();
-
-  const week = portion && torah.calendar.weeks.find((w) => w.date >= day && w.portions.includes(id));
-  const next = holiday && holidaysFrom(torah.calendar, day).find((h) => h.holiday === id);
   const found = portion && related(torah, portion.reading);
   const stories = found?.stories ?? torah.stories.filter((s) => holiday!.stories.includes(s.id));
   const later = holiday ? holiday.stories.flatMap((s) => (torah.stories.some((x) => x.id === s) ? [] : [kb.stories.get(s)!.story])) : [];
@@ -55,13 +56,17 @@ export default async function ReadingPage({ params }: Props) {
         <div><dt className="eyebrow">The name</dt><dd><span lang="he" dir="rtl" className="text-xl">{r.hebrew}</span><br />“{r.means}”</dd></div>
         <div>
           <dt className="eyebrow">{portion ? "The reading" : "Every year"}</dt>
-          <dd>{portion ? <a href={`https://www.sefaria.org/${portion.reading.replace(/ /g, "_").replace(/:/g, ".")}?lang=bi`} className={LINK}>{portion.reading}</a> : holiday!.when}
-            {week && <span className="block text-sm text-foreground/70">With {week.haftarah} from the Prophets</span>}</dd>
+          <dd>{portion ? <a href={`https://www.sefaria.org/${portion.reading.replace(/ /g, "_").replace(/:/g, ".")}?lang=bi`} className={LINK}>{portion.reading}</a> : holiday!.when}</dd>
         </div>
         <div>
           <dt className="eyebrow">Next time</dt>
-          <dd>{week ? longDate(week.date) : next ? <>Sundown on {longDate(addDays(next.start, -1))}</> : id === "vezot-haberachah" ? <>On <Link href="/calendar/simchat-torah" className={LINK}>Simchat Torah</Link></> : "Not in the dates kept here"}
-            {week && week.portions.length > 1 && <span className="block text-sm text-foreground/70">Read together with {torah.portions.filter((p) => p.id !== id && week.portions.includes(p.id)).map((p) => <Link key={p.id} href={`/calendar/${p.id}`} className={LINK}>{p.name}</Link>)}</span>}</dd>
+          <dd><NextTime
+            id={id}
+            built={today()}
+            weeks={torah.calendar.weeks.filter((w) => w.portions.includes(id))}
+            holidays={torah.calendar.holidays.filter((h) => h.holiday === id)}
+            names={Object.fromEntries(torah.portions.map((p) => [p.id, p.name]))}
+          /></dd>
         </div>
       </dl>
 
@@ -101,7 +106,7 @@ export default async function ReadingPage({ params }: Props) {
               {later.map((s) => <span key={s.id} className="w-full"><Link href={`/stories/${s.id}`} className={`${LINK} font-medium`}>{s.title}</Link>. {s.hook}</span>)}
             </Row>
           )}
-          {found && found.people.length > 0 && <Row label="People">{found.people.map((p) => <Link key={p.id} href={`/tree?person=${p.id}`} className={LINK}>{p.name}</Link>)}</Row>}
+          {found && found.people.length > 0 && <Row label="People">{found.people.map((p) => <Link key={p.id} href={`/tree/${p.id}`} className={LINK}>{p.name}</Link>)}</Row>}
           {found && found.names.length > 0 && <Row label="Names explained">{found.names.map((n) => <Link key={n.id} href={`/names#${n.id}`} className={LINK}>{n.name}</Link>)}</Row>}
           {found && found.neighbors.length > 0 && <Row label="Neighbors">{found.neighbors.map((n) => <Link key={n.id} href={`/neighbors#${n.id}`} className={LINK}>{n.name}</Link>)}</Row>}
           {questions.length > 0 && <Row label="Open questions">{questions.map((q) => <Link key={q.id} href={`/questions/${q.id}`} className={LINK}>{q.question}</Link>)}</Row>}

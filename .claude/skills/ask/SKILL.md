@@ -9,7 +9,7 @@ The user asked a historical question. Your job is NOT just to answer it in chat 
 
 ## The contract
 
-1. **Check what the KB already answers.** Load the corpus (`content/**`) and projections (`npx tsx scripts/build-projections.ts`, or read `src/lib/projections/build.ts` helpers). If existing entities/claims already answer the question, say so, cite them (ids + view links like `/when-where?period=<era id>`, `/stories/<id>`), and STOP — do not author duplicates.
+1. **Check what the KB already answers.** Load the corpus (`content/**`) and projections (`npx tsx scripts/build-projections.ts`, or read `src/lib/projections/build.ts` helpers). If existing entities/claims already answer the question, say so, cite them (ids + view links like `/when-where/<era id>`, `/stories/<id>`), and STOP — do not author duplicates.
 
 2. **Research the gap.** Use WebSearch/WebFetch. Prefer the open corpora this project has vetted (see `docs/` research notes): Pleiades (place ids), Wikidata (entity ids), Oracc/RINAP (Assyrian/Babylonian inscriptions), Sefaria (Jewish texts), OpenBible (geodata). Verify every external id against its source before recording it — a wrong id is worse than none. Where scholarship disputes the answer, collect BOTH positions with their holders.
 
@@ -30,7 +30,7 @@ The user asked a historical question. Your job is NOT just to answer it in chat 
 5. **Hand off for review.** Leave the changes UNCOMMITTED (the human reviews content as a git diff — this is the project's review workflow) unless the user explicitly asks you to commit. Then report:
    - The direct answer to the question (with the honest uncertainty).
    - What you added/changed (entities, claims, sources, agents) and why.
-   - Where it now lives on the site: which periods (`/when-where?period=<era id>`), profiles, and stories now answer the question.
+   - Where it now lives on the site: which periods (`/when-where/<era id>`), profiles, and stories now answer the question.
    - Any external ids added, each with the URL you verified it against.
 
 ## Questions about the Torah (Genesis to Deuteronomy)

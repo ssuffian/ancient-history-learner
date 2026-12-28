@@ -51,7 +51,7 @@ describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page
     expect(within(count).getByText(story.torahTime.label)).toBeTruthy();
     expect(story.torahTime.label).not.toMatch(/BCE/);
     expect(within(history).getByText(story.history.label)).toBeTruthy();
-    expect(within(set).getByRole("link", { name: /who was alive/ }).getAttribute("href")).toBe(`/when-where?story=${id}`);
+    expect(within(set).getByRole("link", { name: /who was alive/ }).getAttribute("href")).toBe(`/when-where/${id}`);
     const wrote = openRow(`${story.reference.split(" ")[0]} is written`);
     expect(within(wrote).getByRole("link", { name: /Who might have written it/ }).getAttribute("href")).toBe("#written");
     for (const m of story.cast) openRow(m.name);
@@ -112,7 +112,7 @@ describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page
     open(id);
     const hrefs = [...document.querySelectorAll("a")].map((a) => a.getAttribute("href")!);
     const ready = new Set(torah.stories.filter((s) => s.status === "ready").map((s) => `/stories/${s.id}`));
-    expect(hrefs.some((h) => h.startsWith("/tree?person="))).toBe(true);
+    expect(hrefs.some((h) => h.startsWith("/tree/"))).toBe(true);
     for (const h of hrefs.filter((x) => x.startsWith("/stories/"))) expect(ready).toContain(h);
   });
 

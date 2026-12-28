@@ -1,5 +1,5 @@
 /**
- * The "peek" projection: a compact mini-profile served by `/peek/[id]` and
+ * The "peek" projection: a compact mini-profile served as `/peek/<id>.json` and
  * rendered inside the PeekDrawer. Pure (KnowledgeBase + Graph in, plain JSON
  * out), deterministic, and works for every entity type — person, people,
  * place, event, and deity.

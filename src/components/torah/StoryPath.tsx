@@ -9,7 +9,7 @@ export function StoryPath({ groups }: { groups: LineGroup[] }) {
         <section key={g.id} id={g.id} aria-labelledby={`g-${g.id}`} className="grid scroll-mt-6 gap-4 lg:grid-cols-[12rem_minmax(0,1fr)]">
           <div>
             <h2 id={`g-${g.id}`} className="font-display text-xl font-semibold">{g.label}</h2>
-            {g.note && <p className="text-sm text-foreground/70">{g.note} <Link href={`/when-where?period=${g.id}`} className="block text-lapis underline underline-offset-2">About this time</Link></p>}
+            {g.note && <p className="text-sm text-foreground/70">{g.note} <Link href={`/when-where/${g.id}`} className="block text-lapis underline underline-offset-2">About this time</Link></p>}
           </div>
           <ol className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
             {g.stories.map((s) => {

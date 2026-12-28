@@ -35,7 +35,7 @@ describe("Breadcrumbs", () => {
     const crumbs = entityCrumbs("David", era);
     expect(crumbs.map((c) => c.label)).toEqual(["Home", "When & where", "United Monarchy", "David"]);
     expect(crumbs[1].href).toBe("/when-where");
-    expect(crumbs[2].href).toBe("/when-where?period=united-monarchy");
+    expect(crumbs[2].href).toBe("/when-where/united-monarchy");
     // Last crumb (the entity) is unlinked.
     expect(crumbs[3].href).toBeUndefined();
   });
@@ -76,7 +76,7 @@ describe("TimeStrip", () => {
     const html = renderToStaticMarkup(<TimeStrip context={ctx} graph={g} />);
     // Era chip.
     expect(html).toContain("United Monarchy");
-    expect(html).toContain('href="/when-where?period=united-monarchy"');
+    expect(html).toContain('href="/when-where/united-monarchy"');
     // Anchor delta prose (computed, not a claim — plain text, no badge).
     expect(html).toContain("~1010 years before Jesus");
     // Contemporary.

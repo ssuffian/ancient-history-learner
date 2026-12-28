@@ -3,9 +3,9 @@ import path from "node:path";
 import { cache } from "react";
 import * as yaml from "js-yaml";
 import { z } from "zod";
-import { citeHref, citeKey, citeLabel, parseCite } from "./cite";
+import { citeHref, citeKey, citeLabel, parseCite, type Cite } from "./cite";
 import type { Source } from "../schema";
-import type { ReadyStory } from "./schema";
+import type { ReadyStory, Torah } from "./schema";
 import { strandRuns } from "./strands";
 
 const Line = z.object({
@@ -66,6 +66,20 @@ export const loadPassages = cache(async (root: string = process.cwd()) => {
     passages: { ...z.record(z.string(), Passage).parse(JSON.parse(fetched)), ...byHand.passages },
   };
 });
+
+/** Every citation anywhere in the Torah content, once each. */
+export function everyCite(torah: Torah): string[] {
+  const found = new Set<string>();
+  const walk = (x: unknown) => {
+    if (Array.isArray(x)) x.forEach(walk);
+    else if (x && typeof x === "object") {
+      if ("sourceId" in x) found.add(citeKey(x as Cite));
+      Object.values(x).forEach(walk);
+    }
+  };
+  walk(torah);
+  return [...found];
+}
 
 const site = (url: string) => new URL(url).hostname.replace(/^www\./, "");
 

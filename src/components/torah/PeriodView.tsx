@@ -121,8 +121,8 @@ export function PeriodView({ period: p, essay }: { period: Period; essay?: React
       )}
 
       <nav aria-label="Before and after" className="grid grid-cols-2 gap-6 border-t border-[var(--limestone-line)] pt-6">
-        {p.prev ? <Link href={`/when-where?period=${p.prev.id}`} className="text-lapis hover:underline"><span className="eyebrow block">Before</span><span className="font-display text-lg font-semibold">{p.prev.title}</span></Link> : <span />}
-        {p.next && <Link href={`/when-where?period=${p.next.id}`} className="text-right text-lapis hover:underline"><span className="eyebrow block">Next</span><span className="font-display text-lg font-semibold">{p.next.title}</span></Link>}
+        {p.prev ? <Link href={`/when-where/${p.prev.id}`} className="text-lapis hover:underline"><span className="eyebrow block">Before</span><span className="font-display text-lg font-semibold">{p.prev.title}</span></Link> : <span />}
+        {p.next && <Link href={`/when-where/${p.next.id}`} className="text-right text-lapis hover:underline"><span className="eyebrow block">Next</span><span className="font-display text-lg font-semibold">{p.next.title}</span></Link>}
       </nav>
     </div>
   );

@@ -30,7 +30,16 @@ To add a story, copy a file in `content/torah/stories/`, and remove that story's
 ```bash
 npm test             # unit tests
 npm run lint:kb      # every reference and citation resolves
-npm run build
+npm run build        # writes the whole site to out/
+npm start            # serves out/ the way Cloudflare does
+```
+
+## Put it online
+
+The site is plain files, served by Cloudflare. There is no server code: anything that depends on the date runs in the reader's browser.
+
+```bash
+npm run deploy
 ```
 
 `node scripts/build-near-east.mjs <folder>` rebuilds the map outlines from Natural Earth data. You only need it to change the area the map covers.

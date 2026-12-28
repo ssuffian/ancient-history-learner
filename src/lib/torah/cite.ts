@@ -8,6 +8,9 @@ export function parseCite(raw: string): Cite {
 /** The same citation as written in the content; it is also the key of its passage. */
 export const citeKey = (c: Cite) => (c.locus ? `${c.sourceId}|${c.locus}` : c.sourceId);
 
+/** The file that holds a passage's words. Characters that are unsafe in an address become their code: "gen|Gen 6:9" is "gen_7c_Gen_20_6_3a_9.json". */
+export const passageFile = (cite: string) => `${cite.replace(/[^A-Za-z0-9-]/gu, (c) => `_${c.codePointAt(0)!.toString(16)}_`)}.json`;
+
 /** Hebrew Bible books, spelled as Sefaria spells them. */
 export const HEBREW: Record<string, string> = {
   gen: "Genesis", exod: "Exodus", lev: "Leviticus", num: "Numbers", deut: "Deuteronomy", josh: "Joshua",

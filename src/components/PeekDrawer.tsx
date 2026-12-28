@@ -5,7 +5,7 @@ import { Drawer } from "./Drawer";
 import type { Peek } from "@/lib/projections/peek";
 
 /**
- * A mini-profile inside the basalt {@link Drawer}, fetched from `/peek/[id]`
+ * A mini-profile inside the basalt {@link Drawer}, fetched from `/peek/<id>.json`
  * the first time it opens. Statement-first: tagline, summary, era chips, the
  * top connections and stories, then a footer link out to the full profile.
  * All content sits on the drawer's dark surface, so text runs in limestone.
@@ -33,7 +33,7 @@ export function PeekDrawer({
     requested.current = true;
     // No abort-on-close: the component stays mounted behind its link, so a
     // late resolution just fills the cache for the next open.
-    fetch(`/peek/${encodeURIComponent(id)}`)
+    fetch(`/peek/${id}.json`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((data: Peek) => setPeek(data))
       .catch(() => setFailed(true));

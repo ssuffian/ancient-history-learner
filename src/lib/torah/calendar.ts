@@ -52,7 +52,7 @@ export function readWhen(torah: Torah, story: string) {
 }
 
 /** Podcast episodes on a weekly portion, a holiday or a story, newest first. */
-export const podcastsFor = (torah: Torah, on: { portions?: string[]; holidays?: string[]; story?: string }) =>
+export const podcastsFor = (torah: Pick<Torah, "podcasts">, on: { portions?: string[]; holidays?: string[]; story?: string }) =>
   torah.podcasts
     .filter((p) => p.portions.some((x) => on.portions?.includes(x)) || p.holidays.some((x) => on.holidays?.includes(x)) || (on.story !== undefined && p.stories.includes(on.story)))
     .sort((a, b) => b.date.localeCompare(a.date));
@@ -66,7 +66,7 @@ export const longDate = (iso: string) =>
 export const shortDate = (iso: string) =>
   new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(at(iso));
 
-/** Today where the server is, as a calendar date. */
+/** Today where the code runs, as a calendar date. */
 export function today(now = new Date()): string {
   return [now.getFullYear(), String(now.getMonth() + 1).padStart(2, "0"), String(now.getDate()).padStart(2, "0")].join("-");
 }

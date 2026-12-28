@@ -30,7 +30,7 @@ function life(p: TorahPerson): string | undefined {
 function PersonLink({ p, className }: { p: TorahPerson; className?: string }) {
   return (
     <Link
-      href={`/tree?person=${p.id}`}
+      href={`/tree/${p.id}`}
       scroll={false}
       className={cn(
         "inline-flex min-h-10 items-center rounded-sm border border-[var(--limestone-line)] bg-card px-3 text-[0.95rem] font-medium text-foreground transition-colors hover:border-lapis",
@@ -78,7 +78,7 @@ export function TreeView({ data, personId }: { data: TreeData; personId?: string
                 {i > 0 && <span aria-hidden>›</span>}
                 {p.id === me.id
                   ? <span aria-current="true" className="font-semibold text-foreground">{p.name}</span>
-                  : <Link href={`/tree?person=${p.id}`} scroll={false} className="py-1 hover:text-foreground hover:underline">{p.name}</Link>}
+                  : <Link href={`/tree/${p.id}`} scroll={false} className="py-1 hover:text-foreground hover:underline">{p.name}</Link>}
               </li>
             ))}
           </ol>

@@ -72,7 +72,7 @@ export function buildSearchIndex(kb: KnowledgeBase, graph: Graph, torah?: Torah)
   for (const { era } of kb.eras.values()) {
     docs.push({
       id: era.id,
-      href: `/when-where?period=${era.id}`,
+      href: `/when-where/${era.id}`,
       name: era.title,
       aka: [],
       type: "era",
@@ -85,7 +85,7 @@ export function buildSearchIndex(kb: KnowledgeBase, graph: Graph, torah?: Torah)
     const known = new Set(docs.map((d) => d.id));
     for (const p of torah.people)
       if (!known.has(p.id))
-        docs.push({ id: p.id, href: `/tree?person=${p.id}`, name: p.name, aka: [], type: "person", tagline: p.note, importance: 1 });
+        docs.push({ id: p.id, href: `/tree/${p.id}`, name: p.name, aka: [], type: "person", tagline: p.note, importance: 1 });
     for (const s of torah.stories)
       if (s.status === "ready" && !kb.stories.has(s.id))
         docs.push({ id: s.id, href: `/stories/${s.id}`, name: s.title, aka: [], type: "story", tagline: s.line, importance: s.who.length });

@@ -32,7 +32,7 @@ export default async function NamesPage() {
                 <div>
                   <p lang="he" dir="rtl" className="text-left font-serif text-4xl leading-tight">{n.hebrew}</p>
                   <h3 className="mt-1 font-display text-xl font-semibold">
-                    {n.person ? <Link href={`/tree?person=${n.person}`} className="text-lapis hover:underline">{n.name}</Link> : n.name}
+                    {n.person ? <Link href={`/tree/${n.person}`} className="text-lapis hover:underline">{n.name}</Link> : n.name}
                   </h3>
                   <p className="text-sm text-foreground/70">{n.say}</p>
                   {n.former && <p className="text-sm text-foreground/70">Before: {n.former}</p>}

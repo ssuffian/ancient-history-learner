@@ -38,7 +38,7 @@ export default async function Home() {
         <ol className="grid gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-4">
           {later.map((g) => (
             <li key={g.id} className="border-t border-[var(--limestone-line)] pt-3">
-              <Link href={g.stories.length > 0 ? `/stories#${g.id}` : `/when-where?period=${g.id}`} className="font-display text-lg font-semibold text-lapis hover:underline">{g.label}</Link>
+              <Link href={g.stories.length > 0 ? `/stories#${g.id}` : `/when-where/${g.id}`} className="font-display text-lg font-semibold text-lapis hover:underline">{g.label}</Link>
               <span className="block text-sm text-foreground/70">{g.note}</span>
             </li>
           ))}

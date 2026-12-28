@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type MouseEvent } from "react";
 import Image from "next/image";
+import { passageFile } from "@/lib/torah/cite";
 import type { PassageView } from "@/lib/torah/passages";
 import { Modal } from "./Modal";
 import { Words } from "./Words";
@@ -14,7 +15,7 @@ function Passage({ cite, href }: { cite: string; href?: string }) {
   useEffect(() => {
     if (seen.has(cite)) return;
     const stop = new AbortController();
-    fetch(`/passage?cite=${encodeURIComponent(cite)}`, { signal: stop.signal })
+    fetch(`/passage/${passageFile(cite)}`, { signal: stop.signal })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((v: PassageView) => { seen.set(cite, v); setView(v); })
       .catch(() => { if (!stop.signal.aborted) setFailed(true); });

@@ -29,7 +29,7 @@ export function LifespanChart({ people, sources, year, yearLabel }: {
             return (
               <li key={p.id} title={life} className="group grid grid-cols-[6rem_minmax(0,1fr)] items-center sm:grid-cols-[8rem_minmax(0,1fr)]">
                 <Link
-                  href={`/tree?person=${p.id}`}
+                  href={`/tree/${p.id}`}
                   className={cn("truncate py-0.5 pr-2 text-sm hover:underline", on ? "font-semibold text-foreground" : "text-foreground/65")}
                 >
                   {p.name}{p.basis === "tradition" && "*"}

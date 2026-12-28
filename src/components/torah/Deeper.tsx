@@ -55,27 +55,12 @@ export function TwoAccounts({ book, strands, runs, sources }: { book: string; st
   );
 }
 
-/** When the story was written down, in what setting, and how anyone can tell. */
+/** In what setting the story was written down, and how anyone can tell. The dates are on the timeline before the story. */
 export function Written({ written, sources }: { written: NonNullable<ReadyStory["written"]>; sources: SourceNames }) {
   const h3 = "font-display text-xl font-semibold";
   return (
     <section aria-labelledby="written" className="space-y-8">
-      <div className="max-w-2xl space-y-3">
-        <h2 id="written" className={`${H2} scroll-mt-6`}>When it was written, and why</h2>
-        <p className="font-prose text-lg leading-relaxed"><Words text={written.short} /></p>
-      </div>
-      <ol className="max-w-3xl border-l-2 border-bronze">
-        {written.line.map((s) => (
-          <li key={s.title} className="grid gap-x-6 gap-y-1 py-3 pl-4 sm:grid-cols-[13rem_minmax(0,1fr)]">
-            <p className="text-sm text-foreground/70 sm:pt-0.5">{s.when}</p>
-            <div className="space-y-1">
-              <h3 className="font-semibold">{s.title}</h3>
-              <p className="leading-relaxed text-foreground/85"><Words text={s.text} /></p>
-              <Cites cites={s.cites} sources={sources} />
-            </div>
-          </li>
-        ))}
-      </ol>
+      <h2 id="written" className={`${H2} scroll-mt-6`}>Who might have written it, and why</h2>
       <div className="space-y-5">
         <h3 className={h3}>What was going on around the writer</h3>
         <Positions items={written.settings} sources={sources} />
@@ -121,50 +106,41 @@ export function Compare({ compare, sources }: { compare: NonNullable<ReadyStory[
             </div>
           ))}
         </div>
-        <p className="text-sm text-foreground/70">{compare.texts.map((t) => `${t.name}: ${t.when[0].toLowerCase()}${t.when.slice(1)}`).join(". ")}.</p>
       </section>
     </ShownFor>
   );
 }
 
-/** One other telling, told in full. */
-export function Fuller({ fuller, sources }: { fuller: NonNullable<ReadyStory["fuller"]>; sources: SourceNames }) {
+/** One other telling, told in full. It is shown in a window, opened from its teller's row. */
+export function FullerBody({ fuller, sources }: { fuller: NonNullable<ReadyStory["fuller"]>; sources: SourceNames }) {
+  const part = "font-display text-lg font-semibold";
   return (
-    <ShownFor voices={[fuller.voice]}>
-      <section aria-labelledby="fuller" className="space-y-6">
-        <div className="max-w-2xl space-y-3">
-          <h2 id="fuller" className={H2}>{fuller.title}</h2>
-          <VoiceMark voice={fuller.voice} from={fuller.from} />
-          <p className="font-prose text-lg leading-relaxed"><Words text={fuller.intro} /></p>
-        </div>
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:gap-14">
-          <div className="space-y-6">
-            {fuller.parts.map((p) => (
-              <div key={p.title} className="space-y-1.5">
-                <h3 className="font-display text-lg font-semibold">{p.title}</h3>
-                <p className="font-prose text-lg leading-relaxed"><Words text={p.text} /></p>
-                <Cites cites={p.cites} sources={sources} />
-              </div>
+    <div className="space-y-6">
+      <VoiceMark voice={fuller.voice} from={fuller.from} />
+      <p className="font-prose text-lg leading-relaxed"><Words text={fuller.intro} /></p>
+      {fuller.parts.map((p) => (
+        <section key={p.title} className="space-y-1.5">
+          <h3 className={part}>{p.title}</h3>
+          <p className="font-prose text-lg leading-relaxed"><Words text={p.text} /></p>
+          <Cites cites={p.cites} sources={sources} />
+        </section>
+      ))}
+      {fuller.versions.length > 0 && (
+        <section className="space-y-3">
+          <h3 className={part}>The versions we have</h3>
+          <ul className={`divide-y divide-[var(--limestone-line)] border-y ${LINE}`}>
+            {fuller.versions.map((v) => (
+              <li key={v.name} className="space-y-1 py-3">
+                <p className="text-sm text-foreground/70">{v.when}</p>
+                <p className="font-semibold">{v.name}</p>
+                <p className="text-sm leading-relaxed text-foreground/85"><Words text={v.text} /></p>
+                <Cites cites={v.cites} sources={sources} />
+              </li>
             ))}
-          </div>
-          {fuller.versions.length > 0 && (
-            <div className="space-y-4">
-              <h3 className="font-display text-lg font-semibold">The versions we have</h3>
-              <ul className={`divide-y divide-[var(--limestone-line)] border-y ${LINE}`}>
-                {fuller.versions.map((v) => (
-                  <li key={v.name} className="space-y-1 py-3">
-                    <p className="text-sm text-foreground/70">{v.when}</p>
-                    <p className="font-semibold">{v.name}</p>
-                    <p className="text-sm leading-relaxed text-foreground/85"><Words text={v.text} /></p>
-                    <Cites cites={v.cites} sources={sources} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </div>
-      </section>
-    </ShownFor>
+          </ul>
+        </section>
+      )}
+    </div>
   );
 }
 

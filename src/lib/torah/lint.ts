@@ -28,8 +28,8 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     yield { owner: `${at} (Torah's count)`, cites: s.torahTime.cites };
     yield { owner: `${at} (history)`, cites: s.history.cites };
     for (const w of s.history.windows) yield { owner: `${at} (${w.label})`, cites: w.cites };
-    for (const w of [...(s.written?.line ?? []), ...(s.written?.settings ?? []), ...(s.written?.clues ?? [])]) yield { owner: `${at} (written, ${w.title})`, cites: w.cites };
-    for (const g of s.timeline?.groups ?? []) for (const x of g.items) yield { owner: `${at} (timeline, ${x.title})`, cites: x.cites };
+    for (const w of [...(s.written?.settings ?? []), ...(s.written?.clues ?? [])]) yield { owner: `${at} (written, ${w.title})`, cites: w.cites };
+    for (const x of [...s.timeline.set, ...s.timeline.written, ...s.cast.flatMap((m) => m.entries)]) yield { owner: `${at} (timeline, ${x.title})`, cites: x.cites };
     for (const m of s.meanwhile) yield { owner: `${at} (meanwhile ${m.who})`, cites: m.cites };
     for (const c of s.scenes) {
       yield { owner: `${at} (${c.title})`, cites: c.cites };
@@ -139,7 +139,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     for (const w of s.who) need(people as Map<string, unknown>, w.person, `story "${s.id}" person`);
     for (const id of [...s.places, ...s.scenes.flatMap((c) => [c.place, ...c.accounts.map((a) => a.place)])]) need(places, id, `story "${s.id}" place`);
     need(kb.stories, s.essay, `story "${s.id}" essay`);
-    for (const w of [...s.cast, ...(s.timeline?.groups.flatMap((g) => g.items) ?? []), ...s.scenes.flatMap((c) => c.accounts)].flatMap((x) => x.works)) need(works, w, `story "${s.id}" work`);
+    for (const w of [...s.cast, ...s.cast.flatMap((m) => m.entries), ...s.timeline.set, ...s.timeline.written, ...s.scenes.flatMap((c) => c.accounts)].flatMap((x) => x.works)) need(works, w, `story "${s.id}" work`);
     if (s.cast.length > 0) for (const c of s.scenes) {
       // Everyone in the cast is heard at every step, in the same order.
       const heard = c.accounts.map((a) => s.cast.findIndex((m) => m.id === a.teller && m.voice === a.voice));
@@ -149,6 +149,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
         if (times !== 1) err(`story "${s.id}" (${c.title}) should hear "${m.id}" once, in full or in brief`);
       }
     }
+    if (s.fuller && !s.cast.some((m) => m.id === s.fuller!.teller && m.voice === s.fuller!.voice)) err(`story "${s.id}" tells "${s.fuller.title}" in full for a teller outside the cast`);
     for (const x of [...s.retellings, ...(s.compare?.texts ?? []), ...(s.fuller ? [s.fuller] : [])])
       if (x.voice === "neighbors" && !x.from) err(`story "${s.id}" does not say which neighbor`);
     for (const r of s.compare?.rows ?? [])

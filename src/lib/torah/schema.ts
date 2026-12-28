@@ -74,6 +74,19 @@ const Strands = z.object({
 });
 export type Strands = z.infer<typeof Strands>;
 
+/** One mark on a story's timeline. `text` is left out when the row it opens under already says it. */
+const dated = {
+  title: z.string(), from: z.number().int(), to: z.number().int(), when: z.string(),
+  /** The dates are a best guess. */
+  guess: z.boolean().default(false),
+  works: z.array(z.string()).default([]), text: z.string().optional(), cites: Cites,
+};
+const inOrder = [(x: { from: number; to: number }) => x.from <= x.to, "ends before it starts"] as const;
+const Dated = z.object(dated).refine(...inOrder);
+/** The same, for a row that several voices share. */
+const VoicedDated = z.object({ ...dated, voice: VoiceEnum }).refine(...inOrder);
+export type Dated = z.infer<typeof Dated>;
+
 export const GROUPS = ["beginnings", "family", "egypt", "wilderness"] as const;
 const storyBase = {
   id: z.string(),
@@ -103,28 +116,26 @@ export const ReadyStory = z.object({
     cites: Cites,
     windows: z.array(z.object({ label: z.string(), text: z.string(), cites: Cites })).default([]),
   }),
-  /** When, and in what setting, the story was written down. */
+  /** When, and in what setting, the story was written down. The dated steps are `timeline.written`. */
   written: z.object({
     label: z.string(), short: z.string(),
-    line: z.array(z.object({ when: z.string(), title: z.string(), text: z.string(), cites: Cites })).min(2),
     settings: z.array(z.object({ voice: VoiceEnum, title: z.string(), text: z.string(), cites: Cites })).min(2),
     clues: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).min(1),
     caution: z.string(),
   }).optional(),
   meanwhile: z.array(z.object({ who: z.string(), text: z.string(), cites: Cites })).default([]),
-  /** When it is set, written and retold, on one scale. Years BCE are negative. */
+  /** When it is set and written, on the scale the tellers share. Years BCE are negative. Each teller's own entries are in `cast`. */
   timeline: z.object({
-    title: z.string(), line: z.string(),
+    line: z.string(),
     band: z.object({ from: z.number().int(), to: z.number().int(), label: z.string() }),
-    groups: z.array(z.object({ title: z.string(), items: z.array(z.object({
-      title: z.string(), from: z.number().int(), to: z.number().int(), when: z.string(), voice: VoiceEnum,
-      /** The dates are a best guess. */
-      guess: z.boolean().default(false),
-      works: z.array(z.string()).default([]), text: z.string(), cites: Cites,
-    }).refine((x) => x.from <= x.to, "ends before it starts")).min(1) })).min(1),
-  }).optional(),
-  /** Everyone who is heard at each step, in the order they are heard. */
-  cast: z.array(z.object({ id: z.string(), voice: VoiceEnum.exclude(["torah"]), name: z.string(), when: z.string(), line: z.string(), works: z.array(z.string()).default([]) })).default([]),
+    set: z.array(VoicedDated).min(1),
+    written: z.array(VoicedDated).min(1),
+  }),
+  /** Everyone who is heard at each step, in the order they are heard, with the dated works each one speaks through. */
+  cast: z.array(z.object({
+    id: z.string(), voice: VoiceEnum.exclude(["torah"]), name: z.string(), when: z.string(), line: z.string(),
+    works: z.array(z.string()).default([]), entries: z.array(Dated).default([]),
+  })).default([]),
   scenes: z.array(z.object({
     title: z.string(), text: z.string(), place: z.string().optional(),
     /** The caption under the map while this step is being read. */
@@ -144,12 +155,12 @@ export const ReadyStory = z.object({
   strands: Strands.optional(),
   /** The same questions put to several texts. */
   compare: z.object({
-    texts: z.array(z.object({ voice: VoiceEnum, from: From, name: z.string(), when: z.string() })).min(2),
+    texts: z.array(z.object({ voice: VoiceEnum, from: From, name: z.string() })).min(2),
     rows: z.array(z.object({ label: z.string(), cells: z.array(Sourced) })).min(1),
   }).optional(),
-  /** One other telling, from start to finish. */
+  /** One other telling, from start to finish. It opens from its teller's row. */
   fuller: z.object({
-    voice: VoiceEnum, from: From, title: z.string(), intro: z.string(),
+    teller: z.string(), voice: VoiceEnum, from: From, title: z.string(), intro: z.string(),
     parts: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).min(2),
     versions: z.array(z.object({ when: z.string(), name: z.string(), text: z.string(), cites: Cites })).default([]),
   }).optional(),

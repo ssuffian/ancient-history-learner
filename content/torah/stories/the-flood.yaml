@@ -28,14 +28,7 @@ history:
     - { label: No event at all, text: "Others think there is nothing to date. People who lived between two dangerous rivers would tell flood stories anyway.", cites: [montgomery-2012] }
 written:
   label: Probably between about 900 and 400 BCE
-  short: "Most scholars think Genesis tells it more than a thousand years after the first Babylonian tablets. It was probably written in stages, by Israelites who knew the older story."
-  line:
-    - { when: About 2900–2600 BCE, title: Floods in southern Iraq, text: "Rivers bury parts of several cities in mud.", cites: [livius-flood] }
-    - { when: About 1900–1600 BCE, title: The first tablets, text: "Babylonian scribes write the flood story down. It was probably told aloud before that.", cites: [finkel-2014, "atrahasis|Tablet III, the warning"] }
-    - { when: About 1550–1200 BCE, title: Gilgamesh in Canaan, text: "A piece of the epic is left at Megiddo. The story could have been known in the land before there was an Israel.", cites: [megiddo-gilgamesh] }
-    - { when: "Between about 950 and 540 BCE", title: The LORD’s account, text: "This is the widest gap between scholars. An older view puts it under the first kings. Others put it as late as the exile in Babylon.", cites: [van-seters-2015, friedman-1987] }
-    - { when: "Between about 700 and 450 BCE", title: The priests’ account, text: "Most scholars place it during the exile or soon after. Friedman and some others think it is older, from before Jerusalem fell.", cites: [friedman-1987, van-seters-2015] }
-    - { when: About the 5th century BCE, title: Joined into one, text: "An editor weaves the accounts together, and Genesis takes more or less the shape we know.", cites: [friedman-1987] }
+  short: "It was probably written in stages, by Israelites who knew the older Babylonian story."
   settings:
     - { voice: scholars, title: "In a small kingdom (about 950–600 BCE)", text: "Israel and Judah had kings, temples and powerful neighbors. A writer there collects the people’s oldest stories, from creation to Moses. The flood explains why a world full of violence is still allowed to go on: God knows what people are like, and has decided to put up with them.", cites: ["gen|Gen 8:21"] }
     - { voice: scholars, title: "In exile in Babylon (586–539 BCE)", text: "Babylon has burned Jerusalem and its temple, and marched many people away. Their world has ended, as in the flood. They now live among people who tell a flood story of their own. Told again here, it says that the God in charge is theirs, that he keeps his promise, and that the promise needs no king, land or temple.", cites: ["2kgs|2 Kgs 25:8-11", "gen|Gen 9:8-11", finkel-2014] }
@@ -49,45 +42,68 @@ written:
 meanwhile:
   - { who: Mesopotamia, text: "Flood stories were being copied on clay by about the 17th century BCE. This is the date of a surviving copy, not of a flood.", cites: ["atrahasis|Tablet III"] }
 timeline:
-  title: The flood across time
   line: "The flood is set in the 2000s BCE. Genesis was probably written more than a thousand years later, after the first Babylonian tablets."
   band: { from: -950, to: -400, label: Genesis is probably being written }
-  groups:
-    - title: When it happens
-      items:
-      - { title: "Noah’s flood, by the Torah’s years", from: -2348, to: -2105, when: "2105 or 2348 BCE, on two old counts", voice: torah, text: "The traditional Jewish calendar puts the flood at about 2105 BCE. Archbishop James Ussher worked from the same ages in Genesis and got 2348 BCE.", cites: ["gen|Gen 7:6", "ussher-1650"] }
-      - { title: "Real floods in southern Iraq", from: -2900, to: -2600, when: "About 2900–2600 BCE", voice: scholars, text: "River mud from this time was found between the ruined houses of Shuruppak, Kish and Uruk. These were separate floods. If the story remembers real ones, this is the likeliest time.", cites: ["livius-flood", "crawford-1991"] }
-    - title: Babylonia tells it
-      items:
-      - { title: "The Ark Tablet", from: -1900, to: -1700, when: "About 1900–1700 BCE", voice: neighbors, works: ["ark-tablet"], text: "One of the oldest pieces of the flood story: sixty lines on how to build a round boat.", cites: ["finkel-2014"] }
-      - { title: "Atrahasis", from: -1660, to: -1620, when: "Best copy about 1640 BCE", voice: neighbors, works: ["atrahasis"], text: "The fullest old version, from the making of humans to the flood. The scribe dated the copy.", cites: ["atrahasis|Tablet III, the warning"] }
-      - { title: "Gilgamesh known in Canaan", from: -1550, to: -1200, when: "About 1550–1200 BCE", voice: neighbors, works: ["gilgamesh"], text: "A broken piece of the epic was left at Megiddo, in what is now Israel. It is not the flood part, but the poem had reached the land.", cites: ["megiddo-gilgamesh"] }
-      - { title: "Gilgamesh, the long version", from: -1200, to: -1100, when: "Finished by about 1100 BCE", voice: neighbors, guess: true, works: ["gilgamesh"], text: "The flood becomes a story inside the story of Gilgamesh. The best copies were made later, in the 7th century BCE, for a royal library in Assyria.", cites: ["gilgamesh|Tablet XI"] }
-      - { title: "Berossus", from: -290, to: -280, when: "About 290–280 BCE", voice: neighbors, works: ["berossus"], text: "A priest in Babylon tells the story once more, in Greek.", cites: ["berossus|the flood"] }
-    - title: Genesis is written
-      items:
-      - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses received the Torah at Sinai and in the wilderness.", cites: ["talmud-bavli|Bava Batra 14b"] }
-      - { title: "The LORD’s account", from: -950, to: -540, when: "Between about 950 and 540 BCE", voice: scholars, guess: true, text: "One of the two accounts scholars find in Genesis. They disagree widely about its date.", cites: ["van-seters-2015", "friedman-1987"] }
-      - { title: "The priests’ account", from: -700, to: -450, when: "Between about 700 and 450 BCE", voice: scholars, guess: true, text: "The other account. Most scholars place it during the exile in Babylon or soon after.", cites: ["friedman-1987", "van-seters-2015"] }
-      - { title: "Joined into one", from: -500, to: -400, when: "About the 5th century BCE", voice: scholars, guess: true, text: "An editor weaves the two together, and Genesis takes more or less the shape we know.", cites: ["friedman-1987"] }
-    - title: Others retell it
-      items:
-      - { title: "The Book of Enoch, on the angels", from: -300, to: -200, when: "About 300–200 BCE", voice: jewish, guess: true, works: ["1-enoch"], text: "The rebel angels, the giants, and the blood that brings the flood.", cites: ["1-enoch|9:1-10"] }
-      - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", voice: jewish, guess: true, works: ["jubilees"], text: "Genesis told again, with exact dates and no gaps.", cites: ["jubilees|5:1-5"] }
-      - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", voice: christian, text: "Noah becomes an example of faith, and the water a picture of baptism.", cites: ["hebrews|Heb 11:7", "1peter|1 Pet 3:20-21"] }
-      - { title: "The Talmud and midrash", from: 200, to: 600, when: "About 200–600 CE", voice: jewish, text: "The rabbis argue about how good Noah was, and what the ark was like inside.", cites: ["talmud-bavli|Sanhedrin 108a:17", "genesis-rabbah|30:7"] }
-      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", voice: islamic, text: "Nuh warns his people for centuries. One of his sons drowns.", cites: ["quran|Q 11:42-43"] }
-      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", voice: jewish, text: "His short notes, written in France, are still printed beside the Torah.", cites: ["rashi|Genesis 7:7"] }
-    - title: Scholars compare them
-      items:
-      - { title: "The study of the text and the tablets", from: 1750, to: 2025, when: "From the 1700s until now", voice: scholars, text: "Readers in Europe begin to separate the two accounts in the 1700s. In 1872 George Smith reads the flood in Gilgamesh, and the Bible’s story turns out to have older relatives.", cites: ["friedman-1987", "finkel-2014"] }
+  set:
+    - { title: "Noah’s flood, by the Torah’s years", from: -2348, to: -2105, when: "2105 or 2348 BCE, on two old counts", voice: torah, cites: ["gen|Gen 7:6", "ussher-1650"] }
+    - { title: "Real floods in southern Iraq", from: -2900, to: -2600, when: "About 2900–2600 BCE", voice: scholars, cites: ["livius-flood", "crawford-1991"] }
+  written:
+    - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses received the Torah at Sinai and in the wilderness.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The LORD’s account", from: -950, to: -540, when: "Between about 950 and 540 BCE", voice: scholars, guess: true, text: "One of the two accounts scholars find in Genesis. Its date is the widest gap between scholars. An older view puts it under the first kings. Others put it as late as the exile in Babylon.", cites: ["van-seters-2015", "friedman-1987"] }
+    - { title: "The priests’ account", from: -700, to: -450, when: "Between about 700 and 450 BCE", voice: scholars, guess: true, text: "The other account. Most scholars place it during the exile in Babylon or soon after. Friedman and some others think it is older, from before Jerusalem fell.", cites: ["friedman-1987", "van-seters-2015"] }
+    - { title: "Joined into one", from: -500, to: -400, when: "About the 5th century BCE", voice: scholars, guess: true, text: "An editor weaves the two together, and Genesis takes more or less the shape we know.", cites: ["friedman-1987"] }
 cast:
-  - { id: babylonia, voice: neighbors, name: Babylonia, when: "Oldest tablets about 1900–1600 BCE", line: "The neighbors to the east, in what is now Iraq. They wrote down a flood story long before Genesis was written. Many gods, one clever hero, and a boat.", works: [atrahasis, gilgamesh, ark-tablet, berossus] }
-  - { id: enoch, voice: jewish, name: Enoch and Jubilees, when: "About 300–100 BCE", line: "Jewish books that retell Genesis and fill its gaps, with angels, giants and exact dates. They did not become part of the Jewish Bible.", works: ["1-enoch", jubilees] }
-  - { id: new-testament, voice: christian, name: The New Testament, when: "About 50–120 CE", line: "The first Christians use Noah to talk about their own time: faith, baptism, and being ready." }
-  - { id: rabbis, voice: jewish, name: The rabbis, when: "About 200–1100 CE", line: "The Talmud, the midrash and Rashi. They read each word closely, ask awkward questions, and imagine the answers." }
-  - { id: quran, voice: islamic, name: The Qur’an, when: "About 610–632 CE", line: "Noah is the prophet Nuh. He warns his people for centuries, and they laugh at him." }
-  - { id: scholars, voice: scholars, name: Scholars today, when: "From the 1700s until now", line: "They ask who wrote the story, when, from what, and what the ground shows." }
+  - id: babylonia
+    voice: neighbors
+    name: "Babylonia"
+    when: "Oldest tablets about 1900–1600 BCE"
+    line: "The neighbors to the east, in what is now Iraq. They wrote down a flood story long before Genesis was written. Many gods, one clever hero, and a boat."
+    works: [atrahasis, gilgamesh, ark-tablet, berossus]
+    entries:
+      - { title: "The Ark Tablet", from: -1900, to: -1700, when: "About 1900–1700 BCE", works: ["ark-tablet"], text: "One of the oldest pieces of the flood story, on a clay tablet small enough to hold in one hand. Its sixty lines are mostly about how to build a round boat. The story was probably told aloud before anyone wrote it down.", cites: ["finkel-2014"] }
+      - { title: "The Sumerian flood story", from: -1700, to: -1600, when: "About the 17th century BCE", text: "The hero is King Ziusudra. He bows to the sun god after seven days, and is sent to live forever in Dilmun, “where the sun rises.”", cites: ["sumerian-flood|the flood"] }
+      - { title: "Atrahasis", from: -1660, to: -1620, when: "Best copy about 1640 BCE", works: ["atrahasis"], text: "The fullest old version, on three tablets, from the making of humans to the flood. The scribe dated his copy to the reign of a Babylonian king.", cites: ["atrahasis|Tablet III, the warning"] }
+      - { title: "Gilgamesh known in Canaan", from: -1550, to: -1200, when: "About 1550–1200 BCE", works: ["gilgamesh"], text: "A broken piece of the epic was left at Megiddo, in what is now Israel. It is not the flood part. But the poem had reached the land, so the flood story could have been known there before there was an Israel.", cites: ["megiddo-gilgamesh"] }
+      - { title: "Gilgamesh, the long version", from: -1200, to: -1100, when: "Finished by about 1100 BCE", guess: true, works: ["gilgamesh"], text: "The flood becomes a story inside the story of Gilgamesh. The survivor tells it to Gilgamesh, who is looking for a way not to die. The best copies were made later, in the 7th century BCE, for a royal library in Assyria. George Smith translated it in 1872, and Victorian London was astonished.", cites: ["gilgamesh|Tablet XI"] }
+      - { title: "Berossus", from: -290, to: -280, when: "About 290–280 BCE", works: ["berossus"], text: "A priest in Babylon tells the story once more, in Greek. The hero’s name, Xisuthros, is the old Sumerian Ziusudra.", cites: ["berossus|the flood"] }
+  - id: enoch
+    voice: jewish
+    name: "Enoch and Jubilees"
+    when: "About 300–100 BCE"
+    line: "Jewish books that retell Genesis and fill its gaps, with angels, giants and exact dates. They did not become part of the Jewish Bible."
+    works: [1-enoch, jubilees]
+    entries:
+      - { title: "The Book of Enoch, on the angels", from: -300, to: -200, when: "About 300–200 BCE", guess: true, works: ["1-enoch"], text: "The rebel angels, the giants, and the blood that brings the flood.", cites: ["1-enoch|9:1-10"] }
+      - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: ["jubilees"], text: "Genesis told again, with exact dates and no gaps.", cites: ["jubilees|5:1-5"] }
+  - id: new-testament
+    voice: christian
+    name: "The New Testament"
+    when: "About 50–120 CE"
+    line: "The first Christians use Noah to talk about their own time: faith, baptism, and being ready."
+    entries:
+      - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", text: "Noah becomes an example of faith, and the water a picture of baptism.", cites: ["hebrews|Heb 11:7", "1peter|1 Pet 3:20-21"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "The Talmud, the midrash and Rashi. They read each word closely, ask awkward questions, and imagine the answers."
+    entries:
+      - { title: "The Talmud and midrash", from: 200, to: 600, when: "About 200–600 CE", text: "The rabbis argue about how good Noah was, and what the ark was like inside.", cites: ["talmud-bavli|Sanhedrin 108a:17", "genesis-rabbah|30:7"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "His short notes, written in France, are still printed beside the Torah.", cites: ["rashi|Genesis 7:7"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an"
+    when: "About 610–632 CE"
+    line: "Noah is the prophet Nuh. He warns his people for centuries, and they laugh at him."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "Nuh warns his people for centuries. One of his sons drowns.", cites: ["quran|Q 11:42-43"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1700s until now"
+    line: "They ask who wrote the story, when, from what, and what the ground shows."
+    entries:
+      - { title: "The study of the text and the tablets", from: 1750, to: 2025, when: "From the 1700s until now", text: "Readers in Europe begin to separate the two accounts in the 1700s. In 1872 George Smith reads the flood in Gilgamesh, and the Bible’s story turns out to have older relatives.", cites: ["friedman-1987", "finkel-2014"] }
 scenes:
   - title: The sons of God
     text: "Ten generations after Adam, people fill the earth. The “sons of God” see how beautiful human women are, and marry any they choose. Giants called Nephilim are on the earth in those days, and the children of these marriages become the famous heroes of long ago. God limits human life to a hundred and twenty years. Then he looks at what people have become, and is sorry he made them. He will send a flood, and begin again with one man, Noah."
@@ -102,7 +118,7 @@ scenes:
       - { voice: jewish, teller: rabbis, title: Not angels at all, text: "The rabbis were uneasy with angels having children. One of them translated the words as “sons of the judges” and cursed anyone who said “sons of God.” For him these were powerful men who took other people’s brides.", cites: ["genesis-rabbah|26:5", "rashi|Genesis 6:2"], matters: "The strange myth becomes something familiar: people with power taking whatever they want. It also protects the idea that nobody but God is divine. It explains why the 1917 Jewish translation here says “sons of nobles.”", more: { genesis: "The Hebrew is bene ha-elohim (בְּנֵי הָאֱלֹהִים). Elohim (אֱלֹהִים) usually means God, but it can also mean people in power, such as judges.", telling: ["Rabbi Shimon bar Yochai translated it “the sons of the judges,” and cursed anyone who said “sons of God.” In this reading the story is about powerful men. When a bride was dressed for her wedding, one of them would come and take her first. They took married women too, “whomsoever they chose.”", "The rabbi adds a rule: a collapse of morals that does not start with the leaders is not a real collapse. Rashi gives this reading first, but he also allows the other one, that these were angels sent as messengers who went wrong."], cites: [] } }
       - { voice: scholars, teller: scholars, title: "A piece of something older", works: ["ugaritic-tablets", "gilgamesh", "catalogue-of-women"], theory: "An older story, now lost", text: "Many scholars think these four verses are what is left of a longer story that Israelites once told: gods marry women, their children become giants and heroes, and heaven puts a stop to it. Nobody has found that story. They work it out from Genesis, and from stories like it in Babylonia, Syria and Greece.", cites: ["hendel-1987", "melvin-2011"], matters: "In the lost version, the giants may have been the reason for the flood. Genesis kept the scene, cut the link, and gave its own reason: what people had become.", more: { genesis: "The passage is only four verses long and does not explain itself. The Nephilim turn up once more, when Moses’ spies say they saw them in Canaan, though everyone outside the ark should have drowned. So an older story may be showing through.", telling: ["The lost story has no name and no tablet. Three others like it survive.", "In Syria, the tablets of Ugarit call the gods “the sons of El.” It is nearly the same phrase as in Genesis. So “sons of God” may first have meant the lesser gods around the chief god.", "In Babylonia, Gilgamesh is two-thirds god and takes other men’s brides.", "In Greece, a poem called the Catalogue of Women comes closest. Gods have children with women, and the children are the heroes. Then Zeus decides to destroy the half-gods, so that the children of the gods will stop mating with mortals. He uses the Trojan War to do it.", "The scholar Ronald Hendel put these together. In his view the marriages were once the reason for the flood, as they are the reason for the war in Greece. Genesis then moved the blame to human evil. David Melvin objects that no flood story we have from the ancient Near East gives that reason. So it remains a good guess, and not a fact."], cites: ["num|Num 13:33", "hesiod-catalogue|the end of the half-gods", "ugaritic-texts|KTU 1.65", "gilgamesh|Tablet I"] } }
   - title: A violent world
-    text: "By the tenth generation from Adam, the earth is full of violence, and God decides to end it. It is told with feeling: God is sorry to have made people, and it grieves him to his heart. One man stands out. Noah is called righteous, and he walks with God."
+    text: "Genesis gives its reason in a few lines. Every thought of the human heart is evil, all day long, and the earth is full of violence. It is told with feeling: it grieves God to his heart. One man stands out. Noah is called righteous in his generation, and he walks with God."
     where: "Still no place in Genesis. The older versions of the story are set in the cities of southern Iraq."
     cites: ["gen|Gen 6:5-13"]
     accounts:
@@ -163,7 +179,7 @@ scenes:
     accounts:
       - { voice: neighbors, teller: babylonia, title: Mount Nimush, works: ["gilgamesh"], place: nimush, text: "In Gilgamesh the boat catches on Mount Nimush, east of the Tigris, and the mountain holds it for seven days. If this is the peak most scholars think it is, it can be seen from the plains of northern Iraq.", cites: ["gilgamesh|Tablet XI, lines 139-146"], matters: "Each people lands the boat on the mountains at the edge of its own world. For a Babylonian, that was the wall of peaks to the northeast. For a writer in Israel or Judah, it was the far north.", more: { genesis: "Genesis gives a landing date, the seventeenth day of the seventh month, and a region.", telling: ["In Gilgamesh the storm stops and the hero opens a hatch. Light falls on his face. He sits down and cries, because everyone has turned to clay. He looks for a shore in every direction. Then the boat catches on Mount Nimush, and for six days the mountain holds it and will not let it move.", "Most scholars identify it with Pir Omar Gudrun, a high peak near Sulaymaniyah in Iraqi Kurdistan. The old translation shown here spells it Nisir."], cites: ["gilgamesh|Tablet XI, lines 130-146"] } }
       - { voice: neighbors, teller: babylonia, title: Souvenirs, works: ["berossus"], place: judi, text: "Berossus lands his hero in Armenia. Josephus, a Jewish historian in Rome, quotes him as saying that part of the ship was still there in the mountains of the Cordyaeans, and that people scraped off the pitch to wear as charms.", cites: ["berossus|the flood", "josephus-antiquities|1.93-95"], matters: "People have been finding the ark for at least 2,300 years. Today’s claims about a site in Turkey are the latest.", more: { genesis: "Genesis has no interest in what became of the ark. Once Noah leaves, it is never mentioned again.", telling: ["Other people were very interested. Berossus, about 280 BCE, says part of the ship can still be seen in the mountains of the Cordyaeans, and that people scrape off the pitch and wear it to keep away harm. The Cordyaeans lived in the area the Aramaic Torah calls Kardu.", "Josephus collects such reports, about 370 years later. He names several pagan writers who mention the flood. For him that is evidence that the Bible’s history is true, even by the account of outsiders."], cites: [] } }
-      - { voice: jewish, teller: rabbis, title: The mountains of Kardu, place: judi, text: "Onkelos, the old Aramaic translation read beside the Torah, does not say Ararat. It says “the mountains of Kardu,” the hill country around Mount Judi. So one Jewish tradition and the Qur’an point to the same area. The Book of Jubilees gives the peak a name found nowhere else, Lubar.", cites: ["onkelos|Genesis 8:4", "jubilees|5:28"], matters: "Jews, Christians and Muslims in the same part of the world shared a local tradition, whatever their scriptures said. Stories crossed between religions through neighbors, and not only through books.", more: { genesis: "The Hebrew says Ararat (אֲרָרָט), the same word as Urartu, a kingdom around Lake Van in the first millennium BCE.", telling: ["When Hebrew was no longer everyday speech, Jews heard the Torah with an Aramaic translation beside it. For this verse the translator did not write Ararat. He wrote Kardu (קַרְדּוּ), the hill country where the Tigris leaves the mountains. That was the place his listeners linked with the ark.", "The Book of Jubilees keeps Ararat but names a peak, Lubar, and later says Noah planted his vineyard there. Nobody knows where Lubar was."], cites: [] } }
+      - { voice: jewish, teller: rabbis, title: The mountains of Kardu, place: judi, text: "Onkelos, the old Aramaic translation read beside the Torah, does not say Ararat. It says “the mountains of Kardu,” the hill country around Mount Judi. So one Jewish tradition and the Qur’an point to the same area.", cites: ["onkelos|Genesis 8:4"], matters: "Jews, Christians and Muslims in the same part of the world shared a local tradition, whatever their scriptures said. Stories crossed between religions through neighbors, and not only through books.", more: { genesis: "The Hebrew says Ararat (אֲרָרָט), the same word as Urartu, a kingdom around Lake Van in the first millennium BCE.", telling: ["When Hebrew was no longer everyday speech, Jews heard the Torah with an Aramaic translation beside it. For this verse the translator did not write Ararat. He wrote Kardu (קַרְדּוּ), the hill country where the Tigris leaves the mountains. That was the place his listeners linked with the ark.", "The Book of Jubilees keeps Ararat but names a peak, Lubar, and later says Noah planted his vineyard there. Nobody knows where Lubar was."], cites: [] } }
       - { voice: islamic, teller: quran, title: Mount Judi, place: judi, text: "The Qur’an names a different mountain. God tells the earth to swallow its water and the sky to stop, and the ship comes to rest on al-Judi. It is usually placed near the Tigris in southeast Turkey.", cites: ["quran|Q 11:44"], matters: "Mount Ararat, the famous snowy peak, came later. For many centuries more people looked for the ark here, a few hundred kilometers to the south.", more: { genesis: "Genesis says “the mountains of Ararat,” which is a whole region. It never names a single peak.", telling: ["The Qur’an gives a name, al-Judi, in one of its most admired verses. The earth is told to swallow its water and the sky to clear. The water sinks, the matter is settled, and the ship comes to rest. All of it takes one sentence.", "Muslim tradition usually places Judi near Cizre, in southeast Turkey, by the Tigris. Christians who spoke Syriac, a form of Aramaic, also looked to these hills long before Islam."], cites: [] } }
   - title: The raven and the dove
     text: "Noah opens a window and sends out a raven, which flies back and forth. Then he sends a dove. She finds nowhere to land and comes back to his hand. A week later he sends her again, and she returns in the evening with a fresh olive leaf. The third time she does not come back. A little over a year after the flood began, the ground is dry."
@@ -276,10 +292,10 @@ strands:
     - { in: second, verses: "9:1-17" }
 compare:
   texts:
-    - { voice: neighbors, from: Babylonia, name: Atrahasis, when: "Copied about 1640 BCE" }
-    - { voice: neighbors, from: Babylonia, name: Gilgamesh, when: "Copy from the 7th century BCE" }
-    - { voice: torah, name: Genesis, when: "Usually dated between the 9th and 5th centuries BCE" }
-    - { voice: islamic, name: The Qur’an, when: "7th century CE" }
+    - { voice: neighbors, from: Babylonia, name: Atrahasis }
+    - { voice: neighbors, from: Babylonia, name: Gilgamesh }
+    - { voice: torah, name: Genesis }
+    - { voice: islamic, name: The Qur’an }
   rows:
     - label: Why it happens
       cells:
@@ -318,6 +334,7 @@ compare:
         - { text: "A promise to all life. Noah still dies, at 950.", cites: ["gen|Gen 9:8-17", "gen|Gen 9:29"] }
         - { text: "Nuh goes ashore in peace. He learns that belief, not blood, makes a family.", cites: ["quran|Q 11:46-48"] }
 fuller:
+  teller: babylonia
   voice: neighbors
   from: Babylonia
   title: "Babylonia’s flood story, from start to finish"
@@ -329,12 +346,6 @@ fuller:
     - { title: The warning, text: "Enlil makes all the gods swear to a flood and to silence. Enki talks to a wall instead of a man: “Flee the house, build a boat, forsake possessions, and save life.” He sets a water clock for seven days.", cites: ["atrahasis|Tablet III, the warning"] }
     - { title: The storm, text: "Rich and poor help to build. Atrahasis feeds his people a last meal and cannot eat it himself. The storm god roars, and he cuts the rope. The flood bellows like a bull, and people cannot recognize each other in the dark.", cites: ["atrahasis|Tablet III, boarding", "atrahasis|Tablet III, the storm"] }
     - { title: Hungry gods, text: "With no farmers left there are no offerings, and the gods go hungry. When Atrahasis survives and sacrifices, they gather to eat. Enlil is angry, then gives in. Humans may live, but there must be fewer of them: some women will be barren, some babies will die, and some priestesses will not have children.", cites: ["atrahasis|Tablet III, the new rules"] }
-  versions:
-    - { when: About 1900–1700 BCE, name: The Ark Tablet, text: "A clay tablet small enough to hold in one hand. Its sixty lines are mostly about how to build a round boat.", cites: [finkel-2014] }
-    - { when: About 1640 BCE, name: Atrahasis, text: "The fullest version, on three tablets, dated by the scribe to the reign of a Babylonian king.", cites: ["atrahasis|Tablet III, the warning"] }
-    - { when: About the 17th century BCE, name: The Sumerian flood story, text: "The hero is King Ziusudra. He bows to the sun god after seven days, and is sent to live forever in Dilmun, “where the sun rises.”", cites: ["sumerian-flood|the flood"] }
-    - { when: "7th century BCE copy, of a text some centuries older", name: "Gilgamesh, Tablet XI", text: "Here the survivor tells his story to Gilgamesh, who is looking for a way not to die. George Smith translated it in 1872, and Victorian London was astonished.", cites: ["gilgamesh|Tablet XI"] }
-    - { when: Early 3rd century BCE, name: Berossus, text: "A Babylonian priest retells it in Greek. The hero’s name, Xisuthros, is the old Sumerian Ziusudra.", cites: ["berossus|the flood"] }
 debates:
   - question: "One writer or two?"
     short: "Most critical scholars see more than one hand. They argue about how the pieces came together."

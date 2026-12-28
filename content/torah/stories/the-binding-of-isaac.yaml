@@ -25,56 +25,76 @@ history:
 written:
   label: Probably between about 800 and 400 BCE
   short: "Genesis 22 is a finished, careful piece of writing, and it says nothing about when it was made. Scholars place it anywhere from the time of the kings of Israel to the years after the exile in Babylon."
-  line:
-    - { when: "Between about 850 and 400 BCE", title: The story is written, text: "Many scholars give it to a writer they call E, from the northern kingdom, because it says “God” in the command and not “the LORD.” Others think it was written during the exile or after it.", cites: [friedman-1987, van-seters-2015] }
-    - { when: "Later, perhaps", title: The angel speaks again, text: "The second speech, with its blessing for all nations, is often thought to be an addition. The story already has its ending before it.", cites: ["gen|Gen 22:15-18", levenson-1993] }
-    - { when: "About the 4th century BCE", title: The mountain gets an address, text: "The book of Chronicles says that Solomon built the Temple on Mount Moriah. From then on, the place where Abraham was stopped is the place where Israel sacrifices.", cites: ["2chr|2 Chr 3:1"] }
   settings:
     - { voice: scholars, title: "While kings still gave up children (about 740–640 BCE)", text: "The Bible says that two kings of Judah, Ahaz and Manasseh, made their sons “pass through the fire.” Prophets were furious about it. A story in which God stops the knife would have meant something very direct.", cites: ["2kgs|2 Kgs 16:3", "2kgs|2 Kgs 21:6", "jer|Jer 7:31"] }
     - { voice: scholars, title: "After Jerusalem was lost (after 586 BCE)", text: "The people had lost their land, their Temple and many children. Would there be any descendants at all? This story puts the whole promise on an altar and gives it back.", cites: ["gen|Gen 22:16-18", "lam|Lam 1:16"] }
     - { voice: jewish, title: "With Moses (about 1300 BCE)", text: "In Jewish tradition Moses wrote it, as he wrote all of Genesis.", cites: ["talmud-bavli|Bava Batra 14b"] }
   clues:
     - { title: The names for God change, text: "God, Elohim (אֱלֹהִים), gives the command. The angel of the LORD (יהוה) stops it. That may show two hands, or one writer with a purpose.", cites: ["gen|Gen 22:1-2", "gen|Gen 22:11-12"] }
+    - { title: The angel speaks twice, text: "The second speech, with its blessing for all nations, is often thought to be a later addition. The story already has its ending before it.", cites: ["gen|Gen 22:15-18", levenson-1993] }
     - { title: A rare place name, text: "Moriah is named only here and in Chronicles. The name may have been put into the story to point to Jerusalem.", cites: ["gen|Gen 22:2-4", "2chr|2 Chr 3:1"] }
   caution: "Nothing in the chapter mentions a king, a war or anything else that can be dated. Every date here is an argument about style and ideas."
 meanwhile:
   - { who: Canaan and its neighbors, text: "Some ancient peoples in the region are reported to have sacrificed children, and the Torah itself condemns it. How common it was is disputed.", cites: ["lev|Lev 18:21", levenson-1993] }
   - { who: Carthage, text: "Carthage, in today’s Tunisia, was founded by Phoenicians. Thousands of small jars with the burned bones of babies and lambs were buried there, with stones thanking the gods. Many scholars see sacrifice, and some see a cemetery for babies who died naturally.", cites: [levenson-1993] }
 timeline:
-  title: The Binding across time
   line: "The story is set among herders long before the kings of Israel. It was written down much later, and Jews, Christians and Muslims have each made it their own."
   band: { from: -850, to: -400, label: Genesis 22 is probably being written }
-  groups:
-    - title: When it happens
-      items:
-        - { title: "The traditional count", from: -1700, to: -1650, when: "About 1676 BCE", voice: jewish, text: "Year 2085 on the traditional count, if Isaac is 37.", cites: ["genesis-rabbah|55:4"] }
-        - { title: "The world the stories picture", from: -2000, to: -1200, when: "Somewhere between 2000 and 1200 BCE", voice: scholars, guess: true, text: "Herding families moving between towns. It is a way of life, and not a date.", cites: [finkelstein-silberman-2001] }
-    - title: What the neighbors tell
-      items:
-        - { title: "A king of Moab gives up his son", from: -855, to: -835, when: "About 850 BCE", voice: neighbors, works: [mesha-of-moab], text: "He is losing a war, and offers his heir on the city wall. The Bible itself reports it.", cites: ["2kgs|2 Kgs 3:26-27"] }
-        - { title: "Iphigenia", from: -650, to: -405, when: "About 650–405 BCE", voice: neighbors, works: [iphigenia], text: "In Greece a father must sacrifice his daughter, and at the last moment a deer dies in her place.", cites: [iphigenia] }
-        - { title: "El and his only son", from: 64, to: 141, when: "Written about 100 CE; said to be much older", voice: neighbors, guess: true, works: [philo-byblos], text: "A Phoenician story about a god who sacrifices his only son to save his country.", cites: ["philo-byblos|El and his son"] }
-    - title: Genesis is written
-      items:
-        - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
-        - { title: "Genesis 22", from: -850, to: -400, when: "Between about 850 and 400 BCE", voice: scholars, guess: true, text: "The range is wide, because the chapter has nothing in it that can be dated.", cites: [friedman-1987, van-seters-2015] }
-        - { title: "Chronicles names the hill", from: -400, to: -300, when: "About the 4th century BCE", voice: torah, text: "Moriah becomes the Temple hill in Jerusalem.", cites: ["2chr|2 Chr 3:1"] }
-    - title: Others retell it
-      items:
-        - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", voice: jewish, guess: true, works: [jubilees], text: "A dark angel dares God to ask.", cites: ["jubilees|17:15-18"] }
-        - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", voice: christian, text: "Abraham trusts that God can raise the dead.", cites: ["hebrews|Heb 11:17-19"] }
-        - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", voice: jewish, works: [josephus], text: "Isaac is a grown man of 25, and hurries to the altar.", cites: ["josephus-antiquities|1.13.4"] }
-        - { title: "Genesis Rabbah", from: 400, to: 500, when: "About 400–500 CE", voice: jewish, text: "Isaac asks to be tied tightly.", cites: ["genesis-rabbah|56:8"] }
-        - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", voice: islamic, text: "The command comes in a dream, and the son says yes.", cites: ["quran|Q 37:100-102"] }
-        - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", voice: jewish, text: "He links Sarah’s death to the news.", cites: ["rashi|Genesis 23:2"] }
-        - { title: "Kierkegaard", from: 1813, to: 1855, when: "1843 CE", voice: christian, text: "A Danish thinker writes the most famous modern book about the story, Fear and Trembling.", cites: [kierkegaard-1843] }
+  set:
+    - { title: "The traditional count", from: -1700, to: -1650, when: "About 1676 BCE", voice: jewish, text: "Year 2085 on the traditional count, if Isaac is 37.", cites: ["genesis-rabbah|55:4"] }
+    - { title: "The world the stories picture", from: -2000, to: -1200, when: "Somewhere between 2000 and 1200 BCE", voice: scholars, guess: true, cites: [finkelstein-silberman-2001] }
+  written:
+    - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "Genesis 22", from: -850, to: -400, when: "Between about 850 and 400 BCE", voice: scholars, guess: true, text: "Many scholars give it to a writer they call E, from the northern kingdom, because it says “God” in the command and not “the LORD.” Others think it was written during the exile or after it. The range is wide, because the chapter has nothing in it that can be dated.", cites: [friedman-1987, van-seters-2015] }
+    - { title: "Chronicles names the hill", from: -400, to: -300, when: "About the 4th century BCE", voice: torah, text: "The book of Chronicles says that Solomon built the Temple on Mount Moriah. From then on, the place where Abraham was stopped is the place where Israel sacrifices.", cites: ["2chr|2 Chr 3:1"] }
 cast:
-  - { id: neighbors, voice: neighbors, name: "Phoenicia, Moab and Greece", when: "About 850 BCE–100 CE", line: "Peoples around Israel who also told of a parent giving up a child to a god. Sometimes the child is saved, and sometimes not.", works: [philo-byblos, mesha-of-moab, iphigenia] }
-  - { id: early-jewish, voice: jewish, name: "Jubilees and Josephus", when: "About 150 BCE–94 CE", line: "Jewish writers from before the rabbis. They tell the story again and explain what Genesis leaves dark.", works: [jubilees, josephus] }
-  - { id: new-testament, voice: christian, name: The New Testament, when: "About 50–120 CE", line: "The first Christians, for whom Abraham is the model of faith, and the son on the wood looks like Jesus." }
-  - { id: rabbis, voice: jewish, name: The rabbis, when: "About 200–1100 CE", line: "The Talmud, Genesis Rabbah and Rashi. They call it the Akedah (עֲקֵדָה), “the binding.”" }
-  - { id: quran, voice: islamic, name: The Qur’an, when: "About 610–632 CE", line: "Abraham is the prophet Ibrahim. The son is not named. Most Muslims say he is Ismail." }
-  - { id: scholars, voice: scholars, name: Scholars today, when: "From the 1800s until now", line: "They ask how the chapter was made, and what it says about child sacrifice." }
+  - id: neighbors
+    voice: neighbors
+    name: "Phoenicia, Moab and Greece"
+    when: "About 850 BCE–100 CE"
+    line: "Peoples around Israel who also told of a parent giving up a child to a god. Sometimes the child is saved, and sometimes not."
+    works: [philo-byblos, mesha-of-moab, iphigenia]
+    entries:
+      - { title: "A king of Moab gives up his son", from: -855, to: -835, when: "About 850 BCE", works: [mesha-of-moab], text: "He is losing a war, and offers his heir on the city wall. The Bible itself reports it.", cites: ["2kgs|2 Kgs 3:26-27"] }
+      - { title: "Iphigenia", from: -650, to: -405, when: "About 650–405 BCE", works: [iphigenia], text: "In Greece a father must sacrifice his daughter, and at the last moment a deer dies in her place.", cites: [iphigenia] }
+      - { title: "El and his only son", from: 64, to: 141, when: "Written about 100 CE; said to be much older", guess: true, works: [philo-byblos], text: "A Phoenician story about a god who sacrifices his only son to save his country.", cites: ["philo-byblos|El and his son"] }
+  - id: early-jewish
+    voice: jewish
+    name: "Jubilees and Josephus"
+    when: "About 150 BCE–94 CE"
+    line: "Jewish writers from before the rabbis. They tell the story again and explain what Genesis leaves dark."
+    works: [jubilees, josephus]
+    entries:
+      - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: [jubilees], text: "A dark angel dares God to ask.", cites: ["jubilees|17:15-18"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "Isaac is a grown man of 25, and hurries to the altar.", cites: ["josephus-antiquities|1.13.4"] }
+  - id: new-testament
+    voice: christian
+    name: "The New Testament"
+    when: "About 50–120 CE"
+    line: "The first Christians, for whom Abraham is the model of faith, and the son on the wood looks like Jesus."
+    entries:
+      - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", text: "Abraham trusts that God can raise the dead.", cites: ["hebrews|Heb 11:17-19"] }
+      - { title: "Kierkegaard", from: 1813, to: 1855, when: "1843 CE", text: "A Danish thinker writes the most famous modern book about the story, Fear and Trembling.", cites: [kierkegaard-1843] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "The Talmud, Genesis Rabbah and Rashi. They call it the Akedah (עֲקֵדָה), “the binding.”"
+    entries:
+      - { title: "Genesis Rabbah", from: 400, to: 500, when: "About 400–500 CE", text: "Isaac asks to be tied tightly.", cites: ["genesis-rabbah|56:8"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "He links Sarah’s death to the news.", cites: ["rashi|Genesis 23:2"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an"
+    when: "About 610–632 CE"
+    line: "Abraham is the prophet Ibrahim. The son is not named. Most Muslims say he is Ismail."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "The command comes in a dream, and the son says yes.", cites: ["quran|Q 37:100-102"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They ask how the chapter was made, and what it says about child sacrifice."
 scenes:
   - title: The command
     text: "Abraham has waited until he was a hundred for the son God promised. Ishmael, his first son, has already been sent away. Now God calls his name and tells him to take Isaac, “thine only son, whom thou lovest,” to the land of Moriah, and offer him there as a burnt offering. The text calls it a test. Abraham is not told that."
@@ -139,10 +159,10 @@ scenes:
       - { teller: new-testament, text: "The New Testament does not say what happened next. Hebrews says only that Abraham received Isaac back, “figuratively speaking,” from the dead.", cites: ["hebrews|Heb 11:19"] }
 compare:
   texts:
-    - { voice: torah, name: Genesis, when: "Usually dated between about 850 and 400 BCE" }
-    - { voice: jewish, name: Jubilees, when: "About 150 BCE" }
-    - { voice: jewish, name: Josephus, when: "About 94 CE" }
-    - { voice: islamic, name: The Qur’an, when: "7th century CE" }
+    - { voice: torah, name: Genesis }
+    - { voice: jewish, name: Jubilees }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: The Qur’an }
   rows:
     - label: Whose idea it is
       cells:
@@ -175,6 +195,7 @@ compare:
         - { text: "They hug and go home to Sarah.", cites: ["josephus-antiquities|1.13.4"] }
         - { text: "With peace on Ibrahim, and news of Isaac’s birth.", cites: ["quran|Q 37:108-113"] }
 fuller:
+  teller: neighbors
   voice: neighbors
   from: Greece
   title: The Greek Isaac is a girl

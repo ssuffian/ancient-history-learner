@@ -3,16 +3,14 @@ import type { ReactNode } from "react";
 import type { Podcast, ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
 import type { LineStop } from "@/lib/torah/line";
 import type { StrandRun } from "@/lib/torah/strands";
-import { Basis } from "./Basis";
-import { Cast } from "./Cast";
 import { Cites, type SourceNames } from "./Cites";
 import { bookOf } from "@/lib/torah/book";
-import { Compare, Debates, Fuller, TwoAccounts, Written } from "./Deeper";
+import { Compare, Debates, TwoAccounts, Written } from "./Deeper";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
 import { Podcasts } from "./Podcasts";
 import { StoryNeighbors } from "./StoryNeighbors";
-import { Timeline } from "./Timeline";
+import { StoryTimeline } from "./StoryTimeline";
 import { VoiceGroup } from "./VoiceGroup";
 import { VoiceMark } from "./VoiceMark";
 import { VoiceSwitch } from "./VoiceSwitch";
@@ -47,7 +45,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
         <VoiceSwitch />
       </header>
 
-      <section aria-label="Who and when" className="grid gap-10 border-y border-[var(--limestone-line)] py-8 lg:grid-cols-2">
+      <section aria-label="Who" className="grid gap-10 border-y border-[var(--limestone-line)] py-8 lg:grid-cols-2">
         <div className="space-y-3">
           <h2 className="font-display text-xl font-semibold">Who</h2>
           <dl className="space-y-2 text-[0.95rem] leading-relaxed">
@@ -61,63 +59,26 @@ export function StoryView({ story, places, sources, works = [], before, after, e
             ))}
           </dl>
         </div>
-        <div className="space-y-3">
-          <h2 className="font-display text-xl font-semibold">When</h2>
-          <div className="space-y-5">
-            <div className="space-y-1.5">
-              <p className="eyebrow">By the Torah’s own count</p>
-              <p className="text-lg font-semibold">{story.torahTime.label} <Basis basis={story.torahTime.basis} /></p>
-              <p className="text-sm leading-relaxed text-foreground/80"><Words text={story.torahTime.text} /></p>
-              <Cites cites={story.torahTime.cites} sources={sources} />
-            </div>
-            <div className="space-y-1.5">
-              <p className="eyebrow">By history</p>
-              <p className="text-lg font-semibold">{story.history.label}</p>
-              <p className="text-sm leading-relaxed text-foreground/80"><Words text={story.history.text} /></p>
-              <Cites cites={story.history.cites} sources={sources} />
-              {story.history.windows.map((w) => (
-                <div key={w.label} className="space-y-1 border-l-2 border-bronze pl-3 pt-1">
-                  <p className="font-semibold">{w.label}</p>
-                  <p className="text-sm leading-relaxed text-foreground/80"><Words text={w.text} /></p>
-                  <Cites cites={w.cites} sources={sources} />
-                </div>
-              ))}
-            </div>
-            {story.written && (
-              <div className="space-y-1.5">
-                <p className="eyebrow">Written down</p>
-                <p className="text-lg font-semibold">{story.written.label}</p>
-                <p className="text-sm leading-relaxed text-foreground/80"><Words text={story.written.short} /></p>
-                <a href="#written" className="inline-block text-sm text-lapis underline underline-offset-2">Who might have written it, and why</a>
-              </div>
-            )}
-            <Link href={`/when-where?story=${story.id}`} className="inline-block text-sm text-lapis underline underline-offset-2">
-              See who was alive and what else was happening
-            </Link>
-            {read && read.portions.length + read.holidays.length > 0 && (
-              <div className="space-y-1.5">
-                <p className="eyebrow">Read aloud each year</p>
-                <p className="flex flex-wrap gap-x-4 gap-y-1">
-                  {[...read.portions, ...read.holidays].map((x) => <Link key={x.id} href={`/calendar/${x.id}`} className="text-lapis underline underline-offset-2">{x.name}</Link>)}
-                </p>
-              </div>
-            )}
+        {read && read.portions.length + read.holidays.length > 0 && (
+          <div className="space-y-3">
+            <h2 className="font-display text-xl font-semibold">Read aloud each year</h2>
+            <p className="flex flex-wrap gap-x-4 gap-y-1">
+              {[...read.portions, ...read.holidays].map((x) => <Link key={x.id} href={`/calendar/${x.id}`} className="text-lapis underline underline-offset-2">{x.name}</Link>)}
+            </p>
           </div>
-        </div>
+        )}
       </section>
-
-      {story.timeline && <Timeline timeline={story.timeline} works={works} sources={sources} />}
 
       <section aria-labelledby="what" className="space-y-8">
         <H2 id="what">What happens</H2>
-        {story.cast.length > 0 && <Cast cast={story.cast} works={works} sources={sources} />}
+        <StoryTimeline story={story} works={works} sources={sources} />
         <Scenes story={story} places={places} sources={sources} works={works} />
       </section>
 
-      {story.strands && runs && <TwoAccounts book={bookOf(story)} strands={story.strands} runs={runs} sources={sources} />}
+      {/* Below the story: why it was written, then how the tellings compare, then what is still argued. */}
       {story.written && <Written written={story.written} sources={sources} />}
+
       {story.compare && <Compare compare={story.compare} sources={sources} />}
-      {story.fuller && <Fuller fuller={story.fuller} sources={sources} />}
 
       <section aria-labelledby="others" className="space-y-6">
         <H2 id="others">{story.compare ? "What each one makes of it" : "How others tell it"}</H2>
@@ -142,6 +103,8 @@ export function StoryView({ story, places, sources, works = [], before, after, e
           }))}
         />
       </section>
+
+      {story.strands && runs && <TwoAccounts book={bookOf(story)} strands={story.strands} runs={runs} sources={sources} />}
 
       {story.debates.length > 0 && <Debates debates={story.debates} sources={sources} />}
 

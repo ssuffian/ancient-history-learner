@@ -28,17 +28,10 @@ history:
   cites: [finkelstein-silberman-2001]
   windows:
     - { label: "13th century BCE", text: "Israel builds a city called Rameses, and Ramesses II built a capital with that name. An Egyptian monument of about 1208 BCE says a people called Israel is already in Canaan. This is the more common view.", cites: ["exod|Exod 1:11", merneptah-stele] }
-    - { label: "15th century BCE", text: "The book of Kings puts the exodus 480 years before Solomon’s Temple. Taken literally, that is about 1446 BCE.", cites: ["1kgs|1 Kgs 6:1"] }
+    - { label: "15th century BCE", text: "The book of Kings puts the exodus 480 years before Solomon’s Temple. Taken literally, and counting back from about 966 BCE, that is about 1446 BCE.", cites: ["1kgs|1 Kgs 6:1"] }
 written:
   label: Probably between about 900 and 400 BCE
   short: "Israelites were already talking about the escape from Egypt in the 8th century BCE. The long story in Exodus was probably put together in stages, over several centuries, by writers who lived long after any escape."
-  line:
-    - { when: About 1208 BCE, title: Israel exists, text: "An Egyptian king boasts of destroying a people called Israel, in Canaan. He says nothing about Egypt having owned them.", cites: [merneptah-stele] }
-    - { when: "Between about 1150 and 900 BCE", title: The song at the sea, text: "Many scholars think the poem in Exodus 15 is the oldest part of the story, because its Hebrew is old-fashioned. Others date it much later.", cites: ["exod|Exod 15:1-21", cross-1973] }
-    - { when: About 750–700 BCE, title: The prophets know the story, text: "Amos, Hosea and Micah all mention it, to people who clearly know it already.", cites: ["amos|Amos 9:7", "hosea|Hos 12:13", "micah|Mic 6:4"] }
-    - { when: "Between about 950 and 540 BCE", title: The older account, text: "A vivid story with a burning bush, a stubborn king and a strong wind. As with Genesis, scholars disagree widely about its date.", cites: [van-seters-2015, friedman-1987] }
-    - { when: "Between about 700 and 450 BCE", title: The priests’ account, text: "It adds exact dates, family lists, magicians, and walls of water. Most scholars place it during the exile in Babylon or soon after.", cites: [friedman-1987, van-seters-2015] }
-    - { when: About the 5th century BCE, title: Joined into one, text: "An editor weaves them together, and Exodus takes more or less the shape we know.", cites: [friedman-1987] }
   settings:
     - { voice: scholars, title: "In a small kingdom (about 950–600 BCE)", text: "After Solomon, the northern kingdom broke away over forced labor. It set up its own temples and said, here are the gods “which brought thee up out of the land of Egypt.” A story about a king who works people to death would have had an obvious meaning there.", cites: ["1kgs|1 Kgs 12:4", "1kgs|1 Kgs 12:28"] }
     - { voice: scholars, title: "Under pressure from Egypt (about 610 BCE)", text: "Around this time an Egyptian king killed King Josiah of Judah at Megiddo and took control of the country. Finkelstein and Silberman think old memories became the great story we know in these years, with Pharaoh as a living threat.", cites: ["2kgs|2 Kgs 23:29", finkelstein-silberman-2001] }
@@ -54,51 +47,80 @@ meanwhile:
   - { who: The Hyksos, text: "Before this, rulers of Canaanite origin had held northern Egypt, until Egyptian kings drove them out in the 16th century BCE. Some see a memory of that in the story.", cites: [finkelstein-silberman-2001] }
   - { who: Canaan, text: "City-states under Egyptian rule, whose people worshipped El, Baal and Asherah.", cites: ["ugaritic-texts|KTU 1.4", "amarna-letters"] }
 timeline:
-  title: The Exodus across time
   line: "The story is set in the 1400s or 1200s BCE. The book was probably written several centuries later, and people have retold it ever since."
   band: { from: -950, to: -400, label: Exodus is probably being written }
-  groups:
-    - title: When it happens
-      items:
-        - { title: "The later date", from: -1290, to: -1210, when: "13th century BCE", voice: scholars, guess: true, text: "The more common view among scholars who think there was some escape. It fits the city of Rameses, and it has to be before 1208 BCE, when Israel is already in Canaan.", cites: ["exod|Exod 1:11", merneptah-stele] }
-        - { title: "The earlier date", from: -1460, to: -1430, when: "About 1446 BCE", voice: torah, text: "The First Book of Kings counts 480 years from the exodus to Solomon’s Temple. Counting back from about 966 BCE gives this year.", cites: ["1kgs|1 Kgs 6:1"] }
-        - { title: "The rabbis’ date", from: -1322, to: -1302, when: "1312 BCE", voice: jewish, text: "Year 2448 on the traditional Jewish calendar.", cites: ["rashi|Exodus 12:40"] }
-    - title: What Egypt and its neighbors left
-      items:
-        - { title: "Bricklayers in a tomb painting", from: -1470, to: -1420, when: "About 1450 BCE", voice: neighbors, works: [rekhmire-tomb], text: "Foreign captives make bricks for a temple while overseers watch.", cites: [rekhmire-tomb] }
-        - { title: "The land of the wanderers of Yhw", from: -1390, to: -1220, when: "About 1390–1220 BCE", voice: neighbors, works: [shasu-lists], text: "Egyptian lists name a desert people’s land with what may be the name of Israel’s God.", cites: [shasu-lists] }
-        - { title: "Baal fights the Sea", from: -1400, to: -1190, when: "Tablets of about 1400–1190 BCE", voice: neighbors, works: [ugaritic-tablets], text: "In Syria, the storm god wins his throne by beating the Sea.", cites: ["ugaritic-texts|KTU 1.2"] }
-        - { title: "Israel’s first mention", from: -1213, to: -1203, when: "About 1208 BCE", voice: neighbors, works: [merneptah-monument], text: "King Merneptah of Egypt claims he has destroyed Israel.", cites: [merneptah-stele] }
-        - { title: "The legend of King Sargon", from: -750, to: -600, when: "Copies from the 7th century BCE", voice: neighbors, guess: true, works: [sargon-legend], text: "A baby in a basket, on a river, who grows up to be king. The story may be older than the copies.", cites: [sargon-birth-legend] }
-    - title: Exodus is written
-      items:
-        - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
-        - { title: "The song at the sea", from: -1150, to: -900, when: "Perhaps 1150–900 BCE", voice: scholars, guess: true, text: "Many scholars think this poem is older than the story around it. Others date it much later.", cites: ["exod|Exod 15:1-21", cross-1973] }
-        - { title: "The prophets mention it", from: -760, to: -700, when: "About 750–700 BCE", voice: torah, text: "Amos, Hosea and Micah speak of the way out of Egypt as something everyone knows.", cites: ["amos|Amos 9:7", "hosea|Hos 12:13", "micah|Mic 6:4"] }
-        - { title: "The older account", from: -950, to: -540, when: "Between about 950 and 540 BCE", voice: scholars, guess: true, text: "The bush, the stubborn king, the strong east wind.", cites: [van-seters-2015, friedman-1987] }
-        - { title: "The priests’ account", from: -700, to: -450, when: "Between about 700 and 450 BCE", voice: scholars, guess: true, text: "Dates, lists, magicians, and water standing like walls.", cites: [friedman-1987, van-seters-2015] }
-        - { title: "Joined into one", from: -500, to: -400, when: "About the 5th century BCE", voice: scholars, guess: true, text: "An editor weaves the accounts together.", cites: [friedman-1987] }
-    - title: Others retell it
-      items:
-        - { title: "Manetho, an Egyptian priest", from: -300, to: -250, when: "About 280 BCE", voice: neighbors, works: [manetho], text: "His Moses is a rebel priest who leads a crowd of sick people.", cites: ["against-apion|1.26"] }
-        - { title: "Artapanus", from: -250, to: -100, when: "About 250–100 BCE", voice: jewish, guess: true, works: [artapanus], text: "A Jew in Egypt makes Moses an inventor and a general.", cites: ["artapanus|the general"] }
-        - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", voice: jewish, guess: true, works: [jubilees], text: "A dark angel stands behind Pharaoh.", cites: ["jubilees|48:9-12"] }
-        - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", voice: christian, text: "The Passover lamb and the sea become pictures of Jesus and baptism.", cites: ["1corinthians|1 Cor 5:7", "1corinthians|1 Cor 10:1-4"] }
-        - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", voice: jewish, works: [josephus], text: "He tells it to Romans, as the life of a great general and lawgiver.", cites: ["josephus-antiquities|2.9.7"] }
-        - { title: "The Talmud and midrash", from: 200, to: 900, when: "About 200–900 CE", voice: jewish, text: "The rabbis give the women of the story names, arguments and credit.", cites: ["talmud-bavli|Sotah 11b", "talmud-bavli|Sotah 12a"] }
-        - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", voice: islamic, text: "Musa is named more often than anyone else in the Qur’an.", cites: ["quran|Q 28:3-13"] }
-        - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", voice: jewish, text: "His notes are still printed beside the Torah.", cites: ["rashi|Exodus 7:19"] }
-    - title: Scholars look for evidence
-      items:
-        - { title: "Digging and reading", from: 1822, to: 2025, when: "From 1822 until now", voice: scholars, text: "Egyptian writing is read again from 1822. The stone that names Israel is found in 1896. Surveys of Sinai in the 20th century find no trace of a great crowd.", cites: [merneptah-stele, finkelstein-silberman-2001] }
+  set:
+    - { title: "The later date", from: -1290, to: -1210, when: "13th century BCE", voice: scholars, guess: true, cites: ["exod|Exod 1:11", merneptah-stele] }
+    - { title: "The earlier date", from: -1460, to: -1430, when: "About 1446 BCE", voice: torah, cites: ["1kgs|1 Kgs 6:1"] }
+    - { title: "The rabbis’ date", from: -1322, to: -1302, when: "1312 BCE", voice: jewish, text: "Year 2448 on the traditional Jewish calendar.", cites: ["rashi|Exodus 12:40"] }
+  written:
+    - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The song at the sea", from: -1150, to: -900, when: "Perhaps 1150–900 BCE", voice: scholars, guess: true, text: "Many scholars think this poem, in Exodus 15, is the oldest part of the story, because its Hebrew is old-fashioned. Others date it much later.", cites: ["exod|Exod 15:1-21", cross-1973] }
+    - { title: "The prophets mention it", from: -760, to: -700, when: "About 750–700 BCE", voice: torah, text: "Amos, Hosea and Micah speak of the way out of Egypt as something everyone knows.", cites: ["amos|Amos 9:7", "hosea|Hos 12:13", "micah|Mic 6:4"] }
+    - { title: "The older account", from: -950, to: -540, when: "Between about 950 and 540 BCE", voice: scholars, guess: true, text: "A vivid story with a burning bush, a stubborn king and a strong east wind. As with Genesis, scholars disagree widely about its date.", cites: [van-seters-2015, friedman-1987] }
+    - { title: "The priests’ account", from: -700, to: -450, when: "Between about 700 and 450 BCE", voice: scholars, guess: true, text: "It adds exact dates, family lists, magicians, and water standing like walls. Most scholars place it during the exile in Babylon or soon after.", cites: [friedman-1987, van-seters-2015] }
+    - { title: "Joined into one", from: -500, to: -400, when: "About the 5th century BCE", voice: scholars, guess: true, text: "An editor weaves the accounts together, and Exodus takes more or less the shape we know.", cites: [friedman-1987] }
 cast:
-  - { id: egypt, voice: neighbors, name: Egypt, when: "About 1900–250 BCE", line: "The land where the story happens. No Egyptian text tells it, but Egypt left pictures, lists and stories that sit close to it, and one hostile version from much later.", works: [rekhmire-tomb, sinuhe, shasu-lists, ipuwer, manetho, westcar] }
-  - { id: iraq-syria, voice: neighbors, name: Iraq and Syria, when: "About 2000–600 BCE", line: "The other neighbors. They tell of a baby in a basket, a land whose water turns to blood, and a god who beats the sea.", works: [sargon-legend, inana-gardener, idrimi, ugaritic-tablets] }
-  - { id: early-jewish, voice: jewish, name: "Jubilees, Artapanus and Josephus", when: "About 250 BCE–94 CE", line: "Jewish writers from before the rabbis. They retell the story freely, for readers in a Greek and Roman world.", works: [jubilees, artapanus, josephus] }
-  - { id: new-testament, voice: christian, name: The New Testament, when: "About 50–120 CE", line: "The first Christians read their own story in this one: a lamb, a rescue, a crossing through water." }
-  - { id: rabbis, voice: jewish, name: The rabbis, when: "About 200–1100 CE", line: "The Mishnah, the Talmud, the midrash and Rashi. They fill the silences, and give much of the credit to women." }
-  - { id: quran, voice: islamic, name: The Qur’an, when: "About 610–632 CE", line: "Moses is the prophet Musa, and Pharaoh is Firawn, the model of a tyrant. It is told in many places, a part at a time." }
-  - { id: scholars, voice: scholars, name: Scholars today, when: "From the 1800s until now", line: "They ask what happened, who wrote it down, and what the ground shows." }
+  - id: egypt
+    voice: neighbors
+    name: "Egypt"
+    when: "About 1900–250 BCE"
+    line: "The land where the story happens. No Egyptian text tells it, but Egypt left pictures, lists and stories that sit close to it, and one hostile version from much later."
+    works: [rekhmire-tomb, sinuhe, shasu-lists, ipuwer, manetho, westcar]
+    entries:
+      - { title: "Bricklayers in a tomb painting", from: -1470, to: -1420, when: "About 1450 BCE", works: [rekhmire-tomb], text: "Foreign captives make bricks for a temple while overseers watch.", cites: [rekhmire-tomb] }
+      - { title: "The land of the wanderers of Yhw", from: -1390, to: -1220, when: "About 1390–1220 BCE", works: [shasu-lists], text: "Egyptian lists name a desert people’s land with what may be the name of Israel’s God.", cites: [shasu-lists] }
+      - { title: "Israel’s first mention", from: -1213, to: -1203, when: "About 1208 BCE", works: [merneptah-monument], text: "King Merneptah of Egypt boasts that he has destroyed a people called Israel, in Canaan. He says nothing about Egypt having owned them.", cites: [merneptah-stele] }
+      - { title: "Manetho, an Egyptian priest", from: -300, to: -250, when: "About 280 BCE", works: [manetho], text: "His Moses is a rebel priest who leads a crowd of sick people.", cites: ["against-apion|1.26"] }
+  - id: iraq-syria
+    voice: neighbors
+    name: "Iraq and Syria"
+    when: "About 2000–600 BCE"
+    line: "The other neighbors. They tell of a baby in a basket, a land whose water turns to blood, and a god who beats the sea."
+    works: [sargon-legend, inana-gardener, idrimi, ugaritic-tablets]
+    entries:
+      - { title: "Baal fights the Sea", from: -1400, to: -1190, when: "Tablets of about 1400–1190 BCE", works: [ugaritic-tablets], text: "In Syria, the storm god wins his throne by beating the Sea.", cites: ["ugaritic-texts|KTU 1.2"] }
+      - { title: "The legend of King Sargon", from: -750, to: -600, when: "Copies from the 7th century BCE", guess: true, works: [sargon-legend], text: "A baby in a basket, on a river, who grows up to be king. The story may be older than the copies.", cites: [sargon-birth-legend] }
+  - id: early-jewish
+    voice: jewish
+    name: "Jubilees, Artapanus and Josephus"
+    when: "About 250 BCE–94 CE"
+    line: "Jewish writers from before the rabbis. They retell the story freely, for readers in a Greek and Roman world."
+    works: [jubilees, artapanus, josephus]
+    entries:
+      - { title: "Artapanus", from: -250, to: -100, when: "About 250–100 BCE", guess: true, works: [artapanus], text: "A proud Jew in Egypt, answering his neighbors, makes Moses an inventor and a general.", cites: ["artapanus|the general"] }
+      - { title: "Ezekiel the Tragedian", from: -200, to: -100, when: "About 200–100 BCE", guess: true, text: "A Jewish poet who turned the Exodus into a Greek play. About 270 lines survive. In one of them Moses dreams that God gives him his own throne.", cites: ["ezekiel-tragedian|the play"] }
+      - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: [jubilees], text: "An angel tells the story to Moses himself: “thou wast born.” A dark angel stands behind Pharaoh.", cites: ["jubilees|47:3-5", "jubilees|48:9-12"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "The fullest retelling. He tells it to Romans, as the life of a great general and lawgiver.", cites: ["josephus-antiquities|2.9.2", "josephus-antiquities|2.9.7"] }
+  - id: new-testament
+    voice: christian
+    name: "The New Testament"
+    when: "About 50–120 CE"
+    line: "The first Christians read their own story in this one: a lamb, a rescue, a crossing through water."
+    entries:
+      - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", text: "The Passover lamb and the sea become pictures of Jesus and baptism.", cites: ["1corinthians|1 Cor 5:7", "1corinthians|1 Cor 10:1-4"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "The Mishnah, the Talmud, the midrash and Rashi. They fill the silences, and give much of the credit to women."
+    entries:
+      - { title: "The Talmud and midrash", from: 200, to: 900, when: "About 200–900 CE", text: "The rabbis give the women of the story names, arguments and credit.", cites: ["talmud-bavli|Sotah 11b", "talmud-bavli|Sotah 12a"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "His notes are still printed beside the Torah.", cites: ["rashi|Exodus 7:19"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an"
+    when: "About 610–632 CE"
+    line: "Moses is the prophet Musa, and Pharaoh is Firawn, the model of a tyrant. It is told in many places, a part at a time."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "Musa is named more often than anyone else in the Qur’an.", cites: ["quran|Q 28:3-13"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They ask what happened, who wrote it down, and what the ground shows."
+    entries:
+      - { title: "Digging and reading", from: 1822, to: 2025, when: "From 1822 until now", text: "Egyptian writing is read again from 1822. The stone that names Israel is found in 1896. Surveys of Sinai in the 20th century find no trace of a great crowd.", cites: [merneptah-stele, finkelstein-silberman-2001] }
 scenes:
   - title: The new king
     text: "Joseph’s family came to Egypt as honored guests. Generations later a king comes to power who does not know about Joseph, and he is afraid of how many Israelites there are. In a war they might join the enemy. So he puts them to forced labor, building the cities of Pithom and Rameses. They only grow more. Then he orders the midwives to kill every newborn boy. Shiphrah and Puah refuse, and make up an excuse. So he tells all his people to throw the boys into the river."
@@ -242,10 +264,10 @@ strands:
     - { in: first, verses: "14:30-31" }
 compare:
   texts:
-    - { voice: torah, name: Exodus, when: "Usually dated between the 9th and 5th centuries BCE" }
-    - { voice: jewish, name: Jubilees, when: "About 150 BCE" }
-    - { voice: jewish, name: Josephus, when: "About 94 CE" }
-    - { voice: islamic, name: The Qur’an, when: "7th century CE" }
+    - { voice: torah, name: Exodus }
+    - { voice: jewish, name: Jubilees }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: The Qur’an }
   rows:
     - label: Why the baby boys are killed
       cells:
@@ -278,6 +300,7 @@ compare:
         - { text: "Moses strikes the sea, and storms fall on the Egyptians.", cites: ["josephus-antiquities|2.16.2", "josephus-antiquities|2.16.3"] }
         - { text: "The sea parts like mountains. Firawn confesses as he drowns.", cites: ["quran|Q 26:63", "quran|Q 10:90-92"] }
 fuller:
+  teller: early-jewish
   voice: jewish
   title: "A Moses you have never met: Artapanus, from start to finish"
   intro: "Artapanus was a Jew who lived in Egypt, probably between 250 and 100 BCE, and wrote in Greek. His Moses is Egypt’s greatest genius. The book is lost. This much survives because a Christian bishop, Eusebius, copied it out in the 4th century."
@@ -289,11 +312,6 @@ fuller:
     - { title: The name, text: "A fire rises from the ground, and a voice sends him back. The king puts him in prison, but the doors open at night by themselves. Moses wakes the king in his bed. When the king mocks his God, Moses whispers the name in his ear, and the king falls to the floor.", cites: ["artapanus|the fire", "artapanus|the name"] }
     - { title: The rod, text: "Moses strikes the Nile and it floods. That, says Artapanus, is how the yearly flood began. Then come winged creatures, boils, frogs, locusts, lice, hail and earthquakes. Egyptians still keep a rod in every temple because of it. At last the king lets the Jews go.", cites: ["artapanus|the rod"] }
     - { title: The sea, text: "At the Red Sea he reports two opinions, one with a low tide and one with a miracle. He ends with a portrait: tall and ruddy, with long white hair, and dignified, about eighty-nine years old.", cites: ["artapanus|the sea"] }
-  versions:
-    - { when: About 250–100 BCE, name: Artapanus, text: "The Moses of a proud Jew in Egypt, answering his neighbors.", cites: ["artapanus|the general"] }
-    - { when: About 200–100 BCE, name: Ezekiel the Tragedian, text: "A Jewish poet who turned the Exodus into a Greek play. About 270 lines survive. In one of them Moses dreams that God gives him his own throne.", cites: ["ezekiel-tragedian|the play"] }
-    - { when: About 150 BCE, name: Jubilees, text: "An angel tells the story to Moses himself: “thou wast born.”", cites: ["jubilees|47:3-5"] }
-    - { when: About 94 CE, name: Josephus, text: "The fullest retelling, for Romans.", cites: ["josephus-antiquities|2.9.2"] }
 debates:
   - question: "Did it happen?"
     short: "There is no evidence for it outside the Bible, and good evidence against it on the scale the Torah gives. Whether something smaller happened is open."

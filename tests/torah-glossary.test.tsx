@@ -4,7 +4,7 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { AccountMore } from "@/components/torah/AccountMore";
 import { Scenes } from "@/components/torah/Scenes";
 import { GlossaryProvider, Words } from "@/components/torah/Words";
-import { Timeline } from "@/components/torah/Timeline";
+import { StoryTimeline } from "@/components/torah/StoryTimeline";
 import { splitWords } from "@/lib/torah/glossary";
 import { lintTorah } from "@/lib/torah/lint";
 import { torahPageData } from "@/lib/torah/page-data";
@@ -67,9 +67,11 @@ describe("the tellers of the Flood", () => {
 
 describe("the timeline", () => {
   it("shows every date in words, and opens the source of each", () => {
-    render(<Timeline timeline={flood.timeline!} works={data.torah.works} sources={data.sources} />);
-    for (const x of flood.timeline!.groups.flatMap((g) => g.items)) expect(screen.getByRole("button", { name: new RegExp(`^${x.title}`) }).textContent).toContain(x.when);
-    fireEvent.click(screen.getByRole("button", { name: /^The Ark Tablet/ }));
+    render(<StoryTimeline story={flood} works={data.torah.works} sources={data.sources} />);
+    for (const b of screen.getAllByRole("button", { expanded: false })) fireEvent.click(b);
+    const all = [...flood.timeline.set, ...flood.timeline.written, ...flood.cast.flatMap((m) => m.entries)];
+    for (const x of all) expect(screen.getAllByText(x.title)[0].closest("li")!.textContent, x.title).toContain(x.when);
+    fireEvent.click(screen.getByRole("button", { name: "The Ark Tablet" }));
     expect(within(screen.getByRole("dialog", { name: "The Ark Tablet" })).getByRole("list", { name: "Sources" })).toBeTruthy();
   });
 });

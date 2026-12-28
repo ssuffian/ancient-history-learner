@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, beforeAll, describe, expect, it } from "vitest";
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { setVoice } from "@/lib/torah/voice-store";
 import { StoryView } from "@/components/torah/StoryView";
 import type { KnowledgeBase } from "@/lib/content";
 import { storyLine } from "@/lib/torah/line";
@@ -24,14 +25,82 @@ function open(id: string) {
 }
 
 describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page: %s", (id) => {
-  it("shows the Torah’s count and history’s date under separate headings", () => {
+  const timeline = () => screen.getByRole("region", { name: "When, and who is telling it" });
+  const rows = () => [...timeline().querySelectorAll<HTMLButtonElement>("button[aria-expanded]")];
+  const row = (name: string) => rows().find((b) => b.textContent!.startsWith(name))!;
+  const openRow = (name: string) => { fireEvent.click(row(name)); return within(timeline()).getByRole("region", { name }); };
+  const said = (text: string) => document.body.textContent!.split(text).length - 1;
+
+  it("puts one timeline before the story: when it is set, when it was written, then each teller in order", () => {
     const story = open(id);
-    const count = screen.getByText("By the Torah’s own count").parentElement!;
-    const history = screen.getByText("By history").parentElement!;
+    const all = rows();
+    expect(all.map((b) => b.getAttribute("aria-expanded"))).toEqual(all.map(() => "false"));
+    expect(within(timeline()).getAllByRole("button")).toHaveLength(all.length);
+    expect(all[0].textContent).toContain(story.torahTime.label);
+    expect(all[1].textContent).toContain(story.written!.label);
+    expect(all.slice(2).map((b) => b.textContent)).toEqual(story.cast.map((m) => m.name + m.when));
+    expect(document.querySelector("#tellers")!.compareDocumentPosition(document.querySelector("[data-scene]")!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
+  it("shows the Torah’s count and history’s date under separate headings, and explains each date once", () => {
+    const story = open(id);
+    const set = openRow("When it is set");
+    const count = within(set).getByText("By the Torah’s own count").parentElement!;
+    const history = within(set).getByText("By history").parentElement!;
     expect(count).not.toBe(history);
     expect(within(count).getByText(story.torahTime.label)).toBeTruthy();
     expect(story.torahTime.label).not.toMatch(/BCE/);
     expect(within(history).getByText(story.history.label)).toBeTruthy();
+    expect(within(set).getByRole("link", { name: /who was alive/ }).getAttribute("href")).toBe(`/when-where?story=${id}`);
+    const wrote = openRow(`${story.reference.split(" ")[0]} is written`);
+    expect(within(wrote).getByRole("link", { name: /Who might have written it/ }).getAttribute("href")).toBe("#written");
+    for (const m of story.cast) openRow(m.name);
+    const texts = [story.torahTime.text, story.history.text, story.written!.short, ...story.history.windows.map((w) => w.text),
+      ...[...story.timeline.set, ...story.timeline.written, ...story.cast.flatMap((m) => m.entries)].flatMap((x) => x.text ?? [])];
+    for (const text of texts) expect(said(text), text).toBe(1);
+  });
+
+  it("opens a teller in place: who they are, and each dated work with its sources", () => {
+    const story = open(id);
+    for (const m of story.cast) {
+      const box = openRow(m.name);
+      expect(box.textContent).toContain(m.line.slice(0, 30));
+      for (const x of m.entries) {
+        const item = within(box).getAllByText(x.title)[0].closest("li")!;
+        expect(item.textContent).toContain(x.when);
+        if (x.cites.length > 0) expect(within(item).getByRole("list", { name: "Sources" })).toBeTruthy();
+      }
+      fireEvent.click(row(m.name));
+      expect(within(timeline()).queryByRole("region", { name: m.name })).toBeNull();
+    }
+  });
+
+  it("tells a neighbor’s or early writer’s story whole in a window, not in a section", () => {
+    const story = open(id);
+    const fuller = story.fuller!;
+    expect(screen.queryByRole("heading", { name: fuller.title })).toBeNull();
+    const box = openRow(story.cast.find((m) => m.id === fuller.teller)!.name);
+    fireEvent.click(within(box).getByRole("button", { name: `Read it whole: ${fuller.title}` }));
+    const window = screen.getByRole("dialog", { name: fuller.title });
+    for (const p of fuller.parts) expect(within(window).getByRole("heading", { name: p.title })).toBeTruthy();
+    for (const v of fuller.versions) expect(within(window).getByText(v.name)).toBeTruthy();
+  });
+
+  it("follows the voice filter", () => {
+    const story = open(id);
+    act(() => setVoice("islamic"));
+    expect(rows().slice(2).map((b) => b.textContent)).toEqual(story.cast.filter((m) => m.voice === "islamic").map((m) => m.name + m.when));
+    act(() => setVoice("torah"));
+    expect(rows()).toHaveLength(2);
+    const wrote = openRow(`${story.reference.split(" ")[0]} is written`);
+    for (const x of story.timeline.written) expect(within(wrote).queryByText(x.title) !== null, x.title).toBe(x.voice === "torah");
+    act(() => setVoice("all"));
+  });
+
+  it("tells the story first, then why it was written, then compares the tellers, then the arguments", () => {
+    open(id);
+    const ids = [...document.querySelectorAll("h2[id]")].map((h) => h.id);
+    expect(ids).toEqual(["what", "written", "compare", "others", "debates", "remember", "check", "places", "podcasts"]);
   });
 
   it("keeps the answers closed until asked", () => {

@@ -585,6 +585,42 @@ about:
     about: "A study of Hebrew inscriptions. We cite it for the count of personal names that contain the name of a god."
   "dever-2005":
     about: "An archaeologist’s book on the religion of ordinary people in ancient Israel. We cite it for the view that many of them honored Asherah as God’s wife."
+  "psalms-of-solomon":
+    about: "Eighteen Jewish poems from Jerusalem, written about 60 to 30 BCE, after the Roman general Pompey took the city. They are not by King Solomon."
+  "strabo":
+    about: "A Greek writer describes all the lands known to Rome, at about the time of Jesus."
+  "cicero-flaccus":
+    about: "A speech in court by the Roman lawyer Cicero in 59 BCE. He defends a governor who had seized gold that Jews were sending to the Temple."
+  "justin":
+    about: "A Roman writer’s short version of a longer world history, which is lost. The history was written at about the time of Jesus."
+  "suetonius":
+    about: "A Roman official tells the lives of twelve rulers of Rome, about 121 CE."
+  "sulpicius-severus":
+    about: "A short history of the world by a Christian in Gaul, now France, from about 403 CE. It blames Jews for the death of Jesus. Churches today reject that."
+  "eusebius":
+    about: "The first history of the Christian church, by a bishop in Caesarea on the coast of the land of Israel. About 320 CE."
+  "eutychius":
+    about: "A history of the world in Arabic by the head of the Christians in Alexandria, in Egypt. He lived under Muslim rule, from 877 to 940 CE."
+  "musnad-ahmad":
+    about: "A very large collection of reports about Muhammad and his companions, made by Ahmad ibn Hanbal in Baghdad in the 800s CE."
+  "temple-warning":
+    about: "A stone from the Temple’s courtyard with a warning in Greek: no foreigner may go past the low wall. Found in 1871, and now in Istanbul."
+  "trumpeting-place":
+    about: "A large cut stone that fell from the top of the Temple’s outer wall. It has the Hebrew words “to the place of trumpeting.” Found in 1968."
+  "antigonus-coin":
+    about: "A small bronze coin of the last Maccabee king, from about 37 BCE. It shows the Temple’s lampstand and its table for bread."
+  "judaea-capta":
+    about: "Roman coins that celebrate the defeat of the Jews. They show a woman in mourning under a palm tree. They were made for about twenty-five years."
+  "ameling-2018":
+    about: "A German historian reviews Linda Zollschan’s book about the treaty between Judah the Maccabee and Rome. We know her view from this review."
+  "lendering-siege":
+    about: "A Dutch historian tells the story of the siege of 70 CE, and argues that the Temple was burned on purpose."
+  "iaa-2011":
+    about: "A report by the archaeologists of the state of Israel on coins found under the lowest stones of the Western Wall."
+  "cassius-dio":
+    about: "A history of Rome in Greek by a Roman senator, from about 220 CE. The part about the siege of Jerusalem survives only in a shortened form."
+  "arch-of-titus":
+    about: "A stone arch in Rome, built about 81 CE to honor the emperor Titus. A carving inside it shows soldiers with the things from the Temple."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -3441,3 +3477,393 @@ passages:
     link: "https://ebible.org/eng-Brenton/DEU16.htm"
     lines:
       - { text: "Thou shalt not plant for thyself a grove; thou shalt not plant for thyself any tree near the altar of thy God." }
+  "josephus-antiquities|12.10.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "So the senate received the ambassadors that came from Judas to Rome, and discoursed with them about the errand on which they came, and then granted them a league of assistance. They also made a decree concerning it, and sent a copy of it into Judea. It was also laid up in the capitol, and engraven in brass. The decree itself was this: \"The decree of the senate concerning a league of assistance and friendship with the nation of the Jews. It shall not be lawful for any that are subject to the Romans to make war with the nation of the Jews, nor to assist those that do so, either by sending them corn, or ships, or money; and if any attack be made upon the Jews, the Romans shall assist them, as far as they are able;" }
+      - { text: "And this was the first league that the Romans made with the Jews, and was managed after this manner." }
+  "josephus-antiquities|13.11.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Now when their father Hyrcanus was dead, the eldest son Aristobulus, intending to change the government into a kingdom, for so he resolved to do, first of all put a diadem on his head, four hundred eighty and one years and three months after the people had been delivered from the Babylonish slavery, and were returned to their own country again." }
+      - { text: "He also cast his mother into prison, because she disputed the government with him; for Hyrcanus had left her to be mistress of all. He also proceeded to that degree of barbarity, as to kill her in prison with hunger;" }
+  "josephus-antiquities|14.1.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "So when he had sent a message to his brother about agreeing the matters between them, he laid aside his enmity to him on these conditions, that Aristobulus should be king, that he should live without intermeddling with public affairs, and quietly enjoy the estate he had acquired. When they had agreed upon these terms in the temple, and had confirmed the agreement with oaths, and the giving one another their right hands, and embracing one another in the sight of the whole multitude," }
+  "josephus-antiquities|14.2.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Now there was one, whose name was Onias, a righteous man he was, and beloved of God, who, in a certain drought, had prayed to God to put an end to the intense heat, and whose prayers God had heard, and had sent them rain. This man had hid himself, because he saw that this sedition would last a great while. However, they brought him to the Jewish camp, and desired, that as by his prayers he had once put an end to the drought, so he would in like manner make imprecations on Aristobulus and those of his faction. And when, upon his refusal, and the excuses that he made, he was still by the multitude compelled to speak, he stood up in the midst of them, and said, \"O God, the King of the whole world! since those that stand now with me are thy people, and those that are besieged are also thy priests, I beseech thee, that thou wilt neither hearken to the prayers of those against these, nor bring to effect what these pray against those.\" Whereupon such wicked Jews as stood about him, as soon as he had made this prayer, stoned him to death." }
+  "josephus-antiquities|14.2.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "While the priests and Aristobulus were besieged, it happened that the feast called the passover was come, at which it is our custom to offer a great number of sacrifices to God; but those that were with Aristobulus wanted sacrifices, and desired that their countrymen without would furnish them with such sacrifices, and assured them they should have as much money for them as they should desire; and when they required them to pay a thousand drachmae for each head of cattle, Aristobulus and the priests willingly undertook to pay for them accordingly, and those within let down the money over the walls, and gave it them. But when the others had received it, they did not deliver the sacrifices, but arrived at that height of wickedness as to break the assurances they had given, and to be guilty of impiety towards God, by not furnishing those that wanted them with sacrifices. And when the priests found they had been cheated, and that the agreements they had made were violated, they prayed to God that he would avenge them on their countrymen. Nor did he delay that their punishment, but sent a strong and vehement storm of wind, that destroyed the fruits of the whole country, till a modius of wheat was then bought for eleven drachmae." }
+  "josephus-antiquities|14.3.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Aristobulus had sent him a great present, which was a golden vine of the value of five hundred talents." }
+      - { text: "However, we ourselves saw that present reposited at Rome, in the temple of Jupiter Capitolinus, with this inscription, 'The gift of Alexander, the king of the Jews." }
+  "josephus-antiquities|14.3.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "there it was that he heard the causes of the Jews, and of their governors Hyrcanus and Aristobulus, who were at difference one with another, as also of the nation against them both, which did not desire to be under kingly' government, because the form of government they received from their forefathers was that of subjection to the priests of that God whom they worshipped; and [they complained], that though these two were the posterity of priests, yet did they seek to change the government of their nation to another form, in order to enslave them." }
+      - { text: "Hyrcanus complained, that although he were the elder brother, he was deprived of the prerogative of his birth by Aristobulus, and that he had but a small part of the country under him, Aristobulus having taken away the rest from him by force." }
+      - { text: "But Aristobulus alleged against him, that it was Hyrcanus's own temper, which was inactive, and on that account contemptible, which caused him to be deprived of the government;" }
+      - { text: "He also called for witnesses of what he said some persons who were both young and insolent; whose purple garments, fine heads of hair, and other ornaments, were detested [by the court], and which they appeared in, not as though they were to plead their cause in a court of justice, but as if they were marching in a pompous procession." }
+  "josephus-antiquities|14.4.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "And had it not been our practice, from the days of our forefathers, to rest on the seventh day, this bank could never have been perfected, by reason of the opposition the Jews would have made; for though our law gives us leave then to defend ourselves against those that begin to fight with us and assault us, yet does it not permit us to meddle with our enemies while they do any thing else." }
+  "josephus-antiquities|14.4.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Which thing when the Romans understood, on those days which we call Sabbaths they threw nothing at the Jews, nor came to any pitched battle with them; but raised up their earthen banks, and brought their engines into such forwardness, that they might do execution the next day." }
+      - { text: "since the priests were not at all hindered from their sacred ministrations by their fear during this siege, but did still twice a-day, in the morning and about the ninth hour, offer their sacrifices on the altar; nor did they omit those sacrifices, if any melancholy accident happened by the stones that were thrown among them; for although the city was taken on the third month, on the day of the fast, upon the hundred and seventy-ninth olympiad, when Caius Antonius and Marcus Tullius Cicero were consuls, and the enemy then fell upon them, and cut the throats of those that were in the temple; yet could not those that offered the sacrifices be compelled to run away, neither by the fear they were in of their own lives, nor by the number that were already slain, as thinking it better to suffer whatever came upon them, at their very altars, than to omit any thing that their laws required of them." }
+  "josephus-antiquities|14.4.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Of the Jews there fell twelve thousand, but of the Romans very few." }
+      - { text: "no small enormities were committed about the temple itself, which, in former ages, had been inaccessible, and seen by none; for Pompey went into it, and not a few of those that were with him also, and saw all that which it was unlawful for any other men to see but only for the high priests." }
+      - { text: "There were in that temple the golden table, the holy candlestick, and the pouring vessels, and a great quantity of spices; and besides these there were among the treasures two thousand talents of sacred money: yet did Pompey touch nothing of all this, on account of his regard to religion; and in this point also he acted in a manner that was worthy of his virtue. The next day he gave order to those that had the charge of the temple to cleanse it, and to bring what offerings the law required to God; and restored the high priesthood to Hyrcanus," }
+  "josephus-antiquities|14.4.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Now the occasions of this misery which came upon Jerusalem were Hyrcanus and Aristobulus, by raising a sedition one against the other; for now we lost our liberty, and became subject to the Romans, and were deprived of that country which we had gained by our arms from the Syrians," }
+      - { text: "He also carried bound along with him Aristobulus and his children;" }
+  "josephus-antiquities|14.13.10":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "but being afraid that Hyrcanus, who was under the guard of the Parthians, might have his kingdom restored to him by the multitude, he cut off his ears, and thereby took care that the high priesthood should never come to him any more, because he was maimed, while the law required that this dignity should belong to none but such as had all their members entire" }
+  "josephus-antiquities|14.14.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "So a senate was convocated; and Messala first, and then Atratinus, introduced Herod into it, and enlarged upon the benefits they had received from his father, and put them in mind of the good-will he had borne to the Romans. At the same time, they accused Antigonus, and declared him an enemy, not only because of his former opposition to them, but that he had now overlooked the Romans, and taken the government from the Parthians. Upon this the senate was irritated; and Antony informed them further, that it was for their advantage in the Parthian war that Herod should be king. This seemed good to all the senators; and so they made a decree accordingly." }
+  "josephus-antiquities|14.14.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "for he did not come with an intention to ask the kingdom for himself, which he did not suppose the Romans would grant him, who used to bestow it on some of the royal family, but intended to desire it for his wife's brother, who was grandson by his father to Aristobulus, and to Hyrcanus by his mother," }
+      - { text: "But when the senate was dissolved, Antony and Cæsar went out of the senate house with Herod between them, and with the consuls and other magistrates before them, in order to offer sacrifices, and to lay up their decrees in the capitol. Antony also feasted Herod the first day of his reign." }
+  "josephus-antiquities|14.16.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "And thus did the government of the Asamoneans cease, a hundred twenty and six years after it was first set up. This family was a splendid and an illustrious one, both on account of the nobility of their stock, and of the dignity of the high priesthood, as also for the glorious actions their ancestors had performed for our nation; but these men lost the government by their dissensions one with another," }
+  "josephus-antiquities|15.3.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "he seemed to be exceedingly comely, and taller than men usually were at that age, and to exhibit in his countenance a great deal of that high family he was sprung from,—a warm zeal and affection towards him appeared among the people, and the memory of the actions of his grandfather Aristobulus was fresh in their minds; and their affections got so far the mastery of them, that they could not forbear to show their inclinations to him." }
+      - { text: "the young man, at the instigation of Herod, went into the water among them, while such of Herod's acquaintance, as he had appointed to do it, dipped him as he was swimming, and plunged him under water, in the dark of the evening, as if it had been done in sport only; nor did they desist till he was entirely suffocated." }
+  "josephus-antiquities|15.7.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "at the first she gave her not a word, nor was discomposed at her peevishness, and only looked at her, yet did she out of a greatness of soul discover her concern for her mother's offense, and especially for her exposing herself in a manner so unbecoming her; but as for herself, she went to her death with an unshaken firmness of mind, and without changing the color of her face, and thereby evidently discovered the nobility of her descent to the spectators, even in the last moments of her life." }
+  "josephus-antiquities|15.7.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "contrived feasts and assemblies for that purpose, but nothing would suffice; he therefore laid aside the administration of public affairs, and was so far conquered by his passion, that he would order his servants to call for Mariamne, as if she were still alive, and could still hear them." }
+  "josephus-antiquities|15.11.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "And now Herod, in the eighteenth year of his reign, and after the acts already mentioned, undertook a very great work, that is, to build of himself the temple of God," }
+      - { text: "he knew the multitude were not ready nor willing to assist him in so vast a design, he thought to prepare them first by making a speech to them," }
+  "josephus-antiquities|15.11.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "for they were afraid that he would pull down the whole edifice, and not be able to bring his intentions to perfection for its rebuilding; and this danger appeared to them to be very great, and the vastness of the undertaking to be such as could hardly be accomplished. But while they were in this disposition, the king encouraged them, and told them he would not pull down their temple till all things were gotten ready for building it up entirely again. And as he promised them this beforehand, so he did not break his word with them, but got ready a thousand waggons, that were to bring stones for the building, and chose out ten thousand of the most skillful workmen, and bought a thousand sacerdotal garments for as many of the priests, and had some of them taught the arts of stone-cutters, and others of carpenters, and then began to build; but this not till every thing was well prepared for the work." }
+  "josephus-antiquities|15.11.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "But the temple itself was built by the priests in a year and six months; upon which all the people were full of joy;" }
+      - { text: "he sacrificed three hundred oxen to God, as did the rest every one according to his ability;" }
+  "josephus-antiquities|15.11.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "It is also reported, that during the time that the temple was building, it did not rain in the daytime, but that the showers fell in the nights, so that the work was not hindered. And this our fathers have delivered to us; nor is it incredible, if any one have regard to the manifestations of God." }
+  "josephus-antiquities|14.16.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "for the crowd of strangers rushed to see the temple, and the sacred things in the temple; but the king, thinking a victory to be a more severe affliction than a defeat, if any of those things which it was not lawful to see should be seen by them, used entreaties and threatenings, and even sometimes force itself, to restrain them." }
+      - { text: "and many times asked Sosius whether the Romans would empty the city both of money and men, and leave him king of a desert;" }
+  "josephus-antiquities|20.9.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "And now it was that the temple was finished. So when the people saw that the workmen were unemployed, who were above eighteen thousand and that they, receiving no wages, were in want because they had earned their bread by their labors about the temple;" }
+      - { text: "he did not obstruct them when they desired the city might be paved with white stone." }
+  "josephus-wars|2.14.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Florus acted herein as if he had been hired, and blew up the war into a flame, and sent some to take seventeen talents out of the sacred treasure, and pretended that Caesar wanted them." }
+      - { text: "Some also of the seditious cried out upon Florus, and cast the greatest reproaches upon him, and carried a basket about, and begged some spills of money for him, as for one that was destitute of possessions," }
+      - { text: "he marched hastily with an army of horsemen and footmen against Jerusalem, that he might gain his will by the arms of the Romans, and might, by his terror, and by his threatenings, bring the city into subjection." }
+  "josephus-wars|2.17.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "At the same time Eleazar, the son of Ananias the high priest, a very bold youth, who was at that time governor of the temple, persuaded those that officiated in the Divine service to receive no gift or sacrifice for any foreigner. And this was the true beginning of our war with the Romans; for they rejected the sacrifice of Caesar on this account;" }
+  "josephus-wars|3.8.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "since it is resolved among you that you will die, come on, let us commit our mutual deaths to determination by lot. He whom the lot falls to first, let him be killed by him that hath the second lot, and thus fortune shall make its progress through us all;" }
+      - { text: "yet was he with another left to the last, whether we must say it happened so by chance, or whether by the providence of God. And as he was very desirous neither to be condemned by the lot, nor, if he had been left to the last, to imbrue his right hand in the blood of his countrymen, he persuaded him to trust his fidelity to him, and to live as well as himself." }
+  "josephus-wars|3.8.9":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Thou, O Vespasian, thinkest no more than that thou hast taken Josephus himself captive; but I come to thee as a messenger of greater tidings;" }
+      - { text: "Thou, O Vespasian, art Caesar and emperor, thou, and this thy son. Bind me now still faster, and keep me for thyself, for thou, O Caesar, are not only lord over me, but over the land and the sea, and all mankind;" }
+      - { text: "Vespasian at present did not believe him, but supposed that Josephus said this as a cunning trick, in order to his own preservation;" }
+  "josephus-wars|5.1.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "And now there were three treacherous factions in the city, the one parted from the other. Eleazar and his party, that kept the sacred first-fruits, came against John in their cups. Those that were with John plundered the populace, and went out with zeal against Simon. This Simon had his supply of provisions from the city, in opposition to the seditious. When, therefore, John was assaulted on both sides, he made his men turn about, throwing his darts upon those citizens that came up against him, from the cloisters he had in his possession, while he opposed those that attacked him from the temple by his engines of war. And if at any time he was freed from those that were above him, which happened frequently, from their being drunk and tired, he sallied out with a great number upon Simon and his party; and this he did always in such parts of the city as he could come at, till he set on fire those houses that were full of corn, and of all other provisions. 4 The same thing was done by Simon, when, upon the other's retreat, he attacked the city also; as if they had, on purpose, done it to serve the Romans, by destroying what the city had laid up against the siege, and by thus cutting off the nerves of their own power. Accordingly, it so came to pass, that all the places that were about the temple were burnt down, and were become an intermediate desert space, ready for fighting on both sides of it; and that almost all that corn was burnt, which would have been sufficient for a siege of many years. So they were taken by the means of the famine, which it was impossible they should have been, unless they had thus prepared the way for it by this procedure." }
+  "josephus-wars|5.5.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "there was a partition made of stone all round, whose height was three cubits: its construction was very elegant; upon it stood pillars, at equal distances from one another, declaring the law of purity, some in Greek, and some in Roman letters, that \"no foreigner should go within that sanctuary\"" }
+  "josephus-wars|5.5.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Now the outward face of the temple in its front wanted nothing that was likely to surprise either men's minds or their eyes; for it was covered all over with plates of gold of great weight, and, at the first rising of the sun, reflected back a very fiery splendor, and made those who forced themselves to look upon it to turn their eyes away, just as they would have done at the sun's own rays. But this temple appeared to strangers, when they were coming to it at a distance, like a mountain covered with snow; for as to those parts of it that were not gilt, they were exceeding white. On its top it had spikes with sharp points, to prevent any pollution of it by birds sitting upon it." }
+  "josephus-wars|6.2.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "and commanded him to say the same things to John that he had said before, that if he had any malicious inclination for fighting, he might come out with as many of his men as he pleased, in order to fight, without the danger of destroying either his city or temple; but that he desired he would not defile the temple, nor thereby offend against God. That he might, if he pleased, offer the sacrifices which were now discontinued by any of the Jews whom he should pitch upon. Upon this Josephus stood in such a place where he might be heard, not by John only, but by many more, and then declared to them what Caesar had given him in charge, and this in the Hebrew language." }
+      - { text: "So he earnestly prayed them to spare their own city, and to prevent that fire which was just ready to seize upon the temple, and to offer their usual sacrifices to God therein." }
+      - { text: "It is God, therefore, it is God himself who is bringing on this fire, to purge that city and temple by means of the Romans, and is going to pluck up this city, which is full of your pollutions." }
+  "josephus-wars|6.4.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Now some of these thought it would be the best way to act according to the rules of war, [and demolish it,] because the Jews would never leave off rebelling while that house was standing; at which house it was that they used to get all together. Others of them were of opinion, that in case the Jews would leave it, and none of them would lay their arms up in it, he might save it; but that in case they got upon it, and fought any more, he might burn it; because it must then be looked upon not as a holy house, but as a citadel; and that the impiety of burning it would then belong to those that forced this to be done, and not to them. But Titus said, that \"although the Jews should get upon that holy house, and fight us thence, yet ought we not to revenge ourselves on things that are inanimate, instead of the men themselves;\" and that he was not in any case for burning down so vast a work as that was, because this would be a mischief to the Romans themselves, as it would be an ornament to their government while it continued." }
+  "josephus-wars|6.4.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "But as for that house, God had, for certain, long ago doomed it to the fire; and now that fatal day was come, according to the revolution of ages; it was the tenth day of the month Lous, [Ab,] upon which it was formerly burnt by the king of Babylon; although these flames took their rise from the Jews themselves, and were occasioned by them;" }
+      - { text: "At which time one of the soldiers, without staying for any orders, and without any concern or dread upon him at so great an undertaking, and being hurried on by a certain divine fury, snatched somewhat out of the materials that were on fire, and being lifted up by another soldier, he set fire to a golden window, through which there was a passage to the rooms that were round about the holy house, on the north side of it." }
+  "josephus-wars|6.4.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "And now a certain person came running to Titus, and told him of this fire, as he was resting himself in his tent after the last battle; whereupon he rose up in great haste, and, as he was, ran to the holy house, in order to have a stop put to the fire; after him followed all his commanders, and after them followed the several legions, in great astonishment; so there was a great clamor and tumult raised, as was natural upon the disorderly motion of so great an army. Then did Caesar, both by calling to the soldiers that were fighting, with a loud voice, and by giving a signal to them with his right hand, order them to quench the fire. But they did not hear what he said, though he spake so loud, having their ears already dimmed by a greater noise another way; nor did they attend to the signal he made with his hand neither," }
+  "josephus-wars|6.4.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "And thus was the holy house burnt down, without Caesar's approbation." }
+  "josephus-wars|6.5.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "whither the women and children, and a great mixed multitude of the people, fled, in number about six thousand. But before Caesar had determined any thing about these people, or given the commanders any orders relating to them, the soldiers were in such a rage, that they set that cloister on fire; by which means it came to pass that some of these were destroyed by throwing themselves down headlong, and some were burnt in the cloisters themselves. Nor did any one of them escape with his life." }
+  "josephus-wars|6.5.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Moreover, the eastern gate of the inner [court of the] temple, which was of brass, and vastly heavy, and had been with difficulty shut by twenty men, and rested upon a basis armed with iron, and had bolts fastened very deep into the firm floor, which was there made of one entire stone, was seen to be opened of its own accord" }
+      - { text: "Moreover, at that feast which we call Pentecost, as the priests were going by night into the inner [court of the temple,] as their custom was, to perform their sacred ministrations, they said that, in the first place, they felt a quaking, and heard a great noise, and after that they heard a sound as of a great multitude, saying, \"Let us remove hence." }
+      - { text: "there was one Jesus, the son of Ananus, a plebeian and a husbandman, who, four years before the war began, and at a time when the city was in very great peace and prosperity, came to that feast whereon it is our custom for every one to make tabernacles to God in the temple, began on a sudden to cry aloud, \"A voice from the east, a voice from the west, a voice from the four winds, a voice against Jerusalem and the holy house, a voice against the bridegrooms and the brides, and a voice against this whole people!" }
+      - { text: "And just as he added at the last, \"Woe, woe to myself also!\" there came a stone out of one of the engines, and smote him, and killed him immediately; and as he was uttering the very same presages he gave up the ghost." }
+  "josephus-wars|6.9.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Now the number of those that were carried captive during this whole war was collected to be ninety-seven thousand; as was the number of those that perished during the whole siege eleven hundred thousand, the greater part of whom were indeed of the same nation [with the citizens of Jerusalem], but not belonging to the city itself; for they were come up from all the country to the feast of unleavened bread," }
+  "josephus-wars|7.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Caesar gave orders that they should now demolish the entire city and temple, but should leave as many of the towers standing as were of the greatest eminency; that is, Phasaelus, and Hippicus, and Mariamne; and so much of the wall as enclosed the city on the west side. This wall was spared, in order to afford a camp for such as were to lie in garrison, as were the towers also spared, in order to demonstrate to posterity what kind of city it was, and how well fortified, which the Roman valor had subdued; but for all the rest of the wall, it was so thoroughly laid even with the ground by those that dug it up to the foundation, that there was left nothing to make those that came thither believe it had ever been inhabited." }
+  "josephus-wars|7.5.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "But for those that were taken in the temple of Jerusalem, they made the greatest figure of them all; that is, the golden table, of the weight of many talents; the candlestick also, that was made of gold, though its construction were now changed from that which we made use of; for its middle shaft was fixed upon a basis, and the small branches were produced out of it to a great length, having the likeness of a trident in their position, and had every one a socket made of brass for a lamp at the tops of them. These lamps were in number seven, and represented the dignity of the number seven among the Jews; and the last of all the spoils, was carried the Law of the Jews." }
+  "josephus-wars|7.5.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "for it was the Romans' ancient custom to stay till somebody brought the news that the general of the enemy was slain." }
+      - { text: "This general was Simon, the son of Gioras, who had then been led in this triumph among the captives;" }
+      - { text: "Accordingly, when it was related that there was an end of him, and all the people had set up a shout for joy," }
+  "josephus-wars|7.5.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "he also laid up therein those golden vessels and instruments that were taken out of the Jewish temple, as ensigns of his glory. But still he gave order that they should lay up their Law, and the purple veils of the holy place, in the royal palace itself, and keep them there." }
+  "josephus-wars|7.6.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "He also laid a tribute upon the Jews wheresoever they were, and enjoined every one of them to bring two drachmae every year into the Capitol, as they used to pay the same to the temple at Jerusalem." }
+  "psalms-of-solomon|2:25-32":
+    edition: "Translation: G. Buchanan Gray, 1913 (public domain)."
+    link: "https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-psalms-of-solomon/"
+    lines:
+      - { text: "For they have made sport unsparingly in wrath and fierce anger; And they will make an utter end, unless Thou, O Lord, rebuke them in Thy wrath. For they have done it not in zeal, but in lust of soul, Pouring out their wrath upon us with a view to rapine. Delay not, O God, to recompense them on (their) heads, To turn the pride of the dragon into dishonour. And I had not long to wait before God showed me the insolent one Slain on the mountains of Egypt, Esteemed of less account than the least on land and sea; His body, (too,) borne hither and thither on the billows with much insolence, With none to bury (him), because He had rejected him with dishonour. He reflected not that he was man. And reflected not on the latter end; He said: I will be lord of land and sea;" }
+  "psalms-of-solomon|8:14-21":
+    edition: "Translation: G. Buchanan Gray, 1913 (public domain)."
+    link: "https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-psalms-of-solomon/"
+    lines:
+      - { text: "They left no sin undone, wherein they surpassed not the heathen. Therefore God mingled for them a spirit of wandering; And gave them to drink a cup of undiluted wine," }
+      - { text: "He brought him that is from the end of the earth, that smiteth mightily; He decreed war against Jerusalem, and against her land. The princes of the land went to meet him with joy: they said unto him: Blessed be thy way! Come ye, enter ye in with peace. They made the rough ways even, before his entering in; They opened the gates to Jerusalem, they crowned its walls. As a father (entereth) the house of his sons, (so) he entered (Jerusalem) in peace; He established his feet (there) in great safety. He captured her fortresses and the wall of Jerusalem;" }
+  "psalms-of-solomon|17:4-9":
+    edition: "Translation: G. Buchanan Gray, 1913 (public domain)."
+    link: "https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-psalms-of-solomon/"
+    lines:
+      - { text: "Thou, O Lord, didst choose David (to be) king over Israel, And swaredst to him touching his seed that never should his kingdom fail before Thee. But, for our sins, sinners rose up against us; They assailed us and thrust us out; What Thou hadst not promised to them, they took away (from us) with violence. They in no wise glorified Thy honorable name; They set a (worldly) monarchy in place of (that which was) their excellency; They laid waste the throne of David in tumultuous arrogance. But Thou, O God, didst cast them down and remove their seed from the earth, In that there rose up against them a man that was alien to our race." }
+  "psalms-of-solomon|17:21-25":
+    edition: "Translation: G. Buchanan Gray, 1913 (public domain)."
+    link: "https://wesley.nnu.edu/sermons-essays-books/noncanonical-literature/noncanonical-literature-ot-pseudepigrapha/the-psalms-of-solomon/"
+    lines:
+      - { text: "Behold, O Lord, and raise up unto them their king, the son of David, At the time in the which Thou seest, O God, that he may reign over Israel Thy servant And gird him with strength, that he may shatter unrighteous rulers, And that he may purge Jerusalem from nations that trample (her) down to destruction." }
+  "tacitus-histories|5.9":
+    edition: "Translation: Alfred John Church and William Jackson Brodribb, 1876 (public domain)."
+    link: "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5"
+    lines:
+      - { text: "Cneius Pompeius was the first of our countrymen to subdue the Jews. Availing himself of the right of conquest, he entered the temple. Thus it became commonly known that the place stood empty with no similitude of gods within, and that the shrine had nothing to reveal. The walls of Jerusalem were destroyed, the temple was left standing." }
+      - { text: "The royal power, which had been bestowed by Antony on Herod, was augmented by the victorious Augustus." }
+  "tacitus-histories|5.12":
+    edition: "Translation: Alfred John Church and William Jackson Brodribb, 1876 (public domain)."
+    link: "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5"
+    lines:
+      - { text: "There were three generals, and as many armies." }
+      - { text: "There were continual skirmishes, surprises, and incendiary fires, and a vast quantity of corn was burnt." }
+  "tacitus-histories|5.13":
+    edition: "Translation: Alfred John Church and William Jackson Brodribb, 1876 (public domain)."
+    link: "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5"
+    lines:
+      - { text: "There had been seen hosts joining battle in the skies, the fiery gleam of arms, the temple illuminated by a sudden radiance from the clouds. The doors of the inner shrine were suddenly thrown open, and a voice of more than mortal tone was heard to cry that the Gods were departing. At the same instant there was a mighty stir as of departure." }
+      - { text: "there was a firm persuasion, that in the ancient records of their priests was contained a prediction of how at this very time the East was to grow powerful, and rulers, coming from Judæa, were to acquire universal empire. These mysterious prophecies had pointed to Vespasian and Titus," }
+      - { text: "I have heard that the total number of the besieged, of every age and both sexes, amounted to six hundred thousand." }
+  "cassius-dio|37.16":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html"
+    lines:
+      - { text: "For it was on high ground and was fortified by a wall of its own, and if they had continued defending it on all days alike, he could not have got possession of it. As it was, they made an excavation of what are called the days of Saturn, and by doing no work at all on those days afforded the Romans an opportunity in this interval to batter down the wall. The latter, on learning of this superstitious awe of theirs, made no serious attempts the rest of the time, but on those days, when they came round in succession, assaulted most vigorously. Thus the defenders were captured on the day of Saturn, without making any defence, and all the wealth was plundered. The kingdom was given to Hyrcanus, and Aristobulus was carried away." }
+  "cassius-dio|37.17":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html"
+    lines:
+      - { text: "They never had any statue of him even in Jerusalem itself, but believing him to be unnamable and invisible, they worship him in the most extravagant fashion on earth." }
+  "cassius-dio|49.22":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/49*.html"
+    lines:
+      - { text: "The first of them to be captured were those who were fighting for the precinct of their god, and then the rest on the day even then called the day of Saturn.7 5 And so excessive were they in their devotion to religion that the first set of prisoners, those who had been captured along with the temple, obtained leave from Sosius, when the day of Saturn came round again, and went up into the temple and there performed all the customary rites," }
+      - { text: "bound to a cross and flogged, — a punishment no other king had suffered at the hands of the Romans, — and afterwards slew him." }
+  "cassius-dio|65.4":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/65*.html"
+    lines:
+      - { text: "But the Romans suffered most hardship from the lack of water; for their supply was of poor quality and had to be brought from a distance. The Jews found in their underground passages a source of strength; for they had these tunnels dug from inside the city and extending out under the walls to distant points in the country, and going out through them, they would attack the Romans' water-carriers" }
+  "cassius-dio|65.5":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/65*.html"
+    lines:
+      - { text: "Titus himself was struck on the left shoulder by a stone, and as a result of this accident that arm was always weaker." }
+      - { text: "Titus therefore once more made a proclamation offering them immunity. But even then they held out," }
+      - { text: "Meanwhile some of the Romans, too, becoming disheartened, as often happens in a protracted siege, and suspecting, furthermore, that the city was really impregnable, as was commonly reported, went over to the other side. The Jews, even though they were short of food, treated these recruits kindly, in order to be able to show that there were deserters to their side also." }
+  "cassius-dio|65.6":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/65*.html"
+    lines:
+      - { text: "Nevertheless, the soldiers because of their superstition did not immediately rush in; but at last, under compulsion from Titus, they made their way inside. Then the Jews defended themselves much more vigorously than before, as if they had discovered a piece of rare good fortune in being able to fight near the temple and fall in its defence. The populace was stationed below in the court, the senators on the steps, and the priests in the sanctuary itself. And though they were but a handful fighting against a far superior force, they were not conquered until a part of the temple was set on fire. Then they met death willingly, some throwing themselves on the swords of the Romans, some slaying one another, others taking their own lives, and still others leaping into the flames. And it seemed to everybody, and especially to them, that so far from being destruction, it was victory and salvation and happiness to them that they perished along with the temple." }
+  "cassius-dio|65.7":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/65*.html"
+    lines:
+      - { text: "Thus was Jerusalem destroyed on the very day of Saturn, the day which even now the Jews reverence most. From that time forth it was ordered that the Jews who continued to observe their ancestral customs should pay an annual tribute of two denarii to Jupiter Capitolinus." }
+  "cicero-flaccus|67-68":
+    edition: "Translation: C. D. Yonge, 1856 (public domain)."
+    link: "https://cts.perseids.org/read/latinLit/phi0474/phi017/perseus-eng2/59-70"
+    lines:
+      - { text: "But Cnaeus Pompeius, after he had taken Jerusalem, though he was a conqueror, touched nothing which was in that temple.” In the first place, he acted wisely, as he did in many other instances, in leaving no room for his detractors to say anything against him, in a city so prone to suspicion and to evil speaking. For I do not suppose that the religion of the Jews, our enemies, was any obstacle to that most illustrious general, but that he was hindered by his own modesty." }
+  "justin|40.2":
+    edition: "Translation: John Selby Watson, 1853 (public domain)."
+    link: "https://www.attalus.org/translate/justin7.html"
+    lines:
+      - { text: "and the whole east, through the dissensions of kings of the same blood, fell by degrees under the power of the Romans." }
+  "strabo|16.2.40":
+    edition: "Translation: H. C. Hamilton and W. Falconer, 1854–1857 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/44886"
+    lines:
+      - { text: "While they were disputing the succession to the kingdom, Pompey came upon them by surprise, deprived them of their power, and destroyed their fortresses, first taking Jerusalem itself by storm." }
+      - { text: "The city was taken, it is said, by waiting for the day of fast, on which the Jews were in the habit of abstaining from all work." }
+  "suetonius|Vespasian 4":
+    edition: "Translation: Alexander Thomson, revised by T. Forester, 1855 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/6400"
+    lines:
+      - { text: "A firm persuasion had long prevailed through all the East, that it was fated for the empire of the world, at that time, to devolve on some who should go forth from Judaea. This prediction referred to a Roman emperor, as the event shewed; but the Jews, applying it to themselves, broke out into rebellion," }
+  "sulpicius-severus|2.30":
+    edition: "Translation: Alexander Roberts, 1894 (public domain)."
+    link: "https://st-takla.org/books/en/ecf/211/2110219.html"
+    lines:
+      - { text: "And it so happened that the whole multitude from the country, and from other towns of Judæa, had then assembled for the day of the Passover:" }
+      - { text: "with minds obstinately bent on death, they, of their own accord, committed themselves to the flames." }
+      - { text: "Titus is said, after calling a council, to have first deliberated whether he should destroy the temple, a structure of such extraordinary work. For it seemed good to some that a sacred edifice, distinguished above all human achievements, ought not to be destroyed, inasmuch as, if preserved, it would furnish an evidence of Roman moderation, but, if destroyed, would serve for a perpetual proof of Roman cruelty. But on the opposite side, others and Titus himself thought that the temple ought specially to be overthrown, in order that the religion of the Jews and of the Christians might more thoroughly be subverted; for that these religions, although contrary to each other, had nevertheless proceeded from the same authors; that the Christians had sprung up from among the Jews; and that, if the root were extirpated, the offshoot would speedily perish." }
+      - { text: "And this last overthrow of the temple, and final captivity of the Jews, by which, being exiles from their native land, they are beheld scattered through the whole world, furnish a daily demonstration to the world, that they have been punished on no other account than for the impious hands which they laid upon Christ." }
+  "eusebius|3.5.3":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_I/Church_History_of_Eusebius/Book_III/Chapter_5"
+    lines:
+      - { text: "But the people of the church in Jerusalem had been commanded by a revelation, vouchsafed to approved men there before the war, to leave the city and to dwell in a certain town of Perea called Pella." }
+  "eusebius|3.39.15":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_I/Church_History_of_Eusebius/Book_III/Chapter_39"
+    lines:
+      - { text: "Mark, having become the interpreter of Peter, wrote down accurately, though not in order, whatsoever he remembered of the things said or done by Christ." }
+  "jewish-encyclopedia|Maccabees, Books of":
+    edition: "“Maccabees, Books of,” 1904 (public domain)."
+    link: "https://www.jewishencyclopedia.com/articles/10237-maccabees-books-of"
+    lines:
+      - { text: "As the Romans are throughout spoken of in terms of respect and friendliness, it is clear that the terminus ad quem must be sought at some time before the conquest of Jerusalem by Pompey in 63 B.C." }
+  "ibn-kathir|Q 17:4-8":
+    note: "Ibn Kathir explains that the first enemies entered “the very innermost parts” of the people’s homes. Earlier and later commentators, he says, differed over who they were, and many reports from Jewish sources were told about it. He does not want to rely on them. What God says in the Qur’an is enough. He does pass on a report that names Nebuchadnezzar, the king of Babylon. For the second time, the enemies enter the house of prayer in Jerusalem “as they had entered it before,” and ruin what they can. He does not name them. Our summary, from the English translation linked here."
+    link: "https://quran.com/17:4/tafsirs/en-tafisr-ibn-kathir"
+  "musnad-ahmad|261":
+    note: "The caliph Umar asks Ka‘b where he should pray in Jerusalem. Ka‘b says: behind the rock, so that all of the holy place lies in front of you. Umar answers that this is too close to the Jewish way. He will pray where God’s messenger prayed. He goes forward and prays. Then he spreads out his upper garment and sweeps the rubbish into it, and the people sweep too. Our summary, from the English translation quoted on the page linked here."
+    link: "https://islamanswers.co.uk/question/what-is-masjid-qibly-some-think-it-is-the-actual-masjid-al-aqsa/"
+  "eutychius|Umar and Sophronius":
+    note: "Eutychius was a Christian leader in Egypt who wrote in Arabic. Umar asks Sophronius, the head of the Christians of Jerusalem, for a place to build a house of prayer. Sophronius shows him the rock where the Temple stood. The Romans had left it in ruins and buried in dirt, because Jesus had said that not one stone would be left on another. Umar fills his cloak with the dirt and throws it into the valley. The Muslims copy him until the rock can be seen. Our summary, from the English translation in F. E. Peters, Jerusalem (1985), on the page linked here."
+    link: "https://avande1.sites.luc.edu/jerusalem/sources/eutychius.htm"
+  "tacitus-histories|5.4":
+    edition: "Translation: Alfred John Church and William Jackson Brodribb, 1876 (public domain)."
+    link: "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5"
+    lines:
+      - { text: "In their holy place they have consecrated an image of the animal by whose guidance they found deliverance from their long and thirsty wanderings." }
+  "josephus-antiquities|16.11.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Alexander also and Aristobulus were brought to Sebaste, by their father's command, and there strangled;" }

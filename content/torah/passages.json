@@ -413,11 +413,93 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1-maccabees|1 Macc 13:41-42": {
+  "lines": [
+   {
+    "n": "13:41",
+    "text": "In the hundred and seventies year was the yoke of the heathen taken away from Israel."
+   },
+   {
+    "n": "13:42",
+    "text": "And the people began to write in their instruments and contracts, In the first year of Simon, the great high priest and captain and leader of the Jews."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1-maccabees|1 Macc 13:49-52": {
+  "lines": [
+   {
+    "n": "13:49",
+    "text": "But they of the citadel in Jerusalem were hindered from going forth, and from going into the country, and from buying and selling; and they hungered exceedingly, and a great number of them perished through famine."
+   },
+   {
+    "n": "13:50",
+    "text": "And they cried out to Simon, that he should give them his right hand; and he gave it to them: and he put them out from thence, and he cleansed the citadel from its pollutions."
+   },
+   {
+    "n": "13:51",
+    "text": "And he entered into it on the three and twentieth day of the second month, in the hundred and seventy and first year, with praise and palm branches, and with harps, and with cymbals, and with viols, and with hymns, and with songs: because a great enemy was destroyed out of Israel."
+   },
+   {
+    "n": "13:52",
+    "text": "And he ordained that they should keep that day every year with gladness. And the hill of the temple that was by the citadel he made stronger than before, and there he lived, himself and his men."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1-maccabees|1 Macc 13:51": {
+  "lines": [
+   {
+    "n": "13:51",
+    "text": "And he entered into it on the three and twentieth day of the second month, in the hundred and seventy and first year, with praise and palm branches, and with harps, and with cymbals, and with viols, and with hymns, and with songs: because a great enemy was destroyed out of Israel."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1-maccabees|1 Macc 14:24": {
+  "lines": [
+   {
+    "n": "14:24",
+    "text": "After this Simon sent Numenius to Rome with a great shield of gold of a thousand pound weight, in order to confirm the confederacy with them."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1-maccabees|1 Macc 14:41": {
   "lines": [
    {
     "n": "14:41",
     "text": "and that the Jews and the priests were well pleased that Simon should be their leader and high priest forever, until there should arise a faithful prophet;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1-maccabees|1 Macc 14:41-43": {
+  "lines": [
+   {
+    "n": "14:41",
+    "text": "and that the Jews and the priests were well pleased that Simon should be their leader and high priest forever, until there should arise a faithful prophet;"
+   },
+   {
+    "n": "14:42",
+    "text": "and that he should be captain over them, and should take charge of the sanctuary, to set them over their works, and over the country, and over the arms, and over the strongholds; and that he should take charge of the sanctuary,"
+   },
+   {
+    "n": "14:43",
+    "text": "and that he should be obeyed by all, and that all instruments in the country should be written in his name, and that he should be clothed in purple, and wear gold;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1-maccabees|1 Macc 16:23-24": {
+  "lines": [
+   {
+    "n": "16:23",
+    "text": "And the rest of the acts of John, and of his wars, and of his valiant deeds which he did, and of the building of the walls which he built, and of his doings,"
+   },
+   {
+    "n": "16:24",
+    "text": "behold, they are written in the chronicles of his high priesthood, from the time that he was made high priest after his father."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -1480,6 +1562,133 @@
    {
     "n": "7:42",
     "text": "Even so discomfit you this army before us today, and let all the rest know that he has spoken wickedly against your sanctuary, and judge you him according to his wickedness."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1-maccabees|1 Macc 8:1-16": {
+  "lines": [
+   {
+    "n": "8:1",
+    "text": "And Judas heard of the fame of the Romans, that they are valiant men, and have pleasure in all that join themselves to them, and make amity with all such as come to them,"
+   },
+   {
+    "n": "8:2",
+    "text": "and that they are valiant men. And they told him of their wars and exploits which they do among the Gauls, and how that they conquered them, and brought them under tribute;"
+   },
+   {
+    "n": "8:3",
+    "text": "and what things they did in the land of Spain, that they might become masters of the mines of silver and gold which were there;"
+   },
+   {
+    "n": "8:4",
+    "text": "and how that by their policy and persistence they conquered all the place (and the place was exceeding far from them), and the kings that came against them from the uttermost part of the earth, until they had discomfited them, and struck them very sore; and how the rest give them tribute year by year:"
+   },
+   {
+    "n": "8:5",
+    "text": "and Philip, and Perseus, king of Chittim, and those who lifted up themselves against them, did they discomfit in battle, and conquered them:"
+   },
+   {
+    "n": "8:6",
+    "text": "Antiochus also, the great king of Asia, who came against them to battle, having a hundred and twenty elephants, with horse, and chariots, and an exceeding great army, and he was discomfited by them,"
+   },
+   {
+    "n": "8:7",
+    "text": "and they took him alive, and appointed that both he and such as reigned after him should give them a great tribute, and should give hostages, and a parcel of land, to wit,"
+   },
+   {
+    "n": "8:8",
+    "text": "the country of India, and Media, and Lydia, and of the goodliest of their countries; and they took them from him, and gave them to king Eumenes:"
+   },
+   {
+    "n": "8:9",
+    "text": "and how they of Greece took counsel to come and destroy them;"
+   },
+   {
+    "n": "8:10",
+    "text": "and the thing was known to them, and they sent against them a captain, and fought against them, and many of them fell down wounded to death, and they made captive their wives and their children, and plundered them, and conquered their land, and pulled down their strongholds, and plundered them, and brought them into bondage to this day:"
+   },
+   {
+    "n": "8:11",
+    "text": "and the residue of the kingdoms and of the isles, as many as rose up against them at any time, they destroyed and made them to be their servants;"
+   },
+   {
+    "n": "8:12",
+    "text": "but with their friends and such as relied upon them they kept amity; and they conquered the kingdoms that were near and those that were far off, and all that heard of their fame were afraid of them:"
+   },
+   {
+    "n": "8:13",
+    "text": "moreover, whoever they will to succour and to make kings, these do they make kings; and whoever they will, do they depose; and they are exalted exceedingly:"
+   },
+   {
+    "n": "8:14",
+    "text": "and for all this none of them did ever put on a diadem, neither did they clothe themselves with purple, to be magnified thereby:"
+   },
+   {
+    "n": "8:15",
+    "text": "and how they had made for themselves a senate house, and day by day three hundred and twenty men sat in council, consulting always for the people, to the end they might be well ordered:"
+   },
+   {
+    "n": "8:16",
+    "text": "and how they commit their government to one man year by year, that he should rule over them, and be lord over all their country, and all are obedient to that one, and there is neither envy nor emulation among them."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1-maccabees|1 Macc 8:17-22": {
+  "lines": [
+   {
+    "n": "8:17",
+    "text": "And Judas chose Eupolemus the son of John, the son of Accos, and Jason the son of Eleazar, and sent them to Rome, to make a league of amity and confederacy with them,"
+   },
+   {
+    "n": "8:18",
+    "text": "and that they should take the yoke from them; for they saw that the kingdom of the Greeks did keep Israel in bondage."
+   },
+   {
+    "n": "8:19",
+    "text": "And they went to Rome (and the way was exceeding long), and they entered into the senate house, and answered and said,"
+   },
+   {
+    "n": "8:20",
+    "text": "Judas, who is also called Maccabaeus, and his kindred, and the people of the Jews, have sent us to you, to make a confederacy and peace with you, and that we might be registered your confederates and friends."
+   },
+   {
+    "n": "8:21",
+    "text": "And the thing was well-pleasing in their sight."
+   },
+   {
+    "n": "8:22",
+    "text": "And this is the copy of the writing which they wrote back again on tables of brass, and sent to Jerusalem, that it might be with them there for a memorial of peace and confederacy:"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1-maccabees|1 Macc 8:23-28": {
+  "lines": [
+   {
+    "n": "8:23",
+    "text": "Good success be to the Romans, and to the nation of the Jews, by sea and by land forever: the sword also and the enemy be far from them."
+   },
+   {
+    "n": "8:24",
+    "text": "But if war arise for Rome first, or any of their confederates in all their dominion,"
+   },
+   {
+    "n": "8:25",
+    "text": "the nation of the Jews shall help them as confederates, as the occasion shall prescribe to them, with all their heart:"
+   },
+   {
+    "n": "8:26",
+    "text": "and to those who make war upon them they shall not give, neither supply, food, arms, money, or ships, as it has seemed good to Rome, and they shall keep their ordinances without taking anything therefore."
+   },
+   {
+    "n": "8:27",
+    "text": "In the same manner, moreover, if war come first upon the nation of the Jews, the Romans shall help them as confederates with all their soul, as the occasion shall prescribe to them:"
+   },
+   {
+    "n": "8:28",
+    "text": "and to those who are confederates with their foes there shall not be given food, arms, money, or ships, as it has seemed good to Rome; and they shall keep these ordinances, and that without deceit."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -15397,6 +15606,31 @@
    {
     "n": "2:9",
     "text": "Parthians, Medes, Elamites, and people from Mesopotamia, Judea, Cappadocia, Pontus, Asia,"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "acts|Acts 21:27-31": {
+  "lines": [
+   {
+    "n": "21:27",
+    "text": "When the seven days were almost completed, the Jews from Asia, when they saw him in the temple, stirred up all the multitude and laid hands on him,"
+   },
+   {
+    "n": "21:28",
+    "text": "crying out, “Men of Israel, help! This is the man who teaches all men everywhere against the people, and the law, and this place. Moreover, he also brought Greeks into the temple, and has defiled this holy place!”"
+   },
+   {
+    "n": "21:29",
+    "text": "For they had seen Trophimus, the Ephesian, with him in the city, and they supposed that Paul had brought him into the temple."
+   },
+   {
+    "n": "21:30",
+    "text": "All the city was moved, and the people ran together. They seized Paul and dragged him out of the temple. Immediately the doors were shut."
+   },
+   {
+    "n": "21:31",
+    "text": "As they were trying to kill him, news came up to the commanding officer of the regiment that all Jerusalem was in an uproar."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -31130,6 +31364,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "hebrews|Heb 10:19-20": {
+  "lines": [
+   {
+    "n": "10:19",
+    "text": "Having therefore, brothers, boldness to enter into the holy place by the blood of Jesus,"
+   },
+   {
+    "n": "10:20",
+    "text": "by the way which he dedicated for us, a new and living way, through the veil, that is to say, his flesh;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "hebrews|Heb 11:17-18": {
   "lines": [
    {
@@ -31339,6 +31586,15 @@
    {
     "n": "8:12",
     "text": "For I will be merciful to their unrighteousness. I will remember their sins and lawless deeds no more.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "hebrews|Heb 9:7": {
+  "lines": [
+   {
+    "n": "9:7",
+    "text": "but into the second the high priest alone, once in the year, not without blood, which he offers for himself, and for the errors of the people."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -32523,6 +32779,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "john|John 12:12-13": {
+  "lines": [
+   {
+    "n": "12:12",
+    "text": "On the next day a great multitude had come to the feast. When they heard that Jesus was coming to Jerusalem,"
+   },
+   {
+    "n": "12:13",
+    "text": "they took the branches of the palm trees, and went out to meet him, and cried out, “Hosanna! Blessed is he who comes in the name of the Lord, the King of Israel!”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "john|John 19:33-36": {
   "lines": [
    {
@@ -32540,6 +32809,23 @@
    {
     "n": "19:36",
     "text": "For these things happened, that the Scripture might be fulfilled, “A bone of him will not be broken.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 2:19-21": {
+  "lines": [
+   {
+    "n": "2:19",
+    "text": "Jesus answered them, “Destroy this temple, and in three days I will raise it up.”"
+   },
+   {
+    "n": "2:20",
+    "text": "The Jews therefore said, “It took forty-six years to build this temple! Will you raise it up in three days?”"
+   },
+   {
+    "n": "2:21",
+    "text": "But he spoke of the temple of his body."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -36146,6 +36432,27 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "luke|Luke 19:41-44": {
+  "lines": [
+   {
+    "n": "19:41",
+    "text": "When he came near, he saw the city and wept over it,"
+   },
+   {
+    "n": "19:42",
+    "text": "saying, “If you, even you, had known today the things which belong to your peace! But now, they are hidden from your eyes."
+   },
+   {
+    "n": "19:43",
+    "text": "For the days will come on you, when your enemies will throw up a barricade against you, surround you, hem you in on every side,"
+   },
+   {
+    "n": "19:44",
+    "text": "and will dash you and your children within you to the ground. They will not leave in you one stone on another, because you didn’t know the time of your visitation.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "luke|Luke 2:4": {
   "lines": [
    {
@@ -36204,6 +36511,31 @@
    {
     "n": "2:52",
     "text": "And Jesus increased in wisdom and stature, and in favor with God and men."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "luke|Luke 21:20-24": {
+  "lines": [
+   {
+    "n": "21:20",
+    "text": "“But when you see Jerusalem surrounded by armies, then know that its desolation is at hand."
+   },
+   {
+    "n": "21:21",
+    "text": "Then let those who are in Judea flee to the mountains. Let those who are in the middle of her depart. Let those who are in the country not enter therein."
+   },
+   {
+    "n": "21:22",
+    "text": "For these are days of vengeance, that all things which are written may be fulfilled."
+   },
+   {
+    "n": "21:23",
+    "text": "Woe to those who are pregnant and to those who nurse infants in those days! For there will be great distress in the land, and wrath to this people."
+   },
+   {
+    "n": "21:24",
+    "text": "They will fall by the edge of the sword, and will be led captive into all the nations. Jerusalem will be trampled down by the Gentiles, until the times of the Gentiles are fulfilled."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -36384,6 +36716,27 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "mark|Mark 11:15-18": {
+  "lines": [
+   {
+    "n": "11:15",
+    "text": "They came to Jerusalem, and Jesus entered into the temple, and began to throw out those who sold and those who bought in the temple, and overthrew the money changers’ tables, and the seats of those who sold the doves."
+   },
+   {
+    "n": "11:16",
+    "text": "He would not allow anyone to carry a container through the temple."
+   },
+   {
+    "n": "11:17",
+    "text": "He taught, saying to them, “Isn’t it written, ‘My house will be called a house of prayer for all the nations?’ But you have made it a den of robbers!”"
+   },
+   {
+    "n": "11:18",
+    "text": "The chief priests and the scribes heard it, and sought how they might destroy him. For they feared him, because all the multitude was astonished at his teaching."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 12:26-27": {
   "lines": [
    {
@@ -36414,6 +36767,28 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 13:1-2": {
+  "lines": [
+   {
+    "n": "13:1",
+    "text": "As he went out of the temple, one of his disciples said to him, “Teacher, see what kind of stones and what kind of buildings!”"
+   },
+   {
+    "n": "13:2",
+    "text": "Jesus said to him, “Do you see these great buildings? There will not be left here one stone on another, which will not be thrown down.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 13:14": {
+  "lines": [
+   {
+    "n": "13:14",
+    "text": "But when you see the abomination of desolation, spoken of by Daniel the prophet, standing where it ought not (let the reader understand), then let those who are in Judea flee to the mountains,"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 14:12-16": {
   "lines": [
    {
@@ -36439,11 +36814,33 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 15:15": {
+  "lines": [
+   {
+    "n": "15:15",
+    "text": "Pilate, wishing to please the multitude, released Barabbas to them, and handed over Jesus, when he had flogged him, to be crucified."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 15:34": {
   "lines": [
    {
     "n": "15:34",
     "text": "At the ninth hour Jesus cried with a loud voice, saying, “Eloi, Eloi, lama sabachthani?” which is, being interpreted, “My God, my God, why have you forsaken me?”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 15:37-38": {
+  "lines": [
+   {
+    "n": "15:37",
+    "text": "Jesus cried out with a loud voice, and gave up the spirit."
+   },
+   {
+    "n": "15:38",
+    "text": "The veil of the temple was torn in two from the top to the bottom."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -36790,6 +37187,57 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 2:1-2": {
+  "lines": [
+   {
+    "n": "2:1",
+    "text": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying,"
+   },
+   {
+    "n": "2:2",
+    "text": "“Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 2:1-3": {
+  "lines": [
+   {
+    "n": "2:1",
+    "text": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying,"
+   },
+   {
+    "n": "2:2",
+    "text": "“Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”"
+   },
+   {
+    "n": "2:3",
+    "text": "When King Herod heard it, he was troubled, and all Jerusalem with him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 2:13-16": {
+  "lines": [
+   {
+    "n": "2:13",
+    "text": "Now when they had departed, behold, an angel of the Lord appeared to Joseph in a dream, saying, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.”"
+   },
+   {
+    "n": "2:14",
+    "text": "He arose and took the young child and his mother by night, and departed into Egypt,"
+   },
+   {
+    "n": "2:15",
+    "text": "and was there until the death of Herod; that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Out of Egypt I called my son.”"
+   },
+   {
+    "n": "2:16",
+    "text": "Then Herod, when he saw that he was mocked by the wise men, was exceedingly angry, and sent out, and killed all the male children who were in Bethlehem and in all the surrounding countryside, from two years old and under, according to the exact time which he had learned from the wise men."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 2:13-20": {
   "lines": [
    {
@@ -36916,6 +37364,15 @@
    {
     "n": "24:39",
     "text": "and they didn’t know until the flood came, and took them all away, so will be the coming of the Son of Man."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 27:37": {
+  "lines": [
+   {
+    "n": "27:37",
+    "text": "They set up over his head the accusation against him written, “THIS IS JESUS, THE KING OF THE JEWS.”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -37092,6 +37549,15 @@
    {
     "text": "Three prominent kings mentioned in the Bible and four prominent commoners who are described in the Bible as men of great wisdom have no share in the World-to-Come. The three kings are: Jeroboam, son of Nebat, and Ahab, both of whom were kings of Israel, and Manasseh, king of Judea. Rabbi Yehuda says: Manasseh has a share in the World-to-Come, as it is stated concerning Manasseh: “And he prayed to Him, and He received his entreaty, and heard his supplication and brought him back to Jerusalem unto his kingdom” (II Chronicles 33:13), indicating that he repented wholeheartedly and effectively. The Rabbis said to Rabbi Yehuda: He regretted his actions, and his repentance was effective to the extent that God restored him to his kingdom, but God did not restore him to his share in life in the World-to-Come. The four commoners are: Balaam, son of Beor; Doeg the Edomite; Ahithophel; and Gehazi.",
     "original": "שְׁלֹשָׁה מְלָכִים וְאַרְבָּעָה הֶדְיוֹטוֹת אֵין לָהֶם חֵלֶק לָעוֹלָם הַבָּא. שְׁלֹשָׁה מְלָכִים: יָרָבְעָם, אַחְאָב וּמְנַשֶּׁה. רַבִּי יְהוּדָה אוֹמֵר: מְנַשֶּׁה יֶשׁ לוֹ חֵלֶק לָעוֹלָם הַבָּא, שֶׁנֶּאֱמַר (דברי הימים ב לג, יג): \"וַיִּתְפַּלֵּל אֵלָיו וַיֵּעָתֶר לוֹ וַיִּשְׁמַע תְּחִנָּתוֹ, וַיְשִׁיבֵהוּ יְרוּשָׁלַיִם לְמַלְכוּתוֹ\". אָמְרוּ לוֹ: לְמַלְכוּתוֹ הֱשִׁיבוֹ, וְלֹא לְחַיֵּי הָעוֹלָם הַבָּא הֱשִׁיבוֹ. אַרְבָּעָה הֶדְיוֹטוֹת: בִּלְעָם, וְדוֹאֵג, וַאֲחִיתֹפֶל, וְגֵחֲזִי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Taanit 4:6": {
+  "lines": [
+   {
+    "text": "The mishna discusses the five major communal fast days. Five calamitous matters occurred to our forefathers on the seventeenth of Tammuz, and five other disasters happened on the Ninth of Av. On the seventeenth of Tammuz the tablets were broken by Moses when he saw that the Jews had made the golden calf; the daily offering was nullified by the Roman authorities and was never sacrificed again; the city walls of Jerusalem were breached; the general Apostemos publicly burned a Torah scroll; and Manasseh placed an idol in the Sanctuary. On the Ninth of Av it was decreed upon our ancestors that they would all die in the wilderness and not enter Eretz Yisrael; and the Temple was destroyed the first time, in the days of Nebuchadnezzar, and the second time, by the Romans; and Beitar was captured; and the city of Jerusalem was plowed, as a sign that it would never be rebuilt. Not only does one fast on the Ninth of Av, but from when the month of Av begins, one decreases acts of rejoicing.",
+    "original": "חֲמִשָּׁה דְּבָרִים אֵרְעוּ אֶת אֲבוֹתֵינוּ בְּשִׁבְעָה עָשָׂר בְּתַמּוּז, וַחֲמִשָּׁה בְּתִשְׁעָה בְּאָב. בְּשִׁבְעָה עָשָׂר בְּתַמּוּז נִשְׁתַּבְּרוּ הַלּוּחוֹת, וּבָטַל הַתָּמִיד, וְהָבְקְעָה הָעִיר, וְשָׂרַף אַפָּסְטְמוֹס אֶת הַתּוֹרָה, וְהֶעֱמִיד צֶלֶם בַּהֵיכָל. בְּתִשְׁעָה בְּאָב נִגְזַר עַל אֲבוֹתֵינוּ שֶׁלֹּא יִכָּנְסוּ לָאָרֶץ, וְחָרַב הַבַּיִת בָּרִאשׁוֹנָה וּבַשְּׁנִיָּה, וְנִלְכְּדָה בֶּתֵּר, וְנֶחְרְשָׁה הָעִיר. מִשֶּׁנִּכְנָס אָב מְמַעֲטִין בְּשִׂמְחָה."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -40056,6 +40522,36 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 17:4-8": {
+  "lines": [
+   {
+    "n": "17:4",
+    "text": "And We decreed for the Children of Israel in the Scripture: Ye verily will work corruption in the earth twice, and ye will become great tyrants.",
+    "original": "وَقَضَيْنَآ إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ فِى ٱلْكِتَٰبِ لَتُفْسِدُنَّ فِى ٱلْأَرْضِ مَرَّتَيْنِ وَلَتَعْلُنَّ عُلُوًّۭا كَبِيرًۭا"
+   },
+   {
+    "n": "17:5",
+    "text": "So when the time for the first of the two came, We roused against you slaves of Ours of great might who ravaged (your) country, and it was a threat performed.",
+    "original": "فَإِذَا جَآءَ وَعْدُ أُولَىٰهُمَا بَعَثْنَا عَلَيْكُمْ عِبَادًۭا لَّنَآ أُو۟لِى بَأْسٍۢ شَدِيدٍۢ فَجَاسُوا۟ خِلَٰلَ ٱلدِّيَارِ ۚ وَكَانَ وَعْدًۭا مَّفْعُولًۭا"
+   },
+   {
+    "n": "17:6",
+    "text": "Then we gave you once again your turn against them, and We aided you with wealth and children and made you more in soldiery.",
+    "original": "ثُمَّ رَدَدْنَا لَكُمُ ٱلْكَرَّةَ عَلَيْهِمْ وَأَمْدَدْنَٰكُم بِأَمْوَٰلٍۢ وَبَنِينَ وَجَعَلْنَٰكُمْ أَكْثَرَ نَفِيرًا"
+   },
+   {
+    "n": "17:7",
+    "text": "(Saying): If ye do good, ye do good for your own souls, and if ye do evil, it is for them (in like manner). So, when the time for the second (of the judgments) came (We roused against you others of Our slaves) to ravage you, and to enter the Temple even as they entered it the first time, and to lay waste all that they conquered with an utter wasting.",
+    "original": "إِنْ أَحْسَنتُمْ أَحْسَنتُمْ لِأَنفُسِكُمْ ۖ وَإِنْ أَسَأْتُمْ فَلَهَا ۚ فَإِذَا جَآءَ وَعْدُ ٱلْءَاخِرَةِ لِيَسُۥٓـُٔوا۟ وُجُوهَكُمْ وَلِيَدْخُلُوا۟ ٱلْمَسْجِدَ كَمَا دَخَلُوهُ أَوَّلَ مَرَّةٍۢ وَلِيُتَبِّرُوا۟ مَا عَلَوْا۟ تَتْبِيرًا"
+   },
+   {
+    "n": "17:8",
+    "text": "It may be that your Lord will have mercy on you, but if ye repeat (the crime) We shall repeat (the punishment), and We have appointed hell a dungeon for the disbelievers.",
+    "original": "عَسَىٰ رَبُّكُمْ أَن يَرْحَمَكُمْ ۚ وَإِنْ عُدتُّمْ عُدْنَا ۘ وَجَعَلْنَا جَهَنَّمَ لِلْكَٰفِرِينَ حَصِيرًا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 19:16-21": {
   "lines": [
    {
@@ -41006,6 +41502,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 3:37": {
+  "lines": [
+   {
+    "n": "3:37",
+    "text": "And her Lord accepted her with full acceptance and vouchsafed to her a goodly growth; and made Zachariah her guardian. Whenever Zachariah went into the sanctuary where she was, he found that she had food. He said: O Mary! Whence cometh unto thee this (food)? She answered: It is from Allah. Allah giveth without stint to whom He will.",
+    "original": "فَتَقَبَّلَهَا رَبُّهَا بِقَبُولٍ حَسَنٍۢ وَأَنۢبَتَهَا نَبَاتًا حَسَنًۭا وَكَفَّلَهَا زَكَرِيَّا ۖ كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا ٱلْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًۭا ۖ قَالَ يَٰمَرْيَمُ أَنَّىٰ لَكِ هَٰذَا ۖ قَالَتْ هُوَ مِنْ عِندِ ٱللَّهِ ۖ إِنَّ ٱللَّهَ يَرْزُقُ مَن يَشَآءُ بِغَيْرِ حِسَابٍ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 3:45-47": {
   "lines": [
    {
@@ -41022,6 +41528,16 @@
     "n": "3:47",
     "text": "She said: My Lord! How can I have a child when no mortal hath touched me? He said: So (it will be). Allah createth what He will. If He decreeth a thing, He saith unto it only: Be! and it is.",
     "original": "قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِى وَلَدٌۭ وَلَمْ يَمْسَسْنِى بَشَرٌۭ ۖ قَالَ كَذَٰلِكِ ٱللَّهُ يَخْلُقُ مَا يَشَآءُ ۚ إِذَا قَضَىٰٓ أَمْرًۭا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 3:49": {
+  "lines": [
+   {
+    "n": "3:49",
+    "text": "And will make him a messenger unto the Children of Israel, (saying): Lo! I come unto you with a sign from your Lord. Lo! I fashion for you out of clay the likeness of a bird, and I breathe into it and it is a bird, by Allah's leave. I heal him who was born blind, and the leper, and I raise the dead, by Allah's leave. And I announce unto you what ye eat and what ye store up in your houses. Lo! herein verily is a portent for you, if ye are to be believers.",
+    "original": "وَرَسُولًا إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنِّى قَدْ جِئْتُكُم بِـَٔايَةٍۢ مِّن رَّبِّكُمْ ۖ أَنِّىٓ أَخْلُقُ لَكُم مِّنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًۢا بِإِذْنِ ٱللَّهِ ۖ وَأُبْرِئُ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ وَأُحْىِ ٱلْمَوْتَىٰ بِإِذْنِ ٱللَّهِ ۖ وَأُنَبِّئُكُم بِمَا تَأْكُلُونَ وَمَا تَدَّخِرُونَ فِى بُيُوتِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -42720,6 +43236,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "revelation|Rev 18:2": {
+  "lines": [
+   {
+    "n": "18:2",
+    "text": "He cried with a mighty voice, saying, “Fallen, fallen is Babylon the great, and she has become a habitation of demons, a prison of every unclean spirit, and a prison of every unclean and hateful bird!"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "revelation|Rev 18:2-4": {
   "lines": [
    {
@@ -42742,6 +43267,24 @@
    {
     "n": "2:20",
     "text": "But I have this against you, that you tolerate your woman, Jezebel, who calls herself a prophetess. She teaches and seduces my servants to commit sexual immorality, and to eat things sacrificed to idols."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "revelation|Rev 21:2": {
+  "lines": [
+   {
+    "n": "21:2",
+    "text": "I saw the holy city, New Jerusalem, coming down out of heaven from God, prepared like a bride adorned for her husband."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "revelation|Rev 21:22": {
+  "lines": [
+   {
+    "n": "21:22",
+    "text": "I saw no temple in it, for the Lord God, the Almighty, and the Lamb, are its temple."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -43170,6 +43713,27 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Avodah Zarah 8b:5-8": {
+  "lines": [
+   {
+    "text": "The Gemara elaborates: As when Rav Dimi came from Eretz Yisrael he said: The Romans waged thirty-two battles with the Greeks but were unable to defeat them, until they formed a partnership with the Jewish people and finally vanquished the Greeks. And this is the condition that they stipulated with the Jewish people: If the kings come from among us, the governors [hiparkhei] will come from among you; and if the kings come from among you, the governors will come from among us.",
+    "original": "דְּכִי אֲתָא רַב דִּימִי אָמַר: תְּלָתִין וּתְרֵין קְרָבֵי עֲבַדוּ רוֹמָאֵי בַּהֲדֵי יַוְנָאֵי, וְלָא יְכַלוּ לְהוּ, עַד דְּשַׁתְּפִינְהוּ לְיִשְׂרָאֵל בַּהֲדַיְיהוּ, וְהָכִי אַתְנוֹ בַּהֲדַיְיהוּ: אִי מִינַּן מַלְכֵי — מִנַּיְיכוּ הִפַּרְכֵי, אִי מִנַּיְיכוּ מַלְכֵי — מִינַּן הִפַּרְכֵי."
+   },
+   {
+    "text": "And the Romans sent the following message to the Greeks: Until now, we attempted to resolve our conflict through fighting battles; now, let us settle the matter by means of judgment. In the case of a pearl and a precious stone, which one of them should serve as a base for the other? The Greeks sent them in response: The pearl should serve as the base for the precious stone, which has a greater value.",
+    "original": "וּשְׁלַחוּ לְהוּ רוֹמָאֵי לְיַוְנָאֵי: עַד הָאִידָּנָא עָבֵידְנָא בִּקְרָבָא, הַשְׁתָּא נַעֲבֵיד בְּדִינָא. מַרְגָּלִית וְאֶבֶן טוֹבָה, אֵיזוֹ מֵהֶן יֵעָשֶׂה בָּסִיס לַחֲבֵירוֹ? שְׁלַחוּ לְהוּ: מַרְגָּלִית לְאֶבֶן טוֹבָה."
+   },
+   {
+    "text": "The Romans further inquired: If there was a precious stone and an onyx [innakh], a particularly valuable precious stone, which one of them should serve as a base for the other? The Greeks answered: The precious stone should serve as the base for the onyx. Once again, the Romans asked: In the case of an onyx and a Torah scroll, which one of them should be serve as a base for the other? The Greeks responded: The onyx should serve as the base for the Torah scroll.",
+    "original": "אֶבֶן טוֹבָה וְאִינָךְ, אֵיזוֹ מֵהֶן יֵעָשֶׂה בָּסִיס לַחֲבֵירוֹ? אֶבֶן טוֹבָה לְאִינָךְ. אִינָךְ וְסֵפֶר תּוֹרָה, אֵיזוֹ מֵהֶן יֵעָשֶׂה בָּסִיס לַחֲבֵירוֹ? אִינָךְ לְסֵפֶר תּוֹרָה."
+   },
+   {
+    "text": "The Romans sent this response to them: If that is so, then you should submit to us, as we have the Torah scroll with us, and the Jewish people are with us. The Romans are akin to the precious stone, and they are allied with the Jewish people who are akin to the onyx, and they possess the Torah scroll. The Romans therefore forced the Greeks to surrender and took over their world dominance. For twenty-six years the Romans stood faithfully with the Jewish people; from that point forward, they subjugated them.",
+    "original": "שְׁלַחוּ לְהוּ: [אִם כֵּן] אֲנַן סֵפֶר תּוֹרָה גַּבַּן וְיִשְׂרָאֵל בַּהֲדַן. כְּפוֹ לְהוּ עֶשְׂרִין וְשֵׁית שְׁנִין, קָמוּ לְהוּ בְּהֵימָנוּתַיְיהוּ בַּהֲדֵי יִשְׂרָאֵל, מִכָּאן וְאֵילָךְ אִישְׁתַּעְבַּדוּ בְּהוּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Bava Batra 14b": {
   "lines": [
    {
@@ -43255,6 +43819,83 @@
    {
     "text": "Rabbi Levi says: Both Satan, who brought accusations against Job, and Peninnah, who tormented Hannah, mother of Samuel the prophet, acted with intent that was for the sake of Heaven. As for Satan, when he saw that the Holy One, Blessed be He, inclined to favor Job and praised him, he said: Heaven forbid that He should forget the love of Abraham. With regard to Peninnah, as it is written: “And her rival wife also provoked her sore, to make her fret” (I Samuel 1:6), i.e., Peninnah upset Hannah in order to motivate her to pray. Rav Aḥa bar Ya’akov taught this in Paphunya, and Satan came and kissed his feet in gratitude for speaking positively about him.",
     "original": "אָמַר רַבִּי לֵוִי: שָׂטָן וּפְנִינָה לְשֵׁם שָׁמַיִם נִתְכַּוְּונוּ. שָׂטָן – כֵּיוָן דְּחַזְיֵא לְהַקָּדוֹשׁ בָּרוּךְ הוּא דְּנָטְיָה דַּעְתֵּיהּ בָּתַר אִיּוֹב, אָמַר: חַס וְשָׁלוֹם מִינְּשֵׁי לֵיהּ לְרַחְמָנוּתֵיהּ דְּאַבְרָהָם. פְּנִינָה – דִּכְתִיב: ״וְכִעֲסַתָּה צָרָתָהּ גַּם כַּעַס, בַּעֲבוּר הַרְּעִימָהּ״. דַּרְשַׁהּ רַב אַחָא בַּר יַעֲקֹב בְּפַפּוֹנְיָא. אֲתָא שָׂטָן, נַשְּׁקֵיהּ לְכַרְעֵיהּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Bava Batra 3b:14": {
+  "lines": [
+   {
+    "text": "§ The Gemara elaborates on the episode involving Bava ben Buta. Herod was a slave in the house of the Hasmoneans. He set his eyes upon a certain young girl from the house of the Hasmoneans. One day that man, Herod, heard a Divine Voice that said: Any slave who rebels now will succeed. He rose up and killed all his masters, but spared that girl. When that girl saw that he wanted to marry her, she went up to the roof and raised her voice, and said: Whoever comes and says: I come from the house of the Hasmoneans, is a slave, since only that girl, i.e., I, remained from them. And that girl fell from the roof to the ground and died.",
+    "original": "הוֹרְדוֹס עַבְדָּא דְּבֵית חַשְׁמוֹנַאי הֲוָה. נָתַן עֵינָיו בְּאוֹתָהּ תִּינוֹקֶת. יוֹמָא חַד, שְׁמַע הָהוּא גַּבְרָא בַּת קָלָא דְּאָמַר: כָּל עַבְדָּא דְּמָרֵיד הַשְׁתָּא, מַצְלַח. קָם קַטְלִינְהוּ לְכוּלְּהוּ מָרְוָתֵיהּ, וְשַׁיְּירַהּ לְהַהִיא יָנוֹקְתָּא. כִּי חֲזָת הָהִיא יָנוֹקְתָּא דְּקָא בָּעֵי לְמִינְסְבַהּ, סְלִיקָא לְאִיגָּרָא, וּרְמָא קָלָא אֲמַרָה: ״כֹּל מַאן דְּאָתֵי וְאָמַר: מִבֵּית חַשְׁמוֹנַאי קָאָתֵינָא – עַבְדָּא הוּא, דְּלָא אִישְׁתְּיַירָא מִינַּיְיהוּ אֶלָּא הַהִיא יָנוֹקְתָּא, וְהַהִיא יָנוֹקְתָּא נְפַלָה מֵאִיגָּרָא לְאַרְעָא״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Bava Batra 3b:16": {
+  "lines": [
+   {
+    "text": "Herod said to himself: Who expounds the verse: “One from among your brothers you shall set as king over you” (Deuteronomy 17:15) as meaning that he who is appointed as king must come from a Jewish family and cannot be an emancipated slave or a convert? It is the Sages who expound the verse in this manner, insisting that a king must have Jewish roots. He then rose up and killed all the Sages, but spared Bava ben Buta in order to take counsel with him.",
+    "original": "אֲמַר: מַאן דָּרֵישׁ ״מִקֶּרֶב אַחֶיךָ תָּשִׂים עָלֶיךָ מֶלֶךְ״? רַבָּנַן. קָם קַטְלִינְהוּ לְכוּלְּהוּ רַבָּנַן, שַׁבְקֵיהּ לְבָבָא בֶּן בּוּטָא לְמִשְׁקַל עֵצָה מִנֵּיהּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Bava Batra 4a:1-4": {
+  "lines": [
+   {
+    "text": "Herod placed a garland made of porcupine hide on Bava ben Buta’s head, which pricked his eyes out. One day Herod came and sat before him without identifying himself in order to test him. He, Herod, said: See, Master, what this evil slave Herod is doing. Bava ben Buta said to him: What should I do to him? Herod said to him: The Master should curse him. Bava ben Buta said to him: But it is written: “Do not curse the king, not even in your thoughts” (Ecclesiastes 10:20). Herod said to him: He is not a king, since he rules illegally. Bava ben Buta said to him: And even if he were merely a rich man I would not curse him, as it is written: “And do not curse a rich person in your bedchamber” (Ecclesiastes 10:20). And even were he only a leader I would not curse him, as it is written: “And you shall not curse a leader among your people” (Exodus 22:27).",
+    "original": "אַהְדַּר לֵיהּ כְּלִילָא דְּיָילֵי, נַקְּרִינְהוּ לְעֵינֵיהּ. יוֹמָא חַד אֲתָא וִיתִיב קַמֵּיהּ, אֲמַר: חֲזִי מַר, הַאי עַבְדָּא בִּישָׁא מַאי קָא עָבֵיד! אֲמַר לֵיהּ: מַאי אֶעֱבֵיד לֵיהּ? אֲמַר לֵיהּ: נִלְטְיֵיהּ מָר! אֲמַר לֵיהּ: כְּתִיב ״גַּם בְּמַדָּעֲךָ, מֶלֶךְ אַל תְּקַלֵּל״. אֲמַר לֵיהּ: הַאי לָאו מֶלֶךְ הוּא! אֲמַר לֵיהּ: וְלִיהְוֵי עָשִׁיר בְּעָלְמָא, וּכְתִיב: ״וּבְחַדְרֵי מִשְׁכָּבְךָ אַל תְּקַלֵּל עָשִׁיר״; וְלֹא יְהֵא אֶלָּא נָשִׂיא, וּכְתִיב: ״וְנָשִׂיא בְעַמְּךָ לֹא תָאֹר״."
+   },
+   {
+    "text": "Herod said to him: That halakha stated with regard to “a leader among your people,” that is, to a fit Jew who acts as a member of your people, i.e., in accordance with Torah law, and this one does not do the deeds of your people. Bava ben Buta said to him: Nevertheless, I am afraid of him. Herod said to him: There is nobody who will go and tell him, since you and I are sitting here alone. Bava ben Buta said to him: Nevertheless, it is written: “For a bird of the sky shall carry the sound, and that which has wings shall tell the matter” (Ecclesiastes 10:20).",
+    "original": "אֲמַר לֵיהּ: בְּעוֹשֶׂה מַעֲשֵׂה עַמְּךָ, וְהַאי לָאו עוֹשֶׂה מַעֲשֵׂה עַמְּךָ! אֲמַר לֵיהּ: מִסְתְּפֵינָא מִינֵּיהּ. אֲמַר לֵיהּ: לֵיכָּא אִינִישׁ דְּאָזֵיל דְּלֵימָא לֵיהּ, דַּאֲנָא וְאַתְּ יָתֵיבְנָא. אֲמַר לֵיהּ, כְּתִיב: ״כִּי עוֹף הַשָּׁמַיִם יוֹלִיךְ אֶת הַקּוֹל וּבַעַל כְּנָפַיִם יַגֵּיד דָּבָר״."
+   },
+   {
+    "text": "Herod said to him: I am he. Had I known that the Sages were so cautious I would not have killed them. Now, what is that man’s remedy, i.e., what can I do to repent for my sinful actions? Bava ben Buta said to him: He who extinguished the light of the world by killing the Torah Sages, as it is written: “For the mitzva is a lamp, and the Torah is light” (Proverbs 6:23), should go and occupy himself with the light of the world, the Temple, as it is written with regard to the Temple: “And all the nations shall flow [venaharu] unto it” (Isaiah 2:2), the word venaharu alluding to light [nehora]. There are those who say that this is what he said to him: He who blinded the eye of the world, as it is written in reference to the Sages: “And if it be committed through ignorance by the eyes of the congregation” (Numbers 15:24), should go and occupy himself with the eye of the world, the Temple, as it is written: “I will desecrate my Temple, the pride of your strength, the delight of your eyes” (Ezekiel 24:21).",
+    "original": "אֲמַר לֵיהּ: אֲנָא הוּא, אִי הֲוַאי יָדַעְנָא דִּזְהִרִי רַבָּנַן כּוּלֵּי הַאי, לָא הֲוָה קָטֵילְנָא לְהוּ; הַשְׁתָּא מַאי תַּקַּנְתֵּיהּ דְּהָהוּא גַּבְרָא? אֲמַר לֵיהּ: הוּא כִּבָּה אוֹרוֹ שֶׁל עוֹלָם, דִּכְתִיב: ״כִּי נֵר מִצְוָה וְתוֹרָה אוֹר״, יֵלֵךְ וְיַעֲסוֹק בְּאוֹרוֹ שֶׁל עוֹלָם, דִּכְתִיב: ״וְנָהֲרוּ אֵלָיו כָּל הַגּוֹיִם״. אִיכָּא דְּאָמְרִי, הָכִי אֲמַר לֵיהּ: הוּא סִימֵּא עֵינוֹ שֶׁל עוֹלָם, דִּכְתִיב: ״וְהָיָה אִם מֵעֵינֵי הָעֵדָה״, יֵלֵךְ וְיִתְעַסֵּק בְּעֵינוֹ שֶׁל עוֹלָם, דִּכְתִיב: ״הִנְנִי מְחַלֵּל אֶת מִקְדָּשִׁי, גְּאוֹן עֻזְּכֶם מַחְמַד עֵינֵיכֶם״."
+   },
+   {
+    "text": "Herod said to him: I am afraid of the Roman government, that they will not permit me to make changes in the Temple. Bava ben Buta said to him: Send a messenger who will travel there for a year, and remain there for another year, and take yet another year to return. In the meantime, you can demolish the Temple and rebuild it. He did so. Eventually, they sent a message to Herod from Rome: If you have not yet demolished it, do not demolish it; and if you have already demolished it, do not rebuild it; and if you have demolished it and already rebuilt it, you shall be counted among those who act wickedly, seeking counsel only after they have already acted. Even if you are armed and in command of a military force, your book, i.e., your genealogical record, is here. You are neither a king [reikha] nor the son of a king, but rather Herod the slave who has made himself a freeman [kelonya].",
+    "original": "אֲמַר לֵיהּ: מִסְתְּפֵינָא מִמַּלְכוּתָא. אֲמַר לֵיהּ: שַׁדַּר שְׁלִיחָא; וְלֵיזִיל שַׁתָּא, וְלִיעַכַּב שַׁתָּא, וְלֶהְדַּר שַׁתָּא; אַדְּהָכִי וְהָכִי סָתְרַיתְּ [לֵיהּ] וּבָנְיַית [לֵיהּ]. עֲבַד הָכִי. שְׁלַחוּ לֵיהּ: אִם לֹא סָתַרְתָּה – אַל תִּסְתּוֹר; וְאִם סָתַרְתָּה – אַל תִּבְנֵי; וְאִם סָתַרְתָּה וּבָנִיתָ – עַבְדֵי בִּישָׁא, בָּתַר דְּעָבְדִין מִתְמַלְכִין. אִם זַיְינָךְ עֲלָךְ, סִפְרָךְ כָּאן – לָא רֵכָא וְלָא בַּר רֵכָא, הוֹרְדוֹס [עַבְדָּא] קָלָנְיָא מִתְעֲבִיד."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Bava Batra 4a:6": {
+  "lines": [
+   {
+    "text": "The Sages say: One who has not seen Herod’s building has never seen a beautiful building in his life. The Gemara asks: With what did he build it? Rabba said: With stones of white and green marble [umarmara]. There are those who say that he built it with stones of blue, white, and green marble. Alternate rows of stones sent out an edge a bit and drew in an edge a bit, so that they would better receive and hold the plaster. He considered covering it with gold, but the Rabbis said to him: Leave it, and do not cover it, since it is more beautiful this way, as it looks like the waves of the sea.",
+    "original": "אָמְרִי: מִי שֶׁלֹּא רָאָה בִּנְיַן הוֹרְדוֹס, לֹא רָאָה בִּנְיָן נָאֶה [מִיָּמָיו]. בְּמַאי בַּנְיֵיהּ? אָמַר רַבָּה: בְּאַבְנֵי שִׁישָׁא וּמַרְמְרָא. אִיכָּא דְּאָמְרִי: בְּאַבְנֵי כּוּחְלָא, שִׁישָׁא וּמַרְמְרָא. אַפֵּיק שָׂפָה וְעַיֵּיל שָׂפָה, כִּי הֵיכִי דִּנְקַבֵּיל סִידָא. סְבַר לְמִשְׁעֲיֵיהּ בְּדַהֲבָא, אֲמַרוּ לֵיהּ רַבָּנַן: שִׁבְקֵיהּ, דְּהָכִי שַׁפִּיר טְפֵי, דְּמִיחְזֵי כִּי אִידְווֹתָא דְיַמָּא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Bava Batra 60b:11-16": {
+  "lines": [
+   {
+    "text": "§ Having mentioned the prohibition against plastering, which is a sign of mourning over the destruction of the Temple, the Gemara discusses related matters. The Sages taught in a baraita (Tosefta, Sota 15:11): When the Temple was destroyed a second time, there was an increase in the number of ascetics among the Jews, whose practice was to not eat meat and to not drink wine. Rabbi Yehoshua joined them to discuss their practice. He said to them: My children, for what reason do you not eat meat and do you not drink wine? They said to him: Shall we eat meat, from which offerings are sacrificed upon the altar, and now the altar has ceased to exist? Shall we drink wine, which is poured as a libation upon the altar, and now the altar has ceased to exist?",
+    "original": "תָּנוּ רַבָּנַן: כְּשֶׁחָרַב הַבַּיִת בַּשְּׁנִיָּה, רַבּוּ פְּרוּשִׁין בְּיִשְׂרָאֵל שֶׁלֹּא לֶאֱכוֹל בָּשָׂר וְשֶׁלֹּא לִשְׁתּוֹת יַיִן. נִטְפַּל לָהֶן רַבִּי יְהוֹשֻׁעַ, אָמַר לָהֶן: בָּנַי, מִפְּנֵי מָה אִי אַתֶּם אוֹכְלִין בָּשָׂר וְאֵין אַתֶּם שׁוֹתִין יַיִן? אָמְרוּ לוֹ: נֹאכַל בָּשָׂר – שֶׁמִּמֶּנּוּ מַקְרִיבִין עַל גַּבֵּי מִזְבֵּחַ, וְעַכְשָׁיו בָּטֵל? נִשְׁתֶּה יַיִן – שֶׁמְּנַסְּכִין עַל גַּבֵּי הַמִּזְבֵּחַ, וְעַכְשָׁיו בָּטֵל?"
+   },
+   {
+    "text": "Rabbi Yehoshua said to them: If so, we will not eat bread either, since the meal-offerings that were offered upon the altar have ceased. They replied: You are correct. It is possible to subsist with produce. He said to them: We will not eat produce either, since the bringing of the first fruits have ceased. They replied: You are correct. We will no longer eat the produce of the seven species from which the first fruits were brought, as it is possible to subsist with other produce. He said to them: If so, we will not drink water, since the water libation has ceased. They were silent, as they realized that they could not survive without water.",
+    "original": "אָמַר לָהֶם: אִם כֵּן, לֶחֶם לֹא נֹאכַל – שֶׁכְּבָר בָּטְלוּ מְנָחוֹת! אֶפְשָׁר בְּפֵירוֹת. פֵּירוֹת לֹא נֹאכַל – שֶׁכְּבָר בָּטְלוּ בִּכּוּרִים! אֶפְשָׁר בְּפֵירוֹת אֲחֵרִים. מַיִם לֹא נִשְׁתֶּה – שֶׁכְּבָר בָּטֵל נִיסּוּךְ הַמַּיִם! שָׁתְקוּ."
+   },
+   {
+    "text": "Rabbi Yehoshua said to them: My children, come, and I will tell you how we should act. To not mourn at all is impossible, as the decree was already issued and the Temple has been destroyed. But to mourn excessively as you are doing is also impossible, as the Sages do not issue a decree upon the public unless a majority of the public is able to abide by it, as it is written: “You are cursed with the curse, yet you rob Me, even this whole nation” (Malachi 3:9), indicating that the prophet rebukes the people for neglecting observances only if they were accepted by the whole nation.",
+    "original": "אָמַר לָהֶן: בָּנַי, בּוֹאוּ וְאוֹמַר לָכֶם: שֶׁלֹּא לְהִתְאַבֵּל כׇּל עִיקָּר אִי אֶפְשָׁר – שֶׁכְּבָר נִגְזְרָה גְּזֵרָה; וּלְהִתְאַבֵּל יוֹתֵר מִדַּאי אִי אֶפְשָׁר – שֶׁאֵין גּוֹזְרִין גְּזֵירָה עַל הַצִּבּוּר, אֶלָּא אִם כֵּן רוֹב צִבּוּר יְכוֹלִין לַעֲמוֹד בָּהּ – דִּכְתִיב: ״בַּמְּאֵרָה אַתֶּם נֵאָרִים, וְאֹתִי אַתֶּם קֹבְעִים; הַגּוֹי כֻּלּוֹ״ –"
+   },
+   {
+    "text": "Rabbi Yehoshua continues: Rather, this is what the Sages said: A person may plaster his house with plaster, but he must leave over a small amount in it without plaster to remember the destruction of the Temple. The Gemara interjects: And how much is a small amount? Rav Yosef said: One cubit by one cubit. Rav Ḥisda said: This should be opposite the entrance, so that it is visible to all.",
+    "original": "אֶלָּא כָּךְ אָמְרוּ חֲכָמִים: סָד אָדָם אֶת בֵּיתוֹ בְּסִיד, וּמְשַׁיֵּיר בּוֹ דָּבָר מוּעָט; וְכַמָּה? אָמַר רַב יוֹסֵף: אַמָּה עַל אַמָּה. אָמַר רַב חִסְדָּא: כְּנֶגֶד הַפֶּתַח."
+   },
+   {
+    "text": "Rabbi Yehoshua continues: The Sages said that a person may prepare all that he needs for a meal, but he must leave out a small item to remember the destruction of the Temple. The Gemara interjects: What is this small item? Rav Pappa said: Something akin to small, fried fish.",
+    "original": "עוֹשֶׂה אָדָם כׇּל צׇרְכֵי סְעוּדָה, וּמְשַׁיֵּיר דָּבָר מוּעָט; מַאי הִיא? אָמַר רַב פָּפָּא: כָּסָא דְהַרְסָנָא."
+   },
+   {
+    "text": "Rabbi Yehoshua continues: The Sages said that a woman may engage in all of her cosmetic treatments, but she must leave out a small matter to remember the destruction of the Temple. The Gemara interjects: What is this small matter? Rav said: She does not remove hair from the place on the temple from which women would remove hair. The source for these practices is a verse, as it is stated: “If I forget you, Jerusalem, let my right hand forget its cunning. Let my tongue cleave to the roof of my mouth, if I remember you not; if I set not Jerusalem above my highest joy” (Psalms 137:5–6).",
+    "original": "עוֹשָׂה אִשָּׁה כׇּל תַּכְשִׁיטֶיהָ, וּמְשַׁיֶּירֶת דָּבָר מוּעָט; מַאי הִיא? אָמַר רַב: בַּת צִדְעָא. שֶׁנֶּאֱמַר: ״אִם אֶשְׁכָּחֵךְ יְרוּשָׁלִָם, תִּשְׁכַּח יְמִינִי. תִּדְבַּק לְשׁוֹנִי לְחִכִּי וְגוֹ׳״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -43820,6 +44461,217 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Gittin 55b:16-18": {
+  "lines": [
+   {
+    "text": "§ Apropos the war that led to the destruction of the Second Temple, the Gemara examines several aspects of the destruction of that Temple in greater detail: Rabbi Yoḥanan said: What is the meaning of that which is written: “Happy is the man who fears always, but he who hardens his heart shall fall into mischief” (Proverbs 28:14)? Jerusalem was destroyed on account of Kamtza and bar Kamtza. The place known as the King’s Mountain was destroyed on account of a rooster and a hen. The city of Beitar was destroyed on account of a shaft from a chariot [rispak].",
+    "original": "אָמַר רַבִּי יוֹחָנָן, מַאי דִּכְתִיב: ״אַשְׁרֵי אָדָם מְפַחֵד תָּמִיד וּמַקְשֶׁה לִבּוֹ יִפּוֹל בְּרָעָה״? אַקַּמְצָא וּבַר קַמְצָא חֲרוּב יְרוּשָׁלַיִם, אַתַּרְנְגוֹלָא וְתַרְנְגוֹלְתָּא חֲרוּב טוּר מַלְכָּא, אַשָּׁקָא דְרִיסְפַּק חֲרוּב בֵּיתֵּר."
+   },
+   {
+    "text": "The Gemara explains: Jerusalem was destroyed on account of Kamtza and bar Kamtza. This is as there was a certain man whose friend was named Kamtza and whose enemy was named bar Kamtza. He once made a large feast and said to his servant: Go bring me my friend Kamtza. The servant went and mistakenly brought him his enemy bar Kamtza.",
+    "original": "אַקַּמְצָא וּבַר קַמְצָא חֲרוּב יְרוּשָׁלַיִם – דְּהָהוּא גַּבְרָא דְּרָחֲמֵיהּ קַמְצָא, וּבְעֵל דְּבָבֵיהּ בַּר קַמְצָא. עֲבַד סְעוֹדְתָּא, אֲמַר לֵיהּ לְשַׁמָּעֵיהּ: זִיל אַיְיתִי לִי קַמְצָא. אֲזַל אַיְיתִי לֵיהּ בַּר קַמְצָא."
+   },
+   {
+    "text": "The man who was hosting the feast came and found bar Kamtza sitting at the feast. The host said to bar Kamtza. That man is the enemy [ba’al devava] of that man, that is, you are my enemy. What then do you want here? Arise and leave. Bar Kamtza said to him: Since I have already come, let me stay and I will give you money for whatever I eat and drink. Just do not embarrass me by sending me out.",
+    "original": "אֲתָא, אַשְׁכְּחֵיהּ דַּהֲוָה יָתֵיב. אֲמַר לֵיהּ: מִכְּדֵי הָהוּא גַּבְרָא בְּעֵל דְּבָבֵאּ דְּהָהוּא גַּבְרָא הוּא, מַאי בָּעֵית הָכָא? קוּם פּוֹק! אֲמַר לֵיהּ: הוֹאִיל וַאֲתַאי, שִׁבְקַן וְיָהֵיבְנָא לָךְ דְּמֵי מָה דְּאָכֵילְנָא וְשָׁתֵינָא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56a:1-5": {
+  "lines": [
+   {
+    "text": "The host said to him: No, you must leave. Bar Kamtza said to him: I will give you money for half of the feast; just do not send me away. The host said to him: No, you must leave. Bar Kamtza then said to him: I will give you money for the entire feast; just let me stay. The host said to him: No, you must leave. Finally, the host took bar Kamtza by his hand, stood him up, and took him out.",
+    "original": "אֲמַר לֵיהּ: לָא. אֲמַר לֵיהּ: יָהֵיבְנָא לָךְ דְּמֵי פַּלְגָא דִּסְעוֹדְתָּיךְ! אֲמַר לֵיהּ: לָא. אֲמַר לֵיהּ: יָהֵיבְנָא לָךְ דְּמֵי כּוּלַּהּ סְעוֹדְתָּיךְ! אֲמַר לֵיהּ: לָא. נַקְטֵיהּ בִּידֵיהּ וְאוֹקְמֵיהּ וְאַפְּקֵיהּ."
+   },
+   {
+    "text": "After having been cast out from the feast, bar Kamtza said to himself: Since the Sages were sitting there and did not protest the actions of the host, although they saw how he humiliated me, learn from it that they were content with what he did. I will therefore go and inform [eikhul kurtza] against them to the king. He went and said to the emperor: The Jews have rebelled against you. The emperor said to him: Who says that this is the case? Bar Kamtza said to him: Go and test them; send them an offering to be brought in honor of the government, and see whether they will sacrifice it.",
+    "original": "אָמַר: הוֹאִיל וַהֲווֹ יָתְבִי רַבָּנַן וְלָא מַחוֹ בֵּיהּ, שְׁמַע מִינַּהּ קָא נִיחָא לְהוּ, אֵיזִיל אֵיכוֹל בְּהוּ קוּרְצָא בֵּי מַלְכָּא. אֲזַל אֲמַר לֵיהּ לְקֵיסָר: מְרַדוּ בָּךְ יְהוּדָאֵי! אֲמַר לֵיהּ: מִי יֵימַר? אֲמַר לֵיהּ: שַׁדַּר לְהוּ קוּרְבָּנָא, חָזֵית אִי מַקְרְבִין לֵיהּ."
+   },
+   {
+    "text": "The emperor went and sent with him a choice three-year-old calf. While bar Kamtza was coming with the calf to the Temple, he made a blemish on the calf’s upper lip. And some say he made the blemish on its eyelids, a place where according to us, i.e., halakha, it is a blemish, but according to them, gentile rules for their offerings, it is not a blemish. Therefore, when bar Kamtza brought the animal to the Temple, the priests would not sacrifice it on the altar since it was blemished, but they also could not explain this satisfactorily to the gentile authorities, who did not consider it to be blemished.",
+    "original": "אֲזַל שַׁדַּר בִּידֵיהּ עִגְלָא תִּלְתָּא. בַּהֲדֵי דְּקָאָתֵי שְׁדָא בֵּיהּ מוּמָא בְּנִיב שְׂפָתַיִם, וְאָמְרִי לַהּ בְּדוּקִּין שֶׁבָּעַיִן – דּוּכְתָּא דִּלְדִידַן הָוֵה מוּמָא, וּלְדִידְהוּ לָאו מוּמָא הוּא."
+   },
+   {
+    "text": "The blemish notwithstanding, the Sages thought to sacrifice the animal as an offering due to the imperative to maintain peace with the government. Rabbi Zekharya ben Avkolas said to them: If the priests do that, people will say that blemished animals may be sacrificed as offerings on the altar. The Sages said: If we do not sacrifice it, then we must prevent bar Kamtza from reporting this to the emperor. The Sages thought to kill him so that he would not go and speak against them. Rabbi Zekharya said to them: If you kill him, people will say that one who makes a blemish on sacrificial animals is to be killed. As a result, they did nothing, bar Kamtza’s slander was accepted by the authorities, and consequently the war between the Jews and the Romans began.",
+    "original": "סְבוּר רַבָּנַן לְקָרוֹבֵיהּ מִשּׁוּם שְׁלוֹם מַלְכוּת. אֲמַר לְהוּ רַבִּי זְכַרְיָה בֶּן אַבְקוּלָס: יֹאמְרוּ בַּעֲלֵי מוּמִין קְרֵיבִין לְגַבֵּי מִזְבֵּחַ! סְבוּר לְמִיקְטְלֵיהּ דְּלָא לֵיזִיל וְלֵימָא. אֲמַר לְהוּ רַבִּי זְכַרְיָה: יֹאמְרוּ מֵטִיל מוּם בַּקֳּדָשִׁים יֵהָרֵג!"
+   },
+   {
+    "text": "Rabbi Yoḥanan says: The excessive humility of Rabbi Zekharya ben Avkolas destroyed our Temple, burned our Sanctuary, and exiled us from our land.",
+    "original": "אָמַר רַבִּי יוֹחָנָן: עִנְוְותָנוּתוֹ שֶׁל רַבִּי זְכַרְיָה בֶּן אַבְקוּלָס, הֶחְרִיבָה אֶת בֵּיתֵנוּ, וְשָׂרְפָה אֶת הֵיכָלֵנוּ, וְהִגְלְתָנוּ מֵאַרְצֵנוּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56a:11-14": {
+  "lines": [
+   {
+    "text": "With regard to this famine it is related that Marta bat Baitos was one of the wealthy women of Jerusalem. She sent out her agent and said to him: Go bring me fine flour [semida]. By the time he went, the fine flour was already sold. He came and said to her: There is no fine flour, but there is ordinary flour. She said to him: Go then and bring me ordinary flour. By the time he went, the ordinary flour was also sold. He came and said to her: There is no ordinary flour, but there is coarse flour [gushkera]. She said to him: Go then and bring me coarse flour. By the time he went, the coarse flour was already sold. He came and said to her: There is no coarse flour, but there is barley flour. She said to him: Go then and bring me barley flour. But once again, by the time he went, the barley flour was also sold.",
+    "original": "מָרְתָּא בַּת בַּיְיתּוֹס עַתִּירְתָּא דִּירוּשָׁלַיִם הַוְיָא. שַׁדַּרְתֵּהּ לִשְׁלוּחַה,ּ וַאֲמַרָה לֵיהּ: זִיל אַיְיתִי לִי סְמִידָא. אַדַּאֲזַל אִיזְדַּבַּן. אֲתָא אֲמַר לַהּ: סְמִידָא לֵיכָּא, חִיוָּרְתָּא אִיכָּא. אֲמַרָה לֵיהּ: זִיל אַיְיתִי לִי. אַדַּאֲזַל אִיזְדַּבַּן. אֲתָא וַאֲמַר לַהּ: חִיוָּרְתָּא לֵיכָּא, גּוּשְׁקְרָא אִיכָּא. אֲמַרָה לֵיהּ: זִיל אַיְיתִי לִי. אַדַּאֲזַל אִזְדַּבַּן. אֲתָא וַאֲמַר לַהּ: גּוּשְׁקְרָא לֵיכָּא, קִימְחָא דִשְׂעָרֵי אִיכָּא. אֲמַרָה לֵיהּ: זִיל אַיְיתִי לִי. אַדַּאֲזַל אִיזְדַּבַּן."
+   },
+   {
+    "text": "She had just removed her shoes, but she said: I will go out myself and see if I can find something to eat. She stepped on some dung, which stuck to her foot, and, overcome by disgust, she died.",
+    "original": "הֲוָה שְׁלִיפָא מְסָאנָא, אֲמַרָה: אִיפּוֹק וְאֶחְזֵי אִי מַשְׁכַּחְנָא מִידֵּי לְמֵיכַל. אִיתִיב לַהּ פַּרְתָּא בְּכַרְעַאּ, וּמִתָה."
+   },
+   {
+    "text": "Rabban Yoḥanan ben Zakkai read concerning her a verse found in the section of the Torah listing the curses that will befall Israel: “The tender and delicate woman among you who would not adventure to set the sole of her foot upon the ground” (Deuteronomy 28:56). There are those who say that she did not step on dung, but rather she ate a fig of Rabbi Tzadok, and became disgusted and died. What are these figs? Rabbi Tzadok observed fasts for forty years, praying that Jerusalem would not be destroyed. He became so emaciated from fasting that when he would eat something it was visible from the outside of his body. And when he would eat after a fast they would bring him figs and he would suck out their liquid and cast the rest away. It was one such fig that Marta bat Baitos found and that caused her death.",
+    "original": "קָרֵי עֲלַהּ רַבָּן יוֹחָנָן בֶּן זַכַּאי: ״הָרַכָּה בְךָ וְהָעֲנוּגָּה אֲשֶׁר לֹא נִסְּתָה כַף רַגְלָהּ״. אִיכָּא דְּאָמְרִי: גְּרוֹגֶרֶת דְּרַבִּי צָדוֹק אֲכַלָה, וְאִיתְּנִיסָא וּמִתָה. דְּרַבִּי צָדוֹק יְתֵיב אַרְבְּעִין שְׁנִין בְּתַעֲנִיתָא דְּלָא לֵיחָרֵב יְרוּשָׁלַיִם, כִּי הֲוָה אָכֵיל מִידֵּי הֲוָה מִיתְחֲזֵי מֵאַבָּרַאי. וְכִי הֲוָה בָּרֵיא, מַיְיתִי לֵיהּ גְּרוֹגְרוֹת, מָיֵיץ מַיַּיְהוּ וְשָׁדֵי לְהוּ."
+   },
+   {
+    "text": "It is further related that as she was dying, she took out all of her gold and silver and threw it in the marketplace. She said: Why do I need this? And this is as it is written: “They shall cast their silver in the streets and their gold shall be as an impure thing; their silver and their gold shall not be able to deliver them in the day of the wrath of the Lord; they shall not satisfy their souls, neither fill their bowels” (Ezekiel 7:19).",
+    "original": "כִּי הֲוָה קָא נִיחָא נַפְשַׁהּ, אַפִּיקְתֵּהּ לְכֹל דַּהֲבַהּ וְכַסְפַּהּ שְׁדֵיתֵיהּ בְּשׁוּקָא, אֲמַרָה: הַאי לְמַאי מִיבְּעֵי לִי! וְהַיְינוּ דִּכְתִיב: ״כַּסְפָּם בְּחוּצוֹת יַשְׁלִיכוּ״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56a:15-18": {
+  "lines": [
+   {
+    "text": "§ The Gemara relates: Abba Sikkara was the leader of the zealots [biryonei] of Jerusalem and the son of the sister of Rabban Yoḥanan ben Zakkai. Rabban Yoḥanan ben Zakkai sent a message to him: Come to me in secret. He came, and Rabban Yoḥanan ben Zakkai said to him: Until when will you do this and kill everyone through starvation? Abba Sikkara said to him: What can I do, for if I say something to them they will kill me. Rabban Yoḥanan ben Zakkai said to him: Show me a method so that I will be able to leave the city, and it is possible that through this there will be some small salvation.",
+    "original": "אַבָּא סִקְרָא – רֵישׁ בִּרְיוֹנֵי דִּירוּשָׁלַיִם, בַּר אֲחָתֵיהּ דְּרַבָּן יוֹחָנָן בֶּן זַכַּאי הֲוָה. שְׁלַח לֵיהּ: תָּא בְּצִינְעָא לְגַבַּאי. אֲתָא. אֲמַר לֵיהּ: עַד אֵימַת עָבְדִיתוּ הָכִי, וְקָטְלִיתוּ לֵיהּ לְעָלְמָא בְּכַפְנָא? אֲמַר לֵיהּ: מַאי אֶיעֱבֵיד, דְּאִי אָמֵינָא לְהוּ מִידֵּי קָטְלוּ לִי! אֲמַר לֵיהּ: חֲזִי לִי תַּקַּנְתָּא לְדִידִי דְּאֶיפּוֹק, אֶפְשָׁר דְּהָוֵי הַצָּלָה פּוּרְתָּא."
+   },
+   {
+    "text": "Abba Sikkara said to him: This is what you should do: Pretend to be sick, and have everyone come and ask about your welfare, so that word will spread about your ailing condition. Afterward bring something putrid and place it near you, so that people will say that you have died and are decomposing. And then, have your students enter to bring you to burial, and let no one else come in so that the zealots not notice that you are still light. As the zealots know that a living person is lighter than a dead person.",
+    "original": "אֲמַר לֵיהּ: נְקוֹט נַפְשָׁךְ בִּקְצִירֵי, וְלֵיתוֹ כּוּלֵּי עָלְמָא וְלִישַׁיְּילוּ בָּךְ, וְאַיְיתִי מִידֵּי סַרְיָא וְאַגְנִי גַּבָּךְ, וְלֵימְרוּ דְּנָח נַפְשָׁךְ. וְלִיעַיְּילוּ בָּךְ תַּלְמִידָךְ וְלָא לֵיעוּל בָּךְ אִינִישׁ אַחֲרִינָא, דְּלָא לַרְגְּשׁוּן בָּךְ דְּקַלִּיל אַתְּ, דְּאִינְהוּ יָדְעִי דְּחַיָּיא קַלִּיל מִמִּיתָא."
+   },
+   {
+    "text": "Rabban Yoḥanan ben Zakkai did this. Rabbi Eliezer entered from one side and Rabbi Yehoshua from the other side to take him out. When they arrived at the entrance of the city on the inside, the guards, who were of the faction of the zealots, wanted to pierce him with their swords in order to ascertain that he was actually dead, as was the common practice. Abba Sikkara said to them: The Romans will say that they pierce even their teacher. The guards then wanted at least to push him to see whether he was still alive, in which case he would cry out on account of the pushing. Abba Sikkara said to them: They will say that they push even their teacher. The guards then opened the gate and he was taken out.",
+    "original": "עָבֵיד הָכִי. נִכְנַס בּוֹ רַבִּי אֱלִיעֶזֶר מִצַּד אֶחָד, וְרַבִּי יְהוֹשֻׁעַ מִצַּד אַחֵר. כִּי מְטוֹ לְפִיתְחָא, בְּעוֹ לְמִדְקְרֵיהּ. אֲמַר לְהוּ: יֹאמְרוּ: רַבָּן דָּקְרוּ! בְּעוֹ לְמִדְחֲפֵיהּ. אֲמַר לְהוּ: יֹאמְרוּ: רַבָּן דָּחֲפוּ! פְּתַחוּ לֵיהּ בָּבָא, נְפַק."
+   },
+   {
+    "text": "When Rabban Yoḥanan ben Zakkai reached there, i.e., the Roman camp, he said: Greetings to you, the king; greetings to you, the king. Vespasian said to him: You are liable for two death penalties, one because I am not a king and yet you call me king, and furthermore, if I am a king, why didn’t you come to me until now? Rabban Yoḥanan ben Zakkai said to him: As for what you said about yourself: I am not a king,",
+    "original": "כִּי מְטָא לְהָתָם, אֲמַר: שְׁלָמָא עֲלָךְ מַלְכָּא, שְׁלָמָא עֲלָךְ מַלְכָּא. אֲמַר לֵיהּ: מִיחַיְּיבַתְּ תְּרֵי (קְטָלָא) [קָטְלִי], חֲדָא דְּלָאו מַלְכָּא אֲנָא וְקָא קָרֵית לִי מַלְכָּא, וְתוּ אִי מַלְכָּא אֲנָא עַד הָאִידָּנָא אַמַּאי לָא אָתֵית לְגַבַּאי. אֲמַר לֵיהּ: דְּקָאָמְרַתְּ לָאו מַלְכָּא אֲנָא,"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56a:6-7": {
+  "lines": [
+   {
+    "text": "The Roman authorities then sent Nero Caesar against the Jews. When he came to Jerusalem, he wished to test his fate. He shot an arrow to the east and the arrow came and fell in Jerusalem. He then shot another arrow to the west and it also fell in Jerusalem. He shot an arrow in all four directions of the heavens, and each time the arrow fell in Jerusalem.",
+    "original": "שַׁדַּר עִלָּוַיְיהוּ לְנֵירוֹן קֵיסָר. כִּי קָאָתֵי; שְׁדָא גִּירָא לְמִזְרָח – אֲתָא נְפַל בִּירוּשָׁלַיִם. לְמַעֲרָב – אֲתָא נְפַל בִּירוּשָׁלַיִם. לְאַרְבַּע רוּחוֹת הַשָּׁמַיִם – אֲתָא נְפַל בִּירוּשָׁלַיִם."
+   },
+   {
+    "text": "Nero then conducted another test: He said to a child: Tell me a verse that you learned today. He said to him as follows: “And I will lay My vengeance upon Edom by the hand of My people Israel” (Ezekiel 25:14). Nero said: The Holy One, Blessed be He, wishes to destroy His Temple, and He wishes to wipe his hands with that man, i.e., with me. The Romans are associated with Edom, the descendants of Esau. If I continue on this mission, I will eventually be punished for having served as God’s agent to bring about the destruction. So he fled and became a convert, and ultimately Rabbi Meir descended from him.",
+    "original": "אֲמַר לֵיהּ לְיָנוֹקָא: פְּסוֹק לִי פְּסוּקָיךְ. אֲמַר לֵיהּ: ״וְנָתַתִּי אֶת נִקְמָתִי בֶּאֱדוֹם בְּיַד עַמִּי יִשְׂרָאֵל וְגוֹ׳״. אָמַר: קוּדְשָׁא בְּרִיךְ הוּא בָּעֵי לַחֲרוֹבֵי בֵּיתֵיהּ, וּבָעֵי לְכַפּוֹרֵי יְדֵיהּ בְּהָהוּא גַּבְרָא. עֲרַק וַאֲזַל וְאִיגַּיַּיר, וּנְפַק מִינֵּיהּ רַבִּי מֵאִיר."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56a:8-10": {
+  "lines": [
+   {
+    "text": "The Roman authorities then sent Vespasian Caesar against the Jews. He came and laid siege to Jerusalem for three years. There were at that time in Jerusalem these three wealthy people: Nakdimon ben Guryon, ben Kalba Savua, and ben Tzitzit HaKesat. The Gemara explains their names: Nakdimon ben Guryon was called by that name because the sun shined [nakad] on his behalf, as it is related elsewhere (see Ta’anit 19b) that the sun once continued to shine in order to prevent him from suffering a substantial loss. Ben Kalba Savua was called this because anyone who entered his house when he was hungry as a dog [kelev] would leave satiated [save’a]. Ben Tzitzit HaKesat was referred to by that name because his ritual fringes [tzitzit] dragged along on blankets [keset], meaning that he would not walk in the street with his feet on the ground, but rather they would place blankets beneath him. There are those who say that his seat [kiseh] was found among the nobles of Rome, meaning that he would sit among them.",
+    "original": "שַׁדְּרֵיהּ עִילָּוַיְיהוּ לְאַסְפַּסְיָינוּס קֵיסָר. אֲתָא, צָר עֲלַהּ תְּלָת שְׁנֵי. הֲווֹ בַּהּ הָנְהוּ תְּלָתָא עַתִּירֵי: נַקְדִּימוֹן בֶּן גּוּרְיוֹן, וּבֶן כַּלְבָּא שָׂבוּעַ, וּבֶן צִיצִית הַכֶּסֶת. נַקְדִּימוֹן בֶּן גּוּרְיוֹן – שֶׁנָּקְדָה לוֹ חַמָּה בַּעֲבוּרוֹ. בֶּן כַּלְבָּא שָׂבוּעַ, שֶׁכׇּל הַנִּכְנָס לְבֵיתוֹ כְּשֶׁהוּא רָעֵב כְּכֶלֶב, יוֹצֵא כְּשֶׁהוּא שָׂבֵעַ. בֶּן צִיצִית הַכֶּסֶת – שֶׁהָיְתָה צִיצָתוֹ נִגְרֶרֶת עַל גַּבֵּי כְּסָתוֹת. אִיכָּא דְּאָמְרִי: שֶׁהָיְתָה כִּסְתּוֹ מוּטֶּלֶת בֵּין גְּדוֹלֵי רוֹמִי."
+   },
+   {
+    "text": "These three wealthy people offered their assistance. One of them said to the leaders of the city: I will feed the residents with wheat and barley. And one of them said to leaders of the city: I will provide the residents with wine, salt, and oil. And one of them said to the leaders of the city: I will supply the residents with wood. The Gemara comments: And the Sages gave special praise to he who gave the wood, since this was an especially expensive gift. As Rav Ḥisda would give all of the keys [aklidei] to his servant, except for the key to his shed for storing wood, which he deemed the most important of them all. As Rav Ḥisda said: One storehouse [akhleva] of wheat requires sixty storehouses of wood for cooking and baking fuel. These three wealthy men had between them enough commodities to sustain the besieged for twenty-one years.",
+    "original": "חַד אֲמַר לְהוּ: אֲנָא זָיֵינָּא לְהוּ בְּחִיטֵּי וּשְׂעָרֵי, וְחַד אֲמַר לְהוּ: בִּדְחַמְרָא וּבִדְמִלְחָא וּמִשְׁחָא, וְחַד אֲמַר לְהוּ: בִּדְצִיבֵי. וְשַׁבַּחוּ רַבָּנַן לִדְצִיבֵי, דְּרַב חִסְדָּא כֹּל אַקְלִידֵי הֲוָה מָסַר לְשַׁמָּעֵיהּ, בַּר מִדְּצִיבֵי. דְּאָמַר רַב חִסְדָּא: אֲכַלְבָּא דְחִיטֵּי בָּעֵי שִׁיתִּין אֲכַלְבֵּי דְצִיבֵי. הֲוָה לְהוּ לְמֵיזַן עֶשְׂרִים וְחַד שַׁתָּא."
+   },
+   {
+    "text": "There were certain zealots among the people of Jerusalem. The Sages said to them: Let us go out and make peace with the Romans. But the zealots did not allow them to do this. The zealots said to the Sages: Let us go out and engage in battle against the Romans. But the Sages said to them: You will not be successful. It would be better for you to wait until the siege is broken. In order to force the residents of the city to engage in battle, the zealots arose and burned down these storehouses [ambarei] of wheat and barley, and there was a general famine.",
+    "original": "הֲווֹ בְּהוּ הָנְהוּ בִּרְיוֹנֵי, אֲמַרוּ לְהוּ רַבָּנַן: נִיפּוֹק וְנַעֲבֵיד שְׁלָמָא בַּהֲדַיְיהוּ. לָא שַׁבְקִינְהוּ. אֲמַרוּ לְהוּ: נִיפּוֹק וְנַעֲבֵיד קְרָבָא בַּהֲדַיְיהוּ, אֲמַרוּ לְהוּ רַבָּנַן: לָא מִסְתַּיְּיעָא מִילְּתָא. קָמוּ קְלֹנְהוּ לְהָנְהוּ אַמְבָּרֵי דְּחִיטֵּי וּשְׂעָרֵי, וַהֲוָה כַּפְנָא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56b:1-6": {
+  "lines": [
+   {
+    "text": "in truth, you are a king, if not now, then in the future. As if you are not a king, Jerusalem will not be handed over into your hand, as it is written: “And the Lebanon shall fall by a mighty one” (Isaiah 10:34). And “mighty one” means only a king, as it is written: “And their mighty one shall be of themselves, and their ruler shall proceed from the midst of them” (Jeremiah 30:21), indicating that “mighty one” parallels “ruler.” And “Lebanon” means only the Temple, as it is stated: “That good mountain and the Lebanon” (Deuteronomy 3:25). And as for what you said with your second comment: If I am a king why didn’t you come to me until now, there are zealots among us who did not allow us to do this.",
+    "original": "אִיבְרָא מַלְכָּא אַתְּ; דְּאִי לָאו מַלְכָּא אַתְּ לָא מִימַּסְרָא יְרוּשָׁלַיִם בִּידָךְ, דִּכְתִיב: ״וְהַלְּבָנוֹן בְּאַדִּיר יִפּוֹל״ – וְאֵין ״אַדִּיר״ אֶלָּא מֶלֶךְ, דִּכְתִיב: ״וְהָיָה אַדִּירוֹ מִמֶּנּוּ וְגוֹ׳״; וְאֵין ״לְבָנוֹן״ אֶלָּא בֵּית הַמִּקְדָּשׁ, שֶׁנֶּאֱמַר: ״הָהָר הַטּוֹב הַזֶּה וְהַלְּבָנוֹן״. וּדְקָאָמְרַתְּ: אִי מַלְכָּא אֲנָא, אַמַּאי לָא קָאָתֵית לְגַבַּאי עַד הָאִידָּנָא – בִּרְיוֹנֵי דְּאִית בַּן לָא שָׁבְקִינַן."
+   },
+   {
+    "text": "Understanding that Rabban Yoḥanan ben Zakkai was prepared to ask him not to destroy the Temple, Vespasian said to him: If there is a barrel of honey and a snake [derakon] is wrapped around it, wouldn’t they break the barrel in order to kill the snake? In similar fashion, I am forced to destroy the city of Jerusalem in order to kill the zealots barricaded within it. Rabban Yoḥanan ben Zakkai was silent and did not answer. In light of this, Rav Yosef later read the following verse about him, and some say that it was Rabbi Akiva who applied the verse to Rabban Yoḥanan ben Zakkai: “I am the Lord…Who turns wise men backward and makes their knowledge foolish” (Isaiah 44:25). As Rabban Yoḥanan ben Zakkai should have said the following to Vespasian in response: In such a case, we take tongs, remove the snake, and kill it, and in this way we leave the barrel intact. So too, you should kill the rebels and leave the city as it is.",
+    "original": "אֲמַר לֵיהּ: אִילּוּ חָבִית שֶׁל דְּבַשׁ וּדְרָקוֹן כָּרוּךְ עָלֶיהָ, לֹא הָיוּ שׁוֹבְרִין אֶת הֶחָבִית בִּשְׁבִיל דְּרָקוֹן? אִישְׁתִּיק. קָרֵי עֲלֵיהּ רַב יוֹסֵף, וְאִיתֵּימָא רַבִּי עֲקִיבָא: ״מֵשִׁיב חֲכָמִים אָחוֹר וְדַעְתָּם יְסַכֵּל״, אִיבְּעִי לֵיהּ לְמֵימַר לֵיהּ: שָׁקְלִינַן צְבָתָא וְשָׁקְלִינַן לֵיהּ לִדְרָקוֹן וְקָטְלִינַן לֵיהּ, וְחָבִיתָא שָׁבְקִינַן לַהּ."
+   },
+   {
+    "text": "In the meantime, as they were talking, a messenger [feristaka] arrived from Rome, and said to him: Rise, for the emperor has died, and the noblemen of Rome plan to appoint you as their leader and make you the next emperor. At that time Vespasian was wearing only one shoe, and when he tried to put on the other one, it would not go on his foot. He then tried to remove the other shoe that he was already wearing, but it would not come off. He said: What is this?",
+    "original": "אַדְּהָכִי, אֲתָא פְּרֵיסְתְּקָא עֲלֵיהּ מֵרוֹמִי, אֲמַר לֵיהּ: קוּם, דְּמִית לֵיהּ קֵיסָר, וְאָמְרִי הָנְהוּ חֲשִׁיבֵי דְּרוֹמִי לְאוֹתֹיבָךָ בְּרֵישָׁא. הֲוָה סָיֵים חַד (מסאני) [מְסָאנֵיהּ]. בְּעָא לְמִסְיְימֵהּ לְאַחֲרִינָא, לָא עָיֵיל. בְּעָא לְמִישְׁלְפֵיהּ לְאִידַּךְ, לָא נְפַק. אֲמַר: מַאי הַאי?"
+   },
+   {
+    "text": "Rabban Yoḥanan ben Zakkai said to him: Be not distressed or troubled, for good tidings have reached you, as it is written: “Good tidings make the bone fat” (Proverbs 15:30), and your feet have grown fatter out of joy and satisfaction. Vespasian said to him: But what is the remedy? What must I do in order to put on my shoe? Rabban Yoḥanan ben Zakkai said to him: Have someone with whom you are displeased come and pass before you, as it is written: “A broken spirit dries the bones” (Proverbs 17:22). He did this, and his shoe went on his foot. Vespasian said to him: Since you are so wise, why didn’t you come to see me until now? Rabban Yoḥanan ben Zakkai said to him: But didn’t I already tell you? Vespasian said to him: I also told you what I had to say.",
+    "original": "אֲמַר לֵיהּ: לָא תִּצְטַעַר, שְׁמוּעָה טוֹבָה אַתְיָא לָךְ, דִּכְתִיב: ״שְׁמוּעָה טוֹבָה תְּדַשֶּׁן עָצֶם״. אֶלָּא מַאי תַּקַּנְתֵּיהּ? לֵיתֵי אִינִישׁ דְּלָא מְיַתְּבָא דַּעְתָּךְ מִינֵּיהּ, וְלַחֲלֹיף קַמָּךְ, דִּכְתִיב: ״וְרוּחַ נְכֵאָה תְּיַבֶּשׁ גָּרֶם״. עֲבַד הָכִי, עֲיַיל. אֲמַר לֵיהּ: וּמֵאַחַר דְּחָכְמִיתוּ כּוּלֵּי הַאי, עַד הָאִידָּנָא אַמַּאי לָא אָתֵיתוּ לְגַבַּאי? אֲמַר לֵיהּ: וְלָא אֲמַרִי לָךְ?! אֲמַר לֵיהּ: אֲנָא נָמֵי אֲמַרִי לָךְ!"
+   },
+   {
+    "text": "Vespasian then said to Rabban Yoḥanan ben Zakkai: I will be going to Rome to accept my new position, and I will send someone else in my place to continue besieging the city and waging war against it. But before I leave, ask something of me that I can give you. Rabban Yoḥanan ben Zakkai said to him: Give me Yavne and its Sages and do not destroy it, and spare the dynasty of Rabban Gamliel and do not kill them as if they were rebels, and lastly give me doctors to heal Rabbi Tzadok. Rav Yosef read the following verse about him, and some say that it was Rabbi Akiva who applied the verse to Rabban Yoḥanan ben Zakkai: “I am the Lord…Who turns wise men backward and makes their knowledge foolish” (Isaiah 44:25), as he should have said to him to leave the Jews alone this time.",
+    "original": "אֲמַר לֵיהּ: מֵיזָל אָזֵילְנָא, וְאִינָשׁ אַחֲרִינָא מְשַׁדַּרְנָא; אֶלָּא בָּעֵי מִינַּאי מִידֵּי דְּאֶתֵּן לָךְ. אֲמַר לֵיהּ: תֵּן לִי יַבְנֶה וַחֲכָמֶיהָ, וְשׁוּשִׁילְתָּא דְּרַבָּן גַּמְלִיאֵל, וְאָסְווֹתָא דְּמַסַּיִין לֵיהּ לְרַבִּי צָדוֹק. קָרֵי עֲלֵיהּ רַב יוֹסֵף, וְאִיתֵּימָא רַבִּי עֲקִיבָא: ״מֵשִׁיב חֲכָמִים אָחוֹר וְדַעְתָּם יְסַכֵּל״, אִיבְּעִי לְמֵימַר לֵיהּ: לִשְׁבְּקִינְהוּ הָדָא זִימְנָא."
+   },
+   {
+    "text": "And why didn’t Rabban Yoḥanan ben Zakkai make this request? He maintained that Vespasian might not do that much for him, and there would not be even a small amount of salvation. Therefore, he made only a modest request, in the hope that he would receive at least that much.",
+    "original": "וְהוּא סָבַר: דִּלְמָא כּוּלֵּי הַאי לָא עָבֵיד, וְהַצָּלָה פּוּרְתָּא נָמֵי לָא הָוֵי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56b:11-17": {
+  "lines": [
+   {
+    "text": "What else did Titus do? He took the curtain and formed it like a large basket, and brought all of the sacred vessels of the Temple and placed them in it. And he put them on a ship to go and be praised in his city that he had conquered Jerusalem, as it is stated: “And so I saw the wicked buried, and come to their rest; but those that had done right were gone from the holy place, and were forgotten in the city; this also is vanity” (Ecclesiastes 8:10). Do not read the word as “buried [kevurim].” Rather, read it as collected [kevutzim]. And do not read the word as “and were forgotten [veyishtakeḥu].” Rather, read it as: And they were praised [veyishtabeḥu]. According to this interpretation, the verse speaks of those who will gather and collect items “from the holy place,” the Temple, and be praised in their city about what they had done.",
+    "original": "מָה עָשָׂה? נָטַל אֶת הַפָּרוֹכֶת וַעֲשָׂאוֹ כְּמִין גַּרְגּוּתְנִי, וְהֵבִיא כׇּל כֵּלִים שֶׁבַּמִּקְדָּשׁ וְהִנִּיחָן בָּהֶן, וְהוֹשִׁיבָן בִּסְפִינָה לֵילֵךְ לְהִשְׁתַּבֵּחַ בְּעִירוֹ, שֶׁנֶּאֱמַר: ״וּבְכֵן רָאִיתִי רְשָׁעִים קְבוּרִים וָבָאוּ, וּמִמְּקוֹם קָדוֹשׁ יְהַלֵּכוּ, וְיִשְׁתַּכְּחוּ בָעִיר אֲשֶׁר כֵּן עָשׂוּ״ – אַל תִּיקְרֵי ״קְבוּרִים״ אֶלָּא ״קְבוּצִים״; אַל תִּיקְרֵי ״וְיִשְׁתַּכְּחוּ״ אֶלָּא ״וְיִשְׁתַּבְּחוּ״."
+   },
+   {
+    "text": "There are those who say that the verse is to be read as written, as it is referring to items that were actually buried. This is because even items that had been buried were revealed to them, i.e., Titus and his soldiers, as they found all of the sacred vessels.",
+    "original": "אִיכָּא דְּאָמְרִי, קְבוּרִים מַמָּשׁ – דַּאֲפִילּוּ מִילֵּי דְּמִטַּמְּרָן, אִיגַּלְיָין לְהוֹן."
+   },
+   {
+    "text": "It is further related about Titus that he was once traveling at sea and a wave rose up against him and threatened to drown him. Titus said: It seems to me that their God, the God of Israel, has power only in water. Pharaoh rose against them and He drowned him in water. Sisera rose against them and He drowned him in water. Here too, He has risen up against me to drown me in water. If He is really mighty, let Him go up on dry land and there wage war against me. A Divine Voice issued forth and said to him: Wicked one, son of a wicked one, grandson of Esau the wicked, for you are among his descendants and act just like him, I have a lowly creature in My world and it is called a gnat.",
+    "original": "עָמַד עָלָיו נַחְשׁוֹל שֶׁבַּיָּם לְטוֹבְעוֹ, אָמַר: כִּמְדוּמֶּה אֲנִי שֶׁאֱלֹהֵיהֶם שֶׁל אֵלּוּ, אֵין גְּבוּרָתוֹ אֶלָּא בַּמַּיִם; בָּא פַּרְעֹה – טְבָעוֹ בַּמַּיִם, בָּא סִיסְרָא – טְבָעוֹ בַּמַּיִם; אַף הוּא עוֹמֵד עָלַי לְטוֹבְעֵנִי בַּמַּיִם. אִם גִּבּוֹר הוּא, יַעֲלֶה לַיַּבָּשָׁה וְיַעֲשֶׂה עִמִּי מִלְחָמָה! יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע בֶּן בְּנוֹ שֶׁל עֵשָׂו הָרָשָׁע, בְּרִיָּה קַלָּה יֵשׁ לִי בְּעוֹלָמִי, וְיַתּוּשׁ שְׁמָהּ."
+   },
+   {
+    "text": "The Gemara interjects: Why is it called a lowly creature? It is called this because it has an entrance for taking in food, but it does not have an exit for excretion.",
+    "original": "אַמַּאי קָרֵי לַהּ ״בְּרִיָּה קַלָּה״? דְּמַעֲלָנָא אִית לַהּ, וּמַפְּקָנָא לֵית לַהּ."
+   },
+   {
+    "text": "The Gemara resumes its story about Titus. The Divine Voice continued: Go up on dry land and make war with it. He went up on dry land, and a gnat came, entered his nostril, and picked at his brain for seven years. Titus suffered greatly from this until one day he passed by the gate of a blacksmith’s shop. The gnat heard the sound of a hammer and was silent and still. Titus said: I see that there is a remedy for my pain. Every day they would bring a blacksmith who hammered before him. He would give four dinars as payment to a gentile blacksmith, and to a Jew he would simply say: It is enough for you that you see your enemy in so much pain. He did this for thirty days and it was effective until then. From that point forward, since the gnat became accustomed to the hammering, it became accustomed to it, and once again it began to pick away at Titus’s brain.",
+    "original": "עֲלֵה לַיַּבָּשָׁה וְתַעֲשֶׂה עִמָּהּ מִלְחָמָה. עָלָה לַיַּבָּשָׁה, בָּא יַתּוּשׁ וְנִכְנַס בְּחוֹטְמוֹ, וְנִקֵּר בְּמוֹחוֹ שֶׁבַע שָׁנִים. יוֹמָא חַד הֲוָה קָא חָלֵיף אַבָּבָא דְּבֵי נַפָּחָא, שְׁמַע קָל אַרְזַפְתָּא, אִישְׁתִּיק; אֲמַר: אִיכָּא תַּקַּנְתָּא. כֹּל יוֹמָא מַיְיתוּ נַפָּחָא וּמָחוּ קַמֵּיה. לְגוֹי – יָהֵיב לֵיהּ אַרְבַּע זוּזֵי, יִשְׂרָאֵל – אֲמַר לֵיהּ: מִיסָּתְיָיךְ דְּקָא חָזֵית בְּסָנְאָךְ. עַד תְּלָתִין יוֹמִין עֲבַד הָכִי; מִכָּאן וְאֵילָךְ, כֵּיוָן דְּדָשׁ, דָּשׁ."
+   },
+   {
+    "text": "It is taught in a baraita that Rabbi Pineḥas ben Arova said: I was at that time among the noblemen of Rome, and when Titus died they split open his head and found that the gnat had grown to the size of a sparrow weighing two sela. It was taught in another baraita: It was like a one-year-old pigeon weighing two litra.",
+    "original": "תַּנְיָא, אָמַר רַבִּי פִּנְחָס בֶּן עֲרוּבָא: אֲנִי הָיִיתִי בֵּין גְּדוֹלֵי רוֹמִי, וּכְשֶׁמֵּת פָּצְעוּ אֶת מוֹחוֹ, וּמָצְאוּ בּוֹ כְּצִפּוֹר דְּרוֹר מִשְׁקַל שְׁנֵי סְלָעִים. בְּמַתְנִיתָא תָּנָא: כְּגוֹזָל בֶּן שָׁנָה – מִשְׁקַל שְׁנֵי לִיטְרִין."
+   },
+   {
+    "text": "Abaye said: We have a tradition that its mouth was made of copper and its claws were fashioned of iron. When Titus was dying, he said to his attendants: Burn that man, i.e., me, and scatter his ashes across the seven seas, so that the God of the Jews should not find me and stand me for judgment.",
+    "original": "אָמַר אַבָּיֵי: נָקְטִינַן, פִּיו שֶׁל נְחוֹשֶׁת וְצִפּוֹרְנָיו שֶׁל בַּרְזֶל. כִּי הֲוָה קָא מָיֵית, אֲמַר לְהוּ: לִיקְלְיוּהּ לְהָהוּא גַּבְרָא וּבַדַּרוּ לְקִיטְמֵיהּ אַשַּׁב יַמִּי, דְּלָא לַשְׁכְּחֵיהּ אֱלָהָא דִיהוּדָאֵי וְלוֹקְמֵיהּ בְּדִינָא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56b:15": {
+  "lines": [
+   {
+    "text": "The Gemara resumes its story about Titus. The Divine Voice continued: Go up on dry land and make war with it. He went up on dry land, and a gnat came, entered his nostril, and picked at his brain for seven years. Titus suffered greatly from this until one day he passed by the gate of a blacksmith’s shop. The gnat heard the sound of a hammer and was silent and still. Titus said: I see that there is a remedy for my pain. Every day they would bring a blacksmith who hammered before him. He would give four dinars as payment to a gentile blacksmith, and to a Jew he would simply say: It is enough for you that you see your enemy in so much pain. He did this for thirty days and it was effective until then. From that point forward, since the gnat became accustomed to the hammering, it became accustomed to it, and once again it began to pick away at Titus’s brain.",
+    "original": "עֲלֵה לַיַּבָּשָׁה וְתַעֲשֶׂה עִמָּהּ מִלְחָמָה. עָלָה לַיַּבָּשָׁה, בָּא יַתּוּשׁ וְנִכְנַס בְּחוֹטְמוֹ, וְנִקֵּר בְּמוֹחוֹ שֶׁבַע שָׁנִים. יוֹמָא חַד הֲוָה קָא חָלֵיף אַבָּבָא דְּבֵי נַפָּחָא, שְׁמַע קָל אַרְזַפְתָּא, אִישְׁתִּיק; אֲמַר: אִיכָּא תַּקַּנְתָּא. כֹּל יוֹמָא מַיְיתוּ נַפָּחָא וּמָחוּ קַמֵּיה. לְגוֹי – יָהֵיב לֵיהּ אַרְבַּע זוּזֵי, יִשְׂרָאֵל – אֲמַר לֵיהּ: מִיסָּתְיָיךְ דְּקָא חָזֵית בְּסָנְאָךְ. עַד תְּלָתִין יוֹמִין עֲבַד הָכִי; מִכָּאן וְאֵילָךְ, כֵּיוָן דְּדָשׁ, דָּשׁ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56b:8": {
+  "lines": [
+   {
+    "text": "§ Vespasian went back to Rome and sent Titus in his place. The Gemara cites a verse that was expounded as referring to Titus: “And he shall say: Where is their God, their rock in whom they trusted?” (Deuteronomy 32:37). This is the wicked Titus, who insulted and blasphemed God on High.",
+    "original": "אֲזַל שַׁדַּרֵיהּ לְטִיטוּס. ״וְאָמַר אֵי אֱלֹהֵימוֹ צוּר חָסָיוּ בוֹ״ – זֶה טִיטוּס הָרָשָׁע שֶׁחֵירַף וְגִידֵּף כְּלַפֵּי מַעְלָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 56b:8-10": {
+  "lines": [
+   {
+    "text": "§ Vespasian went back to Rome and sent Titus in his place. The Gemara cites a verse that was expounded as referring to Titus: “And he shall say: Where is their God, their rock in whom they trusted?” (Deuteronomy 32:37). This is the wicked Titus, who insulted and blasphemed God on High.",
+    "original": "אֲזַל שַׁדַּרֵיהּ לְטִיטוּס. ״וְאָמַר אֵי אֱלֹהֵימוֹ צוּר חָסָיוּ בוֹ״ – זֶה טִיטוּס הָרָשָׁע שֶׁחֵירַף וְגִידֵּף כְּלַפֵּי מַעְלָה."
+   },
+   {
+    "text": "What did Titus do when he conquered the Temple? He took a prostitute with his hand, and entered the Holy of Holies with her. He then spread out a Torah scroll underneath him and committed a sin, i.e., engaged in sexual intercourse, on it. Afterward he took a sword and cut into the curtain separating between the Sanctuary and the Holy of Holies. And a miracle was performed and blood spurted forth. Seeing the blood, he mistakenly thought that he had killed himself. Here, the term himself is a euphemism for God. Titus saw blood issuing forth from the curtain in God’s meeting place, the Temple, and he took it as a sign that he had succeeded in killing God Himself. As it is stated: “Your enemies roar in the midst of Your meeting place; they have set up their own signs for signs” (Psalms 74:4).",
+    "original": "מָה עָשָׂה? תָּפַשׂ זוֹנָה בְּיָדוֹ וְנִכְנַס לְבֵית קׇדְשֵׁי הַקֳּדָשִׁים, וְהִצִּיעַ סֵפֶר תּוֹרָה וְעָבַר עָלֶיהָ עֲבֵירָה. וְנָטַל סַיִיף וְגִידֵּר אֶת הַפָּרוֹכֶת, וְנַעֲשָׂה נֵס וְהָיָה דָּם מְבַצְבֵּץ וְיוֹצֵא, וּכְסָבוּר הָרַג אֶת עַצְמוֹ, שֶׁנֶּאֱמַר: ״שָׁאֲגוּ צוֹרְרֶיךָ בְּקֶרֶב מוֹעֲדֶיךָ שָׂמוּ אוֹתוֹתָם אוֹתוֹת״."
+   },
+   {
+    "text": "Abba Ḥanan says: The verse states: “Who is strong like You, O Lord?” (Psalms 89:9). Who is strong and indurate like You, as You hear the abuse and the blasphemy of that wicked man and remain silent. Similarly, the school of Rabbi Yishmael taught that the verse: “Who is like You, O Lord, among the gods [elim]” (Exodus 15:11), should be read as: Who is like You among the mute [ilmim], for You conduct Yourself like a mute and remain silent in the face of Your blasphemers.",
+    "original": "אַבָּא חָנָן אוֹמֵר: ״מִי כָמוֹךָ חֲסִין יָהּ״ – מִי כָמוֹךָ חָסִין וְקָשֶׁה, שֶׁאַתָּה שׁוֹמֵעַ נִיאוּצוֹ וְגִידּוּפוֹ שֶׁל אוֹתוֹ רָשָׁע, וְשׁוֹתֵק. דְּבֵי רַבִּי יִשְׁמָעֵאל תָּנָא: ״מִי כָּמֹכָה בָּאֵלִים ה׳״ – מִי כָּמוֹכָה בָּאִלְּמִים."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Gittin 57b:14": {
   "lines": [
    {
@@ -43879,6 +44731,31 @@
    {
     "text": "It is related further that Rabbi Yehuda HaNasi arranged for his son to marry a daughter of the household of Rabbi Ḥiyya. When he came to write the marriage contract, the girl died. Rabbi Yehuda HaNasi said: Is there, Heaven forbid, some disqualification in these families, as it appears that God prevented this match from taking place? They sat and looked into the families’ ancestry and found that Rabbi Yehuda HaNasi was descended from Shefatya ben Avital, the wife of David, whereas Rabbi Ḥiyya was descended from Shimi, David’s brother.",
     "original": "רַבִּי אִיעֲסֵק לֵיהּ לִבְרֵיהּ בֵּי רַבִּי חִיָּיא, כִּי מְטָא לְמִיכְתַּב כְּתוּבָּה נָח נַפְשַׁהּ דִּרְבִיתָא. אָמַר רַבִּי: חַס וְשָׁלוֹם פְּסוּלָא אִיכָּא? יְתִיבוּ וְעַיִּינוּ בְּמִשְׁפָּחוֹת, רַבִּי אָתֵי מִשְּׁפַטְיָה בֶּן אֲבִיטַל, וְרַבִּי חִיָּיא אָתֵי מִשִּׁמְעִי אֲחִי דָוִד."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Kiddushin 70b:5-9": {
+  "lines": [
+   {
+    "text": "The Gemara continues the story: Meanwhile, that litigant arrived from Neharde’a. That litigant said to Rav Yehuda: You call me a slave? I, who come from the house of the Hasmonean kings? Rav Yehuda said to him: This is what Shmuel says: Anyone who says: I come from the house of the Hasmonean kings, is a slave. As will be explained, only slaves remained of their descendants.",
+    "original": "אַדְּהָכִי וְהָכִי (אֲתָא הַהוּא בַּר דִּינֵיהּ מִנְּהַרְדָּעֵי). אֲמַר לֵיהּ הָהוּא בַּר דִּינֵיהּ לְרַב יְהוּדָה: לְדִידִי קָרֵית לִי ״עַבְדָּא״, דְּאָתֵינָא מִבֵּית חַשְׁמוֹנַאי מַלְכָּא?! אֲמַר לֵיהּ: הָכִי אָמַר שְׁמוּאֵל: כֹּל דְּאָמַר מִדְּבֵית חַשְׁמוֹנַאי קָאָתֵינָא – עַבְדָּא הוּא."
+   },
+   {
+    "text": "Rav Naḥman, who heard this exchange, said to Rav Yehuda: Does the Master not hold in accordance with this halakha that Rabbi Abba says that Rav Huna says that Rav says: With regard to any Torah scholar who proceeds to teach a ruling of halakha with regard to a particular issue, if he said it before an action that concerns himself occurred, they should listen to him, and his ruling is accepted. But if not, if he quoted the halakha only after he was involved in an incident related to the halakha he is quoting, they do not listen to him, due to his personal involvement? Your testimony with regard to what Shmuel ruled should be ignored, as you stated it only after the incident. Rav Yehuda said to Rav Naḥman: There is Rav Mattana, who stands by my report, since he has also heard this ruling of Shmuel.",
+    "original": "אֲמַר לֵיהּ: לָא סָבַר לַהּ מָר לְהָא דְּאָמַר רַבִּי אַבָּא אָמַר רַב הוּנָא אָמַר רַב: כׇּל תַּלְמִיד חָכָם שֶׁמּוֹרֶה הֲלָכָה וּבָא, אִם קוֹדֶם מַעֲשֶׂה אֲמָרָהּ – שׁוֹמְעִין לוֹ, וְאִם לָאו – אֵין שׁוֹמְעִין לוֹ? אֲמַר לֵיהּ: הָא אִיכָּא רַב מַתְנָה דְּקָאֵי כְּווֹתִי."
+   },
+   {
+    "text": "The Gemara continues: Rav Mattana had not seen the city of Neharde’a for thirteen years. That very day he arrived. Rav Yehuda said to him: Does the Master remember what Shmuel said when he was standing with one foot on the bank and one foot on the ferry? Rav Mattana said to him: This is what Shmuel said at that time: Anyone who says: I come from the house of the Hasmonean kings, is a slave, as none remained of them except for that young girl who ascended to the roof and raised her voice and said: From now on, anyone who says: I come from the house of the Hasmonean kings, is a slave. Other than this girl, the only members of the family who remained were descendants of Herod, and he was an Edomite slave.",
+    "original": "רַב מַתְנָה לָא חַזְיַיהּ לִנְהַרְדְּעָא תְּלֵיסַר שְׁנֵי. הָהוּא יוֹמָא אֲתָא. אֲמַר לֵיהּ: דְּכִיר מָר מַאי אֲמַר שְׁמוּאֵל כִּי קָאֵי חֲדָא כַּרְעָא אַגּוּדָּא וַחֲדָא כַּרְעָא בְּמַבָּרָא? אֲמַר לֵיהּ: הָכִי אָמַר שְׁמוּאֵל: כֹּל דְּאָמַר מִדְּבֵית חַשְׁמוֹנַאי מַלְכָּא קָאָתֵינָא – עַבְדָּא הוּא, דְּלָא אִישְׁתְּיוּר מִינַּיְיהוּ אֶלָּא הַהִיא רְבִיתָא דְּסָלְקָא לְאִיגָּרָא וְרָמְיָא קָלָא וְאָמְרָה: כֹּל דְּאָמַר מִבֵּית חַשְׁמוֹנַאי אֲנָא – עַבְדָּא הוּא."
+   },
+   {
+    "text": "The girl then fell from the roof and died, leaving only slaves from the Hasmoneans. With the confirmation of the report of the statement of Shmuel, they also publicized in Neharde’a about him, i.e., that man who claimed to come from the Hasmonean kings, that he was a slave.",
+    "original": "נְפַלָה מֵאִיגָּרָא וּמִיתָה. אַכְרוּז עֲלֵיהּ דְּעַבְדָּא הוּא."
+   },
+   {
+    "text": "The Gemara relates: On that day, several marriage contracts were torn up in Neharde’a, as many had their marriages annulled after having discovered that they had married slaves. When Rav Yehuda was leaving Neharde’a, they pursued him, seeking to stone him, as because of him it was publicized that their lineage was flawed. Rav Yehuda said to them: If you are silent, remain silent. And if you will not remain silent, I will reveal about you this statement that Shmuel said: There are two lines of offspring in Neharde’a. One is called the dove’s house, and one is called the raven’s house. And your mnemonic with regard to lineage is: The impure bird, the raven, is impure, meaning flawed, and the pure one, the dove, is pure, meaning unflawed. Upon hearing this, they threw all those stones that they were intending to stone him with from their hands, as they did not want him to reveal who had a flawed lineage. And as a result of all of the stones thrown into the river, a dam arose in the Malka River.",
+    "original": "הָהוּא יוֹמָא אִקַּרְעָן כַּמָּה כְּתוּבָּתָא בִּנְהַרְדְּעָא. כִּי קָא נָפֵיק, נָפְקִי אַבָּתְרֵיהּ לְמִירְגְּמֵיהּ. אֲמַר לְהוּ: אִי (שְׁתִיקוּ) [שָׁתְקִיתוּ] – שְׁתִיקוּ, וְאִי לָא מְגַלֵּינָא עֲלַיְיכוּ הָא דְּאָמַר שְׁמוּאֵל תַּרְתֵּי זַרְעֲיָיתָא אִיכָּא בִּנְהַרְדְּעָא: חֲדָא מִיקַּרְיָא דְּבֵי יוֹנָה, וַחֲדָא מִיקַּרְיָא דְּבֵי עוֹרַבְתִּי. וְסִימָנָיךְ: טָמֵא – טָמֵא, טָהוֹר – טָהוֹר. שַׁדְיוּהּ לְהָהוּא רִיגְמָא מִידַיְיהוּ וְקָם אַטְמָא בִּנְהַר מַלְכָּא."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -44025,6 +44902,23 @@
    {
     "text": "§ Apropos tribulations of exile and hope for redemption, the Gemara relates: And it once was that Rabban Gamliel, Rabbi Elazar ben Azarya, Rabbi Yehoshua, and Rabbi Akiva were walking along the road in the Roman Empire, and they heard the sound of the multitudes of Rome from Puteoli at a distance of one hundred and twenty mil. The city was so large that they were able to hear its tumult from a great distance. And the other Sages began weeping and Rabbi Akiva was laughing. They said to him: For what reason are you laughing? Rabbi Akiva said to them: And you, for what reason are you weeping? They said to him: These gentiles, who bow to false gods and burn incense to idols, dwell securely and tranquilly in this colossal city, and for us, the House of the footstool of our God, the Temple, is burnt",
     "original": "וּכְבָר הָיָה רַבָּן גַּמְלִיאֵל וְרַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה וְרַבִּי יְהוֹשֻׁעַ וְרַבִּי עֲקִיבָא מְהַלְּכִין בַּדֶּרֶךְ, וְשָׁמְעוּ קוֹל הֲמוֹנָהּ שֶׁל רוֹמִי מִפְּלָטָהּ [בְּרָחוֹק] מֵאָה וְעֶשְׂרִים מִיל, וְהִתְחִילוּ בּוֹכִין, וְרַבִּי עֲקִיבָא מְשַׂחֵק. אָמְרוּ לוֹ: מִפְּנֵי מָה אַתָּה מְשַׂחֵק? אָמַר לָהֶם: וְאַתֶּם מִפְּנֵי מָה אַתֶּם בּוֹכִים? אָמְרוּ לוֹ: הַלָּלוּ גּוֹיִם שֶׁמִּשְׁתַּחֲוִים לַעֲצַבִּים וּמְקַטְּרִים לַעֲבוֹדָה זָרָה יוֹשְׁבִין בֶּטַח וְהַשְׁקֵט, וְאָנוּ, בֵּית הֲדוֹם רַגְלֵי אֱלֹהֵינוּ שָׂרוּף"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Makkot 24b:2-4": {
+  "lines": [
+   {
+    "text": "The Gemara relates another incident involving those Sages. On another occasion they were ascending to Jerusalem after the destruction of the Temple. When they arrived at Mount Scopus and saw the site of the Temple, they rent their garments in mourning, in keeping with halakhic practice. When they arrived at the Temple Mount, they saw a fox that emerged from the site of the Holy of Holies. They began weeping, and Rabbi Akiva was laughing. They said to him: For what reason are you laughing? Rabbi Akiva said to them: For what reason are you weeping? They said to him: This is the place concerning which it is written: “And the non-priest who approaches shall die” (Numbers 1:51), and now foxes walk in it; and shall we not weep?",
+    "original": "שׁוּב פַּעַם אַחַת הָיוּ עוֹלִין לִירוּשָׁלַיִם, כֵּיוָן שֶׁהִגִּיעוּ לְהַר הַצּוֹפִים קָרְעוּ בִּגְדֵיהֶם, כֵּיוָן שֶׁהִגִּיעוּ לְהַר הַבַּיִת רָאוּ שׁוּעָל שֶׁיָּצָא מִבֵּית קׇדְשֵׁי הַקֳּדָשִׁים, הִתְחִילוּ הֵן בּוֹכִין וְרַבִּי עֲקִיבָא מְצַחֵק. אָמְרוּ לוֹ: מִפְּנֵי מָה אַתָּה מְצַחֵק? אָמַר לָהֶם: מִפְּנֵי מָה אַתֶּם בּוֹכִים? אָמְרוּ לוֹ: מָקוֹם שֶׁכָּתוּב בּוֹ ״וְהַזָּר הַקָּרֵב יוּמָת״, וְעַכְשָׁיו שׁוּעָלִים הִלְּכוּ בּוֹ, וְלֹא נִבְכֶּה?!"
+   },
+   {
+    "text": "Rabbi Akiva said to them: That is why I am laughing, as it is written, when God revealed the future to the prophet Isaiah: “And I will take to Me faithful witnesses to attest: Uriah the priest, and Zechariah the son of Jeberechiah” (Isaiah 8:2). Now what is the connection between Uriah and Zechariah? He clarifies the difficulty: Uriah prophesied during the First Temple period, and Zechariah prophesied during the Second Temple period, as he was among those who returned to Zion from Babylonia. Rather, the verse established that fulfillment of the prophecy of Zechariah is dependent on fulfillment of the prophecy of Uriah.",
+    "original": "אָמַר לָהֶן: לְכָךְ אֲנִי מְצַחֵק, דִּכְתִיב: ״וְאָעִידָה לִּי עֵדִים נֶאֱמָנִים אֵת אוּרִיָּה הַכֹּהֵן וְאֶת זְכַרְיָה בֶּן יְבֶרֶכְיָהוּ״ – וְכִי מָה עִנְיַן אוּרִיָּה אֵצֶל זְכַרְיָה? אוּרִיָּה בְּמִקְדָּשׁ רִאשׁוֹן, וּזְכַרְיָה בְּמִקְדָּשׁ שֵׁנִי! אֶלָּא: תָּלָה הַכָּתוּב נְבוּאָתוֹ שֶׁל זְכַרְיָה בִּנְבוּאָתוֹ שֶׁל אוּרִיָּה."
+   },
+   {
+    "text": "In the prophecy of Uriah it is written: “Therefore, for your sake Zion shall be plowed as a field, and Jerusalem shall become rubble, and the Temple Mount as the high places of a forest” (Micah 3:12), where foxes are found. There is a rabbinic tradition that this was prophesied by Uriah. In the prophecy of Zechariah it is written: “There shall yet be elderly men and elderly women sitting in the streets of Jerusalem” (Zechariah 8:4). Until the prophecy of Uriah with regard to the destruction of the city was fulfilled I was afraid that the prophecy of Zechariah would not be fulfilled, as the two prophecies are linked. Now that the prophecy of Uriah was fulfilled, it is evident that the prophecy of Zechariah remains valid. The Gemara adds: The Sages said to him, employing this formulation: Akiva, you have comforted us; Akiva, you have comforted us.",
+    "original": "בְּאוּרִיָּה כְּתִיב ״לָכֵן בִּגְלַלְכֶם צִיּוֹן שָׂדֶה תֵחָרֵשׁ״, בִּזְכַרְיָה כְּתִיב ״עוֹד יֵשְׁבוּ זְקֵנִים וּזְקֵנוֹת בִּרְחֹבוֹת יְרוּשָׁלִָם״. עַד שֶׁלֹּא נִתְקַיְּימָה נְבוּאָתוֹ שֶׁל אוּרִיָּה הָיִיתִי מִתְיָירֵא שֶׁלֹּא תִּתְקַיֵּים נְבוּאָתוֹ שֶׁל זְכַרְיָה, עַכְשָׁיו שֶׁנִּתְקַיְּימָה נְבוּאָתוֹ שֶׁל אוּרִיָּה – בְּיָדוּעַ שֶׁנְּבוּאָתוֹ שֶׁל זְכַרְיָה מִתְקַיֶּימֶת. בַּלָּשׁוֹן הַזֶּה אָמְרוּ לוֹ: עֲקִיבָא נִיחַמְתָּנוּ, עֲקִיבָא נִיחַמְתָּנוּ."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -46016,6 +46910,23 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Sotah 49b:8-10": {
+  "lines": [
+   {
+    "text": "§ The mishna taught that during the war of Titus the Sages decreed that a person should not teach his son Greek. The Sages taught that this decree came about as a result of the following incident: When the kings of the Hasmonean monarchy besieged each other in their civil war, Hyrcanus was outside of Jerusalem, besieging it, and Aristoblus was inside. On each and every day they would lower dinars in a box from inside the city, and those on the outside would send up animals for them to bring the daily offerings in the Temple.",
+    "original": "וְשֶׁלֹּא יְלַמֵּד אֶת בְּנוֹ יְווֹנִית. תָּנוּ רַבָּנַן: כְּשֶׁצָּרוּ מַלְכֵי בֵּית חַשְׁמוֹנַאי זֶה עַל זֶה, הָיָה הוּרְקָנוֹס מִבַּחוּץ, וְאַרִיסְטוֹבֻּלוּס מִבִּפְנִים. בְּכׇל יוֹם וָיוֹם הָיוּ מְשַׁלְשְׁלִין דִּינָרִים בְּקוּפָּה, וּמַעֲלִין לָהֶן תְּמִידִים."
+   },
+   {
+    "text": "A certain Elder was there, in Jerusalem, who was familiar with Greek wisdom. He communicated to those on the outside by means of Greek wisdom, using words understood only by those proficient in Greek wisdom. He said to them: As long as they are engaged in the Temple service, they will not be delivered into your hands. Upon hearing this, on the following day, when they lowered dinars in a box, they sent up a pig to them. Once the pig reached halfway up the wall, it inserted its hooves into the wall and Eretz Yisrael shuddered four hundred parasangs.",
+    "original": "הָיָה שָׁם זָקֵן אֶחָד שֶׁהָיָה מַכִּיר בְּחׇכְמַת יְווֹנִית, לָעַז לָהֶם בְּחׇכְמַת יְווֹנִית, אָמַר לָהֶן: כׇּל זְמַן שֶׁעוֹסְקִים בַּעֲבוֹדָה — אֵין נִמְסָרִין בְּיֶדְכֶם. לְמָחָר שִׁלְשְׁלוּ לָהֶם דִּינָרִים בְּקוּפָּה וְהֶעֱלוּ לָהֶם חֲזִיר. כֵּיוָן שֶׁהִגִּיעַ לַחֲצִי חוֹמָה, נָעַץ צִפׇּרְנָיו, נִזְדַּעְזְעָה אֶרֶץ יִשְׂרָאֵל אַרְבַּע מֵאוֹת פַּרְסָה."
+   },
+   {
+    "text": "When the Sages saw this, they said at that time: Cursed is the person who raises pigs, and cursed is the person who teaches his son Greek wisdom. And with regard to that year of civil war, in which the land was destroyed, we learned (Menaḥot 64b): An incident occurred in which the omer, the measure of barley brought as a communal offering on the sixteenth of Nisan, came from Gaggot Tzerifim, and the two loaves offered on Shavuot came from the valley of Ein Sokher.",
+    "original": "אוֹתָהּ שָׁעָה אָמְרוּ: אָרוּר אָדָם שֶׁיְּגַדֵּל חֲזִירִים, וְאָרוּר אָדָם שֶׁיְּלַמֵּד לִבְנוֹ חׇכְמַת יְווֹנִית. וְעַל אוֹתָהּ שָׁנָה שָׁנִינוּ: מַעֲשֶׂה וּבָא עוֹמֶר מִגַּגּוֹת צְרִיפִים, וּשְׁתֵּי הַלֶּחֶם מִבִּקְעַת עֵין סוֹכֵר."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Sukkah 11b": {
   "lines": [
    {
@@ -46125,6 +47036,31 @@
    {
     "text": "And on the ninth, adjacent to nightfall, they set fire to it, and it continuously burned the entire day, as it is stated: “Woe unto us, for the day has declined, for the shadows of the evening are stretched out” (Jeremiah 6:4). This verse is interpreted as a prophecy about the evening when the Temple was burned. And this is what Rabbi Yoḥanan meant when he said: Had I been alive in that generation, I would have established the fast only on the tenth of Av because most of the Sanctuary was burned on that day. And the Sages, who established the fast on the ninth, how do they respond to that comment? They maintain that it is preferable to mark the beginning of the tragedy.",
     "original": "וּתְשִׁיעִי סָמוּךְ לַחֲשֵׁיכָה הֵצִיתוּ בּוֹ אֶת הָאוּר, וְהָיָה דּוֹלֵק וְהוֹלֵךְ כׇּל הַיּוֹם כּוּלּוֹ, שֶׁנֶּאֱמַר: ״אוֹי לָנוּ כִּי פָנָה הַיּוֹם כִּי יִנָּטוּ צִלְלֵי עָרֶב״. וְהַיְינוּ דְּאָמַר רַבִּי יוֹחָנָן: אִלְמָלֵי הָיִיתִי בְּאוֹתוֹ הַדּוֹר לֹא קְבַעְתִּיו אֶלָּא בָּעֲשִׂירִי, מִפְּנֵי שֶׁרוּבּוֹ שֶׁל הֵיכָל בּוֹ נִשְׂרַף. וְרַבָּנַן — אַתְחַלְתָּא דְפוּרְעֲנוּתָא עֲדִיפָא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Taanit 29a:8-12": {
+  "lines": [
+   {
+    "text": "§ The mishna further taught that on the Ninth of Av the Temple was destroyed the first time. The Gemara explains that this is as it is written: “And in the fifth month, on the seventh day of the month, which was the nineteenth year of King Nebuchadnezzar, king of Babylon, Nebuzaradan, captain of the guard, a servant of the King of Babylon, came to Jerusalem. And he burnt the house of the Lord” (II Kings 25:8–9). And it is also written: “And in the fifth month, on the tenth day of the month, which was the nineteenth year of King Nebuchadnezzar, king of Babylon, Nebuzaradan, captain of the guard, who served the king of Babylon, came into Jerusalem. And he burnt the house of the Lord” (Jeremiah 52:12–13).",
+    "original": "חָרַב הַבַּיִת בָּרִאשׁוֹנָה, דִּכְתִיב: ״וּבַחֹדֶשׁ הַחֲמִישִׁי בְּשִׁבְעָה לַחֹדֶשׁ הִיא שְׁנַת תְּשַׁע עֶשְׂרֵה שָׁנָה לַמֶּלֶךְ נְבֻכַדְנֶאצַּר מֶלֶךְ בָּבֶל בָּא נְבוּזַרְאֲדָן רַב טַבָּחִים עֶבֶד מֶלֶךְ בָּבֶל יְרוּשָׁלִָם וַיִּשְׂרֹף אֶת בֵּית ה׳ וְגוֹ׳״, וּכְתִיב: ״וּבַחֹדֶשׁ הַחֲמִישִׁי בֶּעָשׂוֹר לַחֹדֶשׁ הִיא שְׁנַת תְּשַׁע עֶשְׂרֵה שָׁנָה לַמֶּלֶךְ נְבוּכַדְנֶאצַּר מֶלֶךְ בָּבֶל בָּא נְבוּזַרְאֲדָן רַב טַבָּחִים עָמַד לִפְנֵי מֶלֶךְ בָּבֶל בִּירוּשָׁלִָם וְגוֹ׳״."
+   },
+   {
+    "text": "And it is taught in a baraita: It is impossible to say that the Temple was burned on the seventh of Av, as it has already been stated, in Jeremiah, that it was destroyed on the tenth. And it is also impossible to say that the Temple was burned on the tenth of Av, as it has already been stated that it was destroyed on the seventh, in II Kings 25:8–9. How so; what actually occurred? On the seventh of Av, gentiles entered the Sanctuary, and on the seventh and the eighth they ate there and desecrated it, by engaging in acts of fornication.",
+    "original": "וְתַנְיָא: אִי אֶפְשָׁר לוֹמַר בְּשִׁבְעָה, שֶׁהֲרֵי כְּבָר נֶאֱמַר ״בֶּעָשׂוֹר״. וְאִי אֶפְשָׁר לוֹמַר בֶּעָשׂוֹר, שֶׁהֲרֵי כְּבָר נֶאֱמַר ״בְּשִׁבְעָה״, הָא כֵּיצַד? בְּשִׁבְעָה נִכְנְסוּ נׇכְרִים לַהֵיכָל, וְאָכְלוּ וְקִלְקְלוּ בּוֹ שְׁבִיעִי שְׁמִינִי."
+   },
+   {
+    "text": "And on the ninth, adjacent to nightfall, they set fire to it, and it continuously burned the entire day, as it is stated: “Woe unto us, for the day has declined, for the shadows of the evening are stretched out” (Jeremiah 6:4). This verse is interpreted as a prophecy about the evening when the Temple was burned. And this is what Rabbi Yoḥanan meant when he said: Had I been alive in that generation, I would have established the fast only on the tenth of Av because most of the Sanctuary was burned on that day. And the Sages, who established the fast on the ninth, how do they respond to that comment? They maintain that it is preferable to mark the beginning of the tragedy.",
+    "original": "וּתְשִׁיעִי סָמוּךְ לַחֲשֵׁיכָה הֵצִיתוּ בּוֹ אֶת הָאוּר, וְהָיָה דּוֹלֵק וְהוֹלֵךְ כׇּל הַיּוֹם כּוּלּוֹ, שֶׁנֶּאֱמַר: ״אוֹי לָנוּ כִּי פָנָה הַיּוֹם כִּי יִנָּטוּ צִלְלֵי עָרֶב״. וְהַיְינוּ דְּאָמַר רַבִּי יוֹחָנָן: אִלְמָלֵי הָיִיתִי בְּאוֹתוֹ הַדּוֹר לֹא קְבַעְתִּיו אֶלָּא בָּעֲשִׂירִי, מִפְּנֵי שֶׁרוּבּוֹ שֶׁל הֵיכָל בּוֹ נִשְׂרַף. וְרַבָּנַן — אַתְחַלְתָּא דְפוּרְעֲנוּתָא עֲדִיפָא."
+   },
+   {
+    "text": "And the mishna further taught that the Temple was destroyed for the second time also on the Ninth of Av. The Gemara asks: From where do we derive that the Second Temple was destroyed on this date? It is taught in a baraita: A meritorious matter is brought about on an auspicious day, and a deleterious matter on an inauspicious day, e.g., the Ninth of Av, on which several tragedies had already occurred.",
+    "original": "וּבַשְּׁנִיָּה מְנָלַן, דְּתַנְיָא: מְגַלְגְּלִין זְכוּת לְיוֹם זַכַּאי, וְחוֹבָה לְיוֹם חַיָּיב."
+   },
+   {
+    "text": "The Sages said: When the Temple was destroyed for the first time, that day was the Ninth of Av; and it was the conclusion of Shabbat; and it was the year after a Sabbatical Year; and it was the week of the priestly watch of Jehoiarib; and the Levites were singing the song and standing on their platform. And what song were they singing? They were singing the verse: “And He brought upon them their own iniquity, and He will cut them off in their own evil” (Psalms 94:23). And they did not manage to recite the end of the verse: “The Lord our God will cut them off,” before gentiles came and conquered them. And likewise, the same happened when the Second Temple was destroyed.",
+    "original": "אָמְרוּ: כְּשֶׁחָרַב בֵּית הַמִּקְדָּשׁ בָּרִאשׁוֹנָה, אוֹתוֹ הַיּוֹם תִּשְׁעָה בְּאָב הָיָה, וּמוֹצָאֵי שַׁבָּת הָיָה, וּמוֹצָאֵי שְׁבִיעִית הָיְתָה, וּמִשְׁמַרְתָּהּ שֶׁל יְהוֹיָרִיב הָיְתָה. וְהַלְּוִיִּם הָיוּ אוֹמְרִים שִׁירָה, וְעוֹמְדִין עַל דּוּכָנָם. וּמָה שִׁירָה הָיוּ אוֹמְרִים? ״וַיָּשֶׁב עֲלֵיהֶם אֶת אוֹנָם וּבְרָעָתָם יַצְמִיתֵם״, וְלֹא הִסְפִּיקוּ לוֹמַר ״יַצְמִיתֵם ה׳ אֱלֹהֵינוּ״, עַד שֶׁבָּאוּ נׇכְרִים וּכְבָשׁוּם. וְכֵן בַּשְּׁנִיָּה."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -46417,6 +47353,19 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Yoma 39b:5-6": {
+  "lines": [
+   {
+    "text": "The Sages taught: During the tenure of Shimon HaTzaddik, the lot for God always arose in the High Priest’s right hand; after his death, it occurred only occasionally; but during the forty years prior to the destruction of the Second Temple, the lot for God did not arise in the High Priest’s right hand at all. So too, the strip of crimson wool that was tied to the head of the goat that was sent to Azazel did not turn white, and the westernmost lamp of the candelabrum did not burn continually.",
+    "original": "תָּנוּ רַבָּנַן: אַרְבָּעִים שָׁנָה קוֹדֶם חוּרְבַּן הַבַּיִת לֹא הָיָה גּוֹרָל עוֹלֶה בְּיָמִין, וְלֹא הָיָה לָשׁוֹן שֶׁל זְהוֹרִית מַלְבִּין, וְלֹא הָיָה נֵר מַעֲרָבִי דּוֹלֵק."
+   },
+   {
+    "text": "And the doors of the Sanctuary opened by themselves as a sign that they would soon be opened by enemies, until Rabban Yoḥanan ben Zakkai scolded them. He said to the Sanctuary: Sanctuary, Sanctuary, why do you frighten yourself with these signs? I know about you that you will ultimately be destroyed, and Zechariah, son of Ido, has already prophesied concerning you: “Open your doors, O Lebanon, that the fire may devour your cedars” (Zechariah 11:1), Lebanon being an appellation for the Temple.",
+    "original": "וְהָיוּ דַּלְתוֹת הַהֵיכָל נִפְתְּחוֹת מֵאֲלֵיהֶן, עַד שֶׁגָּעַר בָּהֶן רַבָּן יוֹחָנָן בֶּן זַכַּאי. אָמַר לוֹ: הֵיכָל הֵיכָל! מִפְּנֵי מָה אַתָּה מַבְעִית עַצְמְךָ? יוֹדֵעַ אֲנִי בְּךָ שֶׁסּוֹפְךָ עָתִיד לֵיחָרֵב, וּכְבָר נִתְנַבֵּא עָלֶיךָ זְכַרְיָה בֶּן עִדּוֹא: ״פְּתַח לְבָנוֹן דְּלָתֶיךָ וְתֹאכַל אֵשׁ בַּאֲרָזֶיךָ״,"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Yoma 52b:11": {
   "lines": [
    {
@@ -46555,6 +47504,27 @@
    {
     "text": "However, considering that the people during the Second Temple period were engaged in Torah study, observance of mitzvot, and acts of kindness, and that they did not perform the sinful acts that were performed in the First Temple, why was the Second Temple destroyed? It was destroyed due to the fact that there was wanton hatred during that period. This comes to teach you that the sin of wanton hatred is equivalent to the three severe transgressions: Idol worship, forbidden sexual relations and bloodshed.",
     "original": "אֲבָל מִקְדָּשׁ שֵׁנִי שֶׁהָיוּ עוֹסְקִין בְּתוֹרָה וּבְמִצְוֹת וּגְמִילוּת חֲסָדִים, מִפְּנֵי מָה חָרַב? מִפְּנֵי שֶׁהָיְתָה בּוֹ שִׂנְאַת חִנָּם. לְלַמֶּדְךָ שֶׁשְּׁקוּלָה שִׂנְאַת חִנָּם כְּנֶגֶד שָׁלֹשׁ עֲבֵירוֹת: עֲבוֹדָה זָרָה, גִּלּוּי עֲרָיוֹת, וּשְׁפִיכוּת דָּמִים."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Yoma 9b:8-11": {
+  "lines": [
+   {
+    "text": "However, considering that the people during the Second Temple period were engaged in Torah study, observance of mitzvot, and acts of kindness, and that they did not perform the sinful acts that were performed in the First Temple, why was the Second Temple destroyed? It was destroyed due to the fact that there was wanton hatred during that period. This comes to teach you that the sin of wanton hatred is equivalent to the three severe transgressions: Idol worship, forbidden sexual relations and bloodshed.",
+    "original": "אֲבָל מִקְדָּשׁ שֵׁנִי שֶׁהָיוּ עוֹסְקִין בְּתוֹרָה וּבְמִצְוֹת וּגְמִילוּת חֲסָדִים, מִפְּנֵי מָה חָרַב? מִפְּנֵי שֶׁהָיְתָה בּוֹ שִׂנְאַת חִנָּם. לְלַמֶּדְךָ שֶׁשְּׁקוּלָה שִׂנְאַת חִנָּם כְּנֶגֶד שָׁלֹשׁ עֲבֵירוֹת: עֲבוֹדָה זָרָה, גִּלּוּי עֲרָיוֹת, וּשְׁפִיכוּת דָּמִים."
+   },
+   {
+    "text": "The Gemara continues: They were wicked; however, they put their faith in the Holy One, Blessed be He. With that statement we have come to the First Temple era, about which it is written: “Her chiefs judge for bribes, her priests give rulings for a fee, and her prophets divine for pay; yet they rely on the Lord, saying: The Lord is in our midst, no tragedy will overtake us” (Micah 3:11). At least the final portion of the verse was to their credit. Therefore, the Holy One, Blessed be He, brought upon them three decrees corresponding to their three wicked sins, as it is stated: “Therefore, due to you Zion will be plowed as a field, Jerusalem will become heaps of ruins, and the Temple Mount will be a like a shrine in the woods” (Micah 3:12).",
+    "original": "רְשָׁעִים הָיוּ, אֶלָּא שֶׁתָּלוּ בִּטְחוֹנָם בְּהַקָּדוֹשׁ בָּרוּךְ הוּא. אֲתָאן לְמִקְדָּשׁ רִאשׁוֹן, דִּכְתִיב: ״רָאשֶׁיהָ בְּשׁוֹחַד יִשְׁפּוֹטוּ וְכֹהֲנֶיהָ בִּמְחִיר יוֹרוּ וּנְבִיאֶיהָ בְּכֶסֶף יִקְסוֹמוּ וְעַל ה׳ יִשָּׁעֵנוּ לֵאמֹר הֲלֹא ה׳ בְּקִרְבֵּנוּ לֹא תָבוֹא עָלֵינוּ רָעָה״. לְפִיכָךְ הֵבִיא עֲלֵיהֶן הַקָּדוֹשׁ בָּרוּךְ הוּא שָׁלֹשׁ גְּזֵרוֹת כְּנֶגֶד שָׁלֹשׁ עֲבֵירוֹת שֶׁבְּיָדָם, שֶׁנֶּאֱמַר: ״לָכֵן בִּגְלַלְכֶם צִיּוֹן שָׂדֶה תֵחָרֵשׁ וִירוּשָׁלִַים עִיִּין תִּהְיֶה וְהַר הַבַּיִת לְבָמוֹת יָעַר״."
+   },
+   {
+    "text": "The Gemara asks: And in the First Temple era was there really no baseless hatred? Isn’t it written: “Cry and wail, son of man, for this will befall my people, this will befall all the princes of Israel: They will be cast before the sword together with my people, therefore strike the thigh” (Ezekiel 21:17)? Rabbi Eliezer interpreted this verse and said: These are people who eat and drink with each other, and stab each other with verbal barbs. Apparently, even those who were close were filled with hatred toward one another.",
+    "original": "וּבְמִקְדָּשׁ רִאשׁוֹן לָא הֲוָה בֵּיהּ שִׂנְאַת חִנָּם? וְהָכְתִיב: ״מְגוּרֵי אֶל חֶרֶב הָיוּ אֶת עַמִּי לָכֵן סְפוֹק אֶל יָרֵךְ״, וְאָמַר רַבִּי (אֱלִיעֶזֶר): אֵלּוּ בְּנֵי אָדָם שֶׁאוֹכְלִין וְשׁוֹתִין זֶה עִם זֶה וְדוֹקְרִין זֶה אֶת זֶה בַּחֲרָבוֹת שֶׁבִּלְשׁוֹנָם."
+   },
+   {
+    "text": "The Gemara answers: That behavior was found only among the princes of Israel, as it is written: “Cry and wail, son of man, for this will befall my people”; and it was taught in a baraita: “Cry and wail, son of man, for this will befall my people”; one might have thought that this unsavory trait was common to all. Therefore, the verse states: “This will befall all the princes of Israel.” It was only the leaders of the nation who harbored baseless hatred for each other; the people of the nation as a whole did not hate one another.",
+    "original": "הַהִיא בִּנְשִׂיאֵי יִשְׂרָאֵל הֲוַאי, דִּכְתִיב: ״זְעַק וְהֵילֵל בֶּן אָדָם כִּי הִיא הָיְתָה בְעַמִּי״, וְתַנְיָא: ״זְעַק וְהֵילֵל בֶּן אָדָם״, יָכוֹל לַכֹּל? תַּלְמוּד לוֹמַר: ״הִיא בְּכׇל נְשִׂיאֵי יִשְׂרָאֵל״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

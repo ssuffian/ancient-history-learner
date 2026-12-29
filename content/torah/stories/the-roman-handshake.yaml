@@ -1,0 +1,270 @@
+id: the-roman-handshake
+title: The Roman Handshake
+order: 112
+group: later
+status: ready
+reference: 1 Maccabees 8–16
+line: "A small country makes friends with Rome. A hundred years later two brothers fight over its crown, and Rome takes the country."
+who:
+  - { name: Judah the Maccabee, role: "A priest’s son who leads a revolt against the Greek kings of Syria. He asks Rome for a treaty." }
+  - { name: Simon, role: "Judah’s brother. He makes the country free, and becomes its high priest and leader." }
+  - { name: Hyrcanus and Aristobulus, role: "Two brothers from the same family, about eighty years later. Both want to rule." }
+  - { name: Pompey, role: "The Roman general whom both brothers ask for help." }
+  - { name: Herod, role: "A strong man from Idumea, the land south of Judea. Rome makes him king of the Jews." }
+  - { name: Mariamne, role: "A princess from the Maccabee family. She marries Herod." }
+  - { person: esau, name: Esau, role: "Jacob’s twin brother in Genesis. The Bible makes him the forefather of Edom, the old name of Idumea. The rabbis also used his name for Rome." }
+places: [rome, jerusalem, damascus, jericho]
+torahTime:
+  label: After the last stories of the Hebrew Bible
+  basis: stated
+  text: "The First Book of Maccabees tells the beginning. Catholic and Orthodox Christians have it in their Bibles. Jews and Protestants do not. It dates events by the years of the Greek kings of Syria. After Simon’s death it stops, and other writers go on."
+  cites: ["1-maccabees|1 Macc 13:41-42", "1-maccabees|1 Macc 16:23-24"]
+history:
+  status: setting
+  label: "161 to 29 BCE"
+  text: "The main events are not in doubt. Jewish, Greek and Roman writers all tell how Pompey took Jerusalem in 63 BCE. The details are less sure. Most of them come from one man, Josephus, who wrote more than a century later."
+  cites: ["josephus-antiquities|14.4.4", "tacitus-histories|5.9", "strabo|16.2.40"]
+written:
+  label: Between about 135 and 63 BCE
+  short: "First Maccabees was written after Simon died, while Rome still looked like a good friend. The later scenes come from Josephus, a Jewish historian of the first century CE."
+  settings:
+    - { voice: scholars, title: "Near the rulers it praises", text: "The book admires Judah, Simon and their brothers. It ends just as Simon’s son takes over. The writer probably lived in Judea while this family ruled it.", cites: ["1-maccabees|1 Macc 14:41-43", "jewish-encyclopedia|Maccabees, Books of"] }
+    - { voice: jewish, title: "A Hebrew book that Jews did not keep", text: "It was written in Hebrew, but the Hebrew is lost. Jews did not make it part of their Bible. It survives in Greek, because Christians copied it.", cites: ["jewish-encyclopedia|Maccabees, Books of"] }
+  clues:
+    - { title: The Romans are heroes, text: "The book praises the Romans as strong and loyal. A Jewish writer would hardly say so after 63 BCE, when a Roman army broke into the Temple.", cites: ["1-maccabees|1 Macc 8:1-16", "jewish-encyclopedia|Maccabees, Books of"] }
+    - { title: It knows about the next ruler, text: "The last lines mention the deeds of Simon’s son John as something already written down. So the book cannot be older than his time.", cites: ["1-maccabees|1 Macc 16:23-24"] }
+  caution: "Scholars still argue whether it was finished early or late in this period."
+timeline:
+  line: "The story covers more than 130 years. First Maccabees was written in the middle of it."
+  band: { from: -135, to: -63, label: 1 Maccabees is written }
+  set:
+    - { title: "From the treaty to Mariamne’s death", from: -161, to: -29, when: "161 to 29 BCE", voice: scholars, text: "Greek and Roman dates let historians place most of these events to the year.", cites: ["josephus-antiquities|14.4.3", "ameling-2018"] }
+  written:
+    - { title: "First Maccabees", from: -135, to: -63, when: "Between about 135 and 63 BCE", voice: scholars, guess: true, text: "A writer in Judea tells how the Maccabees won.", cites: ["jewish-encyclopedia|Maccabees, Books of"] }
+cast:
+  - id: josephus
+    voice: jewish
+    name: "Josephus"
+    when: "About 75–94 CE"
+    line: "A Jewish priest who fought against Rome, was captured, and then lived in the city of Rome. He is our main source. He was proud that he came from the Maccabee family himself."
+    works: [josephus]
+    entries:
+      - { title: "Jewish Antiquities", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "Josephus tells his people’s whole history to Greek and Roman readers.", cites: ["josephus-antiquities|14.4.5"] }
+  - id: psalms-of-solomon
+    voice: jewish
+    name: "The Psalms of Solomon"
+    when: "About 60–30 BCE"
+    line: "Eighteen Jewish poems by people who lived through Pompey’s attack or soon after it. King Solomon did not write them. They blame the Jewish rulers."
+    works: [psalms-of-solomon]
+    entries:
+      - { title: "The Psalms of Solomon", from: -60, to: -30, when: "About 60–30 BCE", guess: true, works: [psalms-of-solomon], text: "Poems of shock and prayer. They never name Pompey, but the man they describe fits him.", cites: ["psalms-of-solomon|2:25-32"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–550 CE"
+    line: "Teachers of Jewish law. Their stories about the Maccabee kings are short, and were written down hundreds of years later in the Talmud."
+    entries:
+      - { title: "The Babylonian Talmud", from: 450, to: 550, when: "About 500 CE", guess: true, text: "The rabbis tell of a treaty with Rome, a pig on a wall, and a girl on a roof.", cites: ["talmud-bavli|Avodah Zarah 8b:5-8", "talmud-bavli|Sotah 49b:8-10"] }
+  - id: romans
+    voice: neighbors
+    name: "Greek and Roman writers"
+    when: "59 BCE–about 230 CE"
+    line: "Rome’s own side of the story. Some of them admired Jewish loyalty to God. Others despised it."
+    works: [tacitus, cassius-dio]
+    entries:
+      - { title: "Cicero’s speech", from: -59, to: -59, when: "59 BCE", text: "A Roman lawyer mentions Pompey in the Temple, only four years after it happened.", cites: ["cicero-flaccus|67-68"] }
+      - { title: "Strabo", from: -7, to: 23, when: "About the time of Jesus", guess: true, text: "A Greek writer describes the lands of the world, and how Pompey took Jerusalem.", cites: ["strabo|16.2.40"] }
+      - { title: "Tacitus", from: 100, to: 110, when: "About 105 CE", works: [tacitus], text: "A Roman historian who disliked Jews tells how his people came to rule them.", cites: ["tacitus-histories|5.8"] }
+      - { title: "Cassius Dio", from: 200, to: 230, when: "About 220 CE", works: [cassius-dio], text: "A senator writes the history of Rome in Greek.", cites: ["cassius-dio|37.16"] }
+  - id: christians
+    voice: christian
+    name: "The New Testament"
+    when: "About 60–100 CE"
+    line: "The first Christians lived in the world this story made. King Herod, a Roman governor and the feast of Hanukkah are all in their books."
+    entries:
+      - { title: "The Gospels", from: 70, to: 100, when: "About 70–100 CE", guess: true, text: "Matthew begins the life of Jesus under King Herod.", cites: ["matthew|Matt 2:1-2"] }
+      - { title: "The Letter to the Hebrews", from: 60, to: 95, when: "About 60–95 CE", guess: true, text: "An unknown Christian explains Jesus through the rooms of the Temple.", cites: ["hebrews|Heb 9:7"] }
+  - id: scholars
+    voice: scholars
+    name: "Historians today"
+    when: "20th–21st century"
+    line: "They compare Josephus with Roman writers, and with coins."
+    entries:
+      - { title: "The argument about the treaty", from: 1900, to: 2020, when: "20th–21st century", text: "Was it a full alliance, or only a polite friendship?", cites: ["ameling-2018"] }
+scenes:
+  - title: Two men travel to Rome
+    text: "Judah the Maccabee leads a Jewish revolt against the Greek king of Syria. He hears about the Romans. They are strong, they keep faith with their friends, and none of them wears a crown. So he sends two men, Eupolemus and Jason, on the very long journey to Rome. The senate, the council that rules there, agrees to a treaty. If one people is attacked, the other will help, as far as the moment allows. The words are cut into bronze."
+    place: rome
+    where: "Rome, across the sea from Judea. In 161 BCE it is not yet an empire with an emperor."
+    cites: ["1-maccabees|1 Macc 8:1-16", "1-maccabees|1 Macc 8:17-22", "1-maccabees|1 Macc 8:23-28"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: The first of its kind, works: [josephus], text: "Josephus copies out the agreement for his Roman readers. The Romans will help the Jews “as far as they are able.” This was the first league that the two peoples ever made, he says. He knows how the friendship will end. By the time he writes, a Roman army has burned Jerusalem.", cites: ["josephus-antiquities|12.10.6"], matters: "He reminds the Romans that they once gave the Jews their word." }
+      - { voice: jewish, teller: rabbis, title: The ally with the scroll, text: "The Talmud says that Rome fought the Greeks thirty-two times and could not win. Then it joined with the Jews, and won. Rome sends the Greeks a riddle about jewels: which stone should lie under which? At the top of the pile is a Torah scroll. We have the Torah with us, say the Romans, so give in.", cites: ["talmud-bavli|Avodah Zarah 8b:5-8"], matters: "In 1 Maccabees the small people needs Rome. Here Rome needs the small people.", more: { about: "how long it lasted", telling: ["The two sides also make a bargain in this story. If the king comes from one people, the governors will come from the other.", "Rome keeps its word for twenty-six years. After that it makes the Jews its subjects."], cites: ["talmud-bavli|Avodah Zarah 8b:5-8"] } }
+      - { voice: scholars, teller: scholars, title: Was it a real treaty?, text: "Linda Zollschan, a historian, argues that Rome promised only friendship, and no soldiers. Walter Ameling reviewed her book and is not convinced. The text speaks of military help, he says, so it was a kind of alliance, even without the full ceremony. Either way, no Roman army ever came to help Judah.", cites: ["ameling-2018", "1-maccabees|1 Macc 8:23-28"], matters: "A promise can be real and still change little for the people who hold it." }
+    brief:
+      - { teller: psalms-of-solomon, text: "The poems say nothing of a treaty. For them the Romans come only as enemies." }
+      - { teller: romans, text: "The Roman writers in this story do not mention the treaty with Judah." }
+      - { teller: christians, text: "The New Testament does not tell of it. But many Christians have it in their Bibles, in 1 Maccabees." }
+  - title: Free at last
+    text: "Judah falls in battle. Years later his brother Simon wins what Judah fought for. The Syrian king stops asking for taxes, and people begin to date their contracts “in the first year of Simon.” The last enemy soldiers in Jerusalem are starved out of their fort. The people walk in with palm branches and harps. They make Simon their leader and high priest “forever, until there should arise a faithful prophet.” Rome renews its friendship, and he sends it a great gold shield."
+    place: jerusalem
+    where: "Jerusalem, in about 142 to 140 BCE."
+    cites: ["1-maccabees|1 Macc 13:41-42", "1-maccabees|1 Macc 13:49-52", "1-maccabees|1 Macc 14:41-43", "1-maccabees|1 Macc 14:24"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: The first crown, works: [josephus], text: "Simon never calls himself king. His grandson Aristobulus does. Josephus says he was the first to put on a crown, after more than four hundred years without a Jewish king. To be sure of it he locks up his brothers. His mother has a claim to rule, so he puts her in prison, and she starves to death.", cites: ["josephus-antiquities|13.11.1"], matters: "The family that fought a cruel king now has cruel kings of its own.", more: { about: "the neighbors who had to become Jews", telling: ["Simon’s son John conquers Idumea, the land to the south. Its people may stay if they are circumcised and keep Jewish law. They agree. From then on, says Josephus, they were “no other than Jews.”", "One family from Idumea will matter very much. It is the family of Herod."], cites: ["josephus-antiquities|13.9.1"] } }
+      - { voice: jewish, teller: psalms-of-solomon, title: A throne that was not theirs, works: [psalms-of-solomon], text: "God promised the throne to King David’s family forever, says one of these poems. It speaks of sinners who rose up and took by force what God had not promised them. They set up a kingdom, and laid David’s throne waste in their pride. It seems to mean the Maccabees, who came from a family of priests.", cites: ["psalms-of-solomon|17:4-9"], matters: "First Maccabees sees heroes. These Jewish poets see thieves." }
+      - { voice: neighbors, teller: romans, title: While Rome was far away, works: [tacitus], text: "Tacitus, a Roman historian, explains it without heroes. The Greek kingdom was weak. The Parthians, the great power in the east, were not yet strong. The Romans were still far off. So the Jews chose kings for themselves. Those kings, he says, drove out their own people and killed brothers, wives and parents.", cites: ["tacitus-histories|5.8"], matters: "For Tacitus the freedom was a gap between two empires, and it had to close." }
+      - { voice: christian, teller: christians, title: Palm branches again, text: "John’s Gospel shows Jesus in the Temple in winter, at the feast of Dedication. That is Hanukkah, the feast that the Maccabees began. Later a crowd meets him outside Jerusalem with palm branches, and calls him the king of Israel. People had carried palms for Simon too.", cites: ["john|John 10:22-23", "john|John 12:12-13", "1-maccabees|1 Macc 13:51"], matters: "Two hundred years later, people still knew how to greet someone who would set them free." }
+    brief:
+      - { teller: rabbis, text: "The Talmud has a rule about this family that shows no love: anyone who says he comes from the Hasmonean kings, as they call the Maccabees, is a slave.", cites: ["talmud-bavli|Kiddushin 70b:5-9"] }
+      - { teller: scholars, text: "“Until there should arise a faithful prophet” sounds like a compromise. Some people at the time may have doubted that this family should rule." }
+  - title: Two brothers
+    text: "No Bible tells this part. Josephus does. The queen of Judea dies, and her two sons fight. Hyrcanus is the elder, and gives way. The brothers swear peace in the Temple and hug in front of the crowd. But Antipater, a rich man from Idumea, talks Hyrcanus into trying again. He comes back with the king of the Arabs and fifty thousand men. His brother Aristobulus is shut inside the Temple walls with the priests. It is almost Passover."
+    place: jerusalem
+    where: "Jerusalem and its Temple, from about 67 to 65 BCE."
+    cites: ["josephus-antiquities|14.1.2", "josephus-antiquities|14.2.1"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: The man who would not curse, works: [josephus], text: "Outside the walls is Onias, a good man whose prayer once brought rain. The soldiers want him to curse the people inside. He refuses. They force him to speak. God, he says, those who stand with me are your people, and those inside are your priests. Do not listen to either side against the other. They stone him to death.", cites: ["josephus-antiquities|14.2.1"], matters: "Josephus needs only one man to show what the war is doing to everybody." }
+      - { voice: jewish, teller: rabbis, title: The pig on the wall, text: "Each day the people inside lower a box of coins. The people outside send up animals for the Temple service. An old man says: as long as they serve in the Temple, you will never beat them. So the next day a pig goes up instead. Halfway, it digs its hooves into the wall, and the whole land shakes.", cites: ["talmud-bavli|Sotah 49b:8-10"], matters: "A pig may not be eaten or offered in Jewish law. For the rabbis this trick was the moment when the war touched God’s own house.", more: { about: "the curse that followed", telling: ["The old man had given his advice in “Greek wisdom,” so that only some would understand it.", "When the sages saw the pig, they cursed anyone who raises pigs, and anyone who teaches his son Greek wisdom. The Talmud tells the story to explain those two rules."], cites: ["talmud-bavli|Sotah 49b:8-10"] } }
+      - { voice: scholars, teller: scholars, title: The same siege told twice, theory: "One memory that grew in two ways", text: "In Josephus the people inside also pay for animals: a thousand silver coins each, let down over the wall. The men outside take the money and send nothing. A storm then ruins the crops. In the Talmud a pig comes up, and the earth shakes. Both know the coins, the wall, the cheating and the disaster.", cites: ["josephus-antiquities|14.2.2", "talmud-bavli|Sotah 49b:8-10"], matters: "Two stories written centuries apart agree on the shame of it: the war stopped a holy day." }
+    brief:
+      - { teller: psalms-of-solomon, text: "They say that the rulers of Jerusalem left no sin undone, and acted worse than other nations.", cites: ["psalms-of-solomon|8:14-21"] }
+      - { teller: romans, text: "Strabo, a Greek writer, needs only one line. While the brothers were arguing over the kingdom, Pompey came.", cites: ["strabo|16.2.40"] }
+      - { teller: christians, text: "The New Testament does not speak of the two brothers." }
+  - title: Asking Rome to choose
+    text: "This too comes from Josephus. The Roman general Pompey is in Damascus, and both brothers go to him. Hyrcanus says that he is the elder. Aristobulus says that his brother is too weak to rule. A third group says that the people want no king at all, only priests. Pompey puts off his answer. Then Aristobulus’s men shut the Temple gates against him. Hyrcanus’s side lets the Romans into the city, and they begin to build a ramp."
+    place: damascus
+    where: "Damascus in Syria, where the brothers plead, and then Jerusalem, in 63 BCE."
+    cites: ["josephus-antiquities|14.3.2", "josephus-antiquities|14.4.2"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: The ramp and the Sabbath, works: [josephus], text: "Jews rest on the seventh day. Their law lets them fight on it if they are attacked, but not if the enemy is only building. The Romans notice. On every Sabbath they shoot nothing, and make the ramp higher. After three months the wall breaks. Inside, the priests go on with the service while soldiers cut them down.", cites: ["josephus-antiquities|14.4.2", "josephus-antiquities|14.4.3"], matters: "Josephus wants his readers to see loyalty here, and not foolishness.", more: { about: "the golden vine", telling: ["Before the war Aristobulus had sent Pompey a present: a vine made of gold, worth five hundred talents. That was a fortune.", "Strabo saw it later in Rome, in the temple of the god Jupiter. The writing on it named Aristobulus’s father: “The gift of Alexander, the king of the Jews.”"], cites: ["josephus-antiquities|14.3.1"] } }
+      - { voice: jewish, teller: psalms-of-solomon, title: They opened the gates, works: [psalms-of-solomon], text: "God brought a man from the end of the earth, says one poem. The princes of the land went out to meet him with joy. Come in, they said, come in peace. They made the road smooth and opened the gates. He walked in like a father into his sons’ house. Then he took the towers, and killed the leaders.", cites: ["psalms-of-solomon|8:14-21"], matters: "The enemy did not have to break in. The poet cannot forget who invited him." }
+      - { voice: neighbors, teller: romans, title: The day of Saturn, works: [cassius-dio], text: "Cassius Dio, a Roman senator, tells it the same way as Josephus. The Temple was high and strong. If its defenders had fought every day alike, Pompey could not have taken it. But they rested on the day of Saturn, our Saturday. The Romans learned of it, and attacked hardest on those days.", cites: ["cassius-dio|37.16"], matters: "Dio calls this rest superstition. He also shows that it was the only reason Rome won.", more: { about: "which day the city fell", telling: ["Dio says that it fell on a Sabbath. Strabo and Josephus say that it was a fast day.", "Strabo may have mixed up the two. He says that Jews do no work on the fast, and that Pompey waited for it."], cites: ["cassius-dio|37.16", "strabo|16.2.40", "josephus-antiquities|14.4.3"] } }
+    brief:
+      - { teller: rabbis, text: "They do not name Pompey. They say only that Rome kept faith for twenty-six years, and then made Israel its subjects.", cites: ["talmud-bavli|Avodah Zarah 8b:5-8"] }
+      - { teller: christians, text: "The New Testament does not tell of Pompey. In its time Roman rule is simply a fact of life." }
+      - { teller: scholars, text: "Josephus names his witnesses for the siege. They are three writers who were not Jews: Strabo, Nicolaus and Livy." }
+  - title: The empty room
+    text: "Josephus counts twelve thousand Jews dead. Then Pompey does what no foreigner may do. He walks into the Temple, and into the inner room, the Holy of Holies. Only the high priest may enter it, on one day a year. Pompey sees the golden table, the lampstand, and a great treasure of sacred money. He takes nothing. The next day he orders the priests to clean the Temple and go on with the service. Hyrcanus is high priest again. The country now pays taxes to Rome."
+    place: jerusalem
+    where: "The Temple in Jerusalem, 63 BCE."
+    cites: ["josephus-antiquities|14.4.4", "hebrews|Heb 9:7"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: How we lost our freedom, works: [josephus], text: "Josephus stops to say whose fault it was. It was Hyrcanus and Aristobulus, he writes, because they fought each other. “We lost our liberty, and became subject to the Romans.” Pompey takes away the cities that the Jews had conquered. He takes Aristobulus to Rome in chains, with his children.", cites: ["josephus-antiquities|14.4.5"], matters: "Notice the “we.” More than a hundred years later, it still hurts him." }
+      - { voice: jewish, teller: psalms-of-solomon, title: The dragon dies in Egypt, works: [psalms-of-solomon], text: "The poet prays that God will not wait too long to punish the proud “dragon.” He did not have to wait, he says. He saw the man killed by the mountains of Egypt. His body rolled in the waves, and nobody buried him. He had said: I will be lord of land and sea. He forgot that he was only human.", cites: ["psalms-of-solomon|2:25-32"], matters: "Pompey was murdered on the coast of Egypt in 48 BCE. That is how we know whom the poem means." }
+      - { voice: neighbors, teller: romans, title: Nothing inside, works: [tacitus], text: "Romans filled their temples with statues. What did the Jews keep in theirs? The Roman historian Tacitus says that after Pompey everybody knew: the place was empty. There was no image of any god, and no secret to tell. Tacitus had also passed on an ugly story, that Jews kept the statue of an animal in there. His own report shows that it was false.", cites: ["tacitus-histories|5.9", "tacitus-histories|5.4"], matters: "A room without a statue made no sense to Rome. For Jews it was the whole point.", more: { about: "why he took nothing", telling: ["The Roman lawyer Cicero spoke about it four years later. Pompey touched nothing, he said, but not out of respect for the Jews’ religion. He was careful about his own good name.", "Josephus is kinder. He thinks Pompey acted out of respect for God. Cassius Dio, a later Roman historian, disagrees with both, and says that all the wealth was plundered."], cites: ["cicero-flaccus|67-68", "josephus-antiquities|14.4.4", "cassius-dio|37.16"] } }
+      - { voice: christian, teller: christians, title: The torn curtain, text: "A curtain hung in front of the inner room. In Mark’s Gospel it tears from top to bottom at the moment when Jesus dies. The Letter to the Hebrews explains what this meant to Christians. The high priest went in once a year, with blood, for the people’s sins. Jesus has opened the way for everyone.", cites: ["mark|Mark 15:37-38", "hebrews|Heb 9:7", "hebrews|Heb 10:19-20"], matters: "Pompey went in by force. For these writers, God himself opens the room." }
+    brief:
+      - { teller: rabbis, text: "The Talmud has no story of Pompey in the Temple. It keeps one like it for Titus, the Roman who burned the building.", cites: ["talmud-bavli|Gittin 56b:8"] }
+      - { teller: scholars, text: "The poems, Josephus, Cicero and Tacitus tell of this day from opposite sides. It is one of the best known days in ancient Jewish history." }
+  - title: A king chosen in Rome
+    text: "Josephus goes on. Aristobulus’s son Antigonus comes back with the Parthians, Rome’s great enemy in the east. He has old Hyrcanus’s ears cut off, because a man with a wound like that may not be high priest. Herod, the son of Antipater, escapes to Rome. He wants to ask for help for his bride’s brother. The senate makes Herod himself king of the Jews. Three years later he takes Jerusalem with a Roman army. The rule of the Maccabees is over."
+    place: rome
+    where: "Rome, 40 BCE, and then Jerusalem, 37 BCE."
+    cites: ["josephus-antiquities|14.13.10", "josephus-antiquities|14.14.4", "josephus-antiquities|14.14.5", "josephus-antiquities|14.16.4"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: King of a desert, works: [josephus], text: "Herod leaves the senate walking between Mark Antony and Octavian, the two strongest men in Rome. But when Jerusalem falls, he has to fight his own helpers. The Roman soldiers rush to look at the holy things in the Temple. Herod holds them back, even by force. Will you leave me king of a desert? he asks their general. He pays them all himself to go away.", cites: ["josephus-antiquities|14.14.5", "josephus-antiquities|14.16.3"], matters: "Rome made him king. On his first day he had to protect his people from Rome." }
+      - { voice: jewish, teller: rabbis, title: The slave who became king, text: "In the Talmud Herod is a slave of the Hasmoneans, the family of the Maccabees. One day he hears a voice from heaven: any slave who rebels now will succeed. So he rises up, and kills all his masters. Later he asks who teaches that a king must be “from among your brothers.” The sages do. He kills them too, except one.", cites: ["talmud-bavli|Bava Batra 3b:14", "talmud-bavli|Bava Batra 3b:16"], matters: "Herod was never a slave. The word says what the rabbis thought of his right to rule." }
+      - { voice: neighbors, teller: romans, title: The last Maccabee king, works: [cassius-dio], text: "Cassius Dio, a Roman senator, tells what happened to Antigonus. The Romans tied him to a cross and whipped him, and then killed him. No other king had ever been treated like this by Rome, he says. He also tells that Jewish prisoners asked to be let back into the Temple on the Sabbath, to keep their service. The general said yes.", cites: ["cassius-dio|49.22"], matters: "The first Maccabees sent friends to Rome. The last one was put to death by Romans." }
+      - { voice: christian, teller: christians, title: Another king of the Jews, text: "Matthew’s Gospel opens in the days of King Herod. Wise men come from the east and ask: where is the one who is born king of the Jews? Herod is afraid. He already has that title. At the end of Jesus’s life the Romans write the same words over his cross.", cites: ["matthew|Matt 2:1-3", "matthew|Matt 27:37"], matters: "“King of the Jews” was a title that Rome gave. Matthew’s first readers knew what it cost to claim it without Rome." }
+      - { voice: scholars, teller: scholars, title: A lamp on a coin, text: "Antigonus ruled for only three years, but he left coins. On one side is the menorah, the Temple’s lampstand with seven branches, and “King Antigonus” in Greek. On the other is the table for the holy bread, with his Hebrew name, Mattathias, and his title, high priest. It is one of the few pictures of the menorah made while the Temple stood.", cites: [antigonus-coin], matters: "He had the same name as the father of the first Maccabees. He was asking people to fight for the Temple once more." }
+    brief:
+      - { teller: psalms-of-solomon, text: "One poem says that God punished the family through “a man that was alien to our race.” Readers have thought of Pompey, and of Herod. The poem gives no name.", cites: ["psalms-of-solomon|17:4-9"] }
+  - title: Herod and Mariamne
+    text: "Josephus tells how the family ended. Herod has married Mariamne. She is a granddaughter of Hyrcanus and of Aristobulus too, so many Jews see their old kings in her. Herod loves her and fears her family. He makes her young brother high priest, and the crowd cheers too warmly. The boy is drowned in a pool at Jericho. Then Herod has old Hyrcanus killed. At last he believes lies about Mariamne herself, and has her put on trial. She is put to death."
+    place: jericho
+    where: "Jericho, where Herod had a palace with pools, and Jerusalem, from 35 to 29 BCE."
+    cites: ["josephus-antiquities|15.3.3", "josephus-antiquities|15.7.5", "josephus-antiquities|14.14.5"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: Calling her name, works: [josephus], text: "Mariamne’s own mother is afraid for her life, and shouts at her in public. Mariamne does not answer. She walks to her death calmly, and does not even turn pale. Afterward Herod cannot bear it. He gives feasts to forget her. He tells his servants to call Mariamne, as if she were still alive and could hear.", cites: ["josephus-antiquities|15.7.5", "josephus-antiquities|15.7.7"], matters: "Josephus gives her the courage of the first Maccabees, and Herod the punishment." }
+      - { voice: jewish, teller: psalms-of-solomon, title: Send us another king, works: [psalms-of-solomon], text: "The poet has had enough of all these rulers. He asks God for a different king: a son of David. This king will drive out those who trample Jerusalem. He will rule with justice and wisdom, and will not need to steal. The poem was probably written at about this time.", cites: ["psalms-of-solomon|17:21-25"], matters: "This is one of the oldest Jewish prayers for a messiah, a king sent by God. Bad kings made people long for him." }
+      - { voice: jewish, teller: rabbis, title: The girl on the roof, text: "The Talmud does not name her. Herod kills the whole family except one young girl, whom he wants to marry. She climbs onto the roof and calls out: if anyone says that he comes from the house of the Hasmoneans, he is a slave. I am the only one left. Then she falls from the roof and dies.", cites: ["talmud-bavli|Bava Batra 3b:14"], matters: "In Josephus she is a queen who is judged. Here she ends her family’s story herself, and Herod gets no royal bride." }
+      - { voice: christian, teller: christians, title: The children of Bethlehem, text: "In Matthew’s Gospel Herod learns that a new king has been born in Bethlehem. He has all the little boys there killed, up to two years old. Joseph and Mary flee to Egypt with Jesus. No other ancient writer mentions this. It fits what people said of Herod, who had his own sons killed as well.", cites: ["matthew|Matt 2:13-16", "josephus-antiquities|16.11.7"], matters: "Josephus and Matthew both draw a king who is afraid of every child who might replace him." }
+    brief:
+      - { teller: romans, text: "Tacitus writes only that Antony gave Herod the kingdom, and that Augustus, the first emperor, made it larger.", cites: ["tacitus-histories|5.9"] }
+      - { teller: scholars, text: "Herod ruled for over thirty years. His lasting mark was his building, above all a new Temple in Jerusalem." }
+retellings:
+  - voice: jewish
+    title: Our own fault
+    same: "Two brothers fought, and Rome came in."
+    different: "Josephus blames the brothers. The Psalms of Solomon blame the whole family for taking a throne that was not theirs. The rabbis tell of a pig, a slave and a girl on a roof."
+    cites: ["josephus-antiquities|14.4.5", "psalms-of-solomon|17:4-9", "talmud-bavli|Sotah 49b:8-10"]
+  - voice: christian
+    title: The world of Jesus
+    same: "Herod is king, and the Temple stands in Jerusalem."
+    different: "The New Testament does not tell how this came about. It shows Herod as the false king and Jesus as the true one."
+    cites: ["matthew|Matt 2:1-3"]
+  - voice: neighbors
+    from: Greek and Roman writers
+    title: One more country
+    same: "Pompey took the Temple by using the Jews’ day of rest."
+    different: "For them it is a small part of Rome’s rise. They wonder at a god with no statue, and at people who would not fight on Saturday."
+    cites: ["cassius-dio|37.16", "tacitus-histories|5.9"]
+  - voice: scholars
+    title: Between two empires
+    same: "They follow Josephus for most of the events."
+    different: "They ask what the treaty was really worth. They also use coins, on which the kings speak for themselves."
+    cites: ["ameling-2018", antigonus-coin]
+compare:
+  texts:
+    - { voice: jewish, name: "Josephus" }
+    - { voice: jewish, name: "The Psalms of Solomon" }
+    - { voice: jewish, name: "The Talmud" }
+    - { voice: neighbors, from: Greek and Roman writers, name: "Greek and Roman writers" }
+  rows:
+    - label: How Rome came in
+      cells:
+        - { text: "Both brothers asked Pompey to decide between them.", cites: ["josephus-antiquities|14.3.2"] }
+        - { text: "God brought him, and the leaders opened the gates.", cites: ["psalms-of-solomon|8:14-21"] }
+        - { text: "As an ally who kept faith for twenty-six years, and then stopped.", cites: ["talmud-bavli|Avodah Zarah 8b:5-8"] }
+        - { text: "By conquest, while the brothers were arguing.", cites: ["tacitus-histories|5.9", "strabo|16.2.40"] }
+    - label: Who is to blame
+      cells:
+        - { text: "Hyrcanus and Aristobulus, for fighting each other.", cites: ["josephus-antiquities|14.4.5"] }
+        - { text: "The whole ruling family, and the sins of the people.", cites: ["psalms-of-solomon|17:4-9"] }
+        - { text: "Those who sent up the pig, and the old man who told them how to win.", cites: ["talmud-bavli|Sotah 49b:8-10"] }
+        - { text: "Nobody. Kings of one family quarreled, and Rome took over the east.", cites: ["justin|40.2"] }
+    - label: What Pompey did in the Temple
+      cells:
+        - { text: "He looked, and touched nothing.", cites: ["josephus-antiquities|14.4.4"] }
+        - { text: "The proud “dragon” treated Jerusalem with contempt.", cites: ["psalms-of-solomon|2:25-32"] }
+        - { text: "It does not name him.", cites: ["talmud-bavli|Avodah Zarah 8b:5-8"] }
+        - { text: "He touched nothing, says Cicero. He took all the wealth, says Dio.", cites: ["cicero-flaccus|67-68", "cassius-dio|37.16"] }
+    - label: Who should be king
+      cells:
+        - { text: "The Maccabees lost their right by quarreling. Herod was a man of no great family.", cites: ["josephus-antiquities|14.16.4"] }
+        - { text: "Only a son of David.", cites: ["psalms-of-solomon|17:21-25"] }
+        - { text: "One “from among your brothers.” Herod is a slave.", cites: ["talmud-bavli|Bava Batra 3b:14", "talmud-bavli|Bava Batra 3b:16"] }
+        - { text: "Whoever Rome chooses.", cites: ["tacitus-histories|5.9"] }
+fuller:
+  teller: psalms-of-solomon
+  voice: jewish
+  title: "The poets’ story, start to finish"
+  intro: "The Psalms of Solomon are prayers, and tell no story in order. But put together, they give the whole story as some Jews in Jerusalem saw it at the time. They were sure that God was punishing sin. That is their own claim, made about their own leaders."
+  parts:
+    - { title: "The stolen throne", text: "God chose David as king, and swore that his family would rule forever. Then sinners rose up. They took by force what was not promised to them, and were proud of their crown.", cites: ["psalms-of-solomon|17:4-9"] }
+    - { title: "A city drunk with sin", text: "The leaders left no sin undone. They treated the holy offerings like common meat. So God gave them strong wine to drink, and they lost their way.", cites: ["psalms-of-solomon|8:14-21"] }
+    - { title: "The man from the end of the earth", text: "God brought a mighty man from far away. The princes welcomed him, and opened the gates. He came in like a father. Then he took the towers, and shed blood in the city.", cites: ["psalms-of-solomon|8:14-21"] }
+    - { title: "The end of the dragon", text: "Lord, do not wait, the poet prays. And God showed him the proud man dead by the sea in Egypt, with nobody to bury him. He had wanted to be lord of land and sea.", cites: ["psalms-of-solomon|2:25-32"] }
+    - { title: "The king who is still to come", text: "Now look, Lord, and raise up a king for us, a son of David. Give him strength. Let him make Jerusalem clean from the nations that trample it.", cites: ["psalms-of-solomon|17:21-25"] }
+debates:
+  - question: "What did Rome promise Judah?"
+    short: "First Maccabees quotes a treaty. Historians argue about what it was worth."
+    sides:
+      - { voice: scholars, title: "Friendship, and no more", text: "Linda Zollschan argues that the senate declared the Jews free, and called them friends of Rome. That was an honor. It did not oblige any Roman to fight.", cites: ["ameling-2018"] }
+      - { voice: scholars, title: "A real alliance", text: "Walter Ameling answers that the text never uses the word friendship. It speaks of help in war. The senate could agree to that by a simple vote.", cites: ["ameling-2018", "1-maccabees|1 Macc 8:23-28"] }
+  - question: "Who lost the country’s freedom?"
+    short: "Every teller points at someone else."
+    sides:
+      - { voice: jewish, title: "The two brothers", text: "Josephus says it plainly. The misery came because Hyrcanus and Aristobulus fought each other.", cites: ["josephus-antiquities|14.4.5"] }
+      - { voice: jewish, title: "The whole royal family", text: "The Psalms of Solomon go further back. Priests should never have made themselves kings. God used a foreigner to bring them down.", cites: ["psalms-of-solomon|17:4-9"] }
+      - { voice: neighbors, title: "It was happening everywhere", text: "Justin, a Roman writer, looks at the whole map. All over the east, kings of the same blood quarreled, and one country after another came under Rome.", cites: ["justin|40.2"] }
+remember:
+  - "The Maccabees made a treaty with Rome in 161 BCE, when Rome was far away."
+  - "In 63 BCE two brothers from that family asked the Roman general Pompey to choose between them. He took Jerusalem, and the country lost its freedom."
+  - "Rome made Herod king. He married Mariamne, the last great princess of the Maccabees, and had her killed."
+check:
+  - { q: "How did the Romans use the Sabbath in the siege?", a: "The defenders would fight on the Sabbath only if they were attacked. So the Romans did not attack. They used the day to build their ramp." }
+  - { q: "What surprised the Romans about the inner room of the Temple?", a: "It had no statue. Their own temples were built around an image of a god." }
+  - { q: "Why did some Jews say that the Maccabees should not be kings?", a: "God had promised the throne to the family of David. The Maccabees were priests." }
+next: "Herod wants to be remembered. He tears down the old Temple and builds a far greater one. Less than a hundred years later, a Roman army stands around it."

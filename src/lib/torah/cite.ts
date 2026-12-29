@@ -137,6 +137,11 @@ const SHORT: Record<string, string> = {
   "al-hanissim": "Prayer “For the miracles,”", "pesikta-rabbati": "Pesikta Rabbati", "golinkin-dreidel": "Golinkin, The Origin of the Dreidel",
   "kuntillet-ajrud": "Kuntillet Ajrud inscriptions", "khirbet-el-qom": "Khirbet el-Qom tomb inscription", "elephantine-papyri": "Elephantine papers",
   "aten-hymn": "Great Hymn to the Aten", "mishneh-torah": "Maimonides, Mishneh Torah,",
+  "psalms-of-solomon": "Psalms of Solomon", "strabo": "Strabo, Geography", "cicero-flaccus": "Cicero, For Flaccus", "justin": "Justin, history of the world,",
+  "suetonius": "Suetonius,", "sulpicius-severus": "Sulpicius Severus, Chronicle", "eusebius": "Eusebius, Church History", "eutychius": "Eutychius,",
+  "musnad-ahmad": "Musnad Ahmad", "temple-warning": "Warning stone from the Temple", "trumpeting-place": "The “place of trumpeting” stone", "antigonus-coin": "Menorah coin of King Antigonus",
+  "judaea-capta": "“Judea captured” coins", "ameling-2018": "Ameling, review of Zollschan’s Rome and Judaea", "lendering-siege": "Lendering, on the destruction of Jerusalem", "iaa-2011": "Israel Antiquities Authority, 2011",
+  "cassius-dio": "Cassius Dio, Roman History", "arch-of-titus": "Arch of Titus",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

@@ -468,3 +468,35 @@
     - "Polybius was taken to Rome as a hostage and came to know its leaders. He wrote forty books on how Rome won its power. Five are complete, and pieces of the others are left."
     - "He was a grown man when Antiochus the Fourth was king, and he knew people who had met him."
   cites: ["polybius|26.1", "polybius|31.11"]
+- id: "jewish-war"
+  name: "The Jewish War"
+  who: "Josephus, a Jewish priest and commander"
+  when: "About 75–79 CE"
+  about:
+    - "The history of the Jewish revolt against Rome, which ended with the fall of Jerusalem in 70 CE. Josephus fought in it, was captured, and watched the siege from the Roman side."
+    - "He wrote it in Rome, with help from the emperor’s family. It is the best report we have. It also makes that family look good."
+  cites: ["josephus-wars|6.4.5"]
+- id: "psalms-of-solomon"
+  name: "The Psalms of Solomon"
+  who: "Unknown Jewish poets in Jerusalem"
+  when: "About 60–30 BCE"
+  about:
+    - "Eighteen poems, much like the Psalms in the Bible. They are not by King Solomon. Some of them speak of a foreign conqueror, who is almost certainly the Roman general Pompey."
+    - "The seventeenth asks God for a king from the family of David. It is one of the oldest Jewish prayers of this kind. The poems survive in Greek and Syriac."
+  cites: ["psalms-of-solomon|17:21-25"]
+- id: "tacitus"
+  name: "The Histories of Tacitus"
+  who: "Tacitus, a Roman senator"
+  when: "About 105 CE"
+  about:
+    - "A history of Rome in the years 69 to 96 CE. Only the first part survives. It breaks off during the siege of Jerusalem."
+    - "Before the siege Tacitus describes the Jews. He is hostile, and repeats false stories about them. He also records facts that nobody else gives."
+  cites: ["tacitus-histories|5.8"]
+- id: "cassius-dio"
+  name: "The Roman History of Cassius Dio"
+  who: "Cassius Dio, a Roman senator"
+  when: "About 220 CE"
+  about:
+    - "A history of Rome in eighty books, written in Greek. It begins with the city’s legends and ends in Dio’s own lifetime."
+    - "Many of the books are lost. For the siege of Jerusalem we have only a shorter version, made about eight hundred years later."
+  cites: ["cassius-dio|65.7"]

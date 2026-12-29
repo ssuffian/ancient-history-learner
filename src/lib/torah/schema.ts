@@ -309,6 +309,26 @@ const Gap = z.object({
 });
 export type Gap = z.infer<typeof Gap>;
 /** The chart of everyone's lives, from Adam to today. */
+const Corner = z.tuple([z.number(), z.number()]);
+/** A people or a state on the places map. Its shapes are drawn by scripts/build-territories.mjs. */
+export const Territory = z.object({
+  id: z.string(), name: z.string(), kind: z.enum(["state", "people"]), hue: z.number().min(0).max(360),
+  people: z.string().optional(),
+  text: z.string(),
+  stories: z.array(z.string()).default([]),
+  cites: Cites,
+  /** Names in the Cliopatria dataset, with our own first and last year where history is better known. */
+  borders: z.array(z.union([z.string(), z.object({ name: z.string(), from: Year.optional(), to: Year.optional() })])).optional(), from: Year.optional(), until: Year.optional(),
+  /** Our own rough shapes, as longitude and latitude. */
+  drawn: z.array(z.object({ from: Year, to: Year, rings: z.array(z.array(Corner).min(3)).min(1) })).optional(),
+}).refine((t) => !t.borders !== !t.drawn, "give either borders or drawn");
+export type Territory = z.infer<typeof Territory>;
+export const Territories = z.object({
+  moments: z.array(z.object({ year: Year, title: z.string(), text: z.string(), story: z.string().optional() })),
+  territories: z.array(Territory),
+});
+export type Territories = z.infer<typeof Territories>;
+
 export const Timeline = z.object({
   seam: z.object({ title: z.string(), text: z.string(), cites: Cites }),
   clues: z.array(Clue),
@@ -326,6 +346,7 @@ export type Timeline = z.infer<typeof Timeline>;
 
 export interface Torah {
   timeline?: Timeline;
+  map?: Territories;
   podcasts: Podcast[];
   works: Work[];
   glossary: Word[];

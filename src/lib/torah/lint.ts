@@ -29,6 +29,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
       for (const x of list) yield { owner: `timeline ${kind} "${x.id}"`, cites: x.cites };
     for (const w of works) yield { owner: `timeline work "${w.title}"`, cites: w.cites };
   }
+  for (const x of t.map?.territories ?? []) yield { owner: `map "${x.id}"`, cites: x.cites };
   for (const s of t.stories) {
     if (s.status !== "ready") continue;
     const at = `story "${s.id}"`;
@@ -154,6 +155,17 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
       for (const id of p.partners) if (!all.get(id)?.partners.includes(p.id)) err(`timeline "${p.id}" lists partner "${id}" but not the reverse`);
       if (p.from !== undefined && p.to !== undefined && p.from >= p.to) err(`timeline "${p.id}" ends before it starts`);
     }
+  }
+
+  if (t.map) {
+    const told = new Map([...kb.stories.keys(), ...t.stories.map((s) => s.id)].map((id) => [id, true]));
+    unique("map territory", t.map.territories.map((x) => x.id));
+    for (const x of t.map.territories) {
+      need(kb.entities, x.people, `map "${x.id}"`);
+      for (const s of x.stories) need(told, s, `map "${x.id}" story`);
+      for (const d of x.drawn ?? []) if (d.from >= d.to) err(`map "${x.id}" ends before it starts`);
+    }
+    for (const m of t.map.moments) need(told, m.story, `map moment "${m.title}" story`);
   }
 
   const orders = new Set<number>();

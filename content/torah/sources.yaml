@@ -274,6 +274,14 @@ about:
     about: "The Hebrew Bible in Greek, translated by Jews in Egypt and nearby between about 250 and 100 BCE. It was the Bible of the first Christians. It is also called the Septuagint."
   "psalm-151":
     about: "A short song in David’s voice. It is in the Greek Bible and in one of the Dead Sea Scrolls, but not in most Bibles today."
+  "cliopatria-2025":
+    about: "An open collection of maps, made by a team of historians, of the states of the world from 3400 BCE to today. The team drew them from many historical atlases and books."
+  "al-yahudu-tablets":
+    about: "Clay business records from villages in Iraq where people from Judah were settled after Babylon took them away. One village was called Judahtown."
+  "kurkh-monolith":
+    about: "A stone on which King Shalmaneser of Assyria describes his wars. It names Ahab of Israel and Gindibu the Arab among his enemies in 853 BCE."
+  "cyrus-cylinder":
+    about: "A clay barrel from Babylon, written for King Cyrus of Persia soon after he took the city in 539 BCE. It says that he sent peoples and their gods back home. It does not name the Jews."
   "iliad":
     about: "The Greek poem about the war at Troy, from about 700 BCE. The Greeks said that its poet was Homer."
   "4qsama":
@@ -753,6 +761,21 @@ passages:
       - { n: "49:4", text: "And the powers of the Lord did everything according as the Lord commanded them, and they passed by all the children of Israel, and the plague came not upon them to destroy from amongst them any soul either of cattle, or man, or dog." }
       - { n: "49:5", text: "And the plague was very grievous in Egypt, and there was no house in Egypt where there was not one dead, and weeping and lamentation." }
       - { n: "49:6", text: "And all Israel was eating the flesh of the paschal lamb, and drinking the wine, and was lauding, and blessing, and giving thanks to the Lord God of their fathers, and was ready to go forth from under the yoke of Egypt, and from the evil bondage." }
+  "josephus-antiquities|12.2.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "12.2.1", text: "When Alexander had reigned twelve years, and after him Ptolemy Soter forty years, Philadelphus then took the kingdom of Egypt, and held it forty years within one. He procured the law to be interpreted […]" }
+  "josephus-antiquities|13.9.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "13.9.1", text: "[…] Hyrcanus took also Dora and Marissa, cities of Idumea, and subdued all the Idumeans; and permitted them to stay in that country, if they would circumcise their genitals, and make use of the laws of the Jews; and they were so desirous of living in the country of their forefathers, that they submitted to the use of circumcision, and of the rest of the Jewish ways of living; at which time therefore this befell them, that they were hereafter no other than Jews." }
+  "josephus-antiquities|18.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "18.1.1", text: "Now Cyrenius, a Roman senator, and one who had gone through other magistracies, and had passed through them till he had been consul, and one who, on other accounts, was of great dignity, came at this time into Syria, with a few others, being sent by Cæsar to be a judge of that nation, and to take an account of their substance. Coponius also, a man of the equestrian order, was sent together with him, to have the supreme power over the Jews. Moreover, Cyrenius came himself into Judea, which was now added to the province of Syria, to take an account of their substance, and to dispose of Archelaus's money; […]" }
   "josephus-antiquities|1.13.1":
     edition: "Translation: William Whiston, 1737 (public domain)."
     link: "https://pseudepigrapha.com/josephus/ant-1.html"

@@ -81,6 +81,8 @@
   --map-water: #cfdadb;
   --map-line: #b3b8ae;
   --map-river: #8fb0b8;
+  --land-l: 0.62;
+  --land-c: 0.14;
 
   --background: var(--limestone);
   --foreground: var(--ink);
@@ -133,6 +135,8 @@
   --map-water: #1a2226;
   --map-line: #4a5156;
   --map-river: #4f7078;
+  --land-l: 0.68;
+  --land-c: 0.12;
 
   --background: var(--basalt-deep);
   --foreground: var(--limestone);

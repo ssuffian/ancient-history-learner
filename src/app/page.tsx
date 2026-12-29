@@ -6,6 +6,7 @@ import { torahPageData } from "@/lib/torah/page-data";
 
 const DOORS = [
   { href: "/calendar", label: "Calendar", text: "This week’s portion and the next holidays, tied to the stories." },
+  { href: "/places", label: "Places", text: "A map you can move through time. Tap a spot to see who was there." },
   { href: "/timeline", label: "Timeline", text: "Adam to today on one chart, with David, Jesus and Muhammad." },
   { href: "/tree", label: "Family tree", text: "Adam to Moses to King David, and how any two are related." },
   { href: "/when-where", label: "When & where", text: "Maps, who was alive, and what else was going on, up to 70 CE." },

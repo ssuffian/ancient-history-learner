@@ -298,6 +298,36 @@ about:
     about: "Wall carvings from the palace of King Sennacherib of Assyria, showing his attack on the city of Lachish in 701 BCE. They are now in the British Museum."
   "ussishkin-1982":
     about: "The archaeologist who dug at Lachish compares what he found with the Assyrian carvings of the battle."
+  "pseudo-philo":
+    about: "A Jewish retelling of the Bible from Adam to King Saul, from about the 1st century CE. It was once thought to be by the philosopher Philo, and nobody knows who really wrote it. It survives only in Latin."
+  "protevangelium":
+    about: "An early Christian book about the birth and childhood of Mary, the mother of Jesus. It was written about 150 CE. It is not in the Bible, but many Christian traditions about Mary’s family come from it."
+  "ibn-kathir":
+    about: "One of the best-known explanations of the Qur’an, by a scholar who lived in Damascus from about 1300 to 1373 CE. He often passes on much older reports."
+  "assyrian-records":
+    about: "The words that the kings of Assyria had written on clay and stone, collected in English in 1927. The passages here are by King Esarhaddon and his son Ashurbanipal, from the 600s BCE."
+  "marduk-prophecy":
+    about: "A Babylonian text in which the god Marduk speaks. Many scholars date it to King Nebuchadnezzar I, about 1100 BCE. The copies we have are later."
+  "hittite-prayers":
+    about: "Prayers and rituals on clay tablets from the capital of the Hittites, in what is now Turkey. King Mursili II ruled in the late 1300s BCE."
+  "miller-roberts-1977":
+    about: "Two scholars compare the story of the captured ark with what the peoples of Iraq wrote when their gods’ statues were carried off."
+  "emanuel-2016":
+    about: "An article that looks for Dagon in what archaeologists have found in the Philistine cities."
+  "majewski-2023":
+    about: "A Polish Bible scholar translates and explains the list of what a good son does, in the story of Aqhat from Ugarit."
+  "maeir-2007":
+    about: "The archaeologist who dug at Gath suggests a new meaning for the Hebrew word that is usually translated “tumors.”"
+  "griffin-2000":
+    about: "A short article in a medical journal. It argues that the sickness in the First Book of Samuel was bubonic plague."
+  "finkelstein-romer-2020":
+    about: "An archaeologist and a Bible scholar, who dug together at Kiriath-jearim, ask when and why the story of the ark was written."
+  "kiriath-jearim-2025":
+    about: "The full report of the dig at Kiriath-jearim, the hill where the Bible says the ark was kept for twenty years."
+  "finkelstein-1993-shiloh":
+    about: "The full report of the dig at Shiloh in the 1980s."
+  "ben-shlomo-2019":
+    about: "An archaeologist goes through everything found in the Philistine cities that tells about their gods and worship."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -1019,3 +1049,259 @@ passages:
   "bukhari|1131":
     note: "Muhammad is reported to have said that the prayer and the fasting God loves most are David’s. David slept half the night, prayed for a third of it, and slept for a sixth. He fasted every other day."
     link: "https://sunnah.com/bukhari:1131"
+  "septuagint|1 Sam 1:11":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA01.htm"
+    lines:
+      - { n: "1:11", text: "And she vowed a vow to the Lord, saying, O Lord God of Sabaoth, if thou wilt indeed look upon the humiliation of thine handmaid, and remember me, and give to thine handmaid a man-child, then will I indeed dedicate him to thee till the day of his death; and he shall drink no wine nor strong drink, and no razor shall come upon his head." }
+  "septuagint|1 Sam 1:14":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA01.htm"
+    lines:
+      - { n: "1:14", text: "And the servant of Heli said to her, How long wilt thou be drunken? take away thy wine from thee, and go out from the presence of the Lord." }
+  "septuagint|1 Sam 1:24-25":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA01.htm"
+    lines:
+      - { n: "1:24", text: "And she went up with him to Selom with a calf of three years old, and loaves, and an ephah of fine flour, and a bottle of wine: and she entered into the house of the Lord in Selom, and the child with them." }
+      - { n: "1:25", text: "And they brought him before the Lord; and his father slew his offering which he offered from year to year to the Lord; and he brought near the child, and slew the calf; and Anna the mother of the child brought him to Heli." }
+  "septuagint|1 Sam 2:9-10":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA02.htm"
+    lines:
+      - { n: "2:9", text: "granting his petition to him that prays; and he blesses the years of the righteous, for by strength cannot man prevail." }
+      - { n: "2:10", text: "The Lord will weaken his adversary; the Lord is holy. Let not the wise man boast in his wisdom, nor let the mighty man boast in his strength, and let not the rich man boast in his wealth; but let him that boasts boast in this, to understand and know the Lord, and to execute judgment and justice in the midst of the earth. The Lord has gone up to the heavens, and has thundered: he will judge the extremities of the earth, and he gives strength to our kings, and will exalt the horn of his Christ. And she left him there before the Lord," }
+  "septuagint|1 Sam 5:6":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA05.htm"
+    lines:
+      - { n: "5:6", text: "And the hand of the Lord was heavy upon Azotus, and he brought evil upon them, and it burst out upon them into the ships, and mice sprang up in the midst of their country, and there was a great and indiscriminate mortality in the city." }
+  "septuagint|1 Sam 5:9":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA05.htm"
+    lines:
+      - { n: "5:9", text: "And it came to pass after it went about to Geth, that the hand of the Lord comes upon the city, a very great confusion; and he smote the men of the city small and great, and smote them in their secret parts: and the Gittites made to themselves images of emerods." }
+  "septuagint|1 Sam 6:1":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA06.htm"
+    lines:
+      - { n: "6:1", text: "And the ark was seven months in the country of the Philistines, and their land brought forth swarms of mice." }
+  "septuagint|1 Sam 6:19":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA06.htm"
+    lines:
+      - { n: "6:19", text: "And the sons of Jechonias were not pleased with the men of Bæthsamys, because they saw the ark of the Lord; and the Lord smote among them seventy men, and fifty thousand men: and the people mourned, because the Lord had inflicted on the people a very great plague." }
+  "josephus-antiquities|5.10.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.10.1", text: "And now upon the ill state of the affairs of the Hebrews, they made war again upon the Philistines. The occasion was this: Eli, the high priest, had two sons, Hophni and Phineas. These sons of Eli were guilty of injustice towards men, and of impiety towards God, and abstained from no sort of wickedness. Some of their gifts they carried off, as belonging to the honorable employment they had; others of them they took away by violence. They also were guilty of impurity with the women that came to worship God at the tabernacle, obliging some to submit to their lust by force, and enticing others by bribes; nay, the whole course of their lives was no better than tyranny." }
+      - { text: "Their father therefore was angry at them for such their wickedness, and expected that God would suddenly inflict his punishments upon them for what they had done. The multitude took it heinously also. And as soon as God had foretold what calamity would befall Eli's sons, which he did both to Eli himself and to Samuel the prophet, who was yet but a child, he openly showed his sorrow for his sons' destruction." }
+  "josephus-antiquities|5.10.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.10.2", text: "I will first despatch what I have to say about the prophet Samuel, and after that will proceed to speak of the sons of Eli, and the miseries they brought on the whole people of the Hebrews. Elcanah, a Levite, one of a middle condition among his fellow citizens, and one that dwelt at Ramathaim, a city of the tribe of Ephraim, married two wives, Hannah and Peninnah. He had children by the latter; but he loved the other best, although she was barren." }
+      - { text: "Now Elcanah came with his wives to the city Shiloh to sacrifice, for there it was that the tabernacle of God was fixed, as we have formerly said. Now when, after he had sacrificed, he distributed at that festival portions of the flesh to his wives and children, and when Hannah saw the other wife's children sitting round about their mother, she fell into tears, and lamented herself on account of her barrenness and lonesomeness; and suffering her grief to prevail over her husband's consolations to her, she went to the tabernacle to beseech God to give her seed, and to make her a mother; and to vow to consecrate the first son she should bear to the service of God, and this in such a way, that his manner of living should not be like that of ordinary men." }
+      - { text: "And as she continued at her prayers a long time, Eli, the high priest, for he sat there before the tabernacle, bid her go away, thinking she had been disordered with wine; but when she said she had drank water, but was in sorrow for want of children, and was beseeching God for them, he bid her be of good cheer, and told her that God would send her children." }
+  "josephus-antiquities|5.10.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.10.3", text: "So she came to her husband full of hope, and ate her meal with gladness. And when they had returned to their own country she found herself with child, and they had a son born to them, to whom they gave the name of Samuel, which may be styled one that was asked of God. They therefore came to the tabernacle to offer sacrifice for the birth of the child, and brought their tithes with them; but the woman remembered the vows she had made concerning her son, and delivered him to Eli, dedicating him to God, that he might become a prophet." }
+      - { text: "Accordingly his hair was suffered to grow long, and his drink was water. So Samuel dwelt and was brought up in the temple. But Elcanah had other sons by Hannah, and three daughters." }
+  "josephus-antiquities|5.10.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.10.4", text: "Now when Samuel was twelve years old, he began to prophesy: and once when he was asleep, God called to him by his name; and he, supposing he had been called by the high priest, came to him: but when the high priest said he did not call him, God did so thrice. Eli was then so far illuminated, that he said to him, \"Indeed, Samuel, I was silent now as well as before: it is God that calls thee; do thou therefore signify it to him, and say, I am here ready.\" So when he heard God speak again, he desired him to speak, and to deliver what oracles he pleased to him, for he would not fail to perform any ministration whatsoever he should make use of him in;—to which God replied, \"Since thou art here ready, learn what miseries are coming upon the Israelites,—such indeed as words cannot declare, nor faith believe; for the sons of Eli shall die on one day, and the priesthood shall be transferred into the family of Eleazar; for Eli hath loved his sons more than he hath loved my worship, and to such a degree as is not for their advantage.\" Which message Eli obliged the prophet by oath to tell him, for otherwise he had no inclination to afflict him by telling it." }
+      - { text: "And now Eli had a far more sure expectation of the perdition of his sons; but the glory of Samuel increased more and more, it being found by experience that whatsoever he prophesied came to pass accordingly." }
+  "josephus-antiquities|5.11.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.11.2", text: "So the Hebrews being afraid of the worst, sent to the senate, and to the high priest, and desired that they would bring the ark of God, that by putting themselves in array, when it was present with them, they might be too hard for their enemies, as not reflecting that he who had condemned them to endure these calamities was greater than the ark, and for whose sake it was that this ark came to be honored. So the ark came, and the sons of the high priest with it, having received a charge from their father, that if they pretended to survive the taking of the ark, they should come no more into his presence, for Phineas officiated already as high priest, his father having resigned his office to him, by reason of his great age." }
+      - { text: "So the Hebrews were full of courage, as supposing that, by the coming of the ark, they should be too hard for their enemies: their enemies also were greatly concerned, and were afraid of the ark's coming to the Israelites: however, the upshot did not prove agreeable to the expectation of both sides, but when the battle was joined, that victory which the Hebrews expected was gained by the Philistines, and that defeat the Philistines were afraid of fell to the lot of the Israelites, and thereby they found that they had put their trust in the ark in vain, for they were presently beaten as soon as they came to a close fight with their enemies, and lost about thirty thousand men, among whom were the sons of the high priest; but the ark was carried away by the enemies." }
+  "josephus-antiquities|5.11.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.11.3", text: "When the news of this defeat came to Shiloh, with that of the captivity of the ark, [for a certain young man, a Benjamite, who was in the action, came as a messenger thither,] the whole city was full of lamentations. And Eli, the high priest, who sat upon a high throne at one of the gates, heard their mournful cries, and supposed that some strange thing had befallen his family. So he sent for the young man; and when he understood what had happened in the battle, he was not much uneasy as to his sons, or what was told him withal about the army, as having beforehand known by Divine revelation that those things would happen, and having himself declared them beforehand,—for what sad things come unexpectedly they distress men the most; but as soon as [he heard] the ark was carried captive by their enemies, he was very much grieved at it, because it fell out quite differently from what he expected; so he fell down from his throne and died, having in all lived ninety-eight years, and of them retained the government forty." }
+  "josephus-antiquities|6.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.1.1", text: "When the Philistines had taken the ark of the Hebrews captive, as I said a little before, they carried it to the city of Ashdod, and put it by their own god, who was called Dagon, 1 as one of their spoils; but when they went into his temple the next morning to worship their god, they found him paying the same worship to the ark, for he lay along, as having fallen down from the basis whereon he had stood: so they took him up, and set him on his basis again, and were much troubled at what had happened; and as they frequently came to Dagon and found him still lying along, in a posture of adoration to the ark, they were in very great distress and confusion." }
+      - { text: "At length God sent a very destructive disease upon the city and country of Ashdod, for they died of the dysentery or flux, a sore distemper, that brought death upon them very suddenly; for before the soul could, as usual in easy deaths, be well loosed from the body, they brought up their entrails, and vomited up what they had eaten, and what was entirely corrupted by the disease. And as to the fruits of their country, a great multitude of mice arose out of the earth and hurt them, and spared neither the plants nor the fruits." }
+      - { text: "Now while the people of Ashdod were under these misfortunes, and were not able to support themselves under their calamities, they perceived that they suffered thus because of the ark, and that the victory they had gotten, and their having taken the ark captive, had not happened for their good; they therefore sent to the people of Askelon, and desired that they would receive the ark among them. This desire of the people of Ashdod was not disagreeable to those of Askelon, so they granted them that favor." }
+      - { text: "But when they had gotten the ark, they were in the same miserable condition; for the ark carried along with it the disasters that the people of Ashdod had suffered, to those who received it from them. Those of Askelon also sent it away from themselves to others: nor did it stay among those others neither; for since they were pursued by the same disasters, they still sent it to the neighboring cities; so that the ark went round, after this manner, to the five cities of the Philistines, as though it exacted these disasters as a tribute to be paid it for its coming among them." }
+  "josephus-antiquities|6.1.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.1.2", text: "When those that had experienced these miseries were tired out with them, and when those that heard of them were taught thereby not to admit the ark among them, since they paid so dear a tribute for it, at length they sought for some contrivance and method how they might get free from it: so the governors of the five cities, Gath, and Ekron, and Askelon, as also of Gaza, and Ashdod, met together, and considered what was fit to be done; and at first they thought proper to send the ark back to its own people, as allowing that God had avenged its cause; that the miseries they had undergone came along with it, and that these were sent on their cities upon its account, and together with it." }
+      - { text: "However, there were those that said they should not do so, nor suffer themselves to be deluded, as ascribing the cause of their miseries to it, because it could not have such power and force upon them; for, had God had such a regard to it, it would not have been delivered into the hands of men. So they exhorted them to be quiet, and to take patiently what had befallen them, and to suppose there was no other cause of it but nature, which, at certain revolutions of time, produces such mutations in the bodies of men, in the earth, in plants, and in all things that grow out of the earth." }
+      - { text: "But the counsel that prevailed over those already described, was that of certain men, who were believed to have distinguished themselves in former times for their understanding and prudence, and who, in their present circumstances, seemed above all the rest to speak properly. These men said it was not right either to send the ark away, or to retain it, but to dedicate five golden images, one for every city, as a thank-offering to God, on account of his having taken care of their preservation, and having kept them alive when their lives were likely to be taken away by such distempers as they were not able to bear up against." }
+      - { text: "They also would have them make five golden mice like to those that devoured and destroyed their country to put them in a bag, and lay them upon the ark; to make them a new cart also for it, and to yoke milch kine to it but to shut up their calves, and keep them from them, lest, by following after them, they should prove a hinderance to their dams, and that the dams might return the faster out of a desire of those calves; then to drive these milch kine that carried the ark, and leave it at a place where three ways met, and So leave it to the kine to go along which of those ways they pleased; that in case they went the way to the Hebrews, and ascended to their country, they should suppose that the ark was the cause of their misfortunes; but if they turned into another road, they said, \"We will pursue after it, and conclude that it has no such force in it.\"" }
+  "josephus-antiquities|6.1.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.1.3", text: "So they determined that these men spake well; and they immediately confirmed their opinion by doing accordingly. And when they had done as has been already described, they brought the cart to a place where three ways met, and left it there and went their ways; but the kine went the right way, and as if some persons had driven them, while the rulers of the Philistines followed after them, as desirous to know where they would stand still, and to whom they would go." }
+      - { text: "Now there was a certain village of the tribe of Judah, the name of which was Bethshemesh, and to that village did the kine go; and though there was a great and good plain before them to proceed in, they went no farther, but stopped the cart there. This was a sight to those of that village, and they were very glad; for it being then summer-time, and all the inhabitants being then in the fields gathering in their fruits, they left off the labors of their hands for joy, as soon as they saw the ark, and ran to the cart, and taking the ark down, and the vessel that had the images in it, and the mice, they set them upon a certain rock which was in the plain; and when they had offered a splendid sacrifice to God, and feasted, they offered the cart and the kine as a burnt-offering: and when the lords of the Philistines saw this, they returned back." }
+  "josephus-antiquities|6.1.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.1.4", text: "But now it was that the wrath of God overtook them, and struck seventy persons of the village of Bethshemesh dead, who, not being priests, and so not worthy to touch the ark, had approached to it. Those of that village wept for these that had thus suffered, and made such a lamentation as was naturally to be expected on so great a misfortune that was sent from God; and every one mourned for his own relation. And since they acknowledged themselves unworthy of the ark's abode with them, they sent to the public senate of the Israelites, and informed them that the ark was restored by the Philistines; which when they knew, they brought it away to Kirjathjearim, a city in the neighborhood of Bethshemesh." }
+      - { text: "In this city lived one Abinadab, by birth a Levite, and who was greatly commended for his righteous and religious course of life; so they brought the ark to his house, as to a place fit for God himself to abide in, since therein did inhabit a righteous man. His sons also ministered to the Divine service at the ark, and were the principal curators of it for twenty years; for so many years it continued in Kirjathjearim, having been but four months with the Philistines." }
+  "josephus-antiquities|6.2.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.2.2", text: "This their assembly did not escape the notice of the Philistines: so when they had learned that so large a company had met together, they fell upon the Hebrews with a great army and mighty forces, as hoping to assault them when they did not expect it, nor were prepared for it. This thing affrighted the Hebrews, and put them into disorder and terror; so they came running to Samuel, and said that their souls were sunk by their fears, and by the former defeat they had received, and \"that thence it was that we lay still, lest we should excite the power of our enemies against us." }
+      - { text: "Now while thou hast brought us hither to offer up our prayers and sacrifices, and take oaths [to be obedient], our enemies are making an expedition against us, while we are naked and unarmed; wherefore we have no other hope of deliverance but that by thy means, and by the assistance God shall afford us upon thy prayers to him, we shall obtain deliverance from the Philistines.\" Hereupon Samuel bade them be of good cheer, and promised them that God would assist them; and taking a sucking lamb, he sacrificed it for the multitude, and besought God to hold his protecting hand over them when they should fight with the Philistines, and not to overlook them, nor suffer them to come under a second misfortune." }
+      - { text: "Accordingly God hearkened to his prayers, and accepting their sacrifice with a gracious intention, and such as was disposed to assist them, he granted them victory and power over their enemies. Now while the altar had the sacrifice of God upon it, and had not yet consumed it wholly by its sacred fire, the enemy's army marched out of their camp, and was put in order of battle, and this in hope that they should be conquerors, since the Jews were caught in distressed circumstances, as neither having their weapons with them, nor being assembled there in order to fight." }
+      - { text: "But things so fell out, that they would hardly have been credited though they had been foretold by anybody: for, in the first place, God disturbed their enemies with an earthquake, and moved the ground under them to such a degree, that he caused it to tremble, and made them to shake, insomuch that by its trembling, he made some unable to keep their feet, and made them fall down, and by opening its chasms, he caused that others should be hurried down into them; after which he caused such a noise of thunder to come among them, and made fiery lightning shine so terribly round about them, that it was ready to burn their faces; and he so suddenly shook their weapons out of their hands, that he made them fly and return home naked." }
+      - { text: "So Samuel with the multitude pursued them to Bethcar, a place so called; and there he set up a stone as a boundary of their victory and their enemies' flight, and called it the Stone of Power, as a signal of that power God had given them against their enemies." }
+  "pseudo-philo|49.8":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "49.8", text: "Not any of the sons of Phenenna can be a prince over the people, but he that is born of the barren woman whom I have given him to wife, he shall be a prophet before me, and I will love him even as I loved Isaac, and his name shall be before me for ever." }
+  "pseudo-philo|50.1-2":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "50.1", text: "What profiteth it thee that Elchana thine husband loveth thee? but thou art a dry tree. I know moreover that he will love me, because he delighteth to see my sons standing about him like the planting of an oliveyard." }
+      - { text: "Phenenna reviled Anna saying: A woman is not indeed beloved even if her husband love her or her beauty. Let not Anna therefore boast herself of her beauty, but he that boasteth let him boast when he seeth his seed before his face; and when it is not so among women, even the fruit of their womb, then shall love become of no account." }
+  "pseudo-philo|50.4-5":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "50.4", text: "And Anna would not pray aloud as do all men, for she took thought at that time saying: Lest perchance I be not worthy to be heard, and it shall be that Phenenna will envy me yet more and reproach me as she daily saith: Where is thy God in whom thou trustest? And I know that it is not she that hath many sons that is enriched, neither she that lacketh them is poor, but whoso aboundeth in the will of God, she is enriched. For they that know for what I have prayed, if they perceive that I am not heard in my prayer, will blaspheme. And I shall not only have a witness in mine own soul, for my tears also are handmaidens of my prayers." }
+  "pseudo-philo|50.6-8":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "50.6", text: "Go, put away thy wine from thee. And she said: Is my prayer so heard that I am called drunken? Verily I am drunken with sorrow and have drunk the cup of my weeping." }
+      - { text: "Go, for I know wherefore thou hast prayed, and thy prayer is heard. 8. But Heli the priest would not tell her that a prophet was foreordained to be born of her: for he had heard when the Lord spake concerning him." }
+  "pseudo-philo|51.2-3":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "51.2", text: "Not thou only didst seek it, but the people also prayed for this. It is not thy request alone, but it was promised aforetime unto the tribes; and by this child is thy womb justified, that thou shouldest set up prophecy before the people, and appoint the milk of thy breasts for a fountain unto the twelve tribes." }
+      - { text: "Come ye at my voice, all ye peoples, and give ear unto my speech, all ye kingdoms, for my mouth is opened that I may speak, and my lips are commanded that I may sing praises unto the Lord." }
+      - { text: "And therefore will I utter my words openly, for out of me shall arise the ordinance of the Lord, and all men shall find the truth." }
+  "pseudo-philo|51.7":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "51.7", text: "But the people went down with one accord unto Silo with timbrels and dances, with lutes and harps, and came unto Heli the priest and offered Samuel unto him, whom they set before the face of the Lord and anointed him and said: Let the prophet live among the people, and let him be long a light unto this nation." }
+  "pseudo-philo|52.4":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "52.4", text: "for when their father said to them: Repent you of your evil way, they said: When we grow old, then will we repent." }
+  "pseudo-philo|53.1-5":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "53.1", text: "for he had not yet heard the oracles of the Lord, for he was 8 years old." }
+      - { text: "Moses saw the fire first and his heart was afraid. And if Samuel shall see the fire now, how shall he abide it? Therefore now shall there come unto him a voice as of a man, and not as of God. And when he understandeth, then I will speak unto him as God." }
+      - { text: "And at midnight a voice out of heaven called him: and Samuel awoke and perceived as it were the voice of Heli, and ran unto him and spake saying: Wherefore hast thou awaked me, father? For I was afraid, because thou didst never call me in the night. And Heli said: Woe is me, can it be that an unclean spirit hath deceived my son Samuel? And he said to him: Go and sleep, for I called thee not. Nevertheless, tell me if thou remember, how often he that called thee cried. And he said: Twice. And Heli said unto him: Say now, of whose voice wast thou aware, my son? And he said: Of thine, therefore ran I unto thee." }
+      - { text: "And he heard the second time a voice from heaven, and he arose and ran unto Heli and said unto him: Wherefore called he me, for I heard the voice of Elchana my father? Then did Heli understand that God did begin to call him. And Heli said: In those two voices wherewith God hath called unto thee, he likened himself to thy father and to thy master, but now the third time he will speak as God." }
+  "pseudo-philo|53.12":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "53.12", text: "Behold, before thou wast born God promised Israel that he would send thee unto them to prophesy." }
+  "pseudo-philo|54.3-4":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "54.3", text: "And there was there a certain Golia, a Philistine, which came even unto the ark, and Ophni and Phinees the sons of Heli and Saul the son of Cis held the ark. And Golia took it with his left hand and slew Ophni and Phinees. 4. But Saul, because he was light on his feet, fled from before him; and he rent his clothes, and put ashes on his head, and came unto Heli the priest." }
+  "pseudo-philo|55.3":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "55.3", text: "And when the Philistines had set the ark of the Lord that was taken in the temple of Dagon their god, and were come to enquire of Dagon concerning their going forth, they found him fallen on his face and his hands and feet laid before the ark. And they went forth on the first morning, having crucified his priests. And on the second day they came and found as on the day before, and the destruction was greatly multiplied among them." }
+  "pseudo-philo|55.8-9":
+    edition: "Translation: M. R. James, 1917 (public domain). It calls Hannah “Anna,” Peninnah “Phenenna” and Eli “Heli.”"
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "55.8", text: "And the Philistines took milch kine and yoked them to a new cart and set the ark thereon, and set them at the head of the three ways, and their young they shut up at home. And the kine, albeit they lowed and yearned for their young, went forward nevertheless by the right-hand way that leadeth to Judaea. And then they knew that for the ark's sake they were laid waste. 9. And all the Philistines assembled and brought the ark again unto Silo with timbrels and pipes and dances." }
+  "protevangelium|1-3":
+    edition: "Translation: Alexander Walker, in Ante-Nicene Fathers, volume 8, 1886 (public domain). It is an early Christian book that is not in the Bible."
+    link: "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_VIII/Apocrypha_of_the_New_Testament/The_Protevangelium_of_James"
+    lines:
+      - { n: "1", text: "It is not meet for thee first to bring thine offerings, because thou hast not made seed in Israel." }
+      - { text: "And his wife Anna mourned in two mournings, and lamented in two lamentations, saying: I shall bewail my widowhood; I shall bewail my childlessness." }
+      - { text: "Why should I curse thee, seeing that the Lord hath shut thy womb, so as not to give thee fruit in Israel?" }
+      - { text: "And gazing towards the heaven, she saw a sparrow’s nest in the laurel, and made a lamentation in herself, saying: Alas! who begot me? and what womb produced me? because I have become a curse in the presence of the sons of Israel, and I have been reproached, and they have driven me in derision out of the temple of the Lord. Alas! to what have I been likened? I am not like the fowls of the heaven, because even the fowls of the heaven are productive before Thee, O Lord." }
+  "protevangelium|4":
+    edition: "Translation: Alexander Walker, in Ante-Nicene Fathers, volume 8, 1886 (public domain). It is an early Christian book that is not in the Bible."
+    link: "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_VIII/Apocrypha_of_the_New_Testament/The_Protevangelium_of_James"
+    lines:
+      - { n: "4", text: "And, behold, an angel of the Lord stood by, saying: Anna, Anna, the Lord hath heard thy prayer, and thou shalt conceive, and shall bring forth; and thy seed shall be spoken of in all the world. And Anna said: As the Lord my God liveth, if I beget either male or female, I will bring it as a gift to the Lord my God; and it shall minister to Him in holy things all the days of its life." }
+  "protevangelium|5-6":
+    edition: "Translation: Alexander Walker, in Ante-Nicene Fathers, volume 8, 1886 (public domain). It is an early Christian book that is not in the Bible."
+    link: "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_VIII/Apocrypha_of_the_New_Testament/The_Protevangelium_of_James"
+    lines:
+      - { n: "5", text: "And she said to the midwife: What have I brought forth? and she said: A girl. And said Anna: My soul has been magnified this day." }
+      - { text: "And Anna made a song to the Lord God, saying: I will sing a song to the Lord my God, for He hath looked upon me, and hath taken away the reproach of mine enemies; and the Lord hath given the fruit of His righteousness, singular in its kind, and richly endowed before Him. Who will tell the sons of Rubim that Anna gives suck? Hear, hear, ye twelve tribes of Israel, that Anna gives suck." }
+  "protevangelium|7":
+    edition: "Translation: Alexander Walker, in Ante-Nicene Fathers, volume 8, 1886 (public domain). It is an early Christian book that is not in the Bible."
+    link: "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_VIII/Apocrypha_of_the_New_Testament/The_Protevangelium_of_James"
+    lines:
+      - { n: "7", text: "And the child was two years old, and Joachim said: Let us take her up to the temple of the Lord, that we may pay the vow that we have vowed, lest perchance the Lord send to us, and our offering be not received. And Anna said: Let us wait for the third year, in order that the child may not seek for father or mother. And Joachim said: So let us wait." }
+      - { text: "And the priest received her, and kissed her, and blessed her, saying: The Lord has magnified thy name in all generations. In thee, on the last of the days, the Lord will manifest His redemption to the sons of Israel. And he set her down upon the third step of the altar, and the Lord God sent grace upon her; and she danced with her feet, and all the house of Israel loved her." }
+  "ibn-kathir|on Q 2:246":
+    note: "Ibn Kathir passes on an account from Wahb ibn Munabbih, an early Muslim storyteller. While Israel had the Torah and the ark, no enemy could beat it. The people did wrong, and a king took both from them in battle. Of the family that produced prophets, only one pregnant woman was left. Her husband had been killed. She was kept in a house, and prayed for a boy. She named him Shamwil, “Allah has heard my pleas.” The translation is not free to copy here."
+    link: "https://quran.com/2:246/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 2:248":
+    note: "Ibn Kathir collects early opinions. The peace in the ark is explained as grace or mercy. The relics are said to be Moses’ staff and pieces of the tablets. Some add the Torah, a pot of manna, or a pair of shoes. In one report the angels carry the ark between the sky and the earth, and set it down in front of Talut while the people watch. The translation is not free to copy here."
+    link: "https://quran.com/2:248/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 3:35":
+    note: "Ibn Kathir says that Mary’s mother was called Hannah, daughter of Faqudh. She could not have children. One day she saw a bird feeding its chick, longed for a child, and prayed for one. The translation is not free to copy here."
+    link: "https://quran.com/3:35/tafsirs/en-tafisr-ibn-kathir"
+  "assyrian-records|§536":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States)."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { n: "§536", text: "Adumu, the fortress of Arabia, which Sennacherib, king of Assyria, the father who begot me, had captured and destroyed, [carrying off] the gods [of the king of Arabia] and bringing them to Assyria;—Hazael, king of the Arabs, came to Nineveh, my royal city, with his rich (heavy) gifts, and kissed my feet, imploring me to give (back) his gods. I had mercy upon him and repaired the injuries done to (the images of) those gods, inscribed the might of Assur, my lord, and the characters of my name upon them and gave them back to him." }
+  "assyrian-records|§§812–813":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States)."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { n: "§812", text: "The goddess Nanâ, who had been angry for 1,635 years, and who had gone and dwelt in Elam, a place not suitable for her, now, in these days, when she and the gods, her fathers, had named me for the rulership of the lands, she intrusted to me the return of her divinity, with the words: “Assurbanipal shall bring me out of wicked Elam, shall bring me into Eanna.”" }
+      - { n: "§813", text: "The hand of her high divinity I grasped and she took the straight road to Eanna, in joy of heart. In the month of Kislimu, the first day, I brought her into Erech and caused her to take up her eternal abode in (the temple) Ehilianna, which she loves." }
+  "mesha-stele|the capture of Nebo":
+    edition: "Translation: James King, 1878 (public domain), as printed on Wikipedia. It is old, and later readings differ in places. “Jehovah” is an older way of writing God’s name."
+    link: "https://en.wikipedia.org/wiki/Mesha_Stele"
+    lines:
+      - { text: "And Chemosh said to me, Go take Nebo against Israel, and I went in the night and I fought against it from the break of day till noon, and I took it: and I killed in all seven thousand men...women and maidens, for I devoted them to Ashtar-Chemosh; and I took from it the vessels of Jehovah, and offered them before Chemosh." }
+  "marduk-prophecy|the god’s journeys":
+    note: "In this Babylonian text the god Marduk tells of his own travels. He says that he gave the order himself, and went to live among the Hittites for 24 years. He went to Assyria. He also gave the order when he went to Elam. He says that he always came back. Miller and Roberts translate the lines in The Hand of the Lord."
+    link: "https://en.wikipedia.org/wiki/Statue_of_Marduk"
+  "hittite-prayers|the plague prayers of Mursili":
+    note: "A plague has been killing the Hittites for years. King Mursili asks the gods why. Oracles name two offenses, and he promises to make them good. If there is another reason, he asks the gods to show it to him in a dream, by an oracle or through a prophet. Miller and Roberts quote the prayer in The Hand of the Lord."
+  "hittite-prayers|a ritual against plague":
+    note: "A plague may come from an enemy’s god. To calm him, the Hittites give him a ram, and drive it toward the enemy’s country. Miller and Roberts describe the ritual in The Hand of the Lord."
+  "ugaritic-texts|KTU 1.17":
+    note: "The first tablet of the story of Aqhat. Danel has no son. For six days he makes offerings in a holy place. On the seventh the god Baal takes pity, and asks El, the father of the gods, to bless him. A list says what a good son does. He puts up a monument for his ancestors, holds his father’s arm when he is drunk, and mends the roof when it is muddy."
+    link: "https://en.wikipedia.org/wiki/Tale_of_Aqhat"
+  "ugaritic-texts|the story of Aqhat":
+    note: "Danel’s son Aqhat is born and grows up. He refuses to give his bow to the goddess Anat, and she has him killed. Danel mourns him. The end of the story is lost."
+    link: "https://en.wikipedia.org/wiki/Tale_of_Aqhat"
+  "4qsama|1 Sam 1:22-24":
+    note: "The scroll is broken. In verse 22 Hannah adds that Samuel will be a Nazirite forever. In verse 24 she brings bread and one bull, three years old. The Hebrew text used today has three bulls. The page linked here marks which words can still be read."
+    link: "https://dssenglishbible.com/1%20samuel%201.htm"
+  "4qsama|1 Sam 2:9-10":
+    note: "In the scroll, Hannah’s song has a line that is not in the Hebrew text used today. God gives what is asked to the person who makes a vow, and blesses the years of the good. The Greek Bible has nearly the same line. The scroll has other extra words in verse 10, but they are too broken to read as a whole."
+    link: "https://dssenglishbible.com/1%20samuel%202.htm"
+  "septuagint|1 Sam 5:10":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA05.htm"
+    lines:
+      - { n: "5:10", text: "And they send away the ark of God to Ascalon; and it came to pass when the ark of God went into Ascalon, that the men of Ascalon cried out, saying, Why have ye brought back the ark of the God of Israel to us, to kill us and our people?" }

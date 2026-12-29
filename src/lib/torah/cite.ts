@@ -103,6 +103,8 @@ const SHORT: Record<string, string> = {
   "kings-chart": "Dates of the kings of Judah", "hashemite-court": "Royal Hashemite Court of Jordan", "history-files-hashemites": "The History Files, on the Hashemites",
   "akdn-2025": "Aga Khan Development Network, 2025", "iis-imamat": "Institute of Ismaili Studies", "dawn-2025": "Dawn newspaper, 2025", "babylonian-chronicle": "Babylonian Chronicle", "sennacherib-prism": "Sennacherib’s Prism",
   westcar: "Westcar Papyrus", "rekhmire-tomb": "Tomb of Rekhmire", "shasu-lists": "Shasu lists", idrimi: "Statue of Idrimi", iphigenia: "The Iphigenia stories",
+  "pseudo-philo": "Biblical Antiquities", protevangelium: "Protevangelium of James", "ibn-kathir": "Ibn Kathir", "assyrian-records": "Records of the kings of Assyria,",
+  "marduk-prophecy": "Marduk Prophecy", "hittite-prayers": "Hittite tablets,", "kiriath-jearim-2025": "Report of the dig at Kiriath-jearim",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

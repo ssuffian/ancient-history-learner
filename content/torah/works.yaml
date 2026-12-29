@@ -251,3 +251,19 @@
     - "A long poem about a few weeks in the war between the Greeks and the city of Troy. Singers performed it for generations before it was written down. The Greeks called its poet Homer."
     - "Its battles often stop so that two heroes can fight alone, in the space between the armies. They describe their armor, boast, and insult each other first."
   cites: ["iliad|7.132-160"]
+- id: "biblical-antiquities"
+  name: "The Biblical Antiquities"
+  who: "An unknown Jewish writer"
+  when: "About the 1st century CE"
+  about:
+    - "A retelling of the Bible from Adam to King Saul. It skips some famous stories and adds many scenes and speeches that are found nowhere else."
+    - "It was once thought to be by the philosopher Philo of Alexandria. It survives only in Latin."
+  cites: ["pseudo-philo|50.4-5"]
+- id: "protevangelium"
+  name: "The Protevangelium of James"
+  who: "An early Christian writer"
+  when: "About 150 CE"
+  about:
+    - "A book about the birth and childhood of Mary, the mother of Jesus. It gives the names of her parents, Joachim and Anna."
+    - "It is not in the Bible. Many Christian feasts and pictures of Mary’s family come from it."
+  cites: ["protevangelium|1-3"]

@@ -251,3 +251,28 @@
     - "A long poem about a few weeks in the war between the Greeks and the city of Troy. Singers performed it for generations before it was written down. The Greeks called its poet Homer."
     - "Its battles often stop so that two heroes can fight alone, in the space between the armies. They describe their armor, boast, and insult each other first."
   cites: ["iliad|7.132-160"]
+- id: "egyptian-war-records"
+  name: "Egypt’s war records"
+  who: "Kings Merneptah and Ramesses III of Egypt"
+  when: "About 1208–1175 BCE"
+  about:
+    - "Egyptian kings covered temple walls with pictures and texts about their victories. They were made to honor the king and his gods, so they boast."
+    - "Some of them also keep lists: how many were taken alive, and how many were killed. To count the dead, soldiers brought back a part of each body, and scribes wrote down the totals."
+    - "Two of these records matter for the story of Michal’s bride price. One is at the temple of Karnak. The other is at Medinet Habu, the temple of Ramesses III. That temple also shows a war with the Philistines."
+  cites: ["merneptah-karnak|the triumph", "medinet-habu|the counting"]
+- id: "biblical-antiquities"
+  name: "The Biblical Antiquities"
+  who: "An unknown Jewish writer"
+  when: "About the 1st century CE"
+  about:
+    - "A Jewish book that tells the Bible’s story again, from Adam to the death of Saul. It leaves out a great deal and adds new speeches, names and scenes."
+    - "For a long time people thought the philosopher Philo had written it. He did not, so scholars call the writer Pseudo-Philo, “false Philo.” The book survives only in Latin."
+  cites: ["pseudo-philo|63"]
+- id: "al-tabari-history"
+  name: "Al-Tabari’s History"
+  who: "A Muslim scholar in Baghdad"
+  when: "Finished about 915 CE"
+  about:
+    - "A history of the world, from creation to the writer’s own time. Al-Tabari collected what earlier teachers had told, and named the person each report came from."
+    - "The Qur’an gives the story of Saul, whom it calls Talut, in six verses. Al-Tabari adds much more: how Talut turned against David, and how he was sorry in the end. These are stories told by Muslims, and not part of the Qur’an."
+  cites: ["tabari|Talut and David, the wineskin", "quran|Q 2:246-251"]

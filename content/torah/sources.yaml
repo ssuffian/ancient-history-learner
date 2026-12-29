@@ -298,6 +298,22 @@ about:
     about: "Wall carvings from the palace of King Sennacherib of Assyria, showing his attack on the city of Lachish in 701 BCE. They are now in the British Museum."
   "ussishkin-1982":
     about: "The archaeologist who dug at Lachish compares what he found with the Assyrian carvings of the battle."
+  neh:
+    about: "A book of the Hebrew Bible on rebuilding Jerusalem after the return from Babylon."
+  "pseudo-philo":
+    about: "A Jewish retelling of the Bible from Adam to Saul, from about the 1st century CE. Nobody knows who wrote it. It was once thought to be by the philosopher Philo, and it survives only in Latin."
+  "augustine-psalms":
+    about: "Sermons and notes on all the psalms by Augustine, a Christian bishop in North Africa, from about 392 to 418 CE."
+  "merneptah-karnak":
+    about: "A long text on a wall of the temple of Karnak in Egypt. King Merneptah tells how he beat an army from Libya and its allies, about 1208 BCE."
+  "ekron-inscription":
+    about: "A stone from a temple in the Philistine city of Ekron, found in 1996 and carved in the 600s BCE. It names the king who built the temple, Achish, and four rulers before him."
+  "finkelstein-1993-shiloh":
+    about: "The report of the archaeologists who dug at Shiloh, the town where Israel’s shrine stood before the time of Saul."
+  "exum-michal":
+    about: "A Bible scholar’s article on Michal, and on how the men around her use her."
+  "medinet-habu":
+    about: "Pictures and texts on the walls of the temple of King Ramesses III in southern Egypt, from about 1175 BCE. They show his wars, among them one with the Philistines."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -1019,3 +1035,237 @@ passages:
   "bukhari|1131":
     note: "Muhammad is reported to have said that the prayer and the fasting God loves most are David’s. David slept half the night, prayed for a third of it, and slept for a sixth. He fasted every other day."
     link: "https://sunnah.com/bukhari:1131"
+  "septuagint|1 Sam 18:12-20":
+    note: "Verses 17 to 19, on Merab, are not in this copy. Verse 16 is followed directly by verse 20."
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA18.htm"
+    lines:
+      - { n: "18:12", text: "And Saul was alarmed on account of David." }
+      - { n: "18:13", text: "And he removed him from him, and made him a captain of a thousand for himself; and he went out and came in before the people." }
+      - { n: "18:14", text: "And David was prudent in all his ways, and the Lord was with him." }
+      - { n: "18:15", text: "And Saul saw that he was very wise, and he was afraid of him." }
+      - { n: "18:16", text: "And all Israel and Juda loved David, because he came in and went out before the people." }
+      - { n: "18:20", text: "And Melchol the daughter of Saul loved David; and it was told Saul, and the thing was pleasing in his eyes." }
+  "septuagint|1 Sam 18:25-29":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA18.htm"
+    lines:
+      - { n: "18:25", text: "And Saul said, Thus shall ye speak to David, The king wants no gift but a hundred foreskins of the Philistines, to avenge himself on the king's enemies. Now Saul thought to cast him into the hands of the Philistines." }
+      - { n: "18:26", text: "And the servants of Saul report these words to David, and David was well pleased to become the son-in-law to the king." }
+      - { n: "18:27", text: "And David arose, and went, he and his men, and smote among the Philistines a hundred men: and he brought their foreskins, and he becomes the king's son-in-law, and Saul gives him Melchol his daughter to wife." }
+      - { n: "18:28", text: "And Saul saw that the Lord was with David, and that all Israel loved him." }
+      - { n: "18:29", text: "And he was yet more afraid of David." }
+  "septuagint|1 Sam 19:11-17":
+    note: "The name Melchol is the Greek form of Michal."
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA19.htm"
+    lines:
+      - { n: "19:11", text: "And it came to pass in that night, that Saul sent messengers to the house of David to watch him, in order to slay him in the morning; and Melchol David's wife told him, saying, Unless thou save thy life this night, to-morrow thou shalt be slain." }
+      - { n: "19:12", text: "So Melchol lets David down by the window, and he departed, and fled, and escaped." }
+      - { n: "19:13", text: "And Melchol took images, and laid them on the bed, and she put the liver of a goat by his head, and covered them with clothes." }
+      - { n: "19:14", text: "And Saul sent messengers to take David; and they say that he is sick." }
+      - { n: "19:15", text: "And he sends to David, saying, Bring him to me on the bed, that I may slay him." }
+      - { n: "19:16", text: "And the messengers come, and, behold, the images were on the bed, and the goat's liver at his head." }
+      - { n: "19:17", text: "And Saul said to Melchol, Why hast thou thus deceived me, and suffered my enemy to depart, and he has escaped? and Melchol said to Saul, He said, Let me go, and if not, I will slay thee." }
+  "septuagint|1 Sam 21:7":
+    note: "Doec is the Greek form of Doeg."
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA21.htm"
+    lines:
+      - { n: "21:7", text: "And there was there on that day one of Saul's servants detained before the Lord, and his name was Doec the Syrian, tending the mules of Saul." }
+  "septuagint|1 Sam 22:9-19":
+    note: "Doec is the Greek form of Doeg, Abimelech of Ahimelech, and Nomba of Nob."
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA22.htm"
+    lines:
+      - { n: "22:9", text: "And Doec the Syrian who was over the mules of Saul answered and said, I saw the son of Jessæ as he came to Nomba to Abimelech son of Achitob the priest." }
+      - { n: "22:10", text: "And the priest enquired of God for him, and gave him provisions, and gave him the sword of Goliath the Philistine." }
+      - { n: "22:17", text: "And the king said to the footmen that attended on him, Draw nigh and slay the priests of the Lord, because their hand is with David, and because they knew that he fled, and they did not inform me. But the servants of the king would not lift their hands to fall upon the priests of the Lord." }
+      - { n: "22:18", text: "And the king said to Doec, Turn thou, and fall upon the priests: and Doec the Syrian turned, and slew the priests of the Lord in that day, three hundred and five men, all wearing an ephod." }
+      - { n: "22:19", text: "And he smote Nomba the city of the priests with the edge of the sword, both man and woman, infant and suckling, and calf, and ox, and sheep." }
+  "josephus-antiquities|6.10.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.10.3", text: "When these words of Saul were brought to David, he was pleased with them, and supposed that Saul was really desirous of this affinity with him; so that without bearing to deliberate any longer, or casting about in his mind whether what was proposed was possible, or was difficult or not, he and his companions immediately set upon the enemy, and went about doing what was proposed as the condition of the marriage. Accordingly, because it was God who made all things easy and possible to David, he slew many [of the Philistines], and cut off the heads of six hundred of them, and came to the king, and by showing him these heads of the Philistines, required that he might have his daughter in marriage." }
+      - { text: "Accordingly, Saul having no way of getting off his engagements, as thinking it a base thing either to seem a liar when he promised him this marriage, or to appear to have acted treacherously by him, in putting him upon what was in a manner impossible, in order to have him slain, he gave him his daughter in marriage: her name was Michal." }
+  "josephus-antiquities|6.11.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.11.1", text: "However, Saul was not disposed to persevere long in the state wherein he was, for when he saw that David was in great esteem, both with God and with the multitude, he was afraid; and being not able to conceal his fear as concerning great things, his kingdom and his life, to be deprived of either of which was a very great calamity, he resolved to have David slain, and commanded his son Jonathan and his most faithful servants to kill him: but Jonathan wondered at his father's change with relation to David, that it should be made to so great a degree, from showing him no small good-will, to contrive how to have him killed." }
+      - { text: "Now, because he loved the young man, and reverenced him for his virtue, he informed him of the secret charge his father had given, and what his intentions were concerning him. However, he advised him to take care and be absent the next day, for that he would salute his father, and, if he met with a favorable opportunity, he would discourse with him about him, and learn the cause of his disgust, and show how little ground there was for it, and that for it he ought not to kill a man that had done so many good things to the multitude, and had been a benefactor to himself, on account of which he ought in reason to obtain pardon, had he been guilty of the greatest crimes; and \"I will then inform thee of my father's resolution.\" Accordingly David complied with such an advantageous advice, and kept himself then out of the king's sight." }
+  "josephus-antiquities|6.11.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.11.2", text: "On the next day Jonathan came to Saul, as soon as he saw him in a cheerful and joyful disposition, and began to introduce a discourse about David: \"What unjust action, O father, either little or great, hast thou found so exceptionable in David, as to induce thee to order us to slay a man who hath been of great advantage to thy own preservation, and of still greater to the punishment of the Philistines? A man who hath delivered the people of the Hebrews from reproach and derision, which they underwent for forty days together, when he alone had courage enough to sustain the challenge of the adversary, and after that brought as many heads of our enemies as he was appointed to bring, and had, as a reward for the same, my sister in marriage; insomuch that his death would be very sorrowful to us, not only on account of his virtue, but on account of the nearness of our relation; for thy daughter must be injured at the same time that he is slain, and must be obliged to experience widowhood, before she can come to enjoy any advantage from their mutual conversation." }
+      - { text: "Consider these things, and change your mind to a more merciful temper, and do no mischief to a man, who, in the first place, hath done us the greatest kindness of preserving thee; for when an evil spirit and demons had seized upon thee, he cast them out, and procured rest to thy soul from their incursions: and, in the second place, hath avenged us of our enemies; for it is a base thing to forget such benefits.\" So Saul was pacified with these words, and sware to his son that he would do David no harm, for a righteous discourse proved too hard for the king's anger and fear." }
+      - { text: "So Jonathan sent for David, and brought him good news from his father, that he was to be preserved. He also brought him to his father; and David continued with the king as formerly." }
+  "josephus-antiquities|6.11.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.11.3", text: "About this time it was that, upon the Philistines making a new expedition against the Hebrews, Saul sent David with an army to fight with them; and joining battle with them he slew many of them, and after his victory he returned to the king. But his reception by Saul was not as he expected upon such success, for he was grieved at his prosperity, because he thought he would be more dangerous to him by having acted so gloriously: but when the demoniacal spirit came upon him, and put him into disorder, and disturbed him, he called for David into his bed-chamber wherein he lay, and having a spear in his hand, he ordered him to charm him with playing on his harp, and with singing hymns; which when David did at his command, he with great force threw the spear at him; but David was aware of it before it came, and avoided it, and fled to his own house, and abode there all that day." }
+  "josephus-antiquities|6.11.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.11.4", text: "But at night the king sent officers, and commanded that he should be watched till the morning, lest he should get quite away, that he might come into the judgment-hall, and so might be delivered up, and condemned and slain. But when Michal, David's wife, the king's daughter, understood what her father designed, she came to her husband, as having small hopes of his deliverance, and as greatly concerned about her own life also, for she could not bear to live in case she were deprived of him; and she said, \"Let not the sun find thee here when it rises, for if it do, that will be the last time it will see thee: fly away then while the night may afford thee opportunity, and may God lengthen it for thy sake; for know this, that if my father find thee, thou art a dead man.\" So she let him down by a cord out of the window, and saved him: and after she had done so, she fitted up a bed for him as if he were sick, and put under the bed-clothes a goat's liver and when her father, as soon as it was day, sent to seize David, she said to those that were there, That he had not been well that night, and showed them the bed covered, and made them believe, by the leaping of the liver, which caused the bed-clothes to move also, that David breathed like one that was asthmatic." }
+      - { text: "So when those that were sent told Saul that David had not been well in the night he ordered him to be brought in that condition, for he intended to kill him. Now when they came and uncovered the bed, and found out the woman's contrivance, they told it to the king; and when her father complained of her that she had saved his enemy, and had put a trick upon himself, she invented this plausible defense for herself, and said, That when he had threatened to kill her, she lent him her assistance for his preservation, out of fear; for which her assistance she ought to be forgiven, because it was not done of her own free choice, but out of necessity: \"For,\" said she, \"I do not suppose that thou wast so zealous to kill thy enemy, as thou wast that I should be saved.\" Accordingly Saul forgave the damsel; but David, when he had escaped this danger, came to the prophet Samuel to Ramah, and told him what snares the king had laid for him, and how he was very near to death by Saul's throwing a spear at him, although he had been no way guilty with relation to him, nor had he been cowardly in his battles with his enemies, but had succeeded well in them all, by God's assistance; which thing was indeed the cause of Saul's hatred to David." }
+  "josephus-antiquities|6.11.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.11.5", text: "When the prophet was made acquainted with the unjust proceedings of the king, he left the city Ramah, and took David with him, to a certain place called Naioth, and there he abode with him. But when it was told Saul that David was with the prophet, he sent soldiers to him, and ordered them to take him, and bring him to him: and when they came to Samuel, and found there a congregation of prophets, they became partakers of the Divine Spirit, and began to prophesy; which when Saul heard of, he sent others to David, who prophesying in like manner as did the first, he again sent others; which third sort prophesying also, at last he was angry, and went thither in great haste himself; and when he was just by the place, Samuel, before he saw him, made him prophesy also." }
+      - { text: "And when Saul came to him, he was disordered in mind and under the vehement agitation of a spirit; and, putting off his garments, he fell down, and lay on the ground all that day and night, in the presence of Samuel and David." }
+  "josephus-antiquities|6.12.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.12.1", text: "But David fled from the king, and that death he was in danger of by him, and came to the city Nob, to Ahimelech the priest, who, when he saw him coming all alone, and neither a friend nor a servant with him, he wondered at it, and desired to learn of him the cause why there was nobody with him. To which David answered, That the king had commanded him to do a certain thing that was to be kept secret, to which, if he had a mind to know so much, he had no occasion for any one to accompany him;" }
+      - { text: "\"however, I have ordered my servants to meet me at such and such a place.\" So he desired him to let him have somewhat to eat; and that in case he would supply him, he would act the part of a friend, and be assisting to the business he was now about: and when he had obtained what he desired, he also asked him whether he had any weapons with him, either sword or spear. Now there was at Nob a servant of Saul, by birth a Syrian, whose name was Doeg, one that kept the king's mules." }
+      - { text: "The high priest said that he had no such weapons; but, he added, \"Here is the sword of Goliath, which, when thou hadst slain the Philistine, thou didst dedicate to God.\"" }
+  "josephus-antiquities|6.12.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.12.2", text: "When David had received the sword, he fled out of the country of the Hebrews into that of the Philistines, over which Achish reigned; and when the king's servants knew him, and he was made known to the king himself, the servants informing him that he was that David who had killed many ten thousands of the Philistines, David was afraid lest the king should put him to death, and that he should experience that danger from him which he had escaped from Saul; so he pretended to be distracted and mad, so that his spittle ran out of his mouth; and he did other the like actions before the king of Gath, which might make him believe that they proceeded from such a distemper." }
+      - { text: "Accordingly the king was very angry at his servants that they had brought him a madman, and he gave orders that they should eject David immediately [out of the city]." }
+  "josephus-antiquities|6.12.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.12.3", text: "So when David had escaped in this manner out of Gath, he came to the tribe of Judah, and abode in a cave by the city of Adullam. Then it was that he sent to his brethren, and informed them where he was, who then came to him with all their kindred, and as many others as were either in want or in fear of king Saul, came and made a body together, and told him they were ready to obey his orders; they were in all about four hundred. Whereupon he took courage, now such a force and assistance was come to him; so he removed thence and came to the king of the Moabites, and desired him to entertain his parents in his country, while the issue of his affairs were in such an uncertain condition." }
+      - { text: "The king granted him this favor, and paid great respect to David's parents all the time they were with him." }
+  "josephus-antiquities|6.12.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.12.4", text: "As for himself, upon the prophet's commanding him to leave the desert, and to go into the portion of the tribe of Judah, and abide there, he complied therewith; and coming to the city Hareth, which was in that tribe, he remained there. Now when Saul heard that David had been seen with a multitude about him, he fell into no small disturbance and trouble; but as he knew that David was a bold and courageous man, he suspected that somewhat extraordinary would appear from him, and that openly also, which would make him weep and put him into distress; so he called together to him his friends, and his commanders, and the tribe from which he was himself derived, to the hill where his palace was; and sitting upon a place called Aroura, his courtiers that were in dignities, and the guards of his body, being with him, he spake thus to them:—\"You that are men of my own tribe, I conclude that you remember the benefits that I have bestowed upon you, and that I have made some of you owners of land, and made you commanders, and bestowed posts of honor upon you, and set some of you over the common people, and others over the soldiers;" }
+      - { text: "I ask you, therefore, whether you expect greater and more donations from the son of Jesse? for I know that you are all inclinable to him; [even my own son Jonathan himself is of that opinion, and persuades you to be of the same]; for I am not unacquainted with the oaths and the covenants that are between him and David, and that Jonathan is a counselor and an assistant to those that conspire against me, and none of you are concerned about these things, but you keep silence and watch, to see what will be the upshot of these things.\" When the king had made this speech, not one of the rest of those that were present made any answer; but Doeg the Syrian, who fed his mules, said, that he saw David when he came to the city Nob to Ahimelech the high priest, and that he learned future events by his prophesying; that he received food from him, and the sword of Goliath, and was conducted by him with security to such as he desired to go to." }
+  "josephus-antiquities|6.12.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.12.5", text: "Saul therefore sent for the high priest, and for all his kindred; and said to them, \"What terrible or ungrateful tiring hast thou suffered from me, that thou hast received the son of Jesse, and hast bestowed on him both food and weapons, when he was contriving to get the kingdom? And further, why didst thou deliver oracles to him concerning futurities? For thou couldst not be unacquainted that he was fled away from me, and that he hated my family.\" But the high priest did not betake himself to deny what he had done, but confessed boldly that he had supplied him with these things, not to gratify David, but Saul himself: and he said, \"I did not know that he was thy adversary, but a servant of thine, who was very faithful to thee, and a captain over a thousand of thy soldiers, and, what is more than these, thy son-in-law, and kinsman." }
+      - { text: "Men do not choose to confer such favors on their adversaries, but on those who are esteemed to bear the highest good-will and respect to them. Nor is this the first time that I prophesied for him, but I have done it often, and at other times as well as now. And when he told me that he was sent by thee in great haste to do somewhat, if I had furnished him with nothing that he desired I should have thought that it was rather in contradiction to thee than to him; wherefore do not thou entertain any ill opinion of me, nor do thou have a suspicion of what I then thought an act of humanity, from what is now told thee of David's attempts against thee, for I did then to him as to thy friend and son-in-law, and captain of a thousand, and not as to thine adversary.\"" }
+  "josephus-antiquities|6.12.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.12.6", text: "When the high priest had spoken thus, he did not persuade Saul, his fear was so prevalent, that he could not give credit to an apology that was very just. So he commanded his armed men that stood about him to kill him, and all his kindred; but as they durst not touch the high priest, but were more afraid of disobeying God than the king, he ordered Doeg the Syrian to kill them. Accordingly, he took to his assistance such wicked men as were like himself, and slew Ahimelech and all his family, who were in all three hundred and eighty-five." }
+      - { text: "Saul also sent to Nob, the city of the priests, and slew all that were there, without sparing either women or children, or any other age, and burnt it; only there was one son of Ahimelech, whose name was Abiathar, who escaped. However, these things came to pass as God had foretold to Eli the high priest, when he said that his posterity should be destroyed, on account of the transgression of his two sons." }
+  "josephus-antiquities|6.12.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.12.7", text: "Now this king Saul, by perpetrating so barbarous a crime, and murdering the whole family of the high-priestly dignity, by having no pity of the infants, nor reverence for the aged, and by overthrowing the city which God had chosen for the property, and for the support of the priests and prophets which were there, and had ordained as the only city allotted for the education of such men, gives all to understand and consider the disposition of men, that while they are private persons, and in a low condition, because it is not in their power to indulge nature, nor to venture upon what they wish for, they are equitable and moderate, and pursue nothing but what is just, and bend their whole minds and labors that way; then it is that they have this belief about God, that he is present to all the actions of their lives, and that he does not only see the actions that are done, but clearly knows those their thoughts also, whence those actions do arise." }
+      - { text: "But when once they are advanced into power and authority, then they put off all such notions, and, as if they were no other than actors upon a theater, they lay aside their disguised parts and manners, and take up boldness, insolence, and a contempt of both human and Divine laws, and this at a time when they especially stand in need of piety and righteousness, because they are then most of all exposed to envy, and all they think, and all they say, are in the view of all men; then it is that they become so insolent in their actions, as though God saw them no longer, or were afraid of them because of their power: and whatsoever it is that they either are afraid of by the rumors they hear, or they hate by inclination, or they love without reason, these seem to them to be authentic, and firm, and true, and pleasing both to men and to God; but as to what will come hereafter, they have not the least regard to it." }
+      - { text: "They raise those to honor indeed who have been at a great deal of pains for them, and after that honor they envy them; and when they have brought them into high dignity, they do not only deprive them of what they had obtained, but also, on that very account, of their lives also, and that on wicked accusations, and such as on account of their extravagant nature, are incredible. They also punish men for their actions, not such as deserve condemnation, but from calumnies and accusations without examination; and this extends not only to such as deserve to be punished, but to as many as they are able to kill." }
+      - { text: "This reflection is openly confirmed to us from the example of Saul, the son of Kish, who was the first king who reigned after our aristocracy and government under the judges were over; and that by his slaughter of three hundred priests and prophets, on occasion of his suspicion about Ahimelech, and by the additional wickedness of the overthrow of their city, and this is as he were endeavoring in some sort to render the temple [tabernacle] destitute both of priests and prophets, which endeavor he showed by slaying so many of them, and not suffering the very city belonging to them to remain, that so others might succeed them." }
+  "josephus-antiquities|6.12.8":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.12.8", text: "But Abiathar, the son of Ahimelech, who alone could be saved out of the family of priests slain by Saul, fled to David, and informed him of the calamity that had befallen their family, and of the slaughter of his father; who hereupon said, He was not unapprised of what would follow with relation to them when he saw Doeg there; for he had then a suspicion that the high priest would be falsely accused by him to the king, and he blamed himself as having been the cause of this misfortune." }
+      - { text: "But he desired him to stay there, and abide with him, as in a place where he might be better concealed than any where else." }
+  "josephus-antiquities|7.1.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.1.4", text: "he desired that he would give this as the first mark of performance of the present league, that he might have his wife Michal restored to him, as her whom he had purchased with great hazards, and with those six hundred heads of the Philistines which he had brought to Saul her father. So Abner took Michal from Phaltiel, who was then her husband, and sent her to David, Ishbosheth himself affording him his assistance, for David had written to him that of right he ought to have this his wife restored to him." }
+  "josephus-antiquities|7.4.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.4.3", text: "But when Michal his wife, the daughter of Saul, came and stood by him, she wished him all other happiness, and entreated that whatsoever he should further desire, to the utmost possibility, might be given him by God, and that he might be favorable to him; yet did she blame him, that so great a king as he was should dance after an unseemly manner, and in his dancing, uncover himself among the servants and the handmaidens. But he replied, that he was not ashamed to do what was acceptable to God, who had preferred him before her father, and before all others; that he would play frequently, and dance, without any regard to what the handmaidens and she herself thought of it." }
+      - { text: "So this Michal, who was David's wife, had no children; however, when she was afterward married to him to whom Saul her father had given her, [for at this time David had taken her away from him, and had her himself,] she bare five children. But concerning those matters I shall discourse in a proper place." }
+  "pseudo-philo|63":
+    note: "Abimelec is Ahimelech, Heli is Eli, and Doech is Doeg."
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/cu31924063410827"
+    lines:
+      - { n: "63:1", text: "At that time the priests that dwelt in Noba were polluting the holy things of the Lord and making the firstfruits a reproach unto the people. And God was wroth and said: Behold, I will wipe out the priests that dwell in Noba, because they walk in the ways of the sons of Heli." }
+      - { n: "63:2", text: "And at that time came Doech the Syrian, which was over Saul's mules, unto Saul and said unto him: Knowest thou not that Abimelec the priest taketh counsel with David and hath given him a sword and sent him away in peace? And Saul sent and called Abimelec and said unto him: Thou shalt surely die, because thou hast taken counsel with mine enemy. And Saul slew Abimelec and all his father's house, and there was not so much as one of his tribe delivered save only Abiathar his son. The same came to David and told him all that had befallen him." }
+      - { n: "63:3", text: "And God said: Behold, in the year when Saul began to reign, when Jonathan had sinned and he would have put him to death, this people rose up and suffered him not, and now when the priests were slain, even 385 men, they kept silence and said nothing. Therefore, lo, the days shall come quickly that I will deliver them into the hands of their enemies and they shall fall down wounded, they and their king." }
+      - { n: "63:4", text: "And unto Doech the Syrian thus said the Lord : Behold, the days shall come quickly that the worm shall come up upon his tongue and shall cause him to pine away, and his dwelling shall be with Jair for ever in the fire that is not quenched." }
+  "pseudo-philo|62:2":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/cu31924063410827"
+    lines:
+      - { n: "62:2", text: "And the spirit abode in Saul, and he prophesied, saying: Why art thou deceived, O Saul, or whom dost thou persecute in vain? The time of thy kingdom is fulfilled. Go unto thy place, for thou shalt die and David shall reign. Shalt not thou and thy son die together? And then shall the kingdom of David appear. And the spirit departed from Saul, and he knew not what he had prophesied." }
+  "merneptah-karnak|the triumph":
+    edition: "Translation: J. H. Breasted, Ancient Records of Egypt, vol. 3, 1906, §§ 587–588 (public domain). The wall is damaged, and some words are restored."
+    link: "https://archive.org/details/ancientrecordsof03brea_0"
+    lines:
+      - { text: "… driving asses before them, laden with the uncircumcised phalli of the country of Libya, together with the hands of every country that was with them, like fish on the grass …" }
+      - { text: "Ekwesh who had no foreskins, slain, whose hands were carried off, (for) they had no foreskins …" }
+  "medinet-habu|the counting":
+    note: "The words stand over a carving. Scribes count heaps of hands, and one heap of phalli, in front of King Ramesses III."
+    edition: "Translation: J. H. Breasted, Ancient Records of Egypt, vol. 4, 1906, § 54 (public domain)."
+    link: "https://archive.org/details/in.ernet.dli.2015.231361"
+    lines:
+      - { text: "Bringing up the captured before his majesty, from the vanquished of Libya; making 1,000 men; making 3,000 hands; making 3,000 foreskins." }
+  "augustine-psalms|Psalm 52, on the mighty man":
+    edition: "English: Nicene and Post-Nicene Fathers, series 1, vol. 8, edited by A. Cleveland Coxe, 1888 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf108.ii.LII.html"
+    lines:
+      - { text: "To build a house doth belong to few men, any ignorant man you please can pull down. To sow wheat, to dress the crop, to wait until it ripen, and in that fruit on which one has laboured to rejoice, doth belong to few men: with one spark any man you please can burn all the crop. To breed an infant, when born to feed him, to educate, to bring him on to youth’s estate, is a great task: to kill him in one moment of time any one you please is able. Therefore those things which are done for destruction, 198 are most easily done. “He that glorieth, let him glory in the Lord:” he that glorieth, let him glory in goodness." }
+      - { text: "Thou gloriest, because thou art mighty in evil. What art thou about to do, O mighty man, what art thou about to do, boasting thyself much? Thou art about to kill a man: this thing also a scorpion, this also one fever, this also a poisonous fungus can do. To this is thy mightiness reduced, that it be made equal to a poisonous fungus?" }
+  "augustine-psalms|Psalm 52, on the razor":
+    edition: "English: Nicene and Post-Nicene Fathers, series 1, vol. 8, edited by A. Cleveland Coxe, 1888 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf108.ii.LII.html"
+    lines:
+      - { text: "And what is Doeg’s razor to do to a man on this earth meditating on the kingdom of heaven, and about to be in the kingdom of heaven, having with him God, and about to abide with God? What is that razor to do? Hair it is to scrape, it is to make a man bald." }
+  "augustine-psalms|Psalm 52, on two kinds of men":
+    edition: "English: Nicene and Post-Nicene Fathers, series 1, vol. 8, edited by A. Cleveland Coxe, 1888 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf108.ii.LII.html"
+    lines:
+      - { text: "Observe ye two kinds of men; the one of men labouring, the other of those among whom they labour: the one of men thinking of earth, the other of heaven: the one of men weighing down their heart unto the deep, the other of men with Angels their heart conjoining: the one trusting in earthly things, wherein this world aboundeth, the other confiding in heavenly things, which God, who lieth not, hath promised. But mingled are these kinds of men." }
+  "jerusalem-talmud|Peah 1:1":
+    edition: "Translation: Heinrich W. Guggenheimer (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Jerusalem_Talmud_Peah.1.1.46"
+    lines:
+      - { text: "… the generation of David were all just but because there were informers among them they went to war and were falling." }
+      - { text: "The generation of Ahab were idolaters but since there was no informing among them they went to war and were victorious." }
+      - { text: "Because it kills three: The one who says it, the one who accepts it, and the one calumniated. And in the days of Saul, four were killed: Doeg who said it, Saul who accepted it, Aḥimelekh who was calumniated, and Abner." }
+  "jerusalem-talmud|Sanhedrin 10:2":
+    edition: "Translation: Heinrich W. Guggenheimer (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.10.2.19"
+    lines:
+      - { text: "Doëg was a man great in Torah. Israel came and asked David, does the showbread supersede the Sabbath? He told them, its arrangement supersedes the Sabbath, but neither its kneading nor its forming supersedes the Sabbath. Doëg was there and said, who is the one who comes to instruct in my presence? They told him, it is David ben Jesse. He went immediately and counseled Saul, the king of Israel, to kill the priests of Nob, the city of priests." }
+      - { text: "Who were they? Rebbi Samuel bat Rav Isaac said, they were Abner and Amasa. They told him, you have us indebted to you only for this belt and this [garment]. Here they are torn for you." }
+  "tabari|Talut and David, the promise":
+    note: "Talut (Saul) promises that whoever kills Jalut (Goliath) will marry his daughter, and that the man’s seal will have force in his kingdom. After the victory he keeps his word. The people turn to David and love him, and Talut grows jealous. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|Talut and David, the wineskin":
+    note: "Talut wants to kill David. David learns of it, puts a skin of wine in his bed, covers it, and flees. Talut strikes the skin and the wine runs out. The next night David comes to the sleeping Talut and leaves arrows at his head, at his feet and on both sides. When Talut wakes he says that David is better than he is. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|Talut and David, the spider":
+    note: "Talut, on horseback, chases David in open country. David runs into a cave. God inspires a spider to weave a web over it. Talut sees the web, thinks nobody can have gone in, and leaves. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|Talut and David, the scholars":
+    note: "Scholars blame Talut for how he treats David. He kills everyone who speaks against it. He orders his baker to kill a woman who knows God’s greatest name. The baker takes pity on her and hides her. Later Talut is sorry. The baker compares him to a king who had every rooster in a village killed, and then asked to be woken when the rooster crowed. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|Talut and David, the repentance":
+    note: "The woman prays at the grave of Joshua, who rises and says that Talut’s only way to repent is to give up his kingdom and to fight for God with his sons until they are killed. Talut’s thirteen sons die in the battle, and then he does. David becomes king, and God makes him a prophet. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "jewish-encyclopedia|Psalms":
+    edition: "“Psalms,” 1905 (public domain)."
+    link: "https://www.jewishencyclopedia.com/articles/12409-psalms"
+    lines:
+      - { text: "Still, one must not forget that these superscriptions are late additions." }
+  "septuagint|1 Sam 22:22":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA22.htm"
+    lines:
+      - { n: "22:22", text: "And David said to Abiathar, I knew it in that day, that Doec the Syrian would surely tell Saul: I am guilty of the death of the house of thy father." }
+  "augustine-psalms|Psalm 52, on the names":
+    edition: "English: Nicene and Post-Nicene Fathers, series 1, vol. 8, edited by A. Cleveland Coxe, 1888 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf108.ii.LII.html"
+    lines:
+      - { text: "when, for instance, David changed his face before King Achish, not before king Abimelech, and he sent him away, and he departed: and yet the title of the Psalm is thus written, “When he changed his countenance in the presence of Abimelech” —the very change of name maketh us the rather intent upon a mystery, lest thou shouldest pursue the quasi-facts of history, and despise the sacred veilings." }
+  "tabari|Talut and David, the graves":
+    note: "Every night Talut goes out to the graves and weeps, and calls for anyone who knows whether he can repent. At last a voice calls from the graves: is it not enough that you killed us alive, must you also trouble us when we are dead? The baker makes him promise that he will not kill, and brings him to the woman whom he had hidden. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"

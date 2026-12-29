@@ -353,3 +353,21 @@
     - "A history of the world, from creation to the writer’s own time. Al-Tabari collected what earlier teachers had told, and named the person each report came from."
     - "The Qur’an gives the story of Saul, whom it calls Talut, in six verses. Al-Tabari adds much more: how Talut turned against David, and how he was sorry in the end. These are stories told by Muslims, and not part of the Qur’an."
   cites: ["tabari|Talut and David, the wineskin", "quran|Q 2:246-251"]
+- id: "esarhaddon"
+  name: "The words of King Esarhaddon"
+  who: "Assyria, an empire in what is now northern Iraq"
+  when: "About 673 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "Kings of Assyria had their deeds written on many-sided blocks of clay, called prisms, and buried in the walls of their buildings. The story is told as if the king is speaking."
+    - "Esarhaddon ruled from 681 to 669 BCE. The Bible names him as the son of Sennacherib, the king who had attacked Jerusalem."
+  cites: ["esarhaddon-prism|the youngest brother"]
+- id: "shalmaneser"
+  name: "The Kurkh stone of Shalmaneser"
+  who: "Assyria, an empire in what is now northern Iraq"
+  when: "About 852 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "King Shalmaneser III of Assyria had his wars described on a tall stone. It was found in 1861 at Kurkh, in the southeast of what is now Turkey, and is in the British Museum."
+    - "Its list of enemies has the oldest mention of a king of Israel outside the Bible: Ahab."
+  cites: ["kurkh-monolith|§611"]

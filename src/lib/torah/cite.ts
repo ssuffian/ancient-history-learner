@@ -18,6 +18,7 @@ export const HEBREW: Record<string, string> = {
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
   neh: "Nehemiah",
   ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah",
+  mal: "Malachi",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
@@ -45,6 +46,7 @@ const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   "1sam": [[21, 1, 15, 21, 1], [23, 29, 29, 24, -28], [24, 1, 22, 24, 1]],
   // Verse 0 is the heading, which the Hebrew counts as a verse.
   ps: [[34, 0, 22, 34, 1], [52, 0, 9, 52, 2], [59, 0, 17, 59, 1]],
+  mal: [[4, 1, 6, 3, 18]],
 };
 
 export function hebrewVerses(book: string, chapter: number, verse: number): [number, number] {
@@ -115,6 +117,9 @@ const SHORT: Record<string, string> = {
   protevangelium: "Protevangelium of James", "assyrian-records": "Records of the kings of Assyria,",
   "marduk-prophecy": "Marduk Prophecy", "hittite-prayers": "Hittite tablets,", "kiriath-jearim-2025": "Report of the dig at Kiriath-jearim",
   "augustine-psalms": "Augustine, on", "merneptah-karnak": "Merneptah’s Karnak inscription", "medinet-habu": "Temple of Ramesses III", "ekron-inscription": "Ekron inscription", "exum-michal": "Exum, on Michal",
+  "numbers-rabbah": "Numbers Rabbah", "song-rabbah": "Song of Songs Rabbah", "pirkei-de-rabbi-eliezer": "Pirkei de-Rabbi Eliezer", "yalkut-shimoni": "Yalkut Shimoni,",
+  "legends-of-the-jews": "Ginzberg, The Legends of the Jews,", "dura-synagogue": "Dura-Europos synagogue", "esarhaddon-prism": "Esarhaddon’s Prism,", "naqia-treaty": "Treaty of Naqia",
+  "zadok-coronation": "Zadok the Priest", "kurkh-monolith": "Kurkh Monolith",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

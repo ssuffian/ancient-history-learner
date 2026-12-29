@@ -1,0 +1,290 @@
+id: the-succession
+title: The Succession
+order: 106
+group: later
+status: ready
+reference: 1 Kings 1–2
+line: "King David is dying. Two of his sons could follow him, and only one of them is still alive at the end of the story."
+who:
+  - { person: david, name: David, role: "The king of Israel. He is old, weak and always cold." }
+  - { person: adonijah, name: Adonijah, role: "The oldest son we still hear of. He expects to be the next king." }
+  - { person: solomon, name: Solomon, role: "A younger son of David. He says very little until he is king." }
+  - { person: bathsheba, name: Bathsheba, role: "Solomon’s mother, and one of David’s wives." }
+  - { name: Nathan, role: "A prophet at David’s court, who takes Solomon’s side." }
+  - { person: joab, name: Joab, role: "David’s nephew and general for many years. He takes Adonijah’s side." }
+  - { name: Benaiah, role: "The captain of David’s guard. Solomon sends him to kill his enemies." }
+  - { name: Abishag, role: "A young woman who takes care of the old king." }
+places: [jerusalem, en-rogel, gihon, gath, nineveh, ugarit]
+torahTime:
+  label: At the end of King David’s life
+  basis: stated
+  text: "First Kings says that David ruled for forty years: seven in the town of Hebron, and thirty-three in Jerusalem. He was thirty when he began, so he is about seventy here. Solomon’s age is not given."
+  cites: ["1kgs|1 Kgs 2:10-12", "2sam|2 Sam 5:4"]
+history:
+  status: debated
+  label: If it happened, about 970 BCE
+  text: "No record from the time names Solomon or his brother. Historians get the date by counting back from later kings. Most think that David’s family really ruled in Jerusalem. How much of this palace story is memory, nobody can say."
+  cites: [kings-chart, finkelstein-silberman-2006]
+  windows:
+    - { label: The family was real, text: "In the 800s BCE an enemy king had a stone carved at Tel Dan, in the far north of Israel. He calls the kingdom in Jerusalem the “House of David.” The stone does not mention Solomon.", cites: [tel-dan-stele] }
+    - { label: The writer names an older book, text: "First Kings tells its readers where to find more about Solomon: in a book called “the acts of Solomon.” That book is lost. We do not know who wrote it, or when.", cites: ["1kgs|1 Kgs 11:41"] }
+    - { label: Royal families did fight like this, text: "About three hundred years later King Esarhaddon of Assyria described his own fight with his brothers. That one is certain, because his own words have been found.", cites: ["esarhaddon-prism|the brothers’ revolt"] }
+timeline:
+  line: "The story is set about 970 BCE. The books of Kings were finished about four hundred years later. A shorter history, Chronicles, then left the whole quarrel out."
+  band: { from: -620, to: -550, label: The books of Kings are being put together }
+  set:
+    - { title: "David dies and Solomon is king", from: -975, to: -965, when: "About 970 BCE", voice: scholars, guess: true, text: "The year is worked out from the lengths of later kings’ reigns.", cites: [kings-chart] }
+  written:
+    - { title: "Kings, by tradition", from: -600, to: -570, when: "About 600–570 BCE", voice: jewish, guess: true, text: "The Talmud, the great collection of the rabbis’ teaching, says that the prophet Jeremiah wrote this book.", cites: ["talmud-bavli|Bava Batra 15a:2"] }
+    - { title: "The books of Kings", from: -620, to: -550, when: "Between about 620 and 550 BCE", voice: scholars, guess: true, text: "Writers in Judah join older stories and lists into one history of the kings.", cites: [finkelstein-silberman-2001, "2kgs|2 Kgs 25:27-30"] }
+    - { title: "Chronicles tells it again", from: -400, to: -300, when: "About the 4th century BCE", voice: torah, text: "In this book David names Solomon in public, and all his other sons agree.", cites: ["1chr|1 Chr 28:5", "1chr|1 Chr 29:22-24"] }
+written:
+  label: Probably between about 620 and 550 BCE
+  short: "First Kings is one part of a long history of Israel’s kings. The people who put it together used older stories, and this one may be among the oldest. They kept details that do not make Solomon look good."
+  settings:
+    - { voice: scholars, title: "At Solomon’s own court (900s BCE)", text: "Many scholars think that a first version was written to answer an accusation: Solomon had taken a throne that was not his, and killed the people in his way. The story explains each death.", cites: [mccarter-1984, knapp-2020] }
+    - { voice: scholars, title: "After Jerusalem was lost (after 586 BCE)", text: "The army of Babylon had destroyed the city, and the last king was a prisoner. People looked back at their kings from the first to the last, and asked what had gone wrong.", cites: ["2kgs|2 Kgs 25:27-30", finkelstein-silberman-2001] }
+    - { voice: jewish, title: "Jeremiah wrote it (about 600 BCE)", text: "In Jewish tradition the author of Kings is Jeremiah, a prophet who lived through the fall of Jerusalem and had warned the last kings.", cites: ["talmud-bavli|Bava Batra 15a:2"] }
+  clues:
+    - { title: It goes on where Samuel stops, text: "The two chapters finish the story of David in the books of Samuel. Joab, Shimei and Barzillai all come from there. Chapter three then begins a new subject.", cites: ["2sam|2 Sam 16:5-8", "2sam|2 Sam 17:27-29", "1kgs|1 Kgs 2:5-9"] }
+    - { title: The last date in the book, text: "The history that starts here ends in Babylon, when a new king there lets the last king of Judah out of prison. That was in 561 BCE. So the book was finished after that year.", cites: ["2kgs|2 Kgs 25:27-30"] }
+    - { title: God is almost silent, text: "In the first chapter people swear by God and thank God. But no prophet brings a message from God, and nobody asks for one. The scholar Andrew Knapp finds this strange in a story that is meant to defend a king.", cites: ["1kgs|1 Kgs 1:29-30", knapp-2020] }
+  caution: "The oldest copies we have are from hundreds of years after the book was finished. Everything about an earlier version is worked out from the text itself."
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Ugarit and Assyria"
+    when: "About 1400–670 BCE"
+    line: "Two other peoples who told of kings and their sons. One text is a poem from Ugarit, a city on the coast of Syria. The other is the words of a king of Assyria, an empire in what is now Iraq."
+    works: [kirta, esarhaddon]
+    entries:
+      - { title: "The poem of King Kirta", from: -1400, to: -1200, when: "About 1400–1200 BCE", guess: true, works: [kirta], text: "A king falls ill, and his oldest son tells him to step down.", cites: ["ugaritic-texts|KTU 1.16"] }
+      - { title: "Esarhaddon’s own story", from: -675, to: -670, when: "About 673 BCE", works: [esarhaddon], text: "The youngest brother explains why he is the king.", cites: ["esarhaddon-prism|the youngest brother"] }
+  - id: early-jewish
+    voice: jewish
+    name: "The Greek Bible and Josephus"
+    when: "About 200 BCE–94 CE"
+    line: "Jews in the Greek and Roman world. They translated Kings into Greek, from a copy that did not always match ours, and told its story again for new readers."
+    works: [septuagint, josephus]
+    entries:
+      - { title: "The Greek translation of Kings", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "It has lines about Joab and about Solomon’s officers that are not in the Hebrew.", cites: ["septuagint|1 Kgs 2:28-31"] }
+      - { title: "Josephus’ history", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "He joins the two stories in the Bible, the one in Kings and the one in Chronicles.", cites: ["josephus-antiquities|7.14.2", "josephus-antiquities|7.14.4"] }
+  - id: christian
+    voice: christian
+    name: "The New Testament and the church"
+    when: "From about 50 CE until now"
+    line: "Christians read Solomon as an ancestor of Jesus, and as the model of a king made by God. They say almost nothing about the fight for the throne."
+    entries:
+      - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", text: "Solomon stands in a list of the ancestors of Jesus.", cites: ["matthew|Matt 1:6"] }
+      - { title: "A song for a new king", from: 973, to: 2023, when: "973–2023 CE", text: "Words about Solomon are sung when a king or queen is crowned in England.", cites: ["zadok-coronation|the anthem"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "Jewish teachers whose discussions fill the Talmud, and Rashi, who explained the Bible in short notes. They want to know if each person was treated by the law."
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "It puts Joab on trial, and lets him argue back.", cites: ["talmud-bavli|Sanhedrin 49a:2-4"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "He lived in France. He notices what David leaves out of his last speech.", cites: ["rashi|I Kings 2:5"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an and its readers"
+    when: "From about 610 CE"
+    line: "In Islam David (Dawud) and Solomon (Sulayman) are both prophets. The Qur’an praises them together. It has no quarrel over the throne."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "One short line makes Solomon the heir of David.", cites: ["quran|Q 27:16"] }
+      - { title: "Ibn Kathir", from: 1340, to: 1373, when: "Before 1373 CE", guess: true, text: "A scholar in Damascus asks what it was that Solomon inherited.", cites: ["ibn-kathir|on Q 27:16"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They ask who first told this story, what he wanted his readers to believe, and what he could not hide."
+    entries:
+      - { title: "The study of the royal story", from: 1900, to: 2025, when: "From the 1900s until now", text: "Finds from Assyria and Syria let scholars compare David’s family with other royal families.", cites: [knapp-2020, mccarter-1984] }
+scenes:
+  - title: “I will be king”
+    text: "King David is old, and no blanket keeps him warm. His servants bring a young woman, Abishag, to care for him. His son Adonijah says: I will be king. He gets chariots, and fifty men to run ahead of him. David has never once asked him why he does such things. Adonijah gives a feast outside Jerusalem. The general Joab is there, and the priest Abiathar. The prophet Nathan is not invited. Neither is Adonijah’s brother Solomon."
+    place: en-rogel
+    where: "En-rogel, a spring just outside Jerusalem, where Adonijah gives his feast."
+    cites: ["1kgs|1 Kgs 1:1-4", "1kgs|1 Kgs 1:5-10"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: “Step down”, works: [kirta], place: ugarit, text: "A poem from Ugarit, a city on the coast of Syria, was written down hundreds of years before David. In it King Kirta has been very ill. His oldest son, Yassub, comes in. He says that his father is not fit to rule any more. Step down, he says, and I will be king. Kirta has just been healed. He answers his son with a terrible curse.", cites: ["ugaritic-texts|KTU 1.16"], matters: "A weak old king and a son who will not wait: people in this part of the world already knew this story." }
+      - { voice: jewish, teller: early-jewish, title: Already decided, works: [josephus], text: "Josephus, a Jewish historian writing for Romans about 94 CE, puts another scene before this one. David tells Solomon, his youngest son, that he will build God a temple. God chose you as king “before thou wast born,” he says. So when Adonijah gives his feast, he is not only ahead of his father. He is against God.", cites: ["josephus-antiquities|7.14.2", "josephus-antiquities|7.14.4"], matters: "In First Kings nobody says beforehand that God has chosen Solomon. Josephus closes that gap.", more: { about: "the history book that leaves the quarrel out", telling: ["Josephus found his scene in Chronicles, a later book of the Bible that goes over the time of the kings again. There God tells David the name of the next king before the child is born. David calls the whole country together and announces it.", "Chronicles has no feast by the spring, no plan by Nathan, and no killings. It says that all the sons of King David accepted Solomon. A reader who had only Chronicles would never know that anything went wrong."], cites: ["1chr|1 Chr 22:9-10", "1chr|1 Chr 28:5", "1chr|1 Chr 29:22-24"] } }
+      - { voice: jewish, teller: rabbis, title: Runners with hollow feet, text: "The Talmud, the great collection of the rabbis’ teaching, asks what was so special about fifty runners. Any rich man might have them. Its answer is strange. These men had had their spleens taken out, and the soles of their feet cut hollow, so that they could run faster. The rabbis also say that Adonijah wanted the kingdom to fit him, and it did not fit.", cites: ["talmud-bavli|Sanhedrin 21b:4-5"], matters: "For the rabbis, Adonijah is a man trying on a king’s clothes.", more: { about: "whose fault it was", telling: ["The Bible stops to say that David had never corrected this son. Rashi, a Jewish teacher in France who died in 1105, draws a hard lesson from that line: a father who does not correct his son causes his death.", "It had happened before. David’s son Absalom was handsome too, and he too got a chariot and fifty men to run ahead of him. Then he tried to take the kingdom, and was killed."], cites: ["rashi|I Kings 1:6", "2sam|2 Sam 15:1", "2sam|2 Sam 18:14-15"] } }
+      - { voice: scholars, teller: scholars, title: "Did the oldest son have a right?", theory: "No fixed rule", text: "Many readers assume that Adonijah was the rightful heir because he was older. The Bible scholar Andrew Knapp looked for that rule, and did not find it. Nowhere, he says, does the Bible state that a king’s oldest son must be the next king. He thinks that any of the sons could be chosen, and that the king decided.", cites: [knapp-2020], matters: "If he is right, neither brother is stealing the throne. The old king has simply not told anyone his choice.", more: { about: "the verses that point both ways", telling: ["Adonijah himself says that the kingdom was his, and that all Israel expected him to rule. Solomon calls him “mine elder brother” as if that mattered.", "Much later, a king of Judah gives his kingdom to one son “because he was the first-born.” Knapp has an answer to this verse. He thinks that the Hebrew word can mean the son who is treated as the first, whenever he was born."], cites: ["1kgs|1 Kgs 2:15", "1kgs|1 Kgs 2:22", "2chr|2 Chr 21:3", knapp-2020] } }
+    brief:
+      - { teller: christian, text: "The New Testament never mentions Adonijah or his feast." }
+      - { teller: quran, text: "The Qur’an has no feast and no brother who wants the throne." }
+  - title: Nathan’s plan
+    text: "The prophet Nathan goes to Bathsheba, Solomon’s mother. Save your life and your son’s, he says. Go to the king, and ask him: did you not swear to me that Solomon would be king? While you are still speaking, I will come in and say the same. She goes. Nathan comes in after her. David answers with an oath: what I swore to you I will do today. Solomon will sit on my throne."
+    place: jerusalem
+    where: "David’s palace in Jerusalem."
+    cites: ["1kgs|1 Kgs 1:11-14", "1kgs|1 Kgs 1:15-27", "1kgs|1 Kgs 1:28-31"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: An oath to the grandmother, place: nineveh, text: "Naqia was the mother of King Esarhaddon of Assyria, the great empire of the 600s BCE. When he died in 669 BCE, she did not leave the next king to chance. She made the whole royal family swear loyalty to her grandson Ashurbanipal. His own brothers had to swear too. Anyone who heard of a plot had to tell the new king, and her.", cites: ["naqia-treaty|the oath"], matters: "Bathsheba was not unusual. In a palace with many princes, a king’s mother could have real power." }
+      - { voice: christian, teller: christian, title: “The wife of Uriah”, text: "The Gospel of Matthew, one of the four books about the life of Jesus, begins with a list of his ancestors. David and Solomon are in it. Solomon’s mother has no name there. Matthew calls her the wife of Uriah. Uriah was her first husband, a soldier. David took her from him, and then had him killed.", cites: ["matthew|Matt 1:6", "2sam|2 Sam 11:14-17"], matters: "For Christians, the family of Jesus runs through this marriage. Matthew does not hide how it began.", more: { about: "the other family list", telling: ["The Gospel of Luke has a list of the ancestors of Jesus too. It also goes back to David, but not through Solomon. It goes through another son of David, whose name was Nathan.", "He is not the prophet in this story. He was a brother of Solomon, and Chronicles says that Bathsheba was his mother as well."], cites: ["luke|Luke 3:31", "1chr|1 Chr 3:5"] } }
+      - { voice: scholars, teller: scholars, title: A promise nobody wrote down, theory: "The promise was invented", text: "The books of Samuel tell David’s life in detail. They never tell of an oath to Bathsheba. Here Nathan has to give her the words, and arranges to walk in and agree. The scholar Andrew Knapp thinks that there was no such promise. Two people persuaded a confused old man that he had made one.", cites: [knapp-2020, "1kgs|1 Kgs 1:13-14"], matters: "The writer lets us hear the plan being made. He never says whether the promise was real.", more: { about: "the signs that it was real", telling: ["David does not look surprised. He repeats the oath, and adds that he will keep it that same day.", "The books of Samuel also say that God loved Solomon from birth. God sent this same Nathan to give the baby a second name, Jedidiah, which means “loved by the LORD.” So Nathan had reason to believe that this child was special. A promise made in private could easily be missing from the story."], cites: ["1kgs|1 Kgs 1:29-30", "2sam|2 Sam 12:24-25"] } }
+    brief:
+      - { teller: early-jewish, text: "Josephus tells it the same way. His Bathsheba says openly what she fears: if Adonijah is king, he will kill her and her son.", cites: ["josephus-antiquities|7.14.4"] }
+      - { teller: rabbis, text: "Rashi explains Bathsheba’s fear more mildly. Under Adonijah, she and Solomon would be kept from any high position.", cites: ["rashi|I Kings 1:21"] }
+      - { teller: quran, text: "The Qur’an does not mention Nathan or his plan, and says nothing about who Solomon’s mother was." }
+  - title: The king’s own mule
+    text: "David sends for the priest Zadok, the prophet Nathan, and Benaiah, the captain of his guard. Put Solomon on my own mule, he says, and take him down to the spring of Gihon. There Zadok pours holy oil on Solomon’s head. This makes him king. They blow the ram’s horn, and all the people shout: “Long live king Solomon.” They follow him up again, playing pipes, so loudly that the ground seems to split."
+    place: gihon
+    where: "Gihon, the spring just below the old city of Jerusalem."
+    cites: ["1kgs|1 Kgs 1:32-37", "1kgs|1 Kgs 1:38-40"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: A wind from the south, works: [esarhaddon], place: nineveh, text: "King Esarhaddon of Assyria tells how his own first day went. He chose a good month, and a feast day of the god Nabu. He entered Nineveh, his capital, and sat “happily on the throne of my father.” A south wind blew, the right wind for a new king. Good signs came in the sky and on the earth, and prophets brought him messages from the gods.", cites: ["esarhaddon-prism|the throne"], matters: "In Assyria the gods answer at once. In Jerusalem no sign comes. Benaiah can only hope that God will agree: “Amen; so say the LORD.”" }
+      - { voice: christian, teller: christian, title: A song for English kings, text: "Zadok the priest and Nathan the prophet are still sung about in London. Words from this scene were sung when Edgar was crowned king of England in 973, and they have been part of the ceremony since then. In 1727 the composer George Frideric Handel wrote new music for them. Every British king and queen since that year has been crowned with his song, “Zadok the Priest.”", cites: ["zadok-coronation|the anthem"], matters: "Christian kings wanted to begin as Solomon did: with oil, a priest, and God’s blessing.", more: { about: "another king who rides into Jerusalem", telling: ["In the Gospels, the books about the life of Jesus, Jesus rides into Jerusalem on a donkey a few days before he dies. The crowd calls him the son of David.", "Matthew explains it with a line from the prophet Zechariah: your king comes to you, humble, and riding on a donkey. A son of David, on an animal and not in a chariot, with a crowd shouting around him, is also how Solomon came."], cites: ["matthew|Matt 21:4-9"] } }
+      - { voice: jewish, teller: rabbis, title: "Why at a spring?", text: "Kings are given the oil beside a spring, says the Talmud, the great collection of the rabbis’ teaching. It is a good sign: may the kingdom go on like the water. But the rabbis also see a problem. A king’s son needs no oil. He simply inherits. Solomon was given it for one reason only, they say. Adonijah had claimed the throne, and everyone had to see who was king.", cites: ["talmud-bavli|Horayot 12a:9", "talmud-bavli|Horayot 11b:10"], matters: "The grand ceremony was a way to end an argument.", more: { about: "why it mattered that the oil was in a horn", telling: ["The Bible says that Zadok took a horn of oil. The rabbis compared this with other kings.", "Saul, the first king, and Jehu, a later one, were given their oil from a jug. Their families did not rule for long. The oil of David and Solomon came from a horn, and their kingdom lasted."], cites: ["talmud-bavli|Horayot 12a:14", "1kgs|1 Kgs 1:38-40"] } }
+      - { voice: islamic, teller: quran, title: The heir who knew the birds, text: "“Solomon was David’s heir,” says the Qur’an, the holy book of Islam. That is all it says about the change of kings. In the same verse Solomon tells the people that God has taught him the language of birds. Ibn Kathir, a scholar in Damascus in the 1300s, asks what he had inherited. Not money, he answers. It was the kingdom, and the gift of being a prophet.", cites: ["quran|Q 27:16", "ibn-kathir|on Q 27:16"], matters: "In the Bible Solomon needs a plan, a priest and a crowd. In the Qur’an he only needs God.", more: { about: "what Solomon asked for", telling: ["In another chapter Solomon prays for a kingdom such as nobody after him will have. God gives him the wind, which blows where he tells it to. He also puts unruly spirits under his orders. Some of them build for him, and some dive in the sea."], cites: ["quran|Q 38:35-38"] } }
+    brief:
+      - { teller: early-jewish, text: "In Josephus the party is even louder. There is dancing, and both the earth and the air ring with music.", cites: ["josephus-antiquities|7.14.5"] }
+      - { teller: scholars, text: "Solomon does not say a word in this scene, and nobody asks him anything. Other people make him king.", cites: ["1kgs|1 Kgs 1:32-37", "1kgs|1 Kgs 1:38-40"] }
+  - title: The feast is over
+    text: "Adonijah’s guests have just finished eating when they hear the horn. Joab, the old general, asks why the city is so loud. Jonathan, the son of the priest Abiathar, comes with the news: Solomon is king, and is already sitting on the throne. The guests are afraid, and every one of them leaves. Adonijah runs to the altar and holds on to it, afraid for his life. Solomon sends him home. Behave well, he says, and you will not be hurt."
+    place: jerusalem
+    where: "From the spring of En-rogel, Adonijah’s guests could hear the noise in the city."
+    cites: ["1kgs|1 Kgs 1:41-48", "1kgs|1 Kgs 1:49-53"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: “This is our king!”, works: [esarhaddon], place: nineveh, text: "Esarhaddon, king of Assyria, had older brothers who wanted his throne. Their best soldiers blocked his road. Then, he says, the goddess Ishtar broke their bows. The soldiers shouted, “This is our king!” They came over to him, jumping around him like lambs. His brothers left their army and fled “to an unknown land.”", cites: ["esarhaddon-prism|the march to Nineveh"], matters: "In both stories the other side falls apart in a moment, without a battle. That is how winners like to tell it.", more: { about: "what Esarhaddon does not say", telling: ["The Bible knows this king. It says that two sons of Sennacherib, the king of Assyria, killed their father while he was praying, and escaped to the land of Ararat. Then Esarhaddon became king.", "Esarhaddon’s own story blames his brothers for many things. In the part that tells how he became king, he does not mention that his father was murdered."], cites: ["2kgs|2 Kgs 19:36-37", "esarhaddon-prism|the brothers’ revolt"] } }
+      - { voice: jewish, teller: early-jewish, title: The supper nobody ate, works: [josephus], text: "Josephus, a Jewish historian writing about 94 CE, changes one small thing. In the Bible the guests have finished their meal when they hear the horn. In his story the food has just been put on the table. Nobody touches it. They all sit and wonder what the noise can mean, until a messenger runs in and tells them.", cites: ["josephus-antiquities|7.14.6", "1kgs|1 Kgs 1:41-48"], matters: "The frightened silence is his own addition. He wants us to feel the moment when the guests understand." }
+      - { voice: scholars, teller: scholars, title: Holding on to the altar, text: "An altar in Israel had four raised corners, called horns. A person in danger could take hold of them and ask for his life. The Book of Exodus sets a limit. Someone who killed by accident may be protected. A murderer may be taken away, even from God’s altar. Adonijah has killed nobody.", cites: ["exod|Exod 21:12-14", "exod|Exod 27:1-2"], matters: "So Solomon has no reason in law to touch him. When Joab runs to the same altar later, that question comes back." }
+    brief:
+      - { teller: christian, text: "The New Testament does not mention this." }
+      - { teller: rabbis, text: "The rabbis say much more about the altar when Joab runs to it." }
+      - { teller: quran, text: "There is no rival here to forgive." }
+  - title: David’s last orders
+    text: "David is dying. He tells Solomon to be strong and to keep God’s laws. Then he talks about three men. Joab killed two other generals, Abner and Amasa, in a time of peace. Do not let him die of old age. Barzillai fed me when I was running from Absalom. Be kind to his sons. Shimei cursed me that same day. I swore not to kill him, but you are wise, and will know what to do. Then David dies, after forty years as king."
+    place: jerusalem
+    where: "Jerusalem, where David is buried."
+    cites: ["1kgs|1 Kgs 2:1-4", "1kgs|1 Kgs 2:5-9", "1kgs|1 Kgs 2:10-12"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: A speech to the brothers, works: [josephus], text: "In the telling of Josephus, a Jewish historian of about 94 CE, David also makes a public speech. I had six older brothers, he says, and none of them complained when I became king. So I ask my sons not to fight each other now. If God wants it, people can obey even a stranger. How much better to be glad for a brother!", cites: ["josephus-antiquities|7.14.8"], matters: "The Bible never shows David speaking to his other sons about this. Josephus gives him the speech that a good father would have made." }
+      - { voice: christian, teller: christian, title: “His tomb is with us”, text: "The Book of Acts tells about the first Christians. In it Peter, a follower of Jesus, stands up in Jerusalem and reminds the crowd of this death. David died and was buried, he says, and his tomb is still here. So when David wrote in a psalm that God would not leave his holy one in the grave, he did not mean himself. He was speaking of Jesus.", cites: ["acts|Acts 2:29-31", "ps|Ps 16:10"], matters: "For Peter, David’s grave shows that the promise to David was about someone else." }
+      - { voice: jewish, teller: rabbis, title: What Joab had done to David, text: "You know what Joab “did unto me,” says David. Then he speaks only of what Joab did to others. So what had he done to David? Rashi, a Jewish teacher in France who died in 1105, answers with an older story. David had once sent Joab a secret letter, with an order to get Bathsheba’s husband Uriah killed. Joab showed people the letter.", cites: ["rashi|I Kings 2:5", "1kgs|1 Kgs 2:5-9", "2sam|2 Sam 11:14-17"], matters: "Behind the order to punish a killer, the rabbis see a killing that David wanted himself." }
+      - { voice: islamic, teller: quran, title: The son who judged better, text: "The Qur’an, the holy book of Islam, shows David and Solomon judging a case together. One man’s sheep have got into another man’s field at night. It says that God made Solomon understand the matter. It adds at once that God gave wisdom and knowledge to both of them.", cites: ["quran|Q 21:78-79"], matters: "The Qur’an too has a wise son beside his father. Here his wisdom settles a quarrel between neighbors. In First Kings David asks him to use it against his enemies." }
+      - { voice: scholars, teller: scholars, title: "Whose idea were the killings?", theory: "The speech protects Solomon", text: "Take this speech away, and look at what is left. A new king kills his brother, his father’s general, and a man from the family of the king before. With the speech, two of the three deaths are David’s last wish. So the speech can be read as a defense of Solomon. Nobody can say that he acted for himself.", cites: [knapp-2020, mccarter-1984, "1kgs|1 Kgs 2:5-9"], matters: "The defense has a gap. David’s list does not include Adonijah.", more: { about: "the man who was David’s to forgive", telling: ["Years earlier, Shimei had thrown stones at David and called him a man of blood. He came from the family of Saul, the first king. David’s men wanted to kill him at once, and David stopped them.", "Now David tells the story again, and asks for something else. The Bible shows both: the king who forgave in public, and the old man who did not forget."], cites: ["2sam|2 Sam 16:5-8", "2sam|2 Sam 16:9-12", "1kgs|1 Kgs 2:5-9"] } }
+    brief:
+      - { teller: neighbors, text: "Esarhaddon’s father also spoke while he was alive. He made the people of Assyria, and all his sons, swear to protect the youngest.", cites: ["esarhaddon-prism|the youngest brother"] }
+  - title: Adonijah asks for Abishag
+    text: "Adonijah comes to Bathsheba, Solomon’s mother. The kingdom was mine, he says, but the LORD gave it to my brother. I ask for one thing. Let me marry Abishag, the woman who cared for my father. Bathsheba takes the request to Solomon. He bows to her, and has a second throne set beside his own. Then he hears what she wants, and he is furious. Ask for the kingdom for him too, he says. That day he sends Benaiah, and Adonijah is killed."
+    place: jerusalem
+    where: "Solomon’s palace in Jerusalem."
+    cites: ["1kgs|1 Kgs 2:13-18", "1kgs|1 Kgs 2:19-25"]
+    accounts:
+      - { voice: jewish, teller: rabbis, title: The king’s scepter, text: "Nobody but a king may ride the king’s horse, sit on his throne, or use his scepter, the staff that shows his power. The Talmud, the great collection of the rabbis’ teaching, puts Abishag under the same law. She had served King David. So Solomon was allowed to marry her, because he was a king. Adonijah was not.", cites: ["talmud-bavli|Sanhedrin 22a:11-12"], matters: "In this reading Adonijah’s request is about power. He is reaching for something that belongs to the king.", more: { about: "who the second throne was for", telling: ["Solomon sets a throne for “the king’s mother.” Most readers think of Bathsheba. The rabbis thought of someone else: Ruth, the woman from Moab who was David’s great-grandmother.", "In their story she lived long enough to see Solomon, the grandson of her grandson, as king."], cites: ["rashi|I Kings 2:19", "talmud-bavli|Bava Batra 91b:12", "ruth|Ruth 4:21-22"] } }
+      - { voice: scholars, teller: scholars, title: What Solomon heard, text: "In the Bible, taking a king’s woman can mean taking his place. When Absalom rebelled against his father David, he went to David’s women, in a tent on the palace roof where everyone could see. So Solomon’s anger makes sense. But it may also be an excuse. The story never tells us what Adonijah was thinking. We have only his polite request, and his brother’s answer.", cites: ["2sam|2 Sam 16:21-22", "1kgs|1 Kgs 2:19-25"], matters: "Solomon had promised that Adonijah would live if he did no wrong. Everything depends on whether this was wrong.", more: { about: "what Bathsheba may have known", telling: ["Bathsheba calls it “one small petition.” She passes it on without a word of warning. Perhaps she saw no danger in it. Perhaps she saw it very well, and was glad to help Adonijah make a mistake.", "The story does not say. It showed us every step of Nathan’s plan. Here it only reports what she said."], cites: ["1kgs|1 Kgs 2:19-25", "1kgs|1 Kgs 1:11-14"] } }
+    brief:
+      - { teller: neighbors, text: "Esarhaddon’s brothers get away. His story does not say what became of them.", cites: ["esarhaddon-prism|the march to Nineveh"] }
+      - { teller: early-jewish, text: "In the Greek Bible Solomon names a whole plot. Adonijah, he says, already has the priest Abiathar and the general Joab on his side.", cites: ["septuagint|1 Kgs 2:22"] }
+      - { teller: christian, text: "The New Testament does not mention this death." }
+      - { teller: quran, text: "The Qur’an does not say that Solomon killed a brother, or that he had one." }
+  - title: The last enemies
+    text: "Solomon sends Adonijah’s friend, the priest Abiathar, away to his village. Joab hears of it. He runs to God’s tent and holds on to the altar. Come out, says Benaiah. “Nay; but I will die here,” says Joab. Solomon has him killed there. Shimei, who once cursed David, may live as long as he never leaves Jerusalem. Three years later he goes to Gath to fetch two runaway slaves. When he comes back, he is killed too. Now the kingdom is Solomon’s."
+    place: jerusalem
+    where: "Jerusalem. Gath, where Shimei finds his slaves, is about 40 kilometers to the west."
+    cites: ["1kgs|1 Kgs 2:26-27", "1kgs|1 Kgs 2:28-34", "1kgs|1 Kgs 2:36-46"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: A king who says it openly, works: [esarhaddon], place: nineveh, text: "When Esarhaddon was safely king of Assyria, he looked for every soldier who had helped his brothers. He punished them, and he killed their children too. We know this because he says so himself. He had it written on clay, in the same lines that tell of his happy first day.", cites: ["esarhaddon-prism|the throne"], matters: "The Bible also reports the killings that made a new king safe. But it stops to give a reason for each one, as if someone had asked." }
+      - { voice: jewish, teller: early-jewish, title: “I was afraid of thee”, works: [septuagint, josephus], text: "In the Greek Bible Solomon first sends a question: why did you run to the altar? Joab answers, “Because I was afraid of thee, and fled for refuge to the Lord.” The Hebrew does not have these lines. Josephus, a Jewish historian of about 94 CE, goes further. His Solomon invites Joab to come to court and defend himself. Joab will not leave the altar.", cites: ["septuagint|1 Kgs 2:28-31", "josephus-antiquities|8.1.4"], matters: "In the Hebrew, Joab is killed without a hearing. These versions give him the chance to speak.", more: { about: "the son of Joab in the Greek list", telling: ["At the end of this chapter the Greek Bible adds long lists that are not at this place in the Hebrew. One of them names Solomon’s officers.", "The commander of the army there is “Abi son of Joab.” Is this the son of the man whom Solomon had killed? The list does not explain. In the Hebrew Bible, Benaiah has that post."], cites: ["septuagint|1 Kgs 2:46h", "1kgs|1 Kgs 2:35"] } }
+      - { voice: jewish, teller: rabbis, title: Joab’s last argument, text: "The Talmud, the great collection of the rabbis’ teaching, gives Joab a message for the king. You cannot do two things to me. Your father cursed my family. If you kill me, you must take the curses on yourself. Solomon agrees. So, the rabbis say, the curses came down on his own family: illness, violent death, and a king who lived on another man’s bread.", cites: ["talmud-bavli|Sanhedrin 48b:13-14", "talmud-bavli|Sanhedrin 48b:19", "2sam|2 Sam 3:28-29"], matters: "The killing is lawful for the rabbis, but it is not free. The kings of Judah pay for it.", more: { about: "the trial of Joab", telling: ["In another passage the rabbis imagine a trial. Why did you kill Abner? asks Solomon. He killed my brother, says Joab. Abner was defending himself, says Solomon. Then why did he strike to kill, asks Joab, when he could have wounded him? Solomon has no answer. He drops that charge.", "He finds him guilty in the end. But the same page praises Joab. His door was open to the poor, it says, and without him David could never have sat and studied."], cites: ["talmud-bavli|Sanhedrin 49a:2-4", "talmud-bavli|Sanhedrin 49a:10", "talmud-bavli|Sanhedrin 49a:16"] } }
+      - { voice: scholars, teller: scholars, title: A defense that shows too much, text: "The scholar Andrew Knapp describes a puzzle that has occupied many readers. Almost everyone thinks that this story was told to support Solomon. Yet it shows a secret plan, a doubtful promise, and four men removed one after another. It gives reasons for what Solomon did. It never gives him a clear right to be king.", cites: [knapp-2020], matters: "Perhaps too many people remembered these things for a writer to leave them out. He could only explain them.", more: { about: "the ways to solve the puzzle", telling: ["One way is to say that the writer supported Solomon, and that nobody at the time was shocked by a prince who removed his rivals.", "Another is to say that the writer only seemed to support him. Knapp points to a whole book about this idea, by the scholar Eric Seibert. It is called “Subversive Scribes.” A scribe who worked for the king could not attack him. But he could write down exactly what had happened."], cites: [knapp-2020] } }
+    brief:
+      - { teller: christian, text: "Jesus speaks of the wisdom of Solomon, and of his fine clothes. He does not speak of how his rule began.", cites: ["matthew|Matt 12:42", "matthew|Matt 6:29"] }
+      - { teller: quran, text: "The Qur’an calls Solomon an excellent servant of God, who always turned back to him.", cites: ["quran|Q 38:30"] }
+retellings:
+  - voice: neighbors
+    from: Assyria
+    title: The youngest of the brothers
+    same: "A younger son is chosen, the older brothers object, and the youngest wins."
+    different: "King Esarhaddon tells it himself. He says at every step that the gods had chosen him. In Kings nobody brings such a message."
+    cites: ["esarhaddon-prism|the youngest brother", "esarhaddon-prism|the march to Nineveh"]
+  - voice: jewish
+    title: A case for the court
+    same: "The rabbis had the same Hebrew story, with every death in it."
+    different: "They ask if each person was treated by the law. Joab gets a trial and a last argument, and Solomon’s family pays for his death."
+    cites: ["talmud-bavli|Sanhedrin 48b:13-14", "talmud-bavli|Sanhedrin 49a:2-4"]
+  - voice: christian
+    title: The model of a crowned king
+    same: "A priest pours oil on Solomon, and the people shout."
+    different: "The quarrel is left out. Solomon is an ancestor of Jesus, and a picture of how God makes a king."
+    cites: ["matthew|Matt 1:6", "zadok-coronation|the anthem"]
+  - voice: islamic
+    title: Father and son, both prophets
+    same: "Solomon follows his father David as king."
+    different: "There is no rival, no plan and no killing. The kingdom passes from one prophet to another as a gift from God."
+    cites: ["quran|Q 27:16", "quran|Q 21:78-79"]
+  - voice: scholars
+    title: A new king explains himself
+    same: "They read the same two chapters, in Hebrew and in Greek."
+    different: "They read them as an answer to people who said that Solomon had no right to the throne, and look for what the answer lets slip."
+    cites: [knapp-2020, mccarter-1984]
+compare:
+  texts:
+    - { voice: torah, name: First Kings }
+    - { voice: torah, name: Chronicles }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: The Qur’an }
+  rows:
+    - label: Who chooses Solomon
+      cells:
+        - { text: "David, after Nathan and Bathsheba speak to him.", cites: ["1kgs|1 Kgs 1:28-31"] }
+        - { text: "God, before Solomon is born.", cites: ["1chr|1 Chr 22:9-10"] }
+        - { text: "God, before he is born. David still has to be reminded.", cites: ["josephus-antiquities|7.14.2", "josephus-antiquities|7.14.5"] }
+        - { text: "It names him as David’s heir, and gives no reason.", cites: ["quran|Q 27:16"] }
+    - label: What his brothers do
+      cells:
+        - { text: "Adonijah says that he will be king.", cites: ["1kgs|1 Kgs 1:5-10"] }
+        - { text: "They all accept him.", cites: ["1chr|1 Chr 29:22-24"] }
+        - { text: "Adonijah claims the throne. David asks his sons not to fight.", cites: ["josephus-antiquities|7.14.4", "josephus-antiquities|7.14.8"] }
+        - { text: "They are not mentioned.", cites: ["quran|Q 27:16"] }
+    - label: What Bathsheba does
+      cells:
+        - { text: "She reminds David of an oath.", cites: ["1kgs|1 Kgs 1:15-27"] }
+        - { text: "She is only named as Solomon’s mother.", cites: ["1chr|1 Chr 3:5"] }
+        - { text: "The same as in Kings.", cites: ["josephus-antiquities|7.14.4"] }
+        - { text: "She is not mentioned.", cites: ["quran|Q 27:16"] }
+    - label: Who dies
+      cells:
+        - { text: "Adonijah, Joab and Shimei.", cites: ["1kgs|1 Kgs 2:19-25", "1kgs|1 Kgs 2:28-34", "1kgs|1 Kgs 2:36-46"] }
+        - { text: "Only David, of old age.", cites: ["1chr|1 Chr 29:28"] }
+        - { text: "The same three. Joab is first called to court.", cites: ["josephus-antiquities|8.1.3", "josephus-antiquities|8.1.4", "josephus-antiquities|8.1.5"] }
+        - { text: "Nobody.", cites: ["quran|Q 27:16"] }
+fuller:
+  teller: neighbors
+  voice: neighbors
+  from: Assyria
+  title: "How Esarhaddon became king"
+  intro: "Esarhaddon ruled Assyria from 681 to 669 BCE. He had this story written on many-sided blocks of clay. It is his side only. What his brothers would have said, we do not know."
+  parts:
+    - { title: "The father’s choice", text: "I am the youngest of my brothers, he begins. My father said in front of them all: this is the son who will follow me. He asked the gods, and they answered with a firm yes. Then he gathered the people and my brothers, and made them swear an oath.", cites: ["esarhaddon-prism|the youngest brother"] }
+    - { title: "The lies", text: "My brothers were jealous. They told lies about me, until my father’s heart turned away from me. Deep down he still wanted me to be king. The gods hid me in a secret place and kept me safe.", cites: ["esarhaddon-prism|the brothers’ revolt"] }
+    - { title: "The fight in Nineveh", text: "Then my brothers lost their minds. In Nineveh, the capital, they fought each other for the throne, butting heads like young goats. When I heard of it I tore my clothes, cried out, and prayed.", cites: ["esarhaddon-prism|the brothers’ revolt", "esarhaddon-prism|the march to Nineveh"] }
+    - { title: "The march through the snow", text: "I did not wait one day. I did not pack food, or fear the winter snow. I flew like an eagle. Their army stood in my way, but the goddess Ishtar broke their bows, and the soldiers came over to me. My brothers fled.", cites: ["esarhaddon-prism|the march to Nineveh"] }
+    - { title: "The throne", text: "I entered Nineveh with joy and sat on my father’s throne. The right wind blew, and the signs were good. I found the soldiers who had helped my brothers, and punished them, and killed their children.", cites: ["esarhaddon-prism|the throne"] }
+debates:
+  - question: "Did David really promise the throne to Solomon?"
+    short: "Bathsheba and David both speak of an oath. No earlier chapter mentions it."
+    sides:
+      - { voice: scholars, title: "No, it was invented", text: "Andrew Knapp reads it this way. The promise first appears when Nathan needs it, and he tells Bathsheba what to say. David is old and no longer knows what goes on in his own house.", cites: [knapp-2020, "1kgs|1 Kgs 1:11-14"] }
+      - { voice: torah, title: "Yes, before he was born", text: "In Chronicles God himself names Solomon as the next king, and David announces it to the whole country. Nobody needs to remind him.", cites: ["1chr|1 Chr 22:9-10", "1chr|1 Chr 28:5"] }
+      - { voice: jewish, title: "Yes, and the story is about keeping it", text: "Josephus puts the two books together. God’s choice comes first. Then David forgets to act on it, until Nathan and Bathsheba make him keep his word.", cites: ["josephus-antiquities|7.14.2", "josephus-antiquities|7.14.5"] }
+  - question: "Is the story for Solomon or against him?"
+    short: "It gives a reason for every death. It also shows us things that a friend of Solomon might have hidden."
+    sides:
+      - { voice: scholars, title: "It defends him", text: "Adonijah broke the terms, Joab was a murderer, and Shimei broke his oath. David himself asked for two of the deaths. A story that explains so carefully is answering someone.", cites: [mccarter-1984, "1kgs|1 Kgs 2:28-34"] }
+      - { voice: scholars, title: "It exposes him", text: "Solomon kills a brother for asking a question, and a man at an altar. Then comes the calm last line: the kingdom was his. A reader may well ask what it cost.", cites: ["1kgs|1 Kgs 2:19-25", "1kgs|1 Kgs 2:36-46"] }
+  - question: "Why does Chronicles leave all of this out?"
+    short: "The writer of Chronicles used the books of Samuel and Kings. He must have known the story."
+    sides:
+      - { voice: scholars, title: "To give a better example", text: "Chronicles cares most about the Temple. David plans it and Solomon builds it. Two such men should not begin with a palace quarrel.", cites: ["1chr|1 Chr 28:5", "1chr|1 Chr 22:9-10"] }
+      - { voice: scholars, title: "Because readers could find it elsewhere", text: "Chronicles tells its readers that more about David is written in other books. There is even one small sign of the story: it says that Solomon was made king “the second time.”", cites: ["1chr|1 Chr 29:29", "1chr|1 Chr 29:22-24"] }
+remember:
+  - "Solomon becomes king because Nathan and Bathsheba reach the old king before Adonijah’s feast is over."
+  - "The promise that they remind David of is not written anywhere earlier in the Bible."
+  - "First Kings reports the killings that follow. Chronicles tells of the same kings and leaves them out."
+check:
+  - { q: "Who is not invited to Adonijah’s feast?", a: "Among others, his brother Solomon and the prophet Nathan. Nathan sees the danger, and goes to Solomon’s mother." }
+  - { q: "Why does Solomon get so angry about Abishag?", a: "He takes the request as a claim to the throne. The rabbis agree: what belonged to the king may only go to a king." }
+  - { q: "What does King Esarhaddon’s story have in common with this one?", a: "He too was a younger son, and had to explain why he ruled and not his older brothers." }
+next: "Solomon’s kingdom breaks in two after his death. In the northern part, a king marries a princess who serves the god Baal. The next story is about the prophet who stands against them: Elijah."

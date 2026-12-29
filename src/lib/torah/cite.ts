@@ -19,8 +19,6 @@ export const HEBREW: Record<string, string> = {
   neh: "Nehemiah",
   ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah", dan: "Daniel",
   mal: "Malachi",
-  ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah",
-  dan: "Daniel",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {

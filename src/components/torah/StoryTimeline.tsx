@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { ChevronDown } from "lucide-react";
 import type { Dated, ReadyStory, Voice, Work } from "@/lib/torah/schema";
-import { bookOf, textOf } from "@/lib/torah/book";
+import { bookOf, sceneText, textOf } from "@/lib/torah/book";
 import { useVoice } from "@/lib/torah/voice-store";
 import { shows } from "@/lib/torah/voices";
 import { cn } from "@/lib/utils";
@@ -148,7 +148,7 @@ export function StoryTimeline({ story, works, sources }: { story: ReadyStory; wo
               const on = open.has(r.id);
               return (
                 <li key={r.id} className={cn(i === 2 && "border-t border-[var(--limestone-line)]")}>
-                  {i === 2 && <p className="relative pt-1.5 text-sm text-foreground/75">At each step the {textOf(story)} speaks first, then:</p>}
+                  {i === 2 && <p className="relative pt-1.5 text-sm text-foreground/75">{story.scenes.every((s) => sceneText(story, s.cites).voice === "torah") ? `At each step the ${textOf(story)} speaks first, then:` : "At each step the main story comes first, then:"}</p>}
                   <button type="button" aria-expanded={on} aria-controls={`row-${r.id}`} onClick={() => toggle(r.id)} className="block min-h-11 w-full space-y-0.5 rounded-sm py-1.5 text-left hover:bg-foreground/5">
                     <span className="flex items-baseline gap-x-3">
                       <span className="flex flex-1 flex-wrap items-baseline gap-x-3">

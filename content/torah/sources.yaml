@@ -3367,6 +3367,8 @@ passages:
     edition: "Translation: Alfred John Church and William Jackson Brodribb, 1864 (public domain)."
     link: "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5"
     lines:
+      - { text: "There stood a temple of immense wealth." }
+      - { text: "The Macedonian power was now weak, while the Parthian had not yet reached its full strength, and, as the Romans were still far off, the Jews chose kings for themselves. Expelled by the fickle populace, and regaining their throne by force of arms, these princes, while they ventured on the wholesale banishment of their subjects, on the destruction of cities, on the murder of brothers, wives, and parents, and the other usual atrocities of despots, fostered the national superstition by appropriating the dignity of the priesthood as the support of their political power." }
       - { text: "King Antiochus strove to destroy the national superstition, and to introduce Greek civilization, but was prevented by his war with the Parthians from at all improving this vilest of nations" }
   "jubilees|15:31-32":
     edition: "Translation: R. H. Charles, 1913 (public domain)."

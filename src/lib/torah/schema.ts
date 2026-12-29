@@ -56,8 +56,8 @@ const Account = z.object({
   voice: VoiceEnum.exclude(["torah"]), title: z.string(), text: z.string(), place: z.string().optional(), cites: Cites,
   /** One short paragraph, always shown: what this telling changes. */
   matters: z.string().optional(),
-  /** Opened in a window: what Genesis says, then the telling in full. */
-  more: z.object({ genesis: z.string(), telling: z.array(z.string()).min(1), cites: Cites }).optional(),
+  /** Opened in a window: only what the card does not already say. `about` names it on the button. */
+  more: z.object({ about: z.string(), genesis: z.string().optional(), telling: z.array(z.string()).min(1), cites: Cites }).optional(),
 });
 export type Account = z.infer<typeof Account>;
 

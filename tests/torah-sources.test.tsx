@@ -132,11 +132,11 @@ describe("the story map", () => {
     expect(screen.getByRole("img").getAttribute("aria-label")).not.toMatch(/Nippur|Judi/);
   });
 
-  it("opens the whole explanation: Genesis, the telling, why it matters, the sources", () => {
+  it("opens on what the card does not say, then Genesis and the sources", () => {
     show();
-    fireEvent.click(screen.getByRole("button", { name: "Read more about “Angels and giants”" }));
+    fireEvent.click(screen.getByRole("button", { name: /^Read more: what the angels taught/ }));
     const box = screen.getByRole("dialog", { name: "Angels and giants" });
-    for (const h of ["What Genesis says", "How it is told here", "Why it matters", "Read the sources"]) expect(within(box).getByRole("heading", { name: h })).toBeTruthy();
+    for (const h of ["what the angels taught, and how God answered", "Compare Genesis", "Read the sources"]) expect(within(box).getByRole("heading", { name: h })).toBeTruthy();
     expect(within(box).getByText("1 Enoch 10:1-8")).toBeTruthy();
   });
 
@@ -146,7 +146,10 @@ describe("the story map", () => {
     for (const story of full) for (const s of story.scenes) for (const a of s.accounts) {
       expect(a.text.split(/\s+/).length, a.title).toBeLessThanOrEqual(75);
       expect(a.matters, a.title).toBeTruthy();
-      expect(a.more!.telling.join(" ").split(/\s+/).length, a.title).toBeGreaterThanOrEqual(60);
+      // The button promises something new, so the window may not repeat the card.
+      const card = `${a.text} ${a.matters}`.split(/(?<=[.?!])\s+/).filter((x) => x.split(" ").length > 4);
+      for (const line of card) expect(a.more!.telling.join(" "), a.title).not.toContain(line);
+      expect(a.more!.about, a.title).toBeTruthy();
       if (a.place) expect(story.places, a.title).toContain(a.place);
     }
   });

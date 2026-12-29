@@ -102,3 +102,29 @@
 - { term: "Artemis", match: ["Artemis"], text: "The Greek goddess of hunting and wild animals." }
 - { term: "Euripides", match: ["Euripides"], text: "One of the great writers of tragedies in Athens. He died about 406 BCE." }
 - { term: "Eid al-Adha", match: ["Eid al-Adha"], text: "“The feast of the sacrifice,” the biggest holiday of the Muslim year. It remembers Ibrahim and his son." }
+- { term: "George Smith", match: ["George Smith"], text: "A Londoner with hardly any schooling who taught himself to read ancient clay tablets. In 1872, at the British Museum, he found the Babylonian flood story. He died in 1876, at 36." }
+- { term: "Nineveh", match: ["Nineveh"], text: "The last capital of Assyria, across the river from modern Mosul in northern Iraq. It was destroyed in 612 BCE. Its royal library of clay tablets was dug up in the 1800s." }
+- { term: "Uruk", match: ["Uruk"], text: "One of the first cities in the world, in southern Iraq. In the poem, Gilgamesh is its king." }
+- { term: "Kish", match: ["Kish"], text: "An old city in Iraq, near Babylon." }
+- { term: "Josiah", match: ["Josiah"], text: "A king of Judah in the late 600s BCE. The Bible says he closed every place of worship except the Temple in Jerusalem." }
+- { term: "Solomon", match: ["Solomon"], text: "In the Bible, King David’s son. He builds the first Temple in Jerusalem, in the 900s BCE." }
+- { term: "Paul", match: ["Paul"], text: "A Jewish teacher who came to believe in Jesus and spread the faith to people who were not Jews. His letters, from about 50 to 60 CE, are the oldest writings in the New Testament." }
+- { term: "Herod", match: ["Herod"], text: "King of Judea for Rome when Jesus was born. He died in 4 BCE." }
+- { term: "Ramesses II", match: ["Ramesses II"], text: "One of Egypt’s most powerful kings, from 1279 to 1213 BCE. He put up more statues and buildings than almost any other." }
+- { term: "Merneptah", match: ["Merneptah"], text: "King of Egypt after his father, Ramesses II. His victory stone of about 1208 BCE has the oldest known mention of Israel." }
+- { term: "Nubia", match: ["Nubia"], text: "The land along the Nile south of Egypt, mostly in what is now Sudan." }
+- { term: "Edom", match: ["Edom"], text: "A people and land south of the Dead Sea, in what is now southern Jordan and Israel. In Genesis they come from Esau, Jacob’s brother." }
+- { term: "Levites", match: ["Levites"], text: "The tribe of Levi, which had the job of serving in Israel’s worship. Moses and Aaron belonged to it." }
+- { term: "Seth", match: ["Seth"], text: "The third son of Adam and Eve, born after Cain killed Abel. Noah comes from his family." }
+- { term: "Cain", match: ["Cain"], text: "The first son of Adam and Eve. He killed his brother Abel." }
+- { term: "Sodom", match: ["Sodom"], text: "A city that God destroys in Genesis for its wickedness. Abraham first argues that God should spare it." }
+- { term: "Hagar", match: ["Hagar"], text: "An Egyptian servant in Abraham’s house, and the mother of his first son, Ishmael." }
+- { term: "Mecca", match: ["Mecca"], text: "A city in Arabia, now in Saudi Arabia. Muhammad was born there, and Muslims turn toward it when they pray." }
+- { term: "Muhammad", match: ["Muhammad"], text: "The prophet of Islam, who lived from about 570 to 632 CE. Muslims believe that God gave him the Qur’an." }
+- { term: "Zion", match: ["Zion"], text: "A name for the Temple hill in Jerusalem, and for the city itself." }
+- { term: "Achilles", match: ["Achilles"], text: "The greatest Greek fighter in the stories of the Trojan War." }
+- { term: "Aristotle", match: ["Aristotle"], text: "A Greek philosopher, 384–322 BCE. He also wrote about how plays work." }
+- { term: "Martin Luther", match: ["Martin Luther"], text: "The German monk whose protest against the Catholic Church in 1517 began the Protestant churches." }
+- { term: "Alexander the Great", match: ["Alexander the Great"], text: "A Greek-speaking king from Macedonia who conquered the lands from Egypt to India. He died in 323 BCE." }
+- { term: "Hermes", match: ["Hermes"], text: "The Greek messenger god. Greeks thought he was the same as Thoth, Egypt’s god of writing." }
+- { term: "Thoth", match: ["Thoth"], text: "The Egyptian god of writing and wisdom." }

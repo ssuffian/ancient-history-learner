@@ -144,8 +144,8 @@ describe("relevant podcasts", () => {
 describe("headings", () => {
   it("name the book the story is in", () => {
     open("out-of-egypt");
-    fireEvent.click(screen.getByRole("button", { name: "Read more about “General Moses”" }));
-    expect(screen.getByRole("heading", { name: "What Exodus says" })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: /^Read more: the flying snakes/ }));
+    expect(screen.getByRole("heading", { name: "Compare Exodus" })).toBeTruthy();
     expect(document.body.textContent).not.toMatch(/two accounts inside Genesis/);
   });
 });

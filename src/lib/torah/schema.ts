@@ -378,9 +378,11 @@ export const Territory = z.object({
   cites: Cites,
   /** Names in the Cliopatria dataset, with our own first and last year where history is better known. */
   borders: z.array(z.union([z.string(), z.object({ name: z.string(), from: Year.optional(), to: Year.optional() })])).optional(), from: Year.optional(), until: Year.optional(),
+  /** Why the map starts and stops showing them, when we drew the shape. */
+  dates: z.string().optional(),
   /** Our own rough shapes, as longitude and latitude. */
   drawn: z.array(z.object({ from: Year, to: Year, rings: z.array(z.array(Corner).min(3)).min(1) })).optional(),
-}).refine((t) => !t.borders !== !t.drawn, "give either borders or drawn");
+}).refine((t) => !t.borders !== !t.drawn, "give either borders or drawn").refine((t) => !t.drawn || t.dates, "say in dates why the map starts and stops showing them");
 export type Territory = z.infer<typeof Territory>;
 /** The explainer behind a people or a state on the places map. */
 export const PeopleMore = z.object({

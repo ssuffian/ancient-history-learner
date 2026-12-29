@@ -40,7 +40,7 @@ export default async function PlacesPage() {
     }
   }
 
-  const titles = Object.fromEntries(territories.flatMap((t) => t.stories).map((id) => [id, torah.stories.find((s) => s.id === id)?.title ?? kb.stories.get(id)!.story.title]));
+  const titles = Object.fromEntries([...territories.flatMap((t) => t.stories), ...moments.flatMap((m) => m.story ?? [])].map((id) => [id, torah.stories.find((s) => s.id === id)?.title ?? kb.stories.get(id)!.story.title]));
 
   const groups = [
     { title: "Peoples", note: "A dashed edge on the map. We drew these shapes ourselves, and they are rough. A people does not stop at a line.", list: territories.filter((t) => t.kind === "people") },

@@ -29,6 +29,9 @@ const VIEWS = [
 ];
 const span = (from: number, to: number) =>
   from < 0 && to < 0 ? `${-from}–${-to} BCE` : from > 0 ? `${from}–${to} CE` : `${formatYear(from)} – ${formatYear(to)}`;
+/** The map has a first and a last year. Peoples do not begin or end there. */
+const during = (from: number, to: number) =>
+  from <= FIRST ? (to >= LAST ? "the whole time" : `until ${formatYear(to)}`) : to >= LAST ? `from ${formatYear(from)}, and still here when the map ends` : span(from, to);
 const color = (hue: number) => `oklch(var(--land-l) var(--land-c) ${hue})`;
 const label = (y: number) => (y === FIRST ? `${formatYear(y)} or earlier` : formatYear(y));
 /** There is no year 0. */
@@ -224,19 +227,28 @@ export function PlacesMap({ territories, moments, places, sources, titles, about
   const card = (t: Territory) => (
     <div className="space-y-2 pb-1 text-sm leading-relaxed text-foreground/85">
       <p><Words text={t.text} /></p>
-      <p className="text-foreground/70">On this map: {shapes?.[t.id] ? span(real(shapes[t.id][0][0]), real(shapes[t.id].at(-1)![1])) : ""}{shapes?.[t.id]?.[0][0] === FIRST ? ", and before" : ""}.</p>
+      <p className="text-foreground/70">{t.dates ?? (shapes?.[t.id] ? `On this map: ${during(real(shapes[t.id][0][0]), real(shapes[t.id].at(-1)![1]))}.` : "")}</p>
       {about[t.id] && <button type="button" aria-haspopup="dialog" onClick={() => setReading(t.id)} className="min-h-9 rounded-full border border-foreground/40 px-3 py-1.5 text-left font-medium text-foreground hover:border-foreground">Read more: {t.name}</button>}
       {t.stories.map((s) => <p key={s}>Story: <Link href={`/stories/${s}`} className="text-lapis underline underline-offset-2">{titles[s]}</Link></p>)}
       <Cites cites={t.cites} sources={sources} />
     </div>
   );
+  const chip = (t: Territory) => <span aria-hidden className={cn("size-3.5 shrink-0 rounded-[3px] border-2", t.kind === "people" && "border-dashed")} style={{ borderColor: color(t.hue), background: `color-mix(in oklab, ${color(t.hue)} 45%, transparent)` }} />;
   const row = (t: Territory, note?: string) => (
     <li key={`${t.id}${note ?? ""}`}>
       <button type="button" aria-expanded={chosen === t.id} onClick={() => setChosen(chosen === t.id ? null : t.id)} className="flex min-h-10 w-full items-center gap-2.5 text-left font-medium hover:underline">
-        <span aria-hidden className={cn("size-3.5 shrink-0 rounded-[3px] border-2", t.kind === "people" && "border-dashed")} style={{ borderColor: color(t.hue), background: `color-mix(in oklab, ${color(t.hue)} 45%, transparent)` }} />
-        <span>{t.name}{t.kind === "people" && <span className="font-normal text-foreground/65"> (a people)</span>}</span>
+        {chip(t)}
+        <span>{t.name}</span>
       </button>
       {chosen === t.id && card(t)}
+    </li>
+  );
+
+  /** At a spot, everyone is described at once. There are only a few. */
+  const resident = (t: Territory) => (
+    <li key={t.id}>
+      <h4 className="flex min-h-10 items-center gap-2.5 font-medium">{chip(t)}{t.name}</h4>
+      {card(t)}
     </li>
   );
 
@@ -326,21 +338,22 @@ export function PlacesMap({ territories, moments, places, sources, titles, about
           {moment && (
             <p className="max-w-2xl leading-relaxed text-foreground/85">
               <strong className="font-semibold text-foreground">{formatYear(moment.year)}.</strong> <Words text={moment.text} />{" "}
-              {moment.story && <Link href={`/stories/${moment.story}`} className="text-lapis underline underline-offset-2">Read the story</Link>}
+              {moment.story && <Link href={`/stories/${moment.story}`} className="text-lapis underline underline-offset-2">{titles[moment.story] ? `Story: ${titles[moment.story]}` : "Read the story"}</Link>}
             </p>
           )}
+          <p className="max-w-2xl text-sm leading-relaxed text-foreground/70">Solid edge: a kingdom or empire, with borders as historians draw them. Dashed edge: a rough guess, drawn by us, of where a people lived.</p>
         </div>
 
         <div ref={panel} aria-live="polite" className="scroll-mb-4 space-y-5">
           {spot ? (
             <>
               <div className="flex items-start justify-between gap-3">
-                <h2 className="font-display text-2xl font-semibold tracking-tight">{spot.name ?? "This spot"}</h2>
+                <h2 className="font-display text-2xl font-semibold tracking-tight">{spot.name ?? "Who lived here?"}</h2>
                 <button type="button" onClick={() => { setSpot(null); setChosen(null); }} aria-label="Clear the spot" className="-mt-1 grid size-10 shrink-0 place-items-center text-foreground/70"><X className="size-5" aria-hidden /></button>
               </div>
               <div>
                 <h3 className="mb-1 text-sm font-semibold text-foreground/70">In {formatYear(year)}</h3>
-                {here.length > 0 ? <ul>{here.map((n) => row(n.t))}</ul> : <p className="text-sm leading-relaxed text-foreground/85">Nobody on our list. That does not mean that nobody lived here.</p>}
+                {here.length > 0 ? <ul className="space-y-3">{here.map((n) => resident(n.t))}</ul> : <p className="text-sm leading-relaxed text-foreground/85">Nobody on our list. That does not mean that nobody lived here.</p>}
               </div>
               {(() => {
                 const p = places.find((x) => x.name === spot.name);
@@ -353,7 +366,7 @@ export function PlacesMap({ territories, moments, places, sources, titles, about
               })()}
               {past.length > 0 && (
                 <div>
-                  <h3 className="mb-1 text-sm font-semibold text-foreground/70">Everyone here, in order</h3>
+                  <h3 className="mb-1 text-sm font-semibold text-foreground/70">Who the map shows here, {formatYear(FIRST)} to {formatYear(LAST)}</h3>
                   <ol className="border-l-2 border-[var(--limestone-line)] pl-3">
                     {past.map((h) => {
                       const t = byId.get(h.id)!;
@@ -362,7 +375,7 @@ export function PlacesMap({ territories, moments, places, sources, titles, about
                         <li key={`${h.id}${h.from}`}>
                           <button type="button" onClick={() => { go(Math.max(h.from, FIRST)); setChosen(null); }} className={cn("flex min-h-9 w-full items-baseline gap-2 py-1 text-left text-sm hover:underline", on ? "font-semibold" : "text-foreground/80")}>
                             <span aria-hidden className="size-2.5 shrink-0 rounded-[2px]" style={{ background: color(t.hue) }} />
-                            <span>{t.name} <span className="font-normal tabular-nums text-foreground/65">{span(real(h.from), real(h.to))}</span></span>
+                            <span>{t.name} <span className="font-normal tabular-nums text-foreground/65">{during(real(h.from), real(h.to))}</span></span>
                           </button>
                         </li>
                       );

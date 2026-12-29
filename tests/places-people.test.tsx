@@ -4,6 +4,7 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { PlacesMap } from "@/components/torah/PlacesMap";
 import { getEntries, peoplesAbout, type PeopleAbout } from "@/lib/find/build";
+import { project } from "@/lib/geo/ancient-world";
 import { find } from "@/lib/find/match";
 import type { Entry } from "@/lib/find/types";
 import { torahPageData } from "@/lib/torah/page-data";
@@ -39,6 +40,23 @@ describe("the people on the places map", () => {
     expect(box.getByRole("heading", { name: "In the Bible" })).toBeTruthy();
     expect(box.getByText("Ruth and Naomi").closest("details")!.textContent).toMatch(/Moab/);
     expect(box.getByRole("link", { name: /related to Israel/ }).getAttribute("href")).toBe("/neighbors#moabites");
+  });
+  it("says at a tapped spot who lived there, and why the dates are what they are", async () => {
+    const { container } = show();
+    await screen.findByRole("img", { name: /850 BCE.*Arabs/ });
+    const svg = container.querySelector("svg[role=img]")!;
+    const [, , w, h] = svg.getAttribute("viewBox")!.split(" ").map(Number);
+    const [x, y] = svg.getAttribute("viewBox")!.split(" ").map(Number);
+    const at = project(29, 39);
+    svg.parentElement!.getBoundingClientRect = () => ({ left: 0, top: 0, width: 800, height: 560 }) as DOMRect;
+    const spot = { button: 0, pointerId: 1, clientX: ((at.x - x) / w) * 800, clientY: ((at.y - y) / h) * 560 };
+    fireEvent.pointerDown(svg, spot);
+    fireEvent.pointerUp(svg, spot);
+    expect(screen.getByRole("heading", { name: "Who lived here?" })).toBeTruthy();
+    expect(screen.getByText(/Gindibu the Arab/)).toBeTruthy();
+    expect(screen.getByText(/when they are first written about/)).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Read more: Arabs" })).toBeTruthy();
+    expect(screen.getByRole("button", { name: /Muslim caliphate.*still here when the map ends/ })).toBeTruthy();
   });
   it("goes from the window to the map", async () => {
     window.location.hash = "#about=lydia";

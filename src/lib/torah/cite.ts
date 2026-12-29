@@ -18,12 +18,14 @@ export const HEBREW: Record<string, string> = {
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
   neh: "Nehemiah",
   ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah",
+  dan: "Daniel",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
   matthew: "Matthew", hebrews: "Hebrews", james: "James", "1peter": "1 Peter", "1corinthians": "1 Corinthians",
   galatians: "Galatians", "2peter": "2 Peter", jude: "Jude", mark: "Mark", luke: "Luke", john: "John",
   acts: "Acts", romans: "Romans", revelation: "Revelation", "1-maccabees": "1 Maccabees",
+  "2-maccabees": "2 Maccabees", philippians: "Philippians",
 };
 const TALMUD = "talmud-bavli";
 
@@ -113,6 +115,10 @@ const SHORT: Record<string, string> = {
   protevangelium: "Protevangelium of James", "assyrian-records": "Records of the kings of Assyria,",
   "marduk-prophecy": "Marduk Prophecy", "hittite-prayers": "Hittite tablets,", "kiriath-jearim-2025": "Report of the dig at Kiriath-jearim",
   "augustine-psalms": "Augustine, on", "merneptah-karnak": "Merneptah’s Karnak inscription", "medinet-habu": "Temple of Ramesses III", "ekron-inscription": "Ekron inscription", "exum-michal": "Exum, on Michal",
+  polybius: "Polybius,", diodorus: "Diodorus,", "tacitus-histories": "Tacitus, Histories", "heliodorus-stele": "Letter about Heliodorus",
+  "al-hanissim": "Prayer “For the miracles,”", "pesikta-rabbati": "Pesikta Rabbati", "golinkin-dreidel": "Golinkin, The Origin of the Dreidel",
+  "kuntillet-ajrud": "Kuntillet Ajrud inscriptions", "khirbet-el-qom": "Khirbet el-Qom tomb inscription", "elephantine-papyri": "Elephantine papers",
+  "cyrus-cylinder": "Cyrus Cylinder", "aten-hymn": "Great Hymn to the Aten", "mishneh-torah": "Maimonides, Mishneh Torah,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

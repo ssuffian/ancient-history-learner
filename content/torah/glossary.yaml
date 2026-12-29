@@ -279,3 +279,11 @@
 - { term: "Ahimelech", match: ["Ahimelech"], text: "The chief priest at the town of Nob. He gave David bread and Goliath’s sword." }
 - { term: "Teraphim", match: ["teraphim"], text: "The Hebrew word for figures kept in a house, probably images of gods or of ancestors." }
 - { term: "Talut", match: ["Talut"], text: "The name of King Saul in the Qur’an and in Islamic stories." }
+- { term: "Judah Maccabee", match: ["Judah Maccabee"], text: "The leader of the Jewish fighters against King Antiochus the Fourth in the 160s BCE. Greek books call him Judas Maccabeus." }
+- { term: "Mattathias", match: ["Mattathias"], text: "An old priest from the village of Modin. He and his five sons began the revolt against King Antiochus the Fourth." }
+- { term: "Menelaus", match: ["Menelaus"], text: "A man who bought the office of high priest in Jerusalem from a Greek king, about 172 BCE." }
+- { term: "Polybius", match: ["Polybius"], text: "A Greek historian of the 2nd century BCE, who described how Rome came to power." }
+- { term: "Mot", match: ["Mot"], text: "The god of death in the stories of Ugarit. His name simply means death." }
+- { term: "Anat", match: ["Anat"], text: "A fierce goddess of Ugarit and Canaan, and the sister of Baal." }
+- { term: "Elohim", match: ["Elohim"], hebrew: "אֱלֹהִים", text: "The common Hebrew word for God. The same word can also mean gods." }
+- { term: "Maimonides", match: ["Maimonides"], text: "A Jewish teacher, judge and doctor who lived in Egypt and died in 1204 CE. He wrote a famous code of Jewish law." }

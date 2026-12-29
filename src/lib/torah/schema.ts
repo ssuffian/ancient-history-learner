@@ -382,6 +382,17 @@ export const Territory = z.object({
   drawn: z.array(z.object({ from: Year, to: Year, rings: z.array(z.array(Corner).min(3)).min(1) })).optional(),
 }).refine((t) => !t.borders !== !t.drawn, "give either borders or drawn");
 export type Territory = z.infer<typeof Territory>;
+/** The explainer behind a people or a state on the places map. */
+export const PeopleMore = z.object({
+  /** Id in territories.yaml. */
+  id: z.string(),
+  parts: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).min(2),
+  /** Names of things the search page knows, to open in place. */
+  see: z.array(z.string()).min(1),
+  /** Id in neighbors.yaml. */
+  neighbor: z.string().optional(),
+});
+export type PeopleMore = z.infer<typeof PeopleMore>;
 export const Territories = z.object({
   moments: z.array(z.object({ year: Year, title: z.string(), text: z.string(), story: z.string().optional() })),
   territories: z.array(Territory),
@@ -411,6 +422,8 @@ export interface Torah {
   also?: Record<string, string[]>;
   timeline?: Timeline;
   map?: Territories;
+  /** The explainers for the places map. */
+  peoples?: PeopleMore[];
   podcasts: Podcast[];
   works: Work[];
   glossary: Word[];

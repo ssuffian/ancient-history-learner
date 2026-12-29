@@ -4,7 +4,7 @@ import { cache } from "react";
 import * as yaml from "js-yaml";
 import { z } from "zod";
 import {
-  Book, Calendar, Card, Holiday, LaterPeriod, Neighbor, Podcast, Portion, Question, Teller, Territories, Timeline, TorahName, TorahPerson, TorahPlace, TorahStory, Tradition, Word, Work, type Torah,
+  Book, Calendar, Card, Holiday, LaterPeriod, Neighbor, Podcast, Portion, Question, Teller, PeopleMore, Territories, Timeline, TorahName, TorahPerson, TorahPlace, TorahStory, Tradition, Word, Work, type Torah,
 } from "./schema";
 
 async function readList<T extends z.ZodType>(dir: string, file: string, item: T): Promise<z.output<T>[]> {
@@ -39,7 +39,7 @@ async function readHolidays(dir: string): Promise<Holiday[]> {
 /** The Torah content layer (content/torah). Read once per request or build worker. */
 export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
-  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also] = await Promise.all([
+  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples] = await Promise.all([
     readStories(dir),
     readList(dir, "later.yaml", LaterPeriod),
     readList(dir, "people.yaml", TorahPerson),
@@ -60,6 +60,7 @@ export const loadTorah = cache(async (root: string = process.cwd()): Promise<Tor
     readList(dir, "cards.yaml", Card),
     readList(dir, "traditions.yaml", Tradition),
     readOne(dir, "also.yaml", z.record(z.string(), z.array(z.string()))),
+    readList(dir, "peoples.yaml", PeopleMore),
   ]);
-  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also };
+  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples };
 });

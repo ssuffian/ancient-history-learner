@@ -41,6 +41,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
   }
   for (const x of t.traditions ?? []) yield { owner: `tradition "${x.name}"`, cites: x.cites };
   for (const x of t.map?.territories ?? []) yield { owner: `map "${x.id}"`, cites: x.cites };
+  for (const x of t.peoples ?? []) for (const p of x.parts) yield { owner: `people "${x.id}" (${p.title})`, cites: p.cites };
   for (const s of t.stories) {
     if (s.status !== "ready") continue;
     const at = `story "${s.id}"`;
@@ -193,6 +194,12 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
       need(kb.entities, x.people, `map "${x.id}"`);
       for (const s of x.stories) need(told, s, `map "${x.id}" story`);
       for (const d of x.drawn ?? []) if (d.from >= d.to) err(`map "${x.id}" ends before it starts`);
+    }
+    const about = unique("explainer", (t.peoples ?? []).map((p) => p.id));
+    for (const x of t.map.territories) if (!about.has(x.id)) err(`map "${x.id}" has no explainer in peoples.yaml`);
+    for (const p of t.peoples ?? []) {
+      need(new Set(t.map.territories.map((x) => x.id)), p.id, "explainer for map");
+      need(new Set(t.neighbors.map((n) => n.id)), p.neighbor, `explainer "${p.id}" neighbor`);
     }
     for (const m of t.map.moments) need(told, m.story, `map moment "${m.title}" story`);
   }

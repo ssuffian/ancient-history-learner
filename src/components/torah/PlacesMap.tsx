@@ -8,7 +8,9 @@ import { formatYear } from "@/lib/format";
 import { FIRST, history, holds, LAST, outline, rooms, spanAt, type Shapes, type Window } from "@/lib/torah/territories";
 import { cn } from "@/lib/utils";
 import type { Territories, Territory } from "@/lib/torah/schema";
+import type { PeopleAbout } from "@/lib/find/build";
 import { Cites, type SourceNames } from "./Cites";
+import { PeopleWindow } from "./PeopleWindow";
 import { Words } from "./Words";
 
 export interface MapPlace { name: string; lat: number; lng: number; href?: string; stories: { id: string; title: string; from: number; to: number }[] }
@@ -40,7 +42,9 @@ function fit(v: Window, ratio: number): Window {
   return { x: hold(v.x + v.w / 2 - w / 2, WIDTH - w), y: hold(v.y + v.h / 2 - h / 2, HEIGHT - h), w, h };
 }
 
-export function PlacesMap({ territories, moments, places, sources, titles }: {
+export function PlacesMap({ territories, moments, places, sources, titles, about = {} }: {
+  /** What each window says, by id. */
+  about?: Record<string, PeopleAbout>;
   /** Story titles, by id. */
   titles: Record<string, string>;
   territories: Territory[]; moments: Territories["moments"]; places: MapPlace[]; sources: SourceNames;
@@ -53,6 +57,8 @@ export function PlacesMap({ territories, moments, places, sources, titles }: {
   const [chosen, setChosen] = useState<string | null>(null);
   /** The land a link asked for. It is shown above the others. */
   const [lead, setLead] = useState<string | null>(null);
+  /** Whose window is open. */
+  const [reading, setReading] = useState<string | null>(null);
   const [size, setSize] = useState({ w: 800, h: 560 });
   const [aim, setAim] = useState<Window>(VIEWS[1].window);
   const [still, setStill] = useState(aim);
@@ -92,12 +98,14 @@ export function PlacesMap({ territories, moments, places, sources, titles }: {
   }, [playing]);
   if (playing && year >= LAST) setPlaying(false);
 
-  // Links such as #year=-701 and #who=assyria open the map at that point.
+  // Links such as #year=-701 and #who=assyria open the map at that point, and #about=assyria opens the window.
   const follow = useCallback(() => {
     const at = new URLSearchParams(window.location.hash.slice(1));
     const y = Number(at.get("year"));
     if (at.has("year") && y >= FIRST && y <= LAST) setYear(real(y));
-    const who = at.get("who");
+    const open = at.get("about");
+    setReading(open && about[open] ? open : null);
+    const who = at.get("who") ?? open;
     const spans = who ? shapes?.[who] : undefined;
     if (!who || !spans) return;
     const [from, , rings] = spans.reduce((a, b) => (b[2].flat().length > a[2].flat().length ? b : a));
@@ -109,8 +117,8 @@ export function PlacesMap({ territories, moments, places, sources, titles }: {
     const ys = rings.flatMap((r) => r.filter((_, i) => i % 2 === 1)).map((v) => v / 100);
     const pad = Math.max(1.2, (Math.max(...xs) - Math.min(...xs)) * 0.2);
     setAim(box(Math.min(BOUNDS.north, Math.max(...ys) + pad), Math.max(BOUNDS.west, Math.min(...xs) - pad), Math.min(BOUNDS.east, Math.max(...xs) + pad), Math.max(BOUNDS.south, Math.min(...ys) - pad)));
-    top.current?.scrollIntoView?.({ block: "start" });
-  }, [shapes]);
+    if (!open) top.current?.scrollIntoView?.({ block: "start" });
+  }, [shapes, about]);
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- the address is only known in the browser
     follow();
@@ -217,7 +225,7 @@ export function PlacesMap({ territories, moments, places, sources, titles }: {
     <div className="space-y-2 pb-1 text-sm leading-relaxed text-foreground/85">
       <p><Words text={t.text} /></p>
       <p className="text-foreground/70">On this map: {shapes?.[t.id] ? span(real(shapes[t.id][0][0]), real(shapes[t.id].at(-1)![1])) : ""}{shapes?.[t.id]?.[0][0] === FIRST ? ", and before" : ""}.</p>
-      {t.people && <p><Link href={`/peoples/${t.people}`} className="text-lapis underline underline-offset-2">More about the {byId.get(t.id)?.kind === "people" ? t.name : "people"}</Link></p>}
+      {about[t.id] && <button type="button" aria-haspopup="dialog" onClick={() => setReading(t.id)} className="min-h-9 rounded-full border border-foreground/40 px-3 py-1.5 text-left font-medium text-foreground hover:border-foreground">Read more: {t.name}</button>}
       {t.stories.map((s) => <p key={s}>Story: <Link href={`/stories/${s}`} className="text-lapis underline underline-offset-2">{titles[s]}</Link></p>)}
       <Cites cites={t.cites} sources={sources} />
     </div>
@@ -231,6 +239,12 @@ export function PlacesMap({ territories, moments, places, sources, titles }: {
       {chosen === t.id && card(t)}
     </li>
   );
+
+  const shut = () => {
+    setReading(null);
+    // So that the same link opens it again.
+    if (window.location.hash.startsWith("#about")) window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  };
 
   return (
     <section aria-label="Map" ref={top} className="scroll-mt-2">
@@ -379,6 +393,10 @@ export function PlacesMap({ territories, moments, places, sources, titles }: {
           )}
         </div>
       </div>
+      {reading && about[reading] && byId.has(reading) && (
+        <PeopleWindow key={reading} land={byId.get(reading)!} about={about[reading]} titles={titles} sources={sources} onClose={shut}
+          onShow={() => { window.history.replaceState(null, "", `#who=${reading}`); follow(); }} />
+      )}
     </section>
   );
 }

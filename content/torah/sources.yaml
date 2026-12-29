@@ -1055,6 +1055,21 @@ passages:
       - { n: "49:4", text: "And the powers of the Lord did everything according as the Lord commanded them, and they passed by all the children of Israel, and the plague came not upon them to destroy from amongst them any soul either of cattle, or man, or dog." }
       - { n: "49:5", text: "And the plague was very grievous in Egypt, and there was no house in Egypt where there was not one dead, and weeping and lamentation." }
       - { n: "49:6", text: "And all Israel was eating the flesh of the paschal lamb, and drinking the wine, and was lauding, and blessing, and giving thanks to the Lord God of their fathers, and was ready to go forth from under the yoke of Egypt, and from the evil bondage." }
+  "josephus-antiquities|11.8.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.8.5", text: "[…] Alexander, when he saw the multitude at a distance, in white garments, while the priests stood clothed with fine linen, and the high priest in purple and scarlet clothing, with his mitre on his head, having the golden plate whereon the name of God was engraved, he approached by himself, and adored that name, and first saluted the high priest. […]" }
+  "josephus-antiquities|14.13.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "14.13.3", text: "[…] Now Antigonus had promised to give the Parthians a thousand talents, and five hundred women, upon condition they would take the government away from Hyrcanus, and bestow it upon him, and withal kill Herod. And although he did not give them what he had promised, yet did the Parthians make an expedition into Judea on that account, and carried Antigonus with them. […]" }
+  "josephus-antiquities|14.15.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "14.15.2", text: "But Antigonus, by way of reply to what Herod had caused to be proclaimed, and this before the Romans, and before Silo also, said that they would not do justly, if they gave the kingdom to Herod, who was no more than a private man, and an Idumean, i.e. a half Jew, whereas they ought to bestow it on one of the royal family, as their custom was […]" }
   "josephus-antiquities|12.2.1":
     edition: "Translation: William Whiston, 1737 (public domain)."
     link: "https://www.gutenberg.org/ebooks/2848"

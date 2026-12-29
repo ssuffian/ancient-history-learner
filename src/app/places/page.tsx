@@ -4,6 +4,7 @@ import { Cites } from "@/components/torah/Cites";
 import { PlacesMap, type MapPlace } from "@/components/torah/PlacesMap";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { Words } from "@/components/torah/Words";
+import { getEntries, peoplesAbout } from "@/lib/find/build";
 import { torahPageData } from "@/lib/torah/page-data";
 
 export const metadata: Metadata = {
@@ -17,6 +18,8 @@ const link = "text-lapis underline underline-offset-2";
 export default async function PlacesPage() {
   const { torah, kb, sources } = await torahPageData();
   const { territories, moments } = torah.map!;
+
+  const about = peoplesAbout(torah, await getEntries());
 
   const pages = [...kb.entities.values()].flatMap(({ entity: e }) => (e.type === "place" ? [e] : [])).sort((a, b) => a.name.localeCompare(b.name));
   const dots = new Map<string, MapPlace>();
@@ -45,8 +48,8 @@ export default async function PlacesPage() {
   ];
 
   return (
-    <TorahPage title="Places" intro="Who lived where, and when. Move through time to see peoples and empires come and go. Then tap a spot, and see everyone who was ever there." filter={false}>
-      <PlacesMap territories={territories} moments={moments} places={[...dots.values()]} sources={sources} titles={titles} />
+    <TorahPage title="Places" intro="Who lived where, and when. Move through time to see peoples and empires come and go. Then tap a spot to see everyone who was ever there, and read who they were." filter={false}>
+      <PlacesMap territories={territories} moments={moments} places={[...dots.values()]} sources={sources} titles={titles} about={about} />
 
       <section aria-labelledby="how" className="max-w-2xl space-y-4 border-t border-[var(--limestone-line)] pt-8 leading-relaxed text-foreground/85">
         <h2 id="how" className={`${H2} text-foreground`}>How sure is this map?</h2>
@@ -68,10 +71,10 @@ export default async function PlacesPage() {
               <li key={t.id} className="space-y-1.5">
                 <h3 className="flex items-center gap-2 font-display text-lg font-semibold">
                   <span aria-hidden className="size-3 rounded-[3px]" style={{ background: `oklch(var(--land-l) var(--land-c) ${t.hue})` }} />
-                  {t.people ? <Link href={`/peoples/${t.people}`} className="hover:underline">{t.name}</Link> : t.name}
+                  <a href={`#about=${t.id}`} aria-haspopup="dialog" className="hover:underline">{t.name}</a>
                 </h3>
                 <p className="text-sm leading-relaxed text-foreground/85"><Words text={t.text} /></p>
-                <p className="text-sm"><a href={`#who=${t.id}`} className={link}>Show on the map</a></p>
+                <p className="flex flex-wrap gap-x-4 text-sm"><a href={`#about=${t.id}`} aria-haspopup="dialog" aria-label={`Read more: ${t.name}`} className={link}>Read more</a><a href={`#who=${t.id}`} className={link}>Show on the map</a></p>
                 <Cites cites={t.cites} sources={sources} />
               </li>
             ))}

@@ -4,7 +4,7 @@ import type { Graph } from "../graph";
 import { getGraph, getKB } from "../kb";
 import { citeHref, citeKey, citeLabel, type Cite } from "../torah/cite";
 import { loadTorah } from "../torah/load";
-import type { ReadyStory, Torah } from "../torah/schema";
+import type { ReadyStory, PeopleMore, Torah } from "../torah/schema";
 import { plain } from "./match";
 import type { Entry, FindCite, FindLink, SceneText } from "./types";
 
@@ -94,6 +94,7 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
   }
   for (const n of torah.names) add({ kind: "Name", name: n.name, text: n.torah.text, rank: RANK.note, hebrew: n.hebrew, cites: n.torah.cites, link: { label: "What the name means", href: `/names#${n.id}` }, weight: 14 });
   for (const n of torah.neighbors) add({ kind: "People", name: n.name, text: n.line, rank: RANK.note, link: { label: "Israel’s neighbors", href: `/neighbors#${n.id}` }, weight: 14 });
+  for (const t of torah.map?.territories ?? []) add({ kind: t.kind === "people" ? "People" : "Kingdom", name: t.name, text: t.text, rank: RANK.note, cites: t.cites, link: { label: "Who they were, and where", href: `/places#about=${t.id}` }, weight: 13 });
   for (const p of torah.places) add({ kind: "Place", name: p.name, text: p.note, rank: RANK.note, cites: p.cites, weight: 8 });
   for (const w of torah.works) add({ kind: "Ancient text", name: w.name, text: [`${w.who}. ${w.when}.`, w.about[0]].join(" "), rank: RANK.tagline, cites: w.cites, weight: 9 });
 
@@ -131,6 +132,33 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
     for (const q of questions) if (q.q.match(re) && (e.more?.length ?? 0) < 5) (e.more ??= []).push({ label: q.q, href: q.href });
   }
   return out;
+}
+
+export interface PeopleAbout {
+  parts: PeopleMore["parts"];
+  cards: { name: string; kind: string; text: string; href: string }[];
+  neighbor?: string;
+}
+/** The explainers for the places map, each with the cards it points to. */
+export function peoplesAbout(torah: Torah, entries: Entry[]): Record<string, PeopleAbout> {
+  const known = new Map<string, Entry>();
+  const usable = entries.filter((e) => e.text && !e.kind.startsWith("Question") && !["Weekly reading", "Period"].includes(e.kind));
+  for (const e of usable) if (!known.has(plain(e.name))) known.set(plain(e.name), e);
+  for (const e of usable) for (const a of e.also) if (!known.has(plain(a))) known.set(plain(a), e);
+  const land = new Map((torah.map?.territories ?? []).map((t) => [t.id, plain(t.name)]));
+  const missing: string[] = [];
+  const all = Object.fromEntries((torah.peoples ?? []).map((p) => [p.id, {
+    parts: p.parts, neighbor: p.neighbor,
+    cards: p.see.flatMap((name) => {
+      const e = known.get(plain(name));
+      if (!e) { missing.push(`${p.id}: ${name}`); return []; }
+      // The window is already about this one.
+      if (plain(e.name) === land.get(p.id)) return [];
+      return [{ name: e.name, kind: e.kind, text: e.text!, href: e.href ?? searchLink(e.name) }];
+    }),
+  }]));
+  if (missing.length > 0) throw new Error(`peoples.yaml: no card is called: ${missing.join("; ")}`);
+  return all;
 }
 
 export const getEntries = cache(async () => buildEntries(await loadTorah(), await getKB(), await getGraph()));

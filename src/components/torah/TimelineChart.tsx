@@ -390,7 +390,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
           <People label={person.raised ? "Mother, and the man who raised him" : kin.parents.length > 1 ? "Parents" : "Parent"} people={kin.parents} onPick={pick} />
           {above && <p className="text-sm">Earlier: <button type="button" className={cn(link, "min-h-9 text-left")} onClick={() => setOpen({ kind: "gap", id: above.id })}>{above.label}</button></p>}
           <People label={kin.partners.length > 1 ? "Partners" : "Partner"} people={kin.partners} onPick={pick} />
-          <People label="Children" people={kin.children} onPick={pick} />
+          <People label="Children shown here" people={kin.children} onPick={pick} />
           {beyond.map((g) => <p key={g.id} className="text-sm">Later: <button type="button" className={cn(link, "min-h-9 text-left")} onClick={() => setOpen({ kind: "gap", id: g.id })}>{g.label}</button></p>)}
           <People label="Brothers and sisters" people={kin.siblings} onPick={pick} />
           {hidden.length > 0 && (

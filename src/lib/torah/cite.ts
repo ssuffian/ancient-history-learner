@@ -118,6 +118,11 @@ const SHORT: Record<string, string> = {
   odyssey: "Odyssey", "gilgamesh-netherworld": "Gilgamesh, Enkidu and the Netherworld,", "ben-sira": "Ben Sira", "justin-trypho": "Justin, Dialogue with Trypho", "tertullian-soul": "Tertullian, On the Soul",
   "belly-myther": "The “Belly-Myther” of Endor,", "leviticus-rabbah": "Leviticus Rabbah", semachot: "Tractate Semachot", "shulchan-arukh": "Shulchan Arukh,",
   "hoffner-1967": "Hoffner, on the word “ob”", "rowe-1927": "Rowe’s report on Beth-shan, 1927", "mazar-2012": "Mazar, on the wall of Beth-shan",
+  "psalms-of-solomon": "Psalms of Solomon", "strabo": "Strabo, Geography", "cicero-flaccus": "Cicero, For Flaccus", "justin": "Justin, history of the world,",
+  "suetonius": "Suetonius,", "sulpicius-severus": "Sulpicius Severus, Chronicle", "eusebius": "Eusebius, Church History", "eutychius": "Eutychius,",
+  "musnad-ahmad": "Musnad Ahmad", "temple-warning": "Warning stone from the Temple", "trumpeting-place": "The “place of trumpeting” stone", "antigonus-coin": "Menorah coin of King Antigonus",
+  "judaea-capta": "“Judea captured” coins", "ameling-2018": "Ameling, review of Zollschan’s Rome and Judaea", "lendering-siege": "Lendering, on the destruction of Jerusalem", "iaa-2011": "Israel Antiquities Authority, 2011",
+  "tacitus-histories": "Tacitus, Histories", "cassius-dio": "Cassius Dio, Roman History", "arch-of-titus": "Arch of Titus",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

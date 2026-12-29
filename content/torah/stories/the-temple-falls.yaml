@@ -1,0 +1,279 @@
+id: the-temple-falls
+title: The Temple Falls
+order: 113
+group: later
+status: ready
+reference: Mark 11–13
+line: "King Herod builds one of the great buildings of the ancient world. Ninety years later a Roman army burns it, and people must learn to live without it."
+who:
+  - { name: Herod, role: "King of Judea for Rome. He rebuilds the Temple in Jerusalem." }
+  - { person: solomon, name: Solomon, role: "The king who built the first Temple. The army of Babylon burned it in 586 BCE." }
+  - { name: Jesus of Nazareth, role: "A Jewish teacher from Galilee, in the north. He speaks of the end of the Temple about forty years before it comes." }
+  - { name: Josephus, role: "A Jewish commander who is captured by the Romans. He watches the siege from their side and writes its history." }
+  - { name: Vespasian, role: "The Roman general sent to crush the revolt. During the war he becomes emperor." }
+  - { name: Titus, role: "Vespasian’s son, who takes Jerusalem." }
+  - { name: Yohanan ben Zakkai, role: "A Jewish teacher who gets out of the city alive, and starts again in the town of Yavneh." }
+places: [jerusalem, rome, yavneh]
+torahTime:
+  label: After the end of the Hebrew Bible
+  basis: stated
+  text: "The Hebrew Bible ends before Herod is born. The Gospels are in the Christian Bible. They show Jesus teaching in this Temple, and saying that it will fall. No book of any Bible describes the fire itself."
+  cites: ["2chr|2 Chr 36:22-23", "mark|Mark 13:1-2"]
+history:
+  status: setting
+  label: "About 20 BCE to 70 CE"
+  text: "The Temple was destroyed in the summer of 70 CE. Nobody doubts it. We have a long report by a man who was there, Roman histories, a stone arch in Rome with a picture of the loot, and some of the stones themselves."
+  cites: ["josephus-wars|6.4.5", "cassius-dio|65.7", arch-of-titus]
+written:
+  label: About 70 CE
+  short: "The Gospel of Mark was written at about the time when the Temple fell. Josephus published his history of the war a few years later, in Rome."
+  settings:
+    - { voice: scholars, title: "Close to the war (about 65–75 CE)", text: "Mark has a long speech about armies, flight and the end of the Temple. Many scholars think that he wrote during the war with Rome, or just after it.", cites: ["mark|Mark 13:14", "mark|Mark 13:1-2"] }
+    - { voice: christian, title: "Mark wrote down what Peter told", text: "An early Christian tradition says that Mark was the interpreter of Peter, one of Jesus’s twelve disciples. He wrote down what Peter remembered.", cites: ["eusebius|3.39.15"] }
+  clues:
+    - { title: A word to the reader, text: "In the middle of Jesus’s speech about fleeing, Mark adds: “let the reader understand.” He seems to expect his readers to know what is meant.", cites: ["mark|Mark 13:14"] }
+    - { title: Luke says it more clearly, text: "Luke’s Gospel is later. In the same speech it has Jerusalem “surrounded by armies.” Luke may have known how the siege went.", cites: ["luke|Luke 21:20-24"] }
+  caution: "Nobody knows the exact year. Jesus may well have warned about the Temple long before the war. Another man was doing it too."
+timeline:
+  line: "Most of what we read was written within thirty years of the fire. The Talmud, the Qur’an and the Muslim writers came centuries later."
+  band: { from: 65, to: 75, label: Mark is written }
+  set:
+    - { title: "From Herod’s Temple to the fire", from: -20, to: 70, when: "About 20 BCE to 70 CE", voice: scholars, text: "Josephus counts by the years of Herod’s reign, and Roman history gives the year of the siege.", cites: ["josephus-antiquities|15.11.1", "cassius-dio|65.7"] }
+  written:
+    - { title: "The Gospel of Mark", from: 65, to: 75, when: "About 70 CE", voice: scholars, guess: true, text: "Probably the oldest of the four Gospels.", cites: ["mark|Mark 13:1-2"] }
+cast:
+  - id: josephus
+    voice: jewish
+    name: "Josephus"
+    when: "About 75–94 CE"
+    line: "A priest from Jerusalem who led Jewish troops, surrendered, and became a friend of the Roman generals. He saw the siege. He also lived on the emperor’s favor when he wrote about it."
+    works: [jewish-war, josephus]
+    entries:
+      - { title: "The Jewish War", from: 75, to: 79, when: "About 75 CE", works: [jewish-war], text: "The only full report of the war by someone who was there.", cites: ["josephus-wars|6.4.5"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–550 CE"
+    line: "Teachers who built a Jewish life without the Temple. Their stories ask how it could have happened, and most often they answer: because of us."
+    entries:
+      - { title: "The Mishnah", from: 190, to: 220, when: "About 200 CE", guess: true, text: "The first law book of the rabbis lists the sad days of the year. The ninth of Av is the worst of them.", cites: ["mishnah|Taanit 4:6"] }
+      - { title: "The Babylonian Talmud", from: 450, to: 550, when: "About 500 CE", guess: true, text: "It tells the whole story of the fall, from a party invitation to a gnat.", cites: ["talmud-bavli|Gittin 56a:1-5"] }
+  - id: romans
+    voice: neighbors
+    name: "Roman writers and stones"
+    when: "71–about 230 CE"
+    line: "The winners. They built arches, struck coins and wrote histories about it."
+    works: [tacitus, cassius-dio]
+    entries:
+      - { title: "Coins and arches", from: 71, to: 82, when: "71–about 81 CE", text: "Coins say “Judea captured.” An arch in Rome shows soldiers carrying the Temple’s lampstand.", cites: [judaea-capta, arch-of-titus] }
+      - { title: "Tacitus", from: 100, to: 110, when: "About 105 CE", works: [tacitus], text: "His history breaks off before the Temple burns. The rest of it is lost.", cites: ["tacitus-histories|5.13"] }
+      - { title: "Cassius Dio", from: 200, to: 230, when: "About 220 CE", works: [cassius-dio], text: "A senator tells of the siege. We have his account in a shortened form.", cites: ["cassius-dio|65.5"] }
+  - id: christians
+    voice: christian
+    name: "The New Testament and early Christians"
+    when: "About 70–400 CE"
+    line: "The first followers of Jesus were Jews who prayed in this Temple. Later Christian writers were no longer Jews, and some of them used its fall as an argument against Jews."
+    entries:
+      - { title: "The Gospels", from: 70, to: 100, when: "About 70–100 CE", guess: true, text: "Jesus teaches in the Temple in his last week.", cites: ["mark|Mark 11:15-18"] }
+      - { title: "Eusebius", from: 310, to: 325, when: "About 320 CE", text: "A bishop writes the first history of the Church.", cites: ["eusebius|3.5.3"] }
+      - { title: "Sulpicius Severus", from: 400, to: 405, when: "About 403 CE", text: "A Christian in Gaul, now France, tells a different story about Titus.", cites: ["sulpicius-severus|2.30"] }
+  - id: muslims
+    voice: islamic
+    name: "The Qur’an and Muslim writers"
+    when: "About 610–1370 CE"
+    line: "The Qur’an speaks of a holy house in Jerusalem that was ruined twice. Muslim teachers asked who had ruined it, and told how the place was cleaned again."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "One chapter tells of two punishments and two armies.", cites: ["quran|Q 17:4-8"] }
+      - { title: "Ahmad ibn Hanbal", from: 830, to: 855, when: "About 850 CE", guess: true, text: "His large collection of reports has one about Umar, an early leader of the Muslims, in Jerusalem.", cites: ["musnad-ahmad|261"] }
+      - { title: "Ibn Kathir", from: 1340, to: 1373, when: "About 1360 CE", guess: true, text: "A teacher in Damascus explains the Qur’an verse by verse.", cites: ["ibn-kathir|Q 17:4-8"] }
+  - id: scholars
+    voice: scholars
+    name: "Archaeologists and historians"
+    when: "19th–21st century"
+    line: "They dig beside the Temple’s great wall, and test Josephus against other evidence."
+    entries:
+      - { title: "Digging at the wall", from: 1871, to: 2011, when: "1871–2011", text: "A warning in Greek, a stone from a high corner, and coins under the wall.", cites: [temple-warning, trumpeting-place, iaa-2011] }
+scenes:
+  - title: Herod builds
+    text: "The Bible does not tell this. Josephus, a Jewish historian, does. In about 20 BCE Herod calls the people together. He is king of Judea for the Romans. The old Temple is too low and plain, he says, and he will build a greater one. People are frightened. What if he tears it down and never finishes? So he promises to touch nothing until all is ready. He brings a thousand wagons and ten thousand workers. Priests learn to cut stone, because only they may work inside."
+    place: jerusalem
+    where: "The hill of the Temple in Jerusalem, from about 20 BCE."
+    cites: ["josephus-antiquities|15.11.1", "josephus-antiquities|15.11.2"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: A mountain of snow, works: [jewish-war, josephus], text: "The inner building takes a year and a half. People said that it rained only at night, so that the work never stopped. Josephus had seen the result. Gold plates covered the front, and at sunrise nobody could look straight at them. The rest was so white that from far away it looked like a mountain covered with snow. Sharp spikes on the roof kept the birds off.", cites: ["josephus-antiquities|15.11.6", "josephus-antiquities|15.11.7", "josephus-wars|5.5.6"], matters: "He is describing a building that was already gone, for readers who had burned it." }
+      - { voice: jewish, teller: rabbis, title: A murderer’s beautiful building, text: "The rabbis remember Herod as a king who killed the sages. Then he sits down, in disguise, before the one he left alive, Bava ben Buta, whom he has blinded. Bava will not say a bad word about him. Herod is ashamed, and asks how he can make up for it. You put out the light of the world, says Bava. So build its light again, the Temple.", cites: ["talmud-bavli|Bava Batra 4a:1-4"], matters: "Josephus says that Herod built for his own fame. The rabbis make it an apology.", more: { about: "what it looked like", telling: ["The rabbis did not like Herod, but they said: whoever has not seen Herod’s building has never seen a beautiful building.", "He wanted to cover the marble with gold. Leave it, the sages told him. The rows of colored stone look like the waves of the sea."], cites: ["talmud-bavli|Bava Batra 4a:6"] } }
+      - { voice: islamic, teller: muslims, title: Mary’s room, text: "The Qur’an remembers a holy place of prayer from Herod’s time. The prophet Zechariah looks after a girl named Mary there. Every time he goes in to her, he finds food beside her that nobody brought. Where is it from? he asks. From God, she says. She will be the mother of Jesus.", cites: ["quran|Q 3:37"], matters: "In the Qur’an this place matters for the prayers said there, and not for its stones." }
+      - { voice: scholars, teller: scholars, title: Coins under the wall, text: "Part of the great wall around the Temple still stands. In 2011 Israeli archaeologists reported what lay under its lowest stones, in an old ritual bath that the builders had filled in. They found coins made in 17 or 18 CE. Herod had been dead for twenty years. So he did not finish the wall himself.", cites: [iaa-2011], matters: "Josephus had said that the work went on long after Herod. Four small coins agree with him." }
+    brief:
+      - { teller: romans, text: "Tacitus disliked the Jews, but he too calls it a temple of immense wealth.", cites: ["tacitus-histories|5.8"] }
+      - { teller: christians, text: "In John’s Gospel people tell Jesus that the Temple has been forty-six years in building.", cites: ["john|John 2:19-21"] }
+  - title: Not one stone
+    text: "It is about the year 30, a few days before Passover. Jesus goes into the Temple’s great courtyard. He turns over the tables of the men who change money, and the seats of those who sell doves. My house shall be a house of prayer for all nations, he says, but you have made it a den of robbers. Later one of his disciples looks up. Teacher, what stones! What buildings! Not one stone will be left on another, says Jesus."
+    place: jerusalem
+    where: "The outer courtyard of the Temple, open to people of every nation."
+    cites: ["mark|Mark 11:15-18", "mark|Mark 13:1-2"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: The other Jesus, works: [jewish-war], text: "Josephus tells of another man named Jesus, a farmer. Four years before the war he begins to shout in the Temple: a voice against Jerusalem and the holy house! Leaders have him beaten. The Roman governor has him whipped to the bone. He only answers, “Woe, woe to Jerusalem!” He goes on for seven years, until a stone from a Roman machine kills him.", cites: ["josephus-wars|6.5.3"], matters: "Jesus of Nazareth was not the only one to say that the Temple would fall. It was a dangerous thing to say." }
+      - { voice: jewish, teller: rabbis, title: The doors that opened, text: "The Talmud also remembers warnings, for forty years before the end. The Temple’s doors swing open by themselves. Yohanan ben Zakkai, a leading teacher, speaks to the building as if to a frightened child. Temple, Temple, why do you scare yourself? I know that you will be destroyed.", cites: ["talmud-bavli|Yoma 39b:5-6"], matters: "Forty years before the fire is about the time when Jesus died. The Talmud does not connect the two." }
+      - { voice: christian, teller: christians, title: The temple of his body, text: "John’s Gospel tells it in another way. People ask Jesus for a sign. Destroy this temple, he says, and in three days I will raise it up. It took forty-six years to build, they answer. But John explains that he was speaking of his own body. His followers understood it only after he had risen from the dead.", cites: ["john|John 2:19-21"], matters: "For Christians, Jesus himself becomes the place where people meet God. Then the loss of the building is not the end." }
+      - { voice: scholars, teller: scholars, title: Do not cross this line, text: "Anyone could enter the outer court. Then came a low stone wall with warnings on it. One was found in 1871, cut in Greek letters. No foreigner may go further, it says. Whoever is caught will have himself to blame for his death. In the Book of Acts, a crowd nearly kills Paul, a follower of Jesus, because they think that he took a Greek past it.", cites: [temple-warning, "josephus-wars|5.5.2", "acts|Acts 21:27-31"], matters: "The house of prayer “for all nations” had a line that most nations could not cross." }
+    brief:
+      - { teller: romans, text: "The Roman histories in this story do not mention Jesus in the Temple." }
+      - { teller: muslims, text: "In the Qur’an Jesus is a messenger to the children of Israel. It does not tell of the tables or of the stones.", cites: ["quran|Q 3:49"] }
+  - title: The revolt
+    text: "No Bible tells how the war began. Josephus does. The Temple is finished at last. In 66 CE Florus, the Roman governor, takes seventeen talents, a fortune, from its treasure. Young men mock him. They pass a basket around the city and beg coins for poor Florus. He marches in with soldiers. Then Eleazar, the captain of the Temple, stops the daily sacrifice that is offered for the emperor. Older priests beg him not to. This, says Josephus, was the true beginning of the war."
+    place: jerusalem
+    where: "Jerusalem in 66 CE, a rich and crowded city ruled by a Roman governor."
+    cites: ["josephus-wars|2.14.6", "josephus-wars|2.17.2", "josephus-antiquities|20.9.7"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: The man in the cave, works: [jewish-war], text: "Josephus leads Jewish troops in the north. His town falls, and he hides in a cave with his last men. They agree to die by each other’s hands, in an order drawn by lot. He is one of the last two left, and they give up. Brought before the general Vespasian, he says: you will be emperor. Two years later it comes true.", cites: ["josephus-wars|3.8.7", "josephus-wars|3.8.9"], matters: "This is how our main witness came to stand on the Roman side. He tells us so himself." }
+      - { voice: jewish, teller: rabbis, title: The wrong guest, text: "A man gives a party. His servant invites Bar Kamtza by mistake, and the host hates him. Bar Kamtza offers to pay for the whole feast, if only he is not shamed. The host throws him out. The sages sit there and say nothing. So Bar Kamtza goes to the emperor and says that the Jews are rebelling.", cites: ["talmud-bavli|Gittin 55b:16-18", "talmud-bavli|Gittin 56a:1-5"], matters: "Josephus begins with money and politics. The rabbis begin with one man who was shamed while good people watched.", more: { about: "the calf", telling: ["Bar Kamtza tells the emperor to send an animal as a test. On the way he makes a small cut in its lip. Jewish law does not allow such an animal on the altar.", "The sages want to offer it anyway, for the sake of peace. Rabbi Zekharya is afraid that people will learn the wrong rule. So they do nothing. His carefulness, says the Talmud, burned our Temple."], cites: ["talmud-bavli|Gittin 56a:1-5"] } }
+      - { voice: neighbors, teller: romans, title: A ruler from Judea, works: [tacitus], text: "Tacitus lists strange signs. Armies fight in the sky. The Temple’s doors fly open, and a great voice says that the gods are leaving. Many Jews trusted an old prophecy, he says: rulers would come out of Judea and hold the world. They thought that it meant them. Tacitus says that it meant Vespasian and Titus.", cites: ["tacitus-histories|5.13", "suetonius|Vespasian 4"], matters: "Both sides knew the same prophecy. Vespasian was in Judea when his army made him emperor." }
+      - { voice: christian, teller: christians, title: Leaving the city, text: "Eusebius, a bishop of the fourth century, says that the Christians of Jerusalem were warned before the war. They left the city, and settled in Pella, across the Jordan River. In Mark’s Gospel Jesus had told his followers: when you see it, flee to the mountains.", cites: ["eusebius|3.5.3", "mark|Mark 13:14"], matters: "The story explains how the first church survived. It was written down about 250 years later, and not all historians trust it." }
+    brief:
+      - { teller: muslims, text: "The Qur’an names no governor and no revolt. It says only that people did harm in the land twice, and grew proud.", cites: ["quran|Q 17:4-8"] }
+      - { teller: scholars, text: "They see many causes together: harsh governors, heavy taxes, poor against rich, and a hope that God would step in." }
+  - title: The siege
+    text: "In the spring of 70 CE Vespasian’s son Titus surrounds Jerusalem. It is Passover, and the city is full of pilgrims. Inside, says Josephus, three Jewish armies are fighting each other. They have burned one another’s stores of grain, enough food for years. Now people starve. Luke’s Gospel puts the scene in the mouth of Jesus, forty years earlier. When you see Jerusalem surrounded by armies, he says, know that its end is near."
+    place: jerusalem
+    where: "Jerusalem behind its three walls, spring and summer of 70 CE."
+    cites: ["josephus-wars|5.1.4", "josephus-wars|6.9.3", "luke|Luke 21:20-24"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: Shouting at the wall, works: [jewish-war], text: "In the summer the daily offering in the Temple stops. There is nobody left to bring it. Titus sends Josephus to the wall. He calls out in Hebrew to his own people. Save the city. Spare the Temple. Many are sad and silent. John, one of the commanders, curses him. This is God’s own city, says John, and it cannot fall.", cites: ["josephus-wars|6.2.1"], matters: "To them he was a traitor. He thought that he was trying to save them." }
+      - { voice: jewish, teller: rabbis, title: Carried out as dead, text: "Fighters guard the gates and let nobody leave. So Yohanan ben Zakkai pretends to be dead, and his students carry him out. He greets Vespasian as king. Just then a messenger comes: the emperor has died, and Rome wants you. Ask for something, says Vespasian. Give me Yavneh and its sages, says Yohanan. It is a small town near the coast.", cites: ["talmud-bavli|Gittin 56a:15-18", "talmud-bavli|Gittin 56b:1-6"], matters: "He does not ask for Jerusalem. The Talmud argues about whether he should have. But his school kept Jewish learning alive.", more: { about: "the rich woman and the flour", telling: ["Marta was one of the richest women in the city. She sends a servant for fine flour. It is sold out, but there is plain flour. When he comes back, that is gone too, and then the coarse flour, and then the barley.", "At last she goes out herself, without shoes, to look for food, and dies. Before her death she throws her gold and silver into the street. What use is it to me? she says."], cites: ["talmud-bavli|Gittin 56a:11-14"] } }
+      - { voice: neighbors, teller: romans, title: A hard siege for Rome, works: [cassius-dio], text: "Cassius Dio, a Roman senator, shows how hard it was. The Romans are thirsty, and Jews come out of tunnels to attack the men who carry their water. A stone hits Titus on the shoulder, and that arm is weak ever after. Some Roman soldiers lose hope and go over to the Jews. They are fed well, though the city has little food.", cites: ["cassius-dio|65.4", "cassius-dio|65.5"], matters: "From inside Rome’s history, too, it was not certain that Rome would win." }
+      - { voice: christian, teller: christians, title: Jesus weeps, text: "In Luke’s Gospel Jesus comes over the hill, sees Jerusalem, and weeps. If only you had known what makes for peace! Your enemies will build a bank against you, close you in on every side, and leave no stone on another. You did not know the time when God came to you, he says.", cites: ["luke|Luke 19:41-44"], matters: "Luke gives a reason for the fall, and it is his own. But he begins with tears, and not with anger." }
+      - { voice: scholars, teller: scholars, title: How many people?, text: "Josephus says that 1,100,000 people died in the siege, and that 97,000 were taken captive in the war. Tacitus had heard that 600,000 were shut inside. Ancient writers often guessed at large numbers. Most historians think that both are too high for a city of that size. Nobody has a count that can be trusted.", cites: ["josephus-wars|6.9.3", "tacitus-histories|5.13"], matters: "The numbers cannot be checked. That a great many people died is certain." }
+    brief:
+      - { teller: muslims, text: "The Qur’an says of the first army that it “ravaged your country.” It does not describe a siege.", cites: ["quran|Q 17:4-8"] }
+  - title: The fire
+    text: "Only Josephus tells it as a man who was there. Titus holds a council. Should the Temple be destroyed? He says no, writes Josephus. The next day there is fighting in the courtyard. A soldier, with no order from anyone, is lifted up by another. He throws fire through a golden window. Titus runs out, shouting and waving. Nobody hears him, or they pretend not to. The Temple burns. Thousands die there, among them women and children who had fled to it for safety."
+    place: jerusalem
+    where: "The Temple, in the month of Av, which falls in July and August, 70 CE."
+    cites: ["josephus-wars|6.4.3", "josephus-wars|6.4.5", "josephus-wars|6.4.6", "josephus-wars|6.5.2"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: The same day, works: [jewish-war], text: "Josephus is sure of the date. It is the tenth of the month, the same day on which the king of Babylon burned the first Temple. God had decided it long ago, he writes. And the first flames were lit by the Jews themselves, in the fighting. Titus never wanted it. The Temple burned “without Caesar’s approbation,” which means without his consent.", cites: ["josephus-wars|6.4.5", "josephus-wars|6.4.7"], matters: "He blames God’s plan, the rebels and one soldier. He does not blame Titus, whose family was paying him." }
+      - { voice: jewish, teller: rabbis, title: The curtain bleeds, text: "In the Talmud Titus is no friend. He goes into the inner room with a sword, and slashes the curtain. Blood comes out of it. He thinks that he has killed God. A rabbi says: who is as strong as you, God? You hear this man’s insults, and you keep silent.", cites: ["talmud-bavli|Gittin 56b:8-10"], matters: "The rabbis do not explain why God let it happen here. They are amazed that he can bear it.", more: { about: "the ninth of Av", telling: ["Jews fast on the ninth of Av, and not on the tenth. The Talmud asks why, and answers that the fire was lit late on the ninth and burned through the tenth. It is better to mourn the beginning.", "The rabbis say that both Temples fell on that day. On its evening Jews sit on the floor and read Lamentations, the Bible’s book of grief for Jerusalem."], cites: ["talmud-bavli|Taanit 29a:8-12"] } }
+      - { voice: neighbors, teller: romans, title: They died with it, works: [cassius-dio], text: "Cassius Dio, a Roman senator, says that the wall was open, and still the Roman soldiers did not go in. They were in awe of the place. Titus had to force them. The people stood below in the court, the leaders on the steps, and the priests in the Temple itself. When it burned they died willingly. To them it was not destruction but victory, to perish together with the Temple.", cites: ["cassius-dio|65.6"], matters: "In Josephus Titus holds his men back. In Dio he pushes them in." }
+      - { voice: christian, teller: christians, title: Titus gave the order, text: "Sulpicius Severus, a Christian writing more than three hundred years later, also knows of a council. Some officers want to spare the Temple. In his story Titus is on the other side. The Temple must go, says Titus, and then the religion of the Jews and the Christians will both die. Pull up the root, and the branch will follow.", cites: ["sulpicius-severus|2.30"], matters: "He turns Josephus upside down. He may be repeating a lost Roman book, or he may be putting his own ideas in Titus’s mouth.", more: { about: "how the story was used against Jews", telling: ["Sulpicius goes on to say that Jews lost their city because they had killed Christ. Many Christians taught this for centuries, and Jews suffered for it.", "It was the Romans who crucified Jesus. In our time large churches, among them the Catholic Church, have said that Jews as a people must not be blamed for his death."], cites: ["sulpicius-severus|2.30", "mark|Mark 15:15"] } }
+      - { voice: islamic, teller: muslims, title: The second promise, text: "The Qur’an tells the children of Israel that God had warned them. Twice they would do harm, and twice enemies would come. The first army enters their homes. The second comes into the house of prayer and lays waste to all that it takes. Then the Qur’an adds: “It may be that your Lord will have mercy on you.”", cites: ["quran|Q 17:4-8"], matters: "The Qur’an gives no names and no dates. Its warning is for anyone who listens.", more: { about: "who the armies were", telling: ["Ibn Kathir, a teacher in Damascus, says that Muslim scholars never agreed about the first army. He passes on a report that names Nebuchadnezzar, the king of Babylon.", "Many reports about it came from Jewish storytellers, he says. He does not want to lean on them. What the Qur’an says is enough."], cites: ["ibn-kathir|Q 17:4-8"] } }
+      - { voice: scholars, teller: scholars, title: Can we believe Josephus?, theory: "Josephus protected Titus", text: "Jona Lendering, a Dutch historian, thinks that the Temple was burned on purpose. Josephus was a friend of Titus, and had a reason to clear his name. Sulpicius had no such reason, and he probably copied from Tacitus, whose own account of this day is lost. Others answer that a lost book cannot prove much.", cites: [lendering-siege, "sulpicius-severus|2.30"], matters: "Our only witness was also the friend of the man on trial." }
+  - title: The parade
+    text: "The next year Rome holds a triumph, a parade for a victory. Josephus describes it. Tall stages roll past, with pictures of burning houses and temples. Then come the things from the Temple: the golden table, the lampstand with seven branches, and last of all the scroll of the Law. Vespasian and Titus follow. Simon, one of the Jewish commanders, is led with a rope on him. The parade stops and waits. When word comes that Simon has been killed, the crowd cheers."
+    place: rome
+    where: "The streets of Rome, 71 CE."
+    cites: ["josephus-wars|7.5.5", "josephus-wars|7.5.6"]
+    accounts:
+      - { voice: jewish, teller: josephus, title: Not quite our lampstand, works: [jewish-war], text: "Josephus was a priest, and knew the real lampstand. The one in the parade looked different from the one we used, he says. The golden things were put on show in a new temple to Peace. The emperor kept the scroll of the Law and the purple curtains in his own palace.", cites: ["josephus-wars|7.5.5", "josephus-wars|7.5.7"], matters: "In the middle of the winners’ party, one man notices what is wrong with the lamp." }
+      - { voice: jewish, teller: rabbis, title: The gnat, text: "On the way home a storm rises. Your God is strong only on water, Titus shouts. Let him fight me on land! A voice answers: I have a small creature in my world. It is called a gnat. When he lands, a gnat flies up his nose and picks at his brain for seven years. When he dies, they find it as big as a bird.", cites: ["talmud-bavli|Gittin 56b:11-17"], matters: "Rome had the parade. The powerless told a story in which the smallest thing God made beats an emperor.", more: { about: "the blacksmith", telling: ["One day Titus passes a blacksmith, and the gnat goes quiet at the noise of the hammer. So a smith is brought every day to hammer beside him. After thirty days the gnat gets used to it, and starts again.", "In fact Titus died of a fever, eleven years after the siege, when he had been emperor for two years."], cites: ["talmud-bavli|Gittin 56b:15"] } }
+      - { voice: neighbors, teller: romans, title: Judea captured, text: "For years Roman coins show a woman weeping under a palm tree, with the words “Judea captured.” An arch in Rome shows soldiers carrying the lampstand. Every Jew in the empire must now pay a tax. It is as much as they used to send to the Temple in Jerusalem. The money goes to the temple of Jupiter, Rome’s chief god.", cites: [judaea-capta, arch-of-titus, "cassius-dio|65.7", "josephus-wars|7.6.6"], matters: "People in Spain or Egypt who had never seen the war paid for it, because they were Jews." }
+      - { voice: scholars, teller: scholars, title: The arch today, text: "The Arch of Titus still stands. The picture inside it is our best view of what was taken: the lampstand, the table and the trumpets. But it does not solve every question. The arch shows a heavy base with steps. Jewish pictures of the lampstand often give it three legs.", cites: [arch-of-titus], matters: "Remember what Josephus said about the lamp. Perhaps the Romans had put it on a new base for the parade." }
+    brief:
+      - { teller: christians, text: "The New Testament does not tell of the parade. Its last book tells of the fall of a proud city that it calls Babylon, and seems to mean Rome.", cites: ["revelation|Rev 18:2"] }
+      - { teller: muslims, text: "The early Muslim writers in this story do not tell of it." }
+  - title: Living without the Temple
+    text: "No book of the Bible tells what came next. The rabbis do. Some Jews stop eating meat and drinking wine, because the altar is gone. Rabbi Yehoshua asks them: then what about bread? That was offered too. And fruit? And water? They fall silent. Not to mourn at all is impossible, he tells them. To mourn too much is impossible too. So build your house and paint it, but leave one small patch bare, to remember."
+    place: yavneh
+    where: "Yavneh, a town near the coast, where the rabbis gathered after 70 CE."
+    cites: ["talmud-bavli|Bava Batra 60b:11-16"]
+    accounts:
+      - { voice: jewish, teller: rabbis, title: Akiva laughs, text: "Four rabbis climb up to the ruins. A fox runs out from the place of the Holy of Holies, the room that only the high priest could enter. They weep, but Rabbi Akiva laughs. The prophets said that Jerusalem would be plowed like a field, he tells them. They also said that old people would sit in its streets again. The first has come true. So will the second.", cites: ["talmud-bavli|Makkot 24b:2-4"], matters: "“Akiva, you have comforted us,” say his friends. The same ruin can be read as an end or as a promise.", more: { about: "why the rabbis said it happened", telling: ["People in those days studied the Torah and did good deeds, says the Talmud. So why was the Temple destroyed? Because they hated each other for no reason.", "This is a teaching for the living. The rabbis were asking their own students to behave better. It is not a verdict on the people who died."], cites: ["talmud-bavli|Yoma 9b:8-11"] } }
+      - { voice: christian, teller: christians, title: No temple needed, text: "The Book of Revelation, the last in the Christian Bible, was written about twenty-five years after the fire. Its writer sees a new Jerusalem coming down from heaven. “I saw no temple in it,” he says, because God himself and Jesus, whom he calls the Lamb, are its temple.", cites: ["revelation|Rev 21:2", "revelation|Rev 21:22"], matters: "Jews and Christians both had to answer the same question: where do we meet God now?" }
+      - { voice: islamic, teller: muslims, title: Umar sweeps the ground, text: "In about 638 Muslims take Jerusalem from the Christian empire. Umar, their leader, asks Ka‘b, who had been a Jew, where to pray. Behind the great rock, says Ka‘b. No, says Umar, that is too close to the Jewish way. He prays where he believes that Muhammad prayed. Then he spreads out his cloak and sweeps rubbish into it. The people sweep too.", cites: ["musnad-ahmad|261"], matters: "In these stories the holy place had become a dump. A ruler cleans it with his own clothes.", more: { about: "how a Christian tells it", telling: ["Eutychius, a Christian leader in Egypt, wrote in Arabic about 250 years later. In his story it is Sophronius, the head of the Christians in Jerusalem, who shows Umar the place.", "The Christians had left it in ruins, he says, because Jesus said that not one stone would be left on another. Today the Dome of the Rock and the Aqsa Mosque stand there. The place is holy to Muslims and to Jews."], cites: ["eutychius|Umar and Sophronius"] } }
+      - { voice: scholars, teller: scholars, title: What is left, text: "Of the Temple itself nothing stands. But the huge wall that held up its hill is still there. Its western side is where Jews come to pray today. Below one corner, archaeologists found a stone that had fallen from high above. Hebrew letters on it say “to the place of trumpeting.” A priest stood up there to blow the trumpet for the Sabbath.", cites: [trumpeting-place, iaa-2011], matters: "Titus’s men threw the stones down. One of them kept its message for 1,900 years." }
+    brief:
+      - { teller: josephus, text: "Josephus says that the city was dug up so completely that a visitor would not believe anyone had ever lived there. Only three towers and a piece of the city wall were left.", cites: ["josephus-wars|7.1.1"] }
+      - { teller: romans, text: "Rome kept collecting the tax. The legion that stayed made its camp in the ruins.", cites: ["cassius-dio|65.7", "josephus-wars|7.1.1"] }
+retellings:
+  - voice: jewish
+    title: We did this to ourselves
+    same: "The Romans burned the Temple in the month of Av."
+    different: "Josephus blames the rebels and praises Titus. The rabbis call Titus wicked, but they look for the first cause at a party where nobody spoke up. Then they ask how to go on."
+    cites: ["josephus-wars|6.4.5", "talmud-bavli|Gittin 56a:1-5", "talmud-bavli|Bava Batra 60b:11-16"]
+  - voice: christian
+    title: He said that it would happen
+    same: "Armies surround Jerusalem, and the Temple falls."
+    different: "Jesus had said it in advance, and wept over it. He himself takes the Temple’s place. Later writers such as Sulpicius turned this into an attack on Jews."
+    cites: ["mark|Mark 13:1-2", "luke|Luke 19:41-44", "sulpicius-severus|2.30"]
+  - voice: islamic
+    title: Ruined twice, and cleaned
+    same: "The house of prayer in Jerusalem was destroyed twice."
+    different: "The Qur’an names no emperor. It gives a warning, and a hope of mercy. In a later report Umar cleans the place and prays there."
+    cites: ["quran|Q 17:4-8", "musnad-ahmad|261"]
+  - voice: neighbors
+    from: Rome
+    title: A famous victory
+    same: "A long siege, a stubborn city, and a temple on fire."
+    different: "Rome was proud of it, and put it on coins and arches. Still, Dio admires how the defenders died."
+    cites: [judaea-capta, "cassius-dio|65.6"]
+  - voice: scholars
+    title: Checking the witness
+    same: "Josephus is their main source."
+    different: "They do not trust him about Titus or about the numbers. They set him beside stones, coins and other writers."
+    cites: [lendering-siege, iaa-2011]
+compare:
+  texts:
+    - { voice: jewish, name: "Josephus" }
+    - { voice: jewish, name: "The Talmud" }
+    - { voice: neighbors, from: Rome, name: "Cassius Dio" }
+    - { voice: christian, name: "Sulpicius Severus" }
+  rows:
+    - label: What Titus wanted
+      cells:
+        - { text: "To save the Temple.", cites: ["josephus-wars|6.4.3"] }
+        - { text: "To insult God.", cites: ["talmud-bavli|Gittin 56b:8-10"] }
+        - { text: "To get his frightened soldiers inside.", cites: ["cassius-dio|65.6"] }
+        - { text: "To destroy it, and two religions with it.", cites: ["sulpicius-severus|2.30"] }
+    - label: When it fell
+      cells:
+        - { text: "On the tenth of the month, the day the first Temple burned.", cites: ["josephus-wars|6.4.5"] }
+        - { text: "On the ninth of Av, late in the day. It burned through the tenth.", cites: ["talmud-bavli|Taanit 29a:8-12"] }
+        - { text: "On the day of Saturn, our Saturday.", cites: ["cassius-dio|65.7"] }
+        - { text: "At the end of a siege that began at Passover.", cites: ["sulpicius-severus|2.30"] }
+    - label: The defenders
+      cells:
+        - { text: "Three armies who fought each other, and ruined their own city.", cites: ["josephus-wars|5.1.4"] }
+        - { text: "Fighters who burned the food, so that everyone would have to fight.", cites: ["talmud-bavli|Gittin 56a:8-10"] }
+        - { text: "A handful of brave people who died gladly with their Temple.", cites: ["cassius-dio|65.6"] }
+        - { text: "Men who had made up their minds to die, and threw themselves into the fire.", cites: ["sulpicius-severus|2.30"] }
+    - label: Why it happened, in their view
+      cells:
+        - { text: "God had decided it long ago. The rebels brought it on.", cites: ["josephus-wars|6.4.5", "josephus-wars|6.2.1"] }
+        - { text: "People hated each other for no reason.", cites: ["talmud-bavli|Yoma 9b:8-11"] }
+        - { text: "The Jews would not accept Titus’s terms.", cites: ["cassius-dio|65.5"] }
+        - { text: "He blames the Jews for the death of Jesus. Churches today reject this.", cites: ["sulpicius-severus|2.30"] }
+fuller:
+  teller: rabbis
+  voice: jewish
+  title: "The Talmud’s story, start to finish"
+  intro: "The Talmud tells it as a chain of small choices. It was written down hundreds of years later, and mixes memory with legend. It is less interested in armies than in what each person did, or did not do."
+  parts:
+    - { title: "The invitation", text: "A servant brings Bar Kamtza to a party instead of his master’s friend Kamtza. The host puts him out in front of everybody. The sages who are there say nothing.", cites: ["talmud-bavli|Gittin 55b:16-18", "talmud-bavli|Gittin 56a:1-5"] }
+    - { title: "The calf", text: "Bar Kamtza tells the emperor that the Jews will refuse his offering. He makes sure of it by hurting the calf on the way. The sages cannot decide what to do, so they do nothing.", cites: ["talmud-bavli|Gittin 56a:1-5"] }
+    - { title: "The emperor who ran away", text: "Nero comes to fight. He asks a child for a Bible verse, and it warns him that God will punish whoever destroys the Temple. He flees and becomes a Jew. The great Rabbi Meir comes from his family.", cites: ["talmud-bavli|Gittin 56a:6-7"] }
+    - { title: "The storehouses", text: "Vespasian comes next. Three rich men have food and wood for twenty-one years. The fighters want war now, so they burn the stores. Hunger comes to the city.", cites: ["talmud-bavli|Gittin 56a:8-10"] }
+    - { title: "The funeral", text: "Yohanan ben Zakkai is carried out as a dead man. He tells Vespasian that he will be king, and it comes true. He asks for the town of Yavneh and its teachers.", cites: ["talmud-bavli|Gittin 56a:15-18", "talmud-bavli|Gittin 56b:1-6"] }
+    - { title: "The curtain and the gnat", text: "Titus cuts the Temple’s curtain, takes its holy things, and sails for Rome. He dares God to fight him on land. God sends a gnat.", cites: ["talmud-bavli|Gittin 56b:8-10", "talmud-bavli|Gittin 56b:11-17"] }
+debates:
+  - question: "Did Titus order the Temple burned?"
+    short: "One witness says no. Later writers say yes."
+    sides:
+      - { voice: jewish, title: "No, says Josephus", text: "Titus called the Temple an ornament of the empire and wanted to keep it. One soldier threw the fire, and nobody could stop the others.", cites: ["josephus-wars|6.4.3", "josephus-wars|6.4.5"] }
+      - { voice: christian, title: "Yes, says Sulpicius Severus", text: "Titus himself argued at the council that the Temple had to go. Only then would both religions die.", cites: ["sulpicius-severus|2.30"] }
+      - { voice: scholars, title: "Probably yes", text: "Jona Lendering thinks that Josephus made up the lone soldier, to protect his friend. Dio also has Titus drive his men into the Temple.", cites: [lendering-siege, "cassius-dio|65.6"] }
+  - question: "Why did the Temple fall?"
+    short: "Each text gives its own reason. None of these is a fact that history can prove."
+    sides:
+      - { voice: jewish, title: "Hatred without a reason", text: "The rabbis look at how people treated each other. It is a lesson that they teach to themselves.", cites: ["talmud-bavli|Yoma 9b:8-11"] }
+      - { voice: christian, title: "The city did not know its moment", text: "In Luke Jesus says that Jerusalem did not see that God had come to it.", cites: ["luke|Luke 19:41-44"] }
+      - { voice: islamic, title: "Harm done twice", text: "The Qur’an says: if you do good, you do good for your own souls. If you do evil, it is for them too.", cites: ["quran|Q 17:4-8"] }
+      - { voice: scholars, title: "Rome chose to do it", text: "Historians look for human causes: a greedy governor, a revolt, a civil war inside the walls, and a new emperor who needed a victory.", cites: ["josephus-wars|2.14.6", "josephus-wars|5.1.4", judaea-capta] }
+remember:
+  - "Herod rebuilt the Temple in splendor. It was finished only a few years before the Romans burned it in 70 CE."
+  - "Josephus says that Titus tried to save it. Other writers say that Titus wanted it gone."
+  - "Jews learned to live without a Temple, through prayer, study and memory. Christians and Muslims each found their own meaning in its fall."
+check:
+  - { q: "Why should we be careful with Josephus’s report about Titus?", a: "Titus and his father had spared his life and supported him. He had a good reason to make Titus look innocent." }
+  - { q: "What did Yohanan ben Zakkai ask Vespasian for?", a: "The small town of Yavneh and its teachers. There the rabbis began again." }
+  - { q: "Why did Rabbi Akiva laugh at the ruins?", a: "The sad prophecy had come true. So he trusted that the good one would come true as well." }
+next: "This is the last story on the path. Jews still fast on the ninth of Av, and at the end of a wedding many still break a glass to remember Jerusalem."

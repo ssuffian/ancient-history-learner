@@ -285,3 +285,14 @@
 - { term: "Ben Sira", match: ["Ben Sira"], text: "A Jewish teacher in Jerusalem about 180 BCE. His book of advice is in Catholic and Orthodox Bibles." }
 - { term: "Asahel", match: ["Asahel"], text: "A brother of Joab, David’s commander. He was a very fast runner, and died chasing Abner." }
 - { term: "Eshbaal", match: ["Eshbaal"], text: "Probably the real name of the son of Saul who is called Ish-bosheth in the books of Samuel." }
+- { term: "Vespasian", match: ["Vespasian"], text: "The Roman general who fought the Jewish revolt. He became emperor in 69 CE. Titus was his son." }
+- { term: "Hyrcanus", match: ["Hyrcanus"], text: "A high priest from the family of the Maccabees. He fought his brother Aristobulus for the throne from 67 BCE." }
+- { term: "Aristobulus", match: ["Aristobulus"], text: "A name used by several of the Maccabee rulers. The best known fought his brother Hyrcanus for the throne from 67 BCE." }
+- { term: "Yavneh", match: ["Yavneh"], text: "A town near the coast, south of today’s Tel Aviv. The rabbis gathered there after Jerusalem was destroyed in 70 CE." }
+- { term: "Menorah", match: ["menorah"], text: "The golden lampstand with seven branches that stood in the Temple." }
+- { term: "Yohanan ben Zakkai", match: ["Yohanan ben Zakkai"], text: "The teacher who led the rabbis after Jerusalem was destroyed in 70 CE." }
+- { term: "Umar", match: ["Umar"], text: "The second leader of the Muslims after Muhammad. He ruled from 634 to 644 CE, when Muslims took Jerusalem." }
+- { term: "Cassius Dio", match: ["Cassius Dio"], text: "A Roman senator who wrote a history of Rome in Greek, about 220 CE." }
+- { term: "Strabo", match: ["Strabo"], text: "A Greek writer at about the time of Jesus, who described the lands of the world." }
+- { term: "Cicero", match: ["Cicero"], text: "A famous Roman lawyer and politician, who died in 43 BCE." }
+- { term: "Antipater", match: ["Antipater"], text: "A rich man from Idumea, south of Judea. He helped Hyrcanus and the Romans, and was the father of King Herod." }

@@ -85,3 +85,6 @@
     - { name: "Tulul adh-Dhahab", lat: 32.186, lng: 35.687, note: "Twin mounds on the Jabbok River in Jordan. The western one is one of two suggested sites." }
   cites: ["2sam|2 Sam 2:8-9"]
 - { id: gibeon, name: Gibeon, lat: 31.848, lng: 35.186, note: "A town northwest of Jerusalem, with a large pool. The men of David and of Saul’s son fight here.", cites: ["2sam|2 Sam 2:12-17"] }
+- { id: rome, name: Rome, voice: neighbors, lat: 41.893, lng: 12.483, note: "The city that came to rule all the lands around the Mediterranean Sea. Judah the Maccabee sent messengers here, and the lampstand of the Temple was carried through its streets.", cites: ["1-maccabees|1 Macc 8:17-22", "josephus-wars|7.5.5"] }
+- { id: damascus, name: Damascus, lat: 33.511, lng: 36.306, voice: neighbors, note: "An old city in Syria. In 63 BCE two Jewish brothers came here to ask the Roman general Pompey which of them should rule.", cites: ["josephus-antiquities|14.3.2"] }
+- { id: yavneh, name: Yavneh, voice: jewish, lat: 31.866, lng: 34.744, note: "A town near the coast. The rabbis gathered here after the Temple was destroyed.", cites: ["talmud-bavli|Gittin 56b:1-6"] }

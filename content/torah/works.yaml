@@ -251,3 +251,105 @@
     - "A long poem about a few weeks in the war between the Greeks and the city of Troy. Singers performed it for generations before it was written down. The Greeks called its poet Homer."
     - "Its battles often stop so that two heroes can fight alone, in the space between the armies. They describe their armor, boast, and insult each other first."
   cites: ["iliad|7.132-160"]
+- id: "hammurabi-laws"
+  name: "The Laws of Hammurabi"
+  who: "Babylon"
+  when: "About 1750 BCE"
+  about:
+    - "Hammurabi was king of Babylon, in today’s Iraq. He had about 280 laws carved on a tall black stone. At the top he stands before the god of justice."
+    - "Many of the laws begin with “if”: if someone does this, then that must happen. Some of them are very close to laws in the Torah."
+  cites: ["hammurabi-laws|109"]
+- id: "anitta"
+  name: "The deeds of King Anitta"
+  who: "The Hittites, in today’s Turkey"
+  when: "Set in the 1700s BCE"
+  about:
+    - "King Anitta tells how he took one city after another in the middle of Turkey. It is one of the oldest texts in the language of the Hittites, a people who later ruled a great empire."
+  cites: ["anitta-text|the curse"]
+- id: "kirta"
+  name: "The poem of King Kirta"
+  who: "Ugarit"
+  when: "Written down about 1400–1200 BCE"
+  about:
+    - "Three clay tablets from Ugarit, on the coast of Syria. King Kirta has lost his whole family. The god El tells him in a dream how to win a new wife."
+    - "Later in the poem he forgets a promise to a goddess, falls very ill, and is healed by El. Then one of his sons tries to take his throne. The end is lost."
+  cites: ["ugaritic-texts|KTU 1.14"]
+- id: "aqhat"
+  name: "The tale of Aqhat"
+  who: "Ugarit"
+  when: "Written down about 1400–1200 BCE"
+  about:
+    - "Three clay tablets from Ugarit. Aqhat, a son whom his father had long prayed for, is given a wonderful bow. The goddess Anat wants it. He refuses, and she has him killed."
+    - "His sister Pughat goes out to find the killer. The last tablet breaks off as she sits in his tent."
+  cites: ["ugaritic-texts|KTU 1.19"]
+- id: "thutmose-annals"
+  name: "The wars of King Thutmose"
+  who: "Egypt"
+  when: "About 1450 BCE"
+  about:
+    - "King Thutmose III led army after army into Canaan and Syria. A report of his wars was carved on the walls of the great temple at Karnak, in the south of Egypt."
+    - "It is the first battle report in the world with so many details: the route, the camp, the fight, and a list of everything that was captured."
+  cites: ["thutmose-annals|the battle of Megiddo"]
+- id: "amarna-letters"
+  name: "The Amarna letters"
+  who: "Kings and rulers of Canaan, Egypt and other lands"
+  when: "About 1350 BCE"
+  about:
+    - "Hundreds of clay tablets from the office of the king of Egypt. Most are letters to him, and many come from the rulers of small cities in Canaan."
+  cites: [amarna-letters]
+- id: "persians"
+  name: "The Persians"
+  who: "Aeschylus, in Athens"
+  when: "472 BCE"
+  about:
+    - "The oldest Greek play that we still have complete. It is set in the palace of the Persians, on the day when they hear that the Greeks have beaten them."
+  cites: ["aeschylus-persians|Atossa’s dream"]
+- id: "pseudo-philo"
+  name: "Pseudo-Philo’s Biblical Antiquities"
+  who: "An unknown Jewish writer"
+  when: "About the 1st century CE"
+  about:
+    - "A book that tells the Bible again, from Adam to the death of King Saul. It leaves out much, and adds speeches, songs and whole new scenes."
+    - "It was written in Hebrew, but only a Latin translation is left. People once thought that Philo, a famous Jewish thinker, had written it. “Pseudo” means that he had not."
+  cites: ["pseudo-philo|30:1-5"]
+- id: "judith"
+  name: "The Book of Judith"
+  who: "A Jewish writer"
+  when: "About 150–100 BCE"
+  about:
+    - "A story about a widow who saves her town. She goes to the camp of the enemy general, Holofernes, and cuts off his head while he is drunk."
+    - "Most scholars read it as a novel, because its kings and dates do not fit any real history. Catholics and Orthodox Christians have it in their Bibles. Jews and Protestants do not."
+  cites: ["judith|13:4-10"]
+- id: "biblical-antiquities"
+  name: "The Biblical Antiquities"
+  who: "An unknown Jewish writer"
+  when: "About the 1st century CE"
+  about:
+    - "A retelling of the Bible from Adam to King Saul. It skips some famous stories and adds many scenes and speeches that are found nowhere else."
+    - "It was once thought to be by the philosopher Philo of Alexandria. It survives only in Latin."
+  cites: ["pseudo-philo|50.4-5"]
+- id: "protevangelium"
+  name: "The Protevangelium of James"
+  who: "An early Christian writer"
+  when: "About 150 CE"
+  about:
+    - "A book about the birth and childhood of Mary, the mother of Jesus. It gives the names of her parents, Joachim and Anna."
+    - "It is not in the Bible. Many Christian feasts and pictures of Mary’s family come from it."
+  cites: ["protevangelium|1-3"]
+- id: "egyptian-war-records"
+  name: "Egypt’s war records"
+  who: "Kings Merneptah and Ramesses III of Egypt"
+  when: "About 1208–1175 BCE"
+  about:
+    - "Egyptian kings covered temple walls with pictures and texts about their victories. They were made to honor the king and his gods, so they boast."
+    - "Some of them also keep lists: how many were taken alive, and how many were killed. To count the dead, soldiers brought back a part of each body, and scribes wrote down the totals."
+    - "Two of these records matter for the story of Michal’s bride price. One is at the temple of Karnak. The other is at Medinet Habu, the temple of Ramesses III. That temple also shows a war with the Philistines."
+  cites: ["merneptah-karnak|the triumph", "medinet-habu|the counting"]
+- id: "al-tabari-history"
+  name: "Al-Tabari’s History"
+  who: "A Muslim scholar in Baghdad"
+  when: "Finished about 915 CE"
+  about:
+    - "A history of the world, from creation to the writer’s own time. Al-Tabari collected what earlier teachers had told, and named the person each report came from."
+    - "The Qur’an gives the story of Saul, whom it calls Talut, in six verses. Al-Tabari adds much more: how Talut turned against David, and how he was sorry in the end. These are stories told by Muslims, and not part of the Qur’an."
+  cites: ["tabari|Talut and David, the wineskin", "quran|Q 2:246-251"]

@@ -266,3 +266,16 @@
 - { term: "Aten", match: ["Aten"], text: "The disk of the sun, worshipped as the only god by King Akhenaten of Egypt." }
 - { term: "Amun", match: ["Amun"], text: "The chief god of Egypt in the time of its empire." }
 - { term: "Arameans", match: ["Aramean", "Arameans"], text: "The people of ancient Syria, with a capital at Damascus. Their language was Aramaic." }
+- { term: "Deborah", match: ["Deborah"], hebrew: "דְּבוֹרָה", text: "A prophet and judge of Israel, in the Book of Judges. Her name means bee." }
+- { term: "Barak", match: ["Barak"], hebrew: "בָּרָק", text: "The man who leads Israel’s army with the prophet Deborah, in the Book of Judges." }
+- { term: "Jael", match: ["Jael"], hebrew: "יָעֵל", text: "The woman who kills the enemy general Sisera in her tent, in the Book of Judges." }
+- { term: "Sisera", match: ["Sisera"], text: "The general with nine hundred iron chariots, in the Book of Judges." }
+- { term: "Origen", match: ["Origen"], text: "A Christian teacher from Egypt, who died about 254 CE. He looked for hidden meanings in every part of the Bible." }
+- { term: "Ambrose", match: ["Ambrose"], text: "The bishop of Milan, in Italy, in the late 300s CE. He was one of the most important teachers of the western Church." }
+- { term: "Pseudo-Philo", match: ["Pseudo-Philo"], text: "The name given to an unknown Jewish writer of about the 1st century CE, who retold the Bible from Adam to King Saul." }
+- { term: "Mesha", match: ["Mesha"], text: "A king of Moab, east of the Dead Sea, about 840 BCE. He fought against Israel and left an inscription about it." }
+- { term: "Michal", match: ["Michal"], text: "The younger daughter of King Saul, and David’s first wife. She helped him escape from her father." }
+- { term: "Doeg", match: ["Doeg"], text: "An official of King Saul from Edom, southeast of Israel. He told Saul that the priest Ahimelech had helped David." }
+- { term: "Ahimelech", match: ["Ahimelech"], text: "The chief priest at the town of Nob. He gave David bread and Goliath’s sword." }
+- { term: "Teraphim", match: ["teraphim"], text: "The Hebrew word for figures kept in a house, probably images of gods or of ancestors." }
+- { term: "Talut", match: ["Talut"], text: "The name of King Saul in the Qur’an and in Islamic stories." }

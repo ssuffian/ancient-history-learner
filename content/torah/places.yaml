@@ -89,3 +89,11 @@
 - { id: nineveh, name: Nineveh, lat: 36.359, lng: 43.153, note: "The capital of Assyria under King Sennacherib. Its ruins are in the city of Mosul, in northern Iraq.", cites: ["2kgs|2 Kgs 19:36"] }
 - { id: babylon, name: Babylon, lat: 32.542, lng: 44.421, note: "The capital of Babylonia, on the Euphrates river. Its ruins are south of Baghdad, in Iraq.", cites: ["2kgs|2 Kgs 24:15"] }
 - { id: riblah, name: Riblah, lat: 34.459, lng: 36.545, note: "A town in Syria, on the road between Judah and Babylon. King Nebuchadnezzar had his camp here while his army took Jerusalem.", cites: ["2kgs|2 Kgs 25:6"] }
+- { id: gihon, name: Spring of Gihon, lat: 31.773, lng: 35.236, note: "Jerusalem’s own spring, in the valley just east of the oldest part of the city. Solomon is made king here.", cites: ["1kgs|1 Kgs 1:38-40"] }
+- { id: en-rogel, name: En-rogel, lat: 31.766, lng: 35.236, note: "A spring a short walk down the valley from Gihon, where Adonijah gives his feast. It is usually placed at a deep well south of the old city.", cites: ["1kgs|1 Kgs 1:5-10"] }
+- { id: carmel, name: Mount Carmel, lat: 32.672, lng: 35.088, note: "A long green ridge above the sea, near modern Haifa. The Bible does not say where on the ridge the altar stood. By tradition it was the high southeastern end.", cites: ["1kgs|1 Kgs 18:17-20"] }
+- { id: samaria, name: Samaria, lat: 32.276, lng: 35.195, note: "The capital of the northern kingdom. Ahab built a temple for Baal here.", cites: ["1kgs|1 Kgs 16:29-33"] }
+- { id: zarephath, name: Zarephath, lat: 33.458, lng: 35.296, note: "A town on the coast between Tyre and Sidon, now Sarafand in Lebanon. The Greeks called it Sarepta.", cites: ["1kgs|1 Kgs 17:8-16"] }
+- { id: jezreel, name: Jezreel, lat: 32.557, lng: 35.328, note: "A town where Ahab had a palace, above the wide valley of the same name.", cites: ["1kgs|1 Kgs 18:44-46", "1kgs|1 Kgs 21:1"] }
+- { id: qarqar, name: Qarqar, voice: neighbors, lat: 35.742, lng: 36.330, note: "A city in Syria where twelve kings fought the army of Assyria in 853 BCE. Ahab of Israel was one of them.", cites: ["kurkh-monolith|§611"] }
+- { id: dura-europos, name: Dura-Europos, voice: jewish, lat: 34.747, lng: 40.730, note: "A Roman border town on the Euphrates River in Syria. Its synagogue had Bible scenes painted on the walls.", cites: ["dura-synagogue|the prophets of Baal"] }

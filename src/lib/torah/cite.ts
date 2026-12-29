@@ -18,6 +18,7 @@ export const HEBREW: Record<string, string> = {
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
   neh: "Nehemiah",
   ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah", dan: "Daniel",
+  mal: "Malachi",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
@@ -49,6 +50,7 @@ const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   isa: [[9, 1, 1, 8, 22], [9, 2, 21, 9, -1]],
   jer: [[9, 1, 1, 8, 22], [9, 2, 26, 9, -1]],
   dan: [[4, 1, 3, 3, 30], [4, 4, 37, 4, -3], [5, 31, 31, 6, -30], [6, 1, 28, 6, 1]],
+  mal: [[4, 1, 6, 3, 18]],
 };
 
 export function hebrewVerses(book: string, chapter: number, verse: number): [number, number] {
@@ -125,6 +127,9 @@ const SHORT: Record<string, string> = {
   herodotus: "Herodotus, Histories", "byron-sennacherib": "Byron, The Destruction of Sennacherib,", "siloam-inscription": "Siloam inscription,", "lachish-reliefs": "Lachish carvings,", "cyrus-cylinder": "Cyrus Cylinder,",
   "lachish-letters": "Lachish letters,", "jehoiachin-rations": "Jehoiachin’s ration tablets,", "al-yahudu-tablets": "Al-Yahudu tablets,", "nebo-sarsekim-tablet": "Nebo-Sarsekim tablet,", "nimrud-letters": "Nimrud letters,",
   "lamentations-rabbah": "Lamentations Rabbah,", "liturgy-of-the-hours": "Catholic Liturgy of the Hours,",
+  "numbers-rabbah": "Numbers Rabbah", "song-rabbah": "Song of Songs Rabbah", "pirkei-de-rabbi-eliezer": "Pirkei de-Rabbi Eliezer", "yalkut-shimoni": "Yalkut Shimoni,",
+  "legends-of-the-jews": "Ginzberg, The Legends of the Jews,", "dura-synagogue": "Dura-Europos synagogue", "esarhaddon-prism": "Esarhaddon’s Prism,", "naqia-treaty": "Treaty of Naqia",
+  "zadok-coronation": "Zadok the Priest", "kurkh-monolith": "Kurkh Monolith",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

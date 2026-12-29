@@ -432,3 +432,21 @@
     - "A piece of clay shaped like a barrel, small enough to hold in two hands. It was buried under a building in Babylon, and found in 1879."
     - "Cyrus tells the people of Babylon that their own god Marduk chose him. He says that he sent gods and people back to towns they had been taken from. It does not mention Judah."
   cites: ["cyrus-cylinder|the entry into Babylon", "cyrus-cylinder|the gods sent home"]
+- id: "esarhaddon"
+  name: "The words of King Esarhaddon"
+  who: "Assyria, an empire in what is now northern Iraq"
+  when: "About 673 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "Kings of Assyria had their deeds written on many-sided blocks of clay, called prisms, and buried in the walls of their buildings. The story is told as if the king is speaking."
+    - "Esarhaddon ruled from 681 to 669 BCE. The Bible names him as the son of Sennacherib, the king who had attacked Jerusalem."
+  cites: ["esarhaddon-prism|the youngest brother"]
+- id: "shalmaneser"
+  name: "The Kurkh stone of Shalmaneser"
+  who: "Assyria, an empire in what is now northern Iraq"
+  when: "About 852 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "King Shalmaneser III of Assyria had his wars described on a tall stone. It was found in 1861 at Kurkh, in the southeast of what is now Turkey, and is in the British Museum."
+    - "Its list of enemies has the oldest mention of a king of Israel outside the Bible: Ahab."
+  cites: ["kurkh-monolith|§611"]

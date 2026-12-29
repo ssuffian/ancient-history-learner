@@ -291,3 +291,12 @@
 - { term: "Nebuzaradan", match: ["Nebuzaradan"], text: "The Babylonian commander who burned Jerusalem and the Temple." }
 - { term: "Herodotus", match: ["Herodotus"], text: "A Greek writer of about 430 BCE, who traveled in Egypt and wrote down what he was told there." }
 - { term: "Lamentations", match: ["Lamentations"], text: "A short book of the Hebrew Bible: five poems of mourning for Jerusalem after the Babylonians destroyed it." }
+- { term: "Esarhaddon", match: ["Esarhaddon"], text: "King of Assyria, 681–669 BCE. He was the youngest son of King Sennacherib." }
+- { term: "Benaiah", match: ["Benaiah"], hebrew: "בְּנָיָהוּ", text: "The captain of King David’s guard. King Solomon made him general." }
+- { term: "Abishag", match: ["Abishag"], hebrew: "אֲבִישַׁג", text: "The young woman who took care of King David when he was old." }
+- { term: "Shimei", match: ["Shimei"], hebrew: "שִׁמְעִי", text: "A man from the family of King Saul. He cursed David and threw stones at him." }
+- { term: "Obadiah", match: ["Obadiah"], hebrew: "עֹבַדְיָהוּ", text: "The man in charge of King Ahab’s house. He hid a hundred prophets. The rabbis say that he is also the prophet Obadiah." }
+- { term: "Elisha", match: ["Elisha"], hebrew: "אֱלִישָׁע", text: "The prophet who took over from Elijah, in the 800s BCE." }
+- { term: "Hiel", match: ["Hiel"], hebrew: "חִיאֵל", text: "In the Bible, the man who built Jericho again in the time of King Ahab, and lost his sons." }
+- { term: "Dura-Europos", match: ["Dura-Europos"], text: "A Roman border town in Syria, destroyed about 256 CE. The walls of its synagogue were covered with painted Bible scenes." }
+- { term: "Shalmaneser", match: ["Shalmaneser"], text: "Shalmaneser III, king of Assyria in the middle of the 800s BCE. He fought Ahab of Israel in 853 BCE." }

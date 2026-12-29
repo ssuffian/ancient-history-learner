@@ -515,6 +515,30 @@ about:
     about: "The daily prayer book of the Catholic Church, renewed after the council of the 1960s. An introduction explains how it uses the psalms."
   "dan":
     about: "A book of the Hebrew Bible about Daniel, a Jew at the courts of Babylon and Persia."
+  "mal":
+    about: "The last book of the prophets in the Hebrew Bible, probably from the 400s BCE. It ends with a promise that Elijah will come back."
+  "numbers-rabbah":
+    about: "A rabbinic collection of stories and comments on the Book of Numbers. It was finished in the Middle Ages, and uses much older material."
+  "song-rabbah":
+    about: "A rabbinic collection of stories and comments on the Song of Songs, from about the 500s CE."
+  "pirkei-de-rabbi-eliezer":
+    about: "A Jewish book that retells the Bible with many legends. It carries the name of an early rabbi, but was written about the 700s CE."
+  "yalkut-shimoni":
+    about: "A large collection of rabbinic stories on the whole Hebrew Bible, gathered from older books in about the 1200s CE."
+  "legends-of-the-jews":
+    about: "A scholar in New York collected Jewish legends about the Bible from hundreds of old books, and told them as one long story."
+  "dura-synagogue":
+    about: "A synagogue in a Roman border town in Syria, with Bible scenes painted on its walls about 245 CE. It was buried soon after, and dug up in 1932."
+  "esarhaddon-prism":
+    about: "King Esarhaddon of Assyria tells how he became king, on many-sided blocks of clay from about 673 BCE."
+  "naqia-treaty":
+    about: "An oath on a clay tablet from Nineveh. Naqia, the grandmother of King Ashurbanipal of Assyria, made his family and people swear to be loyal to him."
+  "zadok-coronation":
+    about: "A song from the crowning of English and British kings and queens. Its words come from the story of how Solomon was made king."
+  "knapp-2020":
+    about: "A Bible scholar asks whether the oldest son really had the right to be king in ancient Israel, and compares other royal families."
+  "wikander-2014":
+    about: "A Swedish study of drought and death in the poems of Ugarit and in the Bible, with a long section on Elijah at Mount Carmel."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -2902,3 +2926,279 @@ passages:
   "liturgy-of-the-hours|General Instruction, no. 131":
     note: "Three psalms were left out of the prayer book because of their curses, and so were some verses of other psalms. The last three verses of Psalm 137 are among them. The reason given is “a certain psychological difficulty.” The text adds that prayers of this kind are found in the New Testament too, and are not meant to encourage cursing. Our summary, from the page linked here."
     link: "https://catholic-resources.org/LoH/Psalter-Omissions.html"
+  "josephus-antiquities|7.14.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.14.2", text: "So David called his son Solomon, and charged him, when he had received the kingdom, to build a temple to God, and said, \"I was willing to build God a temple myself, but he prohibited me, because I was polluted with blood and wars; but he hath foretold that Solomon, my youngest son, should build him a temple, and should be called by that name; over whom he hath promised to take the like care as a father takes over his son;" }
+      - { text: "and that he would make the country of the Hebrews happy under him, and that, not only in other respects, but by giving it peace and freedom from wars, and from internal seditions, which are the greatest of all blessings. Since, therefore,\" says he, \"thou wast ordained king by God himself before thou wast born, endeavor to render thyself worthy of this his providence …" }
+  "josephus-antiquities|7.14.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.14.4", text: "Now the fourth son of David was a beautiful young man, and tall, born to him of Haggith his wife. He was named Adonijah, and was in his disposition like to Absalom; and exalted himself as hoping to be king, and told his friends that he ought to take the government upon him. He also prepared many chariots and horses, and fifty men to run before him." }
+      - { text: "When his father saw this, he did not reprove him, nor restrain him from his purpose, nor did he go so far as to ask wherefore he did so. Now Adonijah had for his assistants Joab the captain of the army, and Abiathar the high priest; and the only persons that opposed him were Zadok the high priest, and the prophet Nathan, and Benaiah, who was captain of the guards, and Shimei, David's friend, with all the other most mighty men." }
+      - { text: "Now Adonijah had prepared a supper out of the city, near the fountain that was in the king's paradise, and had invited all his brethren except Solomon, and had taken with him Joab the captain of the army, and Abiathar, and the rulers of the tribe of Judah, but had not invited to this feast either Zadok the high priest, or Nathan the prophet, or Benaiah the captain of the guards, nor any of those of the contrary party." }
+      - { text: "This matter was told by Nathan the prophet to Bathsheba, Solomon's mother, that Adonijah was king, and that David knew nothing of it; and he advised her to save herself and her son Solomon, and to go by herself to David, and say to him, that he had indeed sworn that Solomon should reign after him, but that in the mean time Adonijah had already taken the kingdom." }
+      - { text: "He said that he, the prophet himself, would come after her, and when she had spoken thus to the king, would confirm what she had said. Accordingly Bathsheba agreed with Nathan, and went in to the king and worshipped him, and when she had desired leave to speak with him, she told him all things in the manner that Nathan had suggested to her; and related what a supper Adonijah had made, and who they were whom he had invited;" }
+      - { text: "Abiathar the and Joab the general, and David's sons, excepting Solomon and his intimate friends. She also said that all the people had their eyes upon him, to know whom he would choose for their king. She desired him also to consider how, after his departure, Adonijah, if he were king, would slay her and her son Solomon." }
+  "josephus-antiquities|7.14.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.14.5", text: "When Nathan had said thus, the king commanded that they should call Bathsheba to him, for she had gone out of the room when the prophet came. And when Bathsheba was come, David said, \"I swear by Almighty God, that thy son Solomon shall certainly be king, as I formerly swore; and that he shall sit upon my throne, and that this very day also.\" So Bathsheba worshipped him, and wished him a long life;" }
+      - { text: "and the king sent for Zadok the high priest, and Benaiah the captain of the guards; and when they were come, he ordered them to take with them Nathan the prophet, and all the armed men about the palace, and to set his son Solomon upon the king's mule, and to carry him out of the city to the fountain called Gihon, and to anoint him there with the holy oil, and to make him king." }
+      - { text: "This he charged Zadok the high priest, and Nathan the prophet, to do, and commanded them to follow Solomon through the midst of the city, and to sound the trumpets, and wish aloud that Solomon the king may sit upon the royal throne for ever, that so all the people may know that he is ordained king by his father." }
+      - { text: "He also gave Solomon a charge concerning his government, to rule the whole nation of the Hebrews, and particularly the tribe of Judah, religiously and righteously." }
+      - { text: "And when Benaiah had prayed to God to be favorable to Solomon, without any delay they set Solomon upon the mule, and brought him out of the city to the fountain, and anointed him with oil, and brought him into the city again, with acclamations and wishes that his kingdom might continue a long time: and when they had introduced him into the king's house, they set him upon the throne;" }
+      - { text: "whereupon all the people betook themselves to make merry, and to celebrate a festival, dancing and delighting themselves with musical pipes, till both the earth and the air echoed with the multitude of the instruments of music." }
+  "josephus-antiquities|7.14.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.14.6", text: "Now when Adonijah and his guests perceived this noise, they were in disorder; and Joab the captain of the host said he was not pleased with these echoes, and the sound of these trumpets. And when supper was set before them, nobody tasted of it, but they were all very thoughtful what would be the matter. Then Jonathan, the son of Abiathar the high priest, came running to them;" }
+      - { text: "and when Adonijah saw the young man gladly, and said to him that he was a good messenger, he declared to them the whole matter about Solomon, and the determination of king David: hereupon both Adonijah and all the guests rose hastily from the feast, and every one fled to their own homes. Adonijah also, as afraid of the king for what he had done, became a supplicant to God, and took hold of the horns of the altar, which were prominent." }
+      - { text: "It was also told Solomon that he had so done; and that he desired to receive assurances from him that he would not remember the injury he had done, and not inflict any severe punishment for it. Solomon answered very mildly and prudently, that he forgave him this his offense; but said withal, that if he were found out in any attempt for new innovations, that he would be the author of his own punishment." }
+      - { text: "So he sent to him, and raised him up from the place of his supplication. And when he was come to the king, and had worshipped him, the king bid him go away to his own house, and have no suspicion of any harm; and desired him to show himself a worthy man, as what would tend to his own advantage." }
+  "josephus-antiquities|7.14.8":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.14.8", text: "standing upon a high pulpit, he said to the multitude as follows: \"My brethren and my people, I would have you know that I intended to build a house for God, and prepared a large quantity of gold, and a hundred thousand talents of silver; but God prohibited me by the prophet Nathan, because of the wars I had on your account, and because my right hand was polluted with the slaughter of our enemies;" }
+      - { text: "but he commanded that my son, who was to succeed me in the kingdom, should build a temple for him." }
+      - { text: "Now therefore, since you know that of the twelve sons whom Jacob our forefather had Judah was appointed to be king, and that I was preferred before my six brethren, and received the government from God, and that none of them were uneasy at it, so do I also desire that my sons be not seditious one against another, now Solomon has received the kingdom, but to bear him cheerfully for their lord, as knowing that God hath chosen him;" }
+      - { text: "for it is not a grievous thing to obey even a foreigner as a ruler, if it be God's will, but it is fit to rejoice when a brother hath obtained that dignity" }
+  "josephus-antiquities|8.1.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "8.1.3", text: "But the king was greatly offended at these words, and sent away his mother, and said that Adonijah aimed at great things; and that he wondered that she did not desire him to yield up the kingdom to him, as to his elder brother, since she desired that he might marry Abishag; and that he had potent friends, Joab the captain of the host, and Abiathar the priest." }
+      - { text: "So he called for Benaiah, the captain of the guards, and ordered him to slay his brother Adonijah." }
+  "josephus-antiquities|8.1.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "8.1.4", text: "Now when Joab the captain of the host heard of the slaughter of Adonijah, he was greatly afraid, for he was a greater friend to him than to Solomon; and suspecting, not without reason, that he was in danger, on account of his favor to Adonijah, he fled to the altar, and supposed he might procure safety thereby to himself, because of the king's piety towards God." }
+      - { text: "But when some told the king what Joab's supposal was, he sent Benaiah, and commanded him to raise him up from the altar, and bring him to the judgment-seat, in order to make his defense. However, Joab said he would not leave the altar, but would die there rather than in another place." }
+      - { text: "And when Benaiah had reported his answer to the king, Solomon commanded him to cut off his head there and let him take that as a punishment for those two captains of the host whom he had wickedly slain, and to bury his body, that his sins might never leave his family, but that himself and his father, by Joab's death, might be guiltless. And when Benaiah had done what he was commanded to do, he was himself appointed to be captain of the whole army." }
+      - { text: "The king also made Zadok to be alone the high priest, in the room of Abiathar, whom he had removed." }
+  "josephus-antiquities|8.13.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "8.13.2", text: "Now Menander mentions this drought in his account of the acts of Ethbaal, king of the Tyrians; where he says thus: \"Under him there was a want of rain from the month Hyperberetmus till the month Hyperberetmus of the year following; but when he made supplications, there came great thunders. This Ethbaal built the city Botrys in Phoenicia, and the city Auza in Libya.\"" }
+      - { text: "By these words he designed the want of rain that was in the days of Ahab, for at that time it was that Ethbaal also reigned over the Tyrians, as Menander informs us." }
+  "josephus-antiquities|8.13.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "8.13.5", text: "But when there appeared no effect of the prayer or invocation of the prophets upon their sacrifice, Elijah derided them, and bade them call upon their gods with a loud voice, for they might either be on a journey, or asleep;" }
+      - { text: "and when these prophets had done so from morning till noon, and cut themselves with swords and lances, according to the customs of their country, and he was about to offer his sacrifice, he bade [the prophets] go away, but bade [the people] come near and observe what he did, lest he should privately hide fire among the pieces of wood." }
+      - { text: "So, upon the approach of the multitude, he took twelve stones, one for each tribe of the people of the Hebrews, and built an altar with them, and dug a very deep trench;" }
+      - { text: "and when he had laid the pieces of wood upon the altar, and upon them had laid the pieces of the sacrifices, he ordered them to fill four barrels with the water of the fountain, and to pour it upon the altar, till it ran over it, and till the trench was filled with the water poured into it. When he had done this, he began to pray to God, and to invocate him to make manifest his power to a people that had already been in an error a long time;" }
+      - { text: "upon which words a fire came on a sudden from heaven in the sight of the multitude, and fell upon the altar, and consumed the sacrifice, till the very water was set on fire, and the place was become dry." }
+  "josephus-antiquities|8.13.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "8.13.6", text: "Now when the Israelites saw this, they fell down upon the ground, and worshipped one God, and called him The great and the only true God; but they called the others mere names, framed by the evil and vile opinions of men. So they caught their prophets, and, at the command of Elijah, slew them. Elijah also said to the king, that he should go to dinner without any further concern, for that in a little time he would see God send them rain." }
+      - { text: "Accordingly Ahab went his way. But Elijah went up to the highest top of Mount Carmel, and sat down upon the ground, and leaned his head upon his knees, and bade his servant go up to a certain elevated place, and look towards the sea, and when he should see a cloud rising any where, he should give him notice of it, for till that time the air had been clear." }
+      - { text: "When the Servant had gone up, and had said many times that he saw nothing, at the seventh time of his going up, he said that he saw a small black thing in the sky, not larger than a man's foot." }
+  "josephus-antiquities|8.13.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "8.13.7", text: "When Jezebel, the wife of Ahab, understood what signs Elijah had wrought, and how he had slain her prophets, she was angry, and sent messengers to him, and by them threatened to kill him, as he had destroyed her prophets. At this Elijah was affrighted, and fled to the city called Beersheba, which is situate at the utmost limits of the country belonging to the tribe of Judah, towards the land of Edom;" }
+      - { text: "and there he left his servant, and went away into the desert. He prayed also that he might die, for that he was not better than his fathers, nor need he be very desirous to live, when they were dead; and he lay and slept under a certain tree;" }
+      - { text: "and when somebody awakened him, and he was risen up, he found food set by him and water: so when he had eaten, and recovered his strength by that his food, he came to that mountain which is called Sinai, where it is related that Moses received his laws from God; and finding there a certain hollow cave, he entered into it, and continued to make his abode in it." }
+      - { text: "But when a certain voice came to him, but from whence he knew not, and asked him, why he was come thither, and had left the city? he said, that because he had slain the prophets of the foreign gods, and had persuaded the people that he alone whom they had worshipped from the beginning was God, he was sought for by the king's wife to be punished for so doing." }
+      - { text: "And when he had heard another voice, telling him that he should come out the next day into the open air, and should thereby know what he was to do, he came out of the cave the next day accordingly, When he both heard an earthquake, and saw the bright splendor of a fire; and after a silence made, a Divine voice exhorted him not to be disturbed with the circumstances he was in, for that none of his enemies should have power over him." }
+  "septuagint|1 Kgs 2:22":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1KI02.htm"
+    lines:
+      - { n: "2:22", text: "And king Solomon answered and said to his mother, And why hast thou asked Abisag for Adonias? ask for him the kingdom also; for he is my elder brother, and he has for his companion Abiathar the priest, and Joab the son of Saruia the commander-in-chief." }
+  "septuagint|1 Kgs 2:28-31":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1KI02.htm"
+    lines:
+      - { n: "2:28", text: "And the report came to Joab son of Saruia; for Joab had turned after Adonias, and he went not after Solomon: and Joab fled to the tabernacle of the Lord, and caught hold of the horns of the altar." }
+      - { n: "2:29", text: "And it was told Solomon, saying, Joab has fled to the tabernacle of the Lord, and lo! he has hold of the horns of the altar. And king Solomon sent to Joab, saying, What ails thee, that thou hast fled to the altar? and Joab said, Because I was afraid of thee, and fled for refuge to the Lord. And Solomon sent Banæas son of Jodae, saying, Go and slay him, and bury him." }
+      - { n: "2:30", text: "And Banæas son of Jodae came to Joab to the tabernacle of the Lord, and said to him, Thus says the king, Come forth. And Joab said, I will not come forth, for I will die here. And Banæas son of Jodae returned and spoke to the king, saying, Thus has Joab spoken, and thus has he answered me." }
+      - { n: "2:31", text: "And the king said to him, Go, and do to him as he has spoken, and kill him: and thou shalt bury him, and thou shalt remove this day the blood which he shed without cause, from me and from the house of my father." }
+  "septuagint|1 Kgs 18:19-25":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible. He spells some names in the Greek way: Eliu is Elijah, Achaab is Ahab, Jezabel is Jezebel."
+    link: "https://ebible.org/eng-Brenton/1KI18.htm"
+    lines:
+      - { n: "18:19", text: "And now send, gather to me all Israel to mount Carmel, and the prophets of shame four hundred and fifty, and the prophets of the groves four hundred, that eat at Jezabel's table." }
+      - { n: "18:22", text: "And Eliu said to the people, I am left, the only one prophet of the Lord; and the prophets of Baal are four hundred and fifty men, and the prophets of the groves four hundred." }
+      - { n: "18:25", text: "And Eliu said to the prophets of shame, Choose to yourselves one calf, and dress it first, for ye are many; and call ye on the name of your god; but apply no fire." }
+  "septuagint|1 Kgs 18:27":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible. He spells some names in the Greek way: Eliu is Elijah, Achaab is Ahab, Jezabel is Jezebel."
+    link: "https://ebible.org/eng-Brenton/1KI18.htm"
+    lines:
+      - { n: "18:27", text: "And it was noon, and Eliu the Thesbite mocked them, and said, Call with a loud voice, for he is a god; for he is meditating, or else perhaps he is engaged in business, or perhaps he is asleep, and is to be awaked." }
+  "septuagint|1 Kgs 18:44-45":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible. He spells some names in the Greek way: Eliu is Elijah, Achaab is Ahab, Jezabel is Jezebel."
+    link: "https://ebible.org/eng-Brenton/1KI18.htm"
+    lines:
+      - { n: "18:44", text: "And the servant went again seven times: and it came to pass at the seventh time, that, behold, a little cloud like the sole of a man's foot brought water; and he said, Go up, and say to Achaab, Make ready thy chariot, and go down, lest the rain overtake thee." }
+      - { n: "18:45", text: "And it came to pass in the meanwhile, that the heaven grew black with clouds and wind, and there was a great rain. And Achaab wept, and went to Jezrael." }
+  "septuagint|1 Kgs 19:2":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible. He spells some names in the Greek way: Eliu is Elijah, Achaab is Ahab, Jezabel is Jezebel."
+    link: "https://ebible.org/eng-Brenton/1KI19.htm"
+    lines:
+      - { n: "19:2", text: "And Jezabel sent to Eliu, and said, If thou art Eliu and I am Jezabel, God do so to me, and more also, if I do not make thy life by this time to-morrow as the life of one of them." }
+  "septuagint|1 Kgs 19:11-12":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible. He spells some names in the Greek way: Eliu is Elijah, Achaab is Ahab, Jezabel is Jezebel."
+    link: "https://ebible.org/eng-Brenton/1KI19.htm"
+    lines:
+      - { n: "19:11", text: "And he said, Thou shalt go forth to-morrow, and shalt stand before the Lord in the mount; behold, the Lord will pass by. And, behold, a great and strong wind rending the mountains, and crushing the rocks before the Lord; but the Lord was not in the wind; and after the wind an earthquake; but the Lord was not in the earthquake:" }
+      - { n: "19:12", text: "and after the earthquake a fire; but the Lord was not in the fire: and after the fire the voice of a gentle breeze." }
+  "septuagint|1 Kgs 2:46h":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible. “Tributes” or “levies”: the text here is a list of Solomon’s officers that the Hebrew does not have at this place."
+    link: "https://ebible.org/eng-Brenton/1KI02.htm"
+    lines:
+      - { n: "2:46h", text: "… and Suba the scribe, and Basa son of Achithalam recorder, and Abi son of Joab commander-in-chief …" }
+  "esarhaddon-prism|the youngest brother":
+    edition: "Translation: Erle Leichty, The Royal Inscriptions of Esarhaddon, King of Assyria (RINAP 4), 2011 (CC BY-SA 3.0)."
+    link: "http://oracc.museum.upenn.edu/rinap/rinap4/Q003230"
+    lines:
+      - { text: "(i 8) I am my older brothers’ youngest brother (and) by the command of the gods Aššur, Sîn, Šamaš, Bēl, and Nabû, Ištar of Nineveh, (and) Ištar of Arbela, (my) father, who engendered me, elevated me firmly in the assembly of my brothers, saying: ‘This is the son who will succeed me.’ He questioned the gods Šamaš and Adad by divination, and they answered him with a firm ‘yes,’ saying: ‘He is your replacement.’ (i 15) He heeded their important word(s) and gathered together the people of Assyria, young (and) old, (and) my brothers, the seed of the house of my father." }
+      - { text: "(i 17) Before the gods Aššur, Sîn, Šamaš, Nabû, (and) Marduk, the gods of Assyria, the gods who live in heaven and netherworld, he made them swear their solemn oath(s) concerning the safe-guarding of my succession. (i 20) In a favorable month, on a propitious day, in accordance with their sublime command, I joyfully entered the House of Succession, an awe-inspiring place within which the appointing to kingship (takes place)." }
+  "esarhaddon-prism|the brothers’ revolt":
+    edition: "Translation: Erle Leichty, The Royal Inscriptions of Esarhaddon, King of Assyria (RINAP 4), 2011 (CC BY-SA 3.0)."
+    link: "http://oracc.museum.upenn.edu/rinap/rinap4/Q003230"
+    lines:
+      - { text: "(i 23) Persecution (and) jealousy fell over my brothers and they forsook (the will) of the gods. They trusted in their arrogant deeds, and they were plotting evil. They started evil rumors, calumnies, (and) slander about me against the will of the gods, and they were constantly telling insincere lies, hostile things, behind my back." }
+      - { text: "They alienated the well-meaning heart of my father from me, against the will of the gods, (but) deep down he was compassionate and his eyes were permanently fixed on my exercising kingship." }
+      - { text: "(i 32) I pondered and thought thus: ‘Their deeds are arrogant and they trust (only) in their (own) counsel. What will they (not) do against the will of the gods?’ (i 35) I prayed to the god Aššur, king of the gods, (and) the merciful god Marduk, to whom treacherous talk is an abomination, with benedictions, supplications, and expressions of humility, and they accepted my words." }
+      - { text: "By the command of the great gods, my lords, they (the gods) settled me in a secret place away from the evil deeds, (i 40) stretched out their pleasant protection over me, and kept me safe for (exercising) kingship." }
+      - { text: "Afterwards, my brothers went out of their minds and did everything that is displeasing to the gods and mankind, and they plotted evil, girt (their) weapons, and in Nineveh, without the gods, they butted each other like kids for (the right to) exercise kingship." }
+  "esarhaddon-prism|the march to Nineveh":
+    edition: "Translation: Erle Leichty, The Royal Inscriptions of Esarhaddon, King of Assyria (RINAP 4), 2011 (CC BY-SA 3.0)."
+    link: "http://oracc.museum.upenn.edu/rinap/rinap4/Q003230"
+    lines:
+      - { text: "(i 45) The gods Aššur, Sîn, Šamaš, Bēl, Nabû, Ištar of Nineveh, (and) Ištar of Arbela saw the deeds of the usurpers which had been done wrongly against the will of the gods and they did not support them. They changed their strength to weakness and forced them to bow down to me." }
+      - { text: "(i 50) The people of Assyria, who swore by oil and water to the treaty, an oath bound by the great gods, to protect my (right to exercise) kingship, did not come to their aid." }
+      - { text: "(i 53) I, Esarhaddon, who with the help of the great gods, his lords, does not turn back in the heat of battle, quickly heard of their evil deeds. I said ‘Woe!’ and rent my princely garment. I cried out in mourning, I raged like a lion, and my mood became furious. In order to exercise kingship (over) the house of my father I beat my hands together." }
+      - { text: "I prayed to the gods Aššur, Sîn, Šamaš, Bēl, Nabû, and Nergal, Ištar of Nineveh, (and) Ištar of Arbela (i 60) and they accepted my word(s). With their firm ‘yes,’ they were sending me reliable omen(s), (saying): ‘Go! Do not hold back! We will go and kill your enemies.’" }
+      - { text: "(i 63) I did not hesitate one day (or) two days. I did not wait for my army. I did not look for my rear guard. I did not check the assignment of horses harnessed to the yoke (i 65) nor that of my battle equipment. I did not stock up travel provisions for my campaign. I was not afraid of the snow (and) cold of Šabāṭu (XI), the severest cold season. Like a flying eagle I spread my wings to drive back my enemies." }
+      - { text: "With difficulty and haste, I followed the road to Nineveh and (i 70) before my (arrival) in the territory of the land Ḫanigalbat all of their crack troops blocked my advance; they were sharpening their weapons. Fear of the great gods, my lords, overwhelmed them, (and when) they saw my mighty battle array, they became like crazed women." }
+      - { text: "(i 74) The goddess Ištar, the lady of war and battle, who loves my priestly duties, stood at my side, broke their bows, (and) she split open their tight battle ranks. In their assembly, they said thus: ‘This is our king!’ Through her sublime command they began coming over to my side (and) marching behind me. They were gamboling like lambs (and) begging my sovereignty." }
+      - { text: "(i 80) The people of Assyria, who had sworn by the treaty, an oath bound by the great gods, concerning me, came before me and kissed my feet. Moreover, those rebels, the ones engaged in revolt and rebellion, when they heard of the advance of my campaign, they deserted the army they relied on and fled to an unknown land." }
+      - { text: "I reached the embankment of the Tigris River and (i 85) by the command of the gods Sîn (and) Šamaš, the divine lord(s) of the embankment, I made all of my troops hop over the wide Tigris River as if it were a small canal." }
+  "esarhaddon-prism|the throne":
+    edition: "Translation: Erle Leichty, The Royal Inscriptions of Esarhaddon, King of Assyria (RINAP 4), 2011 (CC BY-SA 3.0)."
+    link: "http://oracc.museum.upenn.edu/rinap/rinap4/Q003230"
+    lines:
+      - { text: "(i 87) In Addaru (XII), a favorable month, on the eighth day, the eššēšu-festival of the god Nabû, I joyfully entered Nineveh, my capital city, and I sat happily on the throne of my father. The south wind, the breeze of the god Ea, the wind whose blowing is favorable for exercising kingship, blew upon me. (ii 5) Favorable signs came in good time to me in heaven and on earth." }
+      - { text: "They (the gods) continually and regularly encouraged me with oracles through ecstatics, the message(s) of the gods and goddess(es). I sought out every one of the guilty soldiers, who wrongly incited my brothers to exercise kingship over Assyria, and imposed a grievous punishment on them: I exterminated their offspring." }
+  "esarhaddon-prism|Sarepta":
+    edition: "Translation: Erle Leichty, The Royal Inscriptions of Esarhaddon, King of Assyria (RINAP 4), 2011 (CC BY-SA 3.0)."
+    link: "http://oracc.museum.upenn.edu/rinap/rinap4/Q003230"
+    lines:
+      - { text: "(iii 15b) From among those cities of his I handed over the cities Maʾrubbu (and) Ṣarepta to Baʾalu, king of Tyre. I increased my lordly tribute beyond his earlier, annual giving and imposed (it) on him." }
+  "naqia-treaty|the oath":
+    note: "After King Esarhaddon died in 669 BCE, his mother Naqia, also called Zakutu, made the royal family, the officials and all the people of Assyria swear loyalty to her grandson Ashurbanipal. Whoever hears of a plot must report it to her and to the king. Historians know of no other text of this kind by someone who was not the king."
+    link: "https://en.wikipedia.org/wiki/Naqi%27a"
+  "zadok-coronation|the anthem":
+    note: "Words taken from the story of Solomon’s anointing were sung when Edgar was crowned king of England at Bath in 973. They have been part of the English service since then. George Frideric Handel wrote new music for them in 1727, for King George II. It has been sung at the crowning of every British monarch since."
+    link: "https://en.wikipedia.org/wiki/Zadok_the_Priest"
+  "ugaritic-texts|KTU 1.16":
+    note: "King Kirta has been deadly ill, and has just been healed. His oldest son, Yassub, comes to him. He says that his father is lazy and not fit to be king, and tells him to step down and let him rule. Kirta is angry, and curses his son. The end of the poem is lost."
+    link: "https://en.wikipedia.org/wiki/Legend_of_Keret"
+  "ugaritic-texts|KTU 1.19 I 38-46":
+    note: "A ruler named Danel prays to the clouds in the terrible heat for rain and dew. But for seven years, even eight, the land is without Baal, the Rider of the Clouds: no dew, no rain, and not the sweet voice of Baal. Ola Wikander discusses the lines in Drought, Death and the Sun in Ugarit and Ancient Israel."
+    link: "https://en.wikipedia.org/wiki/Tale_of_Aqhat"
+  "ugaritic-texts|KTU 1.5":
+    note: "Mot, whose name means Death, threatens to swallow Baal, and Baal gives in to him. Two gods bring the news to El, the father of the gods: Baal has been found dead. El comes down from his throne and sits on the ground. He puts dust on his head and wears sackcloth, the rough cloth of mourning."
+    link: "https://en.wikipedia.org/wiki/Baal_Cycle"
+  "ugaritic-texts|KTU 1.6":
+    note: "The goddess Anat mourns Baal. She scrapes her skin with a stone, and cuts her cheeks and chin. She buries him, and then she looks for him. She attacks Death with a sword, burns him, crushes him and throws him to the birds. El dreams that the skies rain oil and the streams run with honey, and knows that Baal is alive. The furrows of the fields are still dry. Baal returns to his throne. Death comes back too. The two fight until the sun goddess stops them, and Death calls Baal king."
+    link: "https://en.wikipedia.org/wiki/Baal_Cycle"
+  "kurkh-monolith|§611":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 1, 1926 (public domain in the United States), as printed on Wikipedia."
+    link: "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
+    lines:
+      - { n: "§611", text: "Karkar, his royal city, I destroyed, I devastated, I burned with fire. 1,200 chariots, 1,200 cavalry, 20,000 soldiers, of Hadad-ezer, of Aram (? Damascus); 700 chariots, 700 cavalry, 10,000 soldiers of Irhulêni of Hamath, 2,000 chariots, 10,000 soldiers of Ahab, the Israelite, 500 soldiers of the Gueans, 1,000 soldiers of the Musreans, 10 chariots, 10,000 soldiers of the Irkanateans, 200 soldiers of Matinuba’il, the Arvadite, 200 soldiers of the Usanateans, 30 chariots, [ ],000 soldiers of Adunu-ba'il, the Shianean, 1,000 camels of Gindibu', the Arabian, [ ],000 soldiers [of] Ba'sa, son of Ruhubi, the Ammonite, - these twelve kings he brought to his support; to offer battle and fight, they came against me. (Trusting) in the exalted might which Assur, the lord, had given (me), in the mighty weapons, which Nergal, who goes before me, had presented (to me), I battled with them. From Karkar, as far as the city of Gilzau, I routed them." }
+  "mesha-stele|Omri and his son":
+    edition: "Translation: James King, 1878 (public domain), as printed on Wikipedia. It is old, and later readings differ in places."
+    link: "https://en.wikipedia.org/wiki/Mesha_Stele"
+    lines:
+      - { text: "Omri was king of Israel, and oppressed Moab during many days, and Chemosh was angry with his aggressions. His son succeeded him, and he also said, I will oppress Moab. In my days he said, Let us go, and I will see my desire upon him and his house, and Israel said, I shall destroy it for ever." }
+  "numbers-rabbah|23:9":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
+    link: "https://www.sefaria.org/Bamidbar_Rabbah.23.9"
+    lines:
+      - { text: "What did Elijah do? He said to them: Select two identical bulls from one mother that grew in one pasture, and cast lots upon them, one to the Lord and one to the Baal. All the prophets of the Baal and the prophets of the Ashera gathered." }
+      - { text: "But they could not move its feet until Elijah began and said to it: ‘Go with them.’ The bull answered and said to him before the eyes of the entire people: ‘I and my counterpart emerged from one womb, from one cow, and we grew in one pasture, but its lot was to be the portion of the Omnipresent, and the name of the Holy One blessed be He is sanctified through it, and my lot is to be the portion of the Baal, to anger my Creator.’ Elijah said to it: ‘Bull, bull, have no fear." }
+      - { text: "Go with them, so they will not find a pretext, as, just as the name of the Holy One blessed be He is sanctified upon the one that is with me, so it is sanctified upon you.’ It said to him: ‘This is what you counsel me? I take an oath that I will not move from here until you deliver me into their hand,’" }
+      - { text: "Learn from the ravens that provided for Elijah, as it is stated: “I have commanded the ravens to provide for you there” (I Kings 17:4). From where did they bring him bread and meat in the morning, and bread and meat at night? It was from the table of Yehoshafat. Those birds did not want to enter the house of that wicked one, Ahab, to take anything out from his table for that righteous one, because there were idols in his house." }
+  "song-rabbah|1:6":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
+    link: "https://www.sefaria.org/Shir_HaShirim_Rabbah.1.6"
+    lines:
+      - { text: "It is written similarly in Elijah’s regard, as it is stated: “He said: I have been zealous for the Lord, God of hosts, for the children of Israel have forsaken Your covenant; [they have destroyed Your altars and killed Your prophets by sword. I alone remain and they have sought my life, to take it]” (I Kings 19:14). The Holy One blessed be He said to him: ‘My covenant;" }
+      - { text: "is it perhaps your covenant?’ “They have destroyed Your altars,” He said to him: ‘My altars; are they perhaps your altars?’ “And killed Your prophets by sword,” He said to him: ‘My prophets; why do you care?’" }
+  "pirkei-de-rabbi-eliezer|29":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain), from Sefaria."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.29"
+    lines:
+      - { text: "There the Holy One, blessed be He, was revealed unto him, and He said to him: \"What doest thou here, Elijah?\" (1 Kings 19:9). He answered Him, saying: \"I have been very zealous\" (1 Kings 19:10). (The Holy One, blessed be) He, said to him: Thou art always zealous! Thou wast zealous in Shittim on account of the immorality." }
+      - { text: "Because it is said, \"Phineas, the son of Eleazar, the son of Aaron the priest, turned my wrath away from the children of Israel, in that he was zealous with my zeal among them\" (Num. 25:11). Here also art thou zealous. By thy life! They shall not observe the covenant of circumcision until thou seest it (done) with thine eyes. Hence the sages instituted (the custom) that people should have a seat of honour for the Messenger of the Covenant;" }
+      - { text: "for Elijah, may he be remembered for good, is called the Messenger of the Covenant" }
+  "pirkei-de-rabbi-eliezer|33":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain), from Sefaria."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.33"
+    lines:
+      - { text: "For he betook himself to Zarephath, and a woman (who was) a widow received him with great honour. She was the mother of Jonah, and they were eating and drinking his bread and oil" }
+  "yalkut-shimoni|on 1 Kings 18":
+    note: "A man named Hiel built the altar for the prophets of Baal, and left it hollow. They put him inside with fire and told him to light it from below when he heard them call. At once God sent a snake. It bit him, and he died."
+    link: "https://www.sefaria.org/Yalkut_Shimoni_on_Nach.214"
+  "legends-of-the-jews|vol. 4, the man in the altar":
+    edition: "From Louis Ginzberg, The Legends of the Jews, volume 4, 1913 (public domain). He retells old rabbinic stories in his own order."
+    link: "https://www.gutenberg.org/ebooks/2882"
+    lines:
+      - { text: "In spite of this miracle, the priests sought to deceive the people. They undermined the altar, and Hiel hid himself under it with the purpose of igniting a fire at the mention of the word Baal. But God sent a serpent to kill him. In vain the false priests cried and called, Baal! Baal! the expected flame did not shoot up. To add to the confusion of the idolaters, God had imposed silence upon the whole world." }
+      - { text: "The powers of the upper and of the nether regions were dumb, the universe seemed deserted and desolate, as if without a living creature. If a single sound had made itself heard, the priests would have said, \"It is the voice of Baal.\"" }
+  "dura-synagogue|the prophets of Baal":
+    note: "A wall painting from the synagogue of Dura-Europos in Syria, finished about 245 CE. The prophets of Baal stand beside an altar with a bull on it. A small man is hiding inside the altar, and a snake is coming toward him. The Bible has no such man. The rabbis’ story of Hiel explains the picture."
+    link: "https://library.biblicalarchaeology.org/?p=118845"
+  "jewish-encyclopedia|Elijah":
+    edition: "From The Jewish Encyclopedia, 1901–1906 (public domain)."
+    link: "https://www.jewishencyclopedia.com/articles/5634-elijah"
+    lines:
+      - { text: "He was believed to be present as the angel of the covenant at the circumcision (see Elijah's Chair), or to appear as a guest at the Seder and as protector of the Jewish household whenever the door was opened on that night. Every Saturday evening his blessed intervention was invoked for the work of the new week …" }
+  "ibn-kathir|on Q 27:16":
+    note: "Ibn Kathir says that Solomon inherited the kingdom and the gift of being a prophet, and not money. If it were about money, the verse would not name Solomon alone among David’s many sons. He quotes Muhammad: nobody inherits from the prophets, and what they leave behind is charity."
+    link: "https://quran.com/27:16/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 37:125":
+    note: "Ibn Kathir collects early opinions about Baal in this verse. Some said that the word means “lord” in the speech of Yemen. Others said that Baal was an idol, worshipped by the people of the city of Baalbek, west of Damascus."
+    link: "https://quran.com/37:125/tafsirs/en-tafisr-ibn-kathir"
+  "josephus-antiquities|8.1.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "8.1.5", text: "But as to Shimei, Solomon commanded that he should build him a house, and stay at Jerusalem, and attend upon him, and should not have authority to go over the brook Cedron; and that if he disobeyed that command, death should be his punishment. He also threatened him so terribly, that he compelled him to take an oath that he would obey. Accordingly Shimei said that he had reason to thank Solomon for giving him such an injunction;" }
+      - { text: "and added an oath, that he would do as he bade him; and leaving his own country, he made his abode in Jerusalem. But three years afterwards, when he heard that two of his servants were run away from him, and were in Gath, he went for his servants in haste; and when he was come back with them, the king perceived it, and was much displeased that he had contemned his commands, and, what was more, had no regard to the oaths he had sworn to God;" }
+      - { text: "so he called him, and said to him, \"Didst not thou swear never to leave me, nor to go out of this city to another? Thou shalt not therefore escape punishment for thy perjury, but I will punish thee, thou wicked wretch, both for this crime, and for those wherewith thou didst abuse my father when he was in his flight, that thou mayst know that wicked men gain nothing at last, although they be not punished immediately upon their unjust practices;" }
+      - { text: "but that in all the time wherein they think themselves secure, because they have yet suffered nothing, their punishment increases, and is heavier upon them, and that to a greater degree than if they had been punished immediately upon the commission of their crimes.\" So Benaiah, on the king's command, slew Shimei." }
+  "josephus-antiquities|8.13.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "8.13.3", text: "Now this woman, of whom we spake before, that sustained the prophet, when her son was fallen into a distemper till he gave up the ghost, and appeared to be dead, came to the prophet weeping, and beating her breasts with her hands, and sending out such expressions as her passions dictated to her, and complained to him that he had come to her to reproach her for her sins, and that on this account it was that her son was dead." }
+  "josephus-antiquities|9.2.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "9.2.2", text: "Now at this time it was that Elijah disappeared from among men, and no one knows of his death to this very day; but he left behind him his disciple Elisha, as we have formerly declared. And indeed, as to Elijah, and as to Enoch, who was before the deluge, it is written in the sacred books that they disappeared, but so that nobody knew that they died." }
+  "ugaritic-texts|KTU 1.4, column 5":
+    note: "The goddess Asherah is glad that Baal will have a palace. Now he can choose the time of his rain, she says. He will give out his voice in the clouds, and send his lightning to the earth."
+    link: "https://en.wikipedia.org/wiki/Baal_Cycle"
+  "legends-of-the-jews|vol. 4, the rain":
+    edition: "From Louis Ginzberg, The Legends of the Jews, volume 4, 1913 (public domain). He retells old rabbinic stories in his own order."
+    link: "https://www.gutenberg.org/ebooks/2882"
+    lines:
+      - { text: "Nor was that all; his prayer for rain was also granted. Scarcely had these words dropped from his lips, \"Though we have no other merits, yet remember the sign of the covenant which the Israelites bear upon their bodies,\" when the rain fell to earth." }

@@ -298,6 +298,47 @@ about:
     about: "Wall carvings from the palace of King Sennacherib of Assyria, showing his attack on the city of Lachish in 701 BCE. They are now in the British Museum."
   "ussishkin-1982":
     about: "The archaeologist who dug at Lachish compares what he found with the Assyrian carvings of the battle."
+  "wellhausen-1885":
+    about: "A German scholar’s famous book on how the Bible’s history was put together. It separates an older story of Saul from a later one. Some of its views of Judaism are hostile, and scholars today reject them."
+    link: "https://www.gutenberg.org/ebooks/4732"
+  "paine-1776":
+    about: "The pamphlet that persuaded many American colonists to break with the king of England."
+    link: "https://www.gutenberg.org/ebooks/147"
+  "james-i-1598":
+    about: "A short book on the power of kings, written by a king. James ruled Scotland, and later England too."
+    link: "https://archive.org/details/politicalworksj00igoog"
+  "augustine-city-of-god":
+    about: "A long book by a Christian bishop in North Africa. Part of it goes through the history in the Bible and looks for signs of Christ."
+    link: "https://www.gutenberg.org/ebooks/45305"
+  "sagi-1994":
+    about: "An Israeli philosopher follows how Jewish readers have struggled with the command to destroy Amalek, from the Talmud to modern times."
+    link: "https://doi.org/10.1017/S0017816000030753"
+  "stern-1991":
+    about: "A study of the custom of giving a defeated enemy to a god by destroying everything. It compares the Bible with King Mesha’s stone."
+    link: "https://www.fulcrum.org/concern/monographs/d504rn222"
+  "macalister-1912":
+    about: "The report of an early dig at Gezer, a town west of Jerusalem."
+    link: "https://archive.org/details/cu31924084684046"
+  "gilbert-1923":
+    about: "A British officer’s memories of the war in Palestine in 1917 and 1918, published five years later."
+    link: "https://archive.org/details/romanceoflastcru00gilb"
+  "eef-record-1919":
+    about: "A short record of the British army’s campaign in Palestine, put together from official papers just after the war."
+    link: "https://archive.org/details/briefrecordofadv00grearich"
+  "maimonides-kings":
+    about: "Part of a great code of Jewish law, by a rabbi and doctor who lived in Egypt in the 1100s."
+    link: "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars"
+  "kohelet-rabbah":
+    about: "A rabbinic collection of stories and comments on the Book of Ecclesiastes, put together after the Talmud from older material."
+    link: "https://www.sefaria.org/Kohelet_Rabbah"
+  "goldstein-2013":
+    about: "It argues that the extra paragraph about King Nahash was added by a later writer."
+    link: "https://orion-bibliography.huji.ac.il/node/63487"
+  "sumerian-king-list":
+    about: "A list of the kings of southern Iraq in Sumerian, from the beginning of the world. The early reigns last for thousands of years."
+    link: "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.1"
+  "josh":
+    about: "The Book of Joshua. It tells how Israel took the land after Moses died, and how the tribes divided it."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -1019,3 +1060,332 @@ passages:
   "bukhari|1131":
     note: "Muhammad is reported to have said that the prayer and the fasting God loves most are David’s. David slept half the night, prayed for a third of it, and slept for a sixth. He fasted every other day."
     link: "https://sunnah.com/bukhari:1131"
+  "josephus-antiquities|6.3.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.3.3", text: "But the people, upon these injuries offered to their former constitution and government by the prophet's sons, were very uneasy at their actions, and came running to the prophet, who then lived at the city Ramah, and informed him of the transgressions of his sons; and said, That as he was himself old already, and too infirm by that age of his to oversee their affairs in the manner he used to do, so they begged of him, and entreated him, to appoint some person to be king over them, who might rule over the nation, and avenge them of the Philistines, who ought to be punished for their former oppressions." }
+      - { text: "These words greatly afflicted Samuel, on account of his innate love of justice, and his hatred to kingly government, for he was very fond of an aristocracy, as what made the men that used it of a divine and happy disposition; nor could he either think of eating or sleeping, out of his concern and torment of mind at what they had said, but all the night long did he continue awake and revolved these notions in his mind." }
+  "josephus-antiquities|6.3.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.3.5", text: "When Samuel had heard this, he called the Jews early in the morning, and confessed to them that he was to ordain them a king; but he said that he was first to describe to them what would follow, what treatment they would receive from their kings, and with how many mischiefs they must struggle. \"For know ye,\" said he, \"that, in the first place, they will take your sons away from you, and they will command some of them to be drivers of their chariots, and some to be their horsemen, and the guards of their body, and others of them to be runners before them, and captains of thousands, and captains of hundreds;" }
+      - { text: "they will also make them their artificers, makers of armor, and of chariots, and of instruments; they will make them their husbandmen also, and the curators of their own fields, and the diggers of their own vineyards; nor will there be any thing which they will not do at their commands, as if they were slaves bought with money. They will also appoint your daughters to be confectioners, and cooks, and bakers; and these will be obliged to do all sorts of work which women slaves, that are in fear of stripes and torments, submit to." }
+      - { text: "They will, besides this, take away your possessions, and bestow them upon their eunuchs, and the guards of their bodies, and will give the herds of your cattle to their own servants: and to say briefly all at once, you, and all that is yours, will be servants to your king, and will become no way superior to his slaves; and when you suffer thus, you will thereby be put in mind of what I now say. And when you repent of what you have done, you will beseech God to have mercy upon you, and to grant you a quick deliverance from your kings;" }
+      - { text: "but he will not accept your prayers, but will neglect you, and permit you to suffer the punishment your evil conduct has deserved.\"" }
+  "josephus-antiquities|6.3.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.3.6", text: "But the multitude was still so foolish as to be deaf to these predictions of what would befall them; and too peevish to suffer a determination which they had injudiciously once made, to be taken out of their mind; for they could not be turned from their purpose, nor did they regard the words of Samuel, but peremptorily insisted on their resolution, and desired him to ordain them a king immediately, and not trouble himself with fears of what would happen hereafter, for that it was necessary they should have with them one to fight their battles, and to avenge them of their enemies, and that it was no way absurd, when their neighbors were under kingly government, that they should have the same form of government also." }
+      - { text: "So when Samuel saw that what he had said had not diverted them from their purpose, but that they continued resolute, he said, \"Go you every one home for the present; when it is fit I will send for you, as soon as I shall have learned from God who it is that he will give you for your king.\"" }
+  "josephus-antiquities|6.4.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.4.2", text: "Now as soon as it was day, Samuel raised up Saul out of his bed, and conducted him homeward; and when he was out of the city, he desired him to cause his servant to go before, but to stay behind himself, for that he had somewhat to say to him when nobody else was present. Accordingly, Saul sent away his servant that followed him; then did the prophet take a vessel of oil, and poured it upon the head of the young man, and kissed him, and said, \"Be thou a king, by the ordination of God, against the Philistines, and for avenging the Hebrews for what they have suffered by them;" }
+      - { text: "of this thou shalt have a sign, which I would have thee take notice of:—As soon as thou art departed hence, thou will find three men upon the road, going to worship God at Bethel; the first of whom thou wilt see carrying three loaves of bread, the second carrying a kid of the goats, and the third will follow them carrying a bottle of wine. These three men will salute thee, and speak kindly to thee, and will give thee two of their loaves, which thou shalt accept of." }
+      - { text: "And thence thou shalt come to a place called Rachel's Monument, where thou shalt meet with those that will tell thee thy asses are found; after this, when thou comest to Gabatha, thou shalt overtake a company of prophets, and thou shalt be seized with the Divine Spirit, and prophesy along with them, till every one that sees thee shall be astonished, and wonder, and say, Whence is it that the son of Kish has arrived at this degree of happiness? And when these signs have happened to thee, know that God is with thee;" }
+      - { text: "then do thou salute thy father and thy kindred. Thou shalt also come when I send for thee to Gilgal, that we may offer thank-offerings to God for these blessings.\" When Samuel had said this, and foretold these things, he sent the young man away. Now all things fell out to Saul according to the prophecy of Samuel." }
+  "josephus-antiquities|6.4.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.4.3", text: "But as soon as Saul came into the house of his kinsman Abner, whom indeed he loved better than the rest of his relations, he was asked by him concerning his journey, and what accidents happened to him therein; and he concealed none of the other things from him, no, not his coming to Samuel the prophet, nor how he told him the asses were found; but he said nothing to him about the kingdom, and what belonged thereto, which he thought would procure him envy, and when such things are heard, they are not easily believed;" }
+      - { text: "nor did he think it prudent to tell those things to him, although he appeared very friendly to him, and one whom he loved above the rest of his relations, considering, I suppose, what human nature really is, that no one is a firm friend, neither among our intimates, nor of our kindred; nor do they preserve that kind disposition when God advances men to great prosperity, but they are still ill-natured and envious at those that are in eminent stations." }
+  "josephus-antiquities|6.4.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.4.5", text: "When the Hebrews had so done, the lot fell upon the tribe of Benjamin; and when the lot was cast for the families of this tribe, that which was called Matri was taken; and when the lot was cast for the single persons of that family, Saul, the son of Kish, was taken for their king. When the young man knew this, he prevented [their sending for him], and immediately went away and hid himself. I suppose that it was because he would not have it thought that he willingly took the government upon him;" }
+      - { text: "nay, he showed such a degree of command over himself, and of modesty, that while the greatest part are not able to contain their joy, even in the gaining of small advantages, but presently show themselves publicly to all men, this man did not only show nothing of that nature, when he was appointed to be the lord of so many and so great tribes, but crept away and concealed himself out of the sight of those he was to reign over, and made them seek him, and that with a good deal of trouble." }
+      - { text: "So when the people were at a loss, and solicitous, because Saul disappeared, the prophet besought God to show where the young man was, and to produce him before them. So when they had learned of God the place where Saul was hidden, they sent men to bring him; and when he was come, they set him in the midst of the multitude. Now he was taller than any of them, and his stature was very majestic." }
+  "josephus-antiquities|6.5.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.5.1", text: "After one month, the war which Saul had with Nahash, the king of the Ammonites, obtained him respect from all the people; for this Nahash had done a great deal of mischief to the Jews that lived beyond Jordan by the expedition he had made against them with a great and warlike army. He also reduced their cities into slavery, and that not only by subduing them for the present, which he did by force and violence, but by weakening them by subtlety and cunning, that they might not be able afterward to get clear of the slavery they were under to him;" }
+      - { text: "for he put out the right eyes of those that either delivered themselves to him upon terms, or were taken by him in war; and this he did, that when their left eyes were covered by their shields, they might be wholly useless in war. Now when the king of the Ammonites had served those beyond Jordan in this manner, he led his army against those that were called Gileadites, and having pitched his camp at the metropolis of his enemies, which was the city of Jabesh, he sent ambassadors to them, commanding them either to deliver themselves up, on condition to have their right eyes plucked out, or to undergo a siege, and to have their cities overthrown." }
+      - { text: "He gave them their choice, whether they would cut off a small member of their body, or universally perish. However, the Gileadites were so affrighted at these offers, that they had not courage to say any thing to either of them, neither that they would deliver themselves up, nor that they would fight him. But they desired that he would give them seven days' respite, that they might send ambassadors to their countrymen, and entreat their assistance;" }
+      - { text: "and if they came to assist them, they would fight; but if that assistance were impossible to be obtained from them, they said they would deliver themselves up to suffer whatever he pleased to inflict upon them." }
+  "josephus-antiquities|6.5.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.5.2", text: "So Nabash, contemning the multitude of the Gileadites and the answer they gave, allowed them a respite, and gave them leave to send to whomsoever they pleased for assistance. So they immediately sent to the Israelites, city by city, and informed them what Nabash had threatened to do to them, and what great distress they were in. Now the people fell into tears and grief at the hearing of what the ambassadors from Jabesh said; and the terror they were in permitted them to do nothing more." }
+      - { text: "But when the messengers were come to the city of king Saul, and declared the dangers in which the inhabitants of Jabesh were, the people were in the same affliction as those in the other cities, for they lamented the calamity of those related to them. And when Saul was returned from his husbandry into the city, he found his fellow citizens weeping; and when, upon inquiry, he had learned the cause of the confusion and sadness they were in, he was seized with a divine fury, and sent away the ambassadors from the inhabitants of Jabesh, and promised them to come to their assistance on the third day, and to beat their enemies before sun- rising, that the sun upon its rising might see that they had already conquered, and were freed from the fears they were under:" }
+      - { text: "but he bid some of them stay to conduct them the right way to Jabesh." }
+  "josephus-antiquities|6.5.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.5.3", text: "So being desirous to turn the people to this war against the Ammonites by fear of the losses they should otherwise undergo, and that they might the more suddenly be gathered together, he cut the sinews of his oxen, and threatened to do the same to all such as did not come with their armor to Jordan the next day, and follow him and Samuel the prophet whithersoever they should lead them. So they came together, out of fear of the losses they were threatened with, at the appointed time." }
+      - { text: "And the multitude were numbered at the city Bezek. And he found the number of those that were gathered together, besides that of the tribe of Judah, to be seven hundred thousand, while those of that tribe were seventy thousand. So he passed over Jordan, and proceeded in marching all that night, thirty furlongs, and came to Jabesh before sun-rising. So he divided the army into three companies; and fell upon their enemies on every side on the sudden, and when they expected no such thing;" }
+      - { text: "and joining battle with them, they slew a great many of the Ammonites, as also their king Nabash. This glorious action was done by Saul, and was related with great commendation of him to all the Hebrews; and he thence gained a wonderful reputation for his valor: for although there were some of them that contemned him before, they now changed their minds, and honored him, and esteemed him as the best of men: for he did not content himself with having saved the inhabitants of Jabesh only, but he made an expedition into the country of the Ammonites, and laid it all waste, and took a large prey, and so returned to his own country most gloriously." }
+      - { text: "So the people were greatly pleased at these excellent performances of Saul, and rejoiced that they had constituted him their king. They also made a clamor against those that pretended he would be of no advantage to their affairs; and they said, Where now are these men?—let them be brought to punishment, with all the like things that multitudes usually say when they are elevated with prosperity, against those that lately had despised the authors of it." }
+      - { text: "But Saul, although he took the good-will and the affection of these men very kindly, yet did he swear that he would not see any of his countrymen slain that day, since it was absurd to mix this victory, which God had given them, with the blood and slaughter of those that were of the same lineage with themselves; and that it was more agreeable to be men of a friendly disposition, and so to betake themselves to feasting." }
+  "josephus-antiquities|6.5.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.5.4", text: "And when Samuel had told them that he ought to confirm the kingdom to Saul by a second ordination of him, they all came together to the city of Gilgal, for thither did he command them to come. So the prophet anointed Saul with the holy oil in the sight of the multitude, and declared him to be king the second time. And so the government of the Hebrews was changed into a regal government; for in the days of Moses, and his disciple Joshua, who was their general, they continued under an aristocracy;" }
+      - { text: "but after the death of Joshua, for eighteen years in all, the multitude had no settled form of government, but were in an anarchy; after which they returned to their former government, they then permitting themselves to be judged by him who appeared to be the best warrior and most courageous, whence it was that they called this interval of their government the Judges." }
+  "josephus-antiquities|6.6.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.6.1", text: "Now Saul chose out of the multitude about three thousand men, and he took two thousand of them to be the guards of his own body, and abode in the city Bethel, but he gave the rest of them to Jonathan his son, to be the guards of his body; and sent him to Gibeah, where he besieged and took a certain garrison of the Philistines, not far from Gilgal; for the Philistines of Gibeah had beaten the Jews, and taken their weapons away, and had put garrisons into the strongest places of the country, and had forbidden them to carry any instrument of iron, or at all to make use of any iron in any case whatsoever." }
+      - { text: "And on account of this prohibition it was that the husbandmen, if they had occasion to sharpen any of their tools, whether it were the coulter or the spade, or any instrument of husbandry, they came to the Philistines to do it. Now as soon as the Philistines heard of this slaughter of their garrison, they were in a rage about it, and, looking on this contempt as a terrible affront offered them, they made war against the Jews, with three hundred thousand footmen, and thirty thousand chariots, and six thousand horses;" }
+      - { text: "and they pitched their camp at the city Michmash. When Saul, the king of the Hebrews, was informed of this, he went down to the city Gilgal, and made proclamation over all the country, that they should try to regain their liberty; and called them to the war against the Philistines, diminishing their forces, and despising them as not very considerable, and as not so great but they might hazard a battle with them. But when the people about Saul observed how numerous the Philistines were, they were under a great consternation;" }
+      - { text: "and some of them hid themselves in caves and in dens under ground, but the greater part fled into the land beyond Jordan, which belonged to Gad and Reuben." }
+  "josephus-antiquities|6.6.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.6.2", text: "But Saul sent to the prophet, and called him to consult with him about the war and the public affairs; so he commanded him to stay there for him, and to prepare sacrifices, for he would come to him within seven days, that they might offer sacrifices on the seventh day, and might then join battle with their enemies. So he waited as the prophet sent to him to do; yet did not he, however, observe the command that was given him, but when he saw that the prophet tarried longer than he expected, and that he was deserted by the soldiers, he took the sacrifices and offered them;" }
+      - { text: "and when he heard that Samuel was come, he went out to meet him. But the prophet said he had not done well in disobeying the injunctions he had sent to him, and had not staid till his coming, which being appointed according to the will of God, he had prevented him in offering up those prayers and those sacrifices that he should have made for the multitude, and that he therefore had performed Divine offices in an ill manner, and had been rash in performing them." }
+      - { text: "Hereupon Saul made an apology for himself, and said that he had waited as many days as Samuel had appointed him; that he had been so quick in offering his sacrifices, upon account of the necessity he was in, and because his soldiers were departing from him, out of their fear of the enemy's camp at Michmash, the report being gone abroad that they were coming down upon him of Gilgal. To which Samuel replied, \"Nay, certainly, if thou hadst been a righteous man, and hadst not disobeyed me, nor slighted the commands which God suggested to me concerning the present state of affairs, and hadst not acted more hastily than the present circumstances required, thou wouldst have been permitted to reign a long time, and thy posterity after thee.\" So Samuel, being grieved at what happened, returned home;" }
+      - { text: "but Saul came to the city Gibeah, with his son Jonathan, having only six hundred men with him; and of these the greater part had no weapons, because of the scarcity of iron in that country, as well as of those that could make such weapons; for, as we showed a little before, the Philistines had not suffered them to have such iron or such workmen. Now the Philistines divided their army into three companies, and took as many roads, and laid waste the country of the Hebrews, while king Saul and his son Jonathan saw what was done, but were not able to defend the land, having no more than six hundred men with them." }
+      - { text: "But as he, and his son, and Abiah the high priest, who was of the posterity of Eli the high priest, were sitting upon a pretty high hill, and seeing the land laid waste, they were mightily disturbed at it. Now Saul's son agreed with his armor-bearer, that they would go privately to the enemy's camp, and make a tumult and a disturbance among them. And when the armor-bearer had readily promised to follow him whithersoever he should lead him, though he should be obliged to die in the attempt, Jonathan made use of the young man's assistance, and descended from the hill, and went to their enemies." }
+      - { text: "Now the enemy's camp was upon a precipice which had three tops, that ended in a small but sharp and long extremity, while there was a rock that surrounded them, like lines made to prevent the attacks of an enemy. There it so happened, that the out-guards of the camp were neglected, because of the security that here arose from the situation of the place, and because they thought it altogether impossible, not only to ascend up to the camp on that quarter, but so much as to come near it." }
+      - { text: "As soon, therefore, as they came to the camp, Jonathan encouraged his armor-bearer, and said to him, \"Let us attack our enemies; and if, when they see us, they bid us come up to them, take that for a signal of victory; but if they say nothing, as not intending to invite us to come up, let us return back again.\" So when they were approaching to the enemy's camp, just after break of day, and the Philistines saw them, they said one to another, \"The Hebrews come out of their dens and caves:\" and they said to Jonathan and to his armor-bearer, \"Come on, ascend up to us, that we may inflict a just punishment upon you, for your rash attempt upon us.\" So Saul's son accepted of that invitation, as what signified to him victory, and he immediately came out of the place whence they were seen by their enemies:" }
+      - { text: "so he changed his place, and came to the rock, which had none to guard it, because of its own strength; from thence they crept up with great labor and difficulty, and so far overcame by force the nature of the place, till they were able to fight with their enemies. So they fell upon them as they were asleep, and slew about twenty of them, and thereby filled them with disorder and surprise, insomuch that some of them threw away their entire armor and fled;" }
+      - { text: "but the greatest part, not knowing one another, because they were of different nations, suspected one another to be enemies, [for they did not imagine there were only two of the Hebrews that came up,] and so they fought one against another; and some of them died in the battle, and some, as they were flying away, were thrown down from the rock headlong." }
+  "josephus-antiquities|6.6.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.6.3", text: "Now Saul's watchmen told the king that the camp of the Philistines was in confusion; then he inquired whether any body was gone away from the army; and when he heard that his son, and with him his armor-bearer, were absent, he bade the high priest take the garments of his high priesthood, and prophesy to him what success they should have; who said that they should get the victory, and prevail against their enemies. So he went out after the Philistines, and set upon them as they were slaying one another." }
+      - { text: "Those also who had fled to dens and caves, upon hearing that Saul was gaining a victory, came running to him. When, therefore, the number of the Hebrews that came to Saul amounted to about ten thousand, he pursued the enemy, who were scattered all over the country; but then he fell into an action, which was a very unhappy one, and liable to be very much blamed; for, whether out of ignorance or whether out of joy for a victory gained so strangely, [for it frequently happens that persons so fortunate are not then able to use their reason consistently,] as he was desirous to avenge himself, and to exact a due punishment of the Philistines, he denounced a curse upon the Hebrews:" }
+      - { text: "That if any one put a stop to his slaughter of the enemy, and fell on eating, and left off the slaughter or the pursuit before the night came on, and obliged them so to do, he should be accursed. Now after Saul had denounced this curse, since they were now in a wood belonging to the tribe of Ephraim, which was thick and full of bees, Saul's son, who did not hear his father denounce that curse, nor hear of the approbation the multitude gave to it, broke off a piece of a honey-comb, and ate part of it." }
+      - { text: "But, in the mean time, he was informed with what a curse his father had forbidden them to taste any thing before sun-setting: so he left off eating, and said his father had not done well in this prohibition, because, had they taken some food, they had pursued the enemy with greater rigor and alacrity, and had both taken and slain many more of their enemies." }
+  "josephus-antiquities|6.6.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.6.5", text: "So when Saul was desirous of leading his men to the enemy's camp before it was day, in order to plunder it, and when the soldiers were not unwilling to follow him, but indeed showed great readiness to do as he commanded them, the king called Ahitub the high priest, and enjoined him to know of God whether he would grant them the favor and permission to go against the enemy's camp, in order to destroy those that were in it. And when the priest said that God did not give any answer, Saul replied, \"And not without some cause does God refuse to answer what we inquire of him, while yet a little while ago he declared to us all that we desired beforehand, and even prevented us in his answer." }
+      - { text: "To be sure there is some sin against him that is concealed from us, which is the occasion of his silence. Now I swear by him himself, that though he that hath committed this sin should prove to be my own son Jonathan, I will slay him, and by that means will appease the anger of God against us, and that in the very same manner as if I were to punish a stranger, and one not at all related to me, for the same offense.\" So when the multitude cried out to him so to do, he presently set all the rest on one side, and he and his son stood on the other side, and he sought to discover the offender by lot." }
+      - { text: "Now the lot appeared to fall upon Jonathan himself. So when he was asked by his father what sin he had been guilty of, and what he was conscious of in the course of his life that might be esteemed instances of guilt or profaneness, his answer was this, \"O father, I have done nothing more than that yesterday, without knowing of the curse and oath thou hadst denounced, while I was in pursuit of the enemy, I tasted of a honey-comb.\" But Saul sware that he would slay him, and prefer the observation of his oath before all the ties of birth and of nature." }
+      - { text: "And Jonathan was not dismayed at this threatening of death, but, offering himself to it generously and undauntedly, he said, \"Nor do I desire you, father, to spare me: death will be to me very acceptable, when it proceeds from thy piety, and after a glorious victory; for it is the greatest consolation to me that I leave the Hebrews victorious over the Philistines.\" Hereupon all the people were very sorry, and greatly afflicted for Jonathan; and they sware that they would not overlook Jonathan, and see him die, who was the author of their victory." }
+      - { text: "By which means they snatched him out of the danger he was in from his father's curse, while they made their prayers to God also for the young man, that he would remit his sin." }
+  "josephus-antiquities|6.7.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.7.1", text: "Now Samuel came unto Saul, and said to him, that he was sent by God to put him in mind that God had preferred him before all others, and ordained him king; that he therefore ought to be obedient to him, and to submit to his authority, as considering, that though he had the dominion over the other tribes, yet that God had the dominion over him, and over all things. That accordingly God said to him, that \"because the Amalekites did the Hebrews a great deal of mischief while they were in the wilderness, and when, upon their coming out of Egypt, they were making their way to that country which is now their own, I enjoin thee to punish the Amalekites, by making war upon them;" }
+      - { text: "and when thou hast subdued them, to leave none of them alive, but to pursue them through every age, and to slay them, beginning with the women and the infants, and to require this as a punishment to be inflicted upon them for the mischief they did to our forefathers; to spare nothing, neither asses nor other beasts, nor to reserve any of them for your own advantage and possession, but to devote them universally to God, and, in obedience to the commands of Moses, to blot out the name of Amalek entirely.\"" }
+  "josephus-antiquities|6.7.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.7.2", text: "So Saul promised to do what he was commanded; and supposing that his obedience to God would be shown, not only in making war against the Amalekites, but more fully in the readiness and quickness of his proceedings, he made no delay, but immediately gathered together all his forces; and when he had numbered them in Gilgal, he found them to be about four hundred thousand of the Israelites, besides the tribe of Judah, for that tribe contained by itself thirty thousand." }
+      - { text: "Accordingly, Saul made an irruption into the country of the Amalekites, and set many men in several parties in ambush at the river, that so he might not only do them a mischief by open fighting, but might fall upon them unexpectedly in the ways, and might thereby compass them round about, and kill them. And when he had joined battle with the enemy, he beat them; and pursuing them as they fled, he destroyed them all. And when that undertaking had succeeded, according as God had foretold, he set upon the cities of the Amalekites;" }
+      - { text: "he besieged them, and took them by force, partly by warlike machines, partly by mines dug under ground, and partly by building walls on the outsides. Some they starved out with famine, and some they gained by other methods; and after all, he betook himself to slay the women and the children, and thought he did not act therein either barbarously or inhumanly; first, because they were enemies whom he thus treated, and, in the next place, because it was done by the command of God, whom it was dangerous not to obey." }
+      - { text: "He also took Agag, the enemies' king, captive,—the beauty and tallness of whose body he admired so much, that he thought him worthy of preservation. Yet was not this done however according to the will of God, but by giving way to human passions, and suffering himself to be moved with an unseasonable commiseration, in a point where it was not safe for him to indulge it; for God hated the nation of the Amalekites to such a degree, that he commanded Saul to have no pity on even those infants which we by nature chiefly compassionate;" }
+      - { text: "but Saul preserved their king and governor from the miseries which the Hebrews brought on the people, as if he preferred the fine appearance of the enemy to the memory of what God had sent him about. The multitude were also guilty, together with Saul; for they spared the herds and the flocks, and took them for a prey, when God had commanded they should not spare them. They also carried off with them the rest of their wealth and riches; but if there were any thing that was not worthy of regard, that they destroyed." }
+  "josephus-antiquities|6.7.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.7.4", text: "Hereupon Saul returned home with joy, for the glorious things he had done, and for the conquest of his enemies, as though he had not neglected any thing which the prophet had enjoined him to do when he was going to make war with the Amalekites, and as though he had exactly observed all that he ought to have done. But God was grieved that the king of the Amalekites was preserved alive, and that the multitude had seized on the cattle for a prey, because these things were done without his permission;" }
+      - { text: "for he thought it an intolerable thing that they should conquer and overcome their enemies by that power which he gave them, and then that he himself should be so grossly despised and disobeyed by them, that a mere man that was a king would not bear it. He therefore told Samuel the prophet, that he repented that he had made Saul king, while he did nothing that he had commanded him, but indulged his own inclinations. When Samuel heard that, he was in confusion, and began to beseech God all that night to be reconciled to Saul, and not to be angry with him;" }
+      - { text: "but he did not grant that forgiveness to Saul which the prophet asked for, as not deeming it a fit thing to grant forgiveness of [such] sins at his entreaties, since injuries do not otherwise grow so great as by the easy tempers of those that are injured; or while they hunt after the glory of being thought gentle and good-natured, before they are aware they produce other sins. As soon therefore as God had rejected the intercession of the prophet, and it plainly appeared he would not change his mind, at break of day Samuel came to Saul at Gilgal." }
+      - { text: "When the king saw him, he ran to him, and embraced him, and said, \"I return thanks to God, who hath given me the victory, for I have performed every thing that he hath commanded me.\" To which Samuel replied, \"How is it then that I hear the bleating of the sheep and the lowing of the greater cattle in the camp?\" Saul made answer, That the people had reserved them for sacrifices; but that, as to the nation of the Amalekites, it was entirely destroyed, as he had received it in command to see done, and that no one man was left;" }
+      - { text: "but that he had saved alive the king alone, and brought him to him, concerning whom, he said, they would advise together what should be done with him. But the prophet said, \"God is not delighted with sacrifices, but with good and with righteous men, who are such as follow his will and his laws, and never think that any thing is well done by them but when they do it as God had commanded them; that he then looks upon himself as affronted, not when any one does not sacrifice, but when any one appears to be disobedient to him." }
+      - { text: "But that from those who do not obey him, nor pay him that duty which is the alone true and acceptable worship, he will not kindly accept their oblations, be those they offer ever so many and so fat, and be the presents they make him ever so ornamental, nay, though they were made of gold and silver themselves, but he will reject them, and esteem them instances of wickedness, and not of piety. And that he is delighted with those that still bear in mind this one thing, and this only, how to do that, whatsoever it be, which God pronounces or commands for them to do, and to choose rather to die than to transgress any of those commands;" }
+      - { text: "nor does he require so much as a sacrifice from them. And when these do sacrifice, though it be a mean oblation, he better accepts of it as the honor of poverty, than such oblations as come from the richest men that offer them to him. Wherefore take notice, that thou art under the wrath of God, for thou hast despised and neglected what he commanded thee. How dost thou then suppose that he will respect a sacrifice out of such things as he hath doomed to destruction?" }
+      - { text: "unless perhaps thou dost imagine that it is almost all one to offer it in sacrifice to God as to destroy it. Do thou therefore expect that thy kingdom will be taken from thee, and that authority which thou hast abused by such insolent behavior, as to neglect that God who bestowed it upon thee.\" Then did Saul confess that he had acted unjustly, and did not deny that he had sinned, because he had transgressed the injunctions of the prophet; but he said that it was out of a dread and fear of the soldiers, that he did not prohibit and restrain them when they seized on the prey." }
+      - { text: "\"But forgive me,\" said he, \"and be merciful to me, for I will be cautious how I offend for the time to come.\" He also entreated the prophet to go back with him, that he might offer his thank-offerings to God; but Samuel went home, because he saw that God would not be reconciled to him." }
+  "josephus-antiquities|6.7.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.7.5", text: "But then Saul was so desirous to retain Samuel, that he took hold of his cloak, and because the vehemence of Samuel's departure made the motion to be violent, the cloak was rent. Upon which the prophet said, that after the same manner should the kingdom be rent from him, and that a good and a just man should take it; that God persevered in what he had decreed about him; that to be mutable and changeable in what is determined, is agreeable to human passions only, but is not agreeable to the Divine Power." }
+      - { text: "Hereupon Saul said that he had been wicked, but that what was done could not be undone: he therefore desired him to honor him so far, that the multitude might see that he would accompany him in worshipping God. So Samuel granted him that favor, and went with him and worshipped God. Agag also, the king of the Amalekites, was brought to him; and when the king asked, How bitter death was? Samuel said, \"As thou hast made many of the Hebrew mothers to lament and bewail the loss of their children, so shalt thou, by thy death, cause thy mother to lament thee also.\" Accordingly, he gave order to slay him immediately at Gilgal, and then went away to the city Ramah." }
+  "septuagint|1 Sam 11:8":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA11.htm"
+    lines:
+      - { n: "11:8", text: "And he reviews them at Bezec in Bama, every man of Israel six hundred thousand, and the men of Juda seventy thousand." }
+  "septuagint|1 Sam 11:14-15":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA11.htm"
+    lines:
+      - { n: "11:14", text: "And Samuel spoke to the people, saying, Let us go to Galgala, and there renew the kingdom." }
+      - { n: "11:15", text: "And all the people went to Galgala, and Samuel anointed Saul there to be king before the Lord in Galgala, and there he offered meat-offerings and peace-offerings before the Lord: and Samuel and all Israel rejoiced exceedingly." }
+  "septuagint|1 Sam 14:18":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA14.htm"
+    lines:
+      - { n: "14:18", text: "And Saul said to Achia, Bring the ephod; for he wore the ephod in that day before Israel." }
+  "septuagint|1 Sam 14:24":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA14.htm"
+    lines:
+      - { n: "14:24", text: "And Saul committed a great trespass of ignorance in that day, and he lays a curse on the people, saying, Cursed is the man who shall eat bread before the evening; so I will avenge myself on my enemy: and none of the people tasted bread, though all the land was dining." }
+  "septuagint|1 Sam 14:41-42":
+    note: "“Clear manifestations” and “holiness” are how this translator puts the Greek words for Urim and Thummim, the two objects that the priest used to ask God a question."
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA14.htm"
+    lines:
+      - { n: "14:41", text: "And Saul said, O Lord God of Israel, why hast thou not answered thy servant this day? is the iniquity in me, or in Jonathan my son? Lord God of Israel, give clear manifestations; and if the lot should declare this, give, I pray thee, to thy people Israel, give, I pray, holiness. And Jonathan and Saul are taken, and the people escaped." }
+      - { n: "14:42", text: "And Saul said, Cast lots between me and my son Jonathan: whomsoever the Lord shall cause to be taken by lot, let him die: and the people said to Saul, This thing is not to be done: and Saul prevailed against the people, and they cast lots between him and Jonathan his son, and Jonathan is taken by lot." }
+  "septuagint|1 Sam 15:12-13":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA15.htm"
+    lines:
+      - { n: "15:12", text: "And Samuel rose early and went to meet Israel in the morning, and it was told Saul, saying, Samuel has come to Carmel, and he has raised up help for himself: and he turned his chariot, and came down to Galgala to Saul; and, behold, he was offering up a whole-burnt-offering to the Lord, the chief of the spoils which he brought out of Amalec." }
+      - { n: "15:13", text: "And Samuel came to Saul: and Saul said to him, Blessed art thou of the Lord: I have performed all that the Lord said." }
+  "4qsama|1 Sam 11:1":
+    note: "In this broken Hebrew scroll there is an extra paragraph just before chapter 11. It says that King Nahash of Ammon had been oppressing the tribes of Gad and Reuben, east of the Jordan, and had put out the right eye of every Israelite there. Seven thousand men had escaped from him to Jabesh-gilead. Then, about a month later, the story goes on as in other Bibles."
+    link: "https://en.wikipedia.org/wiki/1_Samuel_11"
+  "iliad|10.222-282":
+    note: "Extracts from the scene."
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods and heroes: Minerva is Athena, and Ulysses is Odysseus."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "10.222", text: "“Nestor, gladly will I visit the host of the Trojans over against us, but if another will go with me I shall do so in greater confidence and comfort. When two men are together, one of them may see some opportunity which the other has not caught sight of; if a man is alone he is less full of resource, and his wit is weaker.”" }
+      - { n: "10.274", text: "Pallas Minerva sent them a heron by the wayside upon their right hands; they could not see it for the darkness, but they heard its cry. Ulysses was glad when he heard it and prayed to Minerva: “Hear me,” he cried, “daughter of aegis-bearing Jove, you who spy out all my ways and who are with me in all my hardships; befriend me in this mine hour, and grant that we may return to the ships covered with glory after having achieved some mighty exploit that shall bring sorrow to the Trojans.”" }
+  "iliad|10.469-497":
+    note: "A captured Trojan has just told them about the king’s horses, “the finest and strongest that I have ever seen, they are whiter than snow.” After this scene the two ride home on them."
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods and heroes: Minerva is Athena, and Ulysses is Odysseus."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "10.469", text: "The two then went onwards amid the fallen armour and the blood, and came presently to the company of Thracian soldiers, who were sleeping, tired out with their day’s toil; their goodly armour was lying on the ground beside them all orderly in three rows, and each man had his yoke of horses beside him. Rhesus was sleeping in the middle, and hard by him his horses were made fast to the topmost rim of his chariot." }
+      - { text: "Thereon Minerva put courage into the heart of Diomed, and he smote them right and left. They made a hideous groaning as they were being hacked about, and the earth was red with their blood. As a lion springs furiously upon a flock of sheep or goats when he finds them without their shepherd, so did the son of Tydeus set upon the Thracian soldiers till he had killed twelve." }
+      - { text: "When the son of Tydeus came to the king, he killed him too (which made thirteen)." }
+  "iliad|19.155-233":
+    note: "Extracts from the scene. Achaeans is Homer’s name for the Greeks, and Ilius is Troy."
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods and heroes: Minerva is Athena, and Ulysses is Odysseus."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "19.155", text: "“Achilles, godlike and brave, send not the Achaeans thus against Ilius to fight the Trojans fasting, for the battle will be no brief one, when it is once begun, and heaven has filled both sides with fury; bid them first take food both bread and wine by the ships, for in this there is strength and stay. No man can do battle the livelong day to the going down of the sun if he is without food; however much he may want to fight his strength will fail him before he knows it; hunger and thirst will find him out, and his limbs will grow weary under him. But a man can fight all day if he is full fed with meat and wine; his heart beats high, and his strength will stay till he has routed all his foes;" }
+      - { text: "Would you have men eat while the bodies of those whom Hector son of Priam slew are still lying mangled upon the plain? Let the sons of the Achaeans, say I, fight fasting and without food, till we have avenged them; afterwards at the going down of the sun let them eat their fill." }
+      - { text: "It may not be that the Achaeans should mourn the dead with their bellies; day by day men fall thick and threefold continually; when should we have respite from our sorrow? Let us mourn our dead for a day and bury them out of sight and mind, but let those of us who are left eat and drink that we may arm and fight our foes more fiercely." }
+  "mesha-stele|lines 14-18":
+    note: "Nebo was an Israelite town east of the Dead Sea."
+    edition: "Translation: published by James King, 1878 (public domain). The dots mark damaged words."
+    link: "https://en.wikipedia.org/wiki/Mesha_Stele"
+    lines:
+      - { text: "And Chemosh said to me, Go take Nebo against Israel, and I went in the night and I fought against it from the break of day till noon, and I took it: and I killed in all seven thousand men...women and maidens, for I devoted them to Ashtar-Chemosh; and I took from it the vessels of Jehovah, and offered them before Chemosh." }
+  "mesha-stele|line 5":
+    note: "Mesha explains why Israel ruled Moab for many days: his god Chemosh was angry with his land."
+    link: "https://en.wikipedia.org/wiki/Mesha_Stele"
+  "augustine-city-of-god|17.6":
+    edition: "Translation: Marcus Dods and others, 1871 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/45305"
+    lines:
+      - { n: "17.6", text: "In this way, too, the kingdom of Saul himself, who certainly was reprobated and rejected, was the shadow of a kingdom yet to come which should remain to eternity. For, indeed, the oil with which he was anointed, and from that chrism he is called Christ, is to be taken in a mystical sense, and is to be understood as a great mystery;" }
+      - { text: "He speaks as a man, and in this sense seeks us." }
+  "augustine-city-of-god|17.7":
+    edition: "Translation: Marcus Dods and others, 1871 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/45305"
+    lines:
+      - { n: "17.7", text: "He to whom it is said, \"The Lord will despise thee that thou mayest not be king over Israel,\" and \"The Lord hath rent the kingdom from Israel out of thine hand this day,\" reigned forty years over Israel,--that is, just as long a time as David himself,--yet heard this in the first period of his reign, that we may understand it was said because none of his race was to reign," }
+      - { text: "But the Scripture has not what is read in most Latin copies, \"The Lord hath rent the kingdom of Israel out of thine hand this day,\" but just as we have set it down it is found in the Greek copies, \"The Lord hath rent the kingdom from Israel out of thine hand;\" that the words \"out of thine hand\" may be understood to mean \"from Israel.\"" }
+      - { text: "Therefore this man figuratively represented the people of Israel, which was to lose the kingdom," }
+      - { text: "For when we read that He repents, a change of circumstance is meant, flowing from the divine immutable foreknowledge. Therefore, when God is said not to repent, it is to be understood that He does not change." }
+  "paine-1776|Of Monarchy":
+    edition: "Thomas Paine, Common Sense, 1776 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/147"
+    lines:
+      - { text: "Near three thousand years passed away from the Mosaic account of the creation, till the Jews under a national delusion requested a king. Till then their form of government (except in extraordinary cases, where the Almighty interposed) was a kind of republic administred by a judge and the elders of the tribes. Kings they had none, and it was held sinful to acknowledge any being under that title but the Lord of Hosts." }
+      - { text: "Monarchy is ranked in scripture as one of the sins of the Jews, for which a curse in reserve is denounced against them." }
+      - { text: "These portions of scripture are direct and positive. They admit of no equivocal construction. That the Almighty hath here entered his protest against monarchical government is true, or the scripture is false." }
+  "james-i-1598|on 1 Samuel 8":
+    edition: "From The Political Works of James I, edited by C. H. McIlwain, 1918 (public domain). The spelling is of his time: “vnmake” is “unmake.”"
+    link: "https://archive.org/details/politicalworksj00igoog"
+    lines:
+      - { text: "For as ye could not haue obtained one without the permission and ordinance of God, so may yee no more, fro hee be once set ouer you, shake him off without the same warrant. And therefore in time arme your selues with patience and humilitie, since he that hath the only power to make him, hath the onely power to vnmake him; and ye onely to obey, bearing with these straits that I now foreshew you, as with the finger of God, which lieth not in you to take off." }
+  "gilbert-1923|chapter 13":
+    edition: "Vivian Gilbert, The Romance of the Last Crusade, 1923 (public domain in the United States)."
+    link: "https://archive.org/details/romanceoflastcru00gilb"
+    lines:
+      - { text: "The brigade major thought to himself: “This pass, these two rocky headlands and flat piece of ground are probably still here; very little has changed in Palestine throughout the centuries,” and he woke the brigadier. Together they read the story over again." }
+      - { text: "The general decided then and there to change the plan of attack, and instead of the whole brigade, one infantry company alone advanced at dead of night along the pass of Mickmash." }
+      - { text: "The Turks who were sleeping awoke, thought they were surrounded by the armies of Allenby and fled in disorder. We killed or captured every Turk that night in Mickmash; so that, after thousands of years, the tactics of Saul and Jonathan were repeated with success by a British force." }
+  "eef-record-1919|14 February 1918":
+    note: "Two entries from different parts of the book. Mukhmas is the Arabic name of Michmash."
+    edition: "A Brief Record of the Advance of the Egyptian Expeditionary Force, 1919, compiled from official sources (public domain)."
+    link: "https://archive.org/details/briefrecordofadv00grearich"
+    lines:
+      - { n: "Feb. 14", text: "181st Brigade occupied Mukhmas and Tel es Suwan." }
+      - { text: "At dawn on Feb. 14 the 60th Division seized Mukhmas (Michmash) and Tel es Suwan just after the 53rd had captured Kh. el Aha and Deir Diwan." }
+  "wellhausen-1885|Saul becomes king":
+    edition: "Translation: J. S. Black and A. Menzies, 1885 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/4732"
+    lines:
+      - { text: "When the supposed king comes home from ploughing, nothing is done to indicate that the news concerns him specially: no one tells him what has happened, he has to ask the reason of the general weeping. He summons the levy of Israel not in virtue of his office as king, but in the authority of the Spirit, and it is owing to the Spirit acting on the people that he is obeyed." }
+      - { text: "In the one story Saul seeks the asses and finds the crown, in the other he hides himself among the stuff and is drawn forth king." }
+      - { text: "Here Samuel is quite a stranger to Saul, who knows neither his name nor his residence. Only his servant has heard of Samuel, who enjoys a high reputation as a seer in his own neighbourhood." }
+      - { text: "Only after he has showed his power and defeated the Ammonites do the people make him king (xi. 15); the \"renewal\" of the kingdom (xi. 14), after a month's interval, is a transparent artifice of the author." }
+      - { text: "In the eyes of Israel before the exile the monarchy is the culminating point of the history, and the greatest blessing of Jehovah." }
+  "maimonides-kings|6.1-4":
+    note: "Maimonides rules that no war may begin, not even a war that the Torah commands, before peace has been offered. If the enemy accepts the terms, among them seven basic laws and paying tribute, nobody is killed. He says that this holds for Amalek too: only if they refuse peace does the command to spare nobody apply."
+    link: "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.6.1-4"
+  "kohelet-rabbah|7:16":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. Extracts."
+    link: "https://www.sefaria.org/Kohelet_Rabbah.7.16"
+    lines:
+      - { text: "He said: So said the Holy One blessed be He: “Go and smite Amalek…[put to death both men and women, infant and suckling babes, ox and sheep, camel and donkey” (I Samuel 15:3); if the men sinned, what sin did the women commit? What sin did the children commit? What sin did the cattle, the ox, and the donkey commit? A Divine Voice emerged and said: “Do not be overly righteous;” [do not be] more [righteous] than your Creator." }
+      - { text: "Rabbi Shimon ben Lakish says: Anyone who becomes compassionate when he should be cruel will ultimately become cruel when he should be compassionate, as it is stated: “And Nov, the city of priests, he smote by sword” (I Samuel 22:19)." }
+  "sumerian-king-list|the kings":
+    note: "The list begins with kingship coming down from heaven. It then names city after city and king after king. Some of the kings had ordinary work before: among them are a shepherd, a fisherman, a boatman, a leatherworker and a woman who kept a tavern."
+    link: "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.1"
+  "macalister-1912|page 292":
+    note: "The report lists the stone weights found at Gezer. One of about 7.3 grams has three Hebrew letters on it, p-y-m. Macalister follows the French scholar Clermont-Ganneau, who read the word on a similar weight from Jerusalem as “two-thirds,” that is, two-thirds of a shekel."
+    link: "https://archive.org/details/cu31924084684046"
+  "josephus-antiquities|6.4.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.4.1", text: "Ther was one of the tribe of Benjamin, a man of a good family, and of a virtuous disposition; his name was Kish. He had a son, a young man of a comely countenance, and of a tall body, but his understanding and his mind were preferable to what was visible in him: they called him Saul. Now this Kish had some fine she-asses that were wandered out of the pasture wherein they fed, for he was more delighted with these than with any other cattle he had; so he sent out his son, and one servant with him, to search for the beasts;" }
+      - { text: "but when he had gone over his own tribe in search after the asses, he went to other tribes, and when he found them not there neither, he determined to go his way home, lest he should occasion any concern to his father about himself. But when his servant that followed him told him as they were near the city of Ramah, that there was a true prophet in that city, and advised him to go to him, for that by him they should know the upshot of the affair of their asses, he replied, That if they should go to him, they had nothing to give him as a reward for his prophecy, for their subsistence money was spent." }
+      - { text: "The servant answered, that he had still the fourth part of a shekel, and he would present him with that; for they were mistaken out of ignorance, as not knowing that the prophet received no such reward So they went to him; and when they were before the gates, they lit upon certain maidens that were going to fetch water, and they asked them which was the prophet's house. They showed them which it was; and bid them make haste before he sat down to supper, for he had invited many guests to a feast, and that he used to sit down before those that were invited." }
+      - { text: "Now Samuel had then gathered many together to feast with him on this very account; for while he every day prayed to God to tell him beforehand whom he would make king, he had informed him of this man the day before, for that he would send him a certain young man out of the tribe of Benjamin about this hour of the day; and he sat on the top of the house in expectation of that time's being come. And when the time was completed, he came down and went to supper;" }
+      - { text: "so he met with Saul, and God discovered to him that this was he who should rule over them. Then Saul went up to Samuel and saluted him, and desired him to inform him which was the prophet's house; for he said he was a stranger and did not know it. When Samuel had told him that he himself was the person, he led him in to supper, and assured him that the asses were found which he had been to seek, and that the greatest of good things were assured to him:" }
+      - { text: "he replied, \"I am too inconsiderable to hope for any such thing, and of a tribe to small to have kings made out of it, and of a family smaller than several other families; but thou tellest me this in jest, and makest me an object of laughter, when thou discoursest with me of greater matters than what I stand in need of.\" However, the prophet led him in to the feast, and made him sit down, him and his servant that followed him, above the other guests that were invited, which were seventy in number and he gave orders to the servants to set the royal portion before Saul." }
+      - { text: "And when the time of going to bed was come, the rest rose up, and every one of them went home; but Saul staid with the prophet, he and his servant, and slept with him." }
+  "josephus-antiquities|6.4.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.4.6", text: "Then said the prophet, \"God gives you this man to be your king: see how he is higher than any of the people, and worthy of this dominion.\" So as soon as the people had made acclamation, God save the king, the prophet wrote down what would come to pass in a book, and read it in the hearing of the king, and laid up the book in the tabernacle of God, to be a witness to future generations of what he had foretold. So when Samuel had finished this matter, he dismissed the multitude, and came himself to the city Rainah, for it was his own country." }
+      - { text: "Saul also went away to Gibeah, where he was born; and many good men there were who paid him the respect that was due to him; but the greater part were ill men, who despised him and derided the others, who neither did bring him presents, nor did they in affection, or even in words, regard to please him." }
+  "josephus-antiquities|6.7.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.7.3", text: "But when Saul had conquered all these Amalekites that reached from Pelusium of Egypt to the Red Sea, he laid waste all the rest of the enemy's country: but for the nation of the Shechemites, he did not touch them, although they dwelt in the very middle of the country of Midian; for before the battle, Saul had sent to them, and charged them to depart thence, lest they should be partakers of the miseries of the Amalekites; for he had a just occasion for saving them, since they were of the kindred of Raguel, Moses's father-in-law." }
+  "septuagint|1 Sam 11:1":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA11.htm"
+    lines:
+      - { n: "11:1", text: "And it came to pass about a month after this, that Naas the Ammanite went up, and encamped against Jabis Galaad: and all the men of Jabis said to Naas the Ammanite, Make a covenant with us, and we will serve thee." }
+  "james-i-1598|on Saul":
+    edition: "From The Political Works of James I, edited by C. H. McIlwain, 1918 (public domain). The spelling is of his time."
+    link: "https://archive.org/details/politicalworksj00igoog"
+    lines:
+      - { text: "Saul was chosen by God for his vertue, and meet qualities to gouerne his people : whereas his defection sprung after-hand from the corruption of his owne nature, & not through any default in God" }
+  "septuagint|1 Sam 14:14":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA14.htm"
+    lines:
+      - { n: "14:14", text: "And the first slaughter which Jonathan and his armour-bearer effected was twenty men, with darts and slings, and pebbles of the field." }
+  "iliad|18.468-482":
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods and heroes: Vulcan is Hephaestus, Jove is Zeus, and Minerva is Athena."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "18.468", text: "When he had so said he left her and went to his bellows, turning them towards the fire and bidding them do their office. Twenty bellows blew upon the melting-pots, and they blew blasts of every kind, some fierce to help him when he had need of them, and others less strong as Vulcan willed it in the course of his work. He threw tough copper into the fire, and tin, with silver and gold; he set his great anvil on its block, and with one hand grasped his mighty hammer while he took the tongs in the other." }
+      - { text: "First he shaped the shield so great and strong, adorning it all over and binding it round with a gleaming circuit in three layers; and the baldric was made of silver." }
+  "iliad|19.340-354":
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods and heroes: Vulcan is Hephaestus, Jove is Zeus, and Minerva is Athena."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "19.340", text: "and though the others are gone to their dinner he will neither eat nor drink. Go then and drop nectar and ambrosia into his breast, that he may know no hunger.”" }
+  "septuagint|1 Sam 15:32":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA15.htm"
+    lines:
+      - { n: "15:32", text: "And Samuel said, Bring me Agag the king of Amalec: and Agag came to him trembling; and Agag said, Is death thus bitter?" }

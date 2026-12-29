@@ -1,0 +1,222 @@
+id: jonathans-gambit
+title: Jonathan Climbs the Cliff
+order: 86
+group: later
+status: ready
+reference: 1 Samuel 13–14
+line: "Two men climb a cliff to attack an army. They win, and one of them nearly dies for tasting honey."
+who:
+  - { person: jonathan, name: Jonathan, role: "King Saul’s son, and one of the two men in his army who have a sword." }
+  - { name: His helper, role: "The young man who carries Jonathan’s weapons. The Bible does not give his name." }
+  - { person: saul, name: Saul, role: "The first king of Israel. He swears an oath in the middle of a battle." }
+  - { person: samuel, name: Samuel, role: "The old prophet, someone who speaks for God. He made Saul king." }
+  - { name: The Philistines, role: "Israel’s strongest enemies. Their cities are on the coast, but their soldiers are up in the hills." }
+places: [michmash, gilgal, gibeah]
+torahTime:
+  label: Early in Saul’s reign
+  basis: tradition
+  text: "The Bible gives no clear date. The line that should give Saul’s age and the length of his reign is damaged. But Saul already has a grown son who leads soldiers."
+  cites: ["1sam|1 Sam 13:1-3"]
+history:
+  status: debated
+  label: If it happened, about 1025 BCE
+  text: "No other text from the time mentions the battle. But the writer knew the ground well. The deep valley, the two cliffs and the villages on each side can still be seen today. That does not prove the battle, but it shows that the story was told by people who lived there."
+  cites: [mccarter-1980, "1sam|1 Sam 14:4-5"]
+  windows:
+    - { label: About 1030 to 1000 BCE, text: "This is the usual guess for Saul’s reign. It is counted back from later kings whose dates are better known.", cites: [finkelstein-silberman-2006, mccarter-1980] }
+written:
+  label: Probably between about 700 and 550 BCE
+  short: "The books of Samuel were put together from older stories, long after Saul. This story is on Jonathan’s side, not his father’s. It may once have been told by people who loved him."
+  settings:
+    - { voice: scholars, title: "Older stories, joined together (about 700–550 BCE)", text: "Someone put the stories of Samuel, Saul and David into one long history. The writer used old material. In this story people are free to criticize the king, and nobody apologizes for it.", cites: [mccarter-1980, "1sam|1 Sam 14:29"] }
+    - { voice: jewish, title: "Samuel wrote it himself (about 1000 BCE)", text: "In Jewish tradition the prophet Samuel wrote the book that has his name. After he died, two other prophets, Gad and Nathan, finished it.", cites: ["talmud-bavli|Bava Batra 14b", "talmud-bavli|Bava Batra 15a:8"] }
+  clues:
+    - { title: A price nobody could read, text: "The story says what the Philistines charged for sharpening a tool. The word is pim, and for many centuries nobody knew what it meant. It is the name of a weight that people later forgot. So the writer had old information.", cites: ["1sam|1 Sam 13:19-21", "macalister-1912|page 292"] }
+    - { title: Saul loses his throne twice, text: "In this story Samuel tells Saul that his family will not keep the throne. Two chapters later Samuel tells him something very like it, for another mistake, as if for the first time. Two versions may have been kept.", cites: ["1sam|1 Sam 13:13-14", "1sam|1 Sam 15:26-28", mccarter-1980] }
+  caution: "An old word and a real valley do not prove that the battle happened. They show that the writer had good old information."
+meanwhile: []
+timeline:
+  line: "The battle is set about 1025 BCE. The story was put together hundreds of years later. In 1918 a British officer said that his army had used it as a plan."
+  band: { from: -700, to: -550, label: 1 Samuel is probably being put together }
+  set:
+    - { title: "The fight at Michmash", from: -1035, to: -1005, when: "About 1025 BCE", voice: scholars, guess: true, text: "The story is set in Saul’s reign. His years are a guess.", cites: [mccarter-1980, "1sam|1 Sam 13:1"] }
+  written:
+    - { title: "Samuel, by tradition", from: -1030, to: -1000, when: "About 1000 BCE", voice: jewish, text: "The Talmud, the great collection of the rabbis’ teaching, names Samuel as the writer.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Samuel, Saul and David are joined into one long history.", cites: [mccarter-1980] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "A Greek war poem"
+    when: "About 700 BCE"
+    line: "The Iliad, a long poem about the war between the Greeks and the city of Troy. Like this story, it has two men who go out alone against an army, and a quarrel over whether soldiers may eat."
+    works: [iliad]
+    entries:
+      - { title: "The Iliad", from: -750, to: -650, when: "About 700 BCE", guess: true, works: [iliad], text: "Singers had told of the war at Troy for generations before the poem was written down. The Greeks called its poet Homer.", cites: ["iliad|10.222-282", "iliad|19.155-233"] }
+  - id: early-jewish
+    voice: jewish
+    name: "The Greek Bible and Josephus"
+    when: "About 200 BCE–94 CE"
+    line: "The oldest translation of the Bible, and a Jewish historian who retold it for Romans. The translation has a long sentence that is missing from the Hebrew."
+    works: [septuagint, josephus]
+    entries:
+      - { title: "The Greek translation", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "Jews in the Greek world translate the story. Their Hebrew copy was not quite the same as the one used today.", cites: ["septuagint|1 Sam 14:41-42"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "He had led soldiers himself. He tells the climb as a plan, and explains why it worked.", cites: ["josephus-antiquities|6.6.2"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "Jewish teachers whose discussions fill the Talmud, and Rashi, who explained the Bible in short notes. They ask legal questions. Is a sign the same as magic? How do you ask God something? Who can cancel an oath?"
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "The rabbis come back to this story when they talk about oaths, signs and hunger.", cites: ["talmud-bavli|Chullin 95b:8", "talmud-bavli|Yoma 83b:7-8"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "A rabbi in France, whose notes are printed in Jewish Bibles to this day.", cites: ["rashi|I Samuel 14:45"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars, and a soldier"
+    when: "From the 1900s until now"
+    line: "They work on the lost words, the strange price and the real valley. One British officer wrote that he had seen the old plan used again."
+    entries:
+      - { title: "The weight from Gezer", from: 1902, to: 1912, when: "1902–1912", text: "Diggers find a small stone with the word pim on it.", cites: ["macalister-1912|page 292"] }
+      - { title: "Vivian Gilbert’s book", from: 1923, to: 1923, when: "1923", text: "A British officer publishes a story about the First World War and the Bible.", cites: ["gilbert-1923|chapter 13"] }
+      - { title: "P. Kyle McCarter", from: 1980, to: 1980, when: "1980", text: "An American scholar compares the Hebrew, the Greek and the Dead Sea Scrolls, line by line.", cites: [mccarter-1980] }
+scenes:
+  - title: No blacksmiths
+    text: "The Philistines control the hills of Israel. They have taken away every blacksmith, so that nobody can make a sword. To sharpen a plow or an ax, a farmer has to go to them and pay. Then Jonathan, the king’s son, attacks one of their posts. A huge Philistine army comes up to a village called Michmash. The Israelites hide in caves, in bushes, even in pits. In all of Saul’s army only two men have a sword: Saul and Jonathan."
+    place: michmash
+    where: "Michmash, a village beside a deep valley, about 11 kilometers north of Jerusalem."
+    cites: ["1sam|1 Sam 13:1-7", "1sam|1 Sam 13:19-22"]
+    accounts:
+      - { voice: jewish, teller: rabbis, title: Where did the two swords come from?, text: "If there was no blacksmith in the land, how could Saul and Jonathan have swords? Rashi, a rabbi in France in the 11th century, noticed that the Bible says their swords were “found.” They were found by a miracle, he says. He is passing on an old idea of the rabbis.", cites: ["rashi|I Samuel 13:22", "1sam|1 Sam 13:22"], matters: "The rabbis looked for meaning in single words. An odd “found” was enough for a miracle." }
+      - { voice: scholars, teller: scholars, title: The word on the stone, text: "What did it cost to sharpen a plow? The Hebrew says a pim. Nobody knew the word. In 1611 the makers of the King James Bible guessed that it meant a file. Then small weights turned up in old towns, with “pim” cut into them. It is a little over seven grams, probably of silver.", cites: ["1sam|1 Sam 13:21", "macalister-1912|page 292"], matters: "A little dome of stone explained a line that had puzzled readers for centuries.", more: { about: "what the price tells us", telling: ["In the early 1900s the Irish archaeologist R. A. S. Macalister dug at Gezer, a town west of Jerusalem. He found a small dome of marble with three Hebrew letters on top: p-y-m. It weighed a little over seven grams. Another, of bronze, had come from Jerusalem.", "A French scholar, Charles Clermont-Ganneau, worked out that it was two-thirds of a shekel. A shekel was the usual weight for silver. There were no coins yet, so people paid by weighing metal. For a poor farmer two-thirds of a shekel was a lot of money."], cites: ["macalister-1912|page 292", "1sam|1 Sam 13:20-21"] } }
+    brief:
+      - { teller: neighbors, text: "In the Iliad, metalwork is so precious that a god does it. The god Hephaestus makes armor for the hero Achilles at his own forge.", cites: ["iliad|18.468-482"] }
+      - { teller: early-jewish, text: "Josephus, a Jewish historian writing for Romans about 94 CE, says that the Philistines had forbidden the use of iron altogether.", cites: ["josephus-antiquities|6.6.1"] }
+  - title: Saul does not wait
+    text: "Saul waits at Gilgal, far below in the Jordan valley. Samuel the prophet has told him to wait seven days. Then Samuel will come and offer a sacrifice, a gift to God, before the battle. The seventh day comes, and Samuel does not. Saul’s men are slipping away. So he offers the sacrifice himself. At that moment Samuel arrives. What have you done? he says. You did not obey. Your family will not keep the throne. God has found another man."
+    place: gilgal
+    where: "Gilgal, an old holy place near Jericho, down in the Jordan valley."
+    cites: ["1sam|1 Sam 13:8-15"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: An excuse that sounds fair, works: [josephus], text: "Josephus lets Saul explain himself. I did wait for as many days as you said, he tells Samuel. But my soldiers were running away, and I heard that the enemy was coming down. In the Bible too he says that he had to force himself. Samuel answers that a good man would not have been in such a hurry.", cites: ["josephus-antiquities|6.6.2", "1sam|1 Sam 13:11-12"], matters: "Many readers feel sorry for Saul here. Josephus lets us feel it, and still says that he was wrong." }
+      - { voice: jewish, teller: rabbis, title: What was the crime?, text: "Saul was not a priest. Is that why he was punished? No, says Rashi. At that time anyone could offer a sacrifice at a local altar. The mistake was not to obey a prophet. Moses had said that a king who keeps the commands will rule for a long time. A king who does not, will not.", cites: ["rashi|I Samuel 13:9", "rashi|I Samuel 13:14", "deut|Deut 17:20", "2sam|2 Sam 6:17", "1kgs|1 Kgs 3:4"], matters: "Later kings, David and Solomon, also offer sacrifices, and nobody complains. So the rabbis had to look for the real mistake." }
+      - { voice: scholars, teller: scholars, title: A story put in the middle, text: "Many scholars think that this scene was added to an older battle story. In the older story Saul is up in the hills. Suddenly he is down in the valley, and then he is back. It also makes Saul lose his throne before he has done much. It will happen again two chapters later.", cites: [mccarter-1980, "1sam|1 Sam 13:7-8", "1sam|1 Sam 13:15-16"], matters: "Someone wanted readers to know early how Saul’s story would end.", more: { about: "the king who is one year old", telling: ["The chapter begins with the strangest sentence in the book. In Hebrew it says: Saul was one year old when he became king, and he ruled for two years over Israel.", "The numbers were lost when somebody copied the book. The oldest copy of the Greek translation does not have the sentence. The rabbis kept it and found a kind meaning. When Saul became king he was like a child of one year, who has never done anything wrong."], cites: ["1sam|1 Sam 13:1", "talmud-bavli|Yoma 22b:17", mccarter-1980] } }
+    brief:
+      - { teller: neighbors, text: "The poem has quarrels between its king and his priests and heroes, but nothing like this scene." }
+  - title: Two men and a cliff
+    text: "The two armies look at each other across a deep valley. Without telling his father, Jonathan says to the young man who carries his weapons: let’s go over to them. God can save with many or with few. I am with you, the young man says. They let the Philistines see them. If they say, come up, Jonathan says, that will be our sign. Come up, the soldiers shout, we will show you something! The two climb up on their hands and feet. Twenty men fall."
+    place: michmash
+    where: "The steep valley between Michmash and Geba. The Bible even gives the names of the two cliffs, Bozez and Seneh."
+    cites: ["1sam|1 Sam 14:1-14"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Two Greeks in the night, works: [iliad], text: "In the Iliad two Greeks also go out alone. I will go, says Diomedes, but give me one friend. Two men see more than one. On the way they hear a heron cry on their right, and they take it as a sign from a goddess. They find some of the enemy asleep, and kill thirteen of them, one a king.", cites: ["iliad|10.222-282", "iliad|10.469-497"], matters: "A friend, a sign, a small band against a whole army: both peoples loved this kind of story.", more: { about: "what is not the same", telling: ["The Greeks go at night, and their enemies are asleep. Jonathan stands up in the open and lets the Philistines see him. The Greeks also want something. They ride home on the dead king’s fine white horses.", "The two heroes pray for glory. Jonathan talks about God, who does not need a large army. The Bible does not say that he is sure, only that “it may be.”"], cites: ["iliad|10.222-282", "iliad|10.469-497", "1sam|1 Sam 14:6"] } }
+      - { voice: jewish, teller: early-jewish, title: How the trick worked, works: [josephus], text: "Josephus had been a general, and he explains it. The camp was on a rock so steep that nobody guarded that side. The soldiers saw the two men and called them up. But Jonathan went out of their sight, and climbed at the place where they did not think it could be done. He caught them asleep, just after dawn.", cites: ["josephus-antiquities|6.6.2"], matters: "In the Bible it is courage and trust in God. Josephus adds a plan." }
+      - { voice: jewish, teller: rabbis, title: Is a sign like magic?, text: "Jonathan decided by what the soldiers would shout. But the Torah forbids telling the future from signs. The rabbis saw the problem. Rav, a teacher in Babylonia about 220 CE, even used Jonathan as the example of what a real sign is. If you do not let it decide for you, he said, it does not count.", cites: ["talmud-bavli|Chullin 95b:8", "lev|Lev 19:26"], matters: "It is an honest question about a hero. Some later rabbis said that Jonathan had already decided, and only wanted to give his helper courage." }
+      - { voice: scholars, teller: scholars, title: The British army reads the Bible, theory: "A good story that nobody has confirmed", text: "In 1918 British soldiers had to take Michmash from the Turkish army. Vivian Gilbert, who was an officer there, tells what happened. One officer remembered the name, and found the story in his Bible by candlelight. So they sent a single company along the pass at night. It worked, Gilbert says, just as before.", cites: ["gilbert-1923|chapter 13"], matters: "The British really did capture the village that February. The part about the Bible comes from Gilbert alone.", more: { about: "how far to trust it", telling: ["Gilbert published his book in 1923, five years later. He called it The Romance of the Last Crusade. He does not name the officer who read the Bible.", "The army’s own short record agrees that Michmash was taken at dawn on February 14, 1918. But it gives the credit to the 181st Brigade. Gilbert served in a different one, the 180th. It does not mention a Bible or a change of plan.", "So the capture is certain. The candle and the Bible may be true as well. But we have not found a second witness."], cites: ["gilbert-1923|chapter 13", "eef-record-1919|14 February 1918"] } }
+    brief: []
+  - title: Panic
+    text: "The ground shakes, and terror runs through the Philistine camp. Saul’s lookouts see the enemy melting away. Who has left us? Saul asks. They count, and Jonathan and his helper are missing. Saul calls the priest to ask God what to do. But the noise grows louder and louder, and he tells the priest to stop. When Saul’s men arrive, the Philistines are striking at one another. Now everyone who was hiding in the hills comes running to join in."
+    place: michmash
+    where: "From Saul’s camp at Gibeah the lookouts can see across to Michmash."
+    cites: ["1sam|1 Sam 14:15-23"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: What did the priest bring?, works: [septuagint], text: "In the Hebrew Bible Saul says: bring the ark of God. The ark was Israel’s holy chest. But it was supposed to be in another town, waiting for King David. The Greek Bible has a different word. Bring the ephod, Saul says. That was the priest’s special garment, which was used to ask God questions.", cites: ["1sam|1 Sam 14:18", "septuagint|1 Sam 14:18", "1sam|1 Sam 7:1-2"], matters: "The ephod fits the scene better. In Hebrew the two words have four letters each, and start with the same one.", more: { about: "why the camp fell apart", telling: ["Josephus explains why the Philistines killed one another. Their army came from many different peoples, he says. In the half-dark they did not know each other, and nobody imagined that only two men had come up the rock. So each group thought that the others were the enemy.", "The Bible gives another reason. Israelites who had been living among the Philistines changed sides in the middle of the battle."], cites: ["josephus-antiquities|6.6.2", "1sam|1 Sam 14:21"] } }
+      - { voice: jewish, teller: rabbis, title: How to ask God a question, text: "Rashi keeps the word “ark,” but says it means the Urim and Thummim, which the priest carried on his chest. How did they answer? The Talmud has two ideas. The names of the tribes were cut into the stones. Either the right letters stood out, or they moved together to spell the answer.", cites: ["rashi|I Samuel 14:18", "talmud-bavli|Yoma 73b:7"], matters: "Nobody alive had ever seen it done. The rabbis tried to imagine something that had been lost for hundreds of years.", more: { about: "the rules for asking", telling: ["The rabbis had rules for it. The one who asks faces the priest. The priest looks down at the stones. You must not shout your question, and you must not only think it. You say it softly, as Samuel’s mother Hannah prayed, with her lips moving.", "You should ask one thing at a time. And unlike a prophet’s warning, the answer can never be taken back."], cites: ["talmud-bavli|Yoma 73a:16-18", "talmud-bavli|Yoma 73b:2-3"] } }
+      - { voice: scholars, teller: scholars, title: Which word came first?, text: "Most scholars think that the Greek is right, and the Hebrew once said “ephod.” The priest is wearing one a few lines earlier. Saul also tells him to take his hand away, as if he is reaching into something. But a few think that “ark” is the older word. A copyist may have changed it because it seemed to be in the wrong place.", cites: [mccarter-1980, "1sam|1 Sam 14:3", "1sam|1 Sam 14:19"], matters: "There is a rule of thumb here. The harder word is sometimes the true one, because nobody would have made it up." }
+    brief:
+      - { teller: neighbors, text: "When Diomedes goes out in the dark, it is the goddess Athena who gives him the strength to fight. The Greeks too saw a god behind sudden success.", cites: ["iliad|10.469-497"] }
+  - title: Honey
+    text: "During the battle Saul makes the soldiers swear an oath. Cursed is anyone who eats before evening, before I have my revenge! So nobody eats, even in a wood where honey drips on the ground. Jonathan has not heard about the oath. He dips the end of his stick into the honey and tastes it, and his eyes light up. A soldier tells him what his father said. My father has made trouble for us all, says Jonathan. We would have won more if we had eaten."
+    place: michmash
+    where: "Between Michmash and Aijalon, a run of about 25 kilometers down toward the coast."
+    cites: ["1sam|1 Sam 14:24-31"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The same quarrel at Troy, works: [iliad], text: "In the Iliad the hero Achilles has lost his closest friend. He wants the army to fight at once, with nothing in their stomachs, and to eat when the sun goes down. No, says the clever Odysseus. A man cannot fight all day without food. We should bury our dead, weep for one day, and then eat.", cites: ["iliad|19.155-233"], matters: "It is the same argument, with the same words: revenge first, and food at sunset. In the poem, the soldiers are allowed to eat.", more: { about: "who wins the argument", telling: ["In the poem Odysseus is older than Achilles, and nobody calls him disloyal. The army eats. Achilles alone refuses, and the gods secretly feed him with their own food, so that his knees will not give way.", "In the Bible it is the son who speaks good sense and the king who will not listen. Nobody had told the king that the oath was a mistake."], cites: ["iliad|19.155-233", "iliad|19.340-354", "1sam|1 Sam 14:28-30"] } }
+      - { voice: jewish, teller: early-jewish, title: The king’s great mistake, works: [septuagint, josephus], text: "The Hebrew says that the men “were distressed” that day, and does not say whose fault it was. The Greek Bible does. Saul, it says, did a very foolish thing that day. Josephus wonders how it could happen. Perhaps he did not think. Or perhaps he was too happy. People who win suddenly, he says, often stop thinking clearly.", cites: ["1sam|1 Sam 14:24", "septuagint|1 Sam 14:24", "josephus-antiquities|6.6.3"], matters: "The Hebrew leaves readers to judge the king themselves. The Greek judges him for us." }
+      - { voice: jewish, teller: rabbis, title: Honey as medicine, text: "The rabbis had a remedy for a person who is so hungry that he cannot see. Give him honey, because it brings back his sight. The proof was Jonathan, whose eyes lit up. But another voice in the Talmud objects. Jonathan was not ill, it says. He was just very hungry.", cites: ["talmud-bavli|Yoma 83b:7-8", "1sam|1 Sam 14:29"], matters: "The rule was serious. They are discussing Yom Kippur, the holiest day of the Jewish year, when nobody eats. Someone in danger from hunger must.", more: { about: "honey that was sugar", telling: ["Honey running on the ground in a wood seemed strange to Rashi, who lived in France. He explains that it was really cane sugar, dripping from the reeds. A scholar who knew Arabic had told him that it is called “sukra” in that language.", "The Bible does not mention bees. Josephus does. He knew the country, and he says that the wood was full of them."], cites: ["josephus-antiquities|6.6.3", "rashi|I Samuel 14:25", "rashi|I Samuel 14:27"] } }
+    brief:
+      - { teller: scholars, text: "The oath made things worse. That night the hungry men ate meat with the blood still in it, which the Torah forbids. Saul had to stop them.", cites: ["1sam|1 Sam 14:32-34", "lev|Lev 17:10-12"] }
+  - title: The lots
+    text: "Saul wants to attack again at night. But when the priest asks God, no answer comes. Someone has done wrong, Saul says. Even if it is my son Jonathan, he must die. He draws lots, and the lot falls on Jonathan. I tasted a little honey, says Jonathan. Here I am. I will die. You will die, says his father. But the soldiers step in. He saved us today! they say. Not one hair of his head will fall. And they save him."
+    place: michmash
+    where: "Still in the hills. After this Saul goes home, and so do the Philistines."
+    cites: ["1sam|1 Sam 14:36-46"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: The sentence that fell out, works: [septuagint], text: "In the Hebrew Bible Saul prays only a few words. They are hard to understand, something like “give a true answer.” The Greek Bible has a much longer prayer. Why did you not answer me today? Is the fault in me, or in my son Jonathan? If so, give me the one sign. If it is in your people, give me the other.", cites: ["1sam|1 Sam 14:41", "septuagint|1 Sam 14:41-42"], matters: "It is our best clue to how the priest’s lots worked. You asked a question with two answers, and one of two objects gave the reply.", more: { about: "a braver Jonathan", telling: ["In the Bible Jonathan says: I tasted a little honey. Here I am, I will die. Some English Bibles make it a bitter question: and now must I die?", "In Josephus he makes a speech. Do not spare me, father. After such a victory I am glad to die, because I leave the Hebrews free of the Philistines. That is how a Roman reader liked a hero to talk. The soldiers then snatch him away, and pray for him."], cites: ["1sam|1 Sam 14:43", "josephus-antiquities|6.6.5"] } }
+      - { voice: jewish, teller: rabbis, title: Who can cancel a king’s oath?, text: "Saul swore by God that Jonathan would die. So how could he live? The Bible says that the people “redeemed” him. Rashi explains that they had the oath cancelled. In Jewish law a promise can be undone, if it was made without knowing all the facts. Saul had not known that Jonathan never heard him.", cites: ["rashi|I Samuel 14:45", "1sam|1 Sam 14:45"], matters: "It turns a mutiny into a court case. The soldiers do not break the law. They use it.", more: { about: "a verse for bad dreams", telling: ["The rabbis had advice for someone who is frightened by a dream. Say three verses about being rescued. One of the three is this one, about the people who saved Jonathan.", "So a line about a soldier with honey on his stick became something to say in the morning, after a bad night."], cites: ["talmud-bavli|Berakhot 55b:9"] } }
+      - { voice: scholars, teller: scholars, title: How a line gets lost, text: "Scholars can say how the Hebrew words were lost. The long prayer has “Israel” near the start, and “Israel” again at the end. A tired copyist wrote the first one, looked up, and found the last one. Everything between them was left out. Most scholars, McCarter among them, think that the Greek saved the older text.", cites: [mccarter-1980, "septuagint|1 Sam 14:41-42", "1sam|1 Sam 14:41"], matters: "Some English Bibles now put the lost words back in. The two objects were called Urim and Thummim.", more: { about: "two fathers and two oaths", telling: ["The Book of Judges, set before Israel had kings, has another father who swears an oath. Jephthah promises God that he will sacrifice whatever comes out of his house to meet him, if he wins. His daughter comes out, dancing.", "Nobody steps in for her. The two stories may be meant to be read together. In both a father wins a battle, and in both his child will pay for his words. Only Jonathan has an army of friends."], cites: ["judg|Judg 11:30-39", "1sam|1 Sam 14:44-45"] } }
+    brief:
+      - { teller: neighbors, text: "The Iliad has oaths and lots of its own. But nobody there has to die for eating." }
+retellings:
+  - voice: neighbors
+    from: Greece
+    title: The night raid and the hungry army
+    same: "Two men go out alone and throw a camp into confusion. A leader says that nobody may eat before sunset."
+    different: "They are two separate scenes, in a poem about Troy. The Greeks attack sleeping men in the dark. And the army is allowed its breakfast."
+    cites: ["iliad|10.222-282", "iliad|10.469-497", "iliad|19.155-233"]
+  - voice: jewish
+    title: A clever son and a foolish oath
+    same: "The Greek Bible, Josephus and the rabbis all tell of the climb, the honey and the rescue."
+    different: "The Greek keeps Saul’s whole prayer. Josephus gives Jonathan a hero’s speech. The rabbis ask whether his sign was allowed, and how his life could be saved by law."
+    cites: ["septuagint|1 Sam 14:41-42", "josephus-antiquities|6.6.5", "rashi|I Samuel 14:45"]
+  - voice: scholars
+    title: Old words and real rocks
+    same: "They read the same two chapters, in Hebrew and in Greek."
+    different: "They use the Greek to mend the Hebrew, and stones from the ground to explain a price. They think that the scene at Gilgal was added."
+    cites: [mccarter-1980, "macalister-1912|page 292"]
+compare:
+  texts:
+    - { voice: torah, name: The Hebrew Bible }
+    - { voice: jewish, name: The Greek Bible }
+    - { voice: jewish, name: Josephus }
+  rows:
+    - label: The climb
+      cells:
+        - { text: "In full view. The Philistines call them up.", cites: ["1sam|1 Sam 14:11-13"] }
+        - { text: "The same. The twenty men are struck with arrows, slings and stones.", cites: ["septuagint|1 Sam 14:14"] }
+        - { text: "They are called up, but climb where nobody is looking. The enemy is asleep.", cites: ["josephus-antiquities|6.6.2"] }
+    - label: What Saul asks the priest for
+      cells:
+        - { text: "The ark, Israel’s holy chest", cites: ["1sam|1 Sam 14:18"] }
+        - { text: "The ephod, a priest’s garment", cites: ["septuagint|1 Sam 14:18"] }
+        - { text: "The priest puts on his robes, and promises a victory.", cites: ["josephus-antiquities|6.6.3"] }
+    - label: The oath
+      cells:
+        - { text: "The men “were distressed.” No blame is given.", cites: ["1sam|1 Sam 14:24"] }
+        - { text: "Saul made a great mistake that day.", cites: ["septuagint|1 Sam 14:24"] }
+        - { text: "Perhaps he did not think. Perhaps he was too happy.", cites: ["josephus-antiquities|6.6.3"] }
+    - label: The lots
+      cells:
+        - { text: "A short prayer that is hard to understand", cites: ["1sam|1 Sam 14:41"] }
+        - { text: "A long prayer. Then the people protest before Jonathan’s lot is even drawn.", cites: ["septuagint|1 Sam 14:41-42"] }
+        - { text: "Saul swears to punish his own son like a stranger.", cites: ["josephus-antiquities|6.6.5"] }
+fuller:
+  teller: early-jewish
+  voice: jewish
+  title: "The battle as Josephus tells it"
+  intro: "Josephus retold the Bible for Romans, about 94 CE. He had been a general in a war against Rome, and he knew what an army does when it is frightened."
+  parts:
+    - { title: "A land without iron", text: "The Philistines have beaten the Hebrews. They take their weapons and forbid them to use iron at all. When Jonathan captures one of their posts, they come back with an army so huge that Saul’s men run to the caves, or across the Jordan.", cites: ["josephus-antiquities|6.6.1"] }
+    - { title: "The view from the hill", text: "Saul has six hundred men left, most of them without weapons. He sits on a hill with his son and the priest, and watches the enemy ruin the land. There is nothing that he can do. So Jonathan makes a plan with the young man who carries his weapons.", cites: ["josephus-antiquities|6.6.2"] }
+    - { title: "Up the rock", text: "The camp is on a high rock with three points. At daybreak the guards see the two men and shout to them to come up and be punished. Jonathan takes it as a sign of victory. The two go out of sight, creep up the side that nobody guards, and kill about twenty men in their sleep.", cites: ["josephus-antiquities|6.6.2"] }
+    - { title: "Everyone against everyone", text: "The rest wake up in terror. They are from many nations, and do not know one another. They fight among themselves, and some fall from the rock. Saul comes out with his men, and soon ten thousand are running after the enemy.", cites: ["josephus-antiquities|6.6.2", "josephus-antiquities|6.6.3"] }
+    - { title: "The curse and the comb", text: "Then Saul spoils his own victory. He puts a curse on anyone who stops to eat before night. Jonathan does not hear it. In a wood full of bees he breaks off a piece of honeycomb. When he is told, he stops eating, but says that his father was wrong.", cites: ["josephus-antiquities|6.6.3"] }
+    - { title: "Father and son", text: "God does not answer the priest. Saul swears to kill the guilty man, even if it is his son. The lot falls on Jonathan. He does not beg. It is a comfort, he says, to die when my people have won. But the army swears that it will not let him die. They take him away from his father, and pray for him.", cites: ["josephus-antiquities|6.6.5"] }
+debates:
+  - question: "Are the lost words in Saul’s prayer really the old ones?"
+    short: "The prayer is much longer in Greek than in Hebrew."
+    sides:
+      - { voice: scholars, teller: scholars, title: "Yes, they were skipped by accident", text: "The same word comes at both ends of the gap, and that is just where copyists’ eyes jump. And the longer prayer explains what the short one means.", cites: [mccarter-1980, "septuagint|1 Sam 14:41-42"] }
+      - { voice: jewish, teller: rabbis, title: "The Hebrew makes sense as it is", text: "Rashi worked with the short Hebrew sentence. He understood it as a prayer about the lots: give a true lot. He did not know that there was a longer one.", cites: ["rashi|I Samuel 14:41"] }
+  - question: "Did the British army really copy Jonathan’s plan in 1918?"
+    short: "One officer says so, in a book he wrote five years later."
+    sides:
+      - { voice: scholars, teller: scholars, title: "It may be true", text: "The village was taken at dawn, just as Gilbert says. Many British officers knew their Bibles well, and the valley had not changed.", cites: ["gilbert-1923|chapter 13", "eef-record-1919|14 February 1918"] }
+      - { voice: scholars, teller: scholars, title: "It should be told with care", text: "The army’s record names a different brigade from Gilbert’s own, and says nothing about the Bible. Gilbert names no names. A story this neat needs a second witness.", cites: ["eef-record-1919|14 February 1918", "gilbert-1923|chapter 13"] }
+remember:
+  - "The Philistines kept Israel weak by taking away its blacksmiths. Only Saul and Jonathan had swords."
+  - "Saul’s oath nearly kills the son who won the battle. The soldiers save him."
+  - "The Greek Bible has a sentence that the Hebrew lost, and it shows how the priest’s lots worked."
+check:
+  - { q: "How did a small stone help people to read the Bible?", a: "It had the word pim on it, and it was a weight. So people learned that a pim was the price for sharpening a tool, and not a file." }
+  - { q: "Why does Jonathan eat the honey?", a: "He has not heard his father’s oath. When he is told, he says that the oath was a mistake." }
+  - { q: "Can we be sure that a British officer used this story in 1918?", a: "No. The village was captured then, but only one man tells of the Bible, five years later." }
+next: "Saul has kept his kingdom. Now Samuel comes to him with a terrible order about an old enemy, the Amalekites. How Saul obeys it will cost him everything."

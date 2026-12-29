@@ -1,0 +1,249 @@
+id: to-obey-is-better
+title: Saul and the Amalekites
+order: 87
+group: later
+status: ready
+reference: 1 Samuel 15
+line: "Saul is told to destroy a whole people. He spares their king and the best animals, and loses his throne."
+who:
+  - { person: saul, name: Saul, role: "The first king of Israel. He wins the war and thinks that he has done what he was told." }
+  - { person: samuel, name: Samuel, role: "The old prophet, someone who speaks for God. He made Saul king, and now has to tell him that it is over." }
+  - { name: Agag, role: "The king of the Amalekites." }
+  - { name: The Amalekites, role: "A people of the southern desert. The Bible calls them Israel’s oldest enemy." }
+places: [amalek-land, gilgal, ramah, gibeah]
+torahTime:
+  label: In Saul’s reign, after his first wars
+  basis: tradition
+  text: "The Bible gives no year. Samuel says that God is settling an old account. It goes back to the time of Moses, when the Amalekites attacked Israel on the way out of Egypt."
+  cites: ["1sam|1 Sam 15:1-2", "exod|Exod 17:8-16"]
+history:
+  status: debated
+  label: If it happened, about 1020 BCE
+  text: "Nobody has found the Amalekites. No other ancient people mentions them, and no town or object is known to be theirs. In the Bible itself they are fighting again a few chapters later. Historians think that there may have been raids and wars in the south, but not the end of a whole people."
+  cites: [finkelstein-silberman-2001, "1sam|1 Sam 27:8", "1sam|1 Sam 30:1-2"]
+  windows:
+    - { label: About 1030 to 1000 BCE, text: "This is the usual guess for Saul’s reign. It is counted back from later kings whose dates are better known.", cites: [finkelstein-silberman-2006, mccarter-1980] }
+written:
+  label: Probably between about 700 and 550 BCE
+  short: "The books of Samuel were put together from older stories, long after Saul. This one explains why the first king lost his throne and David got it. How old it is, nobody knows for certain."
+  settings:
+    - { voice: scholars, title: "An old story from the kings’ time (before about 800 BCE)", text: "The American scholar Philip Stern thinks that the story is early. A king of Moab, next door to Israel, wrote about destroying a town for his god in about 840 BCE. The words are very like the ones here.", cites: [stern-1991, "mesha-stele|lines 14-18"] }
+    - { voice: scholars, title: "A prophet’s story, joined to a longer history (about 700–550 BCE)", text: "In this story the prophet stands above the king. Many scholars think that people who honored the prophets told it that way. Later it became part of the long history of Saul and David.", cites: [mccarter-1980] }
+    - { voice: jewish, title: "Samuel wrote it himself (about 1000 BCE)", text: "In Jewish tradition the prophet Samuel wrote the book that has his name. After he died, two other prophets, Gad and Nathan, finished it.", cites: ["talmud-bavli|Bava Batra 14b", "talmud-bavli|Bava Batra 15a:8"] }
+  clues:
+    - { title: God changes his mind, and does not, text: "In verse 11 God is sorry that he made Saul king. In verse 29 Samuel says that God is never sorry. In verse 35 God is sorry again. Perhaps someone added verse 29. Or perhaps one writer wanted us to stop and think.", cites: ["1sam|1 Sam 15:11", "1sam|1 Sam 15:29", "1sam|1 Sam 15:35"] }
+    - { title: The people who come back, text: "Saul kills all of them except the king. But David fights Amalekites in chapter 30, and four hundred of them ride away on camels. The stories were probably not told by the same person.", cites: ["1sam|1 Sam 15:7-8", "1sam|1 Sam 30:1-2", "1sam|1 Sam 30:17"] }
+  caution: "A story can sound like an old inscription and still be written later. Nobody can prove its date."
+meanwhile: []
+timeline:
+  line: "The war is set about 1020 BCE. About 180 years later a neighboring king described the same kind of killing. The story was put into its present form later still."
+  band: { from: -700, to: -550, label: 1 Samuel is probably being put together }
+  set:
+    - { title: "Saul’s war on the Amalekites", from: -1030, to: -1005, when: "About 1020 BCE", voice: scholars, guess: true, text: "The story is set in Saul’s reign. His years are a guess, and nobody outside the Bible mentions the war.", cites: [mccarter-1980, finkelstein-silberman-2001] }
+  written:
+    - { title: "Samuel, by tradition", from: -1030, to: -1000, when: "About 1000 BCE", voice: jewish, text: "The Talmud, the great collection of the rabbis’ teaching, names Samuel as the writer.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Samuel, Saul and David are joined into one long history.", cites: [mccarter-1980] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "King Mesha of Moab"
+    when: "About 840 BCE"
+    line: "Moab was a small kingdom east of the Dead Sea. Its king had his victories over Israel cut into a black stone. He says that he killed a whole town for his god."
+    works: [mesha-of-moab]
+    entries:
+      - { title: "Mesha’s stone", from: -845, to: -830, when: "About 840 BCE", guess: true, works: [mesha-of-moab], text: "The stone was found in Jordan in 1868. The language is very close to Hebrew.", cites: ["mesha-stele|lines 14-18"] }
+  - id: early-jewish
+    voice: jewish
+    name: "The Greek Bible and Josephus"
+    when: "About 200 BCE–94 CE"
+    line: "The oldest translation of the Bible, and a Jewish historian who retold it for Romans. Josephus had to explain a hard story to readers who already thought badly of Jews."
+    works: [septuagint, josephus]
+    entries:
+      - { title: "The Greek translation", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "Jews in the Greek world translate the story. In their version Samuel catches Saul in the middle of a sacrifice.", cites: ["septuagint|1 Sam 15:12-13"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "He gives reasons for everything that Saul does, and he does not hide the killing of children.", cites: ["josephus-antiquities|6.7.2"] }
+  - id: christian-readers
+    voice: christian
+    name: "The first Christians and Augustine"
+    when: "About 80–426 CE"
+    line: "The Gospels take up the idea that God wants something better than sacrifice. Augustine, a bishop in North Africa, asks how God could be sorry."
+    entries:
+      - { title: "The Gospel of Matthew", from: 80, to: 90, when: "About 80–90 CE", guess: true, text: "Jesus says that God wants mercy, not sacrifice.", cites: ["matthew|Matt 9:13"] }
+      - { title: "Augustine", from: 413, to: 426, when: "About 413–426 CE", text: "In a long book called The City of God he works through the torn robe and the words about God’s mind.", cites: ["augustine-city-of-god|17.7"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1180 CE"
+    line: "Jewish teachers who were troubled by the command, and said so by giving Saul their own questions. They also followed the story forward, to Haman and the feast of Purim."
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "Saul argues with God about the innocent. A voice from heaven answers him.", cites: ["talmud-bavli|Yoma 22b:8-9"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "A rabbi in France who explained the Bible in short notes. He keeps the old legends about this war.", cites: ["rashi|I Samuel 15:3"] }
+      - { title: "Maimonides", from: 1170, to: 1180, when: "About 1180 CE", text: "A rabbi and doctor in Egypt. In his code of law even Amalek must first be offered peace.", cites: ["maimonides-kings|6.1-4"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1900s until now"
+    line: "They compare the story with Moab’s stone, and study how readers have lived with it."
+    entries:
+      - { title: "Philip Stern", from: 1991, to: 1991, when: "1991", text: "A study of destroying an enemy as a gift to a god, in the Bible and in Moab.", cites: [stern-1991] }
+      - { title: "Avi Sagi", from: 1994, to: 1994, when: "1994", text: "An Israeli philosopher shows how often Jewish readers have been uneasy about this command.", cites: [sagi-1994] }
+scenes:
+  - title: An old enemy
+    text: "Samuel comes to Saul with an order from God. Long ago, when Israel came out of Egypt, the Amalekites attacked them on the road. Now go and destroy them. Spare nobody: man and woman, child and baby, ox and sheep, camel and donkey. Saul gathers his army and goes south. First he sends word to the Kenites, another people who live there. Leave now, he says, so that you are not killed with them. You were kind to Israel."
+    place: amalek-land
+    where: "The dry south, between Judah and Egypt."
+    cites: ["1sam|1 Sam 15:1-6"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The same act, for another god, works: [mesha-of-moab], text: "King Mesha of Moab had a stone cut in about 840 BCE. My god Chemosh told me to take the town of Nebo from Israel, it says. He went at night, fought until noon, and killed everyone in it, seven thousand people. He had promised them to his god. This time the dead were Israelites.", cites: ["mesha-stele|lines 14-18"], matters: "Israel was not the only people who told of such a thing. The stone even uses the same word for it as the Bible.", more: { about: "the word herem", telling: ["The word is herem. A thing or a person under herem belonged to a god, and nobody could use it or keep it. In war it meant that there would be no prisoners and no loot.", "Some have said that it kept wars from being fought for profit. That is true, as far as it goes. But for the people inside the town, it was only death.", "We do not know how often it was really done. Kings liked to make their victories sound complete."], cites: [stern-1991, "mesha-stele|lines 14-18"] } }
+      - { voice: jewish, teller: rabbis, title: Saul argues with God, text: "The Bible says that Saul waited “in the valley.” The Hebrew can also mean that he argued. So the rabbis tell us what he said. When one murdered person is found, the Torah asks for a sacrifice in a valley. How much more for all of these! And if the grown people have sinned, what have the children done?", cites: ["1sam|1 Sam 15:5", "talmud-bavli|Yoma 22b:8-9", "deut|Deut 21:1-9"], matters: "The question is not hidden or called wicked. It is put in the mouth of a king, in the middle of the Talmud.", more: { about: "the answer from heaven", telling: ["A voice comes down and answers with a line from the Bible: do not be too righteous. In other words, do not think that you are kinder than God.", "But that is not the end. Later Saul has a whole town of priests killed, with their children, because they helped David. Then the voice comes again: do not be too wicked. Rabbi Shimon ben Lakish put it this way. A person who is kind when he should be cruel will end by being cruel when he should be kind.", "Not every reader has been satisfied with that answer. The Talmud wrote down the question all the same."], cites: ["talmud-bavli|Yoma 22b:9", "kohelet-rabbah|7:16", "1sam|1 Sam 22:18-19"] } }
+      - { voice: scholars, teller: scholars, title: Living with a terrible command, text: "The Israeli philosopher Avi Sagi studied what Jewish readers have done with this order. Many felt that “God said so” was not enough. They looked for a reason that was fair. Some turned Amalek into a picture of something else: the evil in every heart, or the belief that force is always right.", cites: [sagi-1994], matters: "The text has not changed, but most readers would not let it stand alone.", more: { about: "when the word is used for real people", telling: ["A rabbi named Joshua said that a conquering king had long ago mixed the ancient peoples together. He was speaking of the Ammonites, whom a law kept out of Israel. Nobody could say any longer who they were. The same can be said of the Amalekites.", "Even so, the name has been used for living enemies, up to our own time. It is a dangerous word, because of what this chapter says should be done to them. Sagi shows that there has long been another way to read it, inside the tradition itself."], cites: ["mishnah|Yadayim 4:4", sagi-1994] } }
+    brief:
+      - { teller: early-jewish, text: "Josephus, a Jewish historian writing for Romans about 94 CE, repeats the order. He says plainly that it began with the women and the babies.", cites: ["josephus-antiquities|6.7.1"] }
+      - { teller: christian-readers, text: "The Gospels do not mention this war. The Christian writers followed here are more interested in what comes after it." }
+  - title: What Saul keeps
+    text: "Saul wins the war. He strikes the Amalekites all the way to the border of Egypt, and the people are put to death. But he takes Agag, their king, alive. He and his men also look at the animals. The poor and weak ones they kill, as they were told. The best sheep and oxen, the fat calves and the lambs, they keep. It seems a waste to destroy them."
+    place: amalek-land
+    where: "From Havilah to Shur, the Bible says. Shur is on the edge of Egypt. Nobody is sure about Havilah."
+    cites: ["1sam|1 Sam 15:7-9"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Nothing is wasted in Moab, works: [mesha-of-moab], text: "Mesha kept some things too. From the Israelite town he took the holy vessels of Yahweh, the God of Israel. He dragged them before his own god, Chemosh. On his stone that is something to be proud of. The people belonged to Chemosh, and so did the best things.", cites: ["mesha-stele|lines 14-18"], matters: "This is usually counted as the oldest certain mention of Yahweh outside the Bible. It was written by an enemy." }
+      - { voice: jewish, teller: early-jewish, title: He was so handsome, works: [josephus], text: "Why spare the king, of all people? The Bible does not say. Josephus says that Agag was so tall and beautiful that Saul could not bring himself to kill him. Pity is a natural feeling, Josephus adds, but this was the wrong time for it. Saul had not felt it for the children.", cites: ["josephus-antiquities|6.7.2"], matters: "Josephus gives the reader a hard thought. Saul’s mercy went to the one man who looked like him.", more: { about: "how Josephus explains the killing", telling: ["Josephus does not hurry past it. Saul killed women and children, he writes, and did not think it cruel. They were enemies. And God had ordered it, and it was dangerous not to obey.", "He says that these are the children whom we would by nature pity most. He was writing for Romans, whose own army had destroyed Jerusalem about twenty-five years before."], cites: ["josephus-antiquities|6.7.2"] } }
+      - { voice: jewish, teller: rabbis, title: Why kill the animals?, text: "What could an ox have done? Rashi, a rabbi in France in the 11th century, passes on a strange old idea. The Amalekites were magicians, and could turn themselves into animals. If Saul spared a fine sheep, he might be sparing a man. Others thought that not even an ox should be left to remind people of Amalek.", cites: ["rashi|I Samuel 15:3"], matters: "When a command seemed to have no reason, people looked for one, even in a tale of magic." }
+      - { voice: scholars, teller: scholars, title: What was the crime?, text: "To us, sparing someone sounds good. In the story it is a kind of theft. Everything had been promised to God, so nobody could keep it. The American scholar Philip Stern points out that Moab’s stone has the same idea. The king was part of what belonged to God, just like the sheep.", cites: [stern-1991, "1sam|1 Sam 15:9", "1sam|1 Sam 15:21"], matters: "The story does not say that Saul was too kind. It says that he and his men kept what was valuable.", more: { about: "the king who also spared a king", telling: ["The Bible has another story like this. King Ahab of Israel beats the king of Syria, who sends men in rough sackcloth to beg for his life. He is my brother, says Ahab. He lets him go, in return for some towns and markets.", "A prophet meets him on the road with nearly the same message that Samuel has for Saul. You let go a man who was promised to God, so you will pay with your own life."], cites: ["1kgs|1 Kgs 20:31-34", "1kgs|1 Kgs 20:42"] } }
+    brief:
+      - { teller: christian-readers, text: "The Gospels and Augustine do not say why Saul spared the king." }
+  - title: God is sorry
+    text: "That night God speaks to Samuel. I am sorry that I made Saul king, he says. He has turned away from me, and has not done what I said. Samuel is angry and upset. He cries out to God all night long. In the morning he gets up early to find Saul. People tell him that the king has been to a town called Carmel, and has put up a monument to himself there. Now he has gone down to Gilgal."
+    place: ramah
+    where: "Samuel’s home is at Ramah. This Carmel is a small town in the south of Judah, and not the famous mountain by the sea."
+    cites: ["1sam|1 Sam 15:10-12"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: A night of begging, works: [josephus], text: "In the Bible Samuel cries out, but we are not told what he says. Josephus knows. He was begging God to forgive Saul. God would not. Wrongs grow, Josephus explains, when those who have been hurt forgive too easily. People like to be called gentle, and do not see what comes of it.", cites: ["josephus-antiquities|6.7.4"], matters: "Samuel never wanted a king. Now he spends a whole night fighting for one." }
+      - { voice: christian, teller: christian-readers, title: Can God be sorry?, text: "If God knows everything, how can he be sorry for what he did? Augustine, a bishop in North Africa about 400 CE, took the question seriously. The Bible is using human words, he answers. When it says that God is sorry, it means that things are going to change. God himself does not change.", cites: ["augustine-city-of-god|17.7"], matters: "Many Christians, Jews and Muslims have thought in the same way. God is outside time, and our words are not." }
+      - { voice: jewish, teller: rabbis, title: The prophet’s request, text: "Samuel said to God: you have compared me with Moses and Aaron. What they made was not destroyed while they lived. Do not let me see the end of what I made! God was in a difficult place. It was David’s time to rule. So he made Samuel grow old early, and Samuel died before Saul did.", cites: ["talmud-bavli|Taanit 5b:4-6", "1sam|1 Sam 25:1"], matters: "The rabbis hear love in that night of crying. Saul is Samuel’s work, and he cannot bear to see it broken." }
+      - { voice: scholars, teller: scholars, title: Sorry once before, text: "The Hebrew word here, niham, means to be sorry, or to change one’s mind. God says it about himself at the time of the Flood, too. He was sorry that he had made people. Now he is sorry that he made a king. Both times something new began well, and went wrong.", cites: ["1sam|1 Sam 15:11", "gen|Gen 6:5-7"], matters: "The writer may want us to think of the Flood. Saul’s story is a small version of it.", more: { about: "what kind of God this is", telling: ["The Bible is full of a God who changes his plans. He is ready to destroy Israel after the golden calf, and Moses talks him out of it. He sends a prophet to say that the city of Nineveh will fall. Then the people are sorry, and so is he.", "Later thinkers, brought up on Greek philosophy, found that hard. A perfect being should not change. The storytellers do not seem to have been worried. Their God listens, and is hurt."], cites: ["exod|Exod 32:9-14", "jonah|Jonah 3:4-10"] } }
+    brief:
+      - { teller: neighbors, text: "Mesha’s god changes too. Chemosh was angry with his land for years, and that is why Israel ruled it. Then he was angry no longer.", cites: ["mesha-stele|line 5"] }
+  - title: The bleating of the sheep
+    text: "Saul comes to meet Samuel, and he is happy. I have done what God said! Then what is this bleating of sheep in my ears? asks Samuel. My men kept the best ones, Saul says, to sacrifice to your God. Samuel answers with a poem. Does God want burned offerings as much as he wants you to listen? To obey is better than sacrifice. You have rejected God’s word, and he has rejected you as king."
+    place: gilgal
+    where: "Gilgal, an old holy place near Jericho, where Saul had been made king."
+    cites: ["1sam|1 Sam 15:13-23"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Caught in the act, works: [septuagint], text: "In the Hebrew Bible, Saul says that the animals are for a sacrifice, and we wonder if it is true. In the Greek Bible we can see it. When Samuel arrives, Saul is already burning the best of what he took. That makes his excuse honest. It does not help him.", cites: ["1sam|1 Sam 15:15", "septuagint|1 Sam 15:12-13"], matters: "In Hebrew Saul may be lying. In Greek he has simply not understood.", more: { about: "what Josephus makes Samuel say", telling: ["Josephus turns the short poem into a sermon. God does not enjoy sacrifices, says Samuel. He enjoys good people. If someone who does not listen brings him gold and silver, he will turn it away. If someone who does listen brings something small, he will like it better than the gifts of the rich.", "When Josephus wrote this, the Temple in Jerusalem had been burned down, and Jews could no longer sacrifice at all. He does not say so. But his Jewish readers may have been glad to hear it."], cites: ["josephus-antiquities|6.7.4"] } }
+      - { voice: christian, teller: christian-readers, title: Mercy, not sacrifice, text: "In the Gospel of Matthew people complain that Jesus eats with sinners. Go and learn what this means, he says: I want mercy, not sacrifice. He is quoting the prophet Hosea, who said it hundreds of years after Samuel. In another Gospel a teacher of the law tells Jesus that love is worth more than all burned offerings. Jesus praises him.", cites: ["matthew|Matt 9:13", "hosea|Hosea 6:6", "mark|Mark 12:32-34"], matters: "Samuel sets obeying against sacrifice. Hosea and Jesus set mercy against it. In this story, that is not the same thing.", more: { about: "an idea that many shared", telling: ["Samuel’s poem has a long family. The prophet Amos has God say: I hate your feasts. Micah asks what God wants, and answers: to do justice, to love mercy, and to walk humbly.", "None of them had to mean that sacrifice was wrong. They meant that it was worth nothing from people who did wrong. And it was a Jewish teacher, in the Temple, who said it to Jesus."], cites: ["amos|Amos 5:21-24", "micah|Micah 6:6-8", "mark|Mark 12:32-34"] } }
+      - { voice: jewish, teller: rabbis, title: One mistake against two, text: "Rav Huna, a teacher in Babylonia, noticed something unfair. Saul made one mistake, and it cost him everything. David made two, and kept his throne. So a man whom God helps, he said, has little to worry about. He does not explain it. He only says that it is so.", cites: ["talmud-bavli|Yoma 22b:10"], matters: "Some rabbis felt that Saul had been treated hard, and they said it aloud.", more: { about: "the rabbi who had bad dreams", telling: ["The Bible says that Saul was “one year old” when he became king. As free from sin as a baby, said one rabbi. Or as dirty as one, joked Rav Nahman bar Isaac.", "That night he had a terrible dream. He said sorry to the bones of Saul, son of Kish. The next night the dream came back. So he said it again, properly this time: to the bones of Saul, son of Kish, king of Israel. Then he could sleep."], cites: ["talmud-bavli|Yoma 22b:17-18", "1sam|1 Sam 13:1"] } }
+      - { voice: scholars, teller: scholars, title: My men, your God, text: "Look at how Saul talks. The men kept the animals, he says, and we destroyed the rest. They are for the Lord “your” God, he tells Samuel. The storyteller never says that Saul is making excuses. He lets us hear it, as Samuel hears the sheep.", cites: ["1sam|1 Sam 15:15", "1sam|1 Sam 15:21"], matters: "It is a very skillful piece of writing. Two small words, “they” and “your,” give the king away." }
+    brief:
+      - { teller: neighbors, text: "Mesha has no doubts. On his stone he always does what his god wants, and the god is always pleased.", cites: ["mesha-stele|lines 14-18"] }
+  - title: The torn robe
+    text: "I have sinned, says Saul. I was afraid of the people, and did what they wanted. Forgive me, and come back with me. No, says Samuel, and turns to go. Saul catches the edge of his robe, and it tears. Today God has torn the kingdom from you, says Samuel, and has given it to someone better. God does not change his mind. He is not a man. At least honor me before the leaders, Saul begs. And Samuel goes back with him."
+    place: gilgal
+    where: "Still at Gilgal, with the army and the leaders of the tribes looking on."
+    cites: ["1sam|1 Sam 15:24-31"]
+    accounts:
+      - { voice: christian, teller: christian-readers, title: A king who kept his throne for years, text: "Augustine saw a puzzle. God tore the kingdom from Saul “this day.” But Saul went on ruling, for forty years in all, as Augustine understood it. So the words must mean something else. It was his family that would not rule. Augustine also reads the scene as a picture of Israel losing its kingdom to Christ.", cites: ["augustine-city-of-god|17.7", "acts|Acts 13:21"], matters: "The first idea solves a real problem in the story. The second was used for centuries to say that God had left the Jews. Many churches now reject that.", more: { about: "the line that could be read two ways", telling: ["Augustine compared the copies that he had. Most Latin Bibles said that God had torn the kingdom of Israel from Saul’s hand. The Greek copies said that he had torn the kingdom from Israel, out of Saul’s hand.", "He chose the Greek words, because they fit his reading. The Hebrew Bible says “the kingdom of Israel.” A great deal was built on one small word."], cites: ["augustine-city-of-god|17.7", "1sam|1 Sam 15:28"] } }
+      - { voice: jewish, teller: rabbis, title: Whose robe was it?, text: "The Hebrew says “his robe,” and does not say whose. Rashi thinks that Saul tore Samuel’s. But he knows another story, in which Samuel tore Saul’s, as a sign. Whoever tears the edge of your robe will be king after you. Years later, in a dark cave, David cuts a piece from Saul’s robe. Then Saul knows.", cites: ["rashi|I Samuel 15:27", "1sam|1 Sam 24:4-6", "1sam|1 Sam 24:20-21"], matters: "It joins two scenes in the Bible that both turn on a torn edge of cloth." }
+      - { voice: scholars, teller: scholars, title: Three verses that disagree, text: "God is sorry that he made Saul king. God is never sorry. God is sorry that he made Saul king. All three are in one chapter. Many scholars think that a careful reader added the middle one later. Others think it means only this: about this decision, God will not change his mind.", cites: ["1sam|1 Sam 15:11", "1sam|1 Sam 15:29", "1sam|1 Sam 15:35", mccarter-1980], matters: "Whoever finished the chapter could see the problem as well as we can, and left it there.", more: { about: "where the line may come from", telling: ["Nearly the same words are in the Book of Numbers. There a foreign prophet, Balaam, is paid to curse Israel, and cannot. God is not a man, he says, that he should lie, or change his mind.", "In Balaam’s mouth it is good news for Israel: the blessing cannot be taken back. In Samuel’s mouth it is bad news for Saul. One writer probably knew the other’s words."], cites: ["num|Num 23:19", "1sam|1 Sam 15:29"] } }
+    brief:
+      - { teller: neighbors, text: "Royal stones do not tell of kings who beg. Only the Bible’s kings are shown like this." }
+      - { teller: early-jewish, text: "In Josephus, Samuel says that only people are always changing their minds, and that it does not suit God.", cites: ["josephus-antiquities|6.7.5"] }
+  - title: The end of Agag
+    text: "Bring me Agag, says Samuel. The king of the Amalekites is led in. Surely the bitterness of death has passed, he says. Samuel answers: your sword took children from their mothers, and now your mother will lose her child. He kills Agag there, before God. Then Samuel goes home to Ramah, and Saul goes home to Gibeah. They never meet again while Samuel lives. Samuel grieves for Saul, and God is sorry that he made him king."
+    place: gilgal
+    where: "Samuel’s town and Saul’s town are only a few kilometers apart."
+    cites: ["1sam|1 Sam 15:32-35"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Who held the sword?, works: [septuagint, josephus], text: "In the Bible an old prophet kills a prisoner with his own hands. Josephus changes one thing. In his version Samuel gives the order, and someone else does it. The Greek Bible changes Agag. In Hebrew he seems to be calm. In Greek he comes in trembling. Is death as bitter as this? he asks.", cites: ["1sam|1 Sam 15:32-33", "josephus-antiquities|6.7.5", "septuagint|1 Sam 15:32"], matters: "Even in ancient times people seem to have found this scene hard to look at." }
+      - { voice: jewish, teller: rabbis, title: One night too many, text: "The Book of Esther tells of Haman, who plans to kill every Jew in the Persian Empire. It calls him “the Agagite.” So the rabbis said that he came from King Agag. Saul had let Agag live a little longer, and from that came Haman. And who stops Haman? Mordecai, a man from Saul’s own tribe, Benjamin.", cites: ["esth|Esth 3:1", "talmud-bavli|Megillah 13a:1", "esth|Esth 2:5"], matters: "The story that Saul left unfinished is finished by his own family, five hundred years later.", more: { about: "how it is remembered now", telling: ["On the Sabbath before the feast of Purim, Jews read the Torah’s words about Amalek in the synagogue, and then this chapter about Saul. On Purim itself they read the Book of Esther. At every mention of Haman, children make as much noise as they can, to drown out his name.", "The Book of Esther also has a quiet answer to Saul. When the Jews win, they take none of their enemies’ goods. It says so three times.", "And the Talmud has one more surprise. Some of Haman’s descendants, it says, studied Torah in the town of Bnei Brak."], cites: ["mishnah|Megillah 3:4", "talmud-bavli|Megillah 30a:24", "esth|Esth 9:10", "esth|Esth 9:15-16", "talmud-bavli|Gittin 57b:7"] } }
+      - { voice: scholars, teller: scholars, title: Was it a sacrifice?, text: "Samuel kills Agag “before the Lord,” at a holy place. Some scholars have called it a human sacrifice. Philip Stern, who studied such killings, says no. The words used for sacrifice are not there. Samuel gives his reason, and it is justice: you made mothers childless. The killing is terrible, but it is an execution.", cites: [stern-1991, "1sam|1 Sam 15:33"], matters: "It is the only place in the chapter that blames an Amalekite for something he himself has done.", more: { about: "a law that offered peace first", telling: ["Maimonides was a rabbi and a doctor in Egypt in the 1100s. In his great code of law he wrote that no war may begin before peace has been offered. That holds even for the war against Amalek. If they agree to live by a few basic laws, and to pay tribute, nobody may touch them.", "That is not what Samuel says in this chapter. Another great rabbi of the time objected. The Israeli philosopher Avi Sagi calls the ruling a revolution."], cites: ["maimonides-kings|6.1-4", sagi-1994] } }
+    brief:
+      - { teller: neighbors, text: "Mesha does not say what happened to Israel’s leaders. His stone names no victims, only numbers.", cites: ["mesha-stele|lines 14-18"] }
+      - { teller: christian-readers, text: "The preacher Paul, in the Book of Acts, passes over all this. God removed Saul, he says, and raised up David.", cites: ["acts|Acts 13:21-22"] }
+retellings:
+  - voice: neighbors
+    from: Moab
+    title: The other side of the border
+    same: "A king is sent by his god against a town. He kills everyone in it, and gives what is valuable to the god."
+    different: "Mesha is proud, and the dead are Israelites. Nobody on his stone asks a question or makes a mistake."
+    cites: ["mesha-stele|lines 14-18"]
+  - voice: jewish
+    title: Saul’s question
+    same: "Josephus and the rabbis agree that Saul should have obeyed."
+    different: "Josephus says that a handsome face made him weak. The rabbis let him ask what the children had done. They follow the story on to Haman, and one great rabbi rules that peace must come first."
+    cites: ["josephus-antiquities|6.7.2", "talmud-bavli|Yoma 22b:8-9", "maimonides-kings|6.1-4"]
+  - voice: christian
+    title: What God really wants
+    same: "They keep the lesson that sacrifice is not enough."
+    different: "The Gospels put mercy where Samuel put obeying. Augustine asks how God could be sorry, and reads the torn robe as a sign of Christ."
+    cites: ["matthew|Matt 9:13", "augustine-city-of-god|17.7"]
+  - voice: scholars
+    title: Moab’s stone and a hard text
+    same: "They read the same chapter."
+    different: "They set it beside the stone of Mesha. They ask if the war ever happened, and how readers have lived with the command."
+    cites: [stern-1991, sagi-1994]
+compare:
+  texts:
+    - { voice: torah, name: The Hebrew Bible }
+    - { voice: jewish, name: Josephus }
+    - { voice: jewish, name: The Talmud }
+    - { voice: neighbors, from: Moab, name: Mesha’s stone }
+  rows:
+    - label: Who gives the order
+      cells:
+        - { text: "God, through Samuel, for an attack long ago", cites: ["1sam|1 Sam 15:1-3"] }
+        - { text: "The same", cites: ["josephus-antiquities|6.7.1"] }
+        - { text: "God. But Saul argues with him.", cites: ["talmud-bavli|Yoma 22b:8-9"] }
+        - { text: "The god Chemosh: go, take Nebo from Israel", cites: ["mesha-stele|lines 14-18"] }
+    - label: Who and what is spared
+      cells:
+        - { text: "King Agag and the best animals", cites: ["1sam|1 Sam 15:9"] }
+        - { text: "Agag, because he is tall and beautiful, and the animals", cites: ["josephus-antiquities|6.7.2"] }
+        - { text: "Agag. From him, in the end, comes Haman.", cites: ["talmud-bavli|Megillah 13a:1"] }
+        - { text: "Nobody. The holy vessels go to Chemosh.", cites: ["mesha-stele|lines 14-18"] }
+    - label: What is wrong with that
+      cells:
+        - { text: "Saul did not obey.", cites: ["1sam|1 Sam 15:22-23"] }
+        - { text: "He gave way to his feelings at the wrong time.", cites: ["josephus-antiquities|6.7.2"] }
+        - { text: "He tried to be more righteous than God.", cites: ["talmud-bavli|Yoma 22b:9"] }
+        - { text: "Nothing. The king is proud of it.", cites: ["mesha-stele|lines 14-18"] }
+    - label: How Agag dies
+      cells:
+        - { text: "Samuel kills him himself.", cites: ["1sam|1 Sam 15:33"] }
+        - { text: "Samuel orders it.", cites: ["josephus-antiquities|6.7.5"] }
+        - { text: "Too late", cites: ["talmud-bavli|Megillah 13a:1"] }
+        - { text: "The stone has no such scene.", cites: ["mesha-stele|lines 14-18"] }
+fuller:
+  teller: rabbis
+  voice: jewish
+  title: "Saul’s argument, and what came of it"
+  intro: "The rabbis told this story in pieces, in different parts of the Talmud and in a collection on the Book of Ecclesiastes. Put together, it runs from a valley in the desert to the feast of Purim."
+  parts:
+    - { title: "In the valley", text: "Saul hears the order, and he argues. If one person is found murdered, the Torah tells the town to bring a young cow to a valley, to make up for that one life. What about all of these lives? If the men have sinned, what have the animals done? If the grown people have sinned, what have the children done?", cites: ["talmud-bavli|Yoma 22b:8-9"] }
+    - { title: "The first voice", text: "A voice comes from heaven. Do not be too righteous. God made these people, and you are not kinder than he is.", cites: ["talmud-bavli|Yoma 22b:9", "kohelet-rabbah|7:16"] }
+    - { title: "The delay", text: "Saul goes to war. But he does not kill Agag at once. In the time that this takes, a family line goes on, and at the end of it is Haman.", cites: ["talmud-bavli|Megillah 13a:1"] }
+    - { title: "The second voice", text: "Later Saul hates David. The priests of the town of Nob have given David bread. Saul has them killed, with their women, children and animals. Now he does not argue at all. The voice comes again. Do not be too wicked.", cites: ["talmud-bavli|Yoma 22b:9", "1sam|1 Sam 21:6-7"] }
+    - { title: "Haman", text: "Hundreds of years later Haman comes to power in Persia, and plans to kill all the Jews. He is stopped by Mordecai and Queen Esther, from Saul’s own tribe.", cites: ["talmud-bavli|Megillah 13a:1", "talmud-bavli|Megillah 13b:6", "esth|Esth 3:1"] }
+    - { title: "The last word", text: "Esther asks the rabbis to write her story down. They are not sure that they may, because the Bible has already spoken of Amalek. In the end they find a verse that lets them. And the Talmud adds that some of Haman’s own descendants became students of the Torah.", cites: ["talmud-bavli|Megillah 7a:4-5", "talmud-bavli|Gittin 57b:7"] }
+debates:
+  - question: "Does God change his mind?"
+    short: "Verse 11 says yes, verse 29 says no, and verse 35 says yes again."
+    sides:
+      - { voice: christian, teller: christian-readers, title: "No, only our words do", text: "Augustine says that the Bible speaks of God in human words. God is said to be sorry when things on earth are about to change.", cites: ["augustine-city-of-god|17.7"] }
+      - { voice: jewish, teller: rabbis, title: "Not about this", text: "Rashi reads verse 29 as an answer to Saul. It is too late to say sorry. God has promised the kingdom to someone else, and he will not break that promise.", cites: ["rashi|I Samuel 15:29"] }
+      - { voice: scholars, teller: scholars, title: "Yes, and somebody did not like it", text: "Many scholars think that verse 29 was added by a reader who could not accept that God might be sorry.", cites: [mccarter-1980, "1sam|1 Sam 15:29"] }
+  - question: "How can anyone read the command to kill everyone?"
+    short: "Readers have asked since ancient times, and have not agreed."
+    sides:
+      - { voice: jewish, teller: rabbis, title: "God knows better than we do", text: "The voice in the Talmud tells Saul not to be more righteous than God. But the Talmud also lets him ask, and gives him strong reasons.", cites: ["talmud-bavli|Yoma 22b:8-9"] }
+      - { voice: jewish, teller: rabbis, title: "Peace must be offered first", text: "Maimonides rules that even Amalek must be offered peace. Only those who refuse it may be fought.", cites: ["maimonides-kings|6.1-4"] }
+      - { voice: scholars, teller: scholars, title: "As a picture of evil", text: "Avi Sagi shows that some Jewish teachers read Amalek as a sign for cruelty and brute force. The command is then to fight those things, and not a people.", cites: [sagi-1994] }
+      - { voice: scholars, teller: scholars, title: "As a text of its time", text: "Mesha’s stone shows that other kings said the same of their gods. The writer shared an idea about war that most people today find wrong.", cites: [stern-1991, "mesha-stele|lines 14-18"] }
+remember:
+  - "Saul loses his throne for keeping the best of what he was told to destroy."
+  - "Readers have been troubled by this command since ancient times. The Talmud gives the question to Saul himself."
+  - "One chapter says that God is sorry, and that God is never sorry. Both lines were kept."
+check:
+  - { q: "How does Samuel know that Saul has not done what he was told?", a: "God has told him in the night. And he can hear the sheep." }
+  - { q: "What does the stone of King Mesha show?", a: "A king of Moab said that he had killed a whole Israelite town for his god. So the idea was not only Israel’s." }
+  - { q: "What does Haman have to do with Saul?", a: "The Book of Esther calls Haman “the Agagite.” The rabbis said that he came from King Agag, whom Saul had spared." }
+next: "Samuel is still grieving for Saul when God sends him to Bethlehem. There, among the sons of a farmer named Jesse, he will find the next king. Nobody thinks of the youngest, who is out with the sheep."

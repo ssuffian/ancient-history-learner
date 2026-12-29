@@ -26,3 +26,9 @@
 - { id: jerusalem, name: Jerusalem, lat: 31.776, lng: 35.234, note: "David brings Goliath’s head here. Years later he captures the city and makes it his capital.", cites: ["1sam|1 Sam 17:54", "2sam|2 Sam 5:6-7"] }
 - { id: gibeah, name: Gibeah, lat: 31.824, lng: 35.231, note: "King Saul’s home town. It is usually placed on a hill just north of Jerusalem.", cites: ["1sam|1 Sam 10:26"] }
 - { id: qeiyafa, name: Khirbet Qeiyafa, voice: scholars, lat: 31.696, lng: 34.957, note: "Ruins of a walled town above the Valley of Elah, from about 1000 BCE.", cites: [garfinkel-2015-qeiyafa] }
+- { id: ramah, name: Ramah, lat: 31.85, lng: 35.232, note: "The home town of the prophet Samuel, usually placed at er-Ram, north of Jerusalem.", cites: ["1sam|1 Sam 7:17"] }
+- { id: mizpah, name: Mizpah, lat: 31.885, lng: 35.216, note: "The town north of Jerusalem where Saul was chosen by lot. It is usually placed at Tell en-Nasbeh.", cites: ["1sam|1 Sam 10:17"] }
+- { id: jabesh-gilead, name: Jabesh-gilead, lat: 32.41, lng: 35.68, note: "An Israelite town east of the Jordan River. Its exact place is not certain.", cites: ["1sam|1 Sam 11:1"] }
+- { id: gilgal, name: Gilgal, note: "An old holy place near Jericho, in the Jordan valley. Its exact place is lost.", cites: ["1sam|1 Sam 11:14-15"], candidates: [ { name: Near Jericho, lat: 31.87, lng: 35.48, note: "Joshua puts it on the east side of Jericho." } ] }
+- { id: michmash, name: Michmash, lat: 31.873, lng: 35.277, note: "A village beside a deep valley north of Jerusalem. The Arab village of Mukhmas still has the name.", cites: ["1sam|1 Sam 13:5", "eef-record-1919|14 February 1918"] }
+- { id: amalek-land, name: Land of the Amalekites, lat: 30.9, lng: 34.6, note: "The dry country south of Judah, toward Egypt, where the Bible places the Amalekites. The dot marks the region and not a town.", cites: ["num|Num 13:29", "1sam|1 Sam 15:7"] }

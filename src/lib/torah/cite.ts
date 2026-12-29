@@ -103,6 +103,8 @@ const SHORT: Record<string, string> = {
   "kings-chart": "Dates of the kings of Judah", "hashemite-court": "Royal Hashemite Court of Jordan", "history-files-hashemites": "The History Files, on the Hashemites",
   "akdn-2025": "Aga Khan Development Network, 2025", "iis-imamat": "Institute of Ismaili Studies", "dawn-2025": "Dawn newspaper, 2025", "babylonian-chronicle": "Babylonian Chronicle", "sennacherib-prism": "Sennacherib’s Prism",
   westcar: "Westcar Papyrus", "rekhmire-tomb": "Tomb of Rekhmire", "shasu-lists": "Shasu lists", idrimi: "Statue of Idrimi", iphigenia: "The Iphigenia stories",
+  "paine-1776": "Thomas Paine, Common Sense,", "james-i-1598": "King James, The Trew Law of Free Monarchies,", "augustine-city-of-god": "Augustine, City of God", "gilbert-1923": "Gilbert, The Romance of the Last Crusade,",
+  "eef-record-1919": "British army record,", "maimonides-kings": "Maimonides, Laws of Kings", "kohelet-rabbah": "Ecclesiastes Rabbah", "sumerian-king-list": "Sumerian King List,", "wellhausen-1885": "Wellhausen, Prolegomena,", "macalister-1912": "Macalister, The Excavation of Gezer,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { StoryTimes } from "@/components/torah/StoryTimes";
-import { TimelineTabs } from "@/components/torah/TimelineTabs";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { torahPageData } from "@/lib/torah/page-data";
 import { storyTimes } from "@/lib/torah/story-times";
@@ -10,8 +9,7 @@ export const metadata: Metadata = { title: "Story timeline", description: "Every
 export default async function StoryTimelinePage() {
   const { torah, kb, sources } = await torahPageData();
   return (
-    <TorahPage title="Story timeline" intro="When each story takes place, and when it was probably written. The two can be more than a thousand years apart." filter={false}>
-      <TimelineTabs on="stories" />
+    <TorahPage title="Story timeline" intro="When each story takes place, and when it was probably written. The two can be more than a thousand years apart." tab="/timeline/stories" filter={false}>
       <StoryTimes groups={storyTimes(torah, kb)} sources={sources} />
     </TorahPage>
   );

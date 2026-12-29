@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { WhenWhereFor } from "@/components/torah/WhenWhereFor";
 
-export const metadata: Metadata = { title: "When & where", description: "Where each story happens, who was alive, and what else was going on, up to 70 CE." };
+export const metadata: Metadata = { title: "Periods", description: "The history behind the Bible in ten periods, up to 70 CE: what happened, who was around, and where." };
 
 export default function WhenWherePage() {
   return <WhenWhereFor />;

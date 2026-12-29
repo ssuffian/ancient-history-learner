@@ -10,7 +10,7 @@ export default async function RabbisPage() {
   const { torah, sources } = await torahPageData();
   const people = torah.rabbis ?? [];
   return (
-    <TeachersPage on="rabbis" title="The chain of the rabbis" intro="Rabbis are the teachers of Jewish law and life. They say that their teaching goes back to Moses, from teacher to student. This is that chain.">
+    <TeachersPage on="/rabbis" title="The chain of the rabbis" intro="Rabbis are the teachers of Jewish law and life. They say that their teaching goes back to Moses, from teacher to student. This is that chain.">
       <div className="max-w-2xl space-y-3 leading-relaxed">
         <p>The words above each name say what links that person to the one before. Tap a name to read more.</p>
         <ul aria-label="Key" className="space-y-2 text-sm">

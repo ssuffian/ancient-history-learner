@@ -40,6 +40,7 @@ export default async function TreeLayout({ children }: { children: ReactNode }) 
   return (
     <TorahPage title="Family tree" intro="The Torah is one family’s story, from Adam to Moses. The tree here goes on to King David and his sons. Choose a name to move through it.">
       {children}
+      <p><Link href="/timeline" className="text-lapis underline underline-offset-2">See everyone together on the timeline</Link></p>
       <RelationFinder people={people} />
       <Line id="moses-line" title={`Adam to Moses in ${adam.length} generations`} line={adam} />
       <Line id="david-line" title={`Judah to King David in ${kings.length} generations`} line={kings}>

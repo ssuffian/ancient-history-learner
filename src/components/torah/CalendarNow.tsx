@@ -24,14 +24,13 @@ export function CalendarNow({ built, calendar, portions, holidays, podcasts }: C
   const portion = (id: string) => portions.find((p) => p.id === id)!;
   const holiday = (id: string) => holidays.find((h) => h.id === id)!;
   const now = thisWeek(calendar, day);
-  const ahead = weeksAfter(calendar, now.sabbath, 8);
-  const soon = holidaysFrom(calendar, day).slice(0, 5);
+  const next = holidaysFrom(calendar, day)[0];
   return (
     <>
       <section aria-labelledby="week" className="space-y-6">
         <div className="space-y-1">
           <h2 id="week" className={H2}>This week</h2>
-          <p className="text-foreground/70">For the Sabbath of {longDate(now.sabbath)}</p>
+          <p className="max-w-2xl leading-relaxed text-foreground/75">Each week Jews read the next part of the Torah, the first five books of the Bible, aloud in synagogue. This one is for {longDate(now.sabbath)}.</p>
         </div>
         {now.week ? (
           <>
@@ -58,43 +57,32 @@ export function CalendarNow({ built, calendar, portions, holidays, podcasts }: C
         ) : now.holiday ? (
           <p className="max-w-2xl font-prose text-xl leading-relaxed">The weekly portion waits for <Link href={`/holidays/${now.holiday.holiday}`} className={LINK}>{holiday(now.holiday.holiday).name}</Link>, which has readings of its own.</p>
         ) : <p>No reading is listed for this week.</p>}
+        {next && (
+          <p className="max-w-2xl leading-relaxed"><strong className="font-semibold">{next.start <= day ? "Holiday now" : "Next holiday"}:</strong> <Link href={`/holidays/${next.holiday}`} className={`${LINK} font-medium`}>{holiday(next.holiday).name}</Link>{next.start > day && `, ${inDays(daysBetween(day, next.start))}`}. {holiday(next.holiday).line} {{ christian: "It is on ", jewish: "It starts at ", islamic: "It starts " }[holiday(next.holiday).faith]}{startsOn(next.start, holiday(next.holiday).faith)}. <a href="#months" className={LINK}>All the holidays</a></p>
+        )}
       </section>
 
       <Podcasts episodes={podcastsFor({ podcasts }, now.week ? { portions: now.week.portions } : { holidays: now.holiday ? [now.holiday.holiday] : [] })} />
-
-      <section aria-labelledby="holidays" className="space-y-4">
-        <h2 id="holidays" className={H2}>Holidays coming up</h2>
-        <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
-          {soon.map((h) => {
-            const x = holiday(h.holiday);
-            return (
-              <li key={`${h.holiday}${h.start}`} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[15rem_minmax(0,1fr)]">
-                <div>
-                  <h3 className="font-display text-xl font-semibold"><Link href={`/holidays/${x.id}`} className="text-lapis hover:underline">{x.name}</Link></h3>
-                  <p className="text-sm text-foreground/70">{inDays(daysBetween(day, h.start))}</p>
-                </div>
-                <div className="space-y-1">
-                  <p className="font-prose text-lg leading-snug">{x.line}</p>
-                  <p className="text-sm text-foreground/70">{{ christian: "", jewish: "Starts at ", islamic: "Starts " }[x.faith]}{startsOn(h.start, x.faith)}.{h.who && ` ${h.who}.`}</p>
-                </div>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
-      <section aria-labelledby="ahead" className="space-y-4">
-        <h2 id="ahead" className={H2}>The weeks ahead</h2>
-        <ol className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
-          {ahead.map((w) => (
-            <li key={w.date} className="grid gap-x-8 gap-y-1 py-3 sm:grid-cols-[5rem_10rem_minmax(0,1fr)]">
-              <span className="text-foreground/70">{shortDate(w.date)}</span>
-              <span className="flex flex-wrap gap-x-3">{w.portions.map(portion).map((p) => <Link key={p.id} href={`/calendar/${p.id}`} className={`${LINK} font-medium`}>{p.name}</Link>)}</span>
-              <span className="text-foreground/85">{w.portions.map((id) => portion(id).line).join(" ")}</span>
-            </li>
-          ))}
-        </ol>
-      </section>
     </>
+  );
+}
+
+/** The next eight weekly readings. */
+export function WeeksAhead({ built, calendar, portions }: Pick<CalendarData, "built" | "calendar" | "portions">) {
+  const portion = (id: string) => portions.find((p) => p.id === id)!;
+  const ahead = weeksAfter(calendar, thisWeek(calendar, useToday(built)).sabbath, 8);
+  return (
+    <section aria-labelledby="ahead" className="space-y-4">
+      <h2 id="ahead" className={H2}>Weekly readings coming up</h2>
+      <ol className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
+        {ahead.map((w) => (
+          <li key={w.date} className="grid gap-x-8 gap-y-1 py-3 sm:grid-cols-[5rem_10rem_minmax(0,1fr)]">
+            <span className="text-foreground/70">{shortDate(w.date)}</span>
+            <span className="flex flex-wrap gap-x-3">{w.portions.map(portion).map((p) => <Link key={p.id} href={`/calendar/${p.id}`} className={`${LINK} font-medium`}>{p.name}</Link>)}</span>
+            <span className="text-foreground/85">{w.portions.map((id) => portion(id).line).join(" ")}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }

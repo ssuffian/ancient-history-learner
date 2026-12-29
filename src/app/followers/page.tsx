@@ -12,7 +12,7 @@ export default async function FollowersPage() {
   const { torah, sources } = await torahPageData();
   const people = torah.followers ?? [];
   return (
-    <TeachersPage on="followers" title="The followers of Jesus" intro="Jesus left no writings. What he taught passed from person to person, and this tree shows who was linked to whom.">
+    <TeachersPage on="/followers" title="The followers of Jesus" intro="Jesus left no writings. What he taught passed from person to person, and this tree shows who was linked to whom.">
       <div className="max-w-2xl space-y-3 leading-relaxed">
         <p>The words above each name say what links that person to the one before. Tap a name to read more.</p>
         <ul aria-label="Key" className="space-y-2 text-sm">

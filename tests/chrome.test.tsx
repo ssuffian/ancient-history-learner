@@ -30,19 +30,19 @@ describe("Breadcrumbs", () => {
     expect(renderToStaticMarkup(<Breadcrumbs items={[]} />)).toBe("");
   });
 
-  it("entity trail with an era: Home › When & where › <Era> › <Entity>", () => {
+  it("entity trail with an era: Home › Periods › <Era> › <Entity>", () => {
     const era: EraRef = { id: "united-monarchy", title: "United Monarchy", dating: "anchored" };
     const crumbs = entityCrumbs("David", era);
-    expect(crumbs.map((c) => c.label)).toEqual(["Home", "When & where", "United Monarchy", "David"]);
+    expect(crumbs.map((c) => c.label)).toEqual(["Home", "Periods", "United Monarchy", "David"]);
     expect(crumbs[1].href).toBe("/when-where");
     expect(crumbs[2].href).toBe("/when-where/united-monarchy");
     // Last crumb (the entity) is unlinked.
     expect(crumbs[3].href).toBeUndefined();
   });
 
-  it("entity trail without an era: Home › When & where › <Entity>", () => {
+  it("entity trail without an era: Home › Periods › <Entity>", () => {
     const crumbs = entityCrumbs("Melchizedek");
-    expect(crumbs.map((c) => c.label)).toEqual(["Home", "When & where", "Melchizedek"]);
+    expect(crumbs.map((c) => c.label)).toEqual(["Home", "Periods", "Melchizedek"]);
     expect(crumbs[1].href).toBe("/when-where");
   });
 

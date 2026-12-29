@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { Suspense, useEffect } from "react";
 import { FILTERS } from "@/lib/torah/voices";
@@ -21,7 +22,7 @@ export function VoiceSwitch({ className, text = "Torah" }: { className?: string;
   return (
     <div role="group" aria-label="Who’s telling it?" className={cn("space-y-2", className)}>
       <Suspense><VoiceInUrl /></Suspense>
-      <p className="eyebrow">Who’s telling it?</p>
+      <p className="flex flex-wrap items-baseline gap-x-3"><span className="eyebrow">Who’s telling it?</span> <Link href="/tellers" className="text-sm text-lapis underline underline-offset-2">What do these mean?</Link></p>
       <div className="flex flex-wrap gap-1.5">
         {FILTERS.map(({ id, label }) => {
           const on = voice === id;

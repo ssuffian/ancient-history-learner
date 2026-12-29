@@ -12,7 +12,7 @@ export interface Crumb {
 
 /**
  * A small, plain breadcrumb trail at the top of a page — real links back up the
- * hierarchy (Home › When & where › <Period> › <Entity>). The final crumb is the current
+ * hierarchy (Home › Periods › <Period> › <Entity>). The final crumb is the current
  * page and is not a link. Renders nothing for an empty trail.
  */
 export function Breadcrumbs({ items, className }: { items: Crumb[]; className?: string }) {
@@ -49,22 +49,22 @@ export function Breadcrumbs({ items, className }: { items: Crumb[]; className?: 
 }
 
 /**
- * Trail for an entity profile: `Home › When & where › <primary era> › <name>`, or
- * `Home › When & where › <name>` when the entity belongs to no era. `primaryEra` is
+ * Trail for an entity profile: `Home › Periods › <primary era> › <name>`, or
+ * `Home › Periods › <name>` when the entity belongs to no era. `primaryEra` is
  * the entity's primary membership (lowest era `order`), e.g. `profile.eras[0]`.
  */
 export function entityCrumbs(name: string, primaryEra?: EraRef): Crumb[] {
   if (primaryEra) {
     return [
       { label: "Home", href: "/" },
-      { label: "When & where", href: "/when-where" },
+      { label: "Periods", href: "/when-where" },
       { label: primaryEra.title, href: `/when-where/${primaryEra.id}` },
       { label: name },
     ];
   }
   return [
     { label: "Home", href: "/" },
-    { label: "When & where", href: "/when-where" },
+    { label: "Periods", href: "/when-where" },
     { label: name },
   ];
 }

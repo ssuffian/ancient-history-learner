@@ -26,7 +26,7 @@ export default async function CompanionsPage() {
   const group = (g: Follower["group"]) => people.filter((p) => p.group === g);
   const muhammad = people[0];
   return (
-    <TeachersPage on="companions" title="Muhammad’s companions" intro="The people around the prophet of Islam: who they were, who led after him, and who passed on his words.">
+    <TeachersPage on="/companions" title="Muhammad’s companions" intro="The people around the prophet of Islam: who they were, who led after him, and who passed on his words.">
       <div className="max-w-2xl space-y-3 leading-relaxed">
         <p>The words above each name say what links that person to the one before. Tap a name to read more.</p>
         <p>Most of what is known about these people comes from Muslim books written 100 to 250 years after Muhammad. Historians agree on the main people and events, and debate many of the details.</p>

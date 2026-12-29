@@ -48,7 +48,7 @@ export default async function PlacesPage() {
   ];
 
   return (
-    <TorahPage title="Places" intro="Who lived where, and when. Move through time to see peoples and empires come and go. Then tap a spot to see everyone who was ever there, and read who they were." filter={false}>
+    <TorahPage title="Places" intro="Who lived where, and when. Move through time to see peoples and empires come and go. Then tap a spot to see everyone who was ever there, and read who they were." tab="/places" filter={false}>
       <PlacesMap territories={territories} moments={moments} places={[...dots.values()]} sources={sources} titles={titles} about={about} />
 
       <section aria-labelledby="how" className="max-w-2xl space-y-4 border-t border-[var(--limestone-line)] pt-8 leading-relaxed text-foreground/85">

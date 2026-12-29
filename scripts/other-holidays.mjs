@@ -1,5 +1,6 @@
-// Works out the Christian and Muslim dates in content/torah/calendar.json ("others"), for the same years as the Jewish ones.
+// Works out the Christian and Muslim dates, and Lag BaOmer, in content/torah/calendar.json ("others"), for the same years as the Jewish ones.
 // Usage: node scripts/other-holidays.mjs
+// Lag BaOmer: 18 Iyar in the Hebrew calendar, which Node knows.
 // Easter: the usual rules for the Gregorian and Julian calendars. Muslim days: the Umm al-Qura calendar of Saudi Arabia, which Node knows.
 import fs from "node:fs";
 
@@ -32,10 +33,13 @@ for (let y = first; y <= last; y++) {
   else { add("easter", west(y), west(y), "For Catholic and Protestant churches"); add("easter", east(y), east(y), "For most eastern churches"); }
 }
 const hijri = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura", { day: "numeric", month: "numeric", timeZone: "UTC" });
+const hebrew = new Intl.DateTimeFormat("en-u-ca-hebrew", { day: "numeric", month: "long", timeZone: "UTC" });
 let ramadan;
 for (let t = Date.UTC(first, 0, 1); t <= Date.UTC(last + 1, 1, 28); t += DAY) {
   const p = Object.fromEntries(hijri.formatToParts(t).map((x) => [x.type, x.value]));
   const at = `${p.month}/${p.day}`;
+  const jewish = Object.fromEntries(hebrew.formatToParts(t).map((x) => [x.type, x.value]));
+  if (jewish.month === "Iyar" && jewish.day === "18") add("lag-baomer", t, t);
   if (at === "9/1") ramadan = t;
   if (at === "10/1" && ramadan) add("ramadan", ramadan, t);
   if (at === "12/10") add("eid-al-adha", t, t + 3 * DAY);

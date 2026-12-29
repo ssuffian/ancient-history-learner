@@ -14,8 +14,9 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const { torah, kb } = await torahPageData();
-  const title = kb.eras.get(id)?.era.title ?? torah.stories.find((s) => s.id === id)?.title;
-  return title ? { title: `${title}: when & where` } : {};
+  const period = kb.eras.get(id)?.era.title;
+  const story = torah.stories.find((s) => s.id === id)?.title;
+  return period ? { title: period } : story ? { title: `${story}: where and when` } : {};
 }
 
 export default async function WhenWhereIdPage({ params }: Props) {

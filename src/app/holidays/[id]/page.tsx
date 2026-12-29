@@ -169,7 +169,7 @@ export default async function HolidayPage({ params }: Props) {
 
       <nav aria-label="More holidays" className={`flex flex-wrap justify-between gap-x-8 gap-y-2 border-t ${LINE} pt-6`}>
         {at > 0 && <Link href={`/holidays/${alike[at - 1].id}`} className={LINK}>Before: {alike[at - 1].name}</Link>}
-        <Link href="/holidays" className={LINK}>All holidays</Link>
+        <Link href="/calendar#months" className={LINK}>All holidays on the calendar</Link>
         {at < alike.length - 1 && <Link href={`/holidays/${alike[at + 1].id}`} className={LINK}>Next: {alike[at + 1].name}</Link>}
       </nav>
     </TorahPage>

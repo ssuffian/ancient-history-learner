@@ -3,25 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search } from "lucide-react";
-import { TEACHER_TABS } from "@/lib/torah/teacher-tabs";
+import { inSection, SECTIONS } from "@/lib/torah/sections";
 import { cn } from "@/lib/utils";
-
-/** `also`: other pages that belong to the same menu item. */
-const NAV: { href: string; label: string; also?: string[] }[] = [
-  { href: "/stories", label: "Stories" },
-  { href: "/holidays", label: "Holidays" },
-  { href: "/calendar", label: "Calendar" },
-  { href: "/timeline", label: "Timeline" },
-  { href: "/places", label: "Places" },
-  { href: "/tree", label: "Family tree" },
-  { href: TEACHER_TABS[0].href, label: "Teachers and followers", also: TEACHER_TABS.map((t) => t.href) },
-  { href: "/when-where", label: "When & where" },
-  { href: "/names", label: "Names" },
-  { href: "/neighbors", label: "Neighbors" },
-  { href: "/questions", label: "Questions" },
-  { href: "/tellers", label: "The tellers" },
-  { href: "/glossary", label: "Glossary" },
-];
 
 /** Ask the always-mounted SearchPalette (in the root layout) to open. */
 function openSearch() {
@@ -42,9 +25,8 @@ export function SiteHeader() {
         </Link>
         <div className="flex flex-wrap items-baseline gap-x-5 gap-y-1">
           <nav aria-label="Primary" className="flex flex-wrap items-baseline gap-x-5 gap-y-1 text-sm">
-            {NAV.map((item) => {
-              const active =
-                [item.href, ...(item.also ?? [])].some((href) => pathname === href || pathname.startsWith(`${href}/`));
+            {SECTIONS.map((item) => {
+              const active = inSection(item, pathname);
               return (
                 <Link
                   key={item.href}

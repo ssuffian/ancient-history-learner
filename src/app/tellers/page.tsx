@@ -6,12 +6,12 @@ import { VoiceMark } from "@/components/torah/VoiceMark";
 import { Words } from "@/components/torah/Words";
 import { torahPageData } from "@/lib/torah/page-data";
 
-export const metadata: Metadata = { title: "The tellers", description: "The six voices behind the filter." };
+export const metadata: Metadata = { title: "The six voices", description: "The six kinds of sources that tell these stories: what they are, when they were written, and what they care about." };
 
 export default async function TellersPage() {
   const { torah, sources } = await torahPageData();
   return (
-    <TorahPage title="The tellers" intro="Six voices tell or test these stories. Each has its own texts, its own time, and its own concerns." filter={false}>
+    <TorahPage title="The six voices" intro="Every story here is told by more than one kind of source. We sort them into six, and call them voices. The buttons under “Who’s telling it?” let you hear one at a time." tab="/tellers" filter={false}>
       <ul className="space-y-12">
         {torah.tellers.map((t) => (
           <li key={t.voice} className="grid gap-x-10 gap-y-4 border-t border-[var(--limestone-line)] pt-6 lg:grid-cols-[14rem_minmax(0,1fr)]">

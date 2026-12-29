@@ -3,7 +3,6 @@ import Link from "next/link";
 import { RelationFinder } from "@/components/torah/FamilyTree";
 import { TimelineChart } from "@/components/torah/TimelineChart";
 import { TimelineList } from "@/components/torah/TimelineList";
-import { TimelineTabs } from "@/components/torah/TimelineTabs";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { Words } from "@/components/torah/Words";
 import { Cites } from "@/components/torah/Cites";
@@ -24,9 +23,10 @@ export default async function TimelinePage() {
     <TorahPage
       title="Timeline"
       intro="One family, from Adam to today. Each bar is a life. After Abraham the line splits in two: Isaac’s side leads to Moses, King David and Jesus, and Ishmael’s side leads to Muhammad."
+      tab="/timeline"
       filter={false}
     >
-      <TimelineTabs on="people" />
+      <p className="max-w-2xl leading-relaxed">To see one person at a time, with their parents and children, open the <Link href="/tree" className={link}>family tree</Link>.</p>
       <TimelineChart data={data} />
 
       <section aria-labelledby="how" className="space-y-6 border-t border-[var(--limestone-line)] pt-8">
@@ -58,10 +58,6 @@ export default async function TimelinePage() {
 
       <TimelineList data={data} />
       <RelationFinder people={torah.people} />
-
-      <p className="max-w-2xl leading-relaxed text-foreground/85">
-        For one person at a time, use the <Link href="/tree" className={link}>family tree</Link>. For maps, and what else was going on, use <Link href="/when-where" className={link}>When & where</Link>.
-      </p>
     </TorahPage>
   );
 }

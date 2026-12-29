@@ -66,7 +66,7 @@ describe("dates", () => {
     expect(on("easter", "2028")).toEqual(["2028-04-16"]);
     expect(on("ramadan", "2026")).toEqual(["2026-02-18"]);
     expect(on("eid-al-adha", "2026")).toEqual(["2026-05-27"]);
-    for (const h of torah.holidays.filter((x) => x.season !== undefined && x.id !== "lag-baomer")) expect(holidaysFrom(torah.calendar, "2027-01-01").some((d) => d.holiday === h.id), h.id).toBe(true);
+    for (const h of torah.holidays.filter((x) => x.season !== undefined)) expect(holidaysFrom(torah.calendar, "2027-01-01").some((d) => d.holiday === h.id), h.id).toBe(true);
     expect(startsOn("2027-01-07", "christian")).toBe("Thursday, January 7, 2027");
     expect(startsOn("2027-01-23", "jewish")).toBe("sundown on Friday, January 22, 2027");
     expect(startsOn("2027-02-08", "islamic")).toMatch(/^about sundown on Sunday, February 7, 2027\. The exact day/);

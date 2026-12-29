@@ -64,7 +64,7 @@ export function HomeNow({ built, calendar, portions, holidays }: Omit<CalendarDa
             );
           })}
         </ul>
-        <p><Link href="/holidays" className={LINK}>All the holidays</Link></p>
+        <p><Link href="/calendar#months" className={LINK}>All the holidays</Link></p>
       </section>
     </div>
   );

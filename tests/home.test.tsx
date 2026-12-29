@@ -2,6 +2,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanup, render, screen, within } from "@testing-library/react";
 import Home from "@/app/page";
+import { SECTIONS } from "@/lib/torah/sections";
 
 afterEach(() => { cleanup(); vi.useRealTimers(); });
 const at = async (day: string) => { vi.useFakeTimers({ toFake: ["Date"], now: new Date(`${day}T12:00:00`) }); render(await Home()); };
@@ -21,9 +22,9 @@ describe("the home page", () => {
     expect(screen.getByText(/None in the next month/)).toBeTruthy();
     expect(part("Holidays in the next month").getAllByRole("listitem")).toHaveLength(1);
   });
-  it("links to every page in the menu", async () => {
+  it("links to every page in the menu, and every tab", async () => {
     await at("2026-12-29");
     const links = part("Where to start").getAllByRole("link").map((a) => a.getAttribute("href"));
-    for (const href of ["/stories", "/holidays", "/timeline", "/timeline/stories", "/timeline/tellings", "/places", "/tree", "/rabbis", "/followers", "/companions", "/when-where", "/names", "/neighbors", "/questions", "/tellers", "/glossary"]) expect(links).toContain(href);
+    for (const href of SECTIONS.flatMap((s) => [s.href, ...(s.tabs ?? []).map((t) => t.href)])) expect(links).toContain(href);
   });
 });

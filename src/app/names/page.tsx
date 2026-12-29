@@ -18,7 +18,7 @@ const GROUPS = [
 export default async function NamesPage() {
   const { torah, sources } = await torahPageData();
   return (
-    <TorahPage title="Names" intro="Learn what a name means and you often have the story.">
+    <TorahPage title="Names" intro="Learn what a name means and you often have the story." tab="/names">
       <VoiceNote has={torah.names.flatMap((n) => [...n.forms.map((f) => f.voice), ...(n.scholars ? ["scholars" as const] : [])])} />
       {GROUPS.map((g) => (
         <section key={g.id} aria-labelledby={g.id} className="space-y-6">

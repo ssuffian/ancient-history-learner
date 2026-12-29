@@ -279,3 +279,10 @@
 - { term: "Ahimelech", match: ["Ahimelech"], text: "The chief priest at the town of Nob. He gave David bread and Goliath’s sword." }
 - { term: "Teraphim", match: ["teraphim"], text: "The Hebrew word for figures kept in a house, probably images of gods or of ancestors." }
 - { term: "Talut", match: ["Talut"], text: "The name of King Saul in the Qur’an and in Islamic stories." }
+- { term: "Zedekiah", match: ["Zedekiah"], text: "The last king of Judah, 597–586 BCE. The king of Babylon put him on the throne, and he rebelled." }
+- { term: "Jehoiachin", match: ["Jehoiachin"], text: "A young king of Judah who gave himself up to Babylon in 597 BCE. The Bible also calls him Jeconiah." }
+- { term: "Rabshakeh", match: ["Rabshakeh"], text: "The title of a high officer of the king of Assyria. The Bible uses it like a name." }
+- { term: "Nebuzaradan", match: ["Nebuzaradan"], text: "The Babylonian commander who burned Jerusalem and the Temple." }
+- { term: "Herodotus", match: ["Herodotus"], text: "A Greek writer of about 430 BCE, who traveled in Egypt and wrote down what he was told there." }
+- { term: "Ben Sira", match: ["Ben Sira"], text: "A Jewish teacher in Jerusalem, about 180 BCE. His book of advice is also called Sirach." }
+- { term: "Lamentations", match: ["Lamentations"], text: "A short book of the Hebrew Bible: five poems of mourning for Jerusalem after the Babylonians destroyed it." }

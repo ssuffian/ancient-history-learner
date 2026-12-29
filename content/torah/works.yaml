@@ -353,3 +353,48 @@
     - "A history of the world, from creation to the writer’s own time. Al-Tabari collected what earlier teachers had told, and named the person each report came from."
     - "The Qur’an gives the story of Saul, whom it calls Talut, in six verses. Al-Tabari adds much more: how Talut turned against David, and how he was sorry in the end. These are stories told by Muslims, and not part of the Qur’an."
   cites: ["tabari|Talut and David, the wineskin", "quran|Q 2:246-251"]
+- id: "sennacherib-records"
+  name: "Sennacherib’s own records"
+  who: "The scribes and artists of King Sennacherib of Assyria"
+  when: "About 700–689 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "Assyrian kings had their wars written down, year by year. Sennacherib’s scribes wrote his on clay prisms, blocks with six or eight sides, about as tall as a forearm. They were buried in the walls of buildings, for the gods and for later kings to read."
+    - "Several copies tell of his war in Judah in 701 BCE. The best known are now in museums in London, Chicago and Jerusalem."
+    - "His palace at Nineveh had carved stone pictures on its walls. One room showed a single event: how his army took the town of Lachish in Judah. The carvings are now in the British Museum in London."
+    - "The king paid for all of this, and it praises him. It does not say when something goes wrong."
+  cites: ["sennacherib-prism|the war on Hezekiah", "lachish-reliefs|the king’s caption"]
+- id: "herodotus"
+  name: "Herodotus’ Histories"
+  who: "A Greek traveler and writer"
+  when: "About 430 BCE"
+  about:
+    - "Herodotus came from a Greek city on the coast of what is now Turkey. He wrote a long book about the wars between the Greeks and Persia. He also wrote down what he was told about many other peoples."
+    - "One of its nine parts is about Egypt. Priests there told him stories of their old kings. One of them is about Sennacherib. By then the events were more than 250 years in the past."
+  cites: ["herodotus|2.141"]
+- id: "ben-sira"
+  name: "The Book of Ben Sira"
+  who: "A Jewish teacher in Jerusalem"
+  when: "About 180 BCE"
+  about:
+    - "Ben Sira taught young men in Jerusalem how to live wisely. His book ends with a long poem in praise of Israel’s great men, from Enoch and Noah to a high priest of his own time."
+    - "It is also called Sirach. It is in Catholic and Orthodox Bibles, but the rabbis did not put it in the Jewish Bible. They still quoted it."
+  cites: ["sirach|Sirach 48:17-21"]
+- id: "babylonian-records"
+  name: "Tablets from Babylon"
+  who: "Scribes in Babylon"
+  when: "About 600–550 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "The scribes of Babylon kept short notes, year by year, of what their kings did. Scholars call these tablets the Babylonian Chronicle. One of them has the capture of Jerusalem in 597 BCE."
+    - "Other tablets are plain lists from the palace. They say how much oil was given to people whom the king kept there. A king of Judah and his sons are on them."
+  cites: ["babylonian-chronicle|the seventh year", "jehoiachin-rations|the oil lists"]
+- id: "cyrus-cylinder"
+  name: "The Cyrus Cylinder"
+  who: "Cyrus, the Persian king who took Babylon"
+  when: "Soon after 539 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "A piece of clay shaped like a barrel, small enough to hold in two hands. It was buried under a building in Babylon, and found in 1879."
+    - "Cyrus tells the people of Babylon that their own god Marduk chose him. He says that he sent gods and people back to towns they had been taken from. It does not mention Judah."
+  cites: ["cyrus-cylinder|the entry into Babylon", "cyrus-cylinder|the gods sent home"]

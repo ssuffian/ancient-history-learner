@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { StoryScene } from "@/lib/projections/types";
 import { YearChip } from "@/components/YearChip";
+import { Words } from "@/components/torah/Words";
 
 /**
  * One numbered scene of a story. The number is real information — scene order
@@ -55,7 +56,7 @@ export function SceneCard({ scene, number }: { scene: StoryScene; number: number
           </div>
 
           {summary && (
-            <p className="font-prose leading-relaxed text-foreground/80">{summary}</p>
+            <p className="font-prose leading-relaxed text-foreground/80"><Words text={summary} /></p>
           )}
 
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1 pt-1 text-sm">

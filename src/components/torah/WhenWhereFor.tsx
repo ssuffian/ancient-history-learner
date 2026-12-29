@@ -1,4 +1,4 @@
-import { MDXRemote } from "next-mdx-remote/rsc";
+import { Prose } from "@/components/torah/Prose";
 import { PeriodView } from "@/components/torah/PeriodView";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { WhenWhereView } from "@/components/torah/WhenWhere";
@@ -22,7 +22,7 @@ export async function WhenWhereFor({ id }: { id?: string }) {
     >
       <WhenWhereNav stories={torah.stories} periods={periods} story={period ? undefined : story.id} period={period?.id} />
       {period
-        ? <PeriodView period={period} essay={period.body && <MDXRemote source={period.body} />} />
+        ? <PeriodView period={period} essay={period.body && <Prose source={period.body} />} />
         : <WhenWhereView data={{ stories: torah.stories, people: torah.people, places: torah.places, sources }} storyId={story.id} />}
     </TorahPage>
   );

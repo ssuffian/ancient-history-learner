@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { MDXRemote } from "next-mdx-remote/rsc";
+import { Prose } from "@/components/torah/Prose";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import { buildProfile } from "@/lib/projections/build";
@@ -81,7 +81,7 @@ export default async function EventPage({ params }: { params: Promise<{ slug: st
           )}
           {profile.body && (
             <div className="prose-editorial">
-              <MDXRemote source={profile.body} />
+              <Prose source={profile.body} />
             </div>
           )}
           <ProfileStories stories={profile.stories} />

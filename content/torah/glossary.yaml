@@ -193,3 +193,76 @@
 - { term: "Adar", match: ["Adar"], text: "A month of the Jewish calendar, in February and March." }
 - { term: "Nisan", match: ["Nisan"], text: "A month of the Jewish calendar, in March and April." }
 - { term: "Av", match: ["Av"], text: "A month of the Jewish calendar, in July and August." }
+- { term: "YHWH", match: ["YHWH"], text: "The personal name of God in the Hebrew Bible, written with four letters. Jews traditionally do not say it aloud, and most Bibles print “the LORD.”" }
+- { term: "Ark of the covenant", match: ["ark of the covenant", "ark of God"], text: "The gold-covered chest that held the tablets of the law. It marked the presence of God. It is not Noah’s ark, and in Hebrew the two words are different." }
+- { term: "Ephod", match: ["ephod"], text: "A priest’s garment. The high priest’s held the sacred lots, so “bring the ephod” could mean: ask God." }
+- { term: "Urim", match: ["Urim"], text: "Sacred lots kept by the priest and used to get a yes or no from God. Nobody knows exactly how they worked." }
+- { term: "Herem", match: ["herem"], text: "“The ban”: giving a defeated enemy over to God by destroying everything, with nothing kept as loot." }
+- { term: "Holy of Holies", match: ["Holy of Holies"], text: "The innermost room of the Temple. Only the high priest went in, once a year, on Yom Kippur." }
+- { term: "Levant", match: ["Levant"], text: "The lands along the eastern end of the Mediterranean: today’s Syria, Lebanon, Israel, the Palestinian territories and Jordan." }
+- { term: "Bronze Age", match: ["Bronze Age"], text: "In this region, the time from about 3300 to 1200 BCE, before iron tools were common." }
+- { term: "Iron Age", match: ["Iron Age"], text: "In this region, the time from about 1200 to 586 BCE. It is the age of Israel’s kings." }
+- { term: "Judea", match: ["Judea"], text: "The Greek and Roman name for the land around Jerusalem, once the kingdom of Judah." }
+- { term: "Galilee", match: ["Galilee"], text: "The hilly country in the north of Israel, around the lake of the same name." }
+- { term: "Transjordan", match: ["Transjordan"], text: "The land east of the Jordan River, now the country of Jordan." }
+- { term: "Samaria", match: ["Samaria"], text: "The capital of the northern kingdom of Israel. Later the name was used for the hills around it." }
+- { term: "Shiloh", match: ["Shiloh"], text: "A town in the hills north of Jerusalem. It was Israel’s main place of worship before the Temple." }
+- { term: "Bethel", match: ["Bethel"], text: "A town north of Jerusalem with an old sanctuary. The name means “house of God.”" }
+- { term: "Gibeah", match: ["Gibeah"], text: "King Saul’s home town and capital, a little north of Jerusalem." }
+- { term: "Gilgal", match: ["Gilgal"], text: "An old place of worship near Jericho." }
+- { term: "Mizpah", match: ["Mizpah"], text: "A town north of Jerusalem where Israel’s tribes gathered. The name means “lookout.”" }
+- { term: "Ramah", match: ["Ramah"], text: "The home town of the prophet Samuel, north of Jerusalem." }
+- { term: "Michmash", match: ["Michmash"], text: "A village beside a deep gorge north of Jerusalem, where Jonathan raids a Philistine camp." }
+- { term: "Gath", match: ["Gath"], text: "One of the five Philistine cities, and the home of Goliath." }
+- { term: "Gilboa", match: ["Gilboa"], text: "The ridge above the Jezreel valley where King Saul and his sons die in battle." }
+- { term: "Jezreel", match: ["Jezreel"], text: "A wide, flat valley in the north of Israel, with the main road through the country. A royal town there has the same name." }
+- { term: "Endor", match: ["Endor"], text: "A village in the north where King Saul visits a medium the night before he dies." }
+- { term: "Jabesh-gilead", match: ["Jabesh-gilead", "Jabesh"], text: "An Israelite town east of the Jordan. Saul rescues it at the start of his reign, and its men bury him at the end." }
+- { term: "Beth-shan", match: ["Beth-shan"], text: "An old city where the Jezreel valley meets the Jordan valley." }
+- { term: "Carmel", match: ["Mount Carmel", "Carmel"], text: "A long mountain ridge by the sea, near modern Haifa." }
+- { term: "Lachish", match: ["Lachish"], text: "The second city of Judah, southwest of Jerusalem. The Assyrians destroyed it in 701 BCE." }
+- { term: "Hazor", match: ["Hazor"], text: "A large and very old Canaanite city in the far north of Israel." }
+- { term: "Jericho", match: ["Jericho"], text: "A town near the Jordan River and the Dead Sea, and one of the oldest in the world." }
+- { term: "Qumran", match: ["Qumran"], text: "The place by the Dead Sea where the Dead Sea Scrolls were found." }
+- { term: "Amarna", match: ["Amarna"], text: "The city that King Akhenaten built in Egypt. Letters from the rulers of Canaan, about 1350 BCE, were found there." }
+- { term: "Qarqar", match: ["Qarqar"], text: "A place in Syria where a group of kings, Ahab of Israel among them, fought Assyria in 853 BCE." }
+- { term: "Antioch", match: ["Antioch"], text: "The capital of the Seleucid kings, now Antakya in southern Turkey." }
+- { term: "Eli", match: ["Eli"], text: "The priest at Shiloh who brings up the prophet Samuel." }
+- { term: "Hophni", match: ["Hophni"], text: "A son of the priest Eli. He and his brother Phinehas die when the Philistines take the ark." }
+- { term: "Goliath", match: ["Goliath"], text: "The Philistine champion, a very tall man, whom David kills with a sling." }
+- { term: "Bathsheba", match: ["Bathsheba"], text: "The wife of Uriah, whom King David took for himself. She became the mother of King Solomon." }
+- { term: "Nathan", match: ["Nathan"], text: "A prophet at King David’s court, who tells him to his face that he has done wrong." }
+- { term: "Adonijah", match: ["Adonijah"], text: "A son of King David who expected to be the next king and lost to his half-brother Solomon." }
+- { term: "Zadok", match: ["Zadok"], text: "A priest of King David. His family held the high priesthood in Jerusalem for centuries." }
+- { term: "Abiathar", match: ["Abiathar"], text: "A priest of King David, from the family of Eli. King Solomon sent him away." }
+- { term: "Ish-bosheth", match: ["Ish-bosheth"], text: "A son of Saul who was king of the northern tribes for a short time after his father’s death." }
+- { term: "Elijah", match: ["Elijah"], text: "A prophet in the northern kingdom in the 800s BCE, and the great opponent of King Ahab and Queen Jezebel." }
+- { term: "Ahab", match: ["Ahab"], text: "King of the northern kingdom of Israel, about 870–850 BCE. He was powerful, and the Bible judges him harshly." }
+- { term: "Jezebel", match: ["Jezebel"], text: "A princess from Phoenicia who married King Ahab of Israel and promoted the worship of Baal." }
+- { term: "Omri", match: ["Omri"], text: "King of the northern kingdom of Israel in the early 800s BCE, and the father of Ahab. He founded Samaria." }
+- { term: "Jehu", match: ["Jehu"], text: "An army officer who killed the family of Ahab and became king of Israel, about 841 BCE." }
+- { term: "Hezekiah", match: ["Hezekiah"], text: "King of Judah about 700 BCE, when the Assyrians attacked." }
+- { term: "Sennacherib", match: ["Sennacherib"], text: "King of Assyria, 705–681 BCE. He attacked Judah in 701 BCE." }
+- { term: "Nebuchadnezzar", match: ["Nebuchadnezzar"], text: "King of Babylon, 605–562 BCE. He destroyed Jerusalem and the first Temple." }
+- { term: "Cyrus", match: ["Cyrus"], text: "The founder of the Persian empire. He took Babylon in 539 BCE and let the exiles go home." }
+- { term: "Ezra", match: ["Ezra"], text: "A priest and scribe who came from Babylon to Jerusalem in the 400s BCE and read the Torah to the people." }
+- { term: "Nehemiah", match: ["Nehemiah"], text: "A governor sent by the Persian king in the 400s BCE. He rebuilt the walls of Jerusalem." }
+- { term: "Second Isaiah", match: ["Second Isaiah"], text: "The scholars’ name for the prophet behind chapters 40 to 55 of the Book of Isaiah, writing near the end of the exile." }
+- { term: "Chronicler", match: ["Chronicler"], text: "The unknown writer of the Books of Chronicles, who retold the history of Israel’s kings in the 300s BCE or so." }
+- { term: "Seleucids", match: ["Seleucid", "Seleucids"], text: "The Greek kings who ruled Syria and much of the Near East after Alexander the Great." }
+- { term: "Ptolemies", match: ["Ptolemies", "Ptolemaic"], text: "The Greek kings who ruled Egypt after Alexander the Great, down to Cleopatra." }
+- { term: "Hasmoneans", match: ["Hasmonean", "Hasmoneans"], text: "The family of the Maccabees, who ruled Judea as high priests and kings until Rome took over." }
+- { term: "Hellenistic", match: ["Hellenistic", "Hellenization"], text: "To do with the spread of Greek language and customs after Alexander the Great." }
+- { term: "Idumeans", match: ["Idumean", "Idumeans"], text: "A people south of Judea, descended from the Edomites. The Hasmoneans made them become Jews." }
+- { term: "Mariamne", match: ["Mariamne"], text: "A Hasmonean princess and a wife of King Herod, who had her killed." }
+- { term: "Pompey", match: ["Pompey"], text: "The Roman general who took Jerusalem in 63 BCE." }
+- { term: "Antony", match: ["Mark Antony", "Antony"], text: "A Roman general who ruled the eastern half of the Roman world until 31 BCE." }
+- { term: "Octavian", match: ["Octavian", "Augustus"], text: "The first Roman emperor, who took the name Augustus. He ruled until 14 CE." }
+- { term: "Titus", match: ["Titus"], text: "The Roman commander who destroyed Jerusalem and the Temple in 70 CE. Later he was emperor." }
+- { term: "Flavians", match: ["Flavian", "Flavians"], text: "The family of the Roman emperor Vespasian and his sons, Titus and Domitian." }
+- { term: "Tacitus", match: ["Tacitus"], text: "A Roman historian who wrote about 100 CE." }
+- { term: "Parthians", match: ["Parthian", "Parthians"], text: "The people of an empire based in Iran, and Rome’s great rival in the east." }
+- { term: "Dagon", match: ["Dagon"], text: "The chief god of the Philistines in the Bible. He was also worshipped in Syria." }
+- { term: "Aten", match: ["Aten"], text: "The disk of the sun, worshipped as the only god by King Akhenaten of Egypt." }
+- { term: "Amun", match: ["Amun"], text: "The chief god of Egypt in the time of its empire." }
+- { term: "Arameans", match: ["Aramean", "Arameans"], text: "The people of ancient Syria, with a capital at Damascus. Their language was Aramaic." }

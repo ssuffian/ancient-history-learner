@@ -1,6 +1,7 @@
 import type { ProfileClaim } from "@/lib/projections/types";
 import { ClaimBadge } from "./ClaimBadge";
 import { cn } from "@/lib/utils";
+import { Words } from "@/components/torah/Words";
 
 const REL_LABEL: Record<string, string> = {
   contradicts: "contradicts",
@@ -39,7 +40,7 @@ export function ClaimCard({
       )}
     >
       <p className="font-prose text-[1.0625rem] leading-relaxed text-foreground">
-        {c.statement}
+        <Words text={c.statement} />
       </p>
 
       <div className="mt-2 flex flex-wrap items-center gap-1.5">

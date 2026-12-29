@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { MDXRemote } from "next-mdx-remote/rsc";
+import { Prose } from "@/components/torah/Prose";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
 import { buildProjections, buildStory } from "@/lib/projections/build";
@@ -56,7 +56,7 @@ async function torahStory(slug: string) {
       works={torah.works}
       {...(await neighbors(slug))}
       runs={await storyRuns(story)}
-      essay={essay && <MDXRemote source={essay} />}
+      essay={essay && <Prose source={essay} />}
     />
   );
 }
@@ -116,7 +116,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
 
       {story.body && (
         <div className="prose-editorial max-w-[65ch]">
-          <MDXRemote source={story.body} />
+          <Prose source={story.body} />
         </div>
       )}
 

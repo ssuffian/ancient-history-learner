@@ -16,6 +16,7 @@ export const HEBREW: Record<string, string> = {
   gen: "Genesis", exod: "Exodus", lev: "Leviticus", num: "Numbers", deut: "Deuteronomy", josh: "Joshua",
   judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", jer: "Jeremiah", ezek: "Ezekiel", jonah: "Jonah", esth: "Esther", lam: "Lamentations", ps: "Psalms",
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
+  neh: "Nehemiah",
   ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
@@ -41,6 +42,9 @@ const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   num: [[16, 36, 50, 17, -35], [17, 1, 13, 17, 15], [29, 40, 40, 30, -39], [30, 1, 16, 30, 1]],
   hosea: [[1, 10, 11, 2, -9], [2, 1, 23, 2, 2], [11, 12, 12, 12, -11], [12, 1, 14, 12, 1], [13, 16, 16, 14, -15], [14, 1, 9, 14, 1]],
   deut: [[12, 32, 32, 13, -31], [13, 1, 18, 13, 1], [22, 30, 30, 23, -29], [23, 1, 25, 23, 1], [29, 1, 1, 28, 68], [29, 2, 29, 29, -1]],
+  "1sam": [[21, 1, 15, 21, 1], [23, 29, 29, 24, -28], [24, 1, 22, 24, 1]],
+  // Verse 0 is the heading, which the Hebrew counts as a verse.
+  ps: [[34, 0, 22, 34, 1], [52, 0, 9, 52, 2], [59, 0, 17, 59, 1]],
 };
 
 export function hebrewVerses(book: string, chapter: number, verse: number): [number, number] {
@@ -105,11 +109,13 @@ const SHORT: Record<string, string> = {
   westcar: "Westcar Papyrus", "rekhmire-tomb": "Tomb of Rekhmire", "shasu-lists": "Shasu lists", idrimi: "Statue of Idrimi", iphigenia: "The Iphigenia stories",
   "pseudo-philo": "Biblical Antiquities", protevangelium: "Protevangelium of James", "ibn-kathir": "Ibn Kathir", "assyrian-records": "Records of the kings of Assyria,",
   "marduk-prophecy": "Marduk Prophecy", "hittite-prayers": "Hittite tablets,", "kiriath-jearim-2025": "Report of the dig at Kiriath-jearim",
+  "augustine-psalms": "Augustine, on", "merneptah-karnak": "Merneptah’s Karnak inscription", "medinet-habu": "Temple of Ramesses III", "ekron-inscription": "Ekron inscription", "exum-michal": "Exum, on Michal",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {
   const book = HEBREW[sourceId] ?? NEW_TESTAMENT[sourceId];
   const m = locus ? verses(locus) : null;
+  if (sourceId === "ps" && m?.[2] === "0") return `Psalm ${m[1]}, heading`;
   if (book && m) return `${book.replace(/^II /, "2 ").replace(/^I /, "1 ")} ${m[1]}:${m[2]}${m[3] ? `-${m[3]}` : ""}`;
   if (sourceId === "quran" && locus) return locus.replace(/^Q /, "Qur’an ");
   if (sourceId === TALMUD && locus) return `Talmud, ${locus.replace(/:[\d-]+$/, "")}`;

@@ -32,3 +32,6 @@
 - { id: beth-shemesh, name: Beth-shemesh, lat: 31.751, lng: 34.977, note: "The first town of Israel on the road up from Ekron.", cites: ["1sam|1 Sam 6:12-14"] }
 - { id: kiriath-jearim, name: Kiriath-jearim, lat: 31.808, lng: 35.103, note: "The hill town west of Jerusalem where the ark stayed for twenty years. A church stands on the hill today.", cites: ["1sam|1 Sam 7:1-2", kiriath-jearim-2025] }
 - { id: mizpah, name: Mizpah, lat: 31.885, lng: 35.216, note: "The town north of Jerusalem where Samuel called Israel together.", cites: ["1sam|1 Sam 7:5-6"] }
+- { id: ramah, name: Ramah, lat: 31.854, lng: 35.234, note: "Samuel’s home town, a short way north of Jerusalem. It is usually placed at er-Ram.", cites: ["1sam|1 Sam 19:18"] }
+- { id: nob, name: Nob, note: "The town of the priests. The prophet Isaiah names it as the last stop of an army that can already see Jerusalem. Its ruins have not been identified for certain.", cites: ["1sam|1 Sam 22:19", "isa|Isa 10:32"], candidates: [ { name: Mount Scopus, lat: 31.793, lng: 35.245, note: "One suggestion: the ridge just northeast of Jerusalem, with a clear view of the city." } ] }
+- { id: adullam, name: Cave of Adullam, lat: 31.650, lng: 35.003, note: "Where David hides with his family and four hundred men. The town of Adullam stood in the low hills southwest of Jerusalem.", cites: ["1sam|1 Sam 22:1-2"] }

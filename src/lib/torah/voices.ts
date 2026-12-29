@@ -22,3 +22,7 @@ export const asFilter = (raw: string | null | undefined): Filter | undefined =>
 
 /** The Torah is always shown; one chosen voice hides the others. */
 export const shows = (filter: Filter, voice: Voice) => filter === "all" || voice === "torah" || voice === filter;
+
+/** The three religions, as filters on the timelines. */
+export type Faith = Extract<Voice, "jewish" | "christian" | "islamic">;
+export const FAITHS: { id: Faith; label: string }[] = [{ id: "jewish", label: "Jewish" }, { id: "christian", label: "Christian" }, { id: "islamic", label: "Muslim" }];

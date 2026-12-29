@@ -47,16 +47,16 @@ dates:
 main: [eve, sarah, hagar, rebekah, joseph, miriam, aaron, bathsheba, mary, khadija, ali]
 
 lines:
-  - { id: adam-to-abraham, title: "Adam to Abraham", from: adam, to: abraham, text: "Genesis gives an age for every man in this line, so each has a place on its count." }
-  - { id: abraham-to-moses, title: "Isaac to Moses", from: isaac, to: moses, text: "Jews trace themselves to Abraham through Isaac. Moses comes from Jacob’s son Levi." }
-  - { id: judah-to-david, title: "Judah to David", from: judah, to: david, text: "King David comes from another of Jacob’s sons, Judah. The book of Ruth ends with this list of names. It gives no ages." }
-  - { id: kings, title: "Solomon to the exile, and after", from: solomon, to: zerubbabel, text: "Seventeen kings of Judah follow Solomon, father to son. For most kings, the bar shows the years on the throne. Birth years are not certain." }
-  - { id: jesus, title: "The family of Jesus", from: joseph-of-nazareth, to: jesus, text: "Two Gospels trace Jesus back to David. Their lists do not match." }
-  - { id: hillel, title: "The house of Hillel", from: hillel, to: gamaliel-vi, text: "This family led the Jews of the land of Israel under Rome. The Talmud says it came from David." }
-  - { id: exilarchs, title: "The heads of the exile in Babylonia", from: huna-exilarch, to: daniel-ben-hisdai, text: "“Exilarch” means head of the exile. These men led the Jews of Babylonia, now Iraq. They said they came from David, through the king taken there in 597 BCE." }
-  - { id: ishmael-to-muhammad, title: "Ishmael to Muhammad", from: ishmael, to: muhammad, text: "Muslims trace Muhammad to Abraham through Ishmael. The 21 steps from Adnan to Muhammad are widely agreed. The steps before Adnan are not." }
-  - { id: hasan, title: "From Hasan to the kings of Jordan", from: fatima, to: abdullah-ii, text: "Muhammad’s family goes on through his daughter Fatima. The kings of Jordan say they come from her elder son, Hasan." }
-  - { id: husayn, title: "From Husayn to the Aga Khan", from: husayn, to: rahim-aga-khan, text: "The leaders of the Ismailis, a branch of Shia Islam, say they come from Fatima’s younger son, Husayn." }
+  - { id: adam-to-abraham, faiths: [jewish, christian, islamic], title: "Adam to Abraham", from: adam, to: abraham, text: "Genesis gives an age for every man in this line, so each has a place on its count." }
+  - { id: abraham-to-moses, faiths: [jewish], title: "Isaac to Moses", from: isaac, to: moses, text: "Jews trace themselves to Abraham through Isaac. Moses comes from Jacob’s son Levi." }
+  - { id: judah-to-david, faiths: [jewish, christian], title: "Judah to David", from: judah, to: david, text: "King David comes from another of Jacob’s sons, Judah. The book of Ruth ends with this list of names. It gives no ages." }
+  - { id: kings, faiths: [jewish, christian], title: "Solomon to the exile, and after", from: solomon, to: zerubbabel, text: "Seventeen kings of Judah follow Solomon, father to son. For most kings, the bar shows the years on the throne. Birth years are not certain." }
+  - { id: jesus, faiths: [christian], title: "The family of Jesus", from: joseph-of-nazareth, to: jesus, text: "Two Gospels trace Jesus back to David. Their lists do not match." }
+  - { id: hillel, faiths: [jewish], title: "The house of Hillel", from: hillel, to: gamaliel-vi, text: "This family led the Jews of the land of Israel under Rome. The Talmud says it came from David." }
+  - { id: exilarchs, faiths: [jewish], title: "The heads of the exile in Babylonia", from: huna-exilarch, to: daniel-ben-hisdai, text: "“Exilarch” means head of the exile. These men led the Jews of Babylonia, now Iraq. They said they came from David, through the king taken there in 597 BCE." }
+  - { id: ishmael-to-muhammad, faiths: [islamic], title: "Ishmael to Muhammad", from: ishmael, to: muhammad, text: "Muslims trace Muhammad to Abraham through Ishmael. The 21 steps from Adnan to Muhammad are widely agreed. The steps before Adnan are not." }
+  - { id: hasan, faiths: [islamic], title: "From Hasan to the kings of Jordan", from: fatima, to: abdullah-ii, text: "Muhammad’s family goes on through his daughter Fatima. The kings of Jordan say they come from her elder son, Hasan." }
+  - { id: husayn, faiths: [islamic], title: "From Husayn to the Aga Khan", from: husayn, to: rahim-aga-khan, text: "The leaders of the Ismailis, a branch of Shia Islam, say they come from Fatima’s younger son, Husayn." }
 
 people:
   # Judah's kings. Dates: kings-chart. The order, father to son: 1 Chronicles 3.
@@ -249,7 +249,3 @@ moments:
   - { event: destruction-of-the-temple-70, title: "Rome burns the Temple", year: 70 }
 
 # Writings, besides those the stories already date.
-works:
-  - { title: "The Mishnah", voice: jewish, from: 190, to: 220, when: "About 200 CE", guess: true, text: "The first written book of rabbinic law, edited by Rabbi Judah the Prince.", cites: ["jewish-encyclopedia|Judah I"] }
-  - { title: "Al-Tabari’s History", voice: islamic, from: 900, to: 923, when: "Early 900s CE; he died in 923", guess: true, text: "A huge history of the world in Arabic. It is our main source here for the line from Adnan to Fatima’s sons.", cites: ["tabari|vol. 6, p. 37"] }
-  - { title: "Benjamin of Tudela’s travels", voice: jewish, from: 1160, to: 1173, when: "About 1160–1173 CE", guess: true, text: "A Jewish traveler from Spain. He described Baghdad, and the head of the exile there.", cites: ["benjamin-tudela|p. 61"] }

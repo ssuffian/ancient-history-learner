@@ -331,7 +331,10 @@ export type Podcast = z.infer<typeof Podcast>;
 export const Calendar = z.object({
   source: z.string(),
   weeks: z.array(z.object({ date: z.iso.date(), portions: z.array(z.string()).min(1).max(2), reading: z.string(), haftarah: z.string(), special: z.string().optional() })),
+  /** Jewish holidays. On some Sabbaths one of these takes the place of the weekly portion. */
   holidays: z.array(z.object({ holiday: z.string(), start: z.iso.date(), end: z.iso.date() })),
+  /** Christian and Muslim holidays, from scripts/other-holidays.mjs. `who`: when churches keep different days. */
+  others: z.array(z.object({ holiday: z.string(), start: z.iso.date(), end: z.iso.date(), who: z.string().optional() })).default([]),
 });
 export type Calendar = z.infer<typeof Calendar>;
 
@@ -401,18 +404,26 @@ export const Territories = z.object({
 });
 export type Territories = z.infer<typeof Territories>;
 
+const FaithEnum = z.enum(["jewish", "christian", "islamic"]);
+/** A column on the page “Who tells it”. */
+export const Writing = z.object({
+  id: z.string(), name: z.string(), /** For the top of the column. */ short: z.string(), voice: FaithEnum,
+  from: Year, when: z.string(), text: z.string(), /** Source ids that belong to it. */ sources: z.array(z.string()).min(1),
+});
+export type Writing = z.infer<typeof Writing>;
+
 export const Timeline = z.object({
   seam: z.object({ title: z.string(), text: z.string(), cites: Cites }),
   clues: z.array(Clue),
   /** Dates for people who are in people.yaml. With a basis, they are on the count from Adam. */
   dates: z.array(z.object({ id: z.string(), ...span, basis: z.enum(["stated", "tradition"]).optional(), text: z.string().optional(), cites: Cites })),
   main: z.array(z.string()),
-  lines: z.array(z.object({ id: z.string(), title: z.string(), from: z.string(), to: z.string(), text: z.string() })),
+  /** `faiths`: the religions that trace themselves through this line. */
+  lines: z.array(z.object({ id: z.string(), faiths: z.array(FaithEnum).min(1), title: z.string(), from: z.string(), to: z.string(), text: z.string() })),
   people: z.array(LaterPerson),
   gaps: z.array(Gap),
   stretches: z.array(z.object({ title: z.string(), from: Year, to: Year.optional(), count: z.enum(["text", "history"]) })),
   moments: z.array(z.object({ event: z.string(), title: z.string(), year: Year })),
-  works: z.array(VoicedDated),
 });
 export type Timeline = z.infer<typeof Timeline>;
 
@@ -423,6 +434,7 @@ export interface Torah {
   /** Other spellings for things explained elsewhere, by the name they have on the site. */
   also?: Record<string, string[]>;
   timeline?: Timeline;
+  writings?: Writing[];
   map?: Territories;
   /** The explainers for the places map. */
   peoples?: PeopleMore[];

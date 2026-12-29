@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from "vitest";
-import { addDays, daysBetween, holidaysFrom, inDays, overlaps, parseRange, readWhen, related, thisWeek, today, weeksAfter } from "@/lib/torah/calendar";
+import { addDays, daysBetween, holidaysFrom, inDays, overlaps, parseRange, readWhen, related, startsOn, thisWeek, today, weeksAfter } from "@/lib/torah/calendar";
 import { loadTorah } from "@/lib/torah/load";
 import type { Torah } from "@/lib/torah/schema";
 
@@ -56,8 +56,20 @@ describe("dates", () => {
   });
   it("lists what is ahead, in order", () => {
     expect(weeksAfter(torah.calendar, "2027-01-02", 2).map((w) => w.date)).toEqual(["2027-01-09", "2027-01-16"]);
-    expect(holidaysFrom(torah.calendar, "2026-12-27").slice(0, 3).map((h) => h.holiday)).toEqual(["tu-bishvat", "purim", "passover"]);
+    expect(holidaysFrom(torah.calendar, "2026-12-27").slice(0, 5).map((h) => h.holiday)).toEqual(["christmas", "tu-bishvat", "ramadan", "purim", "easter"]);
     expect(holidaysFrom(torah.calendar, "2027-04-25")[0].holiday).toBe("passover");
+  });
+  it("has the known dates of Christian and Muslim holidays, and says when each day begins", () => {
+    const on = (id: string, year: string) => torah.calendar.others.filter((h) => h.holiday === id && h.start.startsWith(year)).map((h) => h.start);
+    expect(on("easter", "2026")).toEqual(["2026-04-05", "2026-04-12"]);
+    expect(on("easter", "2027")).toEqual(["2027-03-28", "2027-05-02"]);
+    expect(on("easter", "2028")).toEqual(["2028-04-16"]);
+    expect(on("ramadan", "2026")).toEqual(["2026-02-18"]);
+    expect(on("eid-al-adha", "2026")).toEqual(["2026-05-27"]);
+    for (const h of torah.holidays.filter((x) => x.season !== undefined && x.id !== "lag-baomer")) expect(holidaysFrom(torah.calendar, "2027-01-01").some((d) => d.holiday === h.id), h.id).toBe(true);
+    expect(startsOn("2027-01-07", "christian")).toBe("Thursday, January 7, 2027");
+    expect(startsOn("2027-01-23", "jewish")).toBe("sundown on Friday, January 22, 2027");
+    expect(startsOn("2027-02-08", "islamic")).toMatch(/^about sundown on Sunday, February 7, 2027\. The exact day/);
   });
   it("counts days across a clock change", () => {
     expect(daysBetween("2027-03-13", "2027-03-15")).toBe(2);

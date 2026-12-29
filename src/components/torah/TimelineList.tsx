@@ -2,7 +2,6 @@ import Link from "next/link";
 import { lineBetween, relatives, type ChartPerson } from "@/lib/torah/chart";
 import type { ChartData } from "@/lib/torah/chart-data";
 import { Cites } from "./Cites";
-import { VOICE_LABEL } from "@/lib/torah/voices";
 import { Words } from "./Words";
 
 const names = (people: ChartPerson[]) => people.map((p) => p.short).join(" and ");
@@ -41,7 +40,7 @@ function Person({ p, data }: { p: ChartPerson; data: ChartData }) {
 
 /** Everything on the chart as plain text, for reading in order, with a screen reader, or without JavaScript. */
 export function TimelineList({ data }: { data: ChartData }) {
-  const { chart, lines, writings, sources } = data;
+  const { chart, lines } = data;
   const by = new Map(chart.people.map((p) => [p.id, p]));
   const used = new Set<string>();
   const groups = lines.map((l) => {
@@ -70,18 +69,6 @@ export function TimelineList({ data }: { data: ChartData }) {
         <details className={group}>
           <summary className={summary}>Their relatives <span className="font-sans text-sm font-normal text-foreground/70">{rest.length} people</span></summary>
           <ul className={list}>{rest.map((p) => <Person key={p.id} p={p} data={data} />)}</ul>
-        </details>
-        <details className={group}>
-          <summary className={summary}>What was written, and when</summary>
-          <ul className={list}>
-            {writings.map((w) => (
-              <li key={w.title} className="space-y-1 py-3">
-                <p className="flex flex-wrap items-baseline gap-x-3"><span className="font-semibold">{w.title}</span><span className="text-sm text-foreground/75">{w.when}. {VOICE_LABEL[w.voice]}.</span></p>
-                {w.text && <p className="max-w-2xl leading-relaxed text-foreground/85"><Words text={w.text} /></p>}
-                <Cites cites={w.cites} sources={sources} />
-              </li>
-            ))}
-          </ul>
         </details>
       </div>
     </section>

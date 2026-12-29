@@ -1,5 +1,5 @@
 import { HEBREW, hebrewVerses, type Cite } from "./cite";
-import type { Calendar, Torah } from "./schema";
+import type { Calendar, Holiday, Torah } from "./schema";
 
 type At = [chapter: number, verse: number];
 export interface Range { book: string; from: At; to: At }
@@ -77,7 +77,16 @@ export function thisWeek(calendar: Calendar, day: string) {
   return { sabbath, week: calendar.weeks.find((w) => w.date === sabbath), holiday: calendar.holidays.find((h) => h.start <= sabbath && sabbath <= h.end) };
 }
 export const weeksAfter = (calendar: Calendar, day: string, count: number) => calendar.weeks.filter((w) => w.date > day).slice(0, count);
-export const holidaysFrom = (calendar: Calendar, day: string) => calendar.holidays.filter((h) => h.end >= day);
+export type HolidayDate = Calendar["others"][number];
+/** Every holiday that is not over yet, of all three religions, in order. */
+export const holidaysFrom = (calendar: Pick<Calendar, "holidays" | "others">, day: string): HolidayDate[] =>
+  [...calendar.holidays, ...calendar.others].filter((h) => h.end >= day).sort((a, b) => a.start.localeCompare(b.start));
+/** When a holiday starts, in words. Jewish and Muslim days begin the evening before. */
+export function startsOn(start: string, faith: Holiday["faith"]): string {
+  if (faith === "christian") return longDate(start);
+  const eve = `sundown on ${longDate(addDays(start, -1))}`;
+  return faith === "islamic" ? `about ${eve}. The exact day depends on when the new moon is seen` : eve;
+}
 
 export function inDays(n: number): string {
   if (n <= 0) return "now";

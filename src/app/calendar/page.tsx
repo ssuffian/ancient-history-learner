@@ -23,7 +23,7 @@ export default async function CalendarPage() {
           id, name, hebrew, means, reading, line,
           stories: related(torah, reading).stories.map((x) => ({ id: x.id, title: x.title, ready: x.status === "ready" })),
         }))}
-        holidays={torah.holidays.map(({ id, name, line }) => ({ id, name, line }))}
+        holidays={torah.holidays.map(({ id, name, line, faith }) => ({ id, name, line, faith }))}
         podcasts={torah.podcasts}
       />
 
@@ -40,7 +40,7 @@ export default async function CalendarPage() {
           ))}
         </div>
         <p><Link href="/holidays" className={LINK}>All the holidays</Link></p>
-        <p className="max-w-2xl text-sm text-foreground/70">Dates are for communities outside Israel, where some holidays last a day longer and the portions can run a week behind. They come from {calendar.source}.</p>
+        <p className="max-w-2xl text-sm text-foreground/70">Dates are for communities outside Israel, where some holidays last a day longer and the portions can run a week behind. The Jewish dates come from {calendar.source}. We worked out the Christian and Muslim dates by the usual rules.</p>
       </section>
     </TorahPage>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { addDays, daysBetween, holidaysFrom, inDays, longDate, podcastsFor, shortDate, thisWeek, weeksAfter } from "@/lib/torah/calendar";
+import { daysBetween, holidaysFrom, inDays, longDate, podcastsFor, shortDate, startsOn, thisWeek, weeksAfter } from "@/lib/torah/calendar";
 import type { Calendar, Holiday, Podcast, Portion } from "@/lib/torah/schema";
 import { useToday } from "@/lib/torah/use-today";
 import { Podcasts } from "./Podcasts";
@@ -14,7 +14,7 @@ export interface CalendarData {
   built: string;
   calendar: Calendar;
   portions: (Pick<Portion, "id" | "name" | "hebrew" | "means" | "reading" | "line"> & { stories: { id: string; title: string; ready: boolean }[] })[];
-  holidays: Pick<Holiday, "id" | "name" | "line">[];
+  holidays: Pick<Holiday, "id" | "name" | "line" | "faith">[];
   podcasts: Podcast[];
 }
 
@@ -68,14 +68,14 @@ export function CalendarNow({ built, calendar, portions, holidays, podcasts }: C
           {soon.map((h) => {
             const x = holiday(h.holiday);
             return (
-              <li key={h.start} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[15rem_minmax(0,1fr)]">
+              <li key={`${h.holiday}${h.start}`} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[15rem_minmax(0,1fr)]">
                 <div>
                   <h3 className="font-display text-xl font-semibold"><Link href={`/holidays/${x.id}`} className="text-lapis hover:underline">{x.name}</Link></h3>
                   <p className="text-sm text-foreground/70">{inDays(daysBetween(day, h.start))}</p>
                 </div>
                 <div className="space-y-1">
                   <p className="font-prose text-lg leading-snug">{x.line}</p>
-                  <p className="text-sm text-foreground/70">Starts at sundown on {longDate(addDays(h.start, -1))}</p>
+                  <p className="text-sm text-foreground/70">{{ christian: "", jewish: "Starts at ", islamic: "Starts " }[x.faith]}{startsOn(h.start, x.faith)}.{h.who && ` ${h.who}.`}</p>
                 </div>
               </li>
             );

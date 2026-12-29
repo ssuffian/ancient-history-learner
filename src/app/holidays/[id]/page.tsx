@@ -40,7 +40,7 @@ export default async function HolidayPage({ params }: Props) {
   const { torah, kb, sources } = await torahPageData();
   const h = torah.holidays.find((x) => x.id === id);
   if (!h) notFound();
-  const dates = torah.calendar.holidays.filter((d) => d.holiday === id);
+  const dates = [...torah.calendar.holidays, ...torah.calendar.others].filter((d) => d.holiday === id);
   const customs = (torah.traditions ?? []).filter((t) => t.holiday === id && t.id !== id);
   const stories = [...new Set([...h.tells, ...h.stories])].map((s) => {
     const told = torah.stories.find((x) => x.id === s);
@@ -60,7 +60,7 @@ export default async function HolidayPage({ params }: Props) {
       <dl className={`grid gap-x-8 gap-y-5 border-y ${LINE} py-6 sm:grid-cols-3`}>
         <div><dt className="eyebrow">The name</dt><dd><span dir="auto" className="text-xl">{h.hebrew}</span><br />{h.means}</dd></div>
         <div><dt className="eyebrow">{h.season ? "Every year" : "Every week"}</dt><dd>{h.when}</dd></div>
-        {dates.length > 0 && <div><dt className="eyebrow">Next time</dt><dd><NextTime id={id} built={today()} weeks={[]} holidays={dates} names={{}} /></dd></div>}
+        {dates.length > 0 && <div><dt className="eyebrow">Next time</dt><dd><NextTime id={id} built={today()} weeks={[]} holidays={dates} faith={h.faith} names={{}} /></dd></div>}
       </dl>
 
       <section aria-labelledby="story" className="space-y-6">

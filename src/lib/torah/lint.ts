@@ -28,11 +28,10 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     yield { owner: `reading "${p.id}" (question)`, cites: p.ask.cites };
   }
   if (t.timeline) {
-    const { seam, dates, people, gaps, works } = t.timeline;
+    const { seam, dates, people, gaps } = t.timeline;
     yield { owner: "timeline seam", cites: seam.cites };
     for (const [kind, list] of [["dates", dates], ["person", people], ["gap", gaps]] as const)
       for (const x of list) yield { owner: `timeline ${kind} "${x.id}"`, cites: x.cites };
-    for (const w of works) yield { owner: `timeline work "${w.title}"`, cites: w.cites };
   }
   for (const b of t.books ?? []) yield { owner: `book "${b.id}"`, cites: b.cites };
   for (const c of t.cards ?? []) {
@@ -89,7 +88,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   const portions = new Set(t.portions.map((p) => p.id));
   const holidays = new Set(t.holidays.map((h) => h.id));
   for (const w of t.calendar.weeks) for (const id of w.portions) need(portions, id, `calendar ${w.date} portion`);
-  for (const h of t.calendar.holidays) need(holidays, h.holiday, `calendar ${h.start} holiday`);
+  for (const h of [...t.calendar.holidays, ...t.calendar.others]) need(holidays, h.holiday, `calendar ${h.start} holiday`);
   for (const h of t.holidays) {
     for (const id of h.portions) need(portions, id, `holiday "${h.id}" portion`);
     for (const id of h.stories) if (!t.stories.some((s) => s.id === id)) need(kb.stories, id, `holiday "${h.id}" story`);
@@ -185,6 +184,14 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
       for (const id of p.partners) if (!all.get(id)?.partners.includes(p.id)) err(`timeline "${p.id}" lists partner "${id}" but not the reverse`);
       if (p.from !== undefined && p.to !== undefined && p.from >= p.to) err(`timeline "${p.id}" ends before it starts`);
     }
+  }
+
+  if (t.writings) {
+    unique("writing", t.writings.map((w) => w.id));
+    // One source in two columns would count the same words twice.
+    unique("source of a writing", t.writings.flatMap((w) => w.sources));
+    for (const w of t.writings) for (const id of w.sources) need(kb.sources, id, `writing "${w.id}" source`);
+    if (t.writings.some((w, i, all) => i > 0 && w.from < all[i - 1].from)) err("writings.yaml is not in order of time");
   }
 
   if (t.map) {

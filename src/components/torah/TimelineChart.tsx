@@ -4,22 +4,26 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent, type MouseEvent, type PointerEvent, type ReactNode } from "react";
 import { X } from "lucide-react";
 import {
-  aliveThen, ancestors, LANE, layout, PAD, relatives, SEAM, southern, TEXT_END, xOf, type ChartPerson, type Spot,
+  aliveThen, ancestors, LANE, layout, lineBetween, PAD, relatives, SEAM, southern, TEXT_END, xOf, type ChartPerson, type Spot,
 } from "@/lib/torah/chart";
 import type { ChartData } from "@/lib/torah/chart-data";
-import { VOICE_LABEL } from "@/lib/torah/voices";
+import { FAITHS, type Faith } from "@/lib/torah/voices";
 import { cn } from "@/lib/utils";
 import { Cites } from "./Cites";
-import { Layers, LAYERS_AT_FIRST, type LayersOn } from "./Layers";
 import { PillRow } from "./PillRow";
 import { Words } from "./Words";
 
-type Open = { kind: "person" | "gap" | "moment" | "writing"; id: string } | { kind: "seam" };
+type Open = { kind: "person" | "gap" | "moment"; id: string } | { kind: "seam" };
 
 const HEAD = 104;
 /** How far down the chart the row of years is. */
 const RULER_FROM = 60;
-const WRITING_LANE = 28;
+/** Where each religion’s own line leaves the shared one, and what it is. */
+const TRACES: Record<Faith, { start: string; text: string }> = {
+  jewish: { start: "isaac", text: "Jews trace themselves to Abraham through his son Isaac. This line runs on through Moses and King David to the Jewish leaders in the land of Israel and Babylonia." },
+  christian: { start: "joseph-of-nazareth", text: "Christians believe that Jesus came from the family of King David. Two Gospels, books about his life, give a list of his ancestors. The lists do not match." },
+  islamic: { start: "ishmael", text: "Muslims trace the prophet Muhammad to Abraham through his son Ishmael. This line runs on through Muhammad’s daughter Fatima to families alive today." },
+};
 const JUMPS: { label: string; to: string }[] = [
   { label: "Adam", to: "adam" }, { label: "Abraham", to: "abraham" }, { label: "Moses", to: "moses" }, { label: "King David", to: "david" },
   { label: "The exile", to: "jehoiachin" }, { label: "Jesus", to: "jesus" }, { label: "Muhammad", to: "muhammad" },
@@ -100,10 +104,10 @@ function People({ label, people, onPick }: { label: string; people: ChartPerson[
 const link = "text-lapis underline underline-offset-2";
 
 export function TimelineChart({ data }: { data: ChartData }) {
-  const { chart, stretches, moments, writings, seam, stories, sources } = data;
+  const { chart, stretches, moments, lines, seam, stories, sources } = data;
   const [extra, setExtra] = useState<ReadonlySet<string>>(new Set());
-  const [on, setOn] = useState(LAYERS_AT_FIRST);
   const [open, setOpen] = useState<Open | null>(null);
+  const [faith, setFaith] = useState<Faith | null>(null);
   const [at, setAt] = useState("adam");
   const scroller = useRef<HTMLDivElement>(null);
   const view = useRef<HTMLSpanElement>(null);
@@ -119,35 +123,18 @@ export function TimelineChart({ data }: { data: ChartData }) {
   const everyone = shown.size === chart.people.length;
 
   const person = open?.kind === "person" ? by.get(open.id) : undefined;
-  const lit = useMemo(() => (person ? ancestors(chart, person.id) : null), [chart, person]);
   const moment = open?.kind === "moment" ? moments.find((m) => m.id === open.id) : undefined;
+  const lit = useMemo(() => {
+    if (person) return ancestors(chart, person.id);
+    if (!faith || moment) return null;
+    return new Set(lines.filter((l) => l.faiths.includes(faith)).flatMap((l) => lineBetween(chart.people, l.from, l.to, chart.gaps)));
+  }, [chart, person, faith, moment, lines]);
   const gap = open?.kind === "gap" ? chart.gaps.find((g) => g.id === open.id) : undefined;
-  const writing = open?.kind === "writing" ? writings.find((w) => w.title === open.id) : undefined;
   const alive = useMemo(() => (moment ? aliveThen(chart.people, moment) : []), [chart, moment]);
   const living = new Set(alive.map((p) => p.id));
 
-  /** The two bands under the family: what was written, and what scholars did later. */
-  const bands = useMemo(() => {
-    const pack = (list: typeof writings) => {
-      const ends: number[] = [];
-      const bars = list.map((w) => {
-        const x = xOf({ count: "history", year: w.from });
-        const room = Math.max(xOf({ count: "history", year: w.to }), x + w.title.length * 6.6 + 18) + 8;
-        let lane = ends.findIndex((e) => e <= x);
-        if (lane < 0) lane = ends.length;
-        ends[lane] = room;
-        return { ...w, x, end: xOf({ count: "history", year: w.to }), room: room - 8, lane };
-      });
-      return { bars, tall: 30 + ends.length * WRITING_LANE + 6 };
-    };
-    return {
-      authorship: { title: "Authorship: what was written, and when", ...pack(writings.filter((w) => w.voice !== "scholars")) },
-      scholarship: { title: "Modern scholarship: what was found and argued", ...pack(writings.filter((w) => w.voice === "scholars")) },
-    };
-  }, [writings]);
-  const deep = HEAD + (on.biblical ? plan.lanes * LANE : 0) + 8;
-  const under = (["authorship", "scholarship"] as const).filter((id) => on[id]).map((id, i, ids) => ({ id, ...bands[id], top: deep + ids.slice(0, i).reduce((sum, x) => sum + bands[x].tall, 0) }));
-  const height = Math.max(deep + under.reduce((sum, b) => sum + b.tall, 0) + 20, 200);
+  const deep = HEAD + plan.lanes * LANE + 8;
+  const height = deep + 26;
 
   const scrollTo = useCallback((x: number, smooth = true) => {
     const box = scroller.current;
@@ -168,13 +155,12 @@ export function TimelineChart({ data }: { data: ChartData }) {
     if (!by.has(id)) return;
     setOpen({ kind: "person", id });
     setAt(id);
-    setOn((was) => (was.biblical ? was : { ...was, biblical: true }));
     if (!main.has(id)) setExtra((was) => (was.has(id) ? was : new Set([...was, id])));
     window.history.replaceState(window.history.state, "", `#${id}`);
     // A hidden person's bar appears only after the chart is drawn again.
     goal.current = showBar(id, smooth) ? null : id;
   }, [by, main, showBar]);
-  useEffect(() => { if (goal.current && showBar(goal.current)) goal.current = null; }, [plan, on, showBar]);
+  useEffect(() => { if (goal.current && showBar(goal.current)) goal.current = null; }, [plan, showBar]);
 
   useEffect(() => {
     const read = () => { const id = decodeURIComponent(window.location.hash.slice(1)); if (by.has(id)) pick(id, false); };
@@ -183,16 +169,17 @@ export function TimelineChart({ data }: { data: ChartData }) {
     return () => { cancelAnimationFrame(soon); window.removeEventListener("hashchange", read); };
   }, [by, pick]);
 
+  const trace = (id: Faith) => {
+    if (faith === id) { setFaith(null); return; }
+    setFaith(id);
+    setOpen(null);
+    showBar(TRACES[id].start);
+  };
   const close = () => {
     const id = person?.id;
     setOpen(null);
     window.history.replaceState(window.history.state, "", window.location.pathname);
     if (id) document.getElementById(`bar-${id}`)?.focus({ preventScroll: true });
-  };
-  const change = (next: LayersOn) => {
-    // A window about something that is now hidden would be left over.
-    if ((!next.biblical && open && open.kind !== "writing") || (writing && !next[writing.voice === "scholars" ? "scholarship" : "authorship"])) close();
-    setOn(next);
   };
   const track = () => {
     const box = scroller.current;
@@ -261,7 +248,6 @@ export function TimelineChart({ data }: { data: ChartData }) {
 
   return (
     <section aria-label="Chart" className="space-y-4">
-      <Layers on={on} set={change} says={{ biblical: "The families and events in the Bible, and the families that trace themselves to them.", authorship: "The books and letters about them, by when they were written.", scholarship: "Digs, finds and studies, from the 1700s to today. At the bottom of the chart." }} />
       <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
         <div className="min-w-0 space-y-1.5">
           <p id="jump" className="text-sm font-medium">Jump to</p>
@@ -278,6 +264,16 @@ export function TimelineChart({ data }: { data: ChartData }) {
             {sorted.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
           </select>
         </label>
+      </div>
+
+      <div className="space-y-2">
+        <div role="group" aria-labelledby="trace" className="flex flex-wrap items-center gap-2">
+          <p id="trace" className="mr-1 text-sm font-medium">Show the family line of</p>
+          {FAITHS.map((f) => (
+            <button key={f.id} type="button" aria-pressed={faith === f.id} onClick={() => trace(f.id)} className="min-h-10 rounded-full border border-foreground/40 px-3.5 text-sm font-medium hover:border-foreground aria-pressed:border-foreground aria-pressed:bg-foreground aria-pressed:text-background">{f.label === "Jewish" ? "Jews" : `${f.label}s`}</button>
+          ))}
+        </div>
+        <div aria-live="polite">{faith && <p className="max-w-2xl leading-relaxed text-foreground/85">{TRACES[faith].text} All three religions share the names from Adam to Abraham.</p>}</div>
       </div>
 
       <div className="space-y-2">
@@ -331,7 +327,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
                 <span className="absolute bottom-1 left-1 text-xs whitespace-nowrap text-foreground/70 tabular-nums">{t.label}</span>
               </span>
             ))}
-            {on.biblical && moments.map((m) => (
+            {moments.map((m) => (
               <span key={m.id} className={cn("absolute w-0.5", moment?.id === m.id ? "z-10 bg-bronze" : "bg-bronze/40")} style={{ left: xOf(m), top: 80, height: deep - 80 }}>
                 <button type="button" onClick={() => { setOpen({ kind: "moment", id: m.id }); scrollTo(xOf(m)); }} className="absolute left-0 h-6 rounded-r-sm bg-bronze px-2 text-xs font-medium whitespace-nowrap text-white">{m.title}</button>
               </span>
@@ -341,15 +337,15 @@ export function TimelineChart({ data }: { data: ChartData }) {
             </span>
 
             {/* Family lines, behind the bars */}
-            {on.biblical && <svg aria-hidden width={plan.width} height={plan.lanes * LANE} className="pointer-events-none absolute left-0 overflow-visible" style={{ top: HEAD }}>
+            <svg aria-hidden width={plan.width} height={plan.lanes * LANE} className="pointer-events-none absolute left-0 overflow-visible" style={{ top: HEAD }}>
               {plan.links.map((l) => {
                 const on = lit?.has(l.from) && lit.has(l.to) && l.kind !== "partner";
                 const color = l.kind === "partner" ? "var(--foreground)" : INK[branch.get(l.to)!];
                 return <path key={l.id} d={l.d} fill="none" style={{ stroke: color }} strokeWidth={l.kind === "partner" ? 1 : on ? 3 : 1.5} strokeDasharray={l.kind === "gap" ? "2 5" : l.kind === "raised" ? "5 4" : undefined} opacity={on ? 1 : lit ? 0.2 : l.kind === "partner" ? 0.5 : 0.7} />;
               })}
-            </svg>}
+            </svg>
 
-            {on.biblical && <div role="group" aria-label="Lives on the chart. Use the arrow keys: left and right through time, up to a parent, down to a child. The same people are in a list below." onKeyDown={onKey}>
+            <div role="group" aria-label="Lives on the chart. Use the arrow keys: left and right through time, up to a parent, down to a child. The same people are in a list below." onKeyDown={onKey}>
               {plan.bars.map((b) => {
                 const p = by.get(b.id)!;
                 const color = INK[branch.get(b.id)!];
@@ -386,23 +382,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
                   </button>
                 );
               })}
-            </div>}
-
-            {/* What was written, and what scholars did later */}
-            {under.map((b) => (
-              <div key={b.id} role="group" aria-label={b.title} className="absolute inset-x-0 border-t border-foreground/25" style={{ top: b.top, height: b.tall }}>
-                <p className="sticky left-0 inline-block px-3 pt-1.5 text-sm font-semibold">{b.title}{b.id === "scholarship" && <> <button type="button" onClick={() => scrollTo(xOf({ count: "history", year: 1780 }))} className={cn(link, "ml-2 font-medium")}>Go to the 1700s</button></>}</p>
-                {b.bars.map((w, i) => (
-                  <button
-                    key={`${w.title}${i}`} type="button" onClick={() => setOpen({ kind: "writing", id: w.title })}
-                    className="absolute text-left" style={{ left: w.x, width: w.room - w.x, top: 30 + w.lane * WRITING_LANE, height: WRITING_LANE - 4 }}
-                  >
-                    <span className="absolute inset-y-0 left-0 min-w-1.5" style={{ width: Math.max(w.end - w.x, 6) }}><Shape color={`var(--voice-${w.voice})`} about={w.guess ? ["from", "to"] : []} /></span>
-                    <span className="sticky left-1 inline-block px-2 text-xs leading-6 whitespace-nowrap">{w.title}</span>
-                  </button>
-                ))}
-              </div>
-            ))}
+            </div>
           </div>
         </div>
       </div>
@@ -464,15 +444,6 @@ export function TimelineChart({ data }: { data: ChartData }) {
           {alive.length > 0 ? <People label={moment.count === "text" ? `Alive in year ${moment.year}, by the text’s own ages` : "On the chart at this time"} people={alive} onPick={pick} /> : <p className="leading-relaxed">Nobody on this chart has firm enough dates to place here.</p>}
           <Link href={moment.href} className={cn(link, "inline-block text-sm")}>Read more: {moment.title}</Link>
           {moment.count === "text" && <Link href={`/when-where/${moment.id}`} className={cn(link, "ml-4 inline-block text-sm")}>When & where</Link>}
-        </Panel>
-      )}
-      {writing && (
-        <Panel title={writing.title} onClose={close}>
-          <p className="font-semibold">{writing.when}</p>
-          <p className="text-sm text-foreground/75">{VOICE_LABEL[writing.voice]}</p>
-          {writing.text && <p className="leading-relaxed"><Words text={writing.text} /></p>}
-          <Cites cites={writing.cites} sources={sources} />
-          <Link href="/tellers" className={cn(link, "inline-block text-sm")}>Who the tellers are</Link>
         </Panel>
       )}
       {open?.kind === "seam" && (

@@ -386,6 +386,30 @@ about:
     about: "A Bible scholar’s article on Michal, and on how the men around her use her."
   "medinet-habu":
     about: "Pictures and texts on the walls of the temple of King Ramesses III in southern Egypt, from about 1175 BCE. They show his wars, among them one with the Philistines."
+  "odyssey":
+    about: "The Greek poem about the long journey home of Odysseus, after the war at Troy. About 700 BCE."
+  "gilgamesh-netherworld":
+    about: "A poem in Sumerian, the oldest written language of Iraq, from copies of about 1800 BCE. King Gilgamesh speaks with the ghost of his friend."
+  "ben-sira":
+    about: "A book of advice by a Jewish teacher in Jerusalem, from about 180 BCE. It is in Catholic and Orthodox Bibles, but not in the Jewish one."
+  "justin-trypho":
+    about: "A Christian teacher in Rome writes out a long argument with a Jew named Trypho. About 155 to 160 CE."
+  "tertullian-soul":
+    about: "A Christian writer in Carthage, in North Africa, argues about what the soul is and where it goes. About 210 CE."
+  "belly-myther":
+    about: "A collection of what the first Christian writers said about the woman of Endor, in Greek and English, with an introduction by two scholars."
+  "leviticus-rabbah":
+    about: "A collection of the rabbis’ sermons and stories on Leviticus, put together in the land of Israel around the 5th century CE."
+  "semachot":
+    about: "A short book of the rabbis’ rules about death and mourning. It is printed with the Talmud. Its name means “joys,” to avoid saying “mourning.”"
+  "shulchan-arukh":
+    about: "The standard code of Jewish law, written by Rabbi Joseph Karo in Safed, in the north of the land of Israel, and printed in 1565."
+  "hoffner-1967":
+    about: "An American scholar of the Hittites compares the Hebrew word used at Endor with pits for calling up spirits in Hittite, Assyrian and Greek texts."
+  "rowe-1927":
+    about: "A report by the archaeologist who led the American dig at Beth-shan in the 1920s."
+  "mazar-2012":
+    about: "The archaeologist who dug at Beth-shan in the 1980s and 1990s asks how the story of Saul’s body fits what was found. The page linked here sums up the results."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -1834,4 +1858,305 @@ passages:
       - { text: "when, for instance, David changed his face before King Achish, not before king Abimelech, and he sent him away, and he departed: and yet the title of the Psalm is thus written, “When he changed his countenance in the presence of Abimelech” —the very change of name maketh us the rather intent upon a mystery, lest thou shouldest pursue the quasi-facts of history, and despise the sacred veilings." }
   "tabari|Talut and David, the graves":
     note: "Every night Talut goes out to the graves and weeps, and calls for anyone who knows whether he can repent. At last a voice calls from the graves: is it not enough that you killed us alive, must you also trouble us when we are dead? The baker makes him promise that he will not kill, and brings him to the woman whom he had hidden. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "odyssey|11.23-50":
+    edition: "Translation: Samuel Butler, 1900 (public domain). He calls Odysseus Ulysses, and uses Roman names for the Greek gods."
+    link: "https://www.gutenberg.org/ebooks/1727"
+    lines:
+      - { n: "11.23", text: "Here Perimedes and Eurylochus held the victims, while I drew my sword and dug the trench a cubit each way. I made a drink-offering to all the dead, first with honey and milk, then with wine, and thirdly with water, and I sprinkled white barley meal over the whole, praying earnestly to the poor feckless ghosts, and promising them that when I got back to Ithaca I would sacrifice a barren heifer for them, the best I had, and would load the pyre with good things." }
+      - { text: "I also particularly promised that Teiresias should have a black sheep to himself, the best in all my flocks. When I had prayed sufficiently to the dead, I cut the throats of the two sheep and let the blood run into the trench, whereon the ghosts came trooping up from Erebus—brides, young bachelors, old men worn out with toil, maids who had been crossed in love, and brave men who had been killed in battle, with their armour still smirched with blood; they came from every quarter and flitted round the trench with a strange kind of screaming sound that made me turn pale with fear." }
+      - { text: "When I saw them coming I told the men to be quick and flay the carcasses of the two dead sheep and make burnt offerings of them, and at the same time to repeat prayers to Hades and to Proserpine; but I sat where I was with my sword drawn and would not let the poor feckless ghosts come near the blood till Teiresias should have answered my questions." }
+  "odyssey|11.90-137":
+    edition: "Translation: Samuel Butler, 1900 (public domain). He calls Odysseus Ulysses, and uses Roman names for the Greek gods."
+    link: "https://www.gutenberg.org/ebooks/1727"
+    lines:
+      - { n: "11.90", text: "Then came also the ghost of Theban Teiresias, with his golden sceptre in his hand. He knew me and said, ‘Ulysses, noble son of Laertes, why, poor man, have you left the light of day and come down to visit the dead in this sad place? Stand back from the trench and withdraw your sword that I may drink of the blood and answer your questions truly.’ “So I drew back, and sheathed my sword, whereon when he had drank of the blood he began with his prophecy." }
+      - { text: "‘You want to know,’ said he, ‘about your return home, but heaven will make this hard for you. I do not think that you will escape the eye of Neptune, who still nurses his bitter grudge against you for having blinded his son. Still, after much suffering you may get home if you can restrain yourself and your companions" }
+      - { n: "11.134", text: "As for yourself, death shall come to you from the sea, and your life shall ebb away very gently when you are full of years and peace of mind, and your people shall bless you. All that I have said will come true" }
+  "odyssey|11.140-154":
+    edition: "Translation: Samuel Butler, 1900 (public domain). He calls Odysseus Ulysses, and uses Roman names for the Greek gods."
+    link: "https://www.gutenberg.org/ebooks/1727"
+    lines:
+      - { n: "11.139", text: "‘This,’ I answered, ‘must be as it may please heaven, but tell me and tell me and tell me true, I see my poor mother’s ghost close by us; she is sitting by the blood without saying a word, and though I am her own son she does not remember me and speak to me; tell me, Sir, how I can make her know me.’ ‘That,’ said he, ‘I can soon do. Any ghost that you let taste of the blood will talk with you like a reasonable being, but if you do not let them have any blood they will go away again.’ “On this the ghost of Teiresias went back to the house of Hades, for his prophecyings had now been spoken, but I sat still where I was until my mother came up and tasted the blood." }
+      - { text: "Then she knew me at once and spoke fondly to me" }
+  "iliad|18.94-121":
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "18.94", text: "Thetis wept and answered, “Then, my son, is your end near at hand—for your own death awaits you full soon after that of Hector.” Then said Achilles in his great grief, “I would die here and now, in that I could not save my comrade. He has fallen far from home, and in his hour of need my hand was not there to help him." }
+      - { n: "18.114", text: "I will go; I will pursue Hector who has slain him whom I loved so dearly, and will then abide my doom when it may please Jove and the other gods to send it." }
+      - { n: "18.121", text: "Till then I will win fame, …" }
+  "iliad|22.395-405":
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "22.395", text: "… he treated the body of Hector with contumely: he pierced the sinews at the back of both his feet from heel to ancle and passed thongs of ox-hide through the slits he had made: thus he made the body fast to his chariot, letting the head trail upon the ground. Then when he had put the goodly armour on the chariot and had himself mounted, he lashed his horses on and they flew forward nothing loth. The dust rose from Hector as he was being dragged along, his dark hair flew all abroad, and his head once so comely was laid low on earth, for Jove had now delivered him into the hands of his foes to do him outrage in his own land." }
+  "iliad|24.477-506":
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "24.477", text: "King Priam entered without their seeing him, and going right up to Achilles he clasped his knees and kissed the dread murderous hands that had slain so many of his sons." }
+      - { n: "24.486", text: "Think of your father, O Achilles like unto the gods, who is such even as I am, on the sad threshold of old age." }
+  "iliad|24.762-775":
+    edition: "Translation: Samuel Butler, 1898 (public domain). He uses Roman names for the Greek gods."
+    link: "https://www.gutenberg.org/ebooks/2199"
+    lines:
+      - { n: "24.762", text: "“Hector,” said she, “dearest of all my brothers-in-law—for I am wife to Alexandrus who brought me hither to Troy—would that I had died ere he did so—twenty years are come and gone since I left my home and came from over the sea, but I have never heard one word of insult or unkindness from you. When another would chide with me, as it might be one of your brothers or sisters or of your brothers’ wives, or my mother-in-law—for Priam was as kind to me as though he were my own father—you would rebuke and check them with words of gentleness and goodwill." }
+      - { text: "Therefore my tears flow both for you and for my unhappy self, for there is no one else in Troy who is kind to me, but all shrink and shudder as they go by me.”" }
+  "gilgamesh-netherworld|the ghost of Enkidu":
+    edition: "Translation: Electronic Text Corpus of Sumerian Literature, Oxford. A short extract."
+    link: "https://etcsl.orinst.ox.ac.uk/section1/tr1814.htm"
+    lines:
+      - { n: "238-242", text: "\"Open a hole in the nether world immediately, and then bring up his servant from the nether world!\" He opened a hole in the nether world and brought up his servant with his breeze (?) from the nether world." }
+      - { n: "243-253", text: "They hugged and kissed. They wearied each other with questions: \"Did you see the order of the nether world? -- If only you would tell me, my friend, if only you would tell me!\" \"If I tell you the order of the nether world, sit down and weep! …\"" }
+  "assyrian-records|§815":
+    note: "King Ashurbanipal is speaking. The man who dies had rebelled against him and fled to Elam, in what is now Iran."
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States)."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { text: "Nabû-bêl-shumâte, grandson of Merodach-baladan, heard of the coming of my messenger as he entered Elam, and his heart became anxious, he took fright, his life seemed of no worth in his eyes, and he longed for death. He commanded his own shield-bearer, saying: “Cut me down with the sword.” He and his shield-bearer ran each other through with their iron girdle daggers." }
+      - { text: "Ummanaldash was alarmed and laid the corpse of that Nabû-bêl-shumâte in salt and gave it, together with the head of his shield-bearer, who had cut him down with the sword, to my messenger, and he had him brought before me. I did not give his body to be buried. I made him more dead than he was before." }
+  "assyrian-records|§866":
+    note: "King Ashurbanipal is speaking. Teumman was the king of Elam, in what is now Iran."
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States)."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { text: "The severed head of Teumman I displayed conspicuously in front of the gate inside Nineveh, that the severed head of Teumman, king of Elam, might show the people the might of Assur and Ishtar, my lords." }
+  "septuagint|1 Sam 28:7-9":
+    note: "The Greek word translated “one who has in her a divining spirit” is engastrimythos, “one who speaks in the belly.”"
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA28.htm"
+    lines:
+      - { n: "28:7", text: "Then Saul said to his servants, Seek for me a woman who has in her a divining spirit, and I will go to her, and enquire of her: and his servants said to him, Behold, there is a woman who has in her a divining spirit at Aendor." }
+      - { n: "28:8", text: "And Saul disguised himself, and put on other raiment, and he goes, and two men with him, and they come to the woman by night; and he said to her, Divine to me, I pray thee, by the divining spirit within thee, and bring up to me him whom I shall name to thee." }
+      - { n: "28:9", text: "And the woman said to him, Behold now, thou knowest what Saul has done, how he has cut off those who had in them divining spirits, and the wizards from the land, and why dost thou spread a snare for my life to destroy it?" }
+  "septuagint|1 Sam 28:13-14":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA28.htm"
+    lines:
+      - { n: "28:13", text: "And the king said to her, Fear not; tell me whom thou hast seen. And the woman said to him, I saw gods ascending out of the earth." }
+      - { n: "28:14", text: "And he said to her, What didst thou perceive? and she said to him, An upright man ascending out of the earth, and he was clothed with a mantle. And Saul knew that this was Samuel, and he stooped with his face to the earth, and did obeisance to him." }
+  "septuagint|1 Sam 28:16-19":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA28.htm"
+    lines:
+      - { n: "28:16", text: "And Samuel said, Why askest thou me, whereas the Lord has departed from thee, and taken part with thy neighbour?" }
+      - { n: "28:17", text: "And the Lord has done to thee, as the Lord spoke by me; and the Lord will rend thy kingdom out of thy hand, and will give it to thy neighbour David," }
+      - { n: "28:18", text: "because thou didst not hearken to the voice of the Lord, and didst not execute his fierce anger upon Amalec, therefore the Lord has done this thing to thee this day." }
+      - { n: "28:19", text: "And the Lord shall deliver Israel with thee into the hands of the Philistines, and to-morrow thou and thy sons with thee shall fall, and the Lord shall deliver the army of Israel into the hands of the Philistines." }
+  "septuagint|1 Sam 31:9-10":
+    note: "In this copy the Philistines turn Saul over and take his armor. It does not say that they cut off his head."
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/1SA31.htm"
+    lines:
+      - { n: "31:9", text: "And they turned him, and stripped off his armour, and sent it into the land of the Philistines, sending round glad tidings to their idols and to the people." }
+      - { n: "31:10", text: "And they set up his armour at the temple of Astarte, and they fastened his body on the wall of Bæthsam." }
+  "septuagint|2 Sam 4:1":
+    note: "Jebosthe is the Greek form of Ish-bosheth, and Abenner of Abner. In the Hebrew text this verse says only “Saul’s son.”"
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/2SA04.htm"
+    lines:
+      - { n: "4:1", text: "And Jebosthe the son of Saul heard that Abenner the son of Ner had died in Chebron; and his hands were paralysed, and all the men of Israel grew faint." }
+  "septuagint|2 Sam 4:5-7":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/2SA04.htm"
+    lines:
+      - { n: "4:5", text: "And Rechab and Baana the sons of Remmon the Berothite went, and they came in the heat of the day into the house of Jebosthe; and he was sleeping on a bed at noon." }
+      - { n: "4:6", text: "And, behold, the porter of the house winnowed wheat, and he slumbered and slept: and the brothers Rechab and Baana went privily into the house:" }
+      - { n: "4:7", text: "and Jebosthe was sleeping on his bed in his chamber: and they smite him, and slay him, and take off his head: and they took his head, and went all the night by the western road." }
+  "josephus-antiquities|6.14.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.14.2", text: "Now Saul, the king of the Hebrews, had cast out of the country the fortune-tellers, and the necromancers, and all such as exercised the like arts, excepting the prophets. But when he heard that the Philistines were already come, and had pitched their camp near the city Shunem, situate in the plain, he made haste to oppose them with his forces; and when he was come to a certain mountain called Gilboa, he pitched his camp over-against the enemy; but when he saw the enemy's army he was greatly troubled, because it appeared to him to be numerous, and superior to his own; and he inquired of God by the prophets concerning the battle, that he might know beforehand what would be the event of it." }
+      - { text: "And when God did not answer him, Saul was under a still greater dread, and his courage fell, foreseeing, as was but reasonable to suppose, that mischief would befall him, now God was not there to assist him; yet did he bid his servants to inquire out for him some woman that was a necromancer and called up the souls of the dead, that So he might know whether his affairs would succeed to his mind; for this sort of necromantic women that bring up the souls of the dead, do by them foretell future events to such as desire them." }
+      - { text: "And one of his servants told him that there was such a woman in the city Endor, but was known to nobody in the camp; hereupon Saul put off his royal apparel, and took two of those his servants with him, whom he knew to be most faithful to him, and came to Endor to the woman, and entreated her to act the part of a fortune-teller, and to bring up such a soul to him as he should name to her. But when the woman opposed his motion, and said she did not despise the king, who had banished this sort of fortune- tellers, and that he did not do well himself, when she had done him no harm, to endeavor to lay a snare for her, and to discover that she exercised a forbidden art, in order to procure her to be punished, he sware that nobody should know what she did; and that he would not tell any one else what she foretold, but that she should incur no danger." }
+      - { text: "As soon as he had induced her by this oath to fear no harm, he bid her bring up to him the soul of Samuel. She, not knowing who Samuel was, called him out of Hades. When he appeared, and the woman saw one that was venerable, and of a divine form, she was in disorder; and being astonished at the sight, she said, \"Art not thou king Saul?\" for Samuel had informed her who he was. When he had owned that to be true, and had asked her whence her disorder arose, she said that she saw a certain person ascend, who in his form was like to a god." }
+      - { text: "And when he bid her tell him what he resembled, in what habit he appeared, and of what age he was, she told him he was an old man already, and of a glorious personage, and had on a sacerdotal mantle. So the king discovered by these signs that he was Samuel; and he fell down upon the ground, and saluted and worshipped him. And when the soul of Samuel asked him why he had disturbed him, and caused him to be brought up, he lamented the necessity he was under; for he said, that his enemies pressed heavily upon him; that he was in distress what to do in his present circumstances; that he was forsaken of God, and could obtain no prediction of what was coming, neither by prophets nor by dreams; and that \"these were the reasons why I have recourse to time, who always took great care of me.\" But Samuel, seeing that the end of Saul's life was come, said, \"It is in vain for thee to desire to learn of me any thing future, when God hath forsaken thee: however, hear what I say, that David is to be king, and to finish this war with good success; and thou art to lose thy dominion and thy life, because thou didst not obey God in the war with the Amalekites, and hast not kept his commandments, as I foretold thee while I was alive." }
+      - { text: "Know, therefore, that the people shall be made subject to their enemies, and that thou, with thy sons, shall fall in the battle tomorrow, and thou shalt then be with me [in Hades].\"" }
+  "josephus-antiquities|6.14.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.14.3", text: "When Saul heard this, he could not speak for grief, and fell down on the floor, whether it were from the sorrow that arose upon what Samuel had said, or from his emptiness, for he had taken no food the foregoing day nor night, he easily fell quite down: and when with difficulty he had recovered himself, the woman would force him to eat, begging this of him as a favor on account of her concern in that dangerous instance of fortune-telling, which it was not lawful for her to have done, because of the fear she was under of the king, while she knew not who he was, yet did she undertake it, and go through with it; on which account she entreated him to admit that a table and food might be set before him, that he might recover his strength, and so get safe to his own camp." }
+      - { text: "And when he opposed her motion, and entirely rejected it, by reason of his anxiety, she forced him, and at last persuaded him to it. Now she had one calf that she was very fond of, and one that she took a great deal of care of, and fed it herself; for she was a woman that got her living by the labor of her own hands, and had no other possession but that one calf; this she killed, and made ready its flesh, and set it before his servants and himself." }
+      - { text: "So Saul came to the camp while it was yet night." }
+  "josephus-antiquities|6.14.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.14.7", text: "Now upon the Philistines joining battle, there followed a sharp engagement, and the Philistines became the conquerors, and slew a great number of their enemies; but Saul the king of Israel, and his sons, fought courageously, and with the utmost alacrity, as knowing that their entire glory lay in nothing else but dying honorably, and exposing themselves to the utmost danger from the enemy [for they had nothing else to hope for]; so they brought upon themselves the whole power of the enemy, till they were encompassed round and slain, but not before they had killed many of the Philistines Now the sons of Saul were Jonathan, and Abinadab, and Malchisua; and when these were slain the multitude of the Hebrews were put to flight, and all was disorder, and confusion, and slaughter, upon the Philistines pressing in upon them." }
+      - { text: "But Saul himself fled, having a strong body of soldiers about him; and upon the Philistines sending after them those that threw javelins and shot arrows, he lost all his company except a few. As for himself, he fought with great bravery; and when he had received so many wounds, that he was not able to bear up nor to oppose any longer, and yet was not able to kill himself, he bade his armor-bearer draw his sword, and run him through, before the enemy should take him alive." }
+      - { text: "But his armor-bearer not daring to kill his master, he drew his own sword, and placing himself over against its point, he threw himself upon it; and when he could neither run it through him, nor, by leaning against it, make the sword pass through him, he turned him round, and asked a certain young man that stood by who he was; and when he understood that he was an Amalekite, he desired him to force the sword through him, because he was not able to do it with his own hands, and thereby to procure him such a death as he desired." }
+      - { text: "This the young man did accordingly; and he took the golden bracelet that was on Saul's arm, and his royal crown that was on his head, and ran away. And when Saul's armor-bearer saw that he was slain, he killed himself; nor did any of the king's guards escape, but they all fell upon the mountain called Gilboa. But when those Hebrews that dwelt in the valley beyond Jordan, and those who had their cities in the plain, heard that Saul and his sons were fallen, and that the multitude about them were destroyed, they left their own cities, and fled to such as were the best fortified and fenced; and the Philistines, finding those cities deserted, came and dwelt in them." }
+  "josephus-antiquities|6.14.8":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.14.8", text: "On the next day, when the Philistines came to strip their enemies that were slain, they got the bodies of Saul and of his sons, and stripped them, and cut off their heads; and they sent messengers all about their country, to acquaint them that their enemies were fallen; and they dedicated their armor in the temple of Astarte, but hung their bodies on crosses at the walls of the city Bethshun, which is now called Scythepolls. But when the inhabitants of Jabesh-Gilead heard that they had dismembered the dead bodies of Saul and of his sons, they deemed it so horrid a thing to overlook this barbarity, and to suffer them to be without funeral rites, that the most courageous and hardy among them [and indeed that city had in it men that were very stout both in body and mind] journeyed all night, and came to Bethshun, and approached to the enemy's wall, and taking down the bodies of Saul and of his sons, they carried them to Jabesh, while the enemy were not able enough nor bold enough to hinder them, because of their great courage." }
+      - { text: "So the people of Jabesh wept all in general, and buried their bodies in the best place of their country, which was named Areurn; and they observed a public mourning for them seven days, with their wives and children, beating their breasts, and lamenting the king and his sons, without either tasting meat or drink [till the evening.]" }
+  "josephus-antiquities|6.14.9":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "6.14.9", text: "To this his end did Saul come, according to the prophecy of Samuel, because he disobeyed the commands of God about the Amalekites, and on the account of his destroying the family of Ahimelech the high priest, with Ahimelech himself, and the city of the high priests. Now Saul, when he had reigned eighteen years while Samuel was alive, and after his death two [and twenty], ended his life in this manner." }
+  "josephus-antiquities|7.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.1.1", text: "This fight proved to be on the same day whereon David was come back to Ziklag, after he had overcome the Amalekites. Now when he had been already two days at Ziklag, there came to him the man who slew Saul, which was the third day after the fight. He had escaped out of the battle which the Israelites had with the Philistines, and had his clothes rent, and ashes upon his head. And when he made his obeisance to David, he inquired of him whence he came." }
+      - { text: "He replied, from the battle of the Israelites; and he informed him that the end of it was unfortunate, many ten thousands of the Israelites having been cut off, and Saul, together with his sons, slain. He also said that he could well give him this information, because he was present at the victory gained over the Hebrews, and was with the king when he fled. Nor did he deny that he had himself slain the king, when he was ready to be taken by the enemy, and he himself exhorted him to do it, because, when he was fallen on his sword, his great wounds had made him so weak that he was not able to kill himself." }
+      - { text: "He also produced demonstrations that the king was slain, which were the golden bracelets that had been on the king's arms, and his crown, which he had taken away from Saul's dead body, and had brought them to him. So David having no longer any room to call in question the truth of what he said, but seeing most evident marks that Saul was dead, he rent his garments, and continued all that day with his companions in weeping and lamentation. This grief was augmented by the consideration of Jonathan; the son of Saul, who had been his most faithful friend, and the occasion of his own deliverance." }
+      - { text: "He also demonstrated himself to have such great virtue, and such great kindness for Saul, as not only to take his death to heart, though he had been frequently in danger of losing his life by his means, but to punish him that slew him; for when David had said to him that he was become his own accuser, as the very man who had slain the king, and when he had understood that he was the son of an Amalekite, he commanded him to be slain. He also committed to writing some lamentations and funeral commendations of Saul and Jonathan, which have continued to my own age." }
+  "josephus-antiquities|7.1.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.1.2", text: "Now when David had paid these honors to the king, he left off his mourning, and inquired of God by the prophet which of the cities of the tribe of Judah he would bestow upon him to dwell in; who answered that he bestowed upon him Hebron. So he left Ziklag, and came to Hebron, and took with him his wives, who were in number two, and his armed men; whereupon all the people of the forementioned tribe came to him, and ordained him their king. But when he heard that the inhabitants of Jabesh-gilead had buried Saul and his sons [honorably], he sent to them and commended them, and took what they had done kindly, and promised to make them amends for their care of those that were dead; and at the same time he informed them that the tribe of Judah had chosen him for their king." }
+  "josephus-antiquities|7.1.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.1.6", text: "When David heard that Abner was slain, it grieved his soul; and he called all men to witness, with stretching out his hands to God, and crying out that he was not a partaker in the murder of Abner, and that his death was not procured by his command or approbation. He also wished the heaviest curses might light upon him that slew him and upon his whole house; and he devoted those that had assisted him in this murder to the same penalties on its account; for he took care not to appear to have had any hand in this murder, contrary to the assurances he had given and the oaths he had taken to Abner." }
+      - { text: "However, he commanded all the people to weep and lament this man, and to honor his dead body with the usual solemnities; that is, by rending their garments, and putting on sackcloth, and that things should be the habit in which they should go before the bier; after which he followed it himself, with the elders and those that were rulers, lamenting Abner, and by his tears demonstrating his good-will to him while he was alive, and his sorrow for him now he was dead, and that he was not taken off with his consent." }
+      - { text: "So he buried him at Hebron in a magnificent manner, and indited funeral elegies for him; he also stood first over the monument weeping, and caused others to do the same; nay, so deeply did the death of Abner disorder him, that his companions could by no means force him to take any food, but he affirmed with an oath that he would taste nothing till the sun was set. This procedure gained him the good-will of the multitude; for such as had an affection for Abner were mightily satisfied with the respect he paid him when he was dead, and the observation of that faith he had plighted to him, which was shown in his vouchsafing him all the usual ceremonies, as if he had been his kinsman and his friend, and not suffering him to be neglected and injured with a dishonorable burial, as if he had been his enemy; insomuch that the entire nation rejoiced at the king's gentleness and mildness of disposition, every one being ready to suppose that the king would have taken the same care of them in the like circumstances, which they saw be showed in the burial of the dead body of Abner." }
+      - { text: "And indeed David principally intended to gain a good reputation, and therefore he took care to do what was proper in this case, whence none had any suspicion that he was the author of Abner's death. He also said this to the multitude, that he was greatly troubled at the death of so good a man; and that the affairs of the Hebrews had suffered great detriment by being deprived of him, who was of so great abilities to preserve them by his excellent advice, and by the strength of his hands in war." }
+      - { text: "But he added, that \"God, who hath a regard to all men's actions, will not suffer this man [Joab] to go off unrevenged; but know ye, that I am not able to do any thing to these sons of Zeruiah, Joab and Abishai, who have more power than I have; but God will requite their insolent attempts upon their own heads.\" And this was the fatal conclusion of the life of Abner." }
+  "josephus-antiquities|7.2.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.2.1", text: "When Ishbosheth, the son of Saul, had heard of the death of Abner, he took it to heart to be deprived of a man that was of his kindred, and had indeed given him the kingdom, but was greatly afflicted, and Abner's death very much troubled him; nor did he himself outlive any long time, but was treacherously set upon by the sons of Rimmon, [Baanah and Rechab were their names,] and was slain by them; for these being of a family of the Benjamites, and of the first rank among them, thought that if they should slay Ishbosheth, they should obtain large presents from David, and be made commanders by him, or, however, should have some other trust committed to them." }
+      - { text: "So when they once found him alone, and asleep at noon, in an upper room, when none of his guards were there, and when the woman that kept the door was not watching, but was fallen asleep also, partly on account of the labor she had undergone, and partly on account of the heat of the day, these men went into the room in which Ishbosheth, Saul's son, lay asleep, and slew him; they also cut off his head, and took their journey all that night, and the next day, as supposing themselves flying away from those they had injured, to one that would accept of this action as a favor, and would afford them security." }
+      - { text: "So they came to Hebron, and showed David the head of Ishbosheth, and presented themselves to him as his well-wishers, and such as had killed one that was his enemy and antagonist. Yet David did not relish what they had done as they expected, but said to them, \"You vile wretches, you shall immediately receive the punishment you deserve. Did not you know what vengeance I executed on him that murdered Saul, and brought me his crown of gold, and this while he who made this slaughter did it as a favor to him, that he might not be caught by his enemies?" }
+      - { text: "Or do you imagine that I am altered in my disposition, and suppose that I am not the same man I then was, but am pleased with men that are wicked doers, and esteem your vile actions, when you are become murderers of your master, as grateful to me, when you have slain a righteous man upon his bed, who never did evil to any body, and treated you with great good-will and respect? Wherefore you shall suffer the punishment due on his account, and the vengeance I ought to inflict upon you for killing Ishbosheth, and for supposing that I should take his death kindly at your hands; for you could not lay a greater blot on my honor, than by making such a supposal.\" When David had said this, he tormented them with all sorts of torments, and then put them to death; and he bestowed all accustomed rites on the burial of the head of Ishbosheth, and laid it in the grave of Abner." }
+  "josephus-antiquities|7.1.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "7.1.5", text: "Now when Abner heard what the messengers said, [for they overtook him in a certain place called Besira, which was distant from Hebron twenty furlongs,] he suspected none of the mischief which was befalling him, and came back." }
+      - { text: "So he took him aside from his own followers, as if he would speak with him in private, and brought him into a void place of the gate, having himself nobody with him but his brother Abishai; then he drew his sword, and smote him in the groin; upon which Abner died by this treachery of Joab, which, as he said himself, was in the way of punishment for his brother Asahel, whom Abner smote and slew as he was pursuing after him in the battle of Hebron, but as the truth was, out of his fear of losing his command of the army, and his dignity with the king, and lest he should be deprived of those advantages, and Abner should obtain the first rank in David's court." }
+  "pseudo-philo|58":
+    note: "Agag was the king of Amalek, whom Saul was told to kill."
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/cu31924063410827"
+    lines:
+      - { n: "58:2", text: "And Saul departed and fought against Amalech, and saved alive Agag the king of Amalech because he said to him: I will shew thee hidden treasures. Therefore he spared him and saved him alive and brought him unto Armathem." }
+      - { n: "58:3", text: "And God said unto Samuel: Hast thou seen how the king is corrupted with money even in a moment, and hath saved alive Agag king of Amalech and his wife? Now therefore suffer Agag and his wife to come together this night, and to-morrow thou shalt slay him; but his wife they shall preserve till she bring forth a male child, and then she also shall die, and he that is born of her shall be an offence unto Saul." }
+  "pseudo-philo|64:1":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/cu31924063410827"
+    lines:
+      - { n: "64:1", text: "Then Saul took thought, saying: I will surely take away the sorcerers out of the land of Israel. So shall men remember me after my departure. And Saul scattered all the sorcerers out of the land. And God said: Behold, Saul hath taken away the sorcerers out of the land, not because of the fear of me, but that he might make himself a name. Behold, whom he hath scattered, unto them let him resort, and get divination from them, because he hath no prophets." }
+  "pseudo-philo|64:3-4":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/cu31924063410827"
+    lines:
+      - { n: "64:3", text: "And Saul said unto the people: Let us seek out a diviner and inquire of him that which I have in mind. And the people answered him: Behold, now there is a woman named Sedecla, the daughter of Debin the Madianite, which deceived the people of Israel with sorceries: and lo she dwelleth in Endor." }
+      - { n: "64:4", text: "And Saul put on vile raiment and went unto her, he and two men with him, by night and said unto her: Raise up unto me Samuel. And she said: I am afraid of the king Saul. And Saul said unto her: Thou shalt not be harmed of Saul in this matter. And Saul said within himself: When I was king in Israel, even though the Gentiles saw me not, yet knew they that I was Saul. And Saul asked the woman, saying: Hast thou seen Saul at any time? And she said: Oftentimes. And Saul went out and wept and said: Lo, now I know that my beauty is changed, and that the glory of my kingdom is passed from me." }
+  "pseudo-philo|64:5-6":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/cu31924063410827"
+    lines:
+      - { n: "64:5", text: "And it came to pass, when the woman saw Samuel coming up, and beheld Saul with him, that she cried out and said: Behold, thou art Saul, wherefore hast thou deceived me? And he said unto her: Fear not, but tell me what thou sawest. And she said: Lo, these 40 years have I raised up the dead for the Philistines, but this appearance hath not been seen, neither shall it be seen hereafter." }
+      - { n: "64:6", text: "And Saul said unto her: What is his form? And she said: Thou inquirest of me concerning the gods. For, behold, his form is not the form of a man. For he is arrayed in a white robe and hath a mantle upon it, and two angels leading him." }
+  "pseudo-philo|64:7-8":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/cu31924063410827"
+    lines:
+      - { n: "64:7", text: "And Samuel said unto him: Why hast thou disquieted me to bring me up? I thought that the time was come for me to receive the reward of my deeds. Therefore boast not thyself, O king, neither thou, O woman. For it is not ye that have brought me up, but the precept which God spake unto me while I yet lived, that I should come and tell thee that thou hadst sinned yet the second time in neglecting God." }
+      - { n: "64:8", text: "Now therefore to-morrow shalt thou and thy sons be with me, when the people are delivered into the hands of the Philistines. … And Saul heard the words of Samuel, and his soul melted and he said: Behold, I depart to die with my sons, if perchance my destruction may be an atonement for mine iniquities." }
+  "pseudo-philo|65":
+    note: "The book stops here. Its ending is lost, or was never written."
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/cu31924063410827"
+    lines:
+      - { n: "65:2", text: "And Saul said to him that bare his armour: Take thy sword and slay me before the Philistines come and abuse me. And he that bare his armour would not lay hands upon him." }
+      - { n: "65:3", text: "And he himself bowed upon his sword, and he could not die. And he looked behind him and saw a man running and called unto him and said: Take my sword and slay me. For my life is yet in me." }
+      - { n: "65:4", text: "And he came to slay him. And Saul said unto him: Before thou kill me, tell me, who art thou? And he said unto him: I am Edab, the son of Agag king of the Amalechites. And Saul said: Behold, now the words of Samuel are come upon me even as he said: He that shall be born of Agag shall be an offence unto thee." }
+      - { n: "65:5", text: "But go thou and say unto David: I have slain thine enemy. And thou shalt say unto him: Thus saith Saul: Be not mindful of my hatred, neither of mine unrighteousness. …" }
+  "ben-sira|46:20":
+    note: "“He” is Samuel. “Fell asleep” means died."
+    edition: "World English Bible (public domain)."
+    link: "https://ebible.org/eng-web/SIR46.htm"
+    lines:
+      - { n: "46:20", text: "Even after he fell asleep, he prophesied, and showed the king his end, and lifted up his voice from the earth in prophecy, to blot out the wickedness of the people." }
+  "justin-trypho|105":
+    edition: "Translation: Ante-Nicene Fathers, vol. 1, 1885 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/anf01.viii.iv.cv.html"
+    lines:
+      - { text: "And that the souls survive, I have shown to you from the fact that the soul of Samuel was called up by the witch, as Saul demanded. And it appears also, that all the souls of similar righteous men and prophets fell under the dominion of such powers, as is indeed to be inferred from the very facts in the case of that witch." }
+      - { text: "Hence also God by His Son teaches us for whose sake these things seem to have been done, always to strive earnestly, and at death to pray that our souls may not fall into the hands of any such power." }
+  "tertullian-soul|57":
+    edition: "Translation: Ante-Nicene Fathers, vol. 3, 1885 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/anf03.iv.xi.lvii.html"
+    lines:
+      - { text: "God forbid, however, that we should suppose that the soul of any saint, much less of a prophet, can be dragged out of (its resting-place in Hades) by a demon. We know that “Satan himself is transformed into an angel of light”—much more into a man of light …" }
+      - { text: "You must not imagine that he who produced the phantom was one, and he who consulted it was another; but that it was one and the same spirit, both in the sorceress and in the apostate (king), which easily pretended an apparition of that which it had already prepared them to believe as real." }
+  "belly-myther|Origen, Homily 5 on 1 Kingdoms":
+    note: "Origen says that the narrator, and not only the woman, calls the figure Samuel. The Bible does not say that she saw a demon pretending to be him. Samuel was among the dead because all the prophets went there to announce that Christ was coming. “Why is it absurd that physicians should descend to those who are sick?” In translations the First Book of Samuel is called by its Greek name, 1 Kingdoms. Translated by Rowan Greer and Margaret Mitchell, 2007."
+    link: "https://www.sbl-site.org/wp-content/uploads/2024/11/GreerEndor.pdf"
+  "belly-myther|Eustathius, Against Origen":
+    note: "Eustathius, bishop of Antioch, answers Origen in about 320 CE. A demon cannot bring up the soul of a prophet. Saul never saw anything, so his belief that it was Samuel proves nothing. The woman was out of her mind, and a demon spoke through her. Translated by Rowan Greer and Margaret Mitchell, 2007."
+    link: "https://www.sbl-site.org/wp-content/uploads/2024/11/GreerEndor.pdf"
+  "leviticus-rabbah|26:7, on the roosters":
+    edition: "Translation: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. An extract."
+    link: "https://www.sefaria.org/Vayikra_Rabbah.26.7"
+    lines:
+      - { text: "This is analogous to a king who entered a province and said: ‘All the roosters that are here shall be slaughtered tonight.’ When he sought to leave, he said: ‘Is there a rooster that will crow?’ They said to him: ‘Are you not the one who decreed and said: All the roosters that are here shall be slaughtered?’" }
+  "leviticus-rabbah|26:7, on the oath":
+    edition: "Translation: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. An extract."
+    link: "https://www.sefaria.org/Vayikra_Rabbah.26.7"
+    lines:
+      - { text: "This is analogous to a woman who is with her paramour and takes an oath by the life of her husband. So too, Saul consults a conjurer and a necromancer and says: “As the Lord lives, surely you will incur no blame for this matter” (I Samuel 28:10)." }
+  "leviticus-rabbah|26:7, on seeing and hearing":
+    edition: "Translation: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. An extract."
+    link: "https://www.sefaria.org/Vayikra_Rabbah.26.7"
+    lines:
+      - { text: "How did she know he was Saul? It is because the way that [a spirit] ascends to a commoner is not like the way it ascends to a king. To a commoner, it ascends face down and to a king it ascends face up." }
+      - { text: "The one who raises him sees him, but does not hear his voice. The one who needs him, hears his voice but does not see him. One who does not need him, neither sees nor hears him. So, the woman who raised Samuel saw him, but did not hear his voice. Saul, who needed him, heard his voice but did not see him. Avner and Amasa, who did not need him, neither saw nor heard him." }
+  "leviticus-rabbah|26:7, on the Day of Judgment":
+    edition: "Translation: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. An extract."
+    link: "https://www.sefaria.org/Vayikra_Rabbah.26.7"
+    lines:
+      - { text: "Some say that Samuel believed that it was the Day of Judgment, and he was afraid, and he brought Moses up with him, as elohim is no one other than Moses, as it is stated: “See, I have placed you as a master [elohim] for Pharaoh” (Exodus 7:1). The matters can be inferred a fortiori: If Samuel, in whose regard it is written: “All Israel from Dan to Beersheba knew that Samuel was faithful as a prophet of the Lord” (I Samuel 3:20), was afraid because he believed that it was Judgment Day, we, all the more so." }
+  "leviticus-rabbah|26:7, on Samuel’s answer":
+    edition: "Translation: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. An extract."
+    link: "https://www.sefaria.org/Vayikra_Rabbah.26.7"
+    lines:
+      - { text: "When I was with you, I was in the world of falsehood, and you would hear from me false matters because I was afraid that you would kill me. Now I am in the world of truth and you are hearing from me only matters of truth." }
+      - { text: "And if I flee?’ He said to him: ‘If you flee you will be spared, but if you accept the attribute of justice upon yourself, “tomorrow, you and your sons are with me” (I Samuel 28:19).’ What is “with me”? Within my partition." }
+  "leviticus-rabbah|26:7, on the angels":
+    edition: "Translation: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. An extract."
+    link: "https://www.sefaria.org/Vayikra_Rabbah.26.7"
+    lines:
+      - { text: "Avner and Amasa said to him: ‘What did Samuel say to you?’ He said to them: ‘He said to me: Tomorrow you will descend into battle and emerge victorious. Moreover, your sons will be appointed prominent officials.’ He took his three sons and went out to war. Reish Lakish said: At that moment, the Holy One blessed be He summoned the ministering angels and said to them: ‘Come and see a creation that I created in My world. The way of the world is that a man goes to a house of feasting and does not take his sons with him due to the evil eye. This person is going out to war and knows that he will be killed, and he takes his sons with him and rejoices over the attribute of justice that will strike him.’" }
+  "leviticus-rabbah|26:7, on five sins":
+    edition: "Translation: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. An extract."
+    link: "https://www.sefaria.org/Vayikra_Rabbah.26.7"
+    lines:
+      - { text: "That righteous one was killed for five sins, as it is stated: “Saul died for his trespass that he trespassed against the Lord” (I Chronicles 10:13); for killing [all the residents of] Nov, city of the priests; and for sparing Agag; and for not heeding Samuel, as it is stated: “Wait seven days until my arrival to you” (I Samuel 10:8), but he did not do so; and for consulting a conjurer and a necromancer" }
+  "semachot|2:1":
+    edition: "Translation: The Minor Tractates of the Talmud, trans. A. Cohen, Soncino Press, 1965 (CC-BY), from Sefaria."
+    link: "https://www.sefaria.org/Tractate_Semachot.2"
+    lines:
+      - { n: "2:1", text: "We do not occupy ourselves in any respect with the funeral rites of one who committed suicide wilfully. … The general rule is: With anything that makes for respect of the living we occupy ourselves, but with anything that does not make for the respect of the living, the public do not in any way occupy themselves." }
+  "semachot|2:3-6":
+    edition: "Translation: The Minor Tractates of the Talmud, trans. A. Cohen, Soncino Press, 1965 (CC-BY), from Sefaria."
+    link: "https://www.sefaria.org/Tractate_Semachot.2"
+    lines:
+      - { n: "2:3", text: "If a person was found strangled or hanging from a tree or lying dead on a sword, he is presumed not to have committed suicide wilfully, and none [of the rites] are withheld from him." }
+      - { n: "2:4", text: "It is related of the son of Gorgias of Lydda that he ran away from school and his father pointed to his ear. In fear of his father he went and destroyed himself in a pit. They went and inquired of R. Ṭarfon who ruled: We do not withhold anything from him." }
+      - { n: "2:5", text: "It is related of a child in Benë Beraḳ that he broke a bottle on the Sabbath and his father pointed to his ear. In fear of his father he went and destroyed himself in a pit. They inquired of R. ‘Aḳiba who ruled: We do not withhold anything from him." }
+      - { n: "2:6", text: "Hence the Sages ruled: A man should not point at the ear of a child, but either punish him immediately or keep silent and say nothing to him." }
+  "shulchan-arukh|Yoreh De’ah 345:3":
+    edition: "Translation: Wikisource Shulchan Aruch (CC-BY-SA), from Sefaria."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Yoreh_De'ah.345.3"
+    lines:
+      - { n: "345:3", text: "A minor, who knowingly commits suicide - is counted as if it was done unknowingly. Such is also the case with an adult who knowingly commits suicide but does so under distress, like King Saul - we do not withhold anything from him." }
+  "tabari|Talut and the dead prophet":
+    note: "The baker brings Talut (Saul) to the hidden woman, and she faints with fear. She says she knows of no way for Talut to be forgiven, but asks for the grave of a prophet. They take her to the grave of Joshua. She prays, and Joshua comes out, shaking the dust from his head. He looks at the three of them and asks: “Has the resurrection come?” She says no, and asks about Talut. Joshua answers, and then falls back dead into the grave. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|Talut and the dead prophet, another name":
+    note: "Al-Tabari adds that an earlier historian, Ibn Ishaq, gave the prophet who rose from the grave another name: Elisha. Our summary, from the Arabic text linked here."
     link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"

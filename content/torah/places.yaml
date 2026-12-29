@@ -65,3 +65,27 @@
 - { id: ramah, name: Ramah, lat: 31.854, lng: 35.234, note: "Samuel’s home town, a short way north of Jerusalem. It is usually placed at er-Ram.", cites: ["1sam|1 Sam 19:18"] }
 - { id: nob, name: Nob, note: "The town of the priests. The prophet Isaiah names it as the last stop of an army that can already see Jerusalem. Its ruins have not been identified for certain.", cites: ["1sam|1 Sam 22:19", "isa|Isa 10:32"], candidates: [ { name: Mount Scopus, lat: 31.793, lng: 35.245, note: "One suggestion: the ridge just northeast of Jerusalem, with a clear view of the city." } ] }
 - { id: adullam, name: Cave of Adullam, lat: 31.650, lng: 35.003, note: "Where David hides with his family and four hundred men. The town of Adullam stood in the low hills southwest of Jerusalem.", cites: ["1sam|1 Sam 22:1-2"] }
+- id: endor
+  name: Endor
+  note: "The village where Saul visits the woman who calls up the dead. It was near Mount Tabor. Nobody is sure of the exact spot."
+  candidates:
+    - { name: "Khirbet Safsafa", lat: 32.641, lng: 35.377, note: "A ruin northeast of Shunem. Most maps put Endor here." }
+    - { name: "Indur", lat: 32.637, lng: 35.377, note: "A village close by that kept the old name until 1948. Digging there found nothing old enough." }
+  cites: ["1sam|1 Sam 28:7", "josh|Josh 17:11"]
+- { id: shunem, name: Shunem, lat: 32.605, lng: 35.335, note: "Where the Philistines camp before Saul’s last battle. It lies on the north side of the valley, across from Mount Gilboa.", cites: ["1sam|1 Sam 28:4"] }
+- { id: gilboa, name: Mount Gilboa, lat: 32.434, lng: 35.414, note: "The ridge where Saul and three of his sons die in battle.", cites: ["1sam|1 Sam 31:1"] }
+- { id: beth-shan, name: Beth-shan, lat: 32.504, lng: 35.503, note: "A town on a high mound near the Jordan River. The Philistines hang Saul’s body on its wall.", cites: ["1sam|1 Sam 31:10"] }
+- { id: jabesh-gilead, name: Jabesh-gilead, lat: 32.41, lng: 35.68, note: "An Israelite town east of the Jordan River. Its exact place is not certain.", cites: ["1sam|1 Sam 11:1"] }
+- id: ziklag
+  name: Ziklag
+  note: "The town in the south that a Philistine king gave to David. More than a dozen places have been suggested for it."
+  candidates:
+    - { name: "Tel Halif", lat: 31.383, lng: 34.866, note: "A mound northeast of Beersheba. It is one of the suggestions." }
+  cites: ["1sam|1 Sam 27:5-6"]
+- id: mahanaim
+  name: Mahanaim
+  note: "The town across the Jordan where Saul’s son is made king. Its place is not certain."
+  candidates:
+    - { name: "Tulul adh-Dhahab", lat: 32.186, lng: 35.687, note: "Twin mounds on the Jabbok River in Jordan. The western one is one of two suggested sites." }
+  cites: ["2sam|2 Sam 2:8-9"]
+- { id: gibeon, name: Gibeon, lat: 31.848, lng: 35.186, note: "A town northwest of Jerusalem, with a large pool. The men of David and of Saul’s son fight here.", cites: ["2sam|2 Sam 2:12-17"] }

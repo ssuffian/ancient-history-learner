@@ -353,3 +353,45 @@
     - "A history of the world, from creation to the writer’s own time. Al-Tabari collected what earlier teachers had told, and named the person each report came from."
     - "The Qur’an gives the story of Saul, whom it calls Talut, in six verses. Al-Tabari adds much more: how Talut turned against David, and how he was sorry in the end. These are stories told by Muslims, and not part of the Qur’an."
   cites: ["tabari|Talut and David, the wineskin", "quran|Q 2:246-251"]
+- id: "odyssey"
+  name: "The Odyssey"
+  who: "Greece"
+  when: "About 700 BCE"
+  about:
+    - "A long poem about Odysseus, a Greek hero who needs ten years to get home from the war at Troy. The Greeks called its poet Homer. Homer’s other poem is the Iliad."
+    - "In the eleventh part Odysseus goes to the edge of the world and calls up the dead, to ask the way home."
+  cites: ["odyssey|11.23-50", "odyssey|11.90-137"]
+- id: "gilgamesh-netherworld"
+  name: "Gilgamesh, Enkidu and the Netherworld"
+  who: "Sumer, in the south of today’s Iraq"
+  when: "Copies from about 1800 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "A poem in Sumerian, the oldest written language of Iraq. Gilgamesh’s servant and friend Enkidu goes down to the world of the dead and cannot come back. A god opens a hole in the ground, so that the two can talk."
+    - "It is older than the famous Epic of Gilgamesh. Its last part was later added to that epic."
+  cites: ["gilgamesh-netherworld|the ghost of Enkidu"]
+- id: "hittite-pits"
+  name: "Hittite pit rituals"
+  who: "Priests of the Hittites, in today’s Turkey"
+  when: "About 1400–1200 BCE"
+  about:
+    - "Clay tablets that say, step by step, how to call gods of the underworld up out of a pit. They name the hour, the gifts, and the tools."
+    - "The American scholar Harry Hoffner compared them in 1967 with the story of Saul at Endor."
+  cites: ["hoffner-1967"]
+- id: "ben-sira"
+  name: "The Wisdom of Ben Sira"
+  who: "Jesus ben Sira, a Jewish teacher in Jerusalem"
+  when: "About 180 BCE"
+  about:
+    - "A book of advice about family, money, friends and God. Near the end it praises the great men of the Bible, one after another."
+    - "Catholics and Orthodox Christians have it in their Bibles. Jews and Protestants do not. It is also called Sirach."
+  cites: ["ben-sira|46:20"]
+- id: "ashurbanipal"
+  name: "The records of King Ashurbanipal"
+  who: "The king of Assyria, in the north of today’s Iraq"
+  when: "About 650–630 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "The king had the story of his wars written on clay. He speaks as “I,” and thanks his gods for each victory."
+    - "He is proud of how he punished his enemies, and describes it in detail. The records were meant to frighten others, and to please the gods."
+  cites: ["assyrian-records|§815", "assyrian-records|§866"]

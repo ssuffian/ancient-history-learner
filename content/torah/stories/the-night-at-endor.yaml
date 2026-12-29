@@ -1,0 +1,271 @@
+id: the-night-at-endor
+title: The Night at Endor
+order: 104
+group: later
+status: ready
+reference: 1 Samuel 28
+line: "The night before his last battle, King Saul asks a woman to call up a dead prophet, which he himself has forbidden."
+who:
+  - { person: saul, name: Saul, role: "The first king of Israel. He has lost God’s favor, and he knows it." }
+  - { name: The woman of Endor, role: "She calls up the dead, in secret. The Bible never gives her name, and never calls her a witch." }
+  - { person: samuel, name: Samuel, role: "The prophet who made Saul king, and later told him that God had rejected him. He is dead when the story begins." }
+  - { person: david, name: David, role: "The man who will be king next. He is living among the enemy, to be safe from Saul." }
+places: [endor, shunem, gilboa, ramah]
+torahTime:
+  label: The last night of King Saul’s life
+  basis: stated
+  text: "The Bible gives no year. It says that Saul dies in battle the next day."
+  cites: ["1sam|1 Sam 28:19", "1sam|1 Sam 31:6"]
+history:
+  status: setting
+  label: Set about 1000 BCE
+  text: "No record outside the Bible mentions this night, and none could be expected. The custom behind it was real. Texts from several ancient peoples describe how to call up spirits from under the ground, often at night and beside a pit."
+  cites: [hoffner-1967, "odyssey|11.23-50"]
+written:
+  label: Probably between about 700 and 550 BCE
+  short: "The story is part of the First Book of Samuel, which was put together from older stories. It stands a little out of place, so it may once have been told alone."
+  settings:
+    - { voice: scholars, title: "Under kings who banned mediums (about 700–600 BCE)", text: "The Bible says that King Josiah of Judah drove out the people who called up the dead, in the late 600s BCE. A story about a king who broke that very law would have had a clear message then.", cites: ["2kgs|2 Kgs 23:24", mccarter-1980] }
+    - { voice: jewish, title: "Two prophets finished the book (about 1000 BCE)", text: "In Jewish tradition Samuel wrote the book that has his name. But he is dead in this chapter. The Talmud, the great collection of the rabbis’ teaching, says that the prophets Gad and Nathan finished it.", cites: ["talmud-bavli|Bava Batra 14b", "talmud-bavli|Bava Batra 15a:8"] }
+  clues:
+    - { title: The armies move backward, text: "In this chapter the enemy is already camped at Shunem, in the north. In the next chapter the same army is still at Aphek, far to the south, and only then marches north.", cites: ["1sam|1 Sam 28:4", "1sam|1 Sam 29:1", "1sam|1 Sam 29:11"] }
+    - { title: Samuel’s death is told twice, text: "The Bible has already said, three chapters earlier, that Samuel died and was buried at Ramah. This story says it again, as if to begin fresh.", cites: ["1sam|1 Sam 25:1", "1sam|1 Sam 28:3"] }
+    - { title: The dead prophet repeats himself, text: "Samuel’s words here match what he told Saul while he was alive: God has torn the kingdom away and given it to someone else. The writer knew that earlier scene.", cites: ["1sam|1 Sam 15:28", "1sam|1 Sam 28:17"] }
+  caution: "Nobody has the older stories that the writers used. A story can be out of place for other reasons too. Some readers think the writer simply finished with Saul’s night before going back to David."
+meanwhile: []
+timeline:
+  line: "The night is set about 1000 BCE. People have argued ever since about who came up out of the ground."
+  band: { from: -700, to: -550, label: 1 Samuel is probably being put together }
+  set:
+    - { title: "The end of Saul’s reign", from: -1030, to: -990, when: "About 1000 BCE", voice: scholars, guess: true, text: "Historians count back from later kings whose dates are better known.", cites: [finkelstein-silberman-2006] }
+  written:
+    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Saul and David are joined into one long history.", cites: [mccarter-1980, finkelstein-silberman-2006] }
+    - { title: "Chronicles gives its verdict", from: -400, to: -300, when: "About the 4th century BCE", voice: torah, text: "The Book of Chronicles goes over the history of the kings again. It does not tell this story. It only says that Saul died partly because he had asked a ghost for advice.", cites: ["1chr|1 Chr 10:13-14"] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Sumer, the Hittites and Greece"
+    when: "About 1800–700 BCE"
+    line: "Three peoples around the eastern Mediterranean and in Iraq. All of them told of openings in the ground through which spirits could come up."
+    works: [gilgamesh-netherworld, hittite-pits, odyssey]
+    entries:
+      - { title: "Gilgamesh and the ghost", from: -1850, to: -1750, when: "Copies from about 1800 BCE", guess: true, works: [gilgamesh-netherworld], text: "In a poem from Sumer, in the south of today’s Iraq, a king talks with his dead friend.", cites: ["gilgamesh-netherworld|the ghost of Enkidu"] }
+      - { title: "Hittite pit rituals", from: -1400, to: -1200, when: "About 1400–1200 BCE", guess: true, works: [hittite-pits], text: "Instructions for calling powers of the underworld out of a pit. The Hittites lived in what is now Turkey.", cites: [hoffner-1967] }
+      - { title: "The Odyssey", from: -750, to: -650, when: "About 700 BCE", guess: true, works: [odyssey], text: "A lost Greek hero asks a dead prophet how to get home.", cites: ["odyssey|11.90-137"] }
+  - id: early-jewish
+    voice: jewish
+    name: "The Greek Bible, Pseudo-Philo and Josephus"
+    when: "About 200 BCE–94 CE"
+    line: "Jews in the Greek and Roman world. They translated the story, retold it, and asked what kind of people Saul and the woman were."
+    works: [septuagint, ben-sira, pseudo-philo, josephus]
+    entries:
+      - { title: "Ben Sira", from: -190, to: -175, when: "About 180 BCE", works: [ben-sira], text: "A teacher in Jerusalem praises Samuel for speaking as a prophet even after his death.", cites: ["ben-sira|46:20"] }
+      - { title: "The Greek translation", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "It calls the woman someone who speaks from her belly.", cites: ["septuagint|1 Sam 28:7-9"] }
+      - { title: "Pseudo-Philo", from: 1, to: 100, when: "About the 1st century CE", guess: true, works: [pseudo-philo], text: "An unknown Jewish writer adds angels, tears and a name for the woman.", cites: ["pseudo-philo|64:3-4"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "A Jewish historian stops the story to praise the woman.", cites: ["josephus-antiquities|6.14.4"] }
+  - id: church-fathers
+    voice: christian
+    name: "The early Christian teachers"
+    when: "About 155–320 CE"
+    line: "Writers in the first centuries of the church. For them the question was urgent: does a sorcerer have power over the soul of a holy man?"
+    entries:
+      - { title: "Justin", from: 155, to: 160, when: "About 155–160 CE", text: "A teacher in Rome says that the soul of Samuel really came.", cites: ["justin-trypho|105"] }
+      - { title: "Tertullian", from: 205, to: 215, when: "About 210 CE", guess: true, text: "A writer in North Africa says that it was a demon in disguise.", cites: ["tertullian-soul|57"] }
+      - { title: "Origen and Eustathius", from: 238, to: 325, when: "About 240 and 320 CE", guess: true, text: "One preaches that it was Samuel. Eighty years later the other writes a whole book against him.", cites: ["belly-myther|Origen, Homily 5 on 1 Kingdoms", "belly-myther|Eustathius, Against Origen"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–600 CE"
+    line: "Jewish teachers whose discussions fill the Talmud and Leviticus Rabbah, a book of sermons. They are hard on Saul’s mistake, and gentle with Saul."
+    entries:
+      - { title: "Leviticus Rabbah", from: 400, to: 500, when: "About the 5th century CE", guess: true, text: "A sermon goes through the whole night, line by line.", cites: ["leviticus-rabbah|26:7, on the roosters"] }
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "The rabbis find one word in Samuel’s speech that means Saul is forgiven.", cites: ["talmud-bavli|Berakhot 12b:12"] }
+  - id: tabari
+    voice: islamic
+    name: "Al-Tabari’s History"
+    when: "About 915 CE"
+    line: "A Muslim scholar in Baghdad who collected older reports. In one of them Saul, called Talut, goes to a grave to ask whether God can forgive him. The story is not in the Qur’an."
+    works: [al-tabari-history]
+    entries:
+      - { title: "Al-Tabari", from: 900, to: 915, when: "About 915 CE", works: [al-tabari-history], text: "He writes down the story of Talut, the woman and the prophet who rises.", cites: ["tabari|Talut and the dead prophet"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They compare the story with rituals of other peoples, and look closely at its rare Hebrew words."
+    entries:
+      - { title: "The study of the word “ob”", from: 1967, to: 2025, when: "From 1967 until now", text: "The American scholar Harry Hoffner compares the Hebrew word for the woman’s power with the names of ritual pits.", cites: [hoffner-1967] }
+scenes:
+  - title: The ban
+    text: "Samuel the prophet is dead. All Israel has mourned him, and he lies buried in Ramah, his home town. He was the man who told Saul what God wanted. King Saul has also driven out of the country everyone who calls up the dead or tells the future through spirits. God’s law forbids it. So there is no prophet to ask now, and nobody else is allowed to answer."
+    place: ramah
+    where: "Ramah, Samuel’s home town, in the hills north of Jerusalem."
+    cites: ["1sam|1 Sam 28:3", "lev|Lev 20:27", "deut|Deut 18:10-11"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: A pit, a ladder and an ear, works: [hittite-pits], text: "Other peoples wrote down how to do it. The Hittites, who ruled in what is now Turkey, dug pits at night and offered wine, oil, bread and blood. They let down a small silver ladder, probably so that a spirit could climb up. They also let down a silver ear, as a sign that it should listen.", cites: [hoffner-1967], matters: "Saul’s ban went against something that people around Israel did openly. Kings and priests used such rituals too.", more: { about: "who was being called", telling: ["The Hittite texts mostly call gods and powers of the underworld. They do not usually ask for one dead person by name, as Saul does.", "One text shows how careful they were. They asked the gods, by means of omens, how many pits to dig. Seven? The answer was bad. Eight was good, and then they opened nine. Bread, wine, oil and blood went into them."], cites: [hoffner-1967] } }
+      - { voice: jewish, teller: early-jewish, title: A ban to be remembered by, works: [pseudo-philo], text: "Why did Saul do it? An unknown Jewish writer of about the 1st century CE, called Pseudo-Philo, gives him a selfish reason. Saul thinks: if I drive out the sorcerers, people will remember me when I am gone. God sees through him. Saul did it to make himself a name, God says. So let him go to those same people for help.", cites: ["pseudo-philo|64:1"], matters: "The Bible only reports the ban, and it looks like a good deed. This writer makes it the start of Saul’s punishment." }
+      - { voice: jewish, teller: rabbis, title: The king who killed the roosters, text: "The rabbis tell a story to explain Saul. A king comes to a town and orders every rooster to be killed. That night he wants to leave early. “Is there a rooster that will crow?” he asks. The people answer: you are the one who had them all killed! Saul too gets rid of all the mediums, and then he asks for one.", cites: ["leviticus-rabbah|26:7, on the roosters"], matters: "It is a small joke with a sad point. Saul has cut off every way of getting an answer, one after another." }
+      - { voice: islamic, teller: tabari, title: The same roosters in Baghdad, works: [al-tabari-history], text: "Al-Tabari, a Muslim historian in Baghdad, wrote about 915 CE. In his story Saul, called Talut, kills the scholars who blame him for hunting David. Later he is sorry, and wants a scholar to tell him what to do. His baker answers with a story: a king had every rooster in a village killed, and then asked to be woken when the rooster crowed.", cites: ["tabari|Talut and David, the scholars"], matters: "It is the rabbis’ own parable, told again some four hundred years later by Muslims. Here it is about murdered teachers, and not about mediums.", more: { about: "how a story could travel", telling: ["The rabbis’ version is in Leviticus Rabbah, a book of sermons from the land of Israel, of about the 5th century CE. Al-Tabari’s version comes from reports that Muslims had handed down before him.", "Nobody knows by which road it traveled. Jews, Christians and Muslims lived in the same cities, and they told each other stories about the same kings and prophets."], cites: ["leviticus-rabbah|26:7, on the roosters", "tabari|Talut and David, the scholars"] } }
+      - { voice: scholars, teller: scholars, title: A law that had to be repeated, text: "The Bible forbids asking the dead again and again. It is in the laws of Leviticus and of Deuteronomy. The prophet Isaiah, in the 700s BCE, complains that people do it. Another king of Judah, Josiah, drives out the mediums once more in the late 600s BCE. A thing that must be banned so often is a thing that people keep doing.", cites: ["lev|Lev 19:31", "deut|Deut 18:10-11", "isa|Isa 8:19", "2kgs|2 Kgs 23:24"], matters: "Saul’s ban had not worked either. His servants know at once where to find such a woman." }
+    brief:
+      - { teller: church-fathers, text: "They pass over the ban. What they argue about is what happens when Saul breaks it." }
+  - title: No answer
+    text: "The Philistines, Israel’s enemies from the coast, bring their army far north and camp at Shunem. Saul gathers his men on the hills of Gilboa, across the valley. When he sees the enemy, he is terrified. He asks God what to do. God does not answer: not in dreams, not by the priests’ sacred lots, not through prophets. Then Saul tells his servants to find him a woman who can speak with the dead."
+    place: gilboa
+    where: "Two camps face each other across a flat valley: Shunem on the north side, Mount Gilboa on the south."
+    cites: ["1sam|1 Sam 28:4-7"]
+    accounts:
+      - { voice: jewish, teller: rabbis, title: The answer he was ashamed to give, text: "The sacred lots were called the Urim, and priests kept them. When Saul explains himself to Samuel later that night, he says that dreams and prophets have failed him. He does not mention the Urim. The rabbis noticed. They say that he was ashamed. He had ordered the killing of the priests in the town of Nob, so he could not complain that no priest would help him.", cites: ["1sam|1 Sam 28:6", "1sam|1 Sam 28:15", "talmud-bavli|Berakhot 12b:11"], matters: "The rabbis hear guilt in one missing word. For them, shame is where Saul’s return to God begins.", more: { about: "why his shame counted", telling: ["The Talmud, the great collection of the rabbis’ teaching, draws a rule from this. If someone does wrong and is ashamed of it, all his sins are forgiven.", "Its proof is Saul himself. That night Samuel tells him, “tomorrow you and your sons will be with me.” The rabbis say that this means beside Samuel, in the same place as a holy man."], cites: ["talmud-bavli|Berakhot 12b:10-13"] } }
+      - { voice: islamic, teller: tabari, title: Is there anyone who knows?, works: [al-tabari-history], text: "In al-Tabari’s History, written in Baghdad about 915 CE, Talut is the name for Saul. He fears no army. He fears God, because he has killed innocent people. Every night he goes out among the graves, weeps, and calls for anyone who knows if he can still repent. At last a voice answers: you killed us when we were alive. Must you trouble us now too?", cites: ["tabari|Talut and David, the graves"], matters: "The Bible’s Saul wants to know how to win. This Saul wants to be forgiven." }
+      - { voice: scholars, teller: scholars, title: A chapter out of place, text: "The next chapter goes back in time. There the Philistine army is still at Aphek, on the plain far to the southwest. David, who will be the next king, is marching with them, and they send him home. Only after that do they go up to the valley where Saul is waiting. So this night belongs after chapter 30, right before the battle.", cites: ["1sam|1 Sam 28:4", "1sam|1 Sam 29:1", "1sam|1 Sam 29:11"], matters: "Someone moved it, or told it early on purpose. As it stands, David’s safe escape comes between Saul’s sentence and Saul’s death.", more: { about: "what David is doing that night", telling: ["While Saul is asking the dead, David is asking God. He comes back to his own town, Ziklag, and finds it burned and the families taken away.", "He asks through a priest whether to chase the raiders, and he gets a clear answer: go, you will save them all. The two chapters stand side by side, and only one of the two men is answered."], cites: ["1sam|1 Sam 30:1-3", "1sam|1 Sam 30:7-8"] } }
+    brief:
+      - { teller: neighbors, text: "The Greek hero Odysseus is also lost and out of ideas. He goes to the dead because a goddess, Circe, sends him there. No law is broken." }
+      - { teller: early-jewish, text: "Pseudo-Philo, a Jewish writer of about the 1st century CE, says that God arranged it: Saul has no prophets, so he must go to the people he chased away.", cites: ["pseudo-philo|64:1"] }
+      - { teller: church-fathers, text: "They do not dwell on God’s silence. Their arguments begin at the woman’s door." }
+  - title: A visitor in the dark
+    text: "Saul takes off his royal clothes and puts on others. He goes with two men, by night, to the village of Endor. “Bring up for me the one I name,” he says. The woman is frightened. King Saul has driven out people like her. Is this a trap to get her killed? Saul swears by God that she will not be punished. She asks whom he wants. “Bring up Samuel,” he says."
+    place: endor
+    where: "Nobody is sure where Endor was. Most maps put it north of Shunem, so that Saul had to pass near the enemy camp in the dark."
+    cites: ["1sam|1 Sam 28:8-11"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Blood for the ghosts, works: [odyssey], text: "In the Odyssey, a Greek poem of about 700 BCE, the lost hero Odysseus must ask a dead prophet the way home. He digs a pit with his sword. He pours in honey, milk, wine and water, and then the blood of two sheep. The dead come crowding with a strange scream. He holds them back with his sword until the right one comes.", cites: ["odyssey|11.23-50"], matters: "The Bible never says what the woman does. It leaves out the whole ritual, and goes straight from the name to the ghost.", more: { about: "what the blood is for", telling: ["Among the ghosts Odysseus sees his own mother. She sits by the blood and does not know her son.", "The dead prophet explains it. Any ghost that tastes the blood can talk like a living person. The others will go away. His mother drinks, knows him at once, and speaks to him with love."], cites: ["odyssey|11.140-154"] } }
+      - { voice: jewish, teller: early-jewish, title: "“Have you ever seen Saul?”", works: [pseudo-philo], text: "Pseudo-Philo, an unknown Jewish writer of about the 1st century CE, adds a sad moment. The woman says that she is afraid of King Saul. Her visitor asks if she has ever seen him. Often, she answers. She does not know that he is standing in front of her. Saul goes outside and weeps. Now he knows that his beauty and the glory of his kingdom are gone.", cites: ["pseudo-philo|64:3-4"], matters: "In the Bible a disguise hides the king. Here he hardly needs one. He was once the most handsome man in Israel, and nobody can see it now.", more: { about: "a name for the woman", telling: ["In the Bible the woman has no name. This writer calls her Sedecla. He says that her father was a diviner from Midian, a people of the desert, who had misled Israel with magic.", "She has raised the dead for forty years, she says, and she did it for the Philistines. So the king of Israel is asking for help from someone who worked for his enemies."], cites: ["pseudo-philo|64:3-4", "pseudo-philo|64:5-6", "1sam|1 Sam 9:2"] } }
+      - { voice: jewish, teller: rabbis, title: Swearing by the one you betray, text: "Saul breaks God’s law, and he swears by God’s name that it will be all right. The rabbis found that very strange. They compare him to a woman who is with her lover, and who swears an oath “by the life of my husband.” They also ask who the two men with him were. Their answer: Abner and Amasa, two army commanders.", cites: ["leviticus-rabbah|26:7, on the oath", "leviticus-rabbah|26:7, on seeing and hearing"], matters: "Even now, God’s name is the one that Saul trusts. The rabbis see that he has not stopped believing. He has stopped obeying." }
+      - { voice: islamic, teller: tabari, title: The woman the baker saved, works: [al-tabari-history], text: "Al-Tabari, a Muslim historian of about 915 CE, has a woman too, but she is no sorceress. She is a holy woman who knows God’s greatest name. Talut, who is Saul, had ordered her death. His baker hid her instead. Now the baker makes Talut promise not to kill, and takes him to her. When she sees him, she faints with fear.", cites: ["tabari|Talut and David, the scholars", "tabari|Talut and David, the graves", "tabari|Talut and the dead prophet"], matters: "In both stories a frightened woman must help the man who wanted her dead. Here her power comes from God, so nothing forbidden is done." }
+      - { voice: scholars, teller: scholars, title: The word in the pit, theory: "An idea about where the word comes from", text: "The Bible does not say “witch.” It says “a woman who has an ob.” Nobody is sure what an ob was: a ghost, a skill or a tool. In 1967 the American scholar Harry Hoffner pointed to words for a ritual pit in Hittite and Assyrian texts, which sound much like it. First it meant the pit, he argued, and later the spirit that spoke out of it.", cites: ["1sam|1 Sam 28:7", hoffner-1967], matters: "If he is right, the woman’s name in Hebrew keeps the memory of a hole in the ground that the story never mentions. Other scholars doubt it, and the word is still unexplained.", more: { about: "a voice from the ground", telling: ["The prophet Isaiah gives a hint of how it sounded. He warns Jerusalem that it will be brought so low that its voice will come out of the ground like a ghost’s, whispering from the dust.", "He expects his listeners to know the sound."], cites: ["isa|Isa 29:4"] } }
+    brief:
+      - { teller: church-fathers, text: "They take their name for her from the Greek Bible: the woman who speaks from her belly." }
+  - title: An old man in a robe
+    text: "The woman sees Samuel and screams. “Why have you tricked me?” she says. “You are Saul!” The king tells her not to be afraid. What does she see? A godlike being, she says, coming up out of the earth. What does he look like? An old man, wrapped in a robe. Then Saul knows that it is Samuel. He bows down with his face to the ground."
+    place: endor
+    where: "A house in Endor, at night."
+    cites: ["1sam|1 Sam 28:12-14"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Two friends and a hole in the ground, works: [gilgamesh-netherworld], text: "A poem from Sumer, in the south of Iraq, survives in copies of about 1800 BCE. King Gilgamesh has lost his friend Enkidu to the world of the dead. The sun god opens a hole in the ground, and Enkidu comes up. They hug and kiss, and tire each other out with questions. What is it like there? If I tell you, says Enkidu, sit down and weep.", cites: ["gilgamesh-netherworld|the ghost of Enkidu"], matters: "This ghost comes up through the ground too. But he is glad to be called. Samuel is angry." }
+      - { voice: jewish, teller: early-jewish, title: A figure in white, works: [septuagint, pseudo-philo], text: "The Greek Bible, made by Jews about the 2nd century BCE, changes one word: the man who rises is not “old” but “upright.” Pseudo-Philo, a Jewish writer of about the 1st century CE, goes further. The woman has raised the dead for forty years, and has never seen anything like this. The figure does not look human. He is dressed in white, and two angels lead him.", cites: ["septuagint|1 Sam 28:13-14", "pseudo-philo|64:5-6"], matters: "Both make it harder to think that a common sorcerer did this. Someone greater has sent him." }
+      - { voice: christian, teller: church-fathers, title: Samuel, or a demon dressed as Samuel?, text: "Christians could not agree. Tertullian, writing in North Africa about 210 CE, said that no demon could drag a prophet’s soul out of its resting place. So a demon must have played the part. Origen, preaching in Jerusalem about 240 CE, answered that the Bible itself calls the figure Samuel. It does not say that she saw a demon pretending to be him.", cites: ["tertullian-soul|57", "belly-myther|Origen, Homily 5 on 1 Kingdoms"], matters: "Both men are defending something. Tertullian defends the safety of the holy dead. Origen defends the plain words of the Bible.", more: { about: "the book against Origen", telling: ["About eighty years later Eustathius, the bishop of Antioch, in what is now Turkey, wrote a whole book against Origen’s sermon.", "He points out that Saul never sees anything. He only hears what the woman tells him. She was out of her mind, Eustathius says, and a demon spoke through her. So nothing in the story proves that Samuel was there."], cites: ["belly-myther|Eustathius, Against Origen", "1sam|1 Sam 28:13-14"] } }
+      - { voice: jewish, teller: rabbis, title: One sees and the other hears, text: "How does the woman suddenly know that this is Saul? The rabbis say that a spirit comes up face down for ordinary people, and face up for a king. Then they notice how odd the scene is. The woman sees Samuel but does not hear him. Saul hears him but does not see him. The two men who came along see and hear nothing.", cites: ["leviticus-rabbah|26:7, on seeing and hearing"], matters: "It explains why Saul has to ask what she sees. It also means that nobody in the room gets the whole picture.", more: { about: "why Samuel was afraid too", telling: ["The woman says that she sees “elohim,” and the verb is plural, as if more than one came up. The rabbis say that there were two: Samuel had brought Moses with him.", "Samuel had been called from his rest, and he thought that it must be the Day of Judgment, when all the dead are judged. So he took Moses along, to speak for him. If even Samuel was afraid of that day, the rabbis add, everyone else should think about it."], cites: ["talmud-bavli|Chagigah 4b:8-9", "leviticus-rabbah|26:7, on the Day of Judgment"] } }
+      - { voice: islamic, teller: tabari, title: "“Has the resurrection come?”", works: [al-tabari-history], text: "In al-Tabari’s History, a Muslim work of about 915 CE, the woman uses no magic. She goes to the grave of Joshua, the leader who came after Moses, and prays. Joshua comes out, and shakes the dust from his head. He looks at the three people in front of him and asks: has the resurrection come? No, she says. Talut wants to know if he can repent.", cites: ["tabari|Talut and the dead prophet"], matters: "The rabbis’ Samuel has the same thought: if I am being woken, it must be the last day. The two stories are close relatives.", more: { about: "another name for the prophet", telling: ["The dead prophet in this story is not Samuel. Al-Tabari’s first report says that he was Joshua. Then he adds that Ibn Ishaq, a historian who lived about 150 years before him, named Elisha.", "Elisha would be an odd choice by the Bible’s order. There he lives long after Saul. Al-Tabari passes on both names, and says who gave them."], cites: ["tabari|Talut and the dead prophet, another name", "2kgs|2 Kgs 2:9-15"] } }
+      - { voice: scholars, teller: scholars, title: "“I see a god”", text: "The Hebrew word for what the woman sees is elohim. Almost everywhere else in the Bible it means God, or gods. Here it is used for a dead man. Translators have struggled with it ever since. One English Bible says “a godlike being.” The old Greek version says “gods.” Harry Hoffner, a scholar of the Hittites, notes that their rituals call gods up from the pit.", cites: ["1sam|1 Sam 28:13", "septuagint|1 Sam 28:13-14", hoffner-1967], matters: "The woman may be using the normal words of her work, older than the story itself. The writer left them in." }
+  - title: "“Tomorrow you will be with me”"
+    text: "“Why have you disturbed me?” Samuel asks. Saul says that the enemy is attacking, and that God no longer answers him. Samuel has no comfort for him. God has torn the kingdom out of Saul’s hand and given it to David, because Saul did not obey. Israel will lose the battle. “Tomorrow you and your sons will be with me.” Saul falls full length on the ground."
+    place: endor
+    where: "Endor, if the usual map is right, was a walk of a few hours from Mount Gilboa."
+    cites: ["1sam|1 Sam 28:15-20"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: A dead man’s kinder news, works: [odyssey], text: "In the Greek poem the Odyssey, the hero Odysseus calls up a dead prophet too. The prophet, Teiresias, also asks why a living man has left the sunlight to visit this sad place. He also tells the future. But his news is mixed. The way home will be hard. At the end Odysseus will die gently, when he is old, with his people happy around him.", cites: ["odyssey|11.90-137"], matters: "Odysseus can use what he hears. He must control himself and his men. Saul is given nothing to do. The answer comes too late to help him." }
+      - { voice: jewish, teller: early-jewish, title: A death that could make up for it, works: [pseudo-philo, ben-sira], text: "In Pseudo-Philo’s retelling, of about the 1st century CE, Samuel says that it was not the woman who brought him. God had told him to come, before he died. Saul accepts it. “I depart to die with my sons,” he says, and hopes that his death will make up for his sins. Ben Sira, a teacher in Jerusalem about 180 BCE, also takes Samuel’s last prophecy as real.", cites: ["pseudo-philo|64:7-8", "ben-sira|46:20"], matters: "The Bible’s Saul says nothing at all after the sentence. Here he answers, and dies with a purpose.", more: { about: "one small difference in the Greek", telling: ["In the Hebrew text Samuel says that Saul and his sons “will be with me.” The old Greek Bible has: tomorrow you and your sons with you will fall.", "So a Greek reader heard only about a battle. A Hebrew reader heard something about what comes after death, and wondered what it meant. Josephus, a Jewish historian writing for Romans about 94 CE, also has “with me.” His English translator added a guess in brackets: “in Hades,” the Greek world of the dead."], cites: ["septuagint|1 Sam 28:16-19", "1sam|1 Sam 28:19", "josephus-antiquities|6.14.2"] } }
+      - { voice: christian, teller: church-fathers, title: Why was Samuel down there?, text: "Justin, a Christian teacher in Rome about 155 CE, used this night as proof that souls live on after death. But what was a prophet doing in the world below? Origen, preaching about 240 CE, had an answer. Doctors go where the sick people are. All the prophets went down to the dead, he said, to tell them that Christ would come.", cites: ["justin-trypho|105", "belly-myther|Origen, Homily 5 on 1 Kingdoms"], matters: "A ghost story becomes a story of hope. Even the dead have someone who brings them good news." }
+      - { voice: jewish, teller: rabbis, title: With me means forgiven, text: "“With me”: the rabbis stopped at those words. Samuel was a holy man. If Saul will be with him, they say, then Saul has been forgiven. A sermon adds a choice. Can I still run away? Saul asks. Yes, says Samuel, and you will be safe. But if you accept God’s judgment, tomorrow you will be next to me.", cites: ["talmud-bavli|Berakhot 12b:12-13", "leviticus-rabbah|26:7, on Samuel’s answer"], matters: "In the Bible it is a sentence of death. In the rabbis’ reading it is a promise as well. Saul can lose his life and still save himself.", more: { about: "why the dead tell the truth", telling: ["The rabbis also wondered why Samuel is so direct now. When he was alive, he once hid from Saul the real reason for a journey, because Saul might have killed him.", "In their telling he explains it. With you, he says, I was in the world of lies, and I was afraid of you. Now I am in the world of truth."], cites: ["leviticus-rabbah|26:7, on Samuel’s answer", "1sam|1 Sam 16:1-3"] } }
+      - { voice: islamic, teller: tabari, title: The only way to repent, works: [al-tabari-history], text: "In al-Tabari’s History, a Muslim work of about 915 CE, the prophet who rises is Joshua. He does answer Saul, here called Talut. There is one way to be forgiven. Talut must give up his kingdom, and go out with his sons to fight for God until all of them are killed. Then Joshua falls back into his grave, dead.", cites: ["tabari|Talut and David, the repentance", "tabari|Talut and the dead prophet"], matters: "The end is the same as in the Bible: Saul and his sons die in battle. But here it is no punishment. It is a door that Talut chooses to go through." }
+    brief:
+      - { teller: scholars, text: "Samuel’s words repeat a scene from years before. Saul once grabbed his robe, and it tore. Samuel said that God had torn away the kingdom in the same way.", cites: ["1sam|1 Sam 15:27-28", "1sam|1 Sam 28:17"] }
+  - title: The last supper of a king
+    text: "Saul has eaten nothing all day and all night. The woman comes to him and sees how shaken he is. I risked my life and listened to you, she says. Now listen to me, and eat. He refuses. She and his men insist, until he gets up and sits on the bed. She kills the fat calf she has in the house, and bakes bread. They eat, and leave that same night."
+    place: endor
+    where: "They walk back in the dark to the camp on Gilboa."
+    cites: ["1sam|1 Sam 28:20-25"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: The kindest person in the story, works: [josephus], text: "Josephus, a Jewish historian writing for Romans about 94 CE, stops to praise her. The king had taken away her living. She was poor, and this calf was all she had. She knew that he would die the next day and could never repay her. She fed him anyway. Everyone should follow her example, Josephus says, and help those in need.", cites: ["josephus-antiquities|6.14.3", "josephus-antiquities|6.14.4"], matters: "She broke the law, and a Jewish writer still holds her up as a model. Being kind to someone who has nothing left to give is, for him, the highest kindness.", more: { about: "what Josephus says about Saul", telling: ["Then he praises Saul as well. Soldiers who hope to win and come home are not truly brave, he says. Saul knew for certain that he would die, with his sons. He could have run. He went back to his army.", "This matters most for kings, he adds. A king should not think that it is enough to do no harm."], cites: ["josephus-antiquities|6.14.4"] } }
+      - { voice: jewish, teller: rabbis, title: God calls the angels to look, text: "Abner and Amasa, the two men with him, heard nothing of what was said. They ask Saul what Samuel told him. We will win tomorrow, he answers. Then he takes his three sons and goes to war. God calls the angels: come and look at this man. He knows that he will be killed, and still he goes, and gladly accepts the judgment.", cites: ["leviticus-rabbah|26:7, on the angels"], matters: "The rabbis list Saul’s sins one by one. They also let God be proud of him at the end.", more: { about: "a man who insulted Saul", telling: ["The Talmud, the great collection of the rabbis’ teaching, tells of Rav Nahman, a rabbi in Babylonia, in today’s Iraq. He once said something harsh about Saul. That night he had a terrible dream.", "He begged the bones of Saul, son of Kish, to forgive him. The dream came back. So he said it again, and this time he called him King of Israel. After that he slept in peace."], cites: ["talmud-bavli|Yoma 22b:18", "leviticus-rabbah|26:7, on five sins"] } }
+      - { voice: islamic, teller: tabari, title: Thirteen sons, works: [al-tabari-history], text: "In al-Tabari’s History, a Muslim work of about 915 CE, Talut, who is Saul, does what the dead prophet told him. He has thirteen sons, not three. They go out to fight for God, and all of them are killed. Then he fights until he is killed as well. David becomes king, and God makes him a prophet too.", cites: ["tabari|Talut and David, the repentance"], matters: "Talut had killed good people to keep his throne. He pays for it by giving up everything he had killed for." }
+    brief:
+      - { teller: neighbors, text: "Odysseus, the Greek hero, sails on after his visit to the dead, and he does get home. The poems of the neighbors have no kind woman and no meal." }
+      - { teller: church-fathers, text: "The writers here do not dwell on the meal. Their argument is about the ghost." }
+      - { teller: scholars, text: "The story uses one word to tie the night together. The woman “listened” to Saul, and asks him to “listen” to her. Not listening to God is what cost him his crown.", cites: ["1sam|1 Sam 28:18", "1sam|1 Sam 28:21-22"] }
+retellings:
+  - voice: jewish
+    title: Hard on the sin, gentle with the man
+    same: "Saul breaks his own law, Samuel comes, and the news is bad."
+    different: "The woman is praised for her kindness. Saul is ashamed, accepts his sentence, and is forgiven. For the rabbis “with me” means that he will be beside Samuel."
+    cites: ["josephus-antiquities|6.14.4", "talmud-bavli|Berakhot 12b:10-13", "leviticus-rabbah|26:7, on the angels"]
+  - voice: christian
+    title: An argument about the soul
+    same: "They read the same story, mostly in Greek."
+    different: "They ask who really came up. Some say it was Samuel, which proves that souls live on. Others say it was a demon, since no sorcerer can command a holy man."
+    cites: ["justin-trypho|105", "tertullian-soul|57", "belly-myther|Origen, Homily 5 on 1 Kingdoms"]
+  - voice: islamic
+    title: A king who wants to repent
+    same: "A desperate king, a frightened woman, a prophet who rises, and death in battle with his sons."
+    different: "The woman is holy, and she prays at a grave. The king asks how to be forgiven. The story is in al-Tabari’s History, and not in the Qur’an."
+    cites: ["tabari|Talut and the dead prophet", "tabari|Talut and David, the repentance"]
+  - voice: neighbors
+    from: Sumer, the Hittites and Greece
+    title: How it was done
+    same: "Spirits come up from under the ground at night, and some of them know the future."
+    different: "It needs a pit, gifts and often blood. Nobody is breaking a law. A hero may do it himself."
+    cites: ["odyssey|11.23-50", "gilgamesh-netherworld|the ghost of Enkidu", hoffner-1967]
+  - voice: scholars
+    title: Old words in a later story
+    same: "They read the same chapter, and ask what kind of ritual is behind it."
+    different: "They find rare words, a chapter that stands out of order, and a custom that laws and prophets could not stop."
+    cites: [hoffner-1967, "1sam|1 Sam 29:1", "isa|Isa 8:19"]
+compare:
+  texts:
+    - { voice: torah, name: "The Hebrew Bible" }
+    - { voice: jewish, name: "The oldest Greek copies" }
+    - { voice: jewish, name: "Pseudo-Philo" }
+    - { voice: islamic, name: "Al-Tabari" }
+  rows:
+    - label: What the king wants
+      cells:
+        - { text: "To know what to do about the enemy.", cites: ["1sam|1 Sam 28:15"] }
+        - { text: "The same.", cites: ["septuagint|1 Sam 28:7-9"] }
+        - { text: "To ask what he has in mind, now that he has no prophets.", cites: ["pseudo-philo|64:1", "pseudo-philo|64:3-4"] }
+        - { text: "To know whether he can still repent.", cites: ["tabari|Talut and David, the graves"] }
+    - label: Who the woman is
+      cells:
+        - { text: "A woman with an “ob,” a ghost or spirit.", cites: ["1sam|1 Sam 28:7"] }
+        - { text: "A woman who speaks from her belly.", cites: ["septuagint|1 Sam 28:7-9"] }
+        - { text: "Sedecla, a sorcerer’s daughter from Midian.", cites: ["pseudo-philo|64:3-4"] }
+        - { text: "A holy woman who knows God’s greatest name.", cites: ["tabari|Talut and David, the scholars"] }
+    - label: Who comes up
+      cells:
+        - { text: "Samuel, an old man in a robe.", cites: ["1sam|1 Sam 28:14"] }
+        - { text: "Samuel, an upright man in a cloak.", cites: ["septuagint|1 Sam 28:13-14"] }
+        - { text: "Samuel in white, led by two angels.", cites: ["pseudo-philo|64:5-6"] }
+        - { text: "Joshua, or in another report Elisha.", cites: ["tabari|Talut and the dead prophet", "tabari|Talut and the dead prophet, another name"] }
+    - label: What he says will happen
+      cells:
+        - { text: "Tomorrow you and your sons will be with me.", cites: ["1sam|1 Sam 28:19"] }
+        - { text: "Tomorrow you and your sons will fall.", cites: ["septuagint|1 Sam 28:16-19"] }
+        - { text: "The same as the Hebrew.", cites: ["pseudo-philo|64:7-8"] }
+        - { text: "Fight with your sons until you are killed, and you will be forgiven.", cites: ["tabari|Talut and David, the repentance"] }
+    - label: How the king takes it
+      cells:
+        - { text: "He falls to the ground and says nothing. Later he eats.", cites: ["1sam|1 Sam 28:20-25"] }
+        - { text: "He is told only that he will lose the battle and fall.", cites: ["septuagint|1 Sam 28:16-19"] }
+        - { text: "He hopes that his death will make up for his sins.", cites: ["pseudo-philo|64:7-8"] }
+        - { text: "He obeys, and dies after his sons.", cites: ["tabari|Talut and David, the repentance"] }
+fuller:
+  teller: tabari
+  voice: islamic
+  title: "Talut at the graves"
+  intro: "This is the story of Saul’s end as al-Tabari, a Muslim historian in Baghdad, wrote it down about 915 CE. Saul is called Talut. The reports were already old. The Qur’an itself tells only how Talut became king and beat Goliath’s army."
+  parts:
+    - { title: "The scholars are killed", text: "Talut is jealous of David and hunts him. Scholars tell him that he is wrong, and he has them killed. He orders his baker to kill a woman who knows God’s greatest name. The baker pities her and hides her.", cites: ["tabari|Talut and David, the scholars"] }
+    - { title: "The king who wept", text: "Then Talut is sorry. Every night he goes out to the graves and weeps. He begs for someone who can tell him if there is a way to repent. A voice from the graves asks why he must trouble the people he killed.", cites: ["tabari|Talut and David, the graves"] }
+    - { title: "The baker’s answer", text: "The baker reminds him of the king who killed all the roosters and then wanted to hear one crow. Talut had left no scholar alive to ask. But he promises not to kill again, and the baker takes him to the hidden woman.", cites: ["tabari|Talut and David, the scholars", "tabari|Talut and David, the graves"] }
+    - { title: "The prophet rises", text: "The woman faints when she sees him. She knows no way for him to be forgiven, but a prophet might. They go to the grave of Joshua, and she prays. He rises and shakes the dust from his head. Has the resurrection come? he asks.", cites: ["tabari|Talut and the dead prophet"] }
+    - { title: "The price", text: "Joshua says that Talut must give up his kingdom and fight for God with his sons, until all are killed. Then Joshua falls back dead. Talut’s thirteen sons die in the battle, and then he does. David becomes king.", cites: ["tabari|Talut and David, the repentance", "tabari|Talut and the dead prophet"] }
+debates:
+  - question: "Was it really Samuel?"
+    short: "The Bible calls the figure Samuel. Many readers could not believe that a medium had power over a prophet."
+    sides:
+      - { voice: jewish, teller: early-jewish, title: "Yes, because God sent him", text: "In Pseudo-Philo’s retelling Samuel says that the woman did not bring him. God had told him to come. Ben Sira, who wrote even earlier, praises Samuel for speaking as a prophet after his death.", cites: ["pseudo-philo|64:7-8", "ben-sira|46:20"] }
+      - { voice: christian, teller: church-fathers, title: "Yes, because the Bible says so", text: "Origen, the great Christian teacher, kept to the words. The one who tells the story calls him Samuel. And his prophecy about the battle came true.", cites: ["belly-myther|Origen, Homily 5 on 1 Kingdoms", "1sam|1 Sam 31:6"] }
+      - { voice: christian, teller: church-fathers, title: "No, it was a demon", text: "Tertullian and Eustathius, two other Christian writers, said that a sorcerer cannot disturb a holy soul. A demon can dress itself up as anyone. Saul believed it because he wanted to.", cites: ["tertullian-soul|57", "belly-myther|Eustathius, Against Origen"] }
+  - question: "What did “with me” mean?"
+    short: "Samuel tells Saul that he and his sons will be with him tomorrow. Is that a threat or a comfort?"
+    sides:
+      - { voice: jewish, teller: rabbis, title: "It means that he is forgiven", text: "Saul was ashamed of what he had done, so his sins were wiped away. He will be where Samuel is.", cites: ["talmud-bavli|Berakhot 12b:12-13"] }
+      - { voice: torah, title: "It means only that he will die", text: "Samuel has just said that God is now Saul’s enemy. In the Hebrew Bible even a good man like Jacob expects to go down to Sheol, the place of the dead. And the Book of Chronicles says plainly that Saul died for his sins.", cites: ["1sam|1 Sam 28:16-19", "gen|Gen 37:35", "1chr|1 Chr 10:13-14"] }
+remember:
+  - "Saul had banned the people who called up the dead, and on the last night of his life he went to one."
+  - "Samuel told him that he and his sons would die the next day."
+  - "Jews and Christians argued for centuries about whether it was really Samuel, and Jewish writers praised the woman who fed the king."
+check:
+  - { q: "Why does Saul go to the woman at night, in disguise?", a: "God does not answer him any more, and he himself has banned people like her. He does not want to be recognized." }
+  - { q: "What did the rabbis hear in the words “with me”?", a: "That Saul had been forgiven, and would be beside the prophet Samuel after his death." }
+  - { q: "Why does Josephus praise the woman?", a: "She was poor and had every reason to hate Saul. She gave him the only calf she had, although he could never repay her." }
+next: "In the morning the battle begins on Mount Gilboa. Saul has three sons with him, and he knows how it will end."

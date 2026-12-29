@@ -84,8 +84,8 @@ describe("the real content", () => {
   it("has no errors", async () => {
     expect(await errors(await loadTorah())).toBe("");
   });
-  it("has fourteen stories on the path, three of them ready", async () => {
-    const { stories } = await loadTorah();
+  it("has fourteen Torah stories on the path, three of them ready", async () => {
+    const stories = (await loadTorah()).stories.filter((s) => s.group !== "later");
     expect(stories).toHaveLength(14);
     expect(stories.filter((s) => s.status === "ready").map((s) => s.id)).toEqual([
       "the-flood", "the-binding-of-isaac", "out-of-egypt",

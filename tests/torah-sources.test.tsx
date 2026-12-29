@@ -141,7 +141,7 @@ describe("the story map", () => {
   });
 
   it("gives every step its own place or says where the reader is", () => {
-    expect(full.map((s) => s.id)).toEqual(["the-flood", "the-binding-of-isaac", "out-of-egypt"]);
+    expect(full.map((s) => s.id)).toEqual(["the-flood", "the-binding-of-isaac", "out-of-egypt", "david-and-goliath"]);
     for (const story of full) for (const s of story.scenes) expect(s.where, s.title).toBeTruthy();
     for (const story of full) for (const s of story.scenes) for (const a of s.accounts) {
       expect(a.text.split(/\s+/).length, a.title).toBeLessThanOrEqual(75);

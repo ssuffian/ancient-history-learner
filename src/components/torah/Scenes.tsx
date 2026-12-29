@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { MapPin } from "lucide-react";
 import type { ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
-import { bookOf } from "@/lib/torah/book";
+import { bookOf, textOf } from "@/lib/torah/book";
 import { shows } from "@/lib/torah/voices";
 import { useVoice } from "@/lib/torah/voice-store";
 import { cn } from "@/lib/utils";
@@ -86,7 +86,7 @@ export function Scenes({ story, places, sources, works = [] }: { story: ReadySto
             <div className="space-y-6">
               <div data-scene={i} className="space-y-2">
                 <h3 className="font-display text-xl font-semibold tracking-tight">{s.title}</h3>
-                {story.cast.length > 0 && <VoiceMark voice="torah" from="The Torah" />}
+                {story.cast.length > 0 && <VoiceMark voice="torah" from={`The ${textOf(story)}`} />}
                 <p className="font-prose text-lg leading-relaxed"><Words text={s.text} /></p>
                 <Pin id={s.place} at={{ scene: i }} />
                 <Cites cites={s.cites} sources={sources} />

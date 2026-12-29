@@ -29,7 +29,7 @@ describe("one line of stories, Creation to 70 CE", () => {
     const ids = stops.map((s) => s.id);
     expect(new Set(ids).size).toBe(ids.length);
     for (const id of data.kb.stories.keys()) expect(ids).toContain(id);
-    expect(ids.indexOf("the-walls-of-jericho")).toBe(data.torah.stories.length);
+    expect(ids.indexOf("the-walls-of-jericho")).toBe(data.torah.stories.filter((s) => s.group !== "later").length);
     expect(ids.at(-1)).toBe("the-temple-falls");
   });
 

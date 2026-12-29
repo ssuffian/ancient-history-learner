@@ -28,7 +28,7 @@ describe("readings and stories", () => {
     expect(names(related(torah, "Exodus 1:1-6:1").people)).toContain("moses");
     expect(names(readWhen(torah, "the-binding-of-isaac").portions)).toEqual(["vayera"]);
     expect(names(readWhen(torah, "out-of-egypt").holidays)).toContain("passover");
-    for (const s of torah.stories) expect(readWhen(torah, s.id).portions.length, s.id).toBeGreaterThan(0);
+    for (const s of torah.stories.filter((x) => x.group !== "later")) expect(readWhen(torah, s.id).portions.length, s.id).toBeGreaterThan(0);
   });
   it("cites every part of a portion from inside that portion's reading", () => {
     for (const p of torah.portions) for (const x of p.parts)

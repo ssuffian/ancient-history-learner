@@ -10,6 +10,7 @@
     "lint:kb": "tsx scripts/lint-kb.ts",
     "export:rdf": "tsx scripts/compile-rdf.ts",
     "build:projections": "tsx scripts/build-projections.ts",
+    "check:style": "tsx scripts/check-style.ts",
     "fetch:passages": "tsx scripts/fetch-passages.ts",
     "test": "vitest run",
     "deploy": "npm run build && wrangler deploy"

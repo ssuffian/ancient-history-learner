@@ -37,7 +37,7 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
 
       <section aria-labelledby="count" className="space-y-5">
         <div className="max-w-2xl space-y-2">
-          <h2 id="count" className="font-display text-2xl font-semibold tracking-tight">Who was alive, by the Torah’s own count</h2>
+          <h2 id="count" className="font-display text-2xl font-semibold tracking-tight">{story.group === "later" ? "When, by the Bible’s own count" : "Who was alive, by the Torah’s own count"}</h2>
           <p className="text-lg font-semibold">{story.torahTime.label} <Basis basis={story.torahTime.basis} /></p>
           <p className="leading-relaxed text-foreground/80">{story.torahTime.text}</p>
           {year !== undefined && alive.length > 0 && (
@@ -45,7 +45,7 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
           )}
           <Cites cites={story.torahTime.cites} sources={sources} />
         </div>
-        <LifespanChart sources={sources} people={people} year={year} yearLabel={year === undefined ? undefined : `year ${year}, ${story.title}`} />
+        {story.group !== "later" && <LifespanChart sources={sources} people={people} year={year} yearLabel={year === undefined ? undefined : `year ${year}, ${story.title}`} />}
       </section>
 
       <section aria-labelledby="history" className="space-y-6">

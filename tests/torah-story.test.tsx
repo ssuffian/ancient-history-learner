@@ -4,6 +4,7 @@ import { act, cleanup, fireEvent, render, screen, within } from "@testing-librar
 import { setVoice } from "@/lib/torah/voice-store";
 import { StoryView } from "@/components/torah/StoryView";
 import type { KnowledgeBase } from "@/lib/content";
+import { bookOf } from "@/lib/torah/book";
 import { storyLine } from "@/lib/torah/line";
 import { podcastsFor } from "@/lib/torah/calendar";
 import { torahPageData } from "@/lib/torah/page-data";
@@ -24,7 +25,7 @@ function open(id: string) {
   return story;
 }
 
-describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page: %s", (id) => {
+describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt", "david-and-goliath"])("story page: %s", (id) => {
   const timeline = () => screen.getByRole("region", { name: "When, and who is telling it" });
   const rows = () => [...timeline().querySelectorAll<HTMLButtonElement>("button[aria-expanded]")];
   const row = (name: string) => rows().find((b) => b.textContent!.startsWith(name))!;
@@ -45,14 +46,14 @@ describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page
   it("shows the Torah’s count and history’s date under separate headings, and explains each date once", () => {
     const story = open(id);
     const set = openRow("When it is set");
-    const count = within(set).getByText("By the Torah’s own count").parentElement!;
+    const count = within(set).getByText(/^By the (Torah|Bible)’s own count$/).parentElement!;
     const history = within(set).getByText("By history").parentElement!;
     expect(count).not.toBe(history);
     expect(within(count).getByText(story.torahTime.label)).toBeTruthy();
     expect(story.torahTime.label).not.toMatch(/BCE/);
     expect(within(history).getByText(story.history.label)).toBeTruthy();
     expect(within(set).getByRole("link", { name: /who was alive/ }).getAttribute("href")).toBe(`/when-where/${id}`);
-    const wrote = openRow(`${story.reference.split(" ")[0]} is written`);
+    const wrote = openRow(`${bookOf(story)} is written`);
     expect(within(wrote).getByRole("link", { name: /Who might have written it/ }).getAttribute("href")).toBe("#written");
     for (const m of story.cast) openRow(m.name);
     const texts = [story.torahTime.text, story.history.text, story.written!.short, ...story.history.windows.map((w) => w.text),
@@ -92,15 +93,16 @@ describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page
     expect(rows().slice(2).map((b) => b.textContent)).toEqual(story.cast.filter((m) => m.voice === "islamic").map((m) => m.name + m.when));
     act(() => setVoice("torah"));
     expect(rows()).toHaveLength(2);
-    const wrote = openRow(`${story.reference.split(" ")[0]} is written`);
+    const wrote = openRow(`${bookOf(story)} is written`);
     for (const x of story.timeline.written) expect(within(wrote).queryByText(x.title) !== null, x.title).toBe(x.voice === "torah");
     act(() => setVoice("all"));
   });
 
   it("tells the story first, then why it was written, then compares the tellers, then the arguments", () => {
     open(id);
+    const heard = podcastsFor(torah, { story: id }).length > 0;
     const ids = [...document.querySelectorAll("h2[id]")].map((h) => h.id);
-    expect(ids).toEqual(["what", "written", "compare", "others", "debates", "remember", "check", "places", "podcasts"]);
+    expect(ids).toEqual(["what", "written", "compare", "others", "debates", "remember", "check", "places", ...(heard ? ["podcasts"] : [])]);
   });
 
   it("keeps the answers closed until asked", () => {
@@ -111,7 +113,7 @@ describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt"])("story page
   it("links people to the tree, and never links an unwritten story", () => {
     open(id);
     const hrefs = [...document.querySelectorAll("a")].map((a) => a.getAttribute("href")!);
-    const ready = new Set(torah.stories.filter((s) => s.status === "ready").map((s) => `/stories/${s.id}`));
+    const ready = new Set(storyLine(torah, kb).flatMap((g) => g.stories).filter((s) => s.ready).map((s) => `/stories/${s.id}`));
     expect(hrefs.some((h) => h.startsWith("/tree/"))).toBe(true);
     for (const h of hrefs.filter((x) => x.startsWith("/stories/"))) expect(ready).toContain(h);
   });

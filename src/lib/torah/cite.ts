@@ -17,13 +17,14 @@ export const HEBREW: Record<string, string> = {
   judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", jer: "Jeremiah", ezek: "Ezekiel", jonah: "Jonah", esth: "Esther", lam: "Lamentations", ps: "Psalms",
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
   neh: "Nehemiah",
-  ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah",
+  ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah", dan: "Daniel",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
   matthew: "Matthew", hebrews: "Hebrews", james: "James", "1peter": "1 Peter", "1corinthians": "1 Corinthians",
   galatians: "Galatians", "2peter": "2 Peter", jude: "Jude", mark: "Mark", luke: "Luke", john: "John",
   acts: "Acts", romans: "Romans", revelation: "Revelation", "1-maccabees": "1 Maccabees",
+  sirach: "Sirach",
 };
 const TALMUD = "talmud-bavli";
 
@@ -45,6 +46,9 @@ const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   "1sam": [[21, 1, 15, 21, 1], [23, 29, 29, 24, -28], [24, 1, 22, 24, 1]],
   // Verse 0 is the heading, which the Hebrew counts as a verse.
   ps: [[34, 0, 22, 34, 1], [52, 0, 9, 52, 2], [59, 0, 17, 59, 1]],
+  isa: [[9, 1, 1, 8, 22], [9, 2, 21, 9, -1]],
+  jer: [[9, 1, 1, 8, 22], [9, 2, 26, 9, -1]],
+  dan: [[4, 1, 3, 3, 30], [4, 4, 37, 4, -3], [5, 31, 31, 6, -30], [6, 1, 28, 6, 1]],
 };
 
 export function hebrewVerses(book: string, chapter: number, verse: number): [number, number] {
@@ -118,6 +122,9 @@ const SHORT: Record<string, string> = {
   odyssey: "Odyssey", "gilgamesh-netherworld": "Gilgamesh, Enkidu and the Netherworld,", "ben-sira": "Ben Sira", "justin-trypho": "Justin, Dialogue with Trypho", "tertullian-soul": "Tertullian, On the Soul",
   "belly-myther": "The “Belly-Myther” of Endor,", "leviticus-rabbah": "Leviticus Rabbah", semachot: "Tractate Semachot", "shulchan-arukh": "Shulchan Arukh,",
   "hoffner-1967": "Hoffner, on the word “ob”", "rowe-1927": "Rowe’s report on Beth-shan, 1927", "mazar-2012": "Mazar, on the wall of Beth-shan",
+  herodotus: "Herodotus, Histories", "byron-sennacherib": "Byron, The Destruction of Sennacherib,", "siloam-inscription": "Siloam inscription,", "lachish-reliefs": "Lachish carvings,", "cyrus-cylinder": "Cyrus Cylinder,",
+  "lachish-letters": "Lachish letters,", "jehoiachin-rations": "Jehoiachin’s ration tablets,", "al-yahudu-tablets": "Al-Yahudu tablets,", "nebo-sarsekim-tablet": "Nebo-Sarsekim tablet,", "nimrud-letters": "Nimrud letters,",
+  "lamentations-rabbah": "Lamentations Rabbah,", "liturgy-of-the-hours": "Catholic Liturgy of the Hours,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

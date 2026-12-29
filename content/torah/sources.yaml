@@ -457,6 +457,64 @@ about:
     about: "A report by the archaeologist who led the American dig at Beth-shan in the 1920s."
   "mazar-2012":
     about: "The archaeologist who dug at Beth-shan in the 1980s and 1990s asks how the story of Saul’s body fits what was found. The page linked here sums up the results."
+  "herodotus":
+    about: "A Greek writer’s history of the wars between Persia and the Greeks, from about 430 BCE. It is full of what he was told on his travels, above all in Egypt."
+  "byron-sennacherib":
+    about: "A short poem of 1815 by the English poet Lord Byron, on the night when the Assyrian army died."
+  "sirach":
+    about: "A book of advice by Ben Sira, a Jewish teacher in Jerusalem, about 180 BCE. It ends with praise of Israel’s great men. It is in Catholic and Orthodox Bibles, but not in the Jewish Bible."
+  "lachish-letters":
+    about: "Letters in Hebrew, written in ink on pieces of broken pots, from the last years before the Babylonians took Judah."
+  "jehoiachin-rations":
+    about: "Lists on clay of oil given to people whom the king of Babylon kept. They name Jehoiachin of Judah and his sons."
+  "nebo-sarsekim-tablet":
+    about: "A receipt on clay for gold given to a temple in Babylon in 595 BCE. The giver seems to be an officer named in the Book of Jeremiah."
+  "nimrud-letters":
+    about: "Letters on clay from officials to the king of Assyria, mostly from the 730s and 720s BCE. They were found in his palace at Nimrud, in northern Iraq."
+  "lamentations-rabbah":
+    about: "A collection of the rabbis’ teachings on the Book of Lamentations, put together in about the 400s to 600s CE."
+  "barton-1916":
+    about: "An American scholar sets ancient texts from Iraq and Egypt beside the Bible, and reports what other scholars of his time thought of them."
+  "frumkin-shimron-2006":
+    about: "Two scientists date the Jerusalem water tunnel from material in its plaster and from the stone that has grown inside it."
+  "reich-shukron-2011":
+    about: "The archaeologists who dug around the spring argue that the Jerusalem water tunnel is older than King Hezekiah."
+  "garfinkel-2021-ramp":
+    about: "A team works out how the Assyrians built their ramp of stones at Lachish, and how long it could have taken."
+  "parpola-1980":
+    about: "A Finnish scholar reads a damaged letter again, and finds in it the name of the son who killed Sennacherib."
+  "evans-2009":
+    about: "A Bible scholar’s book on the chapters about Sennacherib. It also reports what other scholars think about them."
+  "aubin-2002":
+    about: "A Canadian journalist argues that an army from Egypt and Nubia saved Jerusalem."
+  "bright-1980":
+    about: "A history of ancient Israel by an American scholar. It suggests that a sickness saved Jerusalem."
+  "alstola-2020":
+    about: "A Finnish scholar goes through all the Babylonian tablets that name people from Judah, to find out how they lived."
+  "lipschits-1999":
+    about: "An archaeologist’s study of the area north of Jerusalem after 586 BCE, where many people went on living."
+  "faust-2012":
+    about: "An archaeologist argues that very few people were left in Judah after the Babylonians came."
+  "shalom-2023":
+    about: "A team studies the burned remains of one large building in Jerusalem, to learn how the fire was set."
+  "siloam-inscription":
+    about: "Six lines of Hebrew, cut into the wall of a water tunnel in Jerusalem in about 700 BCE. They tell how the diggers met in the middle."
+  "cogan-tadmor-1988":
+    about: "A translation of the Second Book of Kings with notes, by two scholars who know the Assyrian records well."
+  "grabbe-2003":
+    about: "A group of historians go through everything that is known about Sennacherib’s attack on Judah in 701 BCE."
+  "grabbe-2004":
+    about: "A history of the Jews in the land of Judah while Persia ruled it, after the exile."
+  "albertz-2003":
+    about: "A German scholar’s book on the exile: what happened, what is known about it, and what was written then."
+  "kuhrt-1983":
+    about: "A historian reads the Cyrus Cylinder beside other texts of its kind, and asks what it really says."
+  "bm-lyre-relief":
+    about: "A stone carving from Sennacherib’s palace at Nineveh, about 700 BCE. A soldier leads three captives who are playing lyres, a kind of small harp."
+  "liturgy-of-the-hours":
+    about: "The daily prayer book of the Catholic Church, renewed after the council of the 1960s. An introduction explains how it uses the psalms."
+  "dan":
+    about: "A book of the Hebrew Bible about Daniel, a Jew at the courts of Babylon and Persia."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -2546,3 +2604,301 @@ passages:
   "tabari|Talut and the dead prophet, another name":
     note: "Al-Tabari adds that an earlier historian, Ibn Ishaq, gave the prophet who rose from the grave another name: Elisha. Our summary, from the Arabic text linked here."
     link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "sennacherib-prism|King Padi of Ekron":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States)."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { text: "The officials, nobles and people of Ekron, who had thrown Padi, their king, bound by (treaty to) Assyria, into fetters of iron and had given him over to Hezekiah, the Jew (Iaudai),—he kept him in confinement like an enemy,—they (lit., their heart) became afraid and called upon the Egyptian kings, the bowmen, chariots and horses of the king of Meluhha (Ethiopia), a countless host, and these came to their aid." }
+      - { text: "In the neighborhood of the city of Altakû (Eltekeh), their ranks being drawn up before me, they offered battle. (Trusting) in the aid of Assur, my lord, I fought with them and brought about their defeat. The Egyptian charioteers and princes, together with the charioteers of the Ethiopian king, my hands took alive in the midst of the battle. Altakû (and) Tamna I besieged, I captured and took away their spoil." }
+      - { text: "I drew near to Ekron and slew the governors and nobles who had committed sin (i.e., rebelled), and hung their bodies on stakes (or, pillars) around the city. The citizens who had sinned and treated (Assyria) lightly, I counted as spoil. The rest of them, who were not guilty of sin and contempt, who were without sin (blame),—I spoke their pardon." }
+      - { text: "Padi, their king, I brought out of Jerusalem, I set him on the royal throne over them and imposed upon him my kingly tribute." }
+  "sennacherib-prism|the war on Hezekiah":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States)."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { text: "As for Hezekiah, the Jew, who did not submit to my yoke, 46 of his strong, walled cities, as well as the small cities in their neighborhood, which were without number,—by escalade and by bringing up siege engines(?), by attacking and storming on foot, by mines, tunnels and breaches(?), I besieged and took (those cities)." }
+      - { text: "200,150 people, great and small, male and female, horses, mules, asses, camels, cattle and sheep, without number, I brought away from them and counted as spoil. Himself, like a caged bird, I shut up in Jerusalem, his royal city. Earthworks I threw up against him,—the one coming out of his city gate I turned back to his misery." }
+      - { text: "The cities of his, which I had despoiled, I cut off from his land and to Mitinti, king of Ashdod, Padi, king of Ekron, and Silli-bél, king of Gaza, I gave them. And (thus) I diminished his land. I added to the former tribute, and laid upon him (v., them) as their yearly payment, a tax (in the form of) gifts for my majesty." }
+      - { text: "As for Hezekiah, the terrifying splendor of my majesty overcame him, and the Urbi (Arabs) and his mercenary(?) troops which he had brought in to strengthen Jerusalem, his royal city, deserted him (lit., took leave)." }
+      - { text: "In addition to 30 talents of gold and 800 talents of silver, (there were) gems, antimony, jewels(?), large sandu-stones, couches of ivory, house chairs of ivory, elephant’s hide, ivory (lit., elephant’s “teeth”), maple(?), boxwood, all kinds of valuable (heavy) treasures, as well as his daughters, his harem, his male and female musicians, (which) he had (them) bring after me to Nineveh, my royal city." }
+      - { text: "To pay tribute and to accept (lit., do) servitude he dispatched his messengers." }
+  "lachish-reliefs|the king’s caption":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States)."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { text: "Sennacherib, king of the universe, king of Assyria, sat upon a house chair (while) the booty of Lachish passed before him." }
+  "siloam-inscription|the meeting of the diggers":
+    edition: "Translation: George A. Barton, Archaeology and the Bible, 1916 (public domain)."
+    link: "https://archive.org/details/archologybible00bartrich"
+    lines:
+      - { text: "The boring through [is completed]. And this is the story of the boring through: while yet [they plied] the drill, each toward his fellow, and while yet there were three cubits to be bored through, there was heard the voice of one calling unto another, for there was a crevice in the rock on the right hand. And on the day of the boring through the stone-cutters struck, each to meet his fellow, drill upon drill;" }
+      - { text: "and the waters flowed from the source to the pool for a thousand and two hundred cubits, and a hundred cubits was the height of the rock above the heads of the stone-cutters." }
+  "cyrus-cylinder|the entry into Babylon":
+    edition: "Translation: George A. Barton, Archaeology and the Bible, 1916 (public domain)."
+    link: "https://archive.org/details/archologybible00bartrich"
+    lines:
+      - { text: "I am Cyrus, king of the world, the great king, the mighty king, king of Babylon, king of Sumer and Akkad, king of the four quarters of the world, son of Cambyses, the great king, king of Anshan, grandson of Cyrus, the great king, king of Anshan, great-grandson of Teispes, the great king, king of Anshan; an everlasting seed of royalty, whose government Bel and Nabu love, whose reign in the goodness of their hearts they desire." }
+      - { text: "When I entered in peace into Babylon, with joy and rejoicing I took up my lordly dwelling in the royal palace, Marduk, the great lord, moved the understanding heart of the people of Babylon to me, while I daily sought his worship. My numerous troops dwelt peacefully in Babylon; in all Sumer and Akkad no terrorizer did I permit." }
+  "cyrus-cylinder|the gods sent home":
+    edition: "Translation: George A. Barton, Archaeology and the Bible, 1916 (public domain)."
+    link: "https://archive.org/details/archologybible00bartrich"
+    lines:
+      - { text: "From … to Ashur and Susa, Agade, Eshnunak, Zamban, Meturnu, Deri, to the border of Gutium, the cities [beyond] the Tigris, whose sites had been founded of old, — the gods who dwelt in them I returned to their places, and caused them to settle in their eternal shrines. All their people I assembled and returned them to their dwellings." }
+      - { text: "And the gods of Sumer and Akkad, whom Nabuna’id, to the anger of the lord of the gods, had brought into Babylon, at the command of Marduk, the great lord, I caused in peace to dwell in their abodes, the dwellings in which their hearts delighted." }
+  "herodotus|2.141":
+    edition: "Translation: G. C. Macaulay, 1890 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2707"
+    lines:
+      - { n: "2.141", text: "After him there came to the throne the priest of Hephaistos, whose name was Sethos. This man, they said, neglected and held in no regard the warrior class of the Egyptians, considering that he would have no need of them; and besides other slights which he put upon them, he also took from them the yokes of corn-land which had been given to them as a special gift in the reigns of the former kings, twelve yokes to each man." }
+      - { text: "After this, Sanacharib king of the Arabians and of the Assyrians marched a great host against Egypt. Then the warriors of the Egyptians refused to come to the rescue, and the priest, being driven into a strait, entered into the sanctuary of the temple and bewailed to the image of the god the danger which was impending over him;" }
+      - { text: "and as he was thus lamenting, sleep came upon him, and it seemed to him in his vision that the god came and stood by him and encouraged him, saying that he should suffer no evil if he went forth to meet the army of the Arabians; for he himself would send him helpers. Trusting in these things seen in sleep, he took with him, they said, those of the Egyptians who were willing to follow him, and encamped in Pelusion, for by this way the invasion came:" }
+      - { text: "and not one of the warrior class followed him, but shop-keepers and artisans and men of the market. Then after they came, there swarmed by night upon their enemies mice of the fields, and ate up their quivers and their bows, and moreover the handles of their shields, so that on the next day they fled, and being without defence of arms great numbers fell." }
+      - { text: "And at the present time this king stands in the temple of Hephaistos in stone, holding upon his hand a mouse, and by letters inscribed he says these words: “Let him who looks upon me learn to fear the gods.”" }
+  "babylonian-chronicle|the death of Sennacherib":
+    edition: "Translation: Robert William Rogers, Cuneiform Parallels to the Old Testament, 1912 (public domain)."
+    link: "https://archive.org/details/cuneiformparalle00rogeuoft"
+    lines:
+      - { text: "(34) On the twentieth day of Tebet Sennacherib, King of Assyria, was killed (35) by his son in a revolt. Sennacherib (36) reigned twenty-three years in Assyria. From the twentieth day of Tebet until (37) the second day of Adar the revolt continued in Assyria. (38) On the eighteenth day of Adar Esarhaddon, his son, took his seat on the throne in Assyria." }
+  "byron-sennacherib|the whole poem":
+    edition: "Text: first printed in 1815, here from Project Gutenberg (public domain)."
+    link: "https://www.gutenberg.org/ebooks/16436"
+    lines:
+      - { text: "The Assyrian came down like a wolf on the fold, / And his cohorts were gleaming in purple and gold; / And the sheen of their spears was like stars on the sea, / When the blue wave rolls nightly on deep Galilee." }
+      - { text: "Like the leaves of the forest when the Summer is green, / That host with their banners at sunset were seen: / Like the leaves of the forest when Autumn hath blown, / That host on the morrow lay withered and strown." }
+      - { text: "For the Angel of Death spread his wings on the blast, / And breathed in the face of the foe as he passed; / And the eyes of the sleepers waxed deadly and chill, / And their hearts but once heaved, and forever grew still!" }
+      - { text: "And there lay the steed with his nostril all wide, / But through it there rolled not the breath of his pride; / And the foam of his gasping lay white on the turf, / And cold as the spray of the rock-beating surf." }
+      - { text: "And there lay the rider distorted and pale, / With the dew on his brow, and the rust on his mail, / And the tents were all silent, the banners alone, / The lances unlifted, the trumpet unblown." }
+      - { text: "And the widows of Ashur are loud in their wail, / And the idols are broke in the temple of Baal; / And the might of the Gentile, unsmote by the sword, / Hath melted like snow in the glance of the Lord!" }
+  "josephus-antiquities|10.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.1.1", text: "It was now the fourteenth year of the government of Hezekiah, king of the two tribes, when the king of Assyria, whose name was Sennacherib, made an expedition against him with a great army, and took all the cities of the tribes of Judah and Benjamin by force; and when he was ready to bring his army against Jerusalem, Hezekiah sent ambassadors to him beforehand, and promised to submit, and pay what tribute he should appoint." }
+      - { text: "Hereupon Sennacherib, when he heard of what offers the ambassadors made, resolved not to proceed in the war, but to accept of the proposals that were made him; and if he might receive three hundred talents of silver, and thirty talents of gold, he promised that he would depart in a friendly manner; and he gave security upon oath to the ambassadors that he would then do him no harm, but go away as he came." }
+      - { text: "So Hezekiah submitted, and emptied his treasures, and sent the money, as supposing he should be freed from his enemy, and from any further distress about his kingdom. Accordingly, the Assyrian king took it, and yet had no regard to what he had promised; but while he himself went to the war against the Egyptians and Ethiopians, he left his general Rabshakeh, and two other of his principal commanders, with great forces, to destroy Jerusalem." }
+      - { text: "The names of the two other commanders were Tartan and Rabsaris." }
+  "josephus-antiquities|10.1.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.1.2", text: "Now as soon as they were come before the walls, they pitched their camp, and sent messengers to Hezekiah, and desired that they might speak with him; but he did not himself come out to them for fear, but he sent three of his most intimate friends; the name of one was Eliakim, who was over the kingdom, and Shebna, and Joah the recorder. So these men came out, and stood over against the commanders of the Assyrian army;" }
+      - { text: "and when Rabshakeh saw them, he bid them go and speak to Hezekiah in the manner following: That Sennacherib, the great king, desires to know of him, on whom it is that he relies and depends, in flying from his lord, and will not hear him, nor admit his army into the city? Is it on account of the Egyptians, and in hopes that his army would be beaten by them?" }
+      - { text: "Whereupon he lets him know, that if this be what he expects, he is a foolish man, and like one who leans on a broken reed; while such a one will not only fall down, but will have his hand pierced and hurt by it. That he ought to know he makes this expedition against him by the will of God, who hath granted this favor to him, that he shall overthrow the kingdom of Israel, and that in the very same manner he shall destroy those that are his subjects also." }
+      - { text: "When Rabshakeh had made this speech in the Hebrew tongue, for he was skillful in that language, Eliakim was afraid lest the multitude that heard him should be disturbed; so he desired him to speak in the Syrian tongue. But the general, understanding what he meant, and perceiving the fear that he was in, he made his answer with a greater and a louder voice, but in the Hebrew tongue;" }
+      - { text: "and said, that “since they all heard what were the king’s commands, they would consult their own advantage in delivering up themselves to us; for it is plain the both you and your king dissuade the people from submitting by vain hopes, and so induce them to resist;" }
+      - { text: "but if you be courageous, and think to drive our forces away, I am ready to deliver to you two thousand of these horses that are with me for your use, if you can set as many horsemen on their backs, and show your strength; but what you have not you cannot produce. Why therefore do you delay to deliver up yourselves to a superior force, who can take you without your consent?" }
+      - { text: "although it will be safer for you to deliver yourselves up voluntarily, while a forcible capture, when you are beaten, must appear more dangerous, and will bring further calamities upon you.”" }
+  "josephus-antiquities|10.1.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.1.3", text: "When the people, as well as the ambassadors, heard what the Assyrian commander said, they related it to Hezekiah, who thereupon put off his royal apparel, and clothed himself with sackcloth, and took the habit of a mourner, and, after the manner of his country, he fell upon his face, and besought God, and entreated him to assist them, now they had no other hope of relief." }
+      - { text: "He also sent some of his friends, and some of the priests, to the prophet Isaiah, and desired that he would pray to God, and offer sacrifices for their common deliverance, and so put up supplications to him, that he would have indignation at the expectations of their enemies, and have mercy upon his people. And when the prophet had done accordingly, an oracle came from God to him, and encouraged the king and his friends that were about him;" }
+      - { text: "and foretold that their enemies should be beaten without fighting, and should go away in an ignominious manner, and not with that insolence which they now show, for that God would take care that they should be destroyed. He also foretold that Sennacherib, the king of Assyria, should fail of his purpose against Egypt, and that when he came home he should perish by the sword." }
+  "josephus-antiquities|10.1.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.1.4", text: "About the same time also the king of Assyria wrote an epistle to Hezekiah, in which he said he was a foolish man, in supposing that he should escape from being his servant, since he had already brought under many and great nations; and he threatened, that when he took him, he would utterly destroy him, unless he now opened the gates, and willingly received his army into Jerusalem." }
+      - { text: "When he read this epistle, he despised it, on account of the trust that he had in God; but he rolled up the epistle, and laid it up within the temple. And as he made his further prayers to God for the city, and for the preservation of all the people, the prophet Isaiah said that God had heard his prayer, and that he should not be besieged at this time by the king of Assyria that for the future he might be secure of not being at all disturbed by him;" }
+      - { text: "and that the people might go on peaceably, and without fear, with their husbandry and other affairs. But after a little while the king of Assyria, when he had failed of his treacherous designs against the Egyptians, returned home without success, on the following occasion: He spent a long time in the siege of Pelusium;" }
+      - { text: "and when the banks that he had raised over against the walls were of a great height, and when he was ready to make an immediate assault upon them, but heard that Tirhaka, king of the Ethiopians, was coming and bringing great forces to aid the Egyptians, and was resolved to march through the desert, and so to fall directly upon the Assyrians, this king Sennacherib was disturbed at the news, and, as I said before, left Pelusium, and returned back without success." }
+      - { text: "Now concerning this Sennacherib, Herodotus also says, in the second book of his histories, how “this king came against the Egyptian king, who was the priest of Vulcan; and that as he was besieging Pelusium, he broke up the siege on the following occasion: This Egyptian priest prayed to God, and God heard his prayer, and sent a judgment upon the Arabian king.”" }
+      - { text: "But in this Herodotus was mistaken, when he called this king not king of the Assyrians, but of the Arabians; for he saith that “a multitude of mice gnawed to pieces in one night both the bows and the rest of the armor of the Assyrians, and that it was on that account that the king, when he had no bows left, drew off his army from Pelusium.” And Herodotus does indeed give us this history;" }
+      - { text: "nay, and Berosus, who wrote of the affairs of Chaldea, makes mention of this king Sennacherib, and that he ruled over the Assyrians, and that he made an expedition against all Asia and Egypt; and says thus:" }
+  "josephus-antiquities|10.1.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.1.5", text: "“Now when Sennacherib was returning from his Egyptian war to Jerusalem, he found his army under Rabshakeh his general in danger [by a plague], for God had sent a pestilential distemper upon his army; and on the very first night of the siege, a hundred fourscore and five thousand, with their captains and generals, were destroyed. So the king was in a great dread and in a terrible agony at this calamity;" }
+      - { text: "and being in great fear for his whole army, he fled with the rest of his forces to his own kingdom, and to his city Nineveh; and when he had abode there a little while, he was treacherously assaulted, and died by the hands of his elder sons, Adrammelech and Seraser, and was slain in his own temple, which was called Araske." }
+      - { text: "Now these sons of his were driven away on account of the murder of their father by the citizens, and went into Armenia, while Assarachoddas took the kingdom of Sennacherib.” And this proved to be the conclusion of this Assyrian expedition against the people of Jerusalem." }
+  "josephus-antiquities|10.7.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.7.1", text: "But a terror seized on the king of Babylon, who had given the kingdom to Jehoiachin, and that immediately; he was afraid that he should bear him a grudge, because of his killing his father, and thereupon should make the country revolt from him; wherefore he sent an army, and besieged Jehoiachin in Jerusalem;" }
+      - { text: "but because he was of a gentle and just disposition, he did not desire to see the city endangered on his account, but he took his mother and kindred, and delivered them to the commanders sent by the king of Babylon, and accepted of their oaths, that neither should they suffer any harm, nor the city;" }
+      - { text: "which agreement they did not observe for a single year, for the king of Babylon did not keep it, but gave orders to his generals to take all that were in the city captives, both the youth and the handicraftsmen, and bring them bound to him; their number was ten thousand eight hundred and thirty-two; as also Jehoiachin, and his mother and friends." }
+      - { text: "And when these were brought to him, he kept them in custody, and appointed Jehoiachin’s uncle, Zedekiah, to be king; and made him take an oath, that he would certainly keep the kingdom for him, and make no innovation, nor have any league of friendship with the Egyptians." }
+  "josephus-antiquities|10.7.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.7.2", text: "Now Zedekiah was twenty and one year’s old when he took the government; and had the same mother with his brother Jehoiakim, but was a despiser of justice and of his duty, for truly those of the same age with him were wicked about him, and the whole multitude did what unjust and insolent things they pleased;" }
+      - { text: "for which reason the prophet Jeremiah came often to him, and protested to him, and insisted, that he must leave off his impieties and transgressions, and take care of what was right, and neither give ear to the rulers, [among whom were wicked men,] nor give credit to their false prophets, who deluded them, as if the king of Babylon would make no more war against them, and as if the Egyptians would make war against him, and conquer him, since what they said was not true, and the events would not prove such [as they expected]." }
+      - { text: "Now as to Zedekiah himself, while he heard the prophet speak, he believed him, and agreed to every thing as true, and supposed it was for his advantage; but then his friends perverted him, and dissuaded him from what the prophet advised, and obliged him to do what they pleased. Ezekiel also foretold in Babylon what calamities were coming upon the people, which when he heard, he sent accounts of them unto Jerusalem." }
+      - { text: "But Zedekiah did not believe their prophecies, for the reason following: It happened that the two prophets agreed with one another in what they said as in all other things, that the city should be taken, and Zedekiah himself should be taken captive; but Ezekiel disagreed with him, and said that Zedekiah should not see Babylon, while Jeremiah said to him, that the king of Babylon should carry him away thither in bonds...." }
+  "josephus-antiquities|10.7.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.7.5", text: "But for the king himself, he was not at all irritated against Jeremiah, such was his gentle and righteous disposition; yet, that he might not be engaged in a quarrel with those rulers at such a time, by opposing what they intended, he let them do with the prophet whatsoever they would;" }
+      - { text: "whereupon, when the king had granted them such a permission, they presently came into the prison, and took him, and let him down with a cord into a pit full of mire, that he might be suffocated, and die of himself. So he stood up to the neck in the mire which was all about him, and so continued;" }
+      - { text: "but there was one of the king’s servants, who was in esteem with him, an Ethiopian by descent, who told the king what a state the prophet was in, and said that his friends and his rulers had done evil in putting the prophet into the mire, and by that means contriving against him that he should suffer a death more bitter than that by his bonds only." }
+      - { text: "When the king heard this, he repented of his having delivered up the prophet to the rulers, and bid the Ethiopian take thirty men of the king’s guards, and cords with them, and whatsoever else they understood to be necessary for the prophet’s preservation, and to draw him up immediately. So the Ethiopian took the men he was ordered to take, and drew up the prophet out of the mire, and left him at liberty [in the prison]." }
+  "josephus-antiquities|10.7.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.7.6", text: "But when the king had sent to call him privately, and inquired what he could say to him from God, which might be suitable to his present circumstances, and desired him to inform him of it, Jeremiah replied, that he had somewhat to say; but he said withal, he should not be believed, nor, if he admonished them, should be hearkened to; “for,” said he, “thy friends have determined to destroy me, as though I had been guilty of some wickedness;" }
+      - { text: "and where are now those men who deceived us, and said that the king of Babylon would not come and fight against us any more? but I am afraid now to speak the truth, lest thou shouldst condemn me to die.” And when the king had assured him upon oath, that he would neither himself put him to death, nor deliver him up to the rulers, he became bold upon that assurance that was given him, and gave him this advice:" }
+      - { text: "That he should deliver the city up to the Babylonians; and he said that it was God who prophesied this by him, that [he must do so] if he would be preserved, and escape out of the danger he was in, and that then neither should the city fall to the ground, nor should the temple be burned; but that [if he disobeyed] he would be the cause of these miseries coming upon the citizens, and of the calamity that would befall his whole house." }
+      - { text: "When the king heard this, he said that he would willingly do what he persuaded him to, and what he declared would be to his advantage, but that he was afraid of those of his own country that had fallen away to the Babylonians, lest he should be accused by them to the king of Babylon, and be punished." }
+      - { text: "But the prophet encouraged him, and said he had no cause to fear such punishment, for that he should not have the experience of any misfortune, if he would deliver all up to the Babylonians, neither himself, nor his children, nor his wives, and that the temple should then continue unhurt." }
+      - { text: "So when Jeremiah had said this, the king let him go, and charged him to betray what they had resolved on to none of the citizens, nor to tell any of these matters to any of the rulers, if they should have learned that he had been sent for, and should inquire of him what it was that he was sent for, and what he had said to him; but to pretend to them that he besought him that he might not be kept in bonds and in prison. And indeed he said so to them;" }
+      - { text: "for they came to the prophet, and asked him what advice it was that he came to give the king relating to them. And thus I have finished what concerns this matter." }
+  "josephus-antiquities|10.8.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.8.1", text: "Now the king of Babylon was very intent and earnest upon the siege of Jerusalem; and he erected towers upon great banks of earth, and from them repelled those that stood upon the walls; he also made a great number of such banks round about the whole city, whose height was equal to those walls." }
+      - { text: "However, those that were within bore the siege with courage and alacrity, for they were not discouraged, either by the famine, or by the pestilential distemper, but were of cheerful minds in the prosecution of the war, although those miseries within oppressed them also, and they did not suffer themselves to be terrified, either by the contrivances of the enemy, or by their engines of war, but contrived still different engines to oppose all the other withal, till indeed there seemed to be an entire struggle between the Babylonians and the people of Jerusalem, which had the greater sagacity and skill;" }
+      - { text: "the former party supposing they should be thereby too hard for the other, for the destruction of the city; the latter placing their hopes of deliverance in nothing else but in persevering in such inventions in opposition to the other, as might demonstrate the enemy’s engines were useless to them. And this siege they endured for eighteen months, until they were destroyed by the famine, and by the darts which the enemy threw at them from the towers." }
+  "josephus-antiquities|10.8.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.8.2", text: "Now the city was taken on the ninth day of the fourth month, in the eleventh year of the reign of Zedekiah. They were indeed only generals of the king of Babylon, to whom Nebuchadnezzar committed the care of the siege, for he abode himself in the city of Riblah. The names of these generals who ravaged and subdued Jerusalem, if any one desire to know them, were these: Nergal Sharezer, Samgar Nebo, Rabsaris, Sorsechim, and Rabmag." }
+      - { text: "And when the city was taken about midnight, and the enemy’s generals were entered into the temple, and when Zedekiah was sensible of it, he took his wives, and his children, and his captains, and his friends, and with them fled out of the city, through the fortified ditch, and through the desert;" }
+      - { text: "and when certain of the deserters had informed the Babylonians of this, at break of day, they made haste to pursue after Zedekiah, and overtook him not far from Jericho, and encompassed him about. But for those friends and captains of Zedekiah who had fled out of the city with him, when they saw their enemies near them, they left him, and dispersed themselves, some one way, and some another, and every one resolved to save himself;" }
+      - { text: "so the enemy took Zedekiah alive, when he was deserted by all but a few, with his children and his wives, and brought him to the king. When he was come, Nebuchadnezzar began to call him a wicked wretch, and a covenant-breaker, and one that had forgotten his former words, when he promised to keep the country for him." }
+      - { text: "He also reproached him for his ingratitude, that when he had received the kingdom from him, who had taken it from Jehoiachin, and given it to him, he had made use of the power he gave him against him that gave it; “but,” said he, “God is great, who hated that conduct of thine, and hath brought thee under us.”" }
+      - { text: "And when he had used these words to Zedekiah, he commanded his sons and his friends to be slain, while Zedekiah and the rest of the captains looked on; after which he put out the eyes of Zedekiah, and bound him, and carried him to Babylon." }
+      - { text: "And these things happened to him, as Jeremiah and Ezekiel had foretold to him, that he should be caught, and brought before the king of Babylon, and should speak to him face to face, and should see his eyes with his own eyes; and thus far did Jeremiah prophesy. But he was also made blind, and brought to Babylon, but did not see it, according to the prediction of Ezekiel." }
+  "josephus-antiquities|10.8.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.8.5", text: "And now it was that the king of Babylon sent Nebuzaradan, the general of his army, to Jerusalem, to pillage the temple, who had it also in command to burn it and the royal palace, and to lay the city even with the ground, and to transplant the people into Babylon." }
+      - { text: "Accordingly, he came to Jerusalem in the eleventh year of king Zedekiah, and pillaged the temple, and carried out the vessels of God, both gold and silver, and particularly that large laver which Solomon dedicated, as also the pillars of brass, and their chapiters, with the golden tables and the candlesticks;" }
+      - { text: "and when he had carried these off, he set fire to the temple in the fifth month, the first day of the month, in the eleventh year of the reign of Zedekiah, and in the eighteenth year of Nebuchadnezzar: he also burnt the palace, and overthrew the city. Now the temple was burnt four hundred and seventy years, six months, and ten days after it was built. It was then one thousand and sixty-two years, six months, and ten days from the departure out of Egypt;" }
+      - { text: "and from the deluge to the destruction of the temple, the whole interval was one thousand nine hundred and fifty-seven years, six months, and ten days; but from the generation of Adam, until this befell the temple, there were three thousand five hundred and thirteen years, six months, and ten days; so great was the number of years hereto belonging. And what actions were done during these years we have particularly related." }
+      - { text: "But the general of the Babylonian king now overthrew the city to the very foundations, and removed all the people, and took for prisoners the high priest Seraiah, and Zephaniah the priest that was next to him, and the rulers that guarded the temple, who were three in number, and the eunuch who was over the armed men, and seven friends of Zedekiah, and his scribe, and sixty other rulers;" }
+      - { text: "all which, together with the vessels which they had pillaged, he carried to the king of Babylon to Riblah, a city of Syria. So the king commanded the heads of the high priest and of the rulers to be cut off there; but he himself led all the captives and Zedekiah to Babylon. He also led Josedek the high priest away bound. He was the son of Seraiah the high priest, whom the king of Babylon had slain in Riblah, a city of Syria, as we just now related." }
+  "josephus-antiquities|10.8.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.8.7", text: "When the king was come to Babylon, he kept Zedekiah in prison until he died, and buried him magnificently, and dedicated the vessels he had pillaged out of the temple of Jerusalem to his own gods, and planted the people in the country of Babylon, but freed the high priest from his bonds." }
+  "josephus-antiquities|10.11.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.11.2", text: "But now, after the death of Nebuchadnezzar, Evil-Merodach his son succeeded in the kingdom, who immediately set Jeconiah at liberty, and esteemed him among his most intimate friends. He also gave him many presents, and made him honorable above the rest of the kings that were in Babylon;" }
+      - { text: "for his father had not kept his faith with Jeconiah, when he voluntarily delivered up himself to him, with his wives and children, and his whole kindred, for the sake of his country, that it might not be taken by siege, and utterly destroyed, as we said before." }
+  "josephus-antiquities|11.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.1.1", text: "In the first year of the reign of Cyrus which was the seventieth from the day that our people were removed out of their own land into Babylon, God commiserated the captivity and calamity of these poor people, according as he had foretold to them by Jeremiah the prophet, before the destruction of the city, that after they had served Nebuchadnezzar and his posterity, and after they had undergone that servitude seventy years, he would restore them again to the land of their fathers, and they should build their temple, and enjoy their ancient prosperity." }
+      - { text: "And these things God did afford them; for he stirred up the mind of Cyrus, and made him write this throughout all Asia: “Thus saith Cyrus the king: Since God Almighty hath appointed me to be king of the habitable earth, I believe that he is that God which the nation of the Israelites worship; for indeed he foretold my name by the prophets, and that I should build him a house at Jerusalem, in the country of Judea.”" }
+  "josephus-antiquities|11.1.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.1.2", text: "This was known to Cyrus by his reading the book which Isaiah left behind him of his prophecies; for this prophet said that God had spoken thus to him in a secret vision: “My will is, that Cyrus, whom I have appointed to be king over many and great nations, send back my people to their own land, and build my temple.” This was foretold by Isaiah one hundred and forty years before the temple was demolished." }
+      - { text: "Accordingly, when Cyrus read this, and admired the Divine power, an earnest desire and ambition seized upon him to fulfill what was so written;" }
+      - { text: "so he called for the most eminent Jews that were in Babylon, and said to them, that he gave them leave to go back to their own country, and to rebuild their city Jerusalem, and the temple of God, for that he would be their assistant, and that he would write to the rulers and governors that were in the neighborhood of their country of Judea, that they should contribute to them gold and silver for the building of the temple, and besides that, beasts for their sacrifices." }
+  "josephus-antiquities|11.1.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.1.3", text: "When Cyrus had said this to the Israelites, the rulers of the two tribes of Judah and Benjamin, with the Levites and priests, went in haste to Jerusalem; yet did many of them stay at Babylon, as not willing to leave their possessions" }
+  "augustine-psalms|Psalm 137, on the little ones":
+    edition: "English: Nicene and Post-Nicene Fathers, series 1, vol. 8, edited by A. Cleveland Coxe, 1888 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf108.ii.CXXXVII.html"
+    lines:
+      - { text: "What are the little ones of Babylon? Evil desires at their birth. For there are, who have to fight with inveterate lusts. When lust is born, before evil habit giveth it strength against thee, when lust is little, by no means let it gain the strength of evil habit; when it is little, dash it. But thou fearest, lest though dashed it die not; “Dash it against the Rock; and that Rock is Christ.”" }
+  "augustine-psalms|Psalm 137, on the willows":
+    edition: "English: Nicene and Post-Nicene Fathers, series 1, vol. 8, edited by A. Cleveland Coxe, 1888 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf108.ii.CXXXVII.html"
+    lines:
+      - { text: "The citizens of Jerusalem have their “instruments of music,” God’s Scriptures, God’s commands, God’s promises, meditation on the life to come; but while they are dwelling “in Babylon,” they “hang up their instruments.”" }
+  "lamentations-rabbah|Prologue 24":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. Extracts."
+    link: "https://www.sefaria.org/Eichah_Rabbah%2C_Petichta.24"
+    lines:
+      - { text: "At that moment, Moses said to Jeremiah: ‘Go before me so I may go and bring them. I would like to see who is going to restrain them.’" }
+      - { text: "They saw Moses and said to each other: ‘The son of Amram has come from his grave to redeem us from the hand of our adversaries!’ A Divine Voice emerged and said: ‘It is a decree from before Me.’" }
+      - { text: "Immediately, Moses said to them: ‘My children, to return you is impossible, as the decree has already been issued. Rather, the Omnipresent will return you speedily.’ He left them. At that moment, they raised their voice in great weeping until their weeping ascended On High. That is what is written: “By the rivers of Babylon, there we sat and also wept” (Psalms 137:1)." }
+      - { text: "At that moment, Rachel our matriarch interjected before the Holy One blessed be He and said: ‘Master of the universe, it is revealed before You that Your servant Jacob loved me abundantly …" }
+      - { text: "I performed an act of kindness for her, I was not jealous of her, and I did not lead her to humiliation. If I, who is flesh and blood, was not jealous of my rival, and I did not lead her to humiliation and shame, You who are a living and eternal merciful King, why were You jealous of idol worship that has no substance, and You exiled my descendants, and they were killed by sword, and the enemies did to them as they pleased?’" }
+      - { text: "Immediately, the mercy of the Holy One blessed be He was aroused and He said: ‘For you, Rachel, I will restore Israel to its place.’" }
+  "leviticus-rabbah|19:6":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. Extracts."
+    link: "https://www.sefaria.org/Vayikra_Rabbah.19.6"
+    lines:
+      - { text: "He stood and collected all the keys to the Temple and ascended to the rooftop. He said: ‘Master of the universe, since we did not merit to be treasurers before You; until now we have been faithful custodians before You, from here on, here are Your keys before You.’ Two amora’im; one said, a sort of fiery hand descended and took them from him, and one said, from the moment that he threw them, they did not descend again." }
+      - { text: "What did Nebuchadnezzar do? He took him and incarcerated him in prison. Anyone who was incarcerated in his days would never emerge from there, based on: “Who never released his prisoners homeward” (Isaiah 14:17)." }
+      - { text: "At that moment, the Great Sanhedrin convened to deliberate and said: In our day, the kingdom of the House of David will cease" }
+      - { text: "They went and appeased Gadelet, and Gadelet, the queen, and the queen, the king." }
+      - { text: "she said to him: ‘You are a king; is Yekhonya not a king? You seek your position; does Yekhonya not seek his position?’ Immediately he issued a decree and they gave him his wife. How did they lower her to him? Rabbi Shabetai said: They lowered her to him through the skylights. The Rabbis say: They opened the roof and lowered her to him." }
+      - { text: "The Holy One blessed be He said to him: ‘In Jerusalem you did not fulfill the mitzva of discharge, but now you are fulfilling it" }
+      - { text: "Rabbi Shabetai said: He did not move from there until the Holy One blessed be He granted him atonement for him of all his iniquities." }
+  "ibn-kathir|on Q 17:4-8":
+    note: "Ibn Kathir says that earlier commentators did not agree on who the invaders were, and that what the Qur’an says is enough. He then passes on one early report that he trusts. Nebuchadnezzar destroyed Jerusalem and killed its people. He killed their nobles and scholars, and left nobody alive who knew the Torah by heart. The translation is not free to copy here."
+    link: "https://quran.com/17:4/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 2:259":
+    note: "Ibn Kathir reports that the man was Uzayr, and that many early teachers said so. The ruined town was Jerusalem, after Nebuchadnezzar had destroyed it. His figs, grapes and juice were still fresh. The bones of his donkey came together in front of his eyes, and were covered with flesh. By then the city had been rebuilt, and the people had come back. The translation is not free to copy here."
+    link: "https://quran.com/2:259/tafsirs/en-tafisr-ibn-kathir"
+  "tabari|vol. 4, pp. 36–39":
+    note: "Al-Tabari gives this from Ibn Ishaq, an early Muslim historian. A king of Israel called Zedekiah ruled in Jerusalem, and God sent him the prophet Isaiah. It was Isaiah who announced Jesus and Muhammad. Sennacherib, called king of Babylon here, came with 600,000 men while the king was ill with a sore leg. Isaiah told the king to make his will. The king prayed in tears, and God gave him fifteen more years and promised to save him from Sennacherib. A piece of fig healed the sore. By morning all the enemy were dead except Sennacherib and five scribes, one of them Nebuchadnezzar. They were found in a cave. The king had them led around Jerusalem for seventy days, on two barley loaves a day each. Then God told Isaiah that they should be sent home, to warn their people. Sennacherib lived seven years more. The translation, by Moshe Perlmann (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume04"
+  "tabari|vol. 4, p. 40":
+    note: "Al-Tabari adds that some tell it another way. In their account the king was Hezekiah. Sennacherib was king of Mosul, in northern Iraq. God sent an angel, who killed 185,000 of his men in one night. The translation, by Moshe Perlmann (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume04"
+  "tabari|vol. 4, pp. 44–46":
+    note: "Nebuchadnezzar finds the prophet Jeremiah in the prison of the king of Israel, and asks why he is there. Jeremiah says that God sent him to warn his people, and that they locked him up. Nebuchadnezzar calls them wretched people, who defied the messenger of their Lord. He frees Jeremiah and treats him well. The people who are left say that they are sorry, but they will not stay in the ruined city. Nebuchadnezzar takes many captives home with him. Later God tells Jeremiah to go and live in Jerusalem, because he will restore it. Jeremiah finds it in ruins and wonders when that will be. He falls asleep beside his donkey and his basket for seventy years. A new king lets the people go home and rebuild. Then Jeremiah wakes, and thinks that he has slept for an hour. The translation, by Moshe Perlmann (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume04"
+  "tabari|vol. 4, pp. 59–61":
+    note: "An angel in the shape of an Israelite comes to Jeremiah. He asks what to do about relatives who answer his kindness with insults. Twice Jeremiah tells him to go back and be good to them. The third time the man says that they now do things that make God angry, and asks him to pray against them. Jeremiah prays that God should let them live if they are right, and destroy them if they do what displeases him. At once lightning strikes the altar, and the seven gates of the city fall. A voice tells Jeremiah that it was his own judgment. The translation, by Moshe Perlmann (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume04"
+  "babylonian-chronicle|the seventh year":
+    note: "In the month of Kislev of his seventh year, the king of Babylon called up his army and marched to the west. He camped against the city of Judah. On the second day of the month of Adar he took the city and captured its king. He set up a king of his own choice, took heavy tribute, and brought it to Babylon. The day falls in March 597 BCE. The tablet breaks off a few years later, before the second siege. Modern translations are not free to copy here."
+    link: "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/"
+  "jehoiachin-rations|the oil lists":
+    note: "Lists of oil given out in Babylon. One gives ten sila to Jehoiachin, “the son of the king of Judah,” and two and a half sila to the five sons of the king of Judah. Another calls Jehoiachin king. A sila is about 0.8 liters. The same lists have carpenters from Arvad, woodworkers from Byblos and seven Greek craftsmen, who get half a sila each or a little more. Our summary, from the translations linked here."
+    link: "https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets"
+  "lachish-letters|Letter 3":
+    note: "An officer named Hoshaiah writes to his commander, Yaush. He is hurt by a letter which suggested that he could not read. He reports that the army commander, Coniah son of Elnathan, has gone down to Egypt. He also sends on a letter that came “from the prophet,” and that says: be on guard. Our summary, from the translation linked here."
+    link: "https://en.wikipedia.org/wiki/Lachish_letters"
+  "lachish-letters|Letter 4":
+    note: "The writer says that they are watching for the fire signals of Lachish, because they cannot see Azekah. Our summary, from the translation linked here."
+    link: "https://en.wikipedia.org/wiki/Lachish_letters"
+  "al-yahudu-tablets|the town of Judah":
+    note: "About 200 clay tablets, dated from 572 to 477 BCE, with the ordinary business of people from Judah and their neighbors in the countryside of Babylonia. They hold land from the king, and owe taxes, work and army service for it. They grow mostly dates and barley. One place is called Al-Yahudu, the town of Judah. Nobody knows where the tablets were dug up. They came through the trade in ancient objects, and may have been looted. Our summary, from the page linked here."
+    link: "https://en.wikipedia.org/wiki/Al-Yahudu_Tablets"
+  "nimrud-letters|ND 2632":
+    note: "Two officials, Shamash-bunaya and Nabu-namir, write to the king of Assyria during the revolt of Mukin-zer, 731–729 BCE. They stood in front of the Marduk Gate of Babylon and talked with the people of the city, while a servant of Mukin-zer stood by. Why are you hostile to us because of them, they asked. They promised that the king would confirm the citizens’ rights. Only five or ten people came. The people would not open the great gate, and did not believe that the king himself would come. Our summary. The translation, by H. W. F. Saggs, is not free to copy here."
+    link: "https://www.bisi.ac.uk/wp-content/uploads/publications/CTN5_book.pdf"
+  "nebo-sarsekim-tablet|the receipt":
+    note: "A receipt for one and a half minas of gold, about 850 grams, given to the temple of the god Marduk in Babylon. The giver is Nabu-sharrussu-ukin, the chief eunuch. The date is the tenth year of Nebuchadnezzar, 595 BCE. Our summary, from the translation linked here."
+    link: "https://en.wikipedia.org/wiki/Nebo-Sarsekim_Tablet"
+  "josephus-wars|5.7.3":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { n: "5.7.3", text: "And now Titus pitched his camp within the city, at that place which was called “the Camp of the Assyrians,”" }
+  "josephus-wars|5.9.2":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { n: "5.9.2", text: "And being sensible that exhortations are frequently more effectual than arms, he persuaded them to surrender the city, now in a manner already taken, and thereby to save themselves, and sent Josephus to speak to them in their own language; for he imagined they might yield to the persuasion of a countryman of their own." }
+  "josephus-wars|5.9.3":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { n: "5.9.3", text: "So Josephus went round about the wall, and tried to find a place that was out of the reach of their darts, and yet within their hearing, and besought them, in many words, to spare themselves, to spare their country and their temple," }
+      - { text: "and that God, when he had gone round the nations with this dominion, is now settled in Italy." }
+  "josephus-wars|5.9.4":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { n: "5.9.4", text: "While Josephus was making this exhortation to the Jews, many of them jested upon him from the wall, and many reproached him; nay, some threw their darts at him:" }
+      - { text: "When Sennacherib, king of Assyria, brought along with him all Asia, and encompassed this city round with his army, did he fall by the hands of men? were not those hands lifted up to God in prayers, without meddling with their arms, when an angel of God destroyed that prodigious army in one night?" }
+      - { text: "when the Assyrian king, as he rose the next day, found a hundred fourscore and five thousand dead bodies, and when he, with the remainder of his army, fled away from the Hebrews, though they were unarmed, and did not pursue them." }
+      - { text: "for example, when the king of Babylon besieged this very city, and our king Zedekiah fought against him, contrary to what predictions were made to him by Jeremiah the prophet, he was at once taken prisoner, and saw the city and the temple demolished." }
+  "liturgy-of-the-hours|General Instruction, no. 131":
+    note: "Three psalms were left out of the prayer book because of their curses, and so were some verses of other psalms. The last three verses of Psalm 137 are among them. The reason given is “a certain psychological difficulty.” The text adds that prayers of this kind are found in the New Testament too, and are not meant to encourage cursing. Our summary, from the page linked here."
+    link: "https://catholic-resources.org/LoH/Psalter-Omissions.html"

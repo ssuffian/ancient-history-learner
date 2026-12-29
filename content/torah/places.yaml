@@ -85,3 +85,7 @@
     - { name: "Tulul adh-Dhahab", lat: 32.186, lng: 35.687, note: "Twin mounds on the Jabbok River in Jordan. The western one is one of two suggested sites." }
   cites: ["2sam|2 Sam 2:8-9"]
 - { id: gibeon, name: Gibeon, lat: 31.848, lng: 35.186, note: "A town northwest of Jerusalem, with a large pool. The men of David and of Saul’s son fight here.", cites: ["2sam|2 Sam 2:12-17"] }
+- { id: lachish, name: Lachish, lat: 31.565, lng: 34.849, note: "The strongest town of Judah after Jerusalem, in the low hills to the southwest. The Assyrians took it in 701 BCE, and the Babylonians burned it about a hundred years later.", cites: ["2kgs|2 Kgs 18:14", "jer|Jer 34:7", ussishkin-1982] }
+- { id: nineveh, name: Nineveh, lat: 36.359, lng: 43.153, note: "The capital of Assyria under King Sennacherib. Its ruins are in the city of Mosul, in northern Iraq.", cites: ["2kgs|2 Kgs 19:36"] }
+- { id: babylon, name: Babylon, lat: 32.542, lng: 44.421, note: "The capital of Babylonia, on the Euphrates river. Its ruins are south of Baghdad, in Iraq.", cites: ["2kgs|2 Kgs 24:15"] }
+- { id: riblah, name: Riblah, lat: 34.459, lng: 36.545, note: "A town in Syria, on the road between Judah and Babylon. King Nebuchadnezzar had his camp here while his army took Jerusalem.", cites: ["2kgs|2 Kgs 25:6"] }

@@ -1,0 +1,260 @@
+id: sennacherib-at-the-gates
+title: Sennacherib at the Gates
+order: 108
+group: later
+status: ready
+reference: 2 Kings 18–19
+line: "The strongest army in the world comes for Jerusalem, and its king expects to win. He goes home without the city."
+who:
+  - { name: Hezekiah, role: "King of Judah, a small kingdom around Jerusalem. He stops paying the empire that rules him." }
+  - { name: Sennacherib, role: "King of Assyria, the empire that rules most of the region. His capital is Nineveh, in what is now northern Iraq." }
+  - { name: The Rabshakeh, role: "One of Sennacherib’s highest officers. “Rabshakeh” is his title, and we never learn his name." }
+  - { name: Isaiah, role: "A prophet in Jerusalem, a man who speaks for God." }
+  - { name: Eliakim and Shebna, role: "Two of Hezekiah’s officials, who go out to talk to the Assyrians." }
+  - { person: david, name: David, role: "The great king of long ago, Hezekiah’s ancestor. God says that he will save the city for David’s sake." }
+places: [jerusalem, lachish, nineveh, ekron, babylon]
+torahTime:
+  label: The fourteenth year of King Hezekiah
+  basis: stated
+  text: "The Bible says that Sennacherib came in the fourteenth year of Hezekiah. It counts from when a king took the throne, and has no numbered years like ours. The date 701 BCE comes from Assyrian records."
+  cites: ["2kgs|2 Kgs 18:13", kings-chart]
+history:
+  status: debated
+  label: "701 BCE"
+  text: "The war is certain. Both sides wrote about it, and they agree on much. Assyria took the towns of Judah, Hezekiah paid, and Jerusalem was not captured. Why the Assyrians left is the open question."
+  cites: ["2kgs|2 Kgs 18:13-16", "sennacherib-prism|the war on Hezekiah", grabbe-2003]
+  windows:
+    - { label: The king of Assyria wrote about it, text: "Sennacherib had his wars written on blocks of clay. They name Hezekiah and Jerusalem. He claims forty-six towns and a large payment. He never claims that he took Jerusalem.", cites: ["sennacherib-prism|the war on Hezekiah"] }
+    - { label: The ground at Lachish agrees, text: "Lachish was the strongest town in Judah after Jerusalem. Archaeologists found the Assyrians’ ramp of stones there, with hundreds of arrowheads and a thick layer of ash.", cites: [ussishkin-1982] }
+    - { label: The end of the king is confirmed, text: "The Bible says that Sennacherib’s own sons killed him. A tablet from Babylon also says that he was killed by a son, in 681 BCE.", cites: ["2kgs|2 Kgs 19:36-37", "babylonian-chronicle|the death of Sennacherib"] }
+written:
+  label: Probably between about 680 and 550 BCE
+  short: "The story mentions Sennacherib’s murder, twenty years after the war. So it cannot be older than that. The Book of Kings was finished later still, after Jerusalem had fallen to Babylon."
+  settings:
+    - { voice: scholars, title: "While Jerusalem still stood (after 681 BCE)", text: "People in Jerusalem had seen every other town in Judah burn, and their own city saved. A story like this told them why. God had protected his city and his king.", cites: ["2kgs|2 Kgs 19:32-34", "2kgs|2 Kgs 19:36-37"] }
+    - { voice: scholars, title: "After Jerusalem was gone (after 561 BCE)", text: "The last lines of Kings are about a prisoner in Babylon, after the city’s fall. For readers then, the rescue belonged to a better time. A good king had listened to a prophet, and later kings had not.", cites: ["2kgs|2 Kgs 25:27-30", "2kgs|2 Kgs 18:5"] }
+    - { voice: jewish, title: "Jeremiah wrote it down (about 600 BCE)", text: "The Talmud, the great collection of the rabbis’ teaching, says that the prophet Jeremiah wrote the Book of Kings. He lived a hundred years after Hezekiah.", cites: ["talmud-bavli|Bava Batra 15a:2"] }
+  clues:
+    - { title: The same story is in two books, text: "The Book of Isaiah tells it too, in nearly the same words. One book copied the other, or both copied an older text.", cites: ["isa|Isa 36:1-4", "2kgs|2 Kgs 18:17-19"] }
+    - { title: One copy leaves out the payment, text: "In Kings, Hezekiah says “I have done wrong” and empties the Temple to pay. In Isaiah those lines are not there.", cites: ["2kgs|2 Kgs 18:13-16", "isa|Isa 36:1-4"] }
+    - { title: Everything happens twice, text: "Two messages come from Assyria. Hezekiah goes to the Temple twice, and Isaiah answers twice. Many scholars think two accounts were joined.", cites: ["2kgs|2 Kgs 19:1-7", "2kgs|2 Kgs 19:14-20", barton-1916] }
+  caution: "Nobody has the older accounts that the writer of Kings used. How close they come to 701 BCE is still argued."
+meanwhile: []
+timeline:
+  line: "The war was in 701 BCE. Sennacherib’s scribes wrote about it soon afterward, and the Bible’s account took shape over the next century and a half."
+  band: { from: -680, to: -550, label: The Book of Kings is being put together }
+  set:
+    - { title: "Sennacherib’s war in Judah", from: -701, to: -701, when: "701 BCE", voice: scholars, text: "The date comes from Assyrian records, which count the king’s wars one by one.", cites: ["sennacherib-prism|the war on Hezekiah", grabbe-2003] }
+  written:
+    - { title: "Kings, by tradition", from: -600, to: -580, when: "About 600 BCE", voice: jewish, text: "The Talmud names the prophet Jeremiah as the writer.", cites: ["talmud-bavli|Bava Batra 15a:2"] }
+    - { title: "The Book of Kings", from: -680, to: -550, when: "Between about 680 and 550 BCE", voice: scholars, guess: true, text: "Older accounts of the kings are joined into one long history.", cites: ["2kgs|2 Kgs 19:36-37", "2kgs|2 Kgs 25:27-30"] }
+    - { title: "Chronicles tells it again", from: -400, to: -300, when: "About the 4th century BCE", voice: torah, text: "A later book goes over the history once more. It says more about the walls and the water, and nothing about a payment.", cites: ["2chr|2 Chr 32:2-5", "2chr|2 Chr 32:20-21"] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Assyria, Babylon and Egypt"
+    when: "About 700–430 BCE"
+    line: "The enemy king’s own report, a dry note from Babylon, and a story that Egyptian priests told a Greek visitor."
+    works: [sennacherib-records, herodotus]
+    entries:
+      - { title: "Sennacherib’s records", from: -700, to: -689, when: "About 700–689 BCE", works: [sennacherib-records], text: "The king describes the war on blocks of clay, and shows one siege in stone carvings.", cites: ["sennacherib-prism|the war on Hezekiah", "lachish-reliefs|the king’s caption"] }
+      - { title: "Herodotus in Egypt", from: -450, to: -425, when: "About 430 BCE", guess: true, works: [herodotus], text: "A Greek writer hears that Sennacherib’s army was ruined in one night, on the border of Egypt.", cites: ["herodotus|2.141"] }
+  - id: early-jewish
+    voice: jewish
+    name: "Ben Sira and Josephus"
+    when: "About 180 BCE–94 CE"
+    line: "Jewish writers in the time of the Second Temple. For them the rescue is a proud memory, and a reason to hope for another."
+    works: [ben-sira, josephus]
+    entries:
+      - { title: "Ben Sira", from: -200, to: -175, when: "About 180 BCE", works: [ben-sira], text: "A teacher in Jerusalem praises Hezekiah in a poem.", cites: ["sirach|Sirach 48:17-21"] }
+      - { title: "First Maccabees", from: -110, to: -90, when: "About 100 BCE", guess: true, text: "A Jewish general asks God to do again what he did to Assyria.", cites: ["1-maccabees|1 Macc 7:41-42"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "A Jewish historian compares the Bible with what Greeks and Babylonians wrote.", cites: ["josephus-antiquities|10.1.4"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1000 CE"
+    line: "Jewish teachers whose discussions fill the Talmud. They admire Hezekiah more than almost any king, and still find fault with him."
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "The rabbis ask how the army died, and why Hezekiah did not become the Messiah.", cites: ["talmud-bavli|Sanhedrin 94a:4-5", "talmud-bavli|Sanhedrin 95b:10-12"] }
+      - { title: "Exodus Rabbah", from: 900, to: 1100, when: "About the 10th century CE", guess: true, text: "A later collection says that it happened on the night of Passover.", cites: ["exodus-rabbah|18:5"] }
+  - id: al-tabari
+    voice: islamic
+    name: "Al-Tabari"
+    when: "About 915 CE"
+    line: "A Muslim scholar in Baghdad who wrote a history of the world. The Qur’an does not tell this story. He passes on what earlier Muslim storytellers had said."
+    works: [al-tabari-history]
+    entries:
+      - { title: "Al-Tabari’s History", from: 900, to: 915, when: "About 915 CE", works: [al-tabari-history], text: "Sennacherib himself is caught alive, and sent home as a warning.", cites: ["tabari|vol. 4, pp. 36–39"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1840s until now"
+    line: "They can read both sides of this war, and dig where it was fought. That is rare for a story in the Bible."
+    entries:
+      - { title: "The finds", from: 1830, to: 2025, when: "From the 1840s until now", text: "The carvings of Lachish came out of the ground at Nineveh in the 1840s. The writing in Jerusalem’s water tunnel was noticed in 1880.", cites: [lachish-reliefs, "siloam-inscription|the meeting of the diggers"] }
+scenes:
+  - title: The king who stops paying
+    text: "Assyria, the great empire of the north, has destroyed the kingdom of Israel. Only little Judah is left, and it pays Assyria every year. Its new king, Hezekiah, trusts God, and clears away the altars and images that God dislikes. Then he stops paying. He knows that an army will come. He repairs the wall of Jerusalem and builds towers. He blocks the springs outside the city, and leads their water inside through the rock."
+    place: jerusalem
+    where: "Jerusalem, the capital of Judah, with its one spring at the foot of the hill."
+    cites: ["2kgs|2 Kgs 18:1-8", "2kgs|2 Kgs 18:9-12", "2kgs|2 Kgs 16:7-8", "2chr|2 Chr 32:2-5", "2kgs|2 Kgs 20:20"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The king in the iron chains, works: [sennacherib-records], text: "Sennacherib’s own report says that Hezekiah had partners. The people of Ekron, a town near the coast, wanted to rebel too. Their king, Padi, stayed loyal to Assyria. So they put him in iron chains and handed him over to Hezekiah, who locked him up in Jerusalem.", cites: ["sennacherib-prism|King Padi of Ekron"], matters: "The Bible shows Hezekiah alone with God. To Assyria he was a leader of a revolt, with another king in his prison.", more: { about: "the army that came to help", telling: ["The rebels also had help from outside. Sennacherib writes that Ekron called on Egypt and Ethiopia, and that “a countless host” came with bowmen, chariots and horses. He says that he beat them on the plain.", "Ekron paid for its choice. The king killed its leaders and hung their bodies on stakes around the town. Then he put Padi back on his throne."], cites: ["sennacherib-prism|King Padi of Ekron"] } }
+      - { voice: jewish, teller: early-jewish, title: Iron against the rock, works: [ben-sira], text: "About five hundred years later Ben Sira, a teacher in Jerusalem, wrote a poem about Israel’s great men. Hezekiah is in it, and the first thing that he is praised for is the water. He “fortified his city.” He cut through the sheer rock with iron, and made pools.", cites: ["sirach|Sirach 48:17-21"], matters: "In the Bible the water is one line near the end of his reign. In Jerusalem people remembered it, because they were still drinking it.", more: { about: "how Ben Sira judged the other kings", telling: ["Ben Sira is strict. More than twenty kings had ruled in Jerusalem. He says that all of them did wrong except three: David, Hezekiah and Josiah.", "The others, he says, gave their power away to strangers. The strangers burned the city."], cites: ["sirach|Sirach 49:4-6"] } }
+      - { voice: jewish, teller: rabbis, title: Three good deeds and three bad ones, text: "The rabbis kept a list of six things that Hezekiah did on his own. The wise men of his time agreed with three. For example, he broke up a bronze snake that people had begun to worship. They did not agree with the other three. One was that he stopped up the waters of the spring.", cites: ["talmud-bavli|Pesachim 56a:2", "talmud-bavli|Pesachim 56a:3"], matters: "The deed that Ben Sira praised is a mark against him here. The rabbis could love a king and still say no to him.", more: { about: "the sword at the door of the school", telling: ["The rabbis had another idea of how he got ready for Assyria. Hezekiah stuck a sword into the door of the house of study. Anyone who does not study the Torah, he said, will be stabbed with it.", "Then people searched the land from north to south. They did not find one person who had not learned the Torah, and even small children knew the hardest laws. The oil that burned in the lamps of the schools, they said, is what broke Sennacherib’s power."], cites: ["talmud-bavli|Sanhedrin 94b:13", "talmud-bavli|Sanhedrin 94b:14"] } }
+      - { voice: scholars, teller: scholars, title: The tunnel is still there, text: "A tunnel runs under the old city of Jerusalem, from the spring to a pool inside the walls. It is 533 meters long, and you can walk through it with your feet in the water. Two teams dug toward each other. Writing on its wall tells how they met: each heard the other calling through the rock.", cites: ["siloam-inscription|the meeting of the diggers", frumkin-shimron-2006], matters: "Most scholars think this is the water channel that the Bible gives to Hezekiah. The writing itself names no king.", more: { about: "the boy who fell in the water", telling: ["The writing was found in 1880 by a boy of sixteen, a pupil at a school in Jerusalem. He slipped in the tunnel and fell. When he came up, he saw letters on the wall.", "“While yet there were three cubits to be bored through,” it says, “there was heard the voice of one calling unto another.” Three cubits is less than a meter and a half.", "Ten years later someone cut the stone out of the wall, and it broke. The pieces are now in a museum in Istanbul."], cites: ["siloam-inscription|the meeting of the diggers"] } }
+    brief:
+      - { teller: al-tabari, text: "He says only that the king of Israel ruled well and that God guided him through Isaiah. The story begins when the enemy arrives.", cites: ["tabari|vol. 4, pp. 36–39"] }
+  - title: Lachish falls, and Hezekiah pays
+    text: "Sennacherib marches into Judah and takes its walled towns, one after another. He makes his camp at Lachish. Hezekiah sends him a message. “I have done wrong,” he says. Go away, and I will pay whatever you ask. Sennacherib asks for about nine tons of silver and nearly a ton of gold. Hezekiah empties the Temple and his own palace. He even strips the gold from the Temple doors. Sennacherib takes it all, and he does not leave."
+    place: lachish
+    where: "Lachish, in the low hills about 40 kilometers southwest of Jerusalem."
+    cites: ["2kgs|2 Kgs 18:13-16", "2kgs|2 Kgs 18:17"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Forty-six towns, works: [sennacherib-records], text: "Sennacherib counts what he took from Judah: forty-six walled towns, small places without number, and 200,150 people. In his palace, stone carvings show one of these towns, Lachish. Soldiers climb the walls. Families walk out with their children and bundles. The king sits on his throne “while the booty of Lachish passed before him.”", cites: ["sennacherib-prism|the war on Hezekiah", "lachish-reliefs|the king’s caption"], matters: "The Bible gives this one sentence. For most people in Judah, this was the war.", more: { about: "what else the carvings show", telling: ["The artists did not hide the killing. Some prisoners are shown being put to death outside the walls. Visitors to the palace would have seen this. It told them what happens to a town that rebels.", "Someone later cut across the king’s stone face. It may have been an enemy soldier, when Nineveh itself was destroyed in 612 BCE."], cites: [lachish-reliefs] } }
+      - { voice: jewish, teller: early-jewish, title: A broken oath, works: [josephus], text: "The Bible does not explain why paying did not help. Josephus, a Jewish historian who wrote for Romans, does. Sennacherib gave his word, with an oath, that he would take the money and go in peace. Then he took it and broke his promise. He marched on toward Egypt, and left three commanders behind to destroy Jerusalem.", cites: ["josephus-antiquities|10.1.1"], matters: "It clears Hezekiah. He made a fair deal, and the other side cheated." }
+      - { voice: scholars, teller: scholars, title: Under the ramp, text: "Archaeologists have dug at Lachish. Against one corner of the hill the Assyrians piled a ramp of stones, to roll their battering rams up to the wall. Inside, the people of the town built a ramp of their own, to raise the wall higher. Hundreds of iron arrowheads lay between the two. Then everything burned.", cites: [ussishkin-1982], matters: "The Bible, the Assyrian king and the ground all agree about Lachish. For Jerusalem they do not.", more: { about: "three million stones", telling: ["In 2021 a team led by the archaeologist Yosef Garfinkel worked out how the ramp was made. It needed about three million stones, each about as heavy as a full bucket. Lines of workers passed them from hand to hand. If they worked day and night, it took about 25 days.", "One thing is strange. The king gave this siege a whole room of his palace, but his written report never names Lachish. Some scholars think that he needed a great victory to show, and that Jerusalem could not be it."], cites: [garfinkel-2021-ramp, grabbe-2003] } }
+    brief:
+      - { teller: rabbis, text: "They blame Hezekiah for one thing here. He should not have cut up the doors of God’s house to pay a foreign king.", cites: ["talmud-bavli|Pesachim 56a:3"] }
+      - { teller: al-tabari, text: "In his telling nobody pays, and Lachish is not mentioned." }
+  - title: The speech at the wall
+    text: "Sennacherib sends a large force to Jerusalem, led by a high officer, the Rabshakeh. Three of Hezekiah’s men go out to him. Who are you trusting, he asks. Egypt is a broken reed. As for your God, he told me to come. The men beg him to speak Aramaic, which the people do not understand. He shouts louder, in Hebrew, to everyone on the wall. No god has ever saved his land from Assyria. The people say nothing."
+    place: jerusalem
+    where: "Outside the wall of Jerusalem, close enough to shout."
+    cites: ["2kgs|2 Kgs 18:17-25", "2kgs|2 Kgs 18:26-36"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Talking at another gate, text: "This was a real Assyrian method. A letter survives from about thirty years earlier, when Babylon had joined a revolt. Two officials tell their king that they stood in front of the city gate and talked to the people. Why are you our enemies because of these rebels, they asked. Nobody would open the gate.", cites: ["nimrud-letters|ND 2632"], matters: "Talking a city into giving up was cheaper than a siege. The scene in the Bible fits what Assyrian officers did.", more: { about: "what they promised", telling: ["The two officials did not only threaten. They told the people of Babylon that the king would confirm their rights as citizens.", "The Rabshakeh does the same. Give up, he says, and each of you will eat from his own vine and fig tree. He adds, almost in passing, that later they will all be moved to another country. It will be a good one, he says, just like yours."], cites: ["nimrud-letters|ND 2632", "2kgs|2 Kgs 18:31-32"] } }
+      - { voice: jewish, teller: early-jewish, title: The king stays inside, works: [josephus], text: "In the Bible the Assyrians call for the king, and three officials come. Josephus gives the reason. Hezekiah did not go out himself, “for fear.” Josephus’ officer also sounds like a man who has done this often. Give yourselves up now, he says. It will be much worse for you after we have taken the city by force.", cites: ["josephus-antiquities|10.1.2"], matters: "Josephus had done this himself. When Rome besieged Jerusalem in 70 CE, he stood outside the wall and called on his own people to give up.", more: { about: "Josephus at the same wall", telling: ["The Roman general sent Josephus, because he could speak to the people in their own language. He walked along the wall and looked for a place where they could hear him, but could not hit him. God, he told them, had now settled in Italy.", "He even used this story. When Sennacherib came, he said, our fathers prayed and did not fight, and an angel destroyed the army in one night. People laughed at him from the wall, and some threw darts.", "The Roman camp stood on a place inside the city that was still called “the Camp of the Assyrians.”"], cites: ["josephus-wars|5.9.2", "josephus-wars|5.9.3", "josephus-wars|5.9.4", "josephus-wars|5.7.3"] } }
+      - { voice: jewish, teller: rabbis, title: He had heard a prophet, text: "The Rabshakeh says that God himself told him to attack. How could he know that? The rabbis give a surprising answer: it was partly true. He had heard what the prophet Isaiah was saying in Jerusalem. Isaiah had warned that God would bring Assyria against his own people.", cites: ["2kgs|2 Kgs 18:25", "isa|Isa 8:6-7", "talmud-bavli|Sanhedrin 94b:4"], matters: "The enemy quotes the prophet. That makes his speech much harder to answer.", more: { about: "the adviser who wanted to give up", telling: ["Shebna is one of the three men at the wall. The rabbis say that he led a large party in the city, and that they were ready to surrender. He tied a note to an arrow and shot it to the Assyrians: Shebna and his people have made peace, Hezekiah and his people have not.", "The king was afraid. Perhaps God is with the larger group, he thought. Isaiah told him that a group of wicked men does not count."], cites: ["talmud-bavli|Sanhedrin 26a:21-23"] } }
+      - { voice: scholars, teller: scholars, title: Whose words are these?, text: "Did anyone write down what the officer said? The speech is full of ideas from Judah. He knows that Hezekiah has closed the altars in the villages. He says that God sent him, and that is what Isaiah taught too. So a writer in Judah probably shaped the speech. But the threats and the promises sound like real Assyria.", cites: ["2kgs|2 Kgs 18:22", "2kgs|2 Kgs 18:25", "isa|Isa 10:5-6", "nimrud-letters|ND 2632"], matters: "The speech says aloud what people in Jerusalem must have been afraid of. Perhaps God really was on the other side." }
+    brief:
+      - { teller: al-tabari, text: "He has no speech. The people see the army and run away in fear." }
+  - title: A letter on the Temple floor
+    text: "Hezekiah tears his clothes in grief and sends to the prophet Isaiah. Do not be afraid, Isaiah answers. Sennacherib will hear some news and go home, and he will die there by the sword. News does come: Tirhakah, king of Nubia, south of Egypt, is marching against Assyria. But Sennacherib sends a letter with new threats. Hezekiah carries it to the Temple, spreads it out before God, and prays. God’s answer comes through Isaiah: he will not shoot one arrow here."
+    place: jerusalem
+    where: "The Temple in Jerusalem, above the king’s palace."
+    cites: ["2kgs|2 Kgs 19:1-7", "2kgs|2 Kgs 19:8-13", "2kgs|2 Kgs 19:14-20", "2kgs|2 Kgs 19:32-34"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Another king who wept in a temple, works: [herodotus], text: "The Greek writer Herodotus heard this story from Egyptian priests. Sennacherib came with a great army against Egypt. The king there, Sethos, was also a priest. His soldiers refused to fight for him. He went into the temple and wept in front of the statue of his god. He fell asleep there. The god stood beside him in a dream, and promised to send helpers.", cites: ["herodotus|2.141"], matters: "It is the same enemy, and again a frightened king in a temple who is told not to fear. Egypt remembered its own rescue.", more: { about: "why the soldiers would not come", telling: ["In the Egyptian story the trouble is the king’s own fault. He had looked down on his soldiers, and had taken away the farmland that earlier kings had given them. When he needed them, not one came.", "So he went to war with shopkeepers, craftsmen and people from the market."], cites: ["herodotus|2.141"] } }
+      - { voice: jewish, teller: early-jewish, title: The road through Egypt, works: [josephus], text: "Josephus tries to fit all the stories into one. Sennacherib was not at Jerusalem at first. He was far to the south, attacking Pelusium, a fortress on the border of Egypt. He was almost ready to storm the wall when he heard that Tirhakah was coming through the desert. So he gave up, and turned back toward Jerusalem.", cites: ["josephus-antiquities|10.1.4"], matters: "Now the Bible and the Greek writer can both be right. The king left one siege and found disaster at the other.", more: { about: "how a historian checked his sources", telling: ["Josephus had read Herodotus, and he corrects him. Herodotus calls Sennacherib “king of the Arabians.” That is a mistake, Josephus says. He was king of the Assyrians.", "He also quotes Berossus, a priest in Babylon who wrote his country’s history in Greek. The book is lost. Berossus too had written that Sennacherib ruled Assyria and marched against Egypt."], cites: ["josephus-antiquities|10.1.4"] } }
+      - { voice: jewish, teller: rabbis, title: A king and a prophet too proud to visit, text: "The rabbis tell what stood between the two men. Isaiah thought the king should come to him. Hezekiah thought that Isaiah should come to the king. So God made Hezekiah ill, and told Isaiah to visit the sick. Isaiah brought bad news: you will die. Hezekiah would not accept it. Even with a sharp sword on your neck, he said, do not stop praying.", cites: ["talmud-bavli|Berakhot 10a:26-31"], matters: "This saying is still quoted. Here it is a king who teaches it to a prophet." }
+      - { voice: islamic, teller: al-tabari, title: Fifteen more years, works: [al-tabari-history], text: "In the story that al-Tabari passes on, the king is ill when the army comes. He has a sore on his leg. Six hundred thousand men surround the city. Isaiah tells him to make his will, because he is going to die. The king turns to pray, and weeps. God gives him fifteen more years, and promises to save him from Sennacherib.", cites: ["tabari|vol. 4, pp. 36–39"], matters: "The Bible has this illness too, but as a separate story in the next chapter. Here one prayer saves the king and the city.", more: { about: "the names that changed on the way", telling: ["Al-Tabari’s king is called Zedekiah. In the Bible that is the name of Judah’s last king, a hundred years later. Sennacherib is called king of Babylon, not of Assyria. Stories that are told for centuries often change names in this way.", "Al-Tabari also gives other versions. In one of them the king is Hezekiah.", "He adds one thing about Isaiah that mattered to Muslims. It was he, he says, who announced that Jesus and Muhammad would come."], cites: ["tabari|vol. 4, pp. 36–39", "tabari|vol. 4, p. 40", "2kgs|2 Kgs 20:1-7"] } }
+      - { voice: scholars, teller: scholars, title: Why does Isaiah answer twice?, theory: "Two accounts joined into one", text: "Isaiah’s first answer is complete. The king will hear news, go home, and die by the sword. The news comes in the next lines. But then the threats, the prayer and the answer all come again, and this time an angel ends the war. Many scholars think that two accounts of the same rescue were put one after the other.", cites: ["2kgs|2 Kgs 19:7", "2kgs|2 Kgs 19:8-13", "2kgs|2 Kgs 19:35-37", barton-1916], matters: "In one, a report sends him home. In the other, it is a miracle. The Bible keeps both.", more: { about: "the king who was not yet king", telling: ["Tirhakah is a real person. The Egyptians called him Taharqa, and statues of him survive. But he became king in 690 BCE, eleven years after this war.", "Some scholars once took this as proof of a second war, late in Sennacherib’s life. Today most think there was only one. The writer may simply have used the title that everyone knew later. We do the same when we say where a president went to school."], cites: ["2kgs|2 Kgs 19:9", barton-1916, evans-2009] } }
+    brief: []
+  - title: The night
+    text: "That night the angel of the LORD goes out to the Assyrian camp. In the morning 185,000 men lie dead. The Bible does not say how they died, or what anyone in the city heard. Nobody in Jerusalem has fought. No arrow has come over the wall. Sennacherib takes down his camp and goes home to Nineveh, and he stays there."
+    place: jerusalem
+    where: "The Assyrian camp near Jerusalem. The Bible does not say exactly where it was."
+    cites: ["2kgs|2 Kgs 19:35-37", "2kgs|2 Kgs 19:32-34"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Mice, works: [herodotus], text: "In the Egyptian story the helpers come at night, and they are field mice. They swarm over Sennacherib’s camp. They eat the quivers, the bows and the handles of the shields. In the morning the soldiers have nothing to fight with, and they run. Many are killed.", cites: ["herodotus|2.141"], matters: "Two peoples remembered that this king’s army was ruined in a single night, with nobody lifting a sword.", more: { about: "what Sennacherib himself says", telling: ["Sennacherib’s report has no disaster in it. He says that he shut Hezekiah up in Jerusalem “like a caged bird,” and blocked everyone who came out of the gate. Hezekiah was afraid and sent gold, silver and women of his family to Nineveh.", "But he does not say that he took the city. He says it of town after town, and here he does not. Hezekiah stayed king."], cites: ["sennacherib-prism|the war on Hezekiah"] } }
+      - { voice: jewish, teller: early-jewish, title: The first night, works: [josephus], text: "Josephus says what killed them. God sent a “pestilential distemper,” a deadly sickness, on the camp. It came on the very first night of the siege. Sennacherib had just arrived from Egypt. He was terrified for the rest of his army, and fled with what was left of it.", cites: ["josephus-antiquities|10.1.5"], matters: "The Bible’s angel becomes an illness that God sends. For Josephus these are not two different answers.", more: { about: "the prayer before another battle", telling: ["In about 161 BCE another army came to Jerusalem, sent by the Greek king of Syria. Judah Maccabee, the leader of a Jewish revolt, faced it with only three thousand men.", "He prayed about this night. When the king’s men insulted you, he said to God, your angel killed 185,000 of them. Crush this army today in the same way. He won, and the enemy general was the first to fall."], cites: ["1-maccabees|1 Macc 7:40-43"] } }
+      - { voice: jewish, teller: rabbis, title: How did they die?, text: "The rabbis collected answers. One said that the angel Gabriel struck them with a sickle. Another said that he only clapped his hands. Another said that he opened their ears. For one moment they heard the creatures of heaven singing, and they died of it.", cites: ["talmud-bavli|Sanhedrin 95b:10-12"], matters: "The Bible says nothing here, and the rabbis hear many possibilities. In the last one, what kills the army is too much beauty.", more: { about: "what people in the city were doing", telling: ["A later collection adds the date. It was the first night of Passover, the feast of the escape from Egypt. Hezekiah and the people were sitting and singing psalms. They were also afraid that Jerusalem would fall that very night.", "In the morning they got up to pray, and found their enemies dead."], cites: ["exodus-rabbah|18:5"] } }
+      - { voice: islamic, teller: al-tabari, title: Six men in a cave, works: [al-tabari-history], text: "In the morning someone calls at the gate: come out, your enemy is dead. The king looks for Sennacherib among the bodies and does not find him. Men are sent to search. They find him in a cave, alive, with five of his scribes. One of the five is Nebuchadnezzar.", cites: ["tabari|vol. 4, pp. 36–39"], matters: "Nebuchadnezzar is the king who will destroy Jerusalem a century later. In this telling he was there, and was allowed to live." }
+      - { voice: scholars, teller: scholars, title: What really happened?, theory: "Several guesses, and no proof", text: "Something made Sennacherib leave without the city. A camp full of soldiers is a good place for a disease, and some scholars think of that. Others think an army from Egypt and Nubia came too close. Or he had what he wanted. Judah was in ruins, and its king was paying again.", cites: [grabbe-2003, bright-1980, aubin-2002, "sennacherib-prism|the war on Hezekiah"], matters: "Jerusalem was not taken. That much is certain. The Bible, the prism and the scholars each give a different reason.", more: { about: "the poem that kept this night alive", telling: ["In 1815 the English poet Lord Byron wrote a short poem about it. A century later it was still printed in books of poems for children. It begins: “The Assyrian came down like a wolf on the fold.”", "Byron does not explain the deaths either. “For the Angel of Death spread his wings on the blast, / And breathed in the face of the foe as he passed.”", "He ends with the silence in the camp, and the widows weeping in Assyria. The Bible does not mention them."], cites: ["byron-sennacherib|the whole poem"] } }
+    brief: []
+  - title: Home to Nineveh
+    text: "Sennacherib lives on in his capital. One day he is praying in the temple of his god, and two of his sons kill him with a sword. They escape to the land of Ararat, far to the north. A third son, Esarhaddon, becomes king. It is what Isaiah had said: he would die in his own land. Jerusalem still stands. Around it, the prophet writes, the country is empty and its towns are burned."
+    place: nineveh
+    where: "Nineveh, about 900 kilometers from Jerusalem."
+    cites: ["2kgs|2 Kgs 19:36-37", "2kgs|2 Kgs 19:7", "isa|Isa 1:7-8"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Killed by his son, text: "A tablet from Babylon, with short notes on each year, has the same event. On the twentieth day of the month of Tebet, it says, Sennacherib was killed by his son in a revolt. He had ruled Assyria for twenty-three years. The fighting went on until Esarhaddon took the throne two months later.", cites: ["babylonian-chronicle|the death of Sennacherib"], matters: "The Bible and Babylon agree. But the murder was in 681 BCE, twenty years after the war. In the Bible they stand side by side." }
+      - { voice: jewish, teller: rabbis, title: The king who could have been the Messiah, text: "The Messiah, in Jewish hope, is the king who will one day bring peace to the world. The rabbis say that God wanted to make Hezekiah that king. Justice itself objected. David sang so many songs to you, it said. This man was saved by a miracle, and he sang nothing. So it did not happen.", cites: ["talmud-bavli|Sanhedrin 94a:4-5"], matters: "It is one of the saddest ideas in the Talmud. The world was almost healed, and one song was missing.", more: { about: "the closed letter that made them think so", telling: ["Isaiah has a poem about a child who will rule in peace without end. The rabbis thought that he meant Hezekiah. In the Hebrew, one letter in the middle of a word is written closed, as if it stood at the end. They took it as a sign that something had been shut.", "Sennacherib’s family has a happier end in the Talmud. His descendants became Jews, it says, and some of them taught the Torah in public."], cites: ["isa|Isa 9:6-7", "talmud-bavli|Sanhedrin 94a:4-5", "talmud-bavli|Sanhedrin 96b:8"] } }
+      - { voice: islamic, teller: al-tabari, title: Sent home as a warning, works: [al-tabari-history], text: "The king of Israel has his prisoners led around the city for seventy days, on two loaves of barley bread a day. Death would be better than this, Sennacherib tells him. Then God speaks through Isaiah: let them go, so that they can warn their people. Sennacherib goes home and tells what happened. He lives for seven more years.", cites: ["tabari|vol. 4, pp. 36–39"], matters: "There is no murder here. The proud king ends as a witness to God’s power." }
+      - { voice: scholars, teller: scholars, title: The son who was passed over, text: "Sennacherib had chosen one son to follow him, Arda-Mulissu. Then he changed his mind and chose a younger one, Esarhaddon. In 1980 the Finnish scholar Simo Parpola studied a damaged letter. In it a man tries to warn the king: your son Arda-Mulissu is going to kill you. The Bible calls one of the killers Adrammelech. Parpola thinks that it is the same name.", cites: [parpola-1980, "2kgs|2 Kgs 19:36-37"], matters: "A name that the Bible had kept for centuries was found again on clay. Not everyone is convinced. Some suspect that Esarhaddon was behind it.", more: { about: "what Jerusalem learned from its rescue", telling: ["The city had been saved, and many people drew a simple lesson. God lives in Jerusalem, so it can never be taken.", "The prophet Micah had warned that it could. In Hezekiah’s time he said that Jerusalem would become a heap of ruins. A hundred years later people still remembered that, and that the king had listened to him.", "The prophet Jeremiah stood at the Temple gate then and told people not to feel safe. Do not keep saying “the Temple of the LORD, the Temple of the LORD,” he said. This time there was no rescue."], cites: ["micah|Micah 3:12", "jer|Jer 26:18-19", "jer|Jer 7:4", finkelstein-silberman-2001] } }
+    brief:
+      - { teller: early-jewish, text: "Josephus follows the Bible. He adds that the people of Nineveh drove the two sons out, and that they went to Armenia.", cites: ["josephus-antiquities|10.1.5"] }
+retellings:
+  - voice: jewish
+    title: A rescue to learn from
+    same: "Hezekiah prays, Isaiah promises, and the army dies in one night."
+    different: "Josephus explains it, with an oath, a sickness and a march through Egypt. The rabbis ask what the king did to deserve it. They decide that he should have sung."
+    cites: ["josephus-antiquities|10.1.5", "talmud-bavli|Sanhedrin 94a:4-5"]
+  - voice: islamic
+    title: The enemy who was spared
+    same: "Isaiah is the prophet, the king prays, and God kills the army before morning."
+    different: "The king has another name and is ill. Sennacherib is caught alive. He is shamed, set free, and sent home to tell what God did."
+    cites: ["tabari|vol. 4, pp. 36–39"]
+  - voice: neighbors
+    from: Assyria
+    title: A bird in a cage
+    same: "Sennacherib takes the towns of Judah, shuts Hezekiah up in Jerusalem, and receives thirty talents of gold."
+    different: "There is no angel and no loss. Everything goes as the king wants. He simply does not say that he took Jerusalem."
+    cites: ["sennacherib-prism|the war on Hezekiah"]
+  - voice: scholars
+    title: Two reports of one war
+    same: "They accept the war, the payment, and that Jerusalem was not captured."
+    different: "They set the two sides next to each other and add what was dug up. They see two older accounts inside the Bible’s story, and leave the last question open."
+    cites: [grabbe-2003, cogan-tadmor-1988, barton-1916]
+compare:
+  texts:
+    - { voice: torah, name: "The Hebrew Bible" }
+    - { voice: neighbors, from: Assyria, name: "Sennacherib’s prism" }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: Al-Tabari }
+  rows:
+    - label: What Hezekiah pays
+      cells:
+        - { text: "300 talents of silver and 30 of gold, sent to Lachish before the siege.", cites: ["2kgs|2 Kgs 18:13-16"] }
+        - { text: "800 talents of silver, 30 of gold and much more, sent to Nineveh after it.", cites: ["sennacherib-prism|the war on Hezekiah"] }
+        - { text: "300 of silver and 30 of gold, in return for a promise that is broken.", cites: ["josephus-antiquities|10.1.1"] }
+        - { text: "It does not say that he paid.", cites: ["tabari|vol. 4, pp. 36–39"] }
+    - label: What happens to the army
+      cells:
+        - { text: "The angel of the LORD kills 185,000 in one night.", cites: ["2kgs|2 Kgs 19:35-37"] }
+        - { text: "Nothing is reported.", cites: ["sennacherib-prism|the war on Hezekiah"] }
+        - { text: "A sickness from God kills 185,000 on the first night.", cites: ["josephus-antiquities|10.1.5"] }
+        - { text: "All die before morning, except six.", cites: ["tabari|vol. 4, pp. 36–39"] }
+    - label: What happens to Sennacherib
+      cells:
+        - { text: "He goes home, and two of his sons kill him.", cites: ["2kgs|2 Kgs 19:36-37"] }
+        - { text: "He goes home, and the payment follows him.", cites: ["sennacherib-prism|the war on Hezekiah"] }
+        - { text: "He flees home, and his two elder sons kill him.", cites: ["josephus-antiquities|10.1.5"] }
+        - { text: "He is caught, set free, and lives seven more years.", cites: ["tabari|vol. 4, pp. 36–39"] }
+    - label: Who gets the credit
+      cells:
+        - { text: "God, who defends the city for his own sake and for King David’s.", cites: ["2kgs|2 Kgs 19:32-34"] }
+        - { text: "The king himself: “the terrifying splendor of my majesty.”", cites: ["sennacherib-prism|the war on Hezekiah"] }
+        - { text: "God. He says that they will be beaten without fighting.", cites: ["josephus-antiquities|10.1.3"] }
+        - { text: "God, who had seen the king’s tears.", cites: ["tabari|vol. 4, pp. 36–39"] }
+fuller:
+  teller: neighbors
+  voice: neighbors
+  from: Assyria
+  title: "The war as Sennacherib tells it"
+  intro: "This is the whole of the king’s own account of his war with Hezekiah, in short. It was written while people who had been there were still alive. He speaks as “I” all the way through."
+  parts:
+    - { title: "Ekron revolts", text: "The people of Ekron put their king, Padi, in iron chains, because he was loyal to me. They gave him to Hezekiah of Judah, who held him like an enemy. Then they grew afraid, and called on Egypt for help.", cites: ["sennacherib-prism|King Padi of Ekron"] }
+    - { title: "Egypt is beaten", text: "A countless army came from Egypt and Ethiopia. I trusted in my god Assur, and I defeated them. I killed the leaders of Ekron and spared those who had done nothing. I brought Padi out of Jerusalem and made him king again.", cites: ["sennacherib-prism|King Padi of Ekron"] }
+    - { title: "Forty-six towns", text: "Hezekiah did not bow to me. I took forty-six of his strong towns, with ramps and battering rams. I led away 200,150 people, and animals without number.", cites: ["sennacherib-prism|the war on Hezekiah"] }
+    - { title: "The bird in the cage", text: "Hezekiah himself I shut up in Jerusalem, like a caged bird. I built earthworks around him. I turned back everyone who came out of his gate. I gave the towns that I had taken to his neighbors.", cites: ["sennacherib-prism|the war on Hezekiah"] }
+    - { title: "The payment", text: "My splendor overwhelmed him, and his hired soldiers left him. He sent thirty talents of gold, eight hundred of silver, jewels, ivory, his daughters and his musicians after me to Nineveh. He sent a messenger to say that he would serve me.", cites: ["sennacherib-prism|the war on Hezekiah"] }
+debates:
+  - question: "Why did the Assyrians leave?"
+    short: "Everyone agrees that Jerusalem was not taken. The reasons differ."
+    sides:
+      - { voice: torah, title: "God sent an angel", text: "The Bible’s answer is short. The angel of the LORD went out at night, and in the morning the army was dead. God had promised to defend the city.", cites: ["2kgs|2 Kgs 19:32-34", "2kgs|2 Kgs 19:35-37"] }
+      - { voice: scholars, title: "A sickness broke out", text: "Josephus already says so. The American scholar John Bright also thought that some disease saved the city. The mice in the Egyptian story are sometimes taken as a hint, because mice and rats spread plague. That is only a guess.", cites: ["josephus-antiquities|10.1.5", "herodotus|2.141", bright-1980] }
+      - { voice: scholars, title: "Another army came", text: "The Bible itself says that Tirhakah of Nubia was marching. The Canadian writer Henry Aubin argues that this army saved Jerusalem. But Sennacherib claims to have beaten the Egyptians, and no Egyptian text says otherwise.", cites: ["2kgs|2 Kgs 19:9", aubin-2002, "sennacherib-prism|King Padi of Ekron"] }
+      - { voice: scholars, title: "He had what he came for", text: "Judah was ruined, its best land was given away, and its king was paying again. A long siege would have cost more than it was worth. On this view there was nothing to explain until people in Jerusalem asked why they were alive.", cites: ["sennacherib-prism|the war on Hezekiah", grabbe-2003] }
+  - question: "Did Hezekiah give in, or hold out?"
+    short: "In the Bible he does both, one right after the other."
+    sides:
+      - { voice: scholars, title: "Both, in one war", text: "He paid when Lachish was under attack. Sennacherib wanted the city as well, and sent his officer to demand it. This is how the chapter reads, and how Josephus understood it.", cites: ["2kgs|2 Kgs 18:14-17", "josephus-antiquities|10.1.1"] }
+      - { voice: scholars, title: "He gave in, and the rest is a second account", text: "The lines about the payment match the prism, down to the thirty talents of gold. The story of the speech and the angel does not mention any payment. So these may be two separate accounts, and the first is closer to the events.", cites: ["2kgs|2 Kgs 18:13-16", "sennacherib-prism|the war on Hezekiah", barton-1916] }
+      - { voice: scholars, title: "There were two wars", text: "Hezekiah paid in 701 BCE. Years later Sennacherib came back and lost his army, and the Bible ran the two together. This idea was popular a century ago. No record of a second war has been found, and few hold it now.", cites: [barton-1916, evans-2009] }
+  - question: "Did Hezekiah dig the tunnel?"
+    short: "The writing on its wall does not say, so scholars date it in other ways."
+    sides:
+      - { voice: scholars, title: "Yes", text: "The Bible says that he brought water into the city. Scientists dated material in the plaster, and the stone that had grown on the walls since. Both fit his time.", cites: ["2kgs|2 Kgs 20:20", frumkin-shimron-2006] }
+      - { voice: scholars, title: "No, it was already there", text: "The archaeologists Ronny Reich and Eli Shukron dug near the spring. They think that the tunnel was made some decades earlier. In that case Hezekiah used it, and the credit went to the king whom people remembered.", cites: [reich-shukron-2011] }
+remember:
+  - "In 701 BCE Assyria took the towns of Judah, but not Jerusalem. Both sides say so."
+  - "The Bible says that an angel killed the army in one night. Sennacherib says that he shut Hezekiah up “like a caged bird” and was paid."
+  - "Many people then believed that Jerusalem could never fall. A century later it did."
+check:
+  - { q: "What does Sennacherib’s own report leave out?", a: "It never says that he took Jerusalem. It also does not explain why Hezekiah was still king." }
+  - { q: "Why does the Assyrian officer speak Hebrew at the wall?", a: "He wants the ordinary people to hear him and lose heart. Hezekiah’s men had asked for Aramaic, which the people did not understand." }
+  - { q: "In the Talmud, why does Hezekiah not become the Messiah?", a: "He was saved by a miracle and did not sing to God for it." }
+next: "Assyria falls, and Babylon takes its place. A little over a hundred years later another army stands outside Jerusalem. This time the city burns."

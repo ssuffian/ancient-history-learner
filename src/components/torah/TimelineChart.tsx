@@ -31,6 +31,8 @@ const JUMPS: { label: string; to: string }[] = [
 ];
 /** People here who are also in the chain of the rabbis, and their ids there. */
 const TAUGHT: Record<string, string> = { moses: "moses", joshua: "joshua", hillel: "hillel", "gamaliel-i": "gamaliel", "judah-ha-nasi": "judah-the-prince" };
+/** People here who are also on the page of Muhammad’s companions. */
+const NEAR: Record<string, string> = { muhammad: "muhammad", khadija: "khadija", ali: "ali", fatima: "fatima", hasan: "husayn", husayn: "husayn", "jafar-al-sadiq": "jafar" };
 const INK = { stem: "var(--voice-torah)", isaac: "var(--voice-jewish)", jesus: "var(--voice-christian)", ishmael: "var(--voice-islamic)" };
 /** The tint of the first stretch, as a solid color. */
 const PAPER = "bg-[color-mix(in_srgb,var(--bronze)_10%,var(--background))]";
@@ -420,6 +422,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
           {beyond.map((g) => <p key={g.id} className="text-sm">Later: <button type="button" className={cn(link, "min-h-9 text-left")} onClick={() => setOpen({ kind: "gap", id: g.id })}>{g.label}</button></p>)}
           <People label="Brothers and sisters" people={kin.siblings} onPick={pick} />
           {TAUGHT[person.id] && <p><Link href={`/rabbis#${TAUGHT[person.id]}`} className={link}>See the chain of the rabbis</Link>, the teachers who came before and after.</p>}
+          {NEAR[person.id] && <p>See <Link href={`/companions#${NEAR[person.id]}`} className={link}>Muhammad’s companions</Link>, the people around him and who led after him.</p>}
           {person.id === "jesus" && <p><Link href="/followers" className={link}>See his followers</Link>, from Peter and Paul to the popes.</p>}
           {hidden.length > 0 && (
             <button type="button" onClick={() => setExtra((was) => new Set([...was, ...hidden.map((p) => p.id)]))} className="min-h-11 w-full rounded-sm bg-foreground px-4 text-sm font-medium text-background hover:opacity-90">

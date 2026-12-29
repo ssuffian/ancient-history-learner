@@ -38,7 +38,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     yield { owner: `card "${c.term}"`, cites: c.cites };
     if (c.when?.set.cites.length) yield { owner: `card "${c.term}" (date)`, cites: c.when.set.cites };
   }
-  for (const f of [...(t.followers ?? []), ...(t.rabbis ?? [])]) yield { owner: `follower "${f.id}"`, cites: f.cites };
+  for (const f of [...(t.followers ?? []), ...(t.rabbis ?? []), ...(t.companions ?? [])]) yield { owner: `follower "${f.id}"`, cites: f.cites };
   for (const x of t.traditions ?? []) yield { owner: `tradition "${x.name}"`, cites: x.cites };
   for (const x of t.map?.territories ?? []) yield { owner: `map "${x.id}"`, cites: x.cites };
   for (const x of t.peoples ?? []) for (const p of x.parts) yield { owner: `people "${x.id}" (${p.title})`, cites: p.cites };
@@ -187,7 +187,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     }
   }
 
-  for (const list of [t.followers, t.rabbis]) {
+  for (const list of [t.followers, t.rabbis, t.companions]) {
     if (!list) continue;
     unique("follower", list.map((f) => f.id));
     const above = new Set<string>();

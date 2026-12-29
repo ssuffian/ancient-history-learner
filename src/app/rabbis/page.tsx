@@ -23,7 +23,7 @@ export default async function RabbisPage() {
         </ul>
       </div>
       <RabbiChain people={people} links={followerLinks(torah, people)} sources={sources} />
-      <p className="max-w-2xl leading-relaxed">Christians have a chain of teachers too. See <Link href="/followers" className={LINK}>the followers of Jesus</Link>.</p>
+      <p className="max-w-2xl leading-relaxed">Christians and Muslims have chains of teachers too. See <Link href="/followers" className={LINK}>the followers of Jesus</Link> and <Link href="/companions" className={LINK}>Muhammad’s companions</Link>.</p>
     </TorahPage>
   );
 }

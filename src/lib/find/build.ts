@@ -93,6 +93,7 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
     if (e.kind === "Word") e.kind = "Holiday";
   }
   for (const f of torah.rabbis ?? []) if (!["moses", "joshua"].includes(f.id)) add({ kind: "Person", name: f.title ?? f.name, match: [f.name, ...f.also], text: `${f.line} ${f.text}`, rank: RANK.word, cites: f.cites, link: { label: "The chain of the rabbis", href: `/rabbis#${f.id}` }, weight: 40 });
+  for (const f of torah.companions ?? []) if (f.id !== "muhammad") add({ kind: "Person", name: f.title ?? f.name, match: [f.name, ...f.also], text: `${f.line} ${f.text}`, rank: RANK.word, cites: f.cites, link: { label: "Muhammad’s companions", href: `/companions#${f.id}` }, weight: 42 });
   for (const f of torah.followers ?? []) if (f.id !== "jesus") add({ kind: "Person", name: f.title ?? f.name, match: [f.name, ...f.also].filter((x) => x !== "James" && x !== "John"), text: `${f.line} ${f.text}`, rank: RANK.word, cites: f.cites, link: { label: "The followers of Jesus", href: `/followers#${f.id}` }, weight: 44 });
   for (const n of torah.names) add({ kind: "Name", name: n.name, text: n.torah.text, rank: RANK.note, hebrew: n.hebrew, cites: n.torah.cites, link: { label: "What the name means", href: `/names#${n.id}` }, weight: 14 });
   for (const n of torah.neighbors) add({ kind: "People", name: n.name, text: n.line, rank: RANK.note, link: { label: "Israel’s neighbors", href: `/neighbors#${n.id}` }, weight: 14 });

@@ -1,0 +1,220 @@
+# The page at /companions: the people around Muhammad, who led after him, and who passed on his words.
+# Same shape as followers.yaml. basis here: bible = early Muslim writings name both people; later = a jump over many years.
+# group: near (knew him), sunni and shia (who led after him), words (one chain of hadith).
+- id: muhammad
+  name: Muhammad
+  when: Born about 570, died in 632 CE
+  line: "The prophet of Islam. He lived in Mecca and then in Medina, two cities in Arabia."
+  text: "Muslims believe that God gave him the Qur’an, the holy book of Islam, over about 23 years, and that he was the last prophet. The people who met him and believed him are called his companions. The Qur’an praises the first of them. Sunni Muslims, the largest branch, honor all the companions. Shia Muslims, the second largest, honor some above others and judge some harshly."
+  cites: ["quran|Q 33:40", "quran|Q 9:100", "wikipedia|Succession to Muhammad"]
+  go: [{ label: "His family on the timeline", href: "/timeline#muhammad" }]
+- id: khadija
+  name: Khadija
+  from: muhammad
+  group: near
+  tie: His first wife
+  basis: bible
+  when: Died about 619 CE
+  line: "A merchant in Mecca, and the first person to believe him."
+  text: "She ran her own trading business and hired Muhammad before she married him. When he came home shaking after the first words of the Qur’an, he asked to be wrapped in a blanket. She told him that God would never shame him. Then she took him to her cousin Waraqa, an old Christian who knew the Gospels. Waraqa said that this was the same angel who had come to Moses."
+  cites: ["bukhari|3", "wikipedia|Khadija bint Khuwaylid"]
+- id: abu-bakr
+  name: Abu Bakr
+  from: muhammad
+  group: near
+  tie: His close friend, and the first leader after him
+  basis: bible
+  when: Ruled from 632 to 634 CE
+  line: "The first caliph, which means the one who comes after."
+  text: "He was with Muhammad when the two hid in a cave on the way from Mecca to Medina in 622. When Muhammad died, some people refused to believe it. Abu Bakr told them: “Whoever worshipped Muhammad, Muhammad is dead. Whoever worshipped God, God is alive and does not die.” That day a group in Medina chose him to lead. He was the father of Aisha, one of Muhammad’s wives."
+  cites: ["bukhari|3653", "bukhari|3668", "wikipedia|Abu Bakr"]
+- id: umar
+  name: Umar
+  also: [omar, umar ibn al-khattab, caliph omar]
+  from: muhammad
+  group: near
+  tie: First his enemy, then his companion
+  basis: bible
+  when: Ruled from 634 to 644 CE
+  line: "The second caliph, or leader after Muhammad. His armies took Jerusalem, Syria, Egypt and most of Persia."
+  text: "Jerusalem had been a Christian city, and Jews had been kept out for most of 500 years. Muslim accounts say that Umar came himself to accept its surrender, in about 637. Jews were allowed to live there again. He also started the Muslim calendar, which counts from Muhammad’s move to Medina in 622. An enslaved man from Persia killed him."
+  cites: ["wikipedia|Umar", "musnad-ahmad|261"]
+- id: uthman
+  name: Uthman
+  also: [uthman ibn affan, othman]
+  from: muhammad
+  group: near
+  tie: His son-in-law
+  basis: bible
+  when: Ruled from 644 to 656 CE
+  line: "The third caliph, or leader after Muhammad. He sent out one standard text of the Qur’an."
+  text: "Muslims from different places had begun to recite the Qur’an in different ways, and to argue about it. Uthman had one copy made as the model, sent copies to the main cities, and ordered the others burned. Muslims still use the text that carries his name. Rebels who were angry at his rule killed him in his house. War among Muslims followed."
+  cites: ["bukhari|4987", "wikipedia|Uthman"]
+- id: ali
+  name: Ali
+  also: [imam ali, ali ibn abi talib]
+  from: muhammad
+  group: near
+  tie: His cousin, raised in his house
+  basis: bible
+  when: Born about 600, killed in 661 CE
+  line: "The fourth caliph, or leader after Muhammad, for Sunni Muslims. For Shia Muslims he should have been the first."
+  text: "He married Muhammad’s daughter Fatima. Muhammad is reported to have told him: “You are to me like Aaron was to Moses.” Aaron was the brother who helped Moses lead. Shia Muslims read this as a sign that Ali should have led next. Sunni Muslims read it as praise. He became caliph in 656, in the middle of a war among Muslims, and was killed five years later."
+  cites: ["bukhari|3706", "wikipedia|Ali", "tabari|vol. 17, p. 226"]
+- id: fatima
+  name: Fatima
+  from: muhammad
+  group: near
+  tie: His daughter with Khadija
+  basis: bible
+  when: Died in 632 CE, a few months after her father
+  line: "Ali’s wife, and the mother of Hasan and Husayn."
+  text: "All the families who say that they come from Muhammad trace it through her. Shia Muslims especially honor her, and compare her to Mary, the mother of Jesus. After her father’s death she and Abu Bakr fell out over land that she said was hers. The two branches still tell that story differently."
+  cites: ["tabari|vol. 39, p. 13", "wikipedia|Fatima"]
+  go: [{ label: "Her descendants on the timeline", href: "/timeline#fatima" }]
+- id: aisha
+  name: Aisha
+  also: [aishah, ayesha]
+  from: muhammad
+  group: near
+  tie: His wife, and Abu Bakr’s daughter
+  basis: bible
+  when: Died in 678 CE
+  line: "One of the most important teachers of the first Muslims."
+  text: "She lived for more than 40 years after Muhammad, and people came to ask her what he had said and done. More than 2,000 reports are credited to her. In 656 she joined an army against Ali, because Uthman’s killers had not been punished. Ali won, and sent her home to Medina. Sunni Muslims call her “the mother of the believers.” Many Shia Muslims blame her for that war."
+  cites: ["bukhari|3", "bukhari|3768", "wikipedia|Aisha"]
+- id: bilal
+  name: Bilal
+  also: [bilal ibn rabah, muezzin, call to prayer, adhan]
+  from: muhammad
+  group: near
+  tie: The first to call people to prayer for him
+  basis: bible
+  when: Died about 640 CE
+  line: "A man born into slavery in Mecca, whose family came from Ethiopia."
+  text: "His owner tortured him for believing in one God. Abu Bakr bought him and set him free. In Medina the Muslims talked about how to call people to prayer. Some wanted a bell, as Christians had, and some a horn, as Jews had. They decided on a human voice, and Muhammad chose Bilal’s. A person who makes the call is a muezzin, and it is still made five times a day."
+  cites: ["bukhari|604", "bukhari|3754", "wikipedia|Bilal ibn Rabah"]
+- id: salman
+  name: Salman the Persian
+  also: [salman al-farsi, salman al farsi]
+  from: muhammad
+  group: near
+  tie: Came from Persia and joined him in Medina
+  basis: bible
+  when: Died about 653 CE
+  line: "A man from Persia, now Iran, who had searched through other religions first."
+  text: "Muslim accounts say that he left his father’s religion for Christianity, went from teacher to teacher, and was sold as a slave more than ten times. When an army marched on Medina in 627, he is said to have told Muhammad to dig a trench around the open side of the city. It worked. Sufis, the mystics of Islam, often count him in their own chains of teachers."
+  cites: ["bukhari|3946", "bukhari|3947", "wikipedia|Salman the Persian"]
+- id: zayd
+  name: Zayd ibn Thabit
+  from: muhammad
+  group: near
+  tie: Wrote down the Qur’an for him
+  basis: bible
+  when: Seventh century CE
+  line: "The young man from Medina who gathered the Qur’an into one book."
+  text: "When Muhammad died, the Qur’an was mostly kept in memory, with parts written on palm stalks and stones. Then many who knew it by heart died in battle. Abu Bakr asked Zayd to collect it. Zayd said that moving a mountain would have been easier. Later he led the group that made Uthman’s standard copy."
+  cites: ["bukhari|4986", "bukhari|4987"]
+  holidays: [ramadan]
+- id: abu-hurayra
+  name: Abu Hurayra
+  also: [abu huraira]
+  from: muhammad
+  group: near
+  tie: Stayed at his side to remember what he said
+  basis: bible
+  when: Died about 680 CE
+  line: "The person with the most reports of Muhammad’s words to his name."
+  text: "He was poor and joined late, only a few years before Muhammad died. People asked how he could know so much. He answered that the others were busy with trade and farms, while he was always there. Sunni Muslims trust his reports. Many Shia Muslims do not."
+  cites: ["bukhari|118", "bukhari|119", "wikipedia|Abu Hurayra"]
+- id: later-caliphs
+  name: The later caliphs
+  also: [caliph, caliphate, khalifa]
+  from: ali
+  group: sunni
+  tie: Held the same title after Ali
+  basis: later
+  when: From 661 to 1924
+  line: "A caliph is a leader who comes after Muhammad. These were families of rulers in Damascus, then Baghdad, and at last Istanbul."
+  text: "The first of them, Mu‘awiya, had fought Ali. After him the title mostly passed from father to son. Sunni Muslims honor the first four caliphs as “rightly guided,” and see most later ones as ordinary rulers. The new republic of Turkey ended the title in 1924. Today no one person leads Sunni Islam. Scholars and schools of law guide it."
+  cites: ["wikipedia|Caliphate", "wikipedia|Sunni Islam"]
+- id: husayn
+  name: Husayn
+  title: Hasan and Husayn
+  also: [hussein, hussain, imam husayn]
+  from: ali
+  group: shia
+  tie: The sons of Ali and Fatima
+  basis: bible
+  when: Hasan died in 670, Husayn was killed in 680 CE
+  line: "Muhammad’s grandsons, and the second and third imams, or chosen leaders, for Shia Muslims."
+  text: "An imam, in Shia Islam, is a leader from Muhammad’s family whom God has chosen. Among Sunnis the word means anyone who leads the prayers. Hasan gave up power to end a war. Husayn refused to accept the caliph Yazid, and Yazid’s army killed him at Karbala, in Iraq. Shia Muslims mourn him every year on the day called Ashura."
+  cites: ["wikipedia|Husayn ibn Ali", "wikipedia|Ashura", "tabari|vol. 19, p. 82"]
+  holidays: [ashura]
+- id: jafar
+  name: Ja‘far al-Sadiq
+  also: [jafar al-sadiq, sixth imam]
+  from: husayn
+  tie: Husayn’s great-grandson
+  group: shia
+  basis: bible
+  when: Lived about 702 to 765 CE
+  line: "The sixth imam, or chosen leader, of Shia Muslims, and a teacher whom Sunni Muslims respect too."
+  text: "He taught in Medina. Two founders of Sunni schools of law, Abu Hanifa and Malik, are said to have learned from him. After he died, Shia Muslims disagreed over which son came next. One group became the Ismailis, who still have a living imam, the Aga Khan. The larger group became the Twelvers."
+  cites: ["wikipedia|Ja'far al-Sadiq", "tabari|vol. 39, p. 248", "iis-imamat"]
+  go: [{ label: "The Aga Khan on the timeline", href: "/timeline#rahim-aga-khan" }]
+- id: twelfth-imam
+  name: The twelfth imam
+  also: [hidden imam, mahdi, muhammad al-mahdi, twelvers]
+  from: jafar
+  tie: Counted as the last imam, six generations later
+  group: shia
+  basis: later
+  when: Said to be hidden since 874 CE
+  line: "The last imam, or chosen leader. Most Shia Muslims are waiting for him to return."
+  text: "Twelver Shia Muslims, the largest Shia group, believe that the eleventh imam left a young son called Muhammad al-Mahdi. They believe that God hid him, that he is still alive, and that he will come back to bring justice. Until then, senior scholars guide the people. Most people in Iran and many in Iraq are Twelvers. Sunni Muslims do not accept that this imam is in hiding. Many of them also expect a Mahdi, a leader who will come near the end of time."
+  cites: ["wikipedia|Muhammad al-Mahdi", "wikipedia|Twelver Shi'ism", "wikipedia|Succession to Muhammad"]
+- id: ibn-umar
+  name: Ibn Umar
+  title: Abdullah ibn Umar
+  from: umar
+  group: words
+  tie: The son of Umar, he heard Muhammad himself
+  basis: bible
+  when: Died in 693 CE
+  line: "A companion who copied Muhammad’s habits as closely as he could."
+  text: "“Ibn” means “son of.” He was young when Muhammad died, and lived for about 60 years more. He stayed out of the wars among Muslims. More reports are credited to him than to anyone but Abu Hurayra."
+  cites: ["bukhari|2111", "wikipedia|Abd Allah ibn Umar"]
+- id: nafi
+  name: Nafi
+  from: ibn-umar
+  group: words
+  tie: Ibn Umar’s slave, then his student
+  basis: bible
+  when: Died about 735 CE
+  line: "A man captured in Persia, who became a leading scholar in Medina."
+  text: "Ibn Umar set him free and taught him. Nafi then taught others, and Malik, the next person in this chain, was one of them."
+  cites: ["bukhari|2111", "wikipedia|Nafi Mawla Ibn Umar"]
+- id: malik
+  name: Malik
+  title: Malik ibn Anas
+  also: [imam malik, muwatta]
+  from: nafi
+  group: words
+  tie: Nafi’s student
+  basis: bible
+  when: Lived about 711 to 795 CE
+  line: "The scholar of Medina who wrote one of the first Muslim books of law."
+  text: "The chain of Malik, from Nafi, from Ibn Umar, from Muhammad is so trusted that scholars call it “the golden chain.” One of the four main Sunni schools of law is named after him. It is strongest today in North and West Africa."
+  cites: ["bukhari|2111", "wikipedia|Malik ibn Anas", "wikipedia|Nafi Mawla Ibn Umar"]
+- id: bukhari
+  name: Al-Bukhari
+  also: [bukhari, sahih bukhari, sahih al-bukhari]
+  from: malik
+  group: words
+  tie: Wrote down reports that came through Malik’s students
+  basis: later
+  when: Lived from 810 to 870 CE
+  line: "The collector of the book that most Sunni Muslims trust next to the Qur’an."
+  text: "He came from Bukhara, now in Uzbekistan. He is said to have gone through 600,000 reports and kept about 7,500, counting repeats. For each one he gives the names of the people who passed it on. If the chain had a gap or a person he did not trust, he left the report out. Shia Muslims have collections of their own."
+  cites: ["bukhari|2111", "wikipedia|Muhammad al-Bukhari"]

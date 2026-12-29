@@ -7,14 +7,16 @@ import { Cites, type SourceNames } from "./Cites";
 import { Words } from "./Words";
 
 export interface FollowerLinks { label: string; href: string }
-interface Props { people: Follower[]; links: Record<string, FollowerLinks[]>; sources: SourceNames }
+interface Props { people: Follower[]; links: Record<string, FollowerLinks[]>; sources: SourceNames; color?: string; jump?: string }
 
-const LINE = "border-[var(--voice-christian)]";
+const CHRISTIAN = "var(--voice-christian)";
+const LINE = "border-[var(--ink)]";
+const ink = (color: string) => ({ "--ink": color }) as CSSProperties;
 
 /** `color` marks the religion. `jump` is said beside a tie whose basis is "later". */
-export function Person({ p, links, sources, color = "var(--voice-christian)", jump = "not in the Bible" }: { p: Follower; links: FollowerLinks[]; sources: SourceNames; color?: string; jump?: string }) {
+export function Person({ p, links, sources, color = CHRISTIAN, jump = "not in the Bible" }: { p: Follower; links: FollowerLinks[]; sources: SourceNames; color?: string; jump?: string }) {
   return (
-    <details id={p.id} style={{ "--ink": color } as CSSProperties} className="group scroll-mt-4 rounded-md border border-[var(--limestone-line)] bg-card open:border-[var(--ink)]">
+    <details id={p.id} style={ink(color)} className="group scroll-mt-4 rounded-md border border-[var(--limestone-line)] bg-card open:border-[var(--ink)]">
       <summary className="flex cursor-pointer list-none items-start justify-between gap-3 px-3.5 py-2.5 [&::-webkit-details-marker]:hidden">
         <span className="min-w-0 space-y-0.5">
           {p.tie && <span className="block text-sm text-[var(--ink)]">{p.tie}{p.basis === "later" && <span className="text-foreground/70"> · {jump}</span>}</span>}
@@ -34,19 +36,33 @@ export function Person({ p, links, sources, color = "var(--voice-christian)", ju
 }
 
 /** The people below one person, each on a branch. A dashed branch is a tie that only later writers report. */
-function Branch({ list, ...rest }: Props & { list: Follower[] }) {
+export function Branch({ list, ...rest }: Props & { list: Follower[] }) {
   if (list.length === 0) return null;
   return (
-    <ul className="ml-3 sm:ml-6">
+    <ul style={ink(rest.color ?? CHRISTIAN)} className="ml-3 sm:ml-6">
       {list.map((p, i) => (
         <li key={p.id} className="relative pt-3 pl-4 sm:pl-7">
           <span aria-hidden className={cn("absolute top-0 left-0 border-l-2", LINE, i === list.length - 1 ? "h-9" : "h-full")} />
           <span aria-hidden className={cn("absolute top-9 left-0 w-4 border-t-2 sm:w-7", LINE, p.basis === "later" && "border-dashed")} />
-          <Person p={p} links={rest.links[p.id] ?? []} sources={rest.sources} />
-          <Branch {...rest} list={rest.people.filter((x) => x.from === p.id)} />
+          <Person p={p} links={rest.links[p.id] ?? []} sources={rest.sources} color={rest.color} jump={rest.jump} />
+          <Branch {...rest} list={rest.people.filter((x) => x.from === p.id && x.group === undefined)} />
         </li>
       ))}
     </ul>
+  );
+}
+
+/** People one after another, straight down the page. */
+export function Line({ list, ...rest }: Props & { list: Follower[] }) {
+  return (
+    <ol style={ink(rest.color ?? CHRISTIAN)}>
+      {list.map((p, i) => (
+        <li key={p.id}>
+          {i > 0 && <span aria-hidden className={cn("ml-6 block h-6 w-0 border-l-2", LINE, p.basis === "later" && "border-dashed")} />}
+          <Person p={p} links={rest.links[p.id] ?? []} sources={rest.sources} color={rest.color} jump={rest.jump} />
+        </li>
+      ))}
+    </ol>
   );
 }
 
@@ -56,7 +72,7 @@ export function FollowerTree(props: Props) {
   const jesus = people.find((p) => p.id === "jesus")!;
   const card = (p: Follower) => <Person p={p} links={links[p.id] ?? []} sources={sources} />;
   return (
-    <div className="max-w-3xl">
+    <div style={ink(CHRISTIAN)} className="max-w-3xl">
       {card(john)}
       <span aria-hidden className={cn("ml-6 block h-5 w-0 border-l-2", LINE)} />
       {card(jesus)}

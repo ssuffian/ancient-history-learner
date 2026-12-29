@@ -23,7 +23,7 @@ export default async function FollowersPage() {
         </ul>
       </div>
       <FollowerTree people={people} links={followerLinks(torah, people)} sources={sources} />
-      <p className="max-w-2xl leading-relaxed">For the family that the Gospels give Jesus, back to King David, see <Link href="/timeline#jesus" className={LINK}>Jesus on the timeline</Link>. For the teachers that Jews look back to, see <Link href="/rabbis" className={LINK}>the chain of the rabbis</Link>.</p>
+      <p className="max-w-2xl leading-relaxed">For the family that the Gospels give Jesus, back to King David, see <Link href="/timeline#jesus" className={LINK}>Jesus on the timeline</Link>. For the teachers that Jews look back to, see <Link href="/rabbis" className={LINK}>the chain of the rabbis</Link>. For Islam, see <Link href="/companions" className={LINK}>Muhammad’s companions</Link>.</p>
     </TorahPage>
   );
 }

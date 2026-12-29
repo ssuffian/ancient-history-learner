@@ -54,6 +54,7 @@ export default async function HolidayPage({ params }: Props) {
   const questions = torah.questions.filter((q) => h.questions.includes(q.id));
   const alike = torah.holidays.filter((x) => x.faith === h.faith);
   const at = alike.indexOf(h);
+  const companion = torah.companions?.find((f) => f.holidays.includes(id));
   const taught = torah.rabbis?.find((f) => f.holidays.includes(id));
   const followed = torah.followers?.some((f) => f.holidays.includes(id));
 
@@ -148,6 +149,7 @@ export default async function HolidayPage({ params }: Props) {
         </div>
       </section>
 
+      {companion && <p className="max-w-2xl leading-relaxed">{id === "ashura" ? "Why did Muslims divide over who should lead?" : "Who wrote the Qur’an down?"} See <Link href={`/companions#${companion.id === "husayn" ? "lead" : companion.id}`} className={LINK}>Muhammad’s companions</Link>.</p>}
       {taught && <p className="max-w-2xl leading-relaxed">{taught.id === "moses" ? "How did the Torah get from Moses to the rabbis?" : `Who was ${taught.name}?`} See <Link href={taught.id === "moses" ? "/rabbis" : `/rabbis#${taught.id}`} className={LINK}>the chain of the rabbis</Link>.</p>}
       {followed && <p className="max-w-2xl leading-relaxed">Who were Peter, Paul and Mary Magdalene? See <Link href="/followers" className={LINK}>the followers of Jesus</Link>.</p>}
 

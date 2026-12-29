@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Cites } from "@/components/torah/Cites";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { VoiceMark } from "@/components/torah/VoiceMark";
+import { Words } from "@/components/torah/Words";
 import { torahPageData } from "@/lib/torah/page-data";
 
 export const metadata: Metadata = { title: "The tellers", description: "The six voices behind the filter." };
@@ -17,7 +18,7 @@ export default async function TellersPage() {
             <h2><VoiceMark voice={t.voice} className="font-display text-xl font-semibold" /></h2>
             <dl className="max-w-2xl space-y-3 leading-relaxed">
               {([["What they are", t.texts], ["When", t.when], ["What they care about", t.cares], ["Keep in mind", t.watch]] as const).map(([k, v]) => (
-                <div key={k} className="sm:grid sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-4"><dt className="font-semibold">{k}</dt><dd>{v}</dd></div>
+                <div key={k} className="sm:grid sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-4"><dt className="font-semibold">{k}</dt><dd><Words text={v} /></dd></div>
               ))}
               <Cites cites={t.cites} sources={sources} />
             </dl>

@@ -214,7 +214,7 @@
     - { title: "Harm and payment", text: "What if an ox gores, a pit is left open, or a fight injures someone? “Eye for eye” appears here.", cites: ["exod|Exod 21:22-27"] }
     - { title: "The stranger", text: "Do not wrong a stranger, a widow or an orphan, “for ye were strangers in the land of Egypt.”", cites: ["exod|Exod 22:21-24"] }
   matters: "The Torah goes straight from the greatest moment in the story to who pays for a dead ox. Holiness is meant to show up in how you treat your neighbor’s animal."
-  ask: { q: "Does “eye for eye” mean that?", text: "The rabbis said no: it means the value of an eye, paid in money. Babylon’s laws of Hammurabi have a similar rule, and there it could mean a real eye if both men were nobles.", cites: ["rashi|Exodus 21:24"] }
+  ask: { q: "Does “eye for eye” mean that?", text: "The rabbis said no: it means the value of an eye, paid in money. The laws of Hammurabi, a king of Babylon in the 1700s BCE, have a similar rule, and there it could mean a real eye if both men were nobles.", cites: ["rashi|Exodus 21:24"] }
 - id: terumah
   name: "Terumah"
   hebrew: "תרומה"
@@ -358,7 +358,7 @@
     - { title: "Fair dealing", text: "Do not hold back a worker’s pay overnight, curse the deaf, or trip the blind.", cites: ["lev|Lev 19:13-16"] }
     - { title: "Love your neighbor", text: "“Thou shalt love thy neighbour as thyself.” A few lines later it says the same about the stranger.", cites: ["lev|Lev 19:17-18"] }
   matters: "It is spoken to everyone, not only to priests. Holiness turns out to be paying people on time."
-  ask: { q: "Is that the whole Torah?", text: "Rabbi Akiva called “love thy neighbour” the great principle of the Torah. Jesus, about a century earlier, named it one of the two greatest commandments.", cites: ["lev|Lev 19:17-18", "matthew|Matthew 22:36-40"] }
+  ask: { q: "Is that the whole Torah?", text: "Rabbi Akiva, one of the greatest of the early rabbis, called “love thy neighbour” the great principle of the Torah. Jesus, about a century earlier, named it one of the two greatest commandments.", cites: ["lev|Lev 19:17-18", "matthew|Matthew 22:36-40"] }
 - id: emor
   name: "Emor"
   hebrew: "אמור"
@@ -370,7 +370,7 @@
     - { title: "The holidays", text: "The Sabbath, Passover, the counting of seven weeks, the day of the horn, the Day of Atonement and Sukkot.", cites: ["lev|Lev 23:4-14"] }
     - { title: "A curse", text: "A man with an Israelite mother and an Egyptian father curses God in a fight, and is put to death.", cites: ["lev|Lev 24:10-16"] }
   matters: "Set in the middle of the holidays is a law about leaving grain for the poor. You cannot celebrate the harvest and forget who has none."
-  ask: { q: "When does the counting begin?", text: "The text says “the morrow after the day of rest.” The Pharisees took that as the day after Passover begins, and other groups took it as a Sunday. They ended up with different dates for Shavuot.", cites: ["lev|Lev 23:15-16"] }
+  ask: { q: "When does the counting begin?", text: "The text says “the morrow after the day of rest.” The Pharisees, a Jewish group in the last centuries of the Temple, took that as the day after Passover begins, and other groups took it as a Sunday. They ended up with different dates for Shavuot.", cites: ["lev|Lev 23:15-16"] }
 - id: behar
   name: "Behar"
   hebrew: "בהר"
@@ -486,7 +486,7 @@
   reading: "Numbers 25:10-30:1"
   line: "A killing is rewarded, and five sisters change the law."
   parts:
-    - { title: "The covenant of peace", text: "Phinehas has killed a man and a woman with one spear, and a plague stops. God gives him a covenant of peace.", cites: ["num|Num 25:6-13"] }
+    - { title: "The covenant of peace", text: "Phinehas, a grandson of Aaron, has killed a man and a woman with one spear, and a plague stops. God gives him a covenant of peace.", cites: ["num|Num 25:6-13"] }
     - { title: "Five sisters", text: "Zelophehad’s daughters say that it is unfair for their father’s land to be lost because he had no sons. God says they are right.", cites: ["num|Num 27:1-7"] }
     - { title: "The next leader", text: "Moses asks God not to leave the people like sheep without a shepherd. He lays his hands on Joshua.", cites: ["num|Num 27:15-23"] }
   matters: "Two ways to face a crisis stand side by side. One man takes the law into his own hands. Five women come forward and argue, and the law itself changes."
@@ -500,7 +500,7 @@
   parts:
     - { title: "Keep your word", text: "A man who makes a vow must keep it. A father or husband can cancel a woman’s vow on the day he hears it.", cites: ["num|Num 30:1-5"] }
     - { title: "War on Midian", text: "Israel attacks Midian. Moses is angry that the women were spared. It is one of the hardest chapters in the Torah.", cites: ["num|Num 31:7-18"] }
-    - { title: "East of the river", text: "Reuben and Gad want to settle on the near side of the Jordan. Moses agrees, if they fight beside the others first.", cites: ["num|Num 32:16-23"] }
+    - { title: "East of the river", text: "The tribes of Reuben and Gad want to settle on the near side of the Jordan. Moses agrees, if they fight beside the others first.", cites: ["num|Num 32:16-23"] }
   matters: "Moses’ own wife and father-in-law were Midianites, and Jethro helped Israel. The Torah does not comment on that when it tells of this war."
   ask: { q: "How should we read chapter 31?", text: "Traditional readers limit it to one command at one time. Many scholars doubt that it happened as told, since Midian is strong again in the Book of Judges. Neither makes it easy to read.", cites: ["num|Num 31:1-7"] }
 - id: masei

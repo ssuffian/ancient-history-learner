@@ -5,7 +5,7 @@
   stories: [joseph, out-of-egypt]
   entity: egyptians
   says:
-    - { voice: torah, title: Kin to Canaan, text: "Genesis lists Egypt (Mizraim) as a son of Ham and brother of Canaan. Hagar and Joseph’s wife are Egyptian. Israel is told not to hate Egyptians, “because you were a stranger in his land.”", cites: ["gen|Gen 10:6", "gen|Gen 16:1", "gen|Gen 41:45", "deut|Deut 23:7"] }
+    - { voice: torah, title: Kin to Canaan, text: "Genesis lists Egypt (Mizraim) as a grandson of Noah, through his son Ham, and a brother of Canaan. Hagar and Joseph’s wife are Egyptian. Israel is told not to hate Egyptians, “because you were a stranger in his land.”", cites: ["gen|Gen 10:6", "gen|Gen 16:1", "gen|Gen 41:45", "deut|Deut 23:7"] }
     - { voice: neighbors, title: Egypt mentions Israel once, text: "King Merneptah’s monument of about 1208 BCE claims that Israel is destroyed. It is the oldest known mention of Israel.", cites: [merneptah-stele] }
     - { voice: islamic, title: Pharaoh the tyrant, text: "In the Qur’an Pharaoh is the model of a ruler who sets himself up against God. His wife is a model of faith.", cites: ["quran|Q 28:4", "quran|Q 66:11"] }
     - { voice: scholars, title: Ruler of Canaan, text: "For much of the period when the Exodus is usually placed, Egypt controlled Canaan through local kings and garrisons.", cites: [finkelstein-silberman-2001] }

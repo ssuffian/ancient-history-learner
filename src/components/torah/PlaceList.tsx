@@ -14,7 +14,7 @@ export function PlaceList({ places, sources }: { places: TorahPlace[]; sources: 
           <p className="text-sm leading-relaxed text-foreground/80"><Words text={p.note} /></p>
           {p.candidates.length > 0 && (
             <ul className="list-disc pl-5 text-sm leading-relaxed text-foreground/80">
-              {p.candidates.map((c) => <li key={c.name}><strong className="font-medium">{c.name}.</strong> {c.note}</li>)}
+              {p.candidates.map((c) => <li key={c.name}><strong className="font-medium">{c.name}.</strong> <Words text={c.note} /></li>)}
             </ul>
           )}
           <Cites cites={p.cites} sources={sources} />

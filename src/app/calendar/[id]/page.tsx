@@ -56,7 +56,7 @@ export default async function ReadingPage({ params }: Props) {
         <div><dt className="eyebrow">The name</dt><dd><span lang="he" dir="rtl" className="text-xl">{r.hebrew}</span><br />“{r.means}”</dd></div>
         <div>
           <dt className="eyebrow">{portion ? "The reading" : "Every year"}</dt>
-          <dd>{portion ? <a href={`https://www.sefaria.org/${portion.reading.replace(/ /g, "_").replace(/:/g, ".")}?lang=bi`} className={LINK}>{portion.reading}</a> : holiday!.when}</dd>
+          <dd>{portion ? <a href={`https://www.sefaria.org/${portion.reading.replace(/ /g, "_").replace(/:/g, ".")}?lang=bi`} className={LINK}>{portion.reading}</a> : <Words text={holiday!.when} />}</dd>
         </div>
         <div>
           <dt className="eyebrow">Next time</dt>
@@ -85,7 +85,7 @@ export default async function ReadingPage({ params }: Props) {
 
       <section aria-labelledby="why" className="max-w-2xl space-y-3">
         <h2 id="why" className={H2}>Why it matters</h2>
-        <p className="font-prose text-xl leading-relaxed">{r.matters}</p>
+        <p className="font-prose text-xl leading-relaxed"><Words text={r.matters} /></p>
       </section>
 
       <section aria-labelledby="ask" className="max-w-2xl space-y-3">

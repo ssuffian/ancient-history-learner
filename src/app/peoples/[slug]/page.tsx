@@ -10,6 +10,7 @@ import { ProfileRail } from "@/components/ProfileRail";
 import { EntityLink } from "@/components/EntityLink";
 import { YearChip } from "@/components/YearChip";
 import { Breadcrumbs, entityCrumbs } from "@/components/Breadcrumbs";
+import { Words } from "@/components/torah/Words";
 
 export async function generateStaticParams() {
   const g = buildGraph(await loadKnowledgeBase(process.cwd()));
@@ -48,7 +49,7 @@ export default async function PeoplePage({ params }: { params: Promise<{ slug: s
         <div className="min-w-0 space-y-12">
           {profile.summary && (
             <p className="font-prose text-lg leading-relaxed text-foreground/80">
-              {profile.summary}
+              <Words text={profile.summary} />
             </p>
           )}
           {profile.body && (

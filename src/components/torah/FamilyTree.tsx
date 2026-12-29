@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 import { Cites, type SourceNames } from "./Cites";
 import { VoiceGroup, VoiceNote } from "./VoiceGroup";
 import { VoiceMark } from "./VoiceMark";
+import { Words } from "./Words";
 
 export interface TreeData {
   people: TorahPerson[];
@@ -92,8 +93,8 @@ export function TreeView({ data, personId }: { data: TreeData; personId?: string
             <h2 className="font-display text-3xl font-semibold tracking-tight">{me.name}</h2>
             {name && <p lang="he" dir="rtl" className="font-serif text-3xl">{name.hebrew}</p>}
           </header>
-          {me.note && <p className="font-prose text-lg leading-relaxed">{me.note}</p>}
-          {name && <p className="text-[0.95rem] leading-relaxed text-foreground/80"><strong className="font-semibold text-foreground">The name.</strong> {name.torah.text}</p>}
+          {me.note && <p className="font-prose text-lg leading-relaxed"><Words text={me.note} /></p>}
+          {name && <p className="text-[0.95rem] leading-relaxed text-foreground/80"><strong className="font-semibold text-foreground">The name.</strong> <Words text={name.torah.text} /></p>}
           {life(me) && <p className="text-[0.95rem] text-foreground/80">{life(me)}</p>}
           {(stories[me.id] ?? []).length > 0 && (
             <p className="text-[0.95rem]">
@@ -112,7 +113,7 @@ export function TreeView({ data, personId }: { data: TreeData; personId?: string
                   node: (
                     <div className="space-y-1">
                       <VoiceMark voice={x.voice} />
-                      <p className="text-[0.95rem] leading-relaxed">{x.form && <strong className="font-semibold">{x.form}. </strong>}{x.text}</p>
+                      <p className="text-[0.95rem] leading-relaxed">{x.form && <strong className="font-semibold">{x.form}. </strong>}<Words text={x.text} /></p>
                       <Cites cites={x.cites} sources={sources} />
                     </div>
                   ),

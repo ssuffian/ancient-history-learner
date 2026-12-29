@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Positions } from "@/components/torah/Positions";
 import { TorahPage } from "@/components/torah/TorahPage";
+import { Words } from "@/components/torah/Words";
 import { torahPageData } from "@/lib/torah/page-data";
 
 export const metadata: Metadata = { title: "Neighbors", description: "Who else was around, and how the Torah says they are related." };
@@ -19,7 +20,7 @@ export default async function NeighborsPage() {
             <div className="space-y-1">
               <h2 className="font-display text-2xl font-semibold tracking-tight">{n.name}</h2>
               <p className="text-sm text-foreground/70">{n.where}</p>
-              <p className="max-w-2xl font-prose text-lg leading-relaxed">{n.line}</p>
+              <p className="max-w-2xl font-prose text-lg leading-relaxed"><Words text={n.line} /></p>
             </div>
             <Positions items={n.says.map((x) => (x.voice === "neighbors" ? { ...x, from: n.name } : x))} sources={sources} />
             <p className="flex flex-wrap gap-x-6 gap-y-1 text-sm">

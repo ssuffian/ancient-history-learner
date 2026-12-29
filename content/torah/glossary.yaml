@@ -128,3 +128,68 @@
 - { term: "Alexander the Great", match: ["Alexander the Great"], text: "A Greek-speaking king from Macedonia who conquered the lands from Egypt to India. He died in 323 BCE." }
 - { term: "Hermes", match: ["Hermes"], text: "The Greek messenger god. Greeks thought he was the same as Thoth, Egypt’s god of writing." }
 - { term: "Thoth", match: ["Thoth"], text: "The Egyptian god of writing and wisdom." }
+- { term: "Temple", match: ["Temple"], text: "The center of Israel’s worship in Jerusalem, where animals were sacrificed. By the Bible’s account Solomon built the first one. Babylon destroyed it in 586 BCE. A second one stood until Rome destroyed it in 70 CE." }
+- { term: "Sabbath", match: ["Sabbath"], text: "The seventh day of the week, a day of rest. It runs from Friday evening to Saturday evening." }
+- { term: "Aaron", match: ["Aaron"], text: "The brother of Moses, who speaks for him to Pharaoh. He becomes Israel’s first high priest." }
+- { term: "Miriam", match: ["Miriam"], text: "The sister of Moses and Aaron. The Torah calls her a prophet." }
+- { term: "Joshua", match: ["Joshua"], text: "The helper of Moses, who leads Israel into Canaan after Moses dies." }
+- { term: "Jethro", match: ["Jethro"], text: "The father-in-law of Moses, and a priest of Midian." }
+- { term: "Phinehas", match: ["Phinehas"], text: "A priest, and a grandson of Aaron. A son of the priest Eli, in the Book of Samuel, has the same name." }
+- { term: "Nahshon", match: ["Nahshon"], text: "A chief of the tribe of Judah when Israel left Egypt. King David’s family comes from him." }
+- { term: "Esau", match: ["Esau"], text: "The twin brother of Jacob, and the older of the two. Jacob gets the blessing meant for him. The people of Edom come from him." }
+- { term: "Lot", match: ["Lot"], text: "Abraham’s nephew, who travels with him and then settles in Sodom. The peoples of Moab and Ammon are traced to him." }
+- { term: "Laban", match: ["Laban"], text: "The brother of Rebekah. Jacob works for him for twenty years and marries his two daughters." }
+- { term: "Keturah", match: ["Keturah"], text: "Abraham’s wife after Sarah died." }
+- { term: "King David", match: ["King David"], text: "Israel’s most famous king, who made Jerusalem his capital, about 1000 BCE." }
+- { term: "Saul", match: ["Saul"], text: "The first king of Israel, before David." }
+- { term: "Samuel", match: ["Samuel"], text: "The prophet who chose Israel’s first two kings, Saul and David." }
+- { term: "Abner", match: ["Abner"], text: "The commander of King Saul’s army." }
+- { term: "Joab", match: ["Joab"], text: "The commander of King David’s army." }
+- { term: "Absalom", match: ["Absalom"], text: "A son of King David who rebelled against him." }
+- { term: "Uriah", match: ["Uriah"], text: "A soldier of King David. David slept with his wife, Bathsheba, and then had him killed." }
+- { term: "Rahab", match: ["Rahab"], text: "A woman of Jericho who hides Israel’s spies, in the Book of Joshua." }
+- { term: "Jeroboam", match: ["Jeroboam"], text: "The first king of the northern kingdom of Israel, after it split from Judah in the 900s BCE." }
+- { term: "Isaiah", match: ["Isaiah"], text: "A prophet in Jerusalem in the 700s BCE. Most scholars think that later prophets wrote the second half of his book." }
+- { term: "Hosea", match: ["Hosea"], text: "A prophet in the northern kingdom of Israel in the 700s BCE." }
+- { term: "Jeremiah", match: ["Jeremiah"], text: "A prophet who lived through the fall of Jerusalem to Babylon in 586 BCE." }
+- { term: "Balaam", match: ["Balaam"], text: "A seer, not an Israelite, who is hired to curse Israel and blesses it instead." }
+- { term: "Amalek", match: ["Amalek"], text: "A people who attack Israel in the desert just after it leaves Egypt. The Torah treats them as Israel’s worst enemy." }
+- { term: "Philistines", match: ["Philistines"], text: "A people on the coast around Gaza, and Israel’s rivals in the time of Saul and David. They came by sea, probably from around Greece, in the 1100s BCE." }
+- { term: "Hittites", match: ["Hittites"], text: "A powerful people of ancient Turkey. In Genesis, people with this name also live in Canaan. They may not be the same." }
+- { term: "Maccabees", match: ["Maccabees"], text: "A family of Jewish priests who led a revolt against a Greek king in the 160s BCE. Their family then ruled Judea for about a century." }
+- { term: "Antiochus IV", match: ["Antiochus IV"], text: "The Greek king who ruled from Syria, 175–164 BCE. He banned Jewish practice in Judea." }
+- { term: "Haman", match: ["Haman"], text: "In the Book of Esther, the Persian king’s minister, who plots to kill the Jews. In the Qur’an a man of the same name serves Pharaoh." }
+- { term: "Esther", match: ["Queen Esther", "Book of Esther", "Esther"], text: "In the book named after her, a Jewish woman who becomes queen of Persia and saves her people." }
+- { term: "Persia", match: ["Persia"], text: "The empire, based in what is now Iran, that ruled the Near East from 539 to about 330 BCE. It let the exiles go home to Jerusalem." }
+- { term: "Hammurabi", match: ["Hammurabi"], text: "A king of Babylon in the 1700s BCE. His laws, carved on a tall black stone, are among the oldest that survive." }
+- { term: "Rabbi Akiva", match: ["Rabbi Akiva", "Akiva"], text: "One of the greatest early rabbis, who lived from about 50 to 135 CE. The Romans put him to death." }
+- { term: "Eliezer", match: ["Rabbi Eliezer"], text: "A leading rabbi in the years after Rome destroyed the Temple in 70 CE." }
+- { term: "Pharisees", match: ["Pharisees"], text: "A Jewish group in the last two centuries of the Second Temple. They followed traditions passed down beside the written Torah. The rabbis saw them as their forerunners." }
+- { term: "Kaaba", match: ["Kaaba"], text: "The cube-shaped building in Mecca that Muslims face when they pray. In Islamic tradition Ibrahim and Ismail built it." }
+- { term: "Al-Tabari", match: ["Al-Tabari", "al-Tabari"], text: "A Muslim historian and scholar of the Qur’an, 839–923 CE. He collected many earlier opinions side by side." }
+- { term: "Ibn Kathir", match: ["Ibn Kathir"], text: "A Muslim scholar in Damascus, who died in 1373. His commentary on the Qur’an is still widely read." }
+- { term: "Ur", match: ["Ur"], text: "A great and very old city in southern Iraq. In Genesis, Abraham’s family comes from there." }
+- { term: "Haran", match: ["Haran"], text: "A city in what is now southern Turkey, where Abraham’s family stopped. Abraham also had a brother called Haran." }
+- { term: "Goshen", match: ["Goshen"], text: "The part of Egypt where Jacob’s family settles. It was probably in the eastern Nile Delta." }
+- { term: "Shechem", match: ["Shechem"], text: "An old city in the hills of Canaan, near modern Nablus. In Genesis its prince has the same name." }
+- { term: "Hebron", match: ["Hebron"], text: "A city south of Jerusalem. In Genesis, Abraham buys a cave there as a family tomb." }
+- { term: "Bethlehem", match: ["Bethlehem"], text: "A town just south of Jerusalem, the home of King David." }
+- { term: "Sidon", match: ["Sidon"], text: "An old port city in what is now Lebanon." }
+- { term: "Mount Nebo", match: ["Mount Nebo"], text: "A mountain in what is now Jordan, looking across the river to Jericho. Moses dies there." }
+- { term: "Horeb", match: ["Horeb"], text: "Another name for Mount Sinai." }
+- { term: "Jubilee", match: ["Jubilee"], text: "In Leviticus, every fiftieth year. Land goes back to the family that first had it, and Israelites who sold themselves to pay a debt go free." }
+- { term: "Ten Commandments", match: ["Ten Commandments"], text: "The ten rules that God speaks at Mount Sinai, later written on two stone tablets." }
+- { term: "Shema", match: ["Shema"], text: "“Hear, O Israel: the LORD our God, the LORD is one.” Jews say it every morning and evening." }
+- { term: "Rosh Hashanah", match: ["Rosh Hashanah"], text: "The Jewish new year, in early autumn." }
+- { term: "Yom Kippur", match: ["Yom Kippur", "Day of Atonement"], text: "The Day of Atonement, in autumn: a day of fasting and of asking to be forgiven." }
+- { term: "High Holy Days", match: ["High Holy Days"], text: "Rosh Hashanah and Yom Kippur, the most serious days of the Jewish year." }
+- { term: "Sukkot", match: ["Sukkot"], text: "A week in autumn when Jews eat, and sometimes sleep, in huts. It recalls the years in the desert." }
+- { term: "Simchat Torah", match: ["Simchat Torah"], text: "The day in autumn when the yearly reading of the Torah ends and starts again." }
+- { term: "Hanukkah", match: ["Hanukkah"], text: "Eight days in winter that remember how the Maccabees took back the Temple." }
+- { term: "Tisha B’Av", match: ["Tisha B’Av"], text: "A summer fast that mourns the two Temples." }
+- { term: "Tishrei", match: ["Tishrei"], text: "A month of the Jewish calendar, in September and October." }
+- { term: "Kislev", match: ["Kislev"], text: "A month of the Jewish calendar, in November and December." }
+- { term: "Shvat", match: ["Shvat"], text: "A month of the Jewish calendar, in January and February." }
+- { term: "Adar", match: ["Adar"], text: "A month of the Jewish calendar, in February and March." }
+- { term: "Nisan", match: ["Nisan"], text: "A month of the Jewish calendar, in March and April." }
+- { term: "Av", match: ["Av"], text: "A month of the Jewish calendar, in July and August." }

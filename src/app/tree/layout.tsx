@@ -5,6 +5,7 @@ import { TorahPage } from "@/components/torah/TorahPage";
 import { lineTo } from "@/lib/torah/kin";
 import type { TorahPerson } from "@/lib/torah/schema";
 import { loadTorah } from "@/lib/torah/load";
+import { Words } from "@/components/torah/Words";
 
 function Line({ id, title, line, children }: { id: string; title: string; line: TorahPerson[]; children?: ReactNode }) {
   return (
@@ -17,7 +18,7 @@ function Line({ id, title, line, children }: { id: string; title: string; line: 
             <span aria-hidden className="tabular-nums text-foreground/65">{i + 1}</span>
             <span>
               <Link href={`/tree/${p.id}`} className="font-semibold text-lapis hover:underline">{p.name}</Link>
-              {p.note && <span className="block text-sm leading-relaxed text-foreground/75">{p.note}</span>}
+              {p.note && <span className="block text-sm leading-relaxed text-foreground/75"><Words text={p.note} /></span>}
             </span>
           </li>
         ))}

@@ -40,7 +40,7 @@
     - { title: "The huts", text: "“That your generations may know that I made the children of Israel to dwell in booths, when I brought them out.”", cites: ["lev|Lev 23:42-43"] }
     - { title: "Everyone is invited", text: "Your children, servants, the stranger, the orphan and the widow are all to be there.", cites: ["deut|Deut 16:13-15"] }
   matters: "Just when your barns are full, you leave your solid house for a shaky one. It reminds you what the forty years felt like."
-  ask: { q: "Were there huts in the desert?", text: "In the Exodus story the people live in tents. Rabbi Akiva and Rabbi Eliezer disagreed. One said they were real huts, and the other said they were the clouds of glory that protected Israel.", cites: ["lev|Lev 23:42-43", "talmud-bavli|Sukkah 11b"] }
+  ask: { q: "Were there huts in the desert?", text: "In the Exodus story the people live in tents. Two early rabbis, Akiva and Eliezer, disagreed. One said they were real huts, and the other said they were the clouds of glory that protected Israel.", cites: ["lev|Lev 23:42-43", "talmud-bavli|Sukkah 11b"] }
   stories: [out-of-egypt]
   portions: [emor]
   questions: []

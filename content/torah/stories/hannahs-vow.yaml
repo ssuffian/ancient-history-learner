@@ -1,0 +1,269 @@
+id: hannahs-vow
+title: Hannah’s Vow
+order: 83
+group: later
+status: ready
+reference: 1 Samuel 1–3
+line: "A woman with no children asks God for a son, and promises to give him back. He grows up to be the prophet Samuel."
+who:
+  - { person: hannah, name: Hannah, role: "A woman who wants a child and cannot have one." }
+  - { person: elkanah, name: Elkanah, role: "Her husband. He lives in the hills of central Israel, and has two wives." }
+  - { name: Peninnah, role: "Elkanah’s other wife. She has children, and makes Hannah feel it." }
+  - { name: Eli, role: "The old priest at Shiloh, where Israel comes to worship God." }
+  - { name: Hophni and Phinehas, role: "Eli’s two sons. They are priests too, and they steal and abuse people." }
+  - { person: samuel, name: Samuel, role: "Hannah’s son. He grows up with Eli, and becomes a prophet, a person who speaks for God." }
+places: [shiloh, ugarit]
+torahTime:
+  label: At the end of the time of the judges
+  basis: stated
+  text: "Israel has no king yet. Its leaders are called judges, and Eli is one of them for forty years. Hannah’s son will be the last judge, and he will choose the first king."
+  cites: ["1sam|1 Sam 4:18", "1sam|1 Sam 7:15", "1sam|1 Sam 8:1-5"]
+history:
+  status: debated
+  label: If it happened, about 1100–1050 BCE
+  text: "No text outside the Bible and the books that follow it names Hannah, Eli or Samuel. The town of Shiloh was real, and it has been dug up. It was an important place at the time when the story is set."
+  cites: [finkelstein-1993-shiloh, mccarter-1980]
+  windows:
+    - { label: Shiloh was a busy center, text: "Archaeologists dug at Shiloh from 1981 to 1984. They found large buildings with stone pillars, and rows of big storage jars from the 1000s BCE. So a lot of food was kept there. They did not find the house of God itself.", cites: [finkelstein-1993-shiloh] }
+    - { label: The place was already holy, text: "Under the Israelite town lay a great heap of broken bowls and animal bones. It was hundreds of years older. The diggers think people had brought offerings to this hill long before Israel did.", cites: [finkelstein-1993-shiloh] }
+written:
+  label: Probably between about 700 and 550 BCE
+  short: "The story opens the books of Samuel, a long history of Israel’s first kings. Its writers used older pieces. Hannah’s song is probably one of them."
+  settings:
+    - { voice: scholars, title: "While kings ruled in Jerusalem (about 700–600 BCE)", text: "The book explains how Israel came to have kings. It starts with the man who chose them. A son given by God, and then given back to God, is a man whose choices can be trusted.", cites: [mccarter-1980, finkelstein-silberman-2006] }
+    - { voice: scholars, title: "After Jerusalem was lost (after 586 BCE)", text: "The Temple in Jerusalem had been burned, and its priests taken away. Readers then knew what it meant for God to give up a holy house. The prophet Jeremiah had already told them to remember Shiloh.", cites: ["jer|Jer 7:12-14", mccarter-1980] }
+    - { voice: jewish, title: "Samuel wrote it himself (about 1000 BCE)", text: "In Jewish tradition Samuel wrote the book that has his name. The prophets Gad and Nathan finished it after he died.", cites: ["talmud-bavli|Bava Batra 14b", "talmud-bavli|Bava Batra 15a:8"] }
+  clues:
+    - { title: The song already has a king in it, text: "Hannah’s song ends with a prayer for God’s king. But Israel has no king when she sings. The song may be older than the book around it, and may first have been sung for a real king.", cites: ["1sam|1 Sam 2:10", mccarter-1980] }
+    - { title: The name does not fit, text: "Hannah explains the name Samuel with the word “asked.” In Hebrew that word sounds like Saul, the first king. It does not sound much like Samuel.", cites: ["1sam|1 Sam 1:20", "1sam|1 Sam 1:28", mccarter-1980] }
+    - { title: The old copies differ, text: "A scroll of Samuel from the caves by the Dead Sea has lines that are missing in the Hebrew Bible used today. The old Greek translation has other extra lines.", cites: ["4qsama|1 Sam 1:22-24", "septuagint|1 Sam 2:9-10"] }
+  caution: "Nobody can say how old each part is. The song could be older or younger than the story."
+meanwhile: []
+timeline:
+  line: "The story is set a little after 1100 BCE. The book was put together hundreds of years later, and people have retold it ever since."
+  band: { from: -700, to: -550, label: 1 Samuel is probably being put together }
+  set:
+    - { title: "Eli and Hannah at Shiloh", from: -1100, to: -1050, when: "About 1100–1050 BCE", voice: scholars, guess: true, text: "This is counted back from the first kings, whose own dates are not certain.", cites: [finkelstein-silberman-2006] }
+    - { title: "Shiloh burns", from: -1060, to: -1000, when: "About 1050 BCE", voice: scholars, guess: true, text: "The diggers found the town burned down. Nobody wrote down who did it.", cites: [finkelstein-1993-shiloh] }
+  written:
+    - { title: "Samuel, by tradition", from: -1040, to: -1000, when: "About 1000 BCE", voice: jewish, text: "The Talmud, the great collection of the rabbis’ teaching, says that Samuel wrote about his own life.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Stories about Samuel, Saul and David are joined into one history.", cites: [mccarter-1980, finkelstein-silberman-2006] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "The city of Ugarit"
+    when: "About 1350 BCE"
+    line: "A trading city on the coast of Syria. One of its poems is about Danel, a good man who has no son and prays for one."
+    works: [ugaritic-tablets]
+    entries:
+      - { title: "The story of Aqhat", from: -1400, to: -1300, when: "About 1350 BCE", guess: true, works: [ugaritic-tablets], text: "The poem is named after the son who is born to Danel in the end.", cites: ["ugaritic-texts|KTU 1.17"] }
+  - id: early-jewish
+    voice: jewish
+    name: "Early Jewish writers"
+    when: "About 200 BCE–100 CE"
+    line: "Jews who copied, translated and retold the Bible while the second Temple stood in Jerusalem, or soon after it fell."
+    works: [septuagint, josephus, biblical-antiquities]
+    entries:
+      - { title: "The Greek Bible", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "Jews who spoke Greek translated Samuel from a Hebrew copy that was a little different from ours.", cites: ["septuagint|1 Sam 1:11"] }
+      - { title: "A Dead Sea Scroll of Samuel", from: -60, to: -40, when: "About 50 BCE", guess: true, text: "This worn leather scroll still has parts of Hannah’s story and her song.", cites: ["4qsama|1 Sam 1:22-24"] }
+      - { title: "The Biblical Antiquities", from: 50, to: 100, when: "About the 1st century CE", guess: true, works: [biblical-antiquities], text: "An unknown Jewish writer retells the Bible and gives Hannah far more to say.", cites: ["pseudo-philo|50.4-5"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "A Jewish historian explains the story to Roman readers.", cites: ["josephus-antiquities|5.10.2"] }
+  - id: christians
+    voice: christian
+    name: "The first Christians"
+    when: "About 80–200 CE"
+    line: "They tell the births of Jesus and of his mother Mary in words borrowed from Hannah’s story."
+    works: [protevangelium]
+    entries:
+      - { title: "The Gospel of Luke", from: 80, to: 100, when: "About 80–100 CE", guess: true, text: "One of the four books about the life of Jesus. In it Mary sings a song much like Hannah’s.", cites: ["luke|Luke 1:46-55"] }
+      - { title: "The Protevangelium of James", from: 140, to: 180, when: "About 150 CE", guess: true, works: [protevangelium], text: "A book about Mary’s own birth. It is not in the Bible, but it was widely read.", cites: ["protevangelium|1-3"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "Jewish teachers whose discussions fill the Talmud, and Rashi, a French rabbi who explained the Bible in short notes. They learn how to pray from Hannah."
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "Several pages on prayer go through Hannah’s words one at a time.", cites: ["talmud-bavli|Berakhot 31a:24"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "He collects what earlier rabbis said about Hannah’s seven children and Samuel’s name.", cites: ["rashi|I Samuel 2:5"] }
+  - id: islamic
+    voice: islamic
+    name: "The Qur’an and Ibn Kathir"
+    when: "About 610–1373 CE"
+    line: "The holy book of Islam tells of a woman who gives her unborn child to God. She is the mother of Mary. Ibn Kathir, a scholar in Damascus, says that her name was Hannah."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "A woman makes a vow about her child, and the child is a girl.", cites: ["quran|Q 3:35-37"] }
+      - { title: "Ibn Kathir", from: 1340, to: 1373, when: "Before 1373 CE", guess: true, text: "He explains the Qur’an with the help of older reports. One of them tells how Samuel was born.", cites: ["ibn-kathir|on Q 2:246"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They compare the old copies of the story, dig at Shiloh, and ask what older pieces the writers used."
+    entries:
+      - { title: "Digging at Shiloh, reading the scrolls", from: 1920, to: 2025, when: "From the 1920s until now", text: "The hill has been dug several times. The scroll of Samuel was found in 1952.", cites: [finkelstein-1993-shiloh, mccarter-1980] }
+scenes:
+  - title: The yearly journey
+    text: "Elkanah has two wives. Peninnah has children, and Hannah has none. Every year the family walks to Shiloh, where Israel worships God, to offer an animal and share the meat. Every year Peninnah torments Hannah there, until Hannah cries and cannot eat. Elkanah loves her. “Why do you weep?” he asks. “Am I not better to you than ten sons?” The Bible does not record an answer."
+    place: shiloh
+    where: "Shiloh, a town in the hills north of Jerusalem. Israel’s house of God stood there before there was a Temple."
+    cites: ["1sam|1 Sam 1:1-8"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: A man without a son, works: [ugaritic-tablets], text: "A poem from Ugarit, a city on the coast of Syria, starts the same way. Danel is a good man who has no son. For six days he brings food and drink to the gods in a holy place, and lies down there. On the seventh day someone in heaven notices him.", cites: ["ugaritic-texts|KTU 1.17"], matters: "The poem is hundreds of years older than the Bible’s story. In it the father prays. In the Bible the mother does." }
+      - { voice: jewish, teller: early-jewish, title: A dry tree, works: [biblical-antiquities, josephus], text: "The Biblical Antiquities, a Jewish retelling from about the 1st century CE, lets us hear Peninnah. What good is your husband’s love, she asks Hannah, if you are “a dry tree”? He will love me, because he likes to see my sons around him. Josephus, a Jewish historian, has no cruel words at all. Hannah cries because she sees the children sitting around their mother.", cites: ["pseudo-philo|50.1-2", "josephus-antiquities|5.10.2"], matters: "The Bible says that Peninnah hurts Hannah, but not how. Each writer fills the gap." }
+      - { voice: christian, teller: christians, title: The parents of Mary, works: [protevangelium], text: "An early Christian book tells of Joachim and Anna, the parents of Jesus’ mother Mary. “Anna” is the Greek form of “Hannah.” Joachim brings his gifts to God, but a man stops him: he has no children, so he may not go first. Anna’s own servant tells her that God has shut her womb.", cites: ["protevangelium|1-3"], matters: "The Bible never names Mary’s parents. This writer used Hannah’s story to tell theirs." }
+      - { voice: jewish, teller: rabbis, title: Did Peninnah mean well?, text: "Rabbi Levi, a teacher quoted in the Talmud, defends Peninnah. She upset Hannah on purpose, he says, so that Hannah would pray. She did it for the sake of heaven.", cites: ["talmud-bavli|Bava Batra 16a:9"], matters: "Rashi passes on a harder view. In it Peninnah is punished, and loses her own children as Hannah’s are born.", more: { about: "Peninnah’s children", telling: ["Hannah’s song says that a childless woman has had seven children, and a mother of many is left alone. Rashi says that this is about the two wives.", "Peninnah had ten children. Each time Hannah had one, Peninnah buried two. When Hannah was expecting again, Peninnah fell at her feet and begged. Hannah prayed for her, and the last two lived."], cites: ["rashi|I Samuel 2:5"] } }
+      - { voice: islamic, teller: islamic, title: The last mother of the prophets, text: "Ibn Kathir, who explained the Qur’an, passes on a different beginning. An enemy king has beaten Israel and taken its holy chest, the ark. The family that gave Israel its prophets is almost gone. One woman is left. Her husband has been killed, and she is pregnant. The people keep her in a house, and hope for a boy.", cites: ["ibn-kathir|on Q 2:246"], matters: "Here the whole people is waiting for the child, and not only his mother." }
+      - { voice: scholars, teller: scholars, title: What was found at Shiloh, text: "The hill of Shiloh was dug in the 1980s. Israel Finkelstein, who led the work, found storerooms full of large jars from the 1000s BCE. He thinks that people from many villages brought food to a shared holy place here. No trace of the house of God itself was found. The top of the hill is worn down to bare rock.", cites: [finkelstein-1993-shiloh], matters: "The finds fit a town that people visited. They cannot show who the visitors were." }
+  - title: A prayer without a sound
+    text: "Hannah gets up from the meal and goes to pray, crying. She makes a vow, a promise to God. If he gives her a son, she will give the boy to God for his whole life, and his hair will never be cut. Her lips move, but nobody can hear her. Eli, the priest, is watching. He thinks she is drunk, and tells her to stop. No, she says, I have been pouring out my heart to God. Eli blesses her, and she eats again."
+    place: shiloh
+    where: "The door of the house of God at Shiloh, where Eli has his seat."
+    cites: ["1sam|1 Sam 1:9-18"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: One god asks another, works: [ugaritic-tablets], text: "In the poem from Ugarit, the storm god Baal takes pity on Danel, the man without a son. Baal does not give a child himself. He goes to El, the father of the gods, and asks him to bless Danel. El does. Danel laughs, and goes home to his wife.", cites: ["ugaritic-texts|KTU 1.17"], matters: "In Ugarit a god speaks up for the man who prays. In the Bible Hannah speaks for herself, to the only God there is in the story." }
+      - { voice: jewish, teller: early-jewish, title: Who called her drunk?, works: [septuagint, biblical-antiquities], text: "In the Greek Bible it is not Eli who scolds Hannah. His servant does. Hannah’s promise is longer there too: the boy will never drink wine. In the Biblical Antiquities, a Jewish retelling, Hannah has a reason to whisper. If God says no, Peninnah will ask her, “Where is your God?”", cites: ["septuagint|1 Sam 1:11", "septuagint|1 Sam 1:14", "pseudo-philo|50.4-5"], matters: "The Greek version is kinder to the old priest. We cannot tell whether a translator changed it or had a different Hebrew copy." }
+      - { voice: christian, teller: christians, title: A nest in the tree, works: [protevangelium], text: "Anna, who will be the mother of Mary, sits under a laurel tree in her garden. She sees a sparrow’s nest, and cries: even the birds have young. An angel tells her that she will have a child. Boy or girl, Anna answers, I will give it to God, to serve him all its life.", cites: ["protevangelium|1-3", "protevangelium|4"], matters: "Hannah asks for a son. Anna says that a daughter would be given to God too." }
+      - { voice: jewish, teller: rabbis, title: How to pray, text: "The rabbis learn the rules of prayer from this scene. She spoke in her heart: so mean what you say. Her lips moved: so say the words. Her voice was not heard: so do not shout. And she answers Eli back. In the Talmud she tells him that God’s spirit is not with him, if he can judge her so wrongly.", cites: ["talmud-bavli|Berakhot 31a:24", "talmud-bavli|Berakhot 31b:1", "talmud-bavli|Berakhot 31b:2"], matters: "Many Jews still say the main prayer of each service this way, standing, in a whisper.", more: { about: "Hannah argues with God", telling: ["Hannah calls God “Lord of Hosts,” which means the lord of heaven’s armies. Rabbi Elazar says that nobody had ever called him that before. The rabbis think she was making a point. You have made so many armies, she says. Is it so hard to give me one son?", "They compare her to a poor man at a king’s feast. He asks at the door for one slice of bread, and nobody listens. So he pushes his way in to the king. From this whole feast, he asks, can you not give me one slice?", "The rabbis also say that Eli’s blessing teaches something. A person who suspects someone wrongly must make peace, and even bless them."], cites: ["talmud-bavli|Berakhot 31b:5", "talmud-bavli|Berakhot 31b:6", "talmud-bavli|Berakhot 31b:8"] } }
+      - { voice: islamic, teller: islamic, title: What is in my womb, text: "In the Qur’an a woman prays: “My Lord! I have vowed unto Thee that which is in my belly as a consecrated (offering).” She is the wife of a man named ‘Imran, and she is already pregnant. Ibn Kathir says that her name was Hannah. She had no children, until she saw a bird feeding its chick and prayed for a child.", cites: ["quran|Q 3:35-37", "ibn-kathir|on Q 3:35"], matters: "She is not Samuel’s mother. Her child will be Mary, the mother of Jesus, whom the Qur’an honors." }
+    brief:
+      - { teller: scholars, text: "Scholars mostly work on the different old copies of this scene. They ask which words stood in the first one.", cites: [mccarter-1980] }
+  - title: The boy she gives back
+    text: "Hannah has a son. She names him Samuel, because “I asked the LORD for him.” She stays at home until he no longer needs her milk. Then she takes him to Shiloh, with an offering, and brings him to Eli. “For this child I prayed,” she says. He now belongs to God for as long as he lives. She leaves him there. Each year she makes him a little robe and brings it to him. Later she has three more sons and two daughters."
+    place: shiloh
+    where: "Shiloh again, some years later."
+    cites: ["1sam|1 Sam 1:19-28", "1sam|1 Sam 2:18-21"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: What a son is for, works: [ugaritic-tablets], text: "The poem from Ugarit has a list of what a good son does. He sets up a stone for his father’s ancestors. He mends the roof when it leaks. He holds his father’s arm when he is drunk. Danel wants a son who will stay beside him and do all this.", cites: ["ugaritic-texts|KTU 1.17", majewski-2023], matters: "Children cared for old parents. The list helps us see what Hannah gives up when she leaves her only son at Shiloh." }
+      - { voice: jewish, teller: early-jewish, title: Extra words in a scroll, text: "A scroll of Samuel was found in a cave by the Dead Sea. In it Hannah says one thing more: her son will be a Nazirite forever. A Nazirite is a person promised to God, who drinks no wine and does not cut his hair. She also brings one bull to Shiloh. The Hebrew Bible used today says three.", cites: ["4qsama|1 Sam 1:22-24", "1sam|1 Sam 1:24", "num|Num 6:2-5"], matters: "The Greek Bible has one calf too. So the scroll and the Greek may keep an older wording." }
+      - { voice: christian, teller: christians, title: Three years old, works: [protevangelium], text: "Anna has a girl, and names her Mary. When she is two, her father wants to take her to the Temple, as they promised. Anna asks to wait one more year, so that the child will not look for her parents. At three, Mary is set down on a step of the altar. She dances, and everyone loves her.", cites: ["protevangelium|5-6", "protevangelium|7"], matters: "Many churches keep a yearly feast for the day Mary was brought to the Temple. The story comes from this book, and not from the Bible." }
+      - { voice: jewish, teller: rabbis, title: A son who does not stand out, text: "What kind of son did Hannah ask for? The Hebrew words are unusual, so the rabbis have several answers. One says a son as great as Moses and Aaron. Another says an ordinary boy: not too tall or too short, not too clever or too foolish. That way people would not stare at him.", cites: ["talmud-bavli|Berakhot 31b:17", "talmud-bavli|Berakhot 31b:18"], matters: "Both answers come from the same few words in her prayer.", more: { about: "The day Samuel corrected Eli", telling: ["The Talmud says that Samuel spoke up on his first day at Shiloh. People were looking for a priest to kill the animal they had brought. Samuel said that anyone may do that part. He was right.", "But he had given a ruling in front of his teacher, Eli. By the rabbis’ rules that was a serious offense, and Eli wanted him punished with death. He offered to pray for a better son. Hannah cried out: “For this child I prayed.” It was this one she wanted."], cites: ["talmud-bavli|Berakhot 31b:20", "talmud-bavli|Berakhot 31b:21", "talmud-bavli|Berakhot 31b:22"] } }
+      - { voice: islamic, teller: islamic, title: It is a girl, text: "In the Qur’an, the wife of ‘Imran is surprised. “My Lord! Lo! I am delivered of a female.” She has promised her child to God’s service, and a boy was expected. She names the girl Mary. God accepts her. She grows up in the holy place, cared for by the prophet Zachariah, and food comes to her from God.", cites: ["quran|Q 3:35-37"], matters: "Ibn Kathir also knows Samuel’s birth. He says that the name means “Allah has heard my pleas.”" }
+      - { voice: scholars, teller: scholars, title: Whose name is it?, theory: "A story moved from one man to another", text: "Hannah says she “asked” for her son. In Hebrew “asked for” is sha’ul, and that is exactly the name of Saul, Israel’s first king. When she gives the boy to God, the text uses that very word. So some scholars think this was once the story of Saul’s birth, and was moved to Samuel.", cites: ["1sam|1 Sam 1:20", "1sam|1 Sam 1:28", mccarter-1980], matters: "Others answer that Bible names are often explained by a word that only sounds a little alike. No copy of the story has Saul in it." }
+  - title: Hannah’s song
+    text: "Before she goes home, Hannah sings. God turns things upside down, she says. The bows of strong men break, and those who stumbled are given strength. The full must work for bread, and the hungry have enough. The childless woman has seven children. God lifts the poor out of the dust, and seats them with princes. The song ends with a prayer that God will give strength to his king."
+    place: shiloh
+    where: "Still at Shiloh, on the day she leaves her son."
+    cites: ["1sam|1 Sam 2:1-10"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: A longer song, works: [septuagint], text: "The Greek Bible adds several lines. Clever people should not boast that they are clever, or strong people that they are strong, or rich people that they are rich. Boast only that you know God, and do what is right. The scroll of Samuel found by the Dead Sea has extra lines too. One says that God gives what is asked to a person who makes a vow.", cites: ["septuagint|1 Sam 2:9-10", "4qsama|1 Sam 2:9-10"], matters: "Lines much like the ones about boasting stand in the Book of Jeremiah. A copyist may have liked them and added them here." }
+      - { voice: christian, teller: christians, title: Mary sings it again, text: "In the Gospel of Luke, a book about the life of Jesus, his mother Mary is pregnant. She sings that God has pulled rulers from their thrones and lifted up humble people. He has filled the hungry, and sent the rich away with nothing. The ideas come in almost the same order as in Hannah’s song.", cites: ["luke|Luke 1:46-55"], matters: "Christians have sung Mary’s song in evening prayer for well over a thousand years. It is often called the Magnificat, its first word in Latin." }
+      - { voice: jewish, teller: rabbis, title: A prophetess, text: "The rabbis count seven women in the Bible as prophets, and Hannah is one. Her song says that God has lifted up her “horn.” She did not say “flask.” Two later kings, David and Solomon, had oil poured on them from a horn, and their family stayed on the throne. Two others, Saul and Jehu, had it from a flask, and theirs did not.", cites: ["talmud-bavli|Megillah 14a:13", "talmud-bavli|Megillah 14a:18"], matters: "So for the rabbis the king in her song is no mistake. She saw the future.", more: { about: "A story for the New Year", telling: ["The Talmud says that God remembered Hannah on Rosh Hashanah, the Jewish New Year. He remembered two other childless women on that day: Sarah, the wife of Abraham, and Rachel, the wife of Jacob.", "That is why her story is read aloud in synagogues on the first day of the festival, and has been since the time of the Talmud."], cites: ["talmud-bavli|Rosh Hashanah 11a:2", "talmud-bavli|Megillah 31a:9"] } }
+      - { voice: scholars, teller: scholars, title: A song older than the scene, theory: "An older song put in her mouth", text: "The song has bows, enemies and a king, but Israel has no king yet. It says nothing about giving a child away. So many scholars, among them the American P. Kyle McCarter, think it was first a song for a king. A writer put it here because of the line about the childless woman.", cites: [mccarter-1980, "1sam|1 Sam 2:1-10"], matters: "At this place it does a new job. It tells readers what the whole book will be about: the weak lifted up, and the strong brought down." }
+    brief:
+      - { teller: neighbors, text: "Danel is glad when he hears that he will have a son, but the poem has no song like this." }
+      - { teller: islamic, text: "The Qur’an gives the mother of Mary a prayer, but no song." }
+  - title: The sons of Eli
+    text: "Eli’s two sons, Hophni and Phinehas, are priests at Shiloh. They take the best meat from people’s offerings, by force if they must. They also sleep with the women who serve at the door of the holy place. Eli scolds them, but they do not listen. A man of God comes with a warning: both sons will die on one day, and the family will lose its place. Meanwhile the boy Samuel grows up, and God and people are pleased with him."
+    place: shiloh
+    where: "The house of God at Shiloh, where the family of Eli is in charge."
+    cites: ["1sam|1 Sam 2:12-17", "1sam|1 Sam 2:22-26", "1sam|1 Sam 2:27-36"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Force and bribes, works: [josephus, septuagint], text: "Josephus, a Jewish historian writing for Romans, does not soften this. The priests raped some of the women who came to worship, he says, and won over others with gifts. The whole people suffered under them. But the oldest Greek copies, and the Dead Sea scroll of Samuel, do not have the line about the women at all.", cites: ["josephus-antiquities|5.10.1", mccarter-1980], matters: "Perhaps the line was added to the Hebrew later. Perhaps someone was ashamed of it and left it out." }
+      - { voice: jewish, teller: rabbis, title: Did they really do it?, text: "Rabbi Yonatan, quoted in the Talmud, says that whoever thinks the sons of Eli sinned with the women is mistaken. They were lazy. Women came to Shiloh after giving birth, with two doves to offer. The priests made them wait, and so kept them from going home to their husbands. The Bible blames them as if they had done worse.", cites: ["talmud-bavli|Shabbat 55b:12", "talmud-bavli|Shabbat 55b:13"], matters: "Not all the rabbis agree. Another page says that Shiloh was destroyed for two reasons: sexual sins, and disrespect for the offerings.", more: { about: "Why Shiloh fell", telling: ["The rabbis ask why each of God’s houses was destroyed. For Shiloh they point to this chapter. The priests abused the women, and they treated the offerings as their own food."], cites: ["talmud-bavli|Yoma 9a:6"] } }
+      - { voice: scholars, teller: scholars, title: A warning written later, theory: "A later addition", text: "The man of God says that God will choose a faithful priest instead of Eli’s family. Much later King Solomon sends away the last important priest of that family, and the Bible says this warning has come true. So many scholars, among them P. Kyle McCarter, think the speech was written after it happened. It explains why a different family served in the Temple.", cites: ["1sam|1 Sam 2:35", "1kgs|1 Kgs 2:27", mccarter-1980], matters: "Two other scholars, Patrick Miller and J. J. M. Roberts, disagree. They think an early form of the warning belonged to the old story of the ark, which comes next.", more: { about: "Where the ark story begins", telling: ["In the next chapters Israel’s holy chest, the ark, is lost in battle, and both sons die. But those chapters do not say why God is angry.", "Miller and Roberts think that the reason is here. For them, the crimes of the sons and the warning to Eli were once the opening of the ark story. The chapters about the boy Samuel were woven in later."], cites: [miller-roberts-1977] } }
+    brief:
+      - { teller: neighbors, text: "The poem from Ugarit has no bad priests in it." }
+      - { teller: christians, text: "The New Testament never mentions the sons of Eli." }
+      - { teller: islamic, text: "The Qur’an does not mention Eli or his sons." }
+  - title: A voice in the night
+    text: "Samuel is asleep in the house of God. Someone calls his name. He runs to Eli, but Eli did not call. It happens three times, and then Eli understands that it is God. He tells the boy what to answer: “Speak, for your servant is listening.” God says that Eli’s family will be punished for what the sons did. In the morning Samuel is afraid to tell Eli. Eli makes him say everything, and accepts it. Soon all Israel knows that Samuel is a prophet."
+    place: shiloh
+    where: "Inside the house of God at Shiloh, where a lamp burns at night beside the ark."
+    cites: ["1sam|1 Sam 3:1-18", "1sam|1 Sam 3:19-21"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: The voices he knew, works: [biblical-antiquities, josephus], text: "The Biblical Antiquities, an old Jewish retelling, says that Samuel was eight. God did not want to frighten him, so he spoke like a human being. The first call sounded like Eli. The second sounded like Samuel’s father. Only then did God speak as God. Josephus, a Jewish historian, says that Samuel was twelve.", cites: ["pseudo-philo|53.1-5", "josephus-antiquities|5.10.4"], matters: "This explains why the boy runs to Eli. In the Bible he simply does not know God’s voice yet." }
+      - { voice: christian, teller: christians, title: Another boy in God’s house, text: "The Gospel of Luke has one story about Jesus as a boy. He is twelve. His parents travel to Jerusalem every year for a festival, and once he stays behind in the Temple, talking with the teachers. The story ends by saying that Jesus grew in favor with God and people. The Bible says almost the same about Samuel.", cites: ["luke|Luke 2:41-52", "1sam|1 Sam 2:26"], matters: "Luke does not name Samuel here. Readers who knew the older story could hear it behind this one." }
+      - { voice: jewish, teller: rabbis, title: God comes to him, text: "The Bible says that God “came and stood” by Samuel. The rabbis compare this with Moses, the greatest prophet, who had to go to God’s tent to hear him. Why did God go to Samuel? Because Samuel later walked from town to town to judge the people. He did not make them come to him, so God came to him.", cites: ["1sam|1 Sam 3:10", "1sam|1 Sam 7:16", "exodus-rabbah|16:4"], matters: "The rabbis were also puzzled that a boy slept in God’s house. The Talmud says that only the lamp was inside, and that Samuel lay outside.", more: { about: "Where Samuel slept", telling: ["The Hebrew can be read to say that Samuel was lying down in the Temple of the LORD. By the rabbis’ rules nobody might even sit there, except kings of David’s family.", "So the Talmud reads the sentence in two parts. The lamp of God had not gone out in the Temple. And Samuel was lying down, in his own place."], cites: ["talmud-bavli|Kiddushin 78b:2", "1sam|1 Sam 3:3"] } }
+    brief:
+      - { teller: neighbors, text: "Nobody calls Danel’s son to be a prophet. He grows up to be a hunter, and a goddess has him killed.", cites: ["ugaritic-texts|the story of Aqhat"] }
+      - { teller: islamic, text: "The Qur’an speaks of a prophet who chose a king for Israel after Moses. It does not name him or tell how God called him. Ibn Kathir says that he was Samuel.", cites: ["quran|Q 2:246", "ibn-kathir|on Q 2:246"] }
+      - { teller: scholars, text: "Scholars notice that Samuel now disappears. The next three chapters, about the war and the ark, do not mention him.", cites: [mccarter-1980] }
+retellings:
+  - voice: jewish
+    title: The teacher of prayer
+    same: "The vow, the silent prayer, Eli’s mistake and the gift of the boy are all there."
+    different: "Hannah argues with Eli, and even with God, and she is right. Her whisper becomes the model for how Jews pray. Her song is a prophecy."
+    cites: ["talmud-bavli|Berakhot 31a:24", "talmud-bavli|Berakhot 31b:8", "talmud-bavli|Megillah 14a:13"]
+  - voice: christian
+    title: Mary and her mother
+    same: "A woman is given a child by God, and sings that he lifts up the poor."
+    different: "The story is moved to a new family. Mary sings Hannah’s ideas, and her mother Anna has Hannah’s name and makes Hannah’s promise. Her child is a daughter."
+    cites: ["luke|Luke 1:46-55", "protevangelium|4"]
+  - voice: islamic
+    title: The mother of Mary
+    same: "A mother promises her child to God, and the child grows up in God’s house."
+    different: "The mother in the Qur’an is Mary’s. She makes the promise when she is already pregnant. She does not say that she wants a boy, but she is surprised by a girl."
+    cites: ["quran|Q 3:35-37", "ibn-kathir|on Q 3:35"]
+  - voice: neighbors
+    from: Ugarit
+    title: Danel’s son
+    same: "A good person has no son, spends days in a holy place, and is given one by a god."
+    different: "Danel, the father, does the asking. He wants a son for his own house. He makes no promise to give the boy away."
+    cites: ["ugaritic-texts|KTU 1.17", majewski-2023]
+  - voice: scholars
+    title: An opening for a book about kings
+    same: "They read the same three chapters, in Hebrew, in Greek and in a scroll."
+    different: "They see older pieces: a royal song, a play on the name of Saul, and a warning about priests. Together these lead the reader toward the first kings."
+    cites: [mccarter-1980]
+compare:
+  texts:
+    - { voice: torah, name: "The Hebrew Bible" }
+    - { voice: jewish, name: "The Biblical Antiquities" }
+    - { voice: christian, name: "The Protevangelium of James" }
+    - { voice: islamic, name: "The Qur’an" }
+  rows:
+    - label: Who prays
+      cells:
+        - { text: "Hannah, the wife of Elkanah.", cites: ["1sam|1 Sam 1:9-18"] }
+        - { text: "Hannah. All the people have prayed too.", cites: ["pseudo-philo|51.2-3"] }
+        - { text: "Anna, the wife of Joachim.", cites: ["protevangelium|1-3"] }
+        - { text: "The wife of ‘Imran. The Qur’an does not name her.", cites: ["quran|Q 3:35-37"] }
+    - label: What she promises
+      cells:
+        - { text: "A son, for his whole life. His hair will not be cut.", cites: ["1sam|1 Sam 1:11"] }
+        - { text: "She asks in silence. God had already promised the child to Israel.", cites: ["pseudo-philo|49.8", "pseudo-philo|50.4-5"] }
+        - { text: "A child, boy or girl, to serve God for life.", cites: ["protevangelium|4"] }
+        - { text: "The child in her womb, set apart for God.", cites: ["quran|Q 3:35-37"] }
+    - label: Who is born
+      cells:
+        - { text: "Samuel.", cites: ["1sam|1 Sam 1:20"] }
+        - { text: "Samuel, a light for the nation.", cites: ["pseudo-philo|51.7"] }
+        - { text: "Mary, the mother of Jesus.", cites: ["protevangelium|5-6"] }
+        - { text: "Mary, the mother of Jesus.", cites: ["quran|Q 3:35-37"] }
+    - label: When the child leaves home
+      cells:
+        - { text: "When he no longer needs milk. It gives no age.", cites: ["1sam|1 Sam 1:24"] }
+        - { text: "After he no longer needs milk. The people go along with music.", cites: ["pseudo-philo|51.7"] }
+        - { text: "At three.", cites: ["protevangelium|7"] }
+        - { text: "It does not say.", cites: ["quran|Q 3:35-37"] }
+fuller:
+  teller: early-jewish
+  voice: jewish
+  title: "Hannah in the Biblical Antiquities"
+  intro: "An unknown Jewish writer of about the 1st century CE retold the Bible from Adam to King Saul. The book survives only in Latin. In it Hannah’s child is not only an answer to her prayer. God has promised him to the whole people."
+  parts:
+    - { title: "A people without a leader", text: "Israel needs someone to lead it, and asks God whom to choose. God answers that none of Peninnah’s sons will be prince. The leader will be the son of the woman who has no children. He will be a prophet, and God will love him as he loved Isaac.", cites: ["pseudo-philo|49.8"] }
+    - { title: "The daily insult", text: "Peninnah mocks Hannah every day. A wife is not really loved, she says, however beautiful she is, until her husband sees her children. Hannah answers in her own heart. A woman is not rich because she has many sons. She is rich if she is full of God’s will.", cites: ["pseudo-philo|50.1-2", "pseudo-philo|50.4-5"] }
+    - { title: "What Eli keeps to himself", text: "Eli takes her for a drunk woman. “I am drunken with sorrow,” she says, “and have drunk the cup of my weeping.” He tells her that her prayer has been heard. He knows more: a prophet will be born to her. But he does not tell her.", cites: ["pseudo-philo|50.6-8"] }
+    - { title: "A mother to twelve tribes", text: "When she brings the boy, Eli says that she did not pray alone. The people asked for this child too. Her milk will be a fountain for all twelve tribes of Israel. Hannah sings, and calls the nations to listen. The people set Samuel before God, pour oil on him, and dance.", cites: ["pseudo-philo|51.2-3", "pseudo-philo|51.7"] }
+    - { title: "The hard message", text: "Eli’s sons put off changing their lives. “When we grow old, then will we repent,” they say. At night God speaks to Samuel, in voices that will not frighten a child. The message is about the man who brought him up. Eli tells him to hide nothing. Before you were born, he says, God promised Israel that you would be a prophet.", cites: ["pseudo-philo|52.4", "pseudo-philo|53.1-5", "pseudo-philo|53.12"] }
+debates:
+  - question: "Was this once the story of King Saul’s birth?"
+    short: "Hannah explains Samuel’s name with a word that is really Saul’s name."
+    sides:
+      - { voice: scholars, teller: scholars, title: "Yes, it was moved to Samuel", text: "The word “ask” comes again and again, and once it is exactly the name Saul. People who admired Samuel may have taken a story about the king and given it to the prophet.", cites: ["1sam|1 Sam 1:28", mccarter-1980] }
+      - { voice: scholars, teller: scholars, title: "No, it is a play on words", text: "Bible writers explain names loosely. The writer may want us to think of Saul here, because Samuel will one day make him king. That does not mean the story was ever about him.", cites: ["1sam|1 Sam 1:20", "1sam|1 Sam 10:1"] }
+      - { voice: jewish, teller: rabbis, title: "The name fits Samuel", text: "Rashi hears two parts in it. The end, “el,” means God. The rest reminds him of “I asked.” Together they say: I asked God for him.", cites: ["rashi|I Samuel 1:20"] }
+  - question: "Who first sang Hannah’s song?"
+    short: "The song prays for a king, at a time when Israel has none."
+    sides:
+      - { voice: scholars, teller: scholars, title: "Singers at a king’s court", text: "It is a song of victory. It fits a king who has beaten his enemies better than a mother who leaves her child. A writer chose it for her because of one line.", cites: ["1sam|1 Sam 2:1-10", mccarter-1980] }
+      - { voice: jewish, teller: rabbis, title: "Hannah, who could see ahead", text: "Hannah was a prophet. She sang about kings who were not yet born, and one of them would be made king by her own son.", cites: ["talmud-bavli|Megillah 14a:13", "talmud-bavli|Megillah 14a:18"] }
+remember:
+  - "Hannah asks God for a son, and keeps her promise to give him back."
+  - "The rabbis learned from her silent prayer how to pray, and Mary’s song in the Gospel of Luke repeats the ideas of hers."
+  - "Her son Samuel grows up at Shiloh, and becomes the prophet who will choose Israel’s first kings."
+check:
+  - { q: "Why does Eli think that Hannah is drunk?", a: "Her lips move, but he hears nothing. The Greek Bible says that his servant, and not Eli, told her to put away her wine." }
+  - { q: "What is unusual about the end of Hannah’s song?", a: "She prays for God’s king, but Israel has no king yet. Scholars think the song is older. The rabbis say she was a prophet." }
+  - { q: "Who is the mother with a vow in the Qur’an?", a: "The mother of Mary. The scholar Ibn Kathir says that her name was Hannah." }
+next: "The warning about Eli’s sons comes true. Israel loses a battle, and with it the holiest thing it has."

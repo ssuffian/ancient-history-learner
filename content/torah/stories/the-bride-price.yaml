@@ -1,0 +1,268 @@
+id: the-bride-price
+title: The Bride Price
+order: 102
+group: later
+status: ready
+reference: 1 Samuel 18–19
+line: "King Saul offers David his daughter at a price meant to kill him, and the daughter saves David’s life."
+who:
+  - { person: michal, name: Michal, role: "King Saul’s younger daughter. She loves David." }
+  - { person: david, name: David, role: "The shepherd who killed the giant Goliath. Now he is a soldier, and everyone’s favorite." }
+  - { person: saul, name: Saul, role: "The first king of Israel. He is afraid that David will take his place." }
+  - { person: merab, name: Merab, role: "Saul’s elder daughter, who is offered to David first." }
+  - { person: jonathan, name: Jonathan, role: "Saul’s son, and David’s closest friend." }
+  - { person: samuel, name: Samuel, role: "The old prophet who chose Saul as king, and later chose David." }
+  - { name: Paltiel, role: "The man Saul gives Michal to after David has fled. He is also called Palti." }
+places: [gibeah, ramah, jerusalem]
+torahTime:
+  label: In the reign of King Saul
+  basis: stated
+  text: "The Bible gives no year. It places these events soon after the fight with Goliath, while Saul is king and David is one of his officers."
+  cites: ["1sam|1 Sam 18:5", "1sam|1 Sam 18:12-16"]
+history:
+  status: debated
+  label: If it happened, about 1000 BCE
+  text: "Nothing outside the Bible mentions Michal or her marriage. Most historians think that David was a real king. A marriage to the daughter of the king before him is the kind of thing that happened. Nobody can check the details."
+  cites: [finkelstein-silberman-2006, mccarter-1980]
+  windows:
+    - { label: Armies did count the dead this way, text: "Two Egyptian kings, about 1208 and 1180 BCE, had it written on temple walls that their soldiers cut parts from the bodies of enemies. Scribes counted them. So the strange price in this story fits the ancient world.", cites: ["merneptah-karnak|the triumph", "medinet-habu|the counting"] }
+    - { label: The Philistines were real, text: "They appear on the same Egyptian temple walls, as people who came by sea about 1175 BCE. They settled on the coast, just west of Israel.", cites: [medinet-habu] }
+    - { label: David’s family was real, text: "A stone from Tel Dan, in the far north of Israel, was carved in the 800s BCE for an enemy king. It mentions the “House of David.”", cites: [tel-dan-stele] }
+written:
+  label: Probably between about 700 and 550 BCE
+  short: "The books of Samuel were put together from older stories, hundreds of years after David. The story of the marriage reached us in a longer form and a shorter one."
+  settings:
+    - { voice: scholars, title: "To defend David (perhaps early)", text: "David took the throne that had belonged to Saul’s family. Some scholars think an early writer wanted to show that he did nothing wrong. In this story Saul makes every plan against him, and Saul’s own children take David’s side.", cites: [mccarter-1980, "1sam|1 Sam 19:4-5"] }
+    - { voice: scholars, title: "At the court of David’s family (about 700–600 BCE)", text: "Kings from David’s family still ruled in Jerusalem. The marriage gave them a tie to Israel’s first king as well.", cites: [finkelstein-silberman-2006, mccarter-1984] }
+    - { voice: jewish, title: "Samuel and two other prophets (about 1000 BCE)", text: "In Jewish tradition the prophet Samuel began the book that has his name. The prophets Gad and Nathan finished it after he died.", cites: ["talmud-bavli|Bava Batra 14b", "talmud-bavli|Bava Batra 15a:8"] }
+  clues:
+    - { title: One daughter or two, text: "The oldest Greek copies tell only of Michal. The Hebrew has Merab offered first.", cites: ["septuagint|1 Sam 18:12-20", "1sam|1 Sam 18:17-19"] }
+    - { title: Saul throws his spear twice, text: "It happens in chapter 18 and again in chapter 19, in nearly the same words. The oldest Greek copies have it only once.", cites: ["1sam|1 Sam 18:10-11", "1sam|1 Sam 19:9-10", "septuagint|1 Sam 18:6-8"] }
+    - { title: One saying explained twice, text: "People said, “Is Saul also among the prophets?” The book gives two different stories of how the saying began.", cites: ["1sam|1 Sam 10:10-12", "1sam|1 Sam 19:23-24"] }
+  caution: "Nobody has the older stories that the writers used, so nobody can say how much goes back to David’s own time."
+timeline:
+  line: "The marriage is set about 1000 BCE. The story as we have it was put together hundreds of years later."
+  band: { from: -700, to: -550, label: 1 Samuel is probably being put together }
+  set:
+    - { title: "The time of Saul and David", from: -1030, to: -970, when: "About 1000 BCE", voice: scholars, guess: true, text: "Historians count back from later kings whose dates are better known.", cites: [finkelstein-silberman-2006] }
+  written:
+    - { title: "Samuel, by tradition", from: -1010, to: -980, when: "About 1000 BCE", voice: jewish, text: "The Talmud, the great collection of the rabbis’ teaching, names Samuel as the writer.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Saul and David are joined into one long history.", cites: [mccarter-1980, finkelstein-silberman-2006] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Egypt’s war records"
+    when: "About 1208–1175 BCE"
+    line: "Kings of Egypt who had their victories carved on temple walls. They say nothing about David. They do show how armies of that age counted the enemies they had killed."
+    works: [egyptian-war-records]
+    entries:
+      - { title: "Merneptah’s wall at Karnak", from: -1210, to: -1203, when: "About 1208 BCE", guess: true, works: [egyptian-war-records], text: "King Merneptah lists the dead of a war with Libya, Egypt’s neighbor to the west.", cites: ["merneptah-karnak|the triumph"] }
+      - { title: "The temple of Ramesses III", from: -1182, to: -1170, when: "About 1180–1175 BCE", guess: true, works: [egyptian-war-records], text: "Carvings show scribes counting heaps of hands and other body parts before the king.", cites: ["medinet-habu|the counting"] }
+  - id: early-jewish
+    voice: jewish
+    name: "The Greek Bible and early Jewish retellings"
+    when: "About 200 BCE–150 CE"
+    line: "Jews in the Greek and Roman world, who translated the story into Greek and told it again. Among them are the historian Josephus and an unknown writer."
+    works: [septuagint, josephus, biblical-antiquities]
+    entries:
+      - { title: "The Greek translation", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "Its oldest copies tell a shorter story, with one daughter and a smaller number.", cites: ["septuagint|1 Sam 18:25-29"] }
+      - { title: "The Biblical Antiquities", from: 50, to: 150, when: "About the 1st century CE", guess: true, works: [biblical-antiquities], text: "An unknown Jewish writer retells the Bible, and says what Saul spoke when he prophesied.", cites: ["pseudo-philo|62:2"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "A Jewish historian tells the story to Roman readers, and changes the price.", cites: ["josephus-antiquities|6.10.2"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "Jewish teachers whose discussions fill the Talmud, and Rashi, who explained the Bible in short notes. Here they ask whether the marriage was legal, and what became of Michal."
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "Saul and David argue about the marriage like two lawyers.", cites: ["talmud-bavli|Sanhedrin 19b:7-9"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "He lived in France. He explains how Michal made the figure in the bed look real.", cites: ["rashi|I Samuel 19:13"] }
+  - id: islamic
+    voice: islamic
+    name: "Al-Tabari’s history"
+    when: "Finished about 915 CE"
+    line: "A Muslim scholar in Baghdad who collected what earlier teachers told. The Qur’an calls Saul Talut, and says only that David killed Goliath. Al-Tabari’s history tells what happened next."
+    works: [al-tabari-history]
+    entries:
+      - { title: "Al-Tabari’s History", from: 870, to: 915, when: "Finished about 915 CE", works: [al-tabari-history], text: "Talut tries to kill David in his bed, and finds something else there.", cites: ["tabari|Talut and David, the wineskin"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They compare the Hebrew and Greek copies, and ask what this marriage meant for the throne, and for Michal."
+    entries:
+      - { title: "The study of the story", from: 1850, to: 2025, when: "From the 1800s until now", text: "Newer studies look at Michal herself, and not only at the two kings.", cites: [mccarter-1980, exum-michal] }
+scenes:
+  - title: The first daughter
+    text: "King Saul is afraid of David. God is with David, and everyone loves him. Saul makes him an officer and sends him out to fight. Then he offers him his elder daughter, Merab. Only be brave for me, he says. But he is thinking: I will not touch him myself, let the Philistines do it. They are Israel’s enemies from the coast. David asks who he is to marry a king’s daughter. When the time comes, Merab is given to another man."
+    place: gibeah
+    where: "Gibeah, Saul’s home town, a little north of Jerusalem."
+    cites: ["1sam|1 Sam 18:12-19"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: No Merab at all, works: [septuagint], text: "In the oldest copies of the Greek Bible this offer is missing. Israel and Judah love David, and in the very next line Michal, the younger daughter, loves him too. Nobody promises him Merab, and nobody takes her away again.", cites: ["septuagint|1 Sam 18:12-20"], matters: "In the Hebrew, Saul breaks his word to David. In this shorter story he never gave it.", more: { about: "what else is missing here", telling: ["The Greek copies also leave out the first time that Saul throws his spear at David. In them, Saul becomes dangerous more slowly. First he is displeased, then afraid. Then he makes a plan with the Philistines.", "Josephus, a Jewish historian writing about 94 CE, does not mention Merab either. In his telling there is one daughter from the start, and she is in love."], cites: ["septuagint|1 Sam 18:6-8", "josephus-antiquities|6.10.2"] } }
+      - { voice: jewish, teller: rabbis, title: A debt instead of a wedding, text: "Before the fight with Goliath, people said that the king would give the winner riches and his daughter. So, the rabbis ask, was David not already married to Merab? In the Talmud, the great collection of their debates, Saul finds a way out. I owe you money, he says. A debt that I have not paid is not a wedding gift.", cites: ["1sam|1 Sam 17:25", "talmud-bavli|Sanhedrin 19b:6"], matters: "The Bible gives no reason for the broken promise. The rabbis give Saul a lawyer’s reason.", more: { about: "why this question worried them", telling: ["The law of the Torah does not let a man marry two sisters while both are alive. If David was already bound to Merab, he could not marry Michal.", "The rabbis had two answers. One teacher, Rabbi Yosei, says that David married Michal only after Merab died. Another, Rabbi Yehoshua ben Korcha, says that the promise about Merab had never been a real marriage."], cites: ["talmud-bavli|Sanhedrin 19b:4", "lev|Lev 18:18"] } }
+      - { voice: islamic, teller: islamic, title: A promise that was kept, works: [al-tabari-history], text: "In al-Tabari’s history, the king makes the promise himself. He is called Talut here, and he is the Bible’s Saul. Whoever kills Goliath will marry his daughter and share in ruling. David kills him, and Talut keeps his word. David marries her at once. There is no elder sister, no delay and no second price.", cites: ["tabari|Talut and David, the promise"], matters: "Talut begins as a fair king. His jealousy comes later, when he sees whom the people love." }
+      - { voice: scholars, teller: scholars, title: "Why offer a daughter?", text: "A man who married the king’s daughter became part of the king’s family. If the king’s sons died, he might even claim the throne. So this was a dangerous gift for Saul to offer. The Hebrew story gives the explanation: he did not expect David to live long enough.", cites: ["1sam|1 Sam 18:17", mccarter-1984, exum-michal], matters: "It also explains why the Bible returns to this marriage years later, when David is trying to become king." }
+    brief:
+      - { teller: neighbors, text: "Egypt’s records of war do not mention Saul’s family." }
+  - title: Michal loves David
+    text: "Saul’s younger daughter, Michal, loves David. Saul hears of it and is pleased. She can be the bait in his trap, he thinks. He tells his servants to talk to David. David says that he is poor, and that marrying a king’s daughter is no small thing. A man had to pay a bride price to the woman’s father. Saul answers that he wants no money. He wants the foreskins of a hundred Philistines. He is sure that David will die trying."
+    place: gibeah
+    where: "Still in Gibeah. The Philistines live a day’s walk or more to the west."
+    cites: ["1sam|1 Sam 18:20-25"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Six hundred heads, works: [josephus], text: "Josephus, a Jewish historian writing for Romans, changes the price. In his book Saul asks for six hundred heads. Saul adds a fine speech. To take money, he says, would be to sell his daughter. He only wants a brave son-in-law. Josephus tells us what Saul is really thinking: David will be killed, and by someone else.", cites: ["josephus-antiquities|6.10.2"], matters: "Josephus does not explain the change. Perhaps he thought that foreskins would shock his Roman readers.", more: { about: "Michal in love, as Josephus tells it", telling: ["Josephus says that she loved David so much that she could not hide it, and so her father found out.", "The Bible tells us that Michal loves David, twice. It never says that David loves her. Josephus does not say so either."], cites: ["josephus-antiquities|6.10.2", "1sam|1 Sam 18:20", "1sam|1 Sam 18:28"] } }
+      - { voice: scholars, teller: scholars, title: The only woman who is said to love, text: "The Hebrew Bible has many stories of men who love women. Michal is the only woman in all its stories of whom it says that she loves a man. J. Cheryl Exum, who studies women in the Bible, points out what comes next. We hear nothing about David’s feelings. He is pleased to become the king’s son-in-law.", cites: [exum-michal, "1sam|1 Sam 18:20", "1sam|1 Sam 18:26"], matters: "Michal’s love is the reason the plan can work. It is also the reason it fails.", more: { about: "what a bride price was", telling: ["In ancient Israel the groom’s side gave something valuable to the bride’s father. The Hebrew word is mohar. A law in the Book of Exodus treats it as the normal way to marry.", "It could also be paid with work. In the Book of Genesis, Jacob has no money, and works seven years for his uncle so that he can marry Rachel."], cites: ["exod|Exod 22:16-17", "gen|Gen 29:18-20"] } }
+    brief:
+      - { teller: neighbors, text: "Egypt’s records have no love story. But they help to explain the price, in the next scene." }
+      - { teller: rabbis, text: "They go straight to the price, and ask whether it could legally count as payment." }
+      - { teller: islamic, text: "Al-Tabari does not say what the daughter felt, and he gives her no name." }
+  - title: Two hundred
+    text: "David is glad to accept. He goes out with his men before the time is up. They kill two hundred Philistines, twice as many as the king asked for. David brings back the proof, and it is counted in front of Saul. Now Saul has to give him Michal as his wife. Saul sees that God is with David, and that his own daughter loves him. He is more afraid than ever. From that day on he is David’s enemy."
+    place: gibeah
+    where: "David goes down toward the Philistine plain and comes back to Gibeah."
+    cites: ["1sam|1 Sam 18:26-29"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Counting the dead in Egypt, works: [egyptian-war-records], text: "King Merneptah of Egypt beat an army from Libya about 1208 BCE. A wall in his temple says how the dead were counted. Soldiers cut the penis from each Libyan, and brought them home on donkeys. Some of the Libyans’ allies were circumcised. From them the Egyptians took a hand instead.", cites: ["merneptah-karnak|the triumph"], matters: "So Saul did not invent a mad idea. A king who wanted proof of enemy dead might really ask for something like this.", more: { about: "the Philistines on the same kind of wall", telling: ["About thirty years later another king, Ramesses III, had his wars carved on his temple at Medinet Habu in southern Egypt. In one picture, scribes count heaps of hands and a heap of penises in front of him. The text over it says “3,000 hands” and “3,000 foreskins.”", "The same temple shows a war with the Philistines, soon before they settled next to Israel.", "The Philistines did not circumcise their sons, and Israel did. The Bible often calls them “the uncircumcised.” So this proof showed that the dead men were not Israelites."], cites: ["medinet-habu|the counting", "1sam|1 Sam 17:26"] } }
+      - { voice: jewish, teller: early-jewish, title: Only one hundred, works: [septuagint], text: "In the oldest Greek copies David kills one hundred, exactly what the king asked. There is another small difference at the end. The Hebrew says that Michal loved David. The Greek says that all Israel loved him.", cites: ["septuagint|1 Sam 18:25-29"], matters: "In the Greek, Saul fears a man whom the whole country loves. In the Hebrew, he has also lost his own daughter.", more: { about: "which number the Bible itself remembers", telling: ["Years later David asks for Michal back. He says that he paid “a hundred foreskins of the Philistines” for her. That is the Hebrew text, and it agrees with the Greek number here.", "Josephus has his own number, and he keeps to it. When David asks for Michal back in his book, he speaks of the six hundred heads."], cites: ["2sam|2 Sam 3:14", "josephus-antiquities|7.1.4"] } }
+      - { voice: jewish, teller: rabbis, title: "What were they worth?", text: "By the rabbis’ law, a man must give a woman something of value to marry her. The smallest coin is enough. So the Talmud imagines Saul arguing that what David brought was worth nothing. David answers that it was worth something, if only as food for dogs and cats. Saul says there was no marriage. David says there was.", cites: ["talmud-bavli|Sanhedrin 19b:9"], matters: "It is a serious question with a serious result. Later Saul gives Michal to another man. Was she still David’s wife?" }
+      - { voice: scholars, teller: scholars, title: "How a number grows", theory: "The larger number came later", text: "Which number came first? Perhaps one hundred. The Greek copies have it, and so does David himself, years later in the Hebrew. Two hundred makes him even braver, so it is easy to see why someone would raise it. It is harder to see why someone would lower it.", cites: ["septuagint|1 Sam 18:25-29", "2sam|2 Sam 3:14"], matters: "The same thing seems to have happened to Goliath, who is shorter in the oldest copies." }
+    brief:
+      - { teller: islamic, text: "Al-Tabari has no bride price. David has already won the daughter by killing Goliath.", cites: ["tabari|Talut and David, the promise"] }
+  - title: The brother speaks up
+    text: "Saul tells his son Jonathan and all his servants to kill David. But Jonathan loves David. He tells him to hide, and then he talks to his father. David has never harmed you, he says. He risked his life for you. Why kill an innocent man for no reason? Saul listens, and swears that David will not die. For a time all is well. Then war comes and David wins again. A dark mood falls on Saul, and he throws his spear at David. David runs."
+    place: gibeah
+    where: "In and around Saul’s house at Gibeah."
+    cites: ["1sam|1 Sam 19:1-10"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Think of your daughter, works: [josephus], text: "Josephus, the Jewish historian, gives Jonathan a longer speech. He waits until his father is in a good mood. David freed you from the evil spirit, he says. He avenged us on our enemies. And if you kill him, you hurt your own daughter. She will be a widow almost before she has been a wife.", cites: ["josephus-antiquities|6.11.2"], matters: "In the Bible nobody mentions what this will do to Michal. Here her brother does.", more: { about: "how the calm ends", telling: ["In Josephus, Saul himself calls David to his bedroom, and orders him to play the harp and sing. He has the spear in his hand. When David begins, Saul throws it.", "David sees it coming, runs home, and stays there all day. That night the soldiers come."], cites: ["josephus-antiquities|6.11.3", "josephus-antiquities|6.11.4"] } }
+      - { voice: jewish, teller: rabbis, title: Love that wants nothing, text: "The Mishnah, the oldest collection of the rabbis’ teaching, asks what kind of love lasts. Love that depends on something ends when that thing is gone. Love that depends on nothing never ends. Its example of the second kind is David and Jonathan.", cites: ["mishnah|Avot 5:16"], matters: "Jonathan is the king’s son and should be the next king. He has the most to lose, and he helps David anyway.", more: { about: "the other half of the example", telling: ["For love that depends on something, the Mishnah also names a story from David’s family. His son Amnon wanted his half-sister Tamar, and raped her. The Bible says that afterward he hated her more than he had ever loved her.", "The Mishnah does not say which kind of love Michal’s was."], cites: ["mishnah|Avot 5:16", "2sam|2 Sam 13:14-15"] } }
+      - { voice: scholars, teller: scholars, title: The spear again, text: "This is the second time that Saul throws a spear at a harp player. The first time was the day after the women sang about David. The words are nearly the same. The oldest Greek copies have only this second one. Many scholars think that one event was told in two places, and that the Hebrew kept both.", cites: ["1sam|1 Sam 18:10-11", "1sam|1 Sam 19:9-10", "septuagint|1 Sam 18:6-8", mccarter-1980], matters: "Read as it stands, it looks worse for Saul. He tried once, promised to stop, and tried again." }
+    brief:
+      - { teller: neighbors, text: "They have nothing to compare with this scene." }
+      - { teller: islamic, text: "Al-Tabari does not tell of Jonathan’s speech. He goes from the king’s jealousy to the night when he tries to kill David." }
+  - title: The window
+    text: "Saul sends men to watch David’s house and kill him in the morning. Michal warns him: run tonight, or you will be dead tomorrow. She lets him down through a window. Then she takes a household idol, lays it in the bed, puts goat’s hair at its head, and covers it with a cloth. He is sick, she tells the soldiers. Saul orders them to bring him, bed and all. They find the idol. Saul asks why she tricked him. She says that David threatened her."
+    place: gibeah
+    where: "David and Michal’s house, probably near the king’s."
+    cites: ["1sam|1 Sam 19:11-17"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: The liver that breathed, works: [septuagint, josephus], text: "The Greek translators read one rare Hebrew word differently. They have a goat’s liver at the head of the bed, not goat’s hair. Josephus, the Jewish historian, explains what it was for. Fresh liver still trembles. Michal put it under the blanket. When it moved, the soldiers thought that David was lying there, breathing badly.", cites: ["septuagint|1 Sam 19:11-17", "josephus-antiquities|6.11.4"], matters: "Josephus leaves out the idol completely. An idol in David’s house would have been hard to explain to his readers.", more: { about: "Michal’s words at the window", telling: ["Josephus lets her speak. “Let not the sun find thee here when it rises,” she tells David, “for if it do, that will be the last time it will see thee.” He says that she could not bear to live without him.", "He also has an ending for her lie. She tells her father that David had threatened her, and that surely he cares more about saving her than about killing an enemy. Saul forgives her."], cites: ["josephus-antiquities|6.11.4"] } }
+      - { voice: jewish, teller: rabbis, title: Hair for a bald figure, text: "Rashi, the great French rabbi of the 11th century, explains the trick in practical words. The figure was made in the shape of a man. But it had no hair. So Michal took the skin of a goat and put it at the head, because goat’s hair looks like human hair. She wanted to win time, so that nobody would chase David.", cites: ["rashi|I Samuel 19:13"], matters: "He does not say what such a figure was doing in the house. He only explains how the plan worked.", more: { about: "something else the rabbis remember about Michal", telling: ["The Talmud says that Michal used to put on tefillin. These are small leather boxes with verses from the Torah inside, tied to the arm and head for prayer. By custom, men wore them.", "The rabbis of her time did not stop her, the Talmud adds. People still quote this line when they discuss whether Jewish women may wear them."], cites: ["talmud-bavli|Eruvin 96a:13"] } }
+      - { voice: islamic, teller: islamic, title: Wine in the bed, works: [al-tabari-history], text: "In al-Tabari’s history David makes the trick himself. He learns that King Talut, as Saul is called here, wants to kill him. So he puts a leather bag of wine in his bed, covers it, and leaves. Talut comes and strikes the shape in the bed. The bag is torn, and wine runs out instead of blood.", cites: ["tabari|Talut and David, the wineskin"], matters: "The bed, the shape under a cover and the escape are the same. But the king comes himself, and the wife is not mentioned." }
+      - { voice: scholars, teller: scholars, title: "Whose idol was it?", text: "The Hebrew word is teraphim, figures kept in a house. They may have been gods of the family, or images of its dead. The prophets later spoke against them. This story shows no surprise that David’s house has one. Many scholars take this as a sign of how ordinary families in early Israel lived.", cites: ["1sam|1 Sam 19:13", "1sam|1 Sam 15:23", "2kgs|2 Kgs 23:24", exum-michal], matters: "Later readers expected David to worship only one God in the way that they did. The story is older than that expectation.", more: { about: "another daughter who hid her father’s gods", telling: ["In the Book of Genesis, Rachel leaves home with her husband Jacob, and steals her father’s teraphim. When her father searches the tent, she sits on them and says that she cannot get up.", "Both women choose a husband over a father. Both trick the father with the same kind of figure. Exum points out how alike the two scenes are."], cites: ["gen|Gen 31:19", "gen|Gen 31:33-35", exum-michal] } }
+    brief:
+      - { teller: neighbors, text: "Egypt’s records have nothing like this." }
+  - title: The king among the prophets
+    text: "David runs to Samuel, the old prophet who once chose him to be king. They stay with a group of prophets near Ramah. Saul sends men to arrest him. When they see the prophets, God’s spirit comes over them, and they begin to prophesy too. He sends more men, and then more, and the same thing happens. At last Saul goes himself. He also begins to prophesy. He takes off his clothes, and lies on the ground all day and all night."
+    place: ramah
+    where: "Ramah, Samuel’s home town, a short walk north of Gibeah."
+    cites: ["1sam|1 Sam 19:18-24"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: What Saul said, works: [biblical-antiquities], text: "The Bible does not say what Saul prophesied. An unknown Jewish writer of about the 1st century CE does. In his book, called the Biblical Antiquities, the spirit speaks through Saul to Saul. Why do you chase David for nothing? Your time is over. You and your son will die together, and David will be king. Then the spirit leaves him, and he does not know what he has said.", cites: ["pseudo-philo|62:2"], matters: "Saul announces his own end, and he is the only one there who does not hear it.", more: { about: "Josephus’ explanation", telling: ["Josephus, the Jewish historian, tells the scene much as the Bible does, with one difference. It is Samuel who makes Saul prophesy, as soon as Saul comes near.", "Saul loses his senses, takes off his clothes and falls down. Samuel and David stand there and watch."], cites: ["josephus-antiquities|6.11.5"] } }
+      - { voice: islamic, teller: islamic, title: Arrows around the king, works: [al-tabari-history], text: "Al-Tabari has a different night. After his escape David comes back, while King Talut, as Saul is called here, is asleep. He could kill him. Instead he leaves arrows at his head, at his feet and at both his sides. Talut wakes and sees them. David is better than I am, he says. I had him in my power and I tried to kill him. He had me in his, and he let me live.", cites: ["tabari|Talut and David, the wineskin"], matters: "The Bible stops Saul with a miracle. Here David stops him, for a while, with mercy.", more: { about: "a night like this in the Bible", telling: ["Later in the First Book of Samuel, David creeps into Saul’s camp at night. Everyone is asleep. David’s companion wants to kill the king. David says no, and takes only Saul’s spear and his jug of water.", "When Saul understands what happened, he says almost what Talut says: I have done wrong, and I will not hurt you again."], cites: ["1sam|1 Sam 26:7-12", "1sam|1 Sam 26:21"] } }
+      - { voice: scholars, teller: scholars, title: One saying with two stories, theory: "Two explanations of the same saying", text: "The scene ends with a saying: “Is Saul also among the prophets?” But the book has explained this saying before. When Samuel first chose Saul as king, Saul met some prophets and prophesied with them, and people were amazed. Many scholars think that everyone knew the saying, and that people told different stories about where it came from.", cites: ["1sam|1 Sam 10:10-12", "1sam|1 Sam 19:23-24", mccarter-1980], matters: "The first time, the spirit shows that Saul will be king. The second time, it shows that his rule is ending.", more: { about: "a verse that does not fit", telling: ["A few chapters earlier, the book says that Samuel did not see Saul again until the day he died. Yet here Saul lies on the ground in front of Samuel.", "This is one more sign that the writers kept old stories that did not quite agree. Some readers answer that Samuel did not go to see Saul. Saul came to him."], cites: ["1sam|1 Sam 15:35", "1sam|1 Sam 19:24"] } }
+    brief:
+      - { teller: neighbors, text: "Nothing in Egypt’s war records is like this scene." }
+      - { teller: rabbis, text: "The Talmud says little about this scene." }
+  - title: What became of Michal
+    text: "Saul gives Michal to another man, Paltiel. After Saul’s death David wants to be king of all Israel, and demands her back. She is taken away. Paltiel follows her along the road, weeping, until he is told to go home. Later David brings the ark, Israel’s holiest object, to Jerusalem, and dances in front of it. Michal watches from a window and despises him. They quarrel. The Bible’s last word is that she had no child until the day she died."
+    place: jerusalem
+    where: "Jerusalem, which David has made his capital."
+    cites: ["1sam|1 Sam 25:44", "2sam|2 Sam 3:13-16", "2sam|2 Sam 6:16-23"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Five children after all, works: [josephus], text: "Josephus, the Jewish historian, tells of the quarrel over the dancing. Then he adds something that is in no Bible. Michal had no children with David. But later she was married again to the man her father had given her to, and with him she had five.", cites: ["josephus-antiquities|7.4.3"], matters: "In this version the man who wept for her on the road got her back.", more: { about: "where he may have found five children", telling: ["Another chapter of the Bible speaks of five sons of Michal. They die in a terrible way. David hands them over to be killed, to pay for a wrong that Saul had done to the people of a town called Gibeon.", "But that chapter names their father as Adriel, who was the husband of her sister Merab. Josephus seems to be trying to make both chapters true."], cites: ["2sam|2 Sam 21:8-9", "1sam|1 Sam 18:19", "josephus-antiquities|7.4.3"] } }
+      - { voice: jewish, teller: rabbis, title: A sword in the bed, text: "The rabbis honor Paltiel, Michal’s second husband. In the Talmud he knows that Michal is still David’s wife. So he puts a sword in the bed between them. Whoever crosses it, he says, let him be stabbed. He kept this up for many nights and never touched her. For this, they say, he was greater than Joseph, who refused his master’s wife in Egypt.", cites: ["talmud-bavli|Sanhedrin 19b:19", "talmud-bavli|Sanhedrin 20a:2"], matters: "It lets everyone be innocent: Michal, the second husband, and David, who takes her back.", more: { about: "the sons she raised", telling: ["The Bible says that Merab married Adriel, and also that Michal had five sons with Adriel. The Talmud solves it gently. Merab had the children and died, and Michal brought them up.", "Then comes a rule that is still quoted. Whoever raises an orphan at home, it is as if they had given birth to the child."], cites: ["talmud-bavli|Sanhedrin 19b:13", "2sam|2 Sam 21:8", "1sam|1 Sam 18:19"] } }
+      - { voice: scholars, teller: scholars, title: A daughter, or a claim to the throne, text: "J. Cheryl Exum, who studies women in the Bible, notes that others keep moving Michal about. Her father uses her as bait, then gives her away so that David cannot claim the throne through her. David wants her back when he needs that claim. The Bible does not say what she thought. When she speaks again, she is angry.", cites: [exum-michal, "2sam|2 Sam 3:13-14", "2sam|2 Sam 6:20"], matters: "Exum says that by then Michal speaks for her father’s family. In that scene the Bible calls her “the daughter of Saul,” and not David’s wife.", more: { about: "why the Bible says she had no child", telling: ["A son of Michal and David would have been a grandson of King Saul. He could have joined the two royal families. Because there was none, Saul’s line had no share in David’s throne.", "The Bible does not say whether God closed her womb or David stayed away from her. Readers have argued for both."], cites: ["2sam|2 Sam 6:21-23", exum-michal] } }
+    brief:
+      - { teller: neighbors, text: "They do not know of Michal." }
+      - { teller: islamic, text: "Al-Tabari says no more about the daughter. Talut, as Saul is called here, is sorry at last, and dies in battle. Then God makes David a king and a prophet.", cites: ["tabari|Talut and David, the repentance"] }
+retellings:
+  - voice: jewish
+    title: Was it a real marriage?
+    same: "Saul sets a trap, David pays, and Michal helps him escape."
+    different: "Josephus changes the price and gives Michal children. The rabbis treat the marriage as a case in court. They praise Paltiel, whom the Bible mentions only in passing."
+    cites: ["josephus-antiquities|6.10.2", "talmud-bavli|Sanhedrin 19b:9", "talmud-bavli|Sanhedrin 19b:19"]
+  - voice: islamic
+    title: Two men and a bed
+    same: "The king is jealous of his son-in-law, and attacks or searches a bed that David has already left."
+    different: "The king keeps his promise about his daughter. Nobody pays a price in blood. David saves himself, and then spares the king."
+    cites: ["tabari|Talut and David, the promise", "tabari|Talut and David, the wineskin"]
+  - voice: neighbors
+    from: Egypt
+    title: Proof from the battlefield
+    same: "Enemies are killed, a part of each body is brought back, and it is counted before the king."
+    different: "In Egypt this is ordinary army business, carved on a temple to praise the king. In the Bible it is a plot to murder one man."
+    cites: ["merneptah-karnak|the triumph", "medinet-habu|the counting"]
+  - voice: scholars
+    title: "A marriage about a throne"
+    same: "They read the same chapters, in Hebrew and in Greek."
+    different: "They think the shorter Greek story may be the older one. They ask what the marriage did for David’s claim to be king, and what it did to Michal."
+    cites: [mccarter-1980, exum-michal]
+compare:
+  texts:
+    - { voice: torah, name: "The Hebrew Bible" }
+    - { voice: jewish, name: "The oldest Greek copies" }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: Al-Tabari }
+  rows:
+    - label: Which daughter is offered
+      cells:
+        - { text: "Merab first, then Michal.", cites: ["1sam|1 Sam 18:17-21"] }
+        - { text: "Only Michal.", cites: ["septuagint|1 Sam 18:12-20"] }
+        - { text: "Only Michal.", cites: ["josephus-antiquities|6.10.2"] }
+        - { text: "One daughter, without a name.", cites: ["tabari|Talut and David, the promise"] }
+    - label: What David has to do
+      cells:
+        - { text: "Bring a hundred foreskins of the Philistines.", cites: ["1sam|1 Sam 18:25"] }
+        - { text: "The same.", cites: ["septuagint|1 Sam 18:25-29"] }
+        - { text: "Bring six hundred heads.", cites: ["josephus-antiquities|6.10.2"] }
+        - { text: "Kill Goliath.", cites: ["tabari|Talut and David, the promise"] }
+    - label: What he does
+      cells:
+        - { text: "He kills two hundred.", cites: ["1sam|1 Sam 18:27"] }
+        - { text: "He kills one hundred.", cites: ["septuagint|1 Sam 18:25-29"] }
+        - { text: "He brings the six hundred heads.", cites: ["josephus-antiquities|6.10.3"] }
+        - { text: "He kills Goliath, and marries her.", cites: ["tabari|Talut and David, the promise"] }
+    - label: What is in the bed
+      cells:
+        - { text: "A household idol, with goat’s hair.", cites: ["1sam|1 Sam 19:13"] }
+        - { text: "Images, with a goat’s liver.", cites: ["septuagint|1 Sam 19:11-17"] }
+        - { text: "A goat’s liver that moves.", cites: ["josephus-antiquities|6.11.4"] }
+        - { text: "A leather bag of wine.", cites: ["tabari|Talut and David, the wineskin"] }
+fuller:
+  teller: early-jewish
+  voice: jewish
+  title: "Josephus’ version, start to finish"
+  intro: "This is the whole story as the Jewish historian Josephus told it to Roman readers, about 94 CE. He kept the plot and changed whatever might puzzle or shock them."
+  parts:
+    - { title: "A daughter in love", text: "David wins every battle, because God is with him. The king’s daughter falls in love with him and cannot hide it. Saul is glad when he hears. He sees a way to be rid of David.", cites: ["josephus-antiquities|6.10.2"] }
+    - { title: "The price", text: "Saul says he wants no gold or silver for his daughter. He wants six hundred heads of the Philistines. David does not stop to ask whether it can be done. He and his friends go at once, and God makes it easy. Saul cannot break his word without shame, so the wedding takes place.", cites: ["josephus-antiquities|6.10.2", "josephus-antiquities|6.10.3"] }
+    - { title: "Jonathan’s plea", text: "Saul orders his son Jonathan to kill David. Jonathan warns his friend. The next day he finds his father cheerful, and reminds him of all that David has done. He says that his sister would be made a widow. Saul swears not to hurt David.", cites: ["josephus-antiquities|6.11.1", "josephus-antiquities|6.11.2"] }
+    - { title: "The spear and the window", text: "David wins again, and Saul’s bad spirit returns. He throws a spear at David, who runs home. At night Michal tells him that the sun must not find him there. She lets him down on a rope. She hides a goat’s liver under the blankets, and its trembling fools the soldiers.", cites: ["josephus-antiquities|6.11.3", "josephus-antiquities|6.11.4"] }
+    - { title: "Forgiven", text: "Saul finds out. Michal says that David threatened to kill her, and that she acted out of fear. Her father forgives her. David reaches the prophet Samuel, and tells him everything.", cites: ["josephus-antiquities|6.11.4"] }
+debates:
+  - question: "Did David pay one hundred or two hundred?"
+    short: "The Hebrew says two hundred here. The oldest Greek copies say one hundred."
+    sides:
+      - { voice: scholars, title: "One hundred", text: "The Greek has this number, and so does the Hebrew in a later book, where David himself says what he paid. Stories about heroes tend to grow.", cites: ["septuagint|1 Sam 18:25-29", "2sam|2 Sam 3:14", mccarter-1980] }
+      - { voice: torah, title: "Two hundred", text: "The Hebrew text can make sense as it stands. The price was one hundred, and David brought double. When he asks for Michal later, he names the price and not the extra.", cites: ["1sam|1 Sam 18:25-27", "2sam|2 Sam 3:14"] }
+  - question: "Whose were the five sons?"
+    short: "One verse says that Michal had no child. Another speaks of her five sons."
+    sides:
+      - { voice: scholars, title: "Merab’s, and a copyist slipped", text: "Their father is Adriel, and Adriel was Merab’s husband. Some old copies do say “Merab” in this verse. The simplest answer is that someone wrote the wrong sister’s name.", cites: ["2sam|2 Sam 21:8", "1sam|1 Sam 18:19", exum-michal] }
+      - { voice: jewish, title: "Merab’s, and Michal raised them", text: "The Talmud says that both verses are right. Merab gave birth to them, and Michal brought them up, so they are called hers.", cites: ["talmud-bavli|Sanhedrin 19b:13"] }
+      - { voice: jewish, title: "Michal’s, with another husband", text: "Josephus says that she had none with David, and five with the man she was married to later.", cites: ["josephus-antiquities|7.4.3"] }
+  - question: "Why did David want Michal back?"
+    short: "Years had passed, and she had another husband. The Bible gives David’s demand but not his reason."
+    sides:
+      - { voice: scholars, title: "For the throne", text: "He was making a deal to rule the northern tribes, who had followed Saul’s family. A daughter of Saul at his side helped his claim.", cites: ["2sam|2 Sam 3:12-14", mccarter-1984, exum-michal] }
+      - { voice: jewish, title: "Because she was his wife", text: "In the Talmud the first marriage had never ended, so it was right for her to come back. Josephus also says that David asked for what was his by right.", cites: ["talmud-bavli|Sanhedrin 19b:12", "josephus-antiquities|7.1.4"] }
+remember:
+  - "Saul sets a bride price that should kill David, and it makes David his son-in-law instead."
+  - "Michal is the only woman in the Hebrew Bible’s stories who is said to love a man, and she saves his life."
+  - "The oldest Greek copies are shorter: no offer of Merab, and one hundred Philistines instead of two hundred."
+check:
+  - { q: "Why does Saul ask for such a strange bride price?", a: "He hopes that the Philistines will kill David while he tries to get it. Egyptian kings really did count enemy dead by parts of their bodies." }
+  - { q: "What does Michal put in the bed?", a: "In the Hebrew Bible, a household idol with goat’s hair. In Josephus, a goat’s liver that trembles like someone breathing." }
+  - { q: "How do the rabbis explain the five sons of Michal?", a: "They say that her sister Merab gave birth to them and died, and that Michal raised them. Whoever raises an orphan is like a parent by birth." }
+next: "David is now on the run, alone and hungry. Next, he asks a priest for bread, and someone is watching."

@@ -1,0 +1,266 @@
+id: the-informer
+title: The Informer
+order: 103
+group: later
+status: ready
+reference: 1 Samuel 21–22
+line: "A hungry David tells a priest a lie, a man who overhears it informs the king, and a whole town of priests is killed."
+who:
+  - { person: david, name: David, role: "The hero who killed Goliath. He is running from King Saul, who wants him dead." }
+  - { name: Ahimelech, role: "The chief priest in the small town of Nob. He helps David without knowing the truth." }
+  - { name: Doeg, role: "One of Saul’s officials, in charge of his herds. He comes from Edom, a country southeast of Israel." }
+  - { person: saul, name: Saul, role: "The first king of Israel. He believes that everyone is plotting against him." }
+  - { name: Abiathar, role: "Ahimelech’s son, a priest." }
+  - { name: Achish, role: "King of Gath, a city of the Philistines, Israel’s enemies." }
+places: [nob, gath, adullam, gibeah]
+torahTime:
+  label: In the reign of King Saul
+  basis: stated
+  text: "The Bible gives no year. David has just fled from Saul’s house and has not yet gathered his followers."
+  cites: ["1sam|1 Sam 21:1", "1sam|1 Sam 22:1-2"]
+history:
+  status: debated
+  label: If it happened, about 1000 BCE
+  text: "Nothing outside the Bible mentions the killing at Nob, and nobody is sure where the town stood. Some of what surrounds the story can be checked."
+  cites: ["1sam|1 Sam 22:18-19", mccarter-1980]
+  windows:
+    - { label: A Philistine king really had this name, text: "In 1996 archaeologists at the Philistine city of Ekron found a stone from a temple. It says that a king named Achish built it. He lived in the 600s BCE, about three hundred years after David, and ruled a different city.", cites: [ekron-inscription] }
+    - { label: Nob was a real town, text: "The prophet Isaiah, in the 700s BCE, names Nob as the last place an army stops before Jerusalem. People were living there again after the exile in Babylon.", cites: ["isa|Isa 10:32", "neh|Neh 11:31-32"] }
+    - { label: David’s family was real, text: "A stone from Tel Dan, in the far north of Israel, was carved in the 800s BCE for an enemy king. It mentions the “House of David.”", cites: [tel-dan-stele] }
+written:
+  label: Probably between about 700 and 550 BCE
+  short: "The books of Samuel were put together from older stories, hundreds of years after David. This one also explains why one family of priests lost its place to another."
+  settings:
+    - { voice: scholars, title: "To explain which priests serve (after about 950 BCE)", text: "Later the priests in Jerusalem came from the family of Zadok. The older family, descended from the priest Eli, had been pushed out. Some scholars think that stories like this one explained why.", cites: [mccarter-1980, "1kgs|1 Kgs 2:26-27"] }
+    - { voice: scholars, title: "At the court of David’s family (about 700–600 BCE)", text: "A king who kills priests has lost the right to rule. David protects the last one. Readers in Jerusalem would see why God had chosen David’s family.", cites: [finkelstein-silberman-2006, "1sam|1 Sam 22:20-23"] }
+    - { voice: jewish, title: "Samuel and two other prophets (about 1000 BCE)", text: "In Jewish tradition the prophet Samuel began the book that has his name. The prophets Gad and Nathan finished it after he died.", cites: ["talmud-bavli|Bava Batra 14b", "talmud-bavli|Bava Batra 15a:8"] }
+  clues:
+    - { title: An old warning comes true, text: "Much earlier in the book, a man of God tells the priest Eli that most of his family will die. The priests of Nob are his descendants.", cites: ["1sam|1 Sam 2:31-33", "1sam|1 Sam 14:3", "1sam|1 Sam 22:20"] }
+    - { title: The words match another chapter, text: "The list of those killed at Nob is almost the same as the list in God’s order against Amalek, an enemy people. Saul did not fully obey that order.", cites: ["1sam|1 Sam 15:3", "1sam|1 Sam 22:19"] }
+    - { title: The number changes, text: "The Hebrew has eighty-five priests killed. The Greek has 305, and Josephus has 385.", cites: ["1sam|1 Sam 22:18", "septuagint|1 Sam 22:9-19", "josephus-antiquities|6.12.6"] }
+  caution: "Nobody can say how much of this happened. The story was kept by people who took David’s side."
+timeline:
+  line: "The killing at Nob is set about 1000 BCE. The story as we have it was put together hundreds of years later."
+  band: { from: -700, to: -550, label: 1 Samuel is probably being put together }
+  set:
+    - { title: "The time of Saul and David", from: -1030, to: -970, when: "About 1000 BCE", voice: scholars, guess: true, text: "Historians count back from later kings whose dates are better known.", cites: [finkelstein-silberman-2006] }
+  written:
+    - { title: "Samuel, by tradition", from: -1010, to: -980, when: "About 1000 BCE", voice: jewish, text: "The Talmud, the great collection of the rabbis’ teaching, names Samuel as the writer.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Saul and David are joined into one long history.", cites: [mccarter-1980, finkelstein-silberman-2006] }
+cast:
+  - id: early-jewish
+    voice: jewish
+    name: "The Greek Bible and early Jewish retellings"
+    when: "About 200 BCE–150 CE"
+    line: "Jews in the Greek and Roman world, who translated the story and told it again. Among them are the historian Josephus and an unknown writer."
+    works: [septuagint, josephus, biblical-antiquities]
+    entries:
+      - { title: "The Greek translation", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "Here Doeg is a Syrian, and more priests are killed.", cites: ["septuagint|1 Sam 22:9-19"] }
+      - { title: "The Biblical Antiquities", from: 50, to: 150, when: "About the 1st century CE", guess: true, works: [biblical-antiquities], text: "An unknown Jewish writer blames the priests, and also the people who kept silent.", cites: ["pseudo-philo|63"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "A Jewish historian stops the story to warn his readers about power.", cites: ["josephus-antiquities|6.12.7"] }
+  - id: christian
+    voice: christian
+    name: "The Gospels and Augustine"
+    when: "About 70–418 CE"
+    line: "In three Gospels, books on the life of Jesus, he uses the story of the bread in an argument. Later Augustine, a bishop in North Africa, preached about Doeg."
+    entries:
+      - { title: "The Gospels", from: 70, to: 100, when: "About 70–100 CE", guess: true, text: "Mark, Matthew and Luke all tell how Jesus spoke of David and the holy bread.", cites: ["mark|Mark 2:23-28", "matthew|Matt 12:1-8", "luke|Luke 6:1-5"] }
+      - { title: "Augustine on the Psalms", from: 392, to: 418, when: "About 392–418 CE", text: "He explains Psalm 52, whose heading names Doeg.", cites: ["augustine-psalms|Psalm 52, on the mighty man"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "Jewish teachers whose discussions fill two Talmuds, one from the land of Israel and one from Babylonia. For them this is a story about what words can do."
+    entries:
+      - { title: "The Jerusalem Talmud", from: 200, to: 400, when: "About 200–400 CE", guess: true, text: "Here is what the guards said when they refused.", cites: ["jerusalem-talmud|Sanhedrin 10:2"] }
+      - { title: "The Babylonian Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "Here Doeg is a great scholar, and David shares the blame.", cites: ["talmud-bavli|Sanhedrin 106b:6", "talmud-bavli|Sanhedrin 95a:6"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "He lived in France, and explained the Bible in short notes.", cites: ["rashi|I Samuel 21:8"] }
+  - id: islamic
+    voice: islamic
+    name: "Al-Tabari’s history"
+    when: "Finished about 915 CE"
+    line: "A Muslim scholar in Baghdad who collected what earlier teachers told. He has no Nob and no Doeg. But in his history too, the king turns on the holy people who defend David."
+    works: [al-tabari-history]
+    entries:
+      - { title: "Al-Tabari’s History", from: 870, to: 915, when: "Finished about 915 CE", works: [al-tabari-history], text: "King Talut, as Saul is called here, kills scholars instead of priests.", cites: ["tabari|Talut and David, the scholars"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They compare the copies, look for the places, and ask who first told this story, and why."
+    entries:
+      - { title: "The study of the text and the ground", from: 1850, to: 2025, when: "From the 1800s until now", text: "A stone found in 1996 brought the name of King Achish out of the ground.", cites: [mccarter-1980, ekron-inscription] }
+scenes:
+  - title: Bread for a hungry man
+    text: "King Saul wants to kill David. David runs, alone, to the priest Ahimelech in the town of Nob. The priest is afraid. Why are you alone? David lies: the king has sent me on a secret errand, and my men are waiting. He asks for bread. The priest has only holy bread, which has lain before God in the shrine. It is for priests. He gives it to David, once he hears that the men have kept themselves pure."
+    place: nob
+    where: "Nob, a town of priests near Jerusalem. Its exact place is not known."
+    cites: ["1sam|1 Sam 21:1-6"]
+    accounts:
+      - { voice: christian, teller: christian, title: Jesus uses the story, text: "Jesus and his followers walk through a field on the Sabbath, the day of rest. They are hungry and pick some grain. Pharisees, teachers who are strict about the law, object. Have you never read what David did when he was hungry? Jesus asks. He ate the holy bread that only priests may eat. The Sabbath was made for people, he says, and not people for the Sabbath.", cites: ["mark|Mark 2:23-28"], matters: "For Jesus the story shows that human need can come before a rule.", more: { about: "the wrong name in the Gospel of Mark", telling: ["In Mark, Jesus says this happened when Abiathar was high priest. But in Samuel the priest is Ahimelech. Abiathar is his son. Matthew and Luke tell the same scene, and in both of them the name is missing.", "Readers have explained it in several ways. Perhaps Mark mixed up the father and the son. Perhaps he meant “in the days of Abiathar,” who became the more famous of the two.", "The Hebrew Bible mixes them up too. One list of David’s officials has “Ahimelech, son of Abiathar,” the wrong way around."], cites: ["mark|Mark 2:26", "matthew|Matt 12:3-4", "luke|Luke 6:3-4", "2sam|2 Sam 8:17"] } }
+      - { voice: jewish, teller: rabbis, title: Two loaves of bread, text: "David had just said goodbye to his friend Jonathan, Saul’s son. The Talmud says: if only Jonathan had given him two loaves for the road! Then David would not have asked at Nob. The priests would have lived. Doeg would not have been ruined. Saul and his sons would not have died.", cites: ["talmud-bavli|Sanhedrin 104a:5"], matters: "The rabbis count the forgotten bread as a serious wrong, though Jonathan meant no harm.", more: { about: "whether David was allowed to eat it", telling: ["The rabbis asked the same question as Jesus. How could David eat bread that belonged to the priests?", "The Talmud’s answer is that he was dangerously ill from hunger. When a life is in danger, someone who is not a priest may eat holy food."], cites: ["talmud-bavli|Menachot 95b:14", "talmud-bavli|Menachot 96a:1"] } }
+      - { voice: scholars, teller: scholars, title: What the holy bread was, text: "Twelve loaves were set out on a table in God’s shrine, and changed for fresh ones every Sabbath. The priests ate the old ones. Many peoples gave their gods meals. In Israel the priests ate the bread, so nobody could think that God needed it. David was given loaves that had just been taken away.", cites: ["lev|Lev 24:5-9", "1sam|1 Sam 21:6", mccarter-1980], matters: "Ahimelech is not careless. He bends a rule for a man he trusts." }
+    brief:
+      - { teller: early-jewish, text: "Josephus, a Jewish historian writing for Romans, says only that David got “somewhat to eat.” He does not say that the bread was holy.", cites: ["josephus-antiquities|6.12.1"] }
+      - { teller: islamic, text: "Al-Tabari does not tell of the bread or the priest." }
+  - title: The man who was watching
+    text: "Someone else is at the shrine that day. He is Doeg, who comes from Edom and is in charge of King Saul’s herds. He sees everything and says nothing. David asks whether there is a weapon in the place. He left in such a hurry, he says, that he did not bring his own. The priest has only one: the sword of Goliath, the giant whom David killed. It is wrapped in a cloth behind the holy things. There is none like it, says David. Give it to me."
+    place: nob
+    where: "Still at the shrine in Nob."
+    cites: ["1sam|1 Sam 21:7-9"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: A man from Syria, works: [septuagint, josephus], text: "In the Greek Bible Doeg is not from Edom but from Syria. Josephus, the Jewish historian, says the same. In Hebrew the two words differ by one letter, and those two letters, ד and ר, look almost alike. Someone read one for the other. The Greek also has him look after the king’s mules.", cites: ["septuagint|1 Sam 21:7", "josephus-antiquities|6.12.1", "1sam|1 Sam 21:7"], matters: "Either way he is a foreigner. The story will need someone who does not fear to touch Israel’s priests.", more: { about: "how the sword came to be there", telling: ["The Bible never says how Goliath’s sword got to Nob. After the fight, it says, David put Goliath’s armor in his own tent.", "Josephus fills the gap. The priest tells David that he himself had given the sword to God after his victory. In the ancient world people often left captured weapons in a temple."], cites: ["1sam|1 Sam 17:54", "josephus-antiquities|6.12.1", "1sam|1 Sam 31:10"] } }
+      - { voice: jewish, teller: rabbis, title: The scholar at the shrine, text: "The Bible says that Doeg was “detained before God.” Why? Rashi, the great French rabbi of the 11th century, says that he had stayed to study Torah. He turns the chief herdsman into the head of the king’s court. For the rabbis Doeg was no ignorant servant. He was one of the most learned men of his time.", cites: ["1sam|1 Sam 21:7", "rashi|I Samuel 21:8", "talmud-bavli|Sanhedrin 106b:6"], matters: "It makes him more frightening. He knew exactly what the Torah says about harming others with words.", more: { about: "the question that made Doeg angry", telling: ["The Jerusalem Talmud, written in the land of Israel, says what happened that day. People asked David a question about the holy bread. May it be prepared on the Sabbath? David gave a good answer.", "Doeg was standing there. Who is this, he said, who teaches in front of me? They told him that it was David, son of Jesse. Doeg went straight to the king.", "So in this version it all began with one scholar’s hurt pride."], cites: ["jerusalem-talmud|Sanhedrin 10:2"] } }
+      - { voice: scholars, teller: scholars, title: "Why this place?", text: "An earlier shrine, at the town of Shiloh, disappears from the story after a war with the Philistines. Its priests were the family of Eli. Now men of the same family appear at Nob, with holy bread and a priest’s special garment. Scholars think that the survivors had moved there. The Bible does not say so.", cites: ["1sam|1 Sam 14:3", "1sam|1 Sam 22:20", mccarter-1980, finkelstein-1993-shiloh], matters: "Nob is not just any town. It has become the holy place of Israel." }
+    brief:
+      - { teller: christian, text: "The Gospels mention only the bread. They say nothing about Doeg or the sword." }
+      - { teller: islamic, text: "Al-Tabari has no informer. King Talut, as Saul is called here, needs nobody to tell him." }
+  - title: Madness and a cave
+    text: "David runs to Gath, a city of his enemies, the Philistines. The king’s men recognize him. Is this not the one they sing about? David is terrified. He acts like a madman, scratches at the gate and lets spit run down his beard. Do I not have enough madmen? says King Achish. David escapes to a cave. His family comes to him, and so do people who are poor, in debt or bitter. Soon he leads about four hundred men."
+    place: adullam
+    where: "From Gath, on the plain, back into the hills to the cave of Adullam."
+    cites: ["1sam|1 Sam 21:10-15", "1sam|1 Sam 22:1-2"]
+    accounts:
+      - { voice: christian, teller: christian, title: A king with two names, text: "Psalm 34 has a heading that points to this scene. It says that David wrote the song when he pretended to be mad. But it calls the king Abimelech, and here he is Achish. Augustine, a bishop in North Africa about 400 CE, noticed this. He told his listeners not to stop at the bare facts, but to look for a hidden meaning.", cites: ["ps|Ps 34:0", "augustine-psalms|Psalm 52, on the names"], matters: "Early Christians often read the Bible this way. If something did not fit, they took it as a sign to look deeper." }
+      - { voice: islamic, teller: islamic, title: The spider at the cave, works: [al-tabari-history], text: "In al-Tabari’s history King Talut, as Saul is called here, is on horseback and sees David walking in open country. David runs into a cave. God sends a spider, and it weaves a web across the opening. Talut comes to the cave and looks at the web. If David had gone in, he thinks, it would be torn. He rides away.", cites: ["tabari|Talut and David, the spider"], matters: "In the Bible the cave is a place where people gather. Here it is a place where God protects one man, with something as weak as a web." }
+      - { voice: scholars, teller: scholars, title: The name in the stone, text: "In 1996 archaeologists were digging at Ekron, another city of the Philistines. In a ruined temple they found a stone with writing on it. It says that Achish, ruler of Ekron, built the temple for his goddess. He lived in the 600s BCE. So the Bible’s name for a Philistine king is a real one.", cites: [ekron-inscription], matters: "It is the right kind of name, but the wrong city and about three hundred years too late.", more: { about: "what to make of the gap", telling: ["Achish may have been a common name for Philistine kings.", "Or the writers of Samuel, working in about the 600s BCE, may have known one famous Philistine king, and used his name for the king in an old story. The archaeologist Joseph Naveh, who helped to publish the stone, suggested this."], cites: [ekron-inscription] } }
+    brief:
+      - { teller: early-jewish, text: "Josephus, the Jewish historian, tells it in the same way. He adds that the king of Gath was angry with his servants for bringing him a madman.", cites: ["josephus-antiquities|6.12.2"] }
+      - { teller: rabbis, text: "The Talmud says little about this scene." }
+  - title: Under the tree at Gibeah
+    text: "Saul sits under a tree in his home town with his spear in his hand. His men stand around him, all from his own tribe. Will David give you fields and vineyards? he asks them. You are all plotting against me. My own son made a pact with him, and nobody told me. Nobody is sorry for me. Then Doeg speaks. I saw David at Nob, he says. The priest Ahimelech asked God for advice for him. He gave him food, and the sword of Goliath."
+    place: gibeah
+    where: "Gibeah, Saul’s home town, a little north of Jerusalem."
+    cites: ["1sam|1 Sam 22:6-10"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Everyone else was silent, works: [josephus], text: "Josephus, the Jewish historian, makes Saul’s speech longer. The king reminds his men that he gave them land and high posts. You keep quiet, he says, and wait to see how this will end. Nobody answers. Only Doeg speaks, and he adds one thing more. He says that the priest helped David to go safely on his way.", cites: ["josephus-antiquities|6.12.4"], matters: "In Josephus the silence of the others is a kind of answer. They will not lie, but they will not speak for David either." }
+      - { voice: christian, teller: christian, title: "It is easy to destroy", text: "Psalm 52 has a heading that names Doeg. The song asks a powerful man why he boasts of evil. Augustine, the North African bishop, preached on it. Few people can build a house, he said, but anyone can pull one down. Few can grow a field of wheat, but one spark can burn it. So what is there to boast about?", cites: ["ps|Ps 52:0-2", "augustine-psalms|Psalm 52, on the mighty man"], matters: "Augustine is not only speaking about a man long ago. He is asking his listeners what they do with their own strength.", more: { about: "whether the psalm fits Doeg", telling: ["The psalm speaks of a tongue like a sharp razor, and of someone who loves lies more than the truth. It also says that this man trusted in his riches.", "But what Doeg says in the story is mostly true, and nothing is said about riches. Many scholars think that the headings were added to the psalms later, by people who looked for a story to match each song."], cites: ["ps|Ps 52:1-7", "1sam|1 Sam 22:9-10", "jewish-encyclopedia|Psalms"] } }
+      - { voice: jewish, teller: rabbis, title: Words that kill three people, text: "The rabbis call this evil speech, and it can be evil even if it is true. The Talmud says that it kills three: the one who says it, the one who believes it, and the one it is about. The Jerusalem Talmud gives this story as its example. Doeg spoke, Saul believed him, and Ahimelech was accused. All three died, it says, and so did Saul’s general, Abner.", cites: ["talmud-bavli|Arakhin 15b:21", "jerusalem-talmud|Peah 1:1"], matters: "This story became one of the main Jewish lessons about gossip and informing.", more: { about: "why good people lost their wars", telling: ["The same page compares two times. In David’s day, it says, people were good, but there were informers among them. So they fell in battle.", "In the days of King Ahab, people worshipped idols. But nobody informed on anyone else, and so they won.", "A teacher in the Talmud gives another picture. The tongue is like an arrow, because it can kill someone who is far away."], cites: ["jerusalem-talmud|Peah 1:1", "talmud-bavli|Arakhin 15b:22"] } }
+      - { voice: scholars, teller: scholars, title: What Doeg leaves out, text: "Saul has asked why nobody tells him anything. Doeg tells him what he saw. He does not say that David lied to the priest, or that the priest was frightened. He also reports something that the earlier scene did not mention: that the priest asked God for advice for David.", cites: ["1sam|1 Sam 21:1-2", "1sam|1 Sam 22:10"], matters: "Did Doeg make that up, or did the storyteller leave it out before? The priest’s own answer, in the next scene, can be read either way." }
+    brief:
+      - { teller: islamic, text: "Al-Tabari has no scene like this. In his history the scholars blame the king openly for how he treats David.", cites: ["tabari|Talut and David, the scholars"] }
+  - title: The guards refuse
+    text: "Saul sends for Ahimelech and all the priests of his family. Why did you plot against me? The priest answers calmly. Who among your servants is as loyal as David? He is your own son-in-law. I knew nothing about any of this. You will die, says the king, you and your whole family. He orders the guards beside him to kill the priests of the LORD. The guards do not move. They will not raise a hand against them."
+    place: gibeah
+    where: "Before the king at Gibeah."
+    cites: ["1sam|1 Sam 22:11-17"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: More afraid of God, works: [josephus], text: "Josephus, the Jewish historian, gives the priest a fuller defense. I helped a man who I thought was your friend, your officer and your son-in-law. If I had refused him, I would have been working against you. Josephus says that this was a fair answer, and that Saul was too afraid to believe it. The soldiers feared to disobey God more than they feared the king.", cites: ["josephus-antiquities|6.12.5", "josephus-antiquities|6.12.6"], matters: "Josephus makes clear why the soldiers refuse. The Bible only says that they did.", more: { about: "the people who said nothing", telling: ["The Biblical Antiquities, a Jewish book by an unknown writer of about the 1st century CE, has a harder view. It does not mention the guards. It speaks of the whole people.", "Once, God says there, Saul wanted to kill his own son Jonathan, and the people stood up and stopped him. Now priests were killed, and they kept silent. For that they too will fall in battle."], cites: ["pseudo-philo|63", "1sam|1 Sam 14:45"] } }
+      - { voice: jewish, teller: rabbis, title: Take back your belt, text: "Who were these guards? The rabbis give them names: Abner, Saul’s general, and Amasa, another commander. The Jerusalem Talmud tells what they said to the king. All we owe you is this belt and this coat, the signs of our office. Here, take them back.", cites: ["jerusalem-talmud|Sanhedrin 10:2"], matters: "They would rather lose their posts than carry out the order. The Talmud later praises them for it.", more: { about: "whether refusing was enough", telling: ["The Talmud sets these two beside Joab, a general of King David. David sent Joab a letter with an order to get an innocent man, Uriah, killed. Joab obeyed. Abner and Amasa heard their order from the king’s own mouth, and did not.", "But another page asks why Abner died by violence years later. One rabbi answers that he should have protested at Nob, and did not. Another says that he did protest, and that nobody listened.", "So the rabbis leave their readers with a question. If you will not do a wrong thing yourself, must you also try to stop it?"], cites: ["talmud-bavli|Sanhedrin 49a:14", "talmud-bavli|Sanhedrin 20a:10"] } }
+      - { voice: islamic, teller: islamic, title: The baker who disobeyed, works: [al-tabari-history], text: "In al-Tabari’s history there is one person left who knows God’s greatest name, and she is a woman. King Talut, as Saul is called here, orders his baker to kill her. The baker feels pity. Perhaps one day we will need someone who knows, he says. He lets her live and hides her in his house.", cites: ["tabari|Talut and David, the scholars"], matters: "Here too a servant quietly refuses the king. This time it saves a life, and later it helps the king himself." }
+      - { voice: scholars, teller: scholars, title: A trial with one judge, text: "This looks like a court case. There is a charge, a witness and a defense. But the king is the accuser and the judge, and he has decided before he asks. The storyteller lets the accused man give the better argument. Then the king’s own guards show what they think of the sentence.", cites: ["1sam|1 Sam 22:12-17"], matters: "The Torah asks for at least two witnesses before anyone is put to death. Saul has one.", more: { about: "the law that Saul breaks", telling: ["The Book of Deuteronomy says that nobody may be put to death on the word of a single witness. It also says that children must not be killed for what their father did.", "The story does not quote these laws. We do not know whether its first readers had them in this form. But later readers certainly noticed."], cites: ["deut|Deut 17:6", "deut|Deut 24:16"] } }
+    brief:
+      - { teller: christian, text: "Neither the Gospels nor Augustine’s sermon speaks of the guards." }
+  - title: The killing at Nob
+    text: "Saul turns to Doeg. You do it, he says. Doeg kills the priests that day, eighty-five men who wore the linen garment of their office. Then the town of Nob is attacked. Men and women, children and babies are killed, and the cattle, donkeys and sheep. They had known nothing of David’s lie. The Bible gives the number and the list, and does not describe it further."
+    place: nob
+    where: "The town of the priests, near Jerusalem."
+    cites: ["1sam|1 Sam 22:18-19"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: What power does to people, works: [septuagint, josephus], text: "In the Greek Bible 305 priests are killed. In Josephus, the Jewish historian, it is 385. Then Josephus stops the story to speak to his readers. While people are poor and unimportant, he says, they are fair, and believe that God sees them. When they have power, they put all this off like actors changing a mask. They act as if God no longer saw.", cites: ["septuagint|1 Sam 22:9-19", "josephus-antiquities|6.12.6", "josephus-antiquities|6.12.7"], matters: "Josephus had lived under Roman emperors. He says that he is writing about more than one king.", more: { about: "a writer who blamed the priests", telling: ["The Biblical Antiquities, a Jewish book of about the 1st century CE, begins this story differently. The priests of Nob, it says, had misused the holy gifts that people brought. God had already decided to punish them.", "The Bible has no word of this. The writer seems to have found it too hard that innocent priests should die. But the same book does not excuse Saul, or Doeg, or the people who looked on."], cites: ["pseudo-philo|63"] } }
+      - { voice: jewish, teller: rabbis, title: A voice from heaven, text: "Once God had ordered Saul to destroy the people of Amalek, and Saul thought it unjust. What had the children done? What had the animals done? The Talmud says that a voice from heaven answered him with a verse: do not be too righteous. When he sent Doeg against Nob, the voice came again, with the next verse: do not be too wicked.", cites: ["talmud-bavli|Yoma 22b:9", "1sam|1 Sam 15:3"], matters: "The rabbis put the two stories side by side. The king who had asked about the children of an enemy did not ask about the children of Nob." }
+      - { voice: islamic, teller: islamic, title: No one left to ask, works: [al-tabari-history], text: "In al-Tabari’s history the victims are the scholars, the people who know God’s law. They tell King Talut, the Bible’s Saul, that he is wrong about David. He kills everyone who says so, until almost none are left. Later he is sorry, and looks for someone wise to ask whether God can forgive him. There is no one to ask.", cites: ["tabari|Talut and David, the scholars"], matters: "The crime carries its own punishment. A king who has silenced everyone cannot get advice.", more: { about: "the king and the roosters", telling: ["The baker, who has hidden one wise woman, tells Talut a story about himself. A king came to a village in the evening and heard a rooster crow. He took it for a bad sign, and had every rooster in the place killed.", "Then he went to bed. Wake us when the rooster crows, he said. They asked him: have you left a rooster to crow?"], cites: ["tabari|Talut and David, the scholars"] } }
+      - { voice: scholars, teller: scholars, title: The same words as before, theory: "The two chapters are meant to be compared", text: "The list of the dead is “men and women, children and sucklings, and oxen and asses and sheep.” Seven chapters earlier God uses almost the same list, when he orders Saul to destroy Amalek, an enemy people. That time Saul kept the best animals alive. Many readers think that the writer chose the words on purpose.", cites: ["1sam|1 Sam 15:3", "1sam|1 Sam 15:9", "1sam|1 Sam 22:19"], matters: "Saul lost his throne for sparing an enemy. Now he does to his own people what he would not do then.", more: { about: "whether the town was really destroyed", telling: ["Nobody has found the ruins of Nob, so there is nothing to dig up that could answer this.", "The Bible names the town twice more. The prophet Isaiah, about three hundred years after David, speaks of it as a place on the road to Jerusalem. The Book of Nehemiah lists it among the towns where people lived after the exile. So at some time people came back."], cites: ["isa|Isa 10:32", "neh|Neh 11:31-32"] } }
+    brief:
+      - { teller: christian, text: "The New Testament does not mention the killing, even where Jesus speaks of the bread." }
+  - title: One man gets away
+    text: "One son of Ahimelech escapes. His name is Abiathar. He runs to David and tells him that Saul has killed the priests. David says: I knew it that day. When I saw Doeg there, I knew that he would tell Saul. I have caused the death of all your father’s family. Stay with me, and do not be afraid. Whoever wants to kill you wants to kill me too. With me you will be safe."
+    place: adullam
+    where: "David and his men are hiding in the hills of Judah, south of Jerusalem."
+    cites: ["1sam|1 Sam 22:20-23"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: The tongue that did it, works: [biblical-antiquities], text: "What happened to Doeg? The Bible never says. The Biblical Antiquities, a Jewish book from about the 1st century CE, gives him an end that fits what he did. God says that a worm will grow on his tongue, and that he will waste away.", cites: ["pseudo-philo|63"], matters: "Many readers have been troubled that the informer simply disappears from the story." }
+      - { voice: christian, teller: christian, title: Two kinds of people, text: "Augustine, the North African bishop, sees in David and Doeg two kinds of people who live side by side. One thinks only of this world, and the other hopes for heaven. For now they are mixed. The psalm says that Doeg’s tongue is like a razor. But a razor, says Augustine, only takes off hair. It cannot reach what matters most.", cites: ["augustine-psalms|Psalm 52, on two kinds of men", "augustine-psalms|Psalm 52, on the razor"], matters: "This was meant to comfort people who were being hurt. Augustine also wrote a long book on the same idea, The City of God." }
+      - { voice: jewish, teller: rabbis, title: David has to answer for it, text: "David says that he caused these deaths, and the rabbis take him at his word. In the Talmud God asks him: how long will this wrong stay hidden in your hand? Because of you the priests of Nob were killed, and because of you Doeg was lost. Choose: be handed to an enemy, or have no descendants. David chooses the enemy.", cites: ["talmud-bavli|Sanhedrin 95a:6", "talmud-bavli|Sanhedrin 95a:7"], matters: "David did not mean any harm. But he told a lie, and other people paid for it.", more: { about: "Doeg’s punishment", telling: ["The Mishnah, the first collection of the rabbis’ teaching, lists seven people who have no place in the world to come. Doeg is one of them.", "The Talmud says that three angels came to him. One made him forget all the Torah he had learned. One burned his soul. The third scattered the ashes in the houses of prayer and study.", "He was only thirty-four when he died, it adds. All his learning had been on his lips, and not in his heart."], cites: ["mishnah|Sanhedrin 10:2", "talmud-bavli|Sanhedrin 106b:19", "talmud-bavli|Sanhedrin 106b:21", "talmud-bavli|Sanhedrin 106b:7"] } }
+      - { voice: islamic, teller: islamic, title: A king who is sorry, works: [al-tabari-history], text: "In al-Tabari’s history one wise woman is still alive, because a baker hid her. She helps King Talut, the Bible’s Saul. She prays at the grave of Joshua, the old leader of Israel. He rises, and says that there is one way. Talut must give up his kingdom, and fight for God together with his sons until they fall. The king tells his thirteen sons, and they agree. They die, and then he does.", cites: ["tabari|Talut and David, the repentance"], matters: "In the Bible Saul never says that he is sorry for Nob. Here he gives everything to make up for what he did." }
+      - { voice: scholars, teller: scholars, title: The last of Eli’s family, text: "Long before, a man of God had warned the priest Eli that his family would be cut down, and that one man would be left. Now that has happened. Abiathar serves David for many years. Then David’s son Solomon sends him away, and the Bible says that this completes the warning. From then on another family, that of Zadok, serves in Jerusalem.", cites: ["1sam|1 Sam 2:31-33", "1kgs|1 Kgs 2:26-27", "1kgs|1 Kgs 2:35", mccarter-1980], matters: "Some scholars think that Zadok’s side shaped the story. It shows that they did not push out the old priests. God had decided it.", more: { about: "what Abiathar brought with him", telling: ["He came with the ephod, a priest’s garment that was used to ask God questions. That gave David something that Saul no longer had.", "Soon David uses it. Will Saul come here? he asks. Will the people of this town hand me over? Both times the answer is yes, and he leaves in time."], cites: ["1sam|1 Sam 23:6", "1sam|1 Sam 23:9-13"] } }
+retellings:
+  - voice: jewish
+    title: What words can do
+    same: "The priest helps in good faith, Doeg informs, and the priests are killed."
+    different: "The rabbis make Doeg a great scholar and give the guards names. They spread the blame: to Doeg, to Saul, to Jonathan and even to David."
+    cites: ["talmud-bavli|Sanhedrin 104a:5", "jerusalem-talmud|Peah 1:1", "talmud-bavli|Sanhedrin 95a:6"]
+  - voice: christian
+    title: The bread and the razor
+    same: "David eats the holy bread because he is hungry, and Doeg betrays him."
+    different: "Jesus uses the bread to teach that people matter more than rules. The killing is not mentioned. Augustine makes Doeg a picture of everyone who uses strength to do harm."
+    cites: ["mark|Mark 2:23-28", "augustine-psalms|Psalm 52, on the mighty man"]
+  - voice: islamic
+    title: The king who killed the wise
+    same: "The king turns against holy people because of David, and a servant refuses an order to kill."
+    different: "There is no Nob, no bread and no informer. The victims are scholars who spoke up. In the end the king is sorry and gives his life."
+    cites: ["tabari|Talut and David, the scholars", "tabari|Talut and David, the repentance"]
+  - voice: scholars
+    title: "A story about two families"
+    same: "They read the same two chapters, and the Greek copies beside them."
+    different: "They see how the story helps David’s family, who follow Saul, and Zadok’s family, who follow Eli. They also ask what a real king named Achish tells us about when it was written."
+    cites: [mccarter-1980, "1kgs|1 Kgs 2:26-27", ekron-inscription]
+compare:
+  texts:
+    - { voice: torah, name: "The Hebrew Bible" }
+    - { voice: jewish, name: "The oldest Greek copies" }
+    - { voice: jewish, name: Josephus }
+    - { voice: jewish, name: The Biblical Antiquities }
+  rows:
+    - label: Where Doeg comes from
+      cells:
+        - { text: "Edom.", cites: ["1sam|1 Sam 21:7"] }
+        - { text: "Syria.", cites: ["septuagint|1 Sam 21:7"] }
+        - { text: "Syria.", cites: ["josephus-antiquities|6.12.1"] }
+        - { text: "Syria.", cites: ["pseudo-philo|63"] }
+    - label: How many priests are killed
+      cells:
+        - { text: "Eighty-five.", cites: ["1sam|1 Sam 22:18"] }
+        - { text: "305.", cites: ["septuagint|1 Sam 22:9-19"] }
+        - { text: "385.", cites: ["josephus-antiquities|6.12.6"] }
+        - { text: "385.", cites: ["pseudo-philo|63"] }
+    - label: Who does the killing
+      cells:
+        - { text: "Doeg. The guards refuse.", cites: ["1sam|1 Sam 22:17-18"] }
+        - { text: "Doeg. The guards refuse.", cites: ["septuagint|1 Sam 22:9-19"] }
+        - { text: "Doeg, with other wicked men. The guards refuse.", cites: ["josephus-antiquities|6.12.6"] }
+        - { text: "Saul. It does not mention guards.", cites: ["pseudo-philo|63"] }
+    - label: Whose fault it is
+      cells:
+        - { text: "David says that it is his. The story blames Saul.", cites: ["1sam|1 Sam 22:22"] }
+        - { text: "The same.", cites: ["septuagint|1 Sam 22:22"] }
+        - { text: "Saul’s. Power had changed him.", cites: ["josephus-antiquities|6.12.7"] }
+        - { text: "The priests’ own, and then everyone’s who kept silent.", cites: ["pseudo-philo|63"] }
+fuller:
+  teller: islamic
+  voice: islamic
+  title: "King Talut and David, start to finish"
+  intro: "This is how al-Tabari’s history, finished in Baghdad about 915 CE, tells of the king whom the Bible calls Saul. He took it from earlier Muslim teachers. The Qur’an itself says only that David killed Goliath and became king."
+  parts:
+    - { title: "The hero", text: "David kills Goliath. King Talut gives him his daughter, and a share in ruling. The people turn to David and love him. Talut sees it, and becomes jealous.", cites: ["tabari|Talut and David, the promise"] }
+    - { title: "The bed and the arrows", text: "Talut tries to kill David in his bed, but David has left a bag of wine there and is gone. The next night David comes back. He leaves arrows around the sleeping king and does not hurt him.", cites: ["tabari|Talut and David, the wineskin"] }
+    - { title: "The web", text: "Talut chases David on horseback. David hides in a cave, and God has a spider weave a web across the opening. The king thinks that nobody can be inside.", cites: ["tabari|Talut and David, the spider"] }
+    - { title: "The scholars", text: "The wise people of Israel tell the king that he is wrong. He has them killed, one after another. Only one woman is left, because a baker takes pity on her and hides her.", cites: ["tabari|Talut and David, the scholars"] }
+    - { title: "The graves", text: "Then Talut is sorry. Every night he goes to the graves, weeps, and begs for someone to tell him whether he can be forgiven. A voice answers from the graves: you killed us, and now you will not let us rest. The baker makes him promise not to kill again, and takes him to the woman.", cites: ["tabari|Talut and David, the graves"] }
+    - { title: "The price", text: "Joshua rises from his grave, and tells him the only way. Talut gives up his kingdom. His thirteen sons go into battle before him and fall, and then he falls too. David becomes king, and God makes him a prophet.", cites: ["tabari|Talut and David, the repentance"] }
+debates:
+  - question: "Whose fault was it?"
+    short: "Doeg spoke, Saul gave the order, and David had lied. Readers have argued about the blame ever since."
+    sides:
+      - { voice: jewish, title: "Saul’s", text: "Josephus says that the priest’s answer was fair, and that Saul acted out of fear and power. A king should have asked for proof.", cites: ["josephus-antiquities|6.12.6", "josephus-antiquities|6.12.7"] }
+      - { voice: jewish, title: "Many people’s", text: "The rabbis find something for everyone to answer for. Doeg informed, David lied, and Jonathan forgot the bread. Abner, some say, should have protested.", cites: ["talmud-bavli|Sanhedrin 95a:6", "talmud-bavli|Sanhedrin 104a:5", "talmud-bavli|Sanhedrin 20a:10"] }
+      - { voice: torah, title: "It had been foretold", text: "The Bible also ties these deaths to an old warning against the family of Eli, whose sons had been bad priests. It never says that this makes Saul innocent.", cites: ["1sam|1 Sam 2:31-33", "1kgs|1 Kgs 2:27"] }
+  - question: "Did the priest know that David was running away?"
+    short: "He was afraid when he saw David alone. He told Saul that he knew nothing."
+    sides:
+      - { voice: jewish, title: "No, he was deceived", text: "David told him that he was on the king’s business. In Josephus the priest says that he would have wronged the king if he had refused.", cites: ["1sam|1 Sam 21:2", "josephus-antiquities|6.12.5"] }
+      - { voice: torah, title: "Saul was sure that he did", text: "Saul says that the priests “knew that he fled” and did not tell him. The storyteller lets us hear David’s lie, so we know that the king is wrong.", cites: ["1sam|1 Sam 22:17", "1sam|1 Sam 21:2"] }
+  - question: "Why does Mark name the wrong priest?"
+    short: "In the Gospel of Mark, Jesus says that Abiathar was high priest. In Samuel it is his father, Ahimelech."
+    sides:
+      - { voice: scholars, title: "It is a mix-up", text: "Father and son served one after the other, and the son was better known. Matthew and Luke tell the same scene without the name, perhaps because they saw the problem.", cites: ["mark|Mark 2:26", "matthew|Matt 12:3-4", "luke|Luke 6:3-4"] }
+      - { voice: christian, title: "It means “in the time of Abiathar”", text: "Abiathar was alive then, and became the famous priest of David’s reign. On this reading Mark names the time, and not the man who gave the bread.", cites: ["mark|Mark 2:26", "1sam|1 Sam 22:20", "1sam|1 Sam 23:6"] }
+remember:
+  - "Ahimelech gives David holy bread and Goliath’s sword, because David lies to him about why he is alone."
+  - "Saul’s own guards refuse to kill the priests of Nob. Doeg, who informed on them, does it."
+  - "Jesus uses the story to put need before rules, and the rabbis use it to show that words can kill."
+check:
+  - { q: "Why does the priest give David the holy bread?", a: "He has no other bread, and David says that he is on an errand for the king. The rabbis add that David was in danger of dying from hunger." }
+  - { q: "What do Saul’s guards do when he orders them to kill the priests?", a: "They refuse. In the Jerusalem Talmud they tell the king to take back their belts and coats." }
+  - { q: "How is Doeg different in the rabbis’ telling?", a: "He is a great scholar of the Torah and the head of the king’s court. That makes what he does worse, because he knew better." }
+next: "David lives in hiding, and Saul keeps hunting him. Years later Saul faces a great Philistine army. God does not answer him, and he goes in secret to a woman who calls up the dead."

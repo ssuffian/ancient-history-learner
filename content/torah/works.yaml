@@ -320,3 +320,36 @@
     - "A story about a widow who saves her town. She goes to the camp of the enemy general, Holofernes, and cuts off his head while he is drunk."
     - "Most scholars read it as a novel, because its kings and dates do not fit any real history. Catholics and Orthodox Christians have it in their Bibles. Jews and Protestants do not."
   cites: ["judith|13:4-10"]
+- id: "biblical-antiquities"
+  name: "The Biblical Antiquities"
+  who: "An unknown Jewish writer"
+  when: "About the 1st century CE"
+  about:
+    - "A retelling of the Bible from Adam to King Saul. It skips some famous stories and adds many scenes and speeches that are found nowhere else."
+    - "It was once thought to be by the philosopher Philo of Alexandria. It survives only in Latin."
+  cites: ["pseudo-philo|50.4-5"]
+- id: "protevangelium"
+  name: "The Protevangelium of James"
+  who: "An early Christian writer"
+  when: "About 150 CE"
+  about:
+    - "A book about the birth and childhood of Mary, the mother of Jesus. It gives the names of her parents, Joachim and Anna."
+    - "It is not in the Bible. Many Christian feasts and pictures of Mary’s family come from it."
+  cites: ["protevangelium|1-3"]
+- id: "egyptian-war-records"
+  name: "Egypt’s war records"
+  who: "Kings Merneptah and Ramesses III of Egypt"
+  when: "About 1208–1175 BCE"
+  about:
+    - "Egyptian kings covered temple walls with pictures and texts about their victories. They were made to honor the king and his gods, so they boast."
+    - "Some of them also keep lists: how many were taken alive, and how many were killed. To count the dead, soldiers brought back a part of each body, and scribes wrote down the totals."
+    - "Two of these records matter for the story of Michal’s bride price. One is at the temple of Karnak. The other is at Medinet Habu, the temple of Ramesses III. That temple also shows a war with the Philistines."
+  cites: ["merneptah-karnak|the triumph", "medinet-habu|the counting"]
+- id: "al-tabari-history"
+  name: "Al-Tabari’s History"
+  who: "A Muslim scholar in Baghdad"
+  when: "Finished about 915 CE"
+  about:
+    - "A history of the world, from creation to the writer’s own time. Al-Tabari collected what earlier teachers had told, and named the person each report came from."
+    - "The Qur’an gives the story of Saul, whom it calls Talut, in six verses. Al-Tabari adds much more: how Talut turned against David, and how he was sorry in the end. These are stories told by Muslims, and not part of the Qur’an."
+  cites: ["tabari|Talut and David, the wineskin", "quran|Q 2:246-251"]

@@ -406,17 +406,21 @@ export type Territories = z.infer<typeof Territories>;
 
 const FaithEnum = z.enum(["jewish", "christian", "islamic"]);
 /** A column on the page “Who tells it”. */
-/** Someone in the tree of the followers of Jesus. */
+/** Someone in a tree of teachers and students: the followers of Jesus, or the rabbis. */
 export const Follower = z.object({
   id: z.string(), name: z.string(),
   /** The name in full, where the short one is shared. */
   title: z.string().optional(), also: z.array(z.string()).default([]),
   /** The person above, and what joins the two. `later`: only a later writer or church says so. */
   from: z.string().optional(), tie: z.string().optional(), basis: z.enum(["bible", "later"]).optional(),
-  group: z.enum(["knew", "after"]).optional(),
+  group: z.enum(["knew", "after", "start", "pairs", "temple", "books", "now"]).optional(),
+  /** A branch off the main line, on a page that runs in one line. */
+  side: z.boolean().default(false),
   when: z.string(), line: z.string(), text: z.string(), cites: Cites,
   /** Cards and holidays to go on to. */
   see: z.array(z.string()).default([]), holidays: z.array(z.string()).default([]),
+  /** Other pages to go on to. */
+  go: z.array(z.object({ label: z.string(), href: z.string().startsWith("/") })).default([]),
 }).refine((f) => !f.from === !f.tie && !f.from === !f.basis, "give from, tie and basis together");
 export type Follower = z.infer<typeof Follower>;
 export const Writing = z.object({
@@ -449,6 +453,7 @@ export interface Torah {
   timeline?: Timeline;
   writings?: Writing[];
   followers?: Follower[];
+  rabbis?: Follower[];
   map?: Territories;
   /** The explainers for the places map. */
   peoples?: PeopleMore[];

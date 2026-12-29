@@ -17532,6 +17532,35 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "acts|Acts 5:34-39": {
+  "lines": [
+   {
+    "n": "5:34",
+    "text": "But one stood up in the council, a Pharisee named Gamaliel, a teacher of the law, honored by all the people, and commanded to put the apostles out for a little while."
+   },
+   {
+    "n": "5:35",
+    "text": "He said to them, “You men of Israel, be careful concerning these men, what you are about to do."
+   },
+   {
+    "n": "5:36",
+    "text": "For before these days Theudas rose up, making himself out to be somebody; to whom a number of men, about four hundred, joined themselves: who was slain; and all, as many as obeyed him, were dispersed, and came to nothing."
+   },
+   {
+    "n": "5:37",
+    "text": "After this man, Judas of Galilee rose up in the days of the enrollment, and drew away some people after him. He also perished, and all, as many as obeyed him, were scattered abroad."
+   },
+   {
+    "n": "5:38",
+    "text": "Now I tell you, withdraw from these men, and leave them alone. For if this counsel or this work is of men, it will be overthrown."
+   },
+   {
+    "n": "5:39",
+    "text": "But if it is of God, you will not be able to overthrow it, and you would be found even to be fighting against God!”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "acts|Acts 7:17-19": {
   "lines": [
    {
@@ -24460,6 +24489,16 @@
     "n": "23:19",
     "text": "The choicest first-fruits of thy land thou shalt bring into the house of the LORD thy God. Thou shalt not seethe a kid in its mother’s milk.",
     "original": "רֵאשִׁ֗ית בִּכּוּרֵי֙ אַדְמָ֣תְךָ֔ תָּבִ֕יא בֵּ֖ית יְהֹוָ֣ה אֱלֹהֶ֑יךָ לֹֽא־תְבַשֵּׁ֥ל גְּדִ֖י בַּחֲלֵ֥ב אִמּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "exod|Exod 24:12": {
+  "lines": [
+   {
+    "n": "24:12",
+    "text": "And the LORD said unto Moses: ‘Come up to Me into the mount and be there; and I will give thee the tables of stone, and the law and the commandment, which I have written, that thou mayest teach them.’",
+    "original": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־מֹשֶׁ֗ה עֲלֵ֥ה אֵלַ֛י הָהָ֖רָה וֶהְיֵה־שָׁ֑ם וְאֶתְּנָ֨ה לְךָ֜ אֶת־לֻחֹ֣ת הָאֶ֗בֶן וְהַתּוֹרָה֙ וְהַמִּצְוָ֔ה אֲשֶׁ֥ר כָּתַ֖בְתִּי לְהוֹרֹתָֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -39944,6 +39983,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "josh|Josh 24:31": {
+  "lines": [
+   {
+    "n": "24:31",
+    "text": "And Israel served the LORD all the days of Joshua, and all the days of the elders that outlived Joshua, and had known all the work of the LORD, that He had wrought for Israel.",
+    "original": "וַיַּעֲבֹ֤ד יִשְׂרָאֵל֙ אֶת־יְהֹוָ֔ה כֹּ֖ל יְמֵ֣י יְהוֹשֻׁ֑עַ וְכֹ֣ל׀ יְמֵ֣י הַזְּקֵנִ֗ים אֲשֶׁ֨ר הֶאֱרִ֤יכוּ יָמִים֙ אַחֲרֵ֣י יְהוֹשֻׁ֔עַ וַאֲשֶׁ֣ר יָדְע֗וּ אֵ֚ת כׇּל־מַעֲשֵׂ֣ה יְהֹוָ֔ה אֲשֶׁ֥ר עָשָׂ֖ה לְיִשְׂרָאֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "josh|Josh 3:14-17": {
   "lines": [
    {
@@ -42092,6 +42141,31 @@
     "n": "10:3",
     "text": "Then Moses said unto Aaron: ‘This is it that the LORD spoke, saying: Through them that are nigh unto Me I will be sanctified, and before all the people I will be glorified.’ And Aaron held his peace.",
     "original": "וַיֹּ֨אמֶר מֹשֶׁ֜ה אֶֽל־אַהֲרֹ֗ן הוּא֩ אֲשֶׁר־דִּבֶּ֨ר יְהֹוָ֤ה׀לֵאמֹר֙ בִּקְרֹבַ֣י אֶקָּדֵ֔שׁ וְעַל־פְּנֵ֥י כׇל־הָעָ֖ם אֶכָּבֵ֑ד וַיִּדֹּ֖ם אַהֲרֹֽן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "lev|Lev 10:8-11": {
+  "lines": [
+   {
+    "n": "10:8",
+    "text": "And the LORD spoke unto Aaron, saying:",
+    "original": "וַיְדַבֵּ֣ר יְהֹוָ֔ה אֶֽל־אַהֲרֹ֖ן לֵאמֹֽר׃"
+   },
+   {
+    "n": "10:9",
+    "text": "’Drink no wine nor strong drink, thou, nor thy sons with thee, when ye go into the tent of meeting, that ye die not; it shall be a statute forever throughout your generations.",
+    "original": "יַ֣יִן וְשֵׁכָ֞ר אַל־תֵּ֣שְׁתְּ׀ אַתָּ֣ה׀ וּבָנֶ֣יךָ אִתָּ֗ךְ בְּבֹאֲכֶ֛ם אֶל־אֹ֥הֶל מוֹעֵ֖ד וְלֹ֣א תָמֻ֑תוּ חֻקַּ֥ת עוֹלָ֖ם לְדֹרֹתֵיכֶֽם׃"
+   },
+   {
+    "n": "10:10",
+    "text": "And that ye may put difference between the holy and the common, and between the unclean and the clean;",
+    "original": "וּֽלְהַבְדִּ֔יל בֵּ֥ין הַקֹּ֖דֶשׁ וּבֵ֣ין הַחֹ֑ל וּבֵ֥ין הַטָּמֵ֖א וּבֵ֥ין הַטָּהֽוֹר׃"
+   },
+   {
+    "n": "10:11",
+    "text": "and that ye may teach the children of Israel all the statutes which the LORD hath spoken unto them by the hand of Moses.’",
+    "original": "וּלְהוֹרֹ֖ת אֶת־בְּנֵ֣י יִשְׂרָאֵ֑ל אֵ֚ת כׇּל־הַ֣חֻקִּ֔ים אֲשֶׁ֨ר דִּבֶּ֧ר יְהֹוָ֛ה אֲלֵיהֶ֖ם בְּיַד־מֹשֶֽׁה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -46376,11 +46450,92 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "mishnah|Avot 1:1": {
+  "lines": [
+   {
+    "text": "Moses received the Torah at Sinai and transmitted it to Joshua, Joshua to the elders, and the elders to the prophets, and the prophets to the Men of the Great Assembly. They said three things: Be patient in [the administration of] justice, raise many disciples and make a fence round the Torah.",
+    "original": "משֶׁה קִבֵּל תּוֹרָה מִסִּינַי, וּמְסָרָהּ לִיהוֹשֻׁעַ, וִיהוֹשֻׁעַ לִזְקֵנִים, וּזְקֵנִים לִנְבִיאִים, וּנְבִיאִים מְסָרוּהָ לְאַנְשֵׁי כְנֶסֶת הַגְּדוֹלָה. הֵם אָמְרוּ שְׁלשָׁה דְבָרִים, הֱווּ מְתוּנִים בַּדִּין, וְהַעֲמִידוּ תַלְמִידִים הַרְבֵּה, וַעֲשׂוּ סְיָג לַתּוֹרָה:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
+ "mishnah|Avot 1:10": {
+  "lines": [
+   {
+    "text": "Shemaiah and Abtalion received [the oral tradition] from them. Shemaiah used to say: love work, hate acting the superior, and do not attempt to draw near to the ruling authority.",
+    "original": "שְׁמַעְיָה וְאַבְטַלְיוֹן קִבְּלוּ מֵהֶם. שְׁמַעְיָה אוֹמֵר, אֱהֹב אֶת הַמְּלָאכָה, וּשְׂנָא אֶת הָרַבָּנוּת, וְאַל תִּתְוַדַּע לָרָשׁוּת:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
+ "mishnah|Avot 1:12": {
+  "lines": [
+   {
+    "text": "Hillel and Shammai received [the oral tradition] from them. Hillel used to say: be of the disciples of Aaron, loving peace and pursuing peace, loving mankind and drawing them close to the Torah.",
+    "original": "הִלֵּל וְשַׁמַּאי קִבְּלוּ מֵהֶם. הִלֵּל אוֹמֵר, הֱוֵי מִתַּלְמִידָיו שֶׁל אַהֲרֹן, אוֹהֵב שָׁלוֹם וְרוֹדֵף שָׁלוֹם, אוֹהֵב אֶת הַבְּרִיּוֹת וּמְקָרְבָן לַתּוֹרָה:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
  "mishnah|Avot 1:14": {
   "lines": [
    {
     "text": "He [also] used to say: If I am not for myself, who is for me? But if I am for my own self [only], what am I? And if not now, when?",
     "original": "הוּא הָיָה אוֹמֵר, אִם אֵין אֲנִי לִי, מִי לִי. וּכְשֶׁאֲנִי לְעַצְמִי, מָה אֲנִי. וְאִם לֹא עַכְשָׁיו, אֵימָתָי:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
+ "mishnah|Avot 1:2": {
+  "lines": [
+   {
+    "text": "Shimon the Righteous was one of the last of the men of the great assembly. He used to say: the world stands upon three things: the Torah, the Temple service, and the practice of acts of piety.",
+    "original": "שִׁמְעוֹן הַצַּדִּיק הָיָה מִשְּׁיָרֵי כְנֶסֶת הַגְּדוֹלָה. הוּא הָיָה אוֹמֵר, עַל שְׁלשָׁה דְבָרִים הָעוֹלָם עוֹמֵד, עַל הַתּוֹרָה וְעַל הָעֲבוֹדָה וְעַל גְּמִילוּת חֲסָדִים:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
+ "mishnah|Avot 1:3": {
+  "lines": [
+   {
+    "text": "Antigonus a man of Socho received [the oral tradition] from Shimon the Righteous. He used to say: do not be like servants who serve the master in the expectation of receiving a reward, but be like servants who serve the master without the expectation of receiving a reward, and let the fear of Heaven be upon you.",
+    "original": "אַנְטִיגְנוֹס אִישׁ סוֹכוֹ קִבֵּל מִשִּׁמְעוֹן הַצַּדִּיק. הוּא הָיָה אוֹמֵר, אַל תִּהְיוּ כַעֲבָדִים הַמְשַׁמְּשִׁין אֶת הָרַב עַל מְנָת לְקַבֵּל פְּרָס, אֶלָּא הֱווּ כַעֲבָדִים הַמְשַׁמְּשִׁין אֶת הָרַב שֶׁלֹּא עַל מְנָת לְקַבֵּל פְּרָס, וִיהִי מוֹרָא שָׁמַיִם עֲלֵיכֶם:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
+ "mishnah|Avot 1:4": {
+  "lines": [
+   {
+    "text": "Yose ben Yoezer (a man) of Zeredah and Yose ben Yohanan (a man) of Jerusalem received [the oral tradition] from them [i.e. Shimon the Righteous and Antigonus]. Yose ben Yoezer used to say: let thy house be a house of meeting for the Sages and sit in the very dust of their feet, and drink in their words with thirst.",
+    "original": "יוֹסֵי בֶן יוֹעֶזֶר אִישׁ צְרֵדָה וְיוֹסֵי בֶן יוֹחָנָן אִישׁ יְרוּשָׁלַיִם קִבְּלוּ מֵהֶם. יוֹסֵי בֶן יוֹעֶזֶר אִישׁ צְרֵדָה אוֹמֵר, יְהִי בֵיתְךָ בֵית וַעַד לַחֲכָמִים, וֶהֱוֵי מִתְאַבֵּק בַּעֲפַר רַגְלֵיהֶם, וֶהֱוֵי שׁוֹתֶה בְצָמָא אֶת דִּבְרֵיהֶם:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
+ "mishnah|Avot 1:6": {
+  "lines": [
+   {
+    "text": "Joshua ben Perahiah and Nittai the Arbelite received [the oral tradition] from them. Joshua ben Perahiah used to say: appoint for thyself a teacher, and acquire for thyself a companion and judge all men with the scale weighted in his favor.",
+    "original": "יְהוֹשֻׁעַ בֶּן פְּרַחְיָה וְנִתַּאי הָאַרְבֵּלִי קִבְּלוּ מֵהֶם. יְהוֹשֻׁעַ בֶּן פְּרַחְיָה אוֹמֵר, עֲשֵׂה לְךָ רַב, וּקְנֵה לְךָ חָבֵר, וֶהֱוֵי דָן אֶת כָּל הָאָדָם לְכַף זְכוּת:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
+ "mishnah|Avot 1:8": {
+  "lines": [
+   {
+    "text": "Judah ben Tabbai and Shimon ben Shetach received [the oral tradition] from them. Judah ben Tabbai said: do not [as a judge] play the part of an advocate; and when the litigants are standing before you, look upon them as if they were [both] guilty; and when they leave your presence, look upon them as if they were [both] innocent, when they have accepted the judgement.",
+    "original": "יְהוּדָה בֶן טַבַּאי וְשִׁמְעוֹן בֶּן שָׁטָח קִבְּלוּ מֵהֶם. יְהוּדָה בֶן טַבַּאי אוֹמֵר, אַל תַּעַשׂ עַצְמְךָ כְעוֹרְכֵי הַדַּיָּנִין. וּכְשֶׁיִּהְיוּ בַעֲלֵי דִינִין עוֹמְדִים לְפָנֶיךָ, יִהְיוּ בְעֵינֶיךָ כִרְשָׁעִים. וּכְשֶׁנִּפְטָרִים מִלְּפָנֶיךָ, יִהְיוּ בְעֵינֶיךָ כְזַכָּאִין, כְּשֶׁקִּבְּלוּ עֲלֵיהֶם אֶת הַדִּין:"
+   }
+  ],
+  "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
+ },
+ "mishnah|Avot 2:8": {
+  "lines": [
+   {
+    "text": "Rabban Yohanan ben Zakkai received [the oral tradition] from Hillel and Shammai. He used to say: if you have learned much Torah, do not claim credit for yourself, because for such a purpose were you created. Rabban Yohanan ben Zakkai had five disciples and they were these: Rabbi Eliezer ben Hyrcanus, Rabbi Joshua ben Hananiah, Rabbi Yose, the priest, Rabbi Shimon ben Nethaneel and Rabbi Eleazar ben Arach. He [Rabbi Johanan] used to list their outstanding virtues: Rabbi Eliezer ben Hyrcanus is a plastered cistern which loses not a drop; Rabbi Joshua ben Hananiah happy is the woman that gave birth to him; Rabbi Yose, the priest, is a pious man; Rabbi Simeon ben Nethaneel is one that fears sin, And Rabbi Eleazar ben Arach is like a spring that [ever] gathers force. He [Rabbi Yohanan] used to say: if all the sages of Israel were on one scale of the balance and Rabbi Eliezer ben Hyrcanus on the other scale, he would outweigh them all. Abba Shaul said in his name: if all the sages of Israel were on one scale of the balance, and Rabbi Eliezer ben Hyrcanus also with them, and Rabbi Eleazar ben Arach on the other scale, he would outweigh them all.",
+    "original": "רַבָּן יוֹחָנָן בֶּן זַכַּאי קִבֵּל מֵהִלֵּל וּמִשַּׁמָּאי. הוּא הָיָה אוֹמֵר, אִם לָמַדְתָּ תוֹרָה הַרְבֵּה, אַל תַּחֲזִיק טוֹבָה לְעַצְמְךָ, כִּי לְכָךְ נוֹצָרְתָּ. חֲמִשָּׁה תַלְמִידִים הָיוּ לוֹ לְרַבָּן יוֹחָנָן בֶּן זַכַּאי, וְאֵלּוּ הֵן, רַבִּי אֱלִיעֶזֶר בֶּן הוֹרְקְנוֹס, וְרַבִּי יְהוֹשֻׁעַ בֶּן חֲנַנְיָה, וְרַבִּי יוֹסֵי הַכֹּהֵן, וְרַבִּי שִׁמְעוֹן בֶּן נְתַנְאֵל, וְרַבִּי אֶלְעָזָר בֶּן עֲרָךְ. הוּא הָיָה מוֹנֶה שִׁבְחָן. רַבִּי אֱלִיעֶזֶר בֶּן הוֹרְקְנוֹס, בּוֹר סוּד שֶׁאֵינוֹ מְאַבֵּד טִפָּה. רַבִּי יְהוֹשֻׁעַ בֶּן חֲנַנְיָה, אַשְׁרֵי יוֹלַדְתּוֹ. רַבִּי יוֹסֵי הַכֹּהֵן, חָסִיד. רַבִּי שִׁמְעוֹן בֶּן נְתַנְאֵל, יְרֵא חֵטְא. וְרַבִּי אֶלְעָזָר בֶּן עֲרָךְ, מַעְיָן הַמִּתְגַּבֵּר. הוּא הָיָה אוֹמֵר, אִם יִהְיוּ כָל חַכְמֵי יִשְׂרָאֵל בְּכַף מֹאזְנַיִם, וֶאֱלִיעֶזֶר בֶּן הוֹרְקְנוֹס בְּכַף שְׁנִיָּה, מַכְרִיעַ אֶת כֻּלָּם. אַבָּא שָׁאוּל אוֹמֵר מִשְּׁמוֹ, אִם יִהְיוּ כָל חַכְמֵי יִשְׂרָאֵל בְּכַף מֹאזְנַיִם וְרַבִּי אֱלִיעֶזֶר בֶּן הוֹרְקְנוֹס אַף עִמָּהֶם, וְרַבִּי אֶלְעָזָר בֶּן עֲרָךְ בְּכַף שְׁנִיָּה, מַכְרִיעַ אֶת כֻּלָּם:"
    }
   ],
   "edition": "English: Mishnah Yomit by Dr. Joshua Kulp (CC-BY), from Sefaria."
@@ -46426,6 +46581,15 @@
    {
     "text": "One may not expound the topic of forbidden sexual relations before three or more individuals; nor may one expound the act of Creation and the secrets of the beginning of the world before two or more individuals; nor may one expound by oneself the Design of the Divine Chariot, a mystical teaching with regard to the ways God conducts the world, unless he is wise and understands most matters on his own. The mishna continues in the same vein: Whoever looks at four matters, it would have been better for him had he never entered the world: Anyone who reflects upon what is above the firmament and what is below the earth, what was before Creation, and what will be after the end of the world. And anyone who has no concern for the honor of his Maker, who inquires into and deals with matters not permitted to him, deserves to have never come to the world.",
     "original": "אֵין דּוֹרְשִׁין בָּעֲרָיוֹת בִּשְׁלֹשָׁה, וְלֹא בְּמַעֲשֵׂה בְרֵאשִׁית בִּשְׁנַיִם, וְלֹא בַּמֶּרְכָּבָה בְּיָחִיד, אֶלָּא אִם כֵּן הָיָה חָכָם וּמֵבִין מִדַּעְתּוֹ. כָּל הַמִּסְתַּכֵּל בְּאַרְבָּעָה דְּבָרִים, רָאוּי לוֹ כְּאִלּוּ לֹא בָּא לָעוֹלָם: מַה לְּמַעְלָה, מַה לְּמַטָּה, מַה לְּפָנִים וּמַה לְּאָחוֹר. וְכָל שֶׁלֹּא חָס עַל כְּבוֹד קוֹנוֹ, רָאוּי לוֹ שֶׁלֹּא בָּא לָעוֹלָם."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Chagigah 2:2": {
+  "lines": [
+   {
+    "text": "Yosei ben Yo’ezer says not to place one’s hands on offerings before slaughtering them on a Festival because this is considered performing labor with an animal on a Festival. His colleague, Yosef ben Yoḥanan, says to place them; Yehoshua ben Peraḥya says not to place them; Nitai HaArbeli says to place them; Yehuda ben Tabbai says not to place them; Shimon ben Shataḥ says to place them; Shemaya says to place them; Avtalyon says not to place them. Hillel and Menaḥem did not disagree with regard to this issue. Menaḥem departed from his post, and Shammai entered in his stead. Shammai says not to place them; Hillel says to place them. The first members of each pair served as Nasi, and their counterparts served as deputy Nasi.",
+    "original": "יוֹסֵי בֶּן יוֹעֶזֶר אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. יוֹסֵי בֶּן יוֹחָנָן אוֹמֵר: לִסְמוֹךְ. יְהוֹשֻׁעַ בֶּן פְּרַחְיָה אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. נִתַּאי הָאַרְבֵּלִי אוֹמֵר: לִסְמוֹךְ. יְהוּדָה בֶּן טַבַּאי אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. שִׁמְעוֹן בֶּן שָׁטָח אוֹמֵר: לִסְמוֹךְ. שְׁמַעְיָה אוֹמֵר: לִסְמוֹךְ. אַבְטַלְיוֹן אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. הִלֵּל וּמְנַחֵם לֹא נֶחְלְקוּ. יָצָא מְנַחֵם, נִכְנַס שַׁמַּאי. שַׁמַּאי אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. הִלֵּל אוֹמֵר: לִסְמוֹךְ. הָרִאשׁוֹנִים הָיוּ נְשִׂיאִים, וּשְׁנִיִּים לָהֶם אֲבוֹת בֵּית דִּין."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -48853,6 +49017,41 @@
     "text": "who may go out before them, and who may come in before them, and who may lead them out, and who may bring them in; that the congregation of the LORD be not as sheep which have no shepherd.’",
     "original": "אֲשֶׁר־יֵצֵ֣א לִפְנֵיהֶ֗ם וַאֲשֶׁ֤ר יָבֹא֙ לִפְנֵיהֶ֔ם וַאֲשֶׁ֥ר יוֹצִיאֵ֖ם וַאֲשֶׁ֣ר יְבִיאֵ֑ם וְלֹ֤א תִהְיֶה֙ עֲדַ֣ת יְהֹוָ֔ה כַּצֹּ֕אן אֲשֶׁ֥ר אֵין־לָהֶ֖ם רֹעֶֽה׃"
    },
+   {
+    "n": "27:18",
+    "text": "And the LORD said unto Moses: ‘Take thee Joshua the son of Nun, a man in whom is spirit, and lay thy hand upon him;",
+    "original": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־מֹשֶׁ֗ה קַח־לְךָ֙ אֶת־יְהוֹשֻׁ֣עַ בִּן־נ֔וּן אִ֖ישׁ אֲשֶׁר־ר֣וּחַ בּ֑וֹ וְסָמַכְתָּ֥ אֶת־יָדְךָ֖ עָלָֽיו׃"
+   },
+   {
+    "n": "27:19",
+    "text": "and set him before Eleazar the priest, and before all the congregation; and give him a charge in their sight.",
+    "original": "וְהַֽעֲמַדְתָּ֣ אֹת֗וֹ לִפְנֵי֙ אֶלְעָזָ֣ר הַכֹּהֵ֔ן וְלִפְנֵ֖י כׇּל־הָעֵדָ֑ה וְצִוִּיתָ֥ה אֹת֖וֹ לְעֵינֵיהֶֽם׃"
+   },
+   {
+    "n": "27:20",
+    "text": "And thou shalt put of thy honour upon him, that all the congregation of the children of Israel may hearken.",
+    "original": "וְנָתַתָּ֥ה מֵהֽוֹדְךָ֖ עָלָ֑יו לְמַ֣עַן יִשְׁמְע֔וּ כׇּל־עֲדַ֖ת בְּנֵ֥י יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "27:21",
+    "text": "And he shall stand before Eleazar the priest, who shall inquire for him by the judgment of the Urim before the LORD; at his word shall they go out, and at his word they shall come in, both he, and all the children of Israel with him, even all the congregation.’",
+    "original": "וְלִפְנֵ֨י אֶלְעָזָ֤ר הַכֹּהֵן֙ יַעֲמֹ֔ד וְשָׁ֥אַל ל֛וֹ בְּמִשְׁפַּ֥ט הָאוּרִ֖ים לִפְנֵ֣י יְהֹוָ֑ה עַל־פִּ֨יו יֵצְא֜וּ וְעַל־פִּ֣יו יָבֹ֗אוּ ה֛וּא וְכׇל־בְּנֵי־יִשְׂרָאֵ֥ל אִתּ֖וֹ וְכׇל־הָעֵדָֽה׃"
+   },
+   {
+    "n": "27:22",
+    "text": "And Moses did as the LORD commanded him; and he took Joshua, and set him before Eleazar the priest, and before all the congregation.",
+    "original": "וַיַּ֣עַשׂ מֹשֶׁ֔ה כַּאֲשֶׁ֛ר צִוָּ֥ה יְהֹוָ֖ה אֹת֑וֹ וַיִּקַּ֣ח אֶת־יְהוֹשֻׁ֗עַ וַיַּֽעֲמִדֵ֙הוּ֙ לִפְנֵי֙ אֶלְעָזָ֣ר הַכֹּהֵ֔ן וְלִפְנֵ֖י כׇּל־הָעֵדָֽה׃"
+   },
+   {
+    "n": "27:23",
+    "text": "And he laid his hands upon him, and gave him a charge, as the LORD spoke by the hand of Moses.",
+    "original": "וַיִּסְמֹ֧ךְ אֶת־יָדָ֛יו עָלָ֖יו וַיְצַוֵּ֑הוּ כַּאֲשֶׁ֛ר דִּבֶּ֥ר יְהֹוָ֖ה בְּיַד־מֹשֶֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "num|Num 27:18-23": {
+  "lines": [
    {
     "n": "27:18",
     "text": "And the LORD said unto Moses: ‘Take thee Joshua the son of Nun, a man in whom is spirit, and lay thy hand upon him;",
@@ -54762,6 +54961,27 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "sirach|Sir 50:1-4": {
+  "lines": [
+   {
+    "n": "50:1",
+    "text": "It was Simon, the son of Onias, the great priest, Who in his life repaired the house, And in his days strengthened the temple:"
+   },
+   {
+    "n": "50:2",
+    "text": "And by him was built from the foundation the height of the double wall, The lofty underworks of the inclosure of the temple:"
+   },
+   {
+    "n": "50:3",
+    "text": "In his days the cistern of waters was diminished, The brazen vessel in compass as the sea."
+   },
+   {
+    "n": "50:4",
+    "text": "It was he that took thought for his people that they should not fall, And fortified the city against besieging:"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "sirach|Sirach 48:17-21": {
   "lines": [
    {
@@ -55285,11 +55505,37 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Bava Metzia 86a:1": {
+  "lines": [
+   {
+    "text": "shall be called a wise [ḥakim] physician, but he shall not be called rabbi, and Rabbi Yehuda HaNasi’s convalescence shall be through him. I also saw written there: Rabbi Yehuda HaNasi and Rabbi Natan are the end of the Mishna, i.e., the last of the tanna’im, the redactors of the Mishna. Rav Ashi and Ravina are the end of instruction, i.e., the end of the period of the amora’im, the redacting of the Talmud, which occurred after the period of the tanna’im.",
+    "original": "חַכִּים יִתְקְרֵי, וְרַבִּי לָא יִתְקְרֵי. וְאַסּוּ דְּרַבִּי עַל יָדוֹ תְּהֵא. רַבִּי וְרַבִּי נָתָן – סוֹף מִשְׁנָה. רַב אָשֵׁי וְרָבִינָא – סוֹף הוֹרָאָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Beitzah 4b:12": {
   "lines": [
    {
     "text": "The Gemara asks: And now that we know the determination of the first day of the new month, what is the reason that we observe two Festival days in the Diaspora? Because they sent a warning from there, from Eretz Yisrael: Although now there is a fixed calendar and there is no uncertainty, be careful to observe the custom of your fathers that you received, because at times the monarchy will issue decrees of persecution restricting Torah study and the fixed calendar may be forgotten. And the people will come to have their proper observance of the Festivals be disrupted again. However, the fundamental halakha is that the observance of two Festival days is based on uncertainty.",
     "original": "וְהַשְׁתָּא דְּיָדְעִינַן בִּקְבִיעָא דְיַרְחָא, מַאי טַעְמָא עָבְדִינַן תְּרֵי יוֹמֵי? מִשּׁוּם דִּשְׁלַחוּ מִתָּם: הִזָּהֲרוּ בְּמִנְהַג אֲבוֹתֵיכֶם בִּידֵיכֶם, זִמְנִין דְּגָזְרוּ הַמַּלְכוּת גְּזֵרָה וְאָתֵי לְאִקַּלְקוּלֵי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 10a:2-4": {
+  "lines": [
+   {
+    "text": "With regard to the statement of Rabbi Yehuda, son of Rabbi Shimon ben Pazi, that David did not say Halleluya until he saw the downfall of the wicked, the Gemara relates: There were these hooligans in Rabbi Meir’s neighborhood who caused him a great deal of anguish. Rabbi Meir prayed for God to have mercy on them, that they should die. Rabbi Meir’s wife, Berurya, said to him: What is your thinking? On what basis do you pray for the death of these hooligans? Do you base yourself on the verse, as it is written: “Let sins cease from the land” (Psalms 104:35), which you interpret to mean that the world would be better if the wicked were destroyed? But is it written, let sinners cease?” Let sins cease, is written. One should pray for an end to their transgressions, not for the demise of the transgressors themselves.",
+    "original": "הָנְהוּ בִּרְיוֹנֵי דַּהֲווֹ בְּשִׁבָבוּתֵיהּ דְּרַבִּי מֵאִיר וַהֲווֹ קָא מְצַעֲרוּ לֵיהּ טוּבָא. הֲוָה קָא בָּעֵי רַבִּי מֵאִיר רַחֲמֵי עִלָּוַיְהוּ כִּי הֵיכִי דְּלֵימוּתוּ. אָמְרָה לֵיהּ בְּרוּרְיָא דְּבֵיתְהוּ: מַאי דַּעְתָּךְ — מִשּׁוּם דִּכְתִיב ״יִתַּמּוּ חַטָּאִים״, מִי כְּתִיב ״חוֹטְאִים״? ״חַטָּאִים״ כְּתִיב."
+   },
+   {
+    "text": "Moreover, go to the end of the verse, where it says: “And the wicked will be no more.” If, as you suggest, transgressions shall cease refers to the demise of the evildoers, how is it possible that the wicked will be no more, i.e., that they will no longer be evil? Rather, pray for God to have mercy on them, that they should repent, as if they repent, then the wicked will be no more, as they will have repented.",
+    "original": "וְעוֹד, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא ״וּרְשָׁעִים עוֹד אֵינָם״, כֵּיוָן דְּ״יִתַּמּוּ חַטָּאִים״ ״וּרְשָׁעִים עוֹד אֵינָם״? אֶלָּא בְּעִי רַחֲמֵי עִלָּוַיְהוּ דְּלַהְדְּרוּ בִּתְשׁוּבָה, ״וּרְשָׁעִים עוֹד אֵינָם״."
+   },
+   {
+    "text": "Rabbi Meir saw that Berurya was correct and he prayed for God to have mercy on them, and they repented.",
+    "original": "בְּעָא רַחֲמֵי עִלָּוַיְהוּ, וַהֲדַרוּ בִּתְשׁוּבָה."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -55552,6 +55798,23 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Berakhot 61b:6-8": {
+  "lines": [
+   {
+    "text": "The Gemara relates at length how Rabbi Akiva fulfilled these directives. The Sages taught: One time, after the bar Kokheva rebellion, the evil empire of Rome decreed that Israel may not engage in the study and practice of Torah. Pappos ben Yehuda came and found Rabbi Akiva, who was convening assemblies in public and engaging in Torah study. Pappos said to him: Akiva, are you not afraid of the empire?",
+    "original": "תָּנוּ רַבָּנַן: פַּעַם אַחַת גָּזְרָה מַלְכוּת הָרְשָׁעָה שֶׁלֹּא יַעַסְקוּ יִשְׂרָאֵל בַּתּוֹרָה. בָּא פַּפּוּס בֶּן יְהוּדָה וּמְצָאוֹ לְרַבִּי עֲקִיבָא שֶׁהָיָה מַקְהִיל קְהִלּוֹת בָּרַבִּים וְעוֹסֵק בַּתּוֹרָה. אָמַר לוֹ: עֲקִיבָא אִי אַתָּה מִתְיָרֵא מִפְּנֵי מַלְכוּת?"
+   },
+   {
+    "text": "Rabbi Akiva answered him: I will relate a parable. To what can this be compared? It is like a fox walking along a riverbank when he sees fish gathering and fleeing from place to place. The fox said to them: From what are you fleeing? They said to him: We are fleeing from the nets that people cast upon us. He said to them: Do you wish to come up onto dry land, and we will reside together just as my ancestors resided with your ancestors? The fish said to him: You are the one of whom they say, he is the cleverest of animals? You are not clever; you are a fool. If we are afraid in the water, our natural habitat which gives us life, then in a habitat that causes our death, all the more so. The moral is: So too, we Jews, now that we sit and engage in Torah study, about which it is written: “For that is your life, and the length of your days” (Deuteronomy 30:20), we fear the empire to this extent; if we proceed to sit idle from its study, as its abandonment is the habitat that causes our death, all the more so will we fear the empire.",
+    "original": "אָמַר לוֹ: אֶמְשׁוֹל לְךָ מָשָׁל, לְמָה הַדָּבָר דּוֹמֶה — לְשׁוּעָל שֶׁהָיָה מְהַלֵּךְ עַל גַּב הַנָּהָר, וְרָאָה דָּגִים שֶׁהָיוּ מִתְקַבְּצִים מִמָּקוֹם לְמָקוֹם. אָמַר לָהֶם: מִפְּנֵי מָה אַתֶּם בּוֹרְחִים? אָמְרוּ לוֹ: מִפְּנֵי רְשָׁתוֹת שֶׁמְּבִיאִין עָלֵינוּ בְּנֵי אָדָם. אָמַר לָהֶם: רְצוֹנְכֶם שֶׁתַּעֲלוּ לַיַּבָּשָׁה, וְנָדוּר אֲנִי וְאַתֶּם, כְּשֵׁם שֶׁדָּרוּ אֲבוֹתַי עִם אֲבוֹתֵיכֶם? אָמְרוּ לוֹ: אַתָּה הוּא שֶׁאוֹמְרִים עָלֶיךָ פִּקֵּחַ שֶׁבַּחַיּוֹת?! לֹא פִּקֵּחַ אַתָּה, אֶלָּא טִפֵּשׁ אַתָּה! וּמָה בִּמְקוֹם חִיּוּתֵנוּ, אָנוּ מִתְיָרְאִין, בִּמְקוֹם מִיתָתֵנוּ — עַל אַחַת כַּמָּה וְכַמָּה. אַף אֲנַחְנוּ עַכְשָׁיו שֶׁאָנוּ יוֹשְׁבִים וְעוֹסְקִים בַּתּוֹרָה, שֶׁכָּתוּב בָּהּ: ״כִּי הוּא חַיֶּיךָ וְאֹרֶךְ יָמֶיךָ״, כָּךְ, אִם אָנוּ הוֹלְכִים וּמְבַטְּלִים מִמֶּנָּה — עַל אַחַת כַּמָּה וְכַמָּה!"
+   },
+   {
+    "text": "The Sages said: Not a few days passed until they seized Rabbi Akiva and incarcerated him in prison, and seized Pappos ben Yehuda and incarcerated him alongside him. Rabbi Akiva said to him: Pappos, who brought you here? Pappos replied: Happy are you, Rabbi Akiva, for you were arrested on the charge of engaging in Torah study. Woe unto Pappos who was seized on the charge of engaging in idle matters.",
+    "original": "אָמְרוּ: לֹא הָיוּ יָמִים מוּעָטִים, עַד שֶׁתְּפָסוּהוּ לְרַבִּי עֲקִיבָא וַחֲבָשׁוּהוּ בְּבֵית הָאֲסוּרִים, וְתָפְסוּ לְפַפּוּס בֶּן יְהוּדָה וַחֲבָשׁוּהוּ אֶצְלוֹ. אָמַר לוֹ: פַּפּוּס, מִי הֲבִיאֲךָ לְכָאן? אָמַר לוֹ: אַשְׁרֶיךָ רַבִּי עֲקִיבָא שֶׁנִּתְפַּסְתָּ עַל דִּבְרֵי תוֹרָה. אוֹי לוֹ לְפַפּוּס שֶׁנִּתְפַּס עַל דְּבָרִים בְּטֵלִים."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Berakhot 6a:10": {
   "lines": [
    {
@@ -55734,11 +55997,51 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Chullin 95b:10": {
+  "lines": [
+   {
+    "text": "The Gemara relates an incident when Rabbi Yoḥanan checked his luck based on a child’s verse. During all the years when Rav lived in Babylonia, Rabbi Yoḥanan, who lived in Eretz Yisrael, would write to him and begin with the greeting: To our Master who is in Babylonia. When Rav died, Rabbi Yoḥanan would write to Shmuel and begin with the greeting: To our colleague who is in Babylonia. Shmuel said: Does Rabbi Yoḥanan not know any matter in which I am his master? Shmuel wrote and sent to Rabbi Yoḥanan the calculation of the leap years for the next sixty years. Rabbi Yoḥanan was not impressed by this and said: Now he has merely demonstrated that he knows mathematics, which does not make him my master.",
+    "original": "כּוּלְּהוּ שְׁנֵי דְּרַב, הֲוָה כָּתַב לֵיהּ רַבִּי יוֹחָנָן ״לָקֳדָם רַבֵּינוּ שֶׁבְּבָבֶל״. כִּי נָח נַפְשֵׁיהּ, הֲוָה כָּתַב לִשְׁמוּאֵל ״לָקֳדָם חֲבֵירֵינוּ שֶׁבְּבָבֶל״. אָמַר: לָא יָדַע לִי מִידֵּי דְּרַבֵּיהּ אֲנָא? כְּתַב שַׁדַּר לֵיהּ עִיבּוּרָא דְּשִׁיתִּין שְׁנֵי. אֲמַר: הַשְׁתָּא חוּשְׁבָּנָא בְּעָלְמָא יָדַע."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Chullin 95b:8": {
   "lines": [
    {
     "text": "The Gemara asks: But doesn’t Rav say that any divination that is not like the divination of Eliezer, the servant of Abraham, when he went to seek a bride for Isaac (see Genesis 24:14), or like the divination of Jonathan, son of Saul, who sought an omen as to whether he and his arms bearer would defeat the Philistines (see I Samuel 14:8–12), is not divination? Since Rav did not rely on the omen in his decision making, he did not violate the prohibition against divination, and there was no reason for him to penalize himself. The Gemara answers: Rather, the reason Rav did not eat the meat is that it was an optional feast, rather than a feast associated with a mitzva, and Rav would not derive pleasure from an optional feast.",
     "original": "וְהָאָמַר רַב: כׇּל נַחַשׁ שֶׁאֵינוֹ כֶּאֱלִיעֶזֶר עֶבֶד אַבְרָהָם וּכְיוֹנָתָן בֶּן שָׁאוּל – אֵינוֹ נַחַשׁ! אֶלָּא סְעוּדַת הָרְשׁוּת הֲוַאי, וְרַב לָא מִתְהֲנֵי מִסְּעוּדַת הָרְשׁוּת."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Eruvin 13b:10": {
+  "lines": [
+   {
+    "text": "Rabbi Abba said that Shmuel said: For three years Beit Shammai and Beit Hillel disagreed. These said: The halakha is in accordance with our opinion, and these said: The halakha is in accordance with our opinion. Ultimately, a Divine Voice emerged and proclaimed: Both these and those are the words of the living God. However, the halakha is in accordance with the opinion of Beit Hillel.",
+    "original": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Eruvin 13b:3-4": {
+  "lines": [
+   {
+    "text": "On the topic of Rabbi Meir and his Torah study, the Gemara cites an additional statement. Rabbi Aḥa bar Ḥanina said: It is revealed and known before the One Who spoke and the world came into being that in the generation of Rabbi Meir there was no one of the Sages who is his equal. Why then didn’t the Sages establish the halakha in accordance with his opinion? It is because his colleagues were unable to ascertain the profundity of his opinion. He was so brilliant that he could present a cogent argument for any position, even if it was not consistent with the prevalent halakha. As he would state with regard to a ritually impure item that it is pure, and display justification for that ruling, and likewise he would state with regard to a ritually pure item that it is impure, and display justification for that ruling. The Sages were unable to distinguish between the statements that were halakha and those that were not.",
+    "original": "אָמַר רַבִּי אַחָא בַּר חֲנִינָא: גָּלוּי וְיָדוּעַ לִפְנֵי מִי שֶׁאָמַר וְהָיָה הָעוֹלָם שֶׁאֵין בְּדוֹרוֹ שֶׁל רַבִּי מֵאִיר כְּמוֹתוֹ, וּמִפְּנֵי מָה לֹא קָבְעוּ הֲלָכָה כְּמוֹתוֹ? שֶׁלֹּא יָכְלוּ חֲבֵירָיו לַעֲמוֹד עַל סוֹף דַּעְתּוֹ. שֶׁהוּא אוֹמֵר עַל טָמֵא טָהוֹר וּמַרְאֶה לוֹ פָּנִים, עַל טָהוֹר טָמֵא וּמַרְאֶה לוֹ פָּנִים."
+   },
+   {
+    "text": "It was taught in a baraita: Rabbi Meir was not his name; rather, Rabbi Nehorai was his name. And why was he called by the name Rabbi Meir? It was because he illuminates [meir] the eyes of the Sages in matters of the halakha. And Rabbi Nehorai was not the name of the tanna known by that name; rather, Rabbi Neḥemya was his name, and some say: Rabbi Elazar ben Arakh was his name. And why was he called by the name Rabbi Nehorai? It is because he enlightens [manhir] the eyes of the Sages in matters of the halakha.",
+    "original": "תָּנָא: לֹא רַבִּי מֵאִיר שְׁמוֹ אֶלָּא רַבִּי נְהוֹרַאי שְׁמוֹ, וְלָמָּה נִקְרָא שְׁמוֹ רַבִּי מֵאִיר? שֶׁהוּא מֵאִיר עֵינֵי חֲכָמִים בַּהֲלָכָה. וְלֹא נְהוֹרַאי שְׁמוֹ אֶלָּא רַבִּי נְחֶמְיָה שְׁמוֹ, וְאָמְרִי לַהּ רַבִּי אֶלְעָזָר בֶּן עֲרָךְ שְׁמוֹ, וְלָמָּה נִקְרָא שְׁמוֹ נְהוֹרַאי? שֶׁמַּנְהִיר עֵינֵי חֲכָמִים בַּהֲלָכָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Eruvin 13b:5": {
+  "lines": [
+   {
+    "text": "The Gemara relates that Rabbi Yehuda HaNasi said: The fact that I am more incisive than my colleagues is due to the fact that I saw Rabbi Meir from behind, i.e., I sat behind him when I was his student. Had I seen him from the front, I would be even more incisive, as it is written: “And your eyes shall see your teacher” (Isaiah 30:20). Seeing the face of one’s teacher increases one’s understanding and sharpens one’s mind.",
+    "original": "אָמַר רַבִּי: הַאי דִּמְחַדַּדְנָא מֵחַבְרַאי דַּחֲזִיתֵיהּ לְרַבִּי מֵאִיר מֵאֲחוֹרֵיהּ, וְאִילּוּ חֲזִיתֵיהּ מִקַּמֵּיהּ הֲוָה מְחַדַּדְנָא טְפֵי — דִּכְתִיב: ״וְהָיוּ עֵינֶיךָ רוֹאוֹת אֶת מוֹרֶיךָ״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -56064,6 +56367,15 @@
    {
     "text": "The Gemara adds that some of Haman’s descendants studied Torah in Bnei Brak, and some of Sisera’s descendants taught children Torah in Jerusalem, and some of Sennacherib’s descendants taught Torah in public. Who are they? They are Shemaya and Avtalyon, the teachers of Hillel the Elder.",
     "original": "מִבְּנֵי בָנָיו שֶׁל הָמָן לִמְּדוּ תּוֹרָה בִּבְנֵי בְרַק; מִבְּנֵי בָנָיו שֶׁל סִיסְרָא לִמְּדוּ תִּינוֹקוֹת בִּירוּשָׁלַיִם; מִבְּנֵי בָנָיו שֶׁל סַנְחֵרִיב לִמְּדוּ תּוֹרָה בָּרַבִּים – מַאן אִינּוּן? שְׁמַעְיָה וְאַבְטַלְיוֹן."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 59a:1": {
+  "lines": [
+   {
+    "text": "I was present for the counting of the vote in the court set up in the school of Rabbi Yehuda HaNasi when they established this ordinance, and they would start with me first, asking for my opinion on the matter, although I was the youngest member of the court.",
+    "original": "אֲנָא הֲוַאי בְּמִנְיָינָא דְּבֵי רַבִּי, וּמִינַּאי דִּידִי מְנוֹ בְּרֵישָׁא."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -56641,6 +56953,23 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Menachot 29b:3-5": {
+  "lines": [
+   {
+    "text": "§ Rav Yehuda says that Rav says: When Moses ascended on High, he found the Holy One, Blessed be He, sitting and tying crowns on the letters of the Torah. Moses said before God: Master of the Universe, who is preventing You from giving the Torah without these additions? God said to him: There is a man who is destined to be born after several generations, and Akiva ben Yosef is his name; he is destined to derive from each and every thorn of these crowns mounds upon mounds of halakhot. It is for his sake that the crowns must be added to the letters of the Torah.",
+    "original": "אָמַר רַב יְהוּדָה, אָמַר רַב: בְּשָׁעָה שֶׁעָלָה מֹשֶׁה לַמָּרוֹם, מְצָאוֹ לְהַקָּדוֹשׁ בָּרוּךְ הוּא שֶׁיּוֹשֵׁב וְקוֹשֵׁר כְּתָרִים לָאוֹתִיּוֹת, אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, מִי מְעַכֵּב עַל יָדֶךָ? אָמַר לוֹ: אָדָם אֶחָד יֵשׁ שֶׁעָתִיד לִהְיוֹת בְּסוֹף כַּמָּה דּוֹרוֹת וַעֲקִיבָא בֶּן יוֹסֵף שְׁמוֹ, שֶׁעָתִיד לִדְרוֹשׁ עַל כׇּל קוֹץ וָקוֹץ תִּילִּין תִּילִּין שֶׁל הֲלָכוֹת."
+   },
+   {
+    "text": "Moses said before God: Master of the Universe, show him to me. God said to him: Return behind you. Moses went and sat at the end of the eighth row in Rabbi Akiva’s study hall and did not understand what they were saying. Moses’ strength waned, as he thought his Torah knowledge was deficient. When Rabbi Akiva arrived at the discussion of one matter, his students said to him: My teacher, from where do you derive this? Rabbi Akiva said to them: It is a halakha transmitted to Moses from Sinai. When Moses heard this, his mind was put at ease, as this too was part of the Torah that he was to receive.",
+    "original": "אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, הַרְאֵהוּ לִי, אָמַר לוֹ: חֲזוֹר לַאֲחוֹרֶךָ. הָלַךְ וְיָשַׁב בְּסוֹף שְׁמוֹנֶה שׁוּרוֹת, וְלֹא הָיָה יוֹדֵעַ מָה הֵן אוֹמְרִים, תָּשַׁשׁ כֹּחוֹ. כֵּיוָן שֶׁהִגִּיעַ לְדָבָר אֶחָד, אָמְרוּ לוֹ תַּלְמִידָיו: רַבִּי, מִנַּיִן לָךְ? אָמַר לָהֶן: ״הֲלָכָה לְמֹשֶׁה מִסִּינַי״, נִתְיַישְּׁבָה דַּעְתּוֹ."
+   },
+   {
+    "text": "Moses returned and came before the Holy One, Blessed be He, and said before Him: Master of the Universe, You have a man as great as this and yet You still choose to give the Torah through me. Why? God said to him: Be silent; this intention arose before Me. Moses said before God: Master of the Universe, You have shown me Rabbi Akiva’s Torah, now show me his reward. God said to him: Return to where you were. Moses went back and saw that they were weighing Rabbi Akiva’s flesh in a butcher shop [bemakkulin], as Rabbi Akiva was tortured to death by the Romans. Moses said before Him: Master of the Universe, this is Torah and this is its reward? God said to him: Be silent; this intention arose before Me.",
+    "original": "חָזַר וּבָא לִפְנֵי הַקָּדוֹשׁ בָּרוּךְ הוּא, אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, יֵשׁ לְךָ אָדָם כָּזֶה וְאַתָּה נוֹתֵן תּוֹרָה עַל יָדִי? אָמַר לוֹ: שְׁתוֹק, כָּךְ עָלָה בְּמַחְשָׁבָה לְפָנַי. אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, הִרְאִיתַנִי תּוֹרָתוֹ, הַרְאֵנִי שְׂכָרוֹ. אָמַר לוֹ: חֲזוֹר. חָזַר לַאֲחוֹרָיו, רָאָה שֶׁשּׁוֹקְלִין בְּשָׂרוֹ בְּמָקוֹלִין. אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם, זוֹ תּוֹרָה וְזוֹ שְׂכָרָהּ? אָמַר לוֹ: שְׁתוֹק, כָּךְ עָלָה בְּמַחְשָׁבָה לְפָנַי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Menachot 65a:11": {
   "lines": [
    {
@@ -56758,6 +57087,24 @@
    {
     "text": "And with regard to three actions, the Sages did not concede to him. He cut off the doors of the Sanctuary and sent them to the King of Assyria, and they did not concede to him because he thereby demeaned the Temple. He sealed the waters of the upper Gihon stream, diverting its water into the city by means of a tunnel, and they did not concede to him, because he harmed the local populace in the process and should have relied upon God (Me’iri). He intercalated the year, delaying the advent of the month of Nisan during Nisan, and they did not concede to him. The Gemara explains that he declared the first of Nisan to be the thirtieth of Adar and only then intercalated the year (see II Chronicles 30:2).",
     "original": "וְעַל שְׁלֹשָׁה לֹא הוֹדוּ לוֹ: קִיצֵּץ דְּלָתוֹת שֶׁל הֵיכָל וְשִׁיגְּרָן לְמֶלֶךְ אַשּׁוּר — וְלֹא הוֹדוּ לוֹ. סָתַם מֵי גִיחוֹן הָעֶלְיוֹן — וְלֹא הוֹדוּ לוֹ. עִיבֵּר נִיסָן בְּנִיסָן — וְלֹא הוֹדוּ לוֹ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Pesachim 66a:2": {
+  "lines": [
+   {
+    "text": "Rabbi Akiva said to Rabbi Eliezer: My teacher, bring me an appointed time stated in the Torah for these tasks, namely, carrying the animal or bringing it from outside the Shabbat limits, like the appointed time stated with respect to slaughter. The Paschal lamb must be slaughtered on the fourteenth of Nisan, but there is no fixed time when the animal must be brought to the Temple, and it is therefore possible to transport it before Shabbat. Rabbi Akiva stated a principle: Any prohibited labor required for the offering of the sacrifice that can be performed on the eve of Shabbat does not override Shabbat; slaughter, which cannot be performed on the eve of Shabbat, overrides Shabbat.",
+    "original": "אָמַר לוֹ: רַבִּי, הָבֵא לִי מוֹעֵד לְאֵלּוּ, כְּמוֹעֵד לַשְּׁחִיטָה. כְּלָל אָמַר רַבִּי עֲקִיבָא: כׇּל מְלָאכָה שֶׁאֶפְשָׁר לַעֲשׂוֹתָהּ מֵעֶרֶב שַׁבָּת — אֵינָהּ דּוֹחָה אֶת הַשַּׁבָּת. שְׁחִיטָה, שֶׁאִי אֶפְשָׁר לַעֲשׂוֹתָהּ מֵעֶרֶב שַׁבָּת — דּוֹחָה אֶת הַשַּׁבָּת."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Pesachim 66a:3": {
+  "lines": [
+   {
+    "text": "GEMARA: The Sages taught a baraita with regard to the basic halakha governing the eve of Passover that occurs on Shabbat: This law was forgotten by the sons of Beteira, who were the leaders of their generation. The fourteenth of Nisan once occurred on Shabbat, and they forgot and did not know whether the Paschal lamb overrides Shabbat or not. They said: Is there any person who knows whether the Paschal lamb overrides Shabbat or not? They said to them: There is a certain man in Jerusalem who came up from Babylonia, and Hillel the Babylonian is his name. At one point, he served the two most eminent scholars of the generation, Shemaya and Avtalyon, and he certainly knows whether the Paschal lamb overrides Shabbat or not. The sons of Beteira sent messengers and called for him. They said to him: Do you know whether the Paschal lamb overrides Shabbat or not? He said to them: Have we but one Paschal lamb during the year that overrides Shabbat? Do we not have many more than two hundred Paschal lambs, i.e., sacrifices, during the year that override Shabbat?",
+    "original": "גְּמָ׳ תָּנוּ רַבָּנַן: הֲלָכָה זוֹ נִתְעַלְּמָה מִבְּנֵי בְתִירָא. פַּעַם אַחַת חָל אַרְבָּעָה עָשָׂר לִהְיוֹת בְּשַׁבָּת, שָׁכְחוּ וְלֹא יָדְעוּ אִם פֶּסַח דּוֹחֶה אֶת הַשַּׁבָּת אִם לָאו. אָמְרוּ: כְּלוּם יֵשׁ אָדָם שֶׁיּוֹדֵעַ אִם פֶּסַח דּוֹחֶה אֶת הַשַּׁבָּת אִם לָאו? אָמְרוּ לָהֶם: אָדָם אֶחָד יֵשׁ שֶׁעָלָה מִבָּבֶל וְהִלֵּל הַבַּבְלִי שְׁמוֹ, שֶׁשִּׁימֵּשׁ שְׁנֵי גְּדוֹלֵי הַדּוֹר שְׁמַעְיָה וְאַבְטַלְיוֹן, וְיוֹדֵעַ אִם פֶּסַח דּוֹחֶה אֶת הַשַּׁבָּת אִם לָאו. שָׁלְחוּ וְקָרְאוּ לוֹ, אָמְרוּ לוֹ: כְּלוּם אַתָּה יוֹדֵעַ אִם הַפֶּסַח דּוֹחֶה אֶת הַשַּׁבָּת אִם לָאו? אָמַר לָהֶם: וְכִי פֶּסַח אֶחָד יֵשׁ לָנוּ בַּשָּׁנָה שֶׁדּוֹחֶה אֶת הַשַּׁבָּת? וַהֲלֹא הַרְבֵּה יוֹתֵר מִמָּאתַיִם פְּסָחִים יֵשׁ לָנוּ בַּשָּׁנָה שֶׁדּוֹחִין אֶת הַשַּׁבָּת."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -57728,6 +58075,15 @@
    {
     "text": "Moreover, if Zimri son of Salu (see Numbers 25:1–9) had separated himself from the woman and only then Pinehas killed him, Pinehas would have been executed for killing him, because it is permitted for zealots to kill only while the transgressor is engaged in the act of intercourse. Furthermore, if Zimri would have turned and killed Pinehas in self-defense, he would not have been executed for killing him, as Pinehas was a pursuer. One is allowed to kill a pursuer in self-defense, provided that the pursued is not liable to be executed by the court.",
     "original": "וְלֹא עוֹד, אֶלָּא שֶׁאִם פֵּירַשׁ זִמְרִי וַהֲרָגוֹ פִּנְחָס – נֶהֱרָג עָלָיו. נֶהְפַּךְ זִמְרִי וַהֲרָגוֹ לְפִנְחָס – אֵין נֶהֱרָג עָלָיו, שֶׁהֲרֵי רוֹדֵף הוּא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sanhedrin 86a:3": {
+  "lines": [
+   {
+    "text": "The Gemara responds: That should not enter your mind, as the unattributed baraita that was cited is a passage from the halakhic midrash on the books of Numbers and Deuteronomy entitled Sifrei, and Rabbi Yoḥanan says: An unattributed mishna is in accordance with the opinion of Rabbi Meir; an unattributed baraita in the Tosefta is in accordance with the opinion of Rabbi Neḥemya; an unattributed baraita in the Sifra, the halakhic midrash on the book of Leviticus, is in accordance with the opinion of Rabbi Yehuda; and an unattributed baraita in the Sifrei is in accordance with the opinion of Rabbi Shimon. And all of these are in accordance with the opinion of Rabbi Akiva, as all the Sages mentioned were his disciples. Therefore, it is unlikely that an unattributed baraita from the Sifrei would run counter to the opinion of Rabbi Shimon.",
+    "original": "לָא סָלְקָא דַּעְתָּךְ, דְּאָמַר רַבִּי יוֹחָנָן: סְתָם מַתְנִיתִין – רַבִּי מֵאִיר, סְתַם תּוֹסֶפְתָּא – רַבִּי נְחֶמְיָה, סְתַם סִפְרָא – רַבִּי יְהוּדָה, סְתַם סִפְרֵי – רַבִּי שִׁמְעוֹן, וְכוּלְּהוּ אַלִּיבָּא דְּרַבִּי עֲקִיבָא."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -58727,6 +59083,15 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Sukkah 28a:5": {
+  "lines": [
+   {
+    "text": "The Gemara continues to praise the Sages. The Sages taught: Hillel the Elder had eighty students. Thirty of them were sufficiently worthy that the Divine Presence should rest upon them as it did upon Moses our teacher, and thirty of them were sufficiently worthy that the sun should stand still for them as it did for Joshua bin Nun, and twenty were on an intermediate level between the other two. The greatest of all the students was Yonatan ben Uzziel, and the youngest of them was Rabban Yoḥanan ben Zakkai.",
+    "original": "תָּנוּ רַבָּנַן: שְׁמוֹנִים תַּלְמִידִים הָיוּ לוֹ לְהִלֵּל הַזָּקֵן. שְׁלֹשִׁים מֵהֶן רְאוּיִם שֶׁתִּשְׁרֶה עֲלֵיהֶן שְׁכִינָה כְּמֹשֶׁה רַבֵּינוּ, וּשְׁלֹשִׁים מֵהֶן רְאוּיִם שֶׁתַּעֲמוֹד לָהֶם חַמָּה כִּיהוֹשֻׁעַ בִּן נוּן. עֶשְׂרִים בֵּינוֹנִים. גָּדוֹל שֶׁבְּכוּלָּן — יוֹנָתָן בֶּן עוּזִּיאֵל, קָטָן שֶׁבְּכוּלָּן — רַבָּן יוֹחָנָן בֶּן זַכַּאי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Sukkah 56b:5": {
   "lines": [
    {
@@ -58741,6 +59106,15 @@
    {
     "text": "The Gemara clarifies: Granted, according to the one who said that Bilga was penalized because members of his watch tarried in arriving at the Temple; that is why the entire watch is penalized. However, according to the one who said it is due to Miriam, daughter of Bilga, who apostatized, do we penalize the entire watch of Bilga because of his daughter? Abaye said: Yes, as people say, the speech of a child in the marketplace is learned either from that of his father or from that of his mother. Miriam would never have said such things had she not heard talk of that kind in her parents’ home.",
     "original": "בִּשְׁלָמָא לְמַאן דְּאָמַר מִשְׁמַרְתּוֹ שׁוֹהָה לָבֹא, הַיְינוּ דְּקָנְסִינַן לְכוּלַּהּ מִשְׁמָרָה. אֶלָּא לְמַאן דְּאָמַר מִרְיָם בַּת בִּילְגָּה שֶׁהֵמִירָה דָתָה, מִשּׁוּם בְּרַתֵּיה קָנְסִינַן לֵיהּ לְדִידֵיהּ? אָמַר אַבָּיֵי: אִין, כִּדְאָמְרִי אִינָשֵׁי: שׁוּתָא דְיָנוֹקָא בְּשׁוּקָא, אוֹ דַאֲבוּהַּ אוֹ דְאִימֵּיהּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Taanit 20b:15": {
+  "lines": [
+   {
+    "text": "The Gemara further relates: When Rav Huna would eat bread, he would open the doors to his house, saying: Whoever needs, let him come in and eat. Rava said: I can fulfill all these customs of Rav Huna, except for this one, which I cannot do,",
+    "original": "כִּי הֲוָה כָּרֵךְ רִיפְתָּא, הֲוָה פָּתַח לְבָבֵיהּ, וְאָמַר: כׇּל מַאן דִּצְרִיךְ לֵיתֵי וְלֵיכוֹל. אָמַר רָבָא: כּוּלְּהוּ מָצֵינָא מְקַיַּימְנָא, לְבַר מֵהָא דְּלָא מָצֵינָא לְמִיעְבַּד,"
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

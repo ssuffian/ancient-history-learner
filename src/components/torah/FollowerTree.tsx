@@ -1,5 +1,6 @@
 import { ChevronDown } from "lucide-react";
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import type { Follower } from "@/lib/torah/schema";
 import { cn } from "@/lib/utils";
 import { Cites, type SourceNames } from "./Cites";
@@ -10,12 +11,13 @@ interface Props { people: Follower[]; links: Record<string, FollowerLinks[]>; so
 
 const LINE = "border-[var(--voice-christian)]";
 
-function Person({ p, links, sources }: { p: Follower; links: FollowerLinks[]; sources: SourceNames }) {
+/** `color` marks the religion. `jump` is said beside a tie whose basis is "later". */
+export function Person({ p, links, sources, color = "var(--voice-christian)", jump = "not in the Bible" }: { p: Follower; links: FollowerLinks[]; sources: SourceNames; color?: string; jump?: string }) {
   return (
-    <details id={p.id} className="group scroll-mt-4 rounded-md border border-[var(--limestone-line)] bg-card open:border-[var(--voice-christian)]">
+    <details id={p.id} style={{ "--ink": color } as CSSProperties} className="group scroll-mt-4 rounded-md border border-[var(--limestone-line)] bg-card open:border-[var(--ink)]">
       <summary className="flex cursor-pointer list-none items-start justify-between gap-3 px-3.5 py-2.5 [&::-webkit-details-marker]:hidden">
         <span className="min-w-0 space-y-0.5">
-          {p.tie && <span className="block text-sm text-[var(--voice-christian)]">{p.tie}{p.basis === "later" && <span className="text-foreground/70"> · not in the Bible</span>}</span>}
+          {p.tie && <span className="block text-sm text-[var(--ink)]">{p.tie}{p.basis === "later" && <span className="text-foreground/70"> · {jump}</span>}</span>}
           <span className="block font-display text-xl leading-tight font-semibold">{p.title ?? p.name}</span>
           <span className="block leading-snug text-foreground/85">{p.line}</span>
         </span>

@@ -39,7 +39,7 @@ async function readHolidays(dir: string): Promise<Holiday[]> {
 /** The Torah content layer (content/torah). Read once per request or build worker. */
 export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
-  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers] = await Promise.all([
+  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis] = await Promise.all([
     readStories(dir),
     readList(dir, "later.yaml", LaterPeriod),
     readList(dir, "people.yaml", TorahPerson),
@@ -63,6 +63,7 @@ export const loadTorah = cache(async (root: string = process.cwd()): Promise<Tor
     readList(dir, "peoples.yaml", PeopleMore),
     readList(dir, "writings.yaml", Writing),
     readList(dir, "followers.yaml", Follower),
+    readList(dir, "rabbis.yaml", Follower),
   ]);
-  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers };
+  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis };
 });

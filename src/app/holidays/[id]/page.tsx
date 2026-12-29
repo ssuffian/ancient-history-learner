@@ -54,6 +54,7 @@ export default async function HolidayPage({ params }: Props) {
   const questions = torah.questions.filter((q) => h.questions.includes(q.id));
   const alike = torah.holidays.filter((x) => x.faith === h.faith);
   const at = alike.indexOf(h);
+  const taught = torah.rabbis?.find((f) => f.holidays.includes(id));
   const followed = torah.followers?.some((f) => f.holidays.includes(id));
 
   return (
@@ -147,6 +148,7 @@ export default async function HolidayPage({ params }: Props) {
         </div>
       </section>
 
+      {taught && <p className="max-w-2xl leading-relaxed">{taught.id === "moses" ? "How did the Torah get from Moses to the rabbis?" : `Who was ${taught.name}?`} See <Link href={taught.id === "moses" ? "/rabbis" : `/rabbis#${taught.id}`} className={LINK}>the chain of the rabbis</Link>.</p>}
       {followed && <p className="max-w-2xl leading-relaxed">Who were Peter, Paul and Mary Magdalene? See <Link href="/followers" className={LINK}>the followers of Jesus</Link>.</p>}
 
       {(stories.length > 0 || customs.length > 0) && (

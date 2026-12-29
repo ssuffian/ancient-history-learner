@@ -1,0 +1,210 @@
+# The chain at /rabbis: how the rabbis say their teaching came down from Moses.
+# Same shape as followers.yaml. `basis` here: bible = a source names the teacher and the student (or successor);
+# later = a jump, over unnamed people or many years. `side`: a branch off the main chain. `group` starts a new part.
+- id: moses
+  name: Moses
+  group: start
+  when: No certain date
+  line: "In the Bible, he leads the people of Israel out of Egypt and receives the Torah at Mount Sinai."
+  text: "The Torah is the first five books of the Bible. The rabbis taught that Moses received more than those books. God also taught him how to understand them, they said, and this teaching was passed on by word of mouth. They call it the Oral Torah. This chain is their account of how it reached them. It opens Pirkei Avot, “Chapters of the Fathers,” a short book of rabbis’ sayings from about 200 CE."
+  cites: ["mishnah|Avot 1:1", "exod|Exod 24:12"]
+  see: [Moses at Mount Sinai]
+  holidays: [shavuot]
+- id: joshua
+  name: Joshua
+  from: moses
+  tie: Chosen by Moses to follow him
+  basis: bible
+  when: The generation after Moses
+  line: "The man who leads the people into the land of Canaan after Moses dies."
+  text: "In the Book of Numbers, Moses places his hands on Joshua in front of everyone, to show that he will lead next. The rabbis took their own ceremony for making a new rabbi from this scene. Its Hebrew name, semikhah, comes from a word for leaning the hands on someone."
+  cites: ["num|Num 27:18-23", "mishnah|Avot 1:1", "wikipedia|Semikhah"]
+- id: elders-and-prophets
+  name: The elders and the prophets
+  from: joshua
+  tie: Received it from Joshua, the rabbis say
+  basis: later
+  when: Several hundred years
+  line: "The leaders after Joshua, and then the prophets, such as Samuel, Isaiah and Jeremiah."
+  text: "Pirkei Avot passes over the whole time of the judges and the kings in a few words, and it gives no names. The Bible does say that some elders lived on after Joshua and remembered what God had done. The list also leaves out the priests, although the Bible makes them teachers of the law."
+  cites: ["mishnah|Avot 1:1", "josh|Josh 24:31", "lev|Lev 10:8-11"]
+- id: great-assembly
+  name: The Great Assembly
+  also: [men of the great assembly, anshei knesset hagedolah]
+  from: elders-and-prophets
+  tie: Received it from the prophets, the rabbis say
+  basis: later
+  when: Between about 500 and 300 BCE
+  line: "A council of teachers in Jerusalem, after the Jews came back from exile in Babylon."
+  text: "The rabbis say that these men set the words of the main Jewish prayers and decided which books belong in the Bible. Modern scholars do not agree on what it was. Some think that no such council existed. Others think that the name stands for a whole period of time."
+  cites: ["mishnah|Avot 1:1", "wikipedia|Great Assembly"]
+- id: simeon-the-just
+  name: Simeon the Just
+  also: [shimon hatzaddik, simon the just, simeon the righteous]
+  from: great-assembly
+  tie: Called one of the last of the Great Assembly
+  basis: later
+  when: About 300 or about 200 BCE
+  line: "A high priest, the head of the Temple in Jerusalem."
+  text: "He is the first person after Joshua whom the chain calls by name. He taught that the world stands on three things: the Torah, the service in the Temple, and acts of kindness. Two high priests called Simeon lived about a hundred years apart, and scholars do not agree on which one is meant. A Jewish book of about 180 BCE praises one of them for repairing the Temple."
+  cites: ["mishnah|Avot 1:2", "sirach|Sir 50:1-4", "wikipedia|Simeon the Just"]
+- id: antigonus
+  name: Antigonus of Sokho
+  from: simeon-the-just
+  tie: Received it from Simeon the Just
+  basis: bible
+  when: Second or third century BCE
+  line: "A teacher from Sokho, a town south of Jerusalem, whose name is Greek."
+  text: "Only one of his sayings survives. Do not be like servants who work to get a reward, he says. Be like servants who work without expecting one. Greek kings ruled the land in his time, and his Greek name shows how far their culture had spread."
+  cites: ["mishnah|Avot 1:3"]
+- id: first-pairs
+  name: The first four pairs
+  also: [the pairs, zugot, shemaiah and avtalyon]
+  group: pairs
+  from: antigonus
+  tie: Received it from the teachers before them
+  basis: bible
+  when: About 170 to 30 BCE
+  line: "Teachers who are named two at a time, one pair in each generation."
+  text: "They are Yose ben Yoezer and Yose ben Yohanan, then Joshua ben Perahiah and Nittai of Arbel, then Judah ben Tabbai and Simeon ben Shetah, and then Shemaiah and Avtalyon. “Ben” means “son of.” The rabbis say that in each pair one led the high court and the other was his deputy."
+  cites: ["mishnah|Avot 1:4", "mishnah|Avot 1:6", "mishnah|Avot 1:8", "mishnah|Avot 1:10", "mishnah|Chagigah 2:2"]
+- id: hillel
+  name: Hillel
+  title: Hillel and Shammai
+  from: first-pairs
+  tie: Hillel studied with the fourth pair, Shemaiah and Avtalyon
+  basis: bible
+  when: Taught from about 30 BCE to 10 CE
+  line: "The last pair, and the most famous. They taught in Jerusalem just before the time of Jesus."
+  text: "Hillel came from Babylonia, now Iraq. The stories make him patient and Shammai strict. Each had a school of students, and the two schools argued about hundreds of laws. The Talmud, the great book of the rabbis’ debates, says that both schools spoke “the words of the living God.” Most of the time the law follows Hillel’s school."
+  cites: ["mishnah|Avot 1:12", "talmud-bavli|Pesachim 66a:3", "talmud-bavli|Shabbat 31a:6", "talmud-bavli|Eruvin 13b:10"]
+  see: [Hillel and the man on one foot]
+- id: gamaliel
+  name: Gamaliel the Elder
+  also: [rabban gamaliel]
+  from: hillel
+  side: true
+  tie: Hillel’s grandson
+  basis: bible
+  when: Led about 33 to 66 CE
+  line: "A leader of the high court in Jerusalem, who also appears in the Christian Bible."
+  text: "In the Book of Acts, he tells the court to leave the followers of Jesus alone. If their work comes only from people, he says, it will fail by itself. In the same book Paul, who carried the message of Jesus to people who were not Jews, says that Gamaliel was his teacher."
+  cites: ["talmud-bavli|Shabbat 15a:10", "acts|Acts 5:34-39", "acts|Acts 22:3"]
+  go: [{ label: "Paul, among the followers of Jesus", href: "/followers#paul" }]
+- id: yohanan-ben-zakkai
+  name: Yohanan ben Zakkai
+  group: temple
+  from: hillel
+  tie: Received it from Hillel and Shammai
+  basis: bible
+  when: First century CE
+  line: "The teacher who started again after the Romans burned the Temple in 70 CE."
+  text: "The Talmud says that his students carried him out of Jerusalem in a coffin while the Romans surrounded it. He asked the Roman general for one thing: the town of Yavneh, near the coast, and its teachers. There the rabbis learned to live as Jews without a Temple. The Talmud calls him the youngest of Hillel’s eighty students. He would have been very old by then, so some of this may be legend."
+  cites: ["mishnah|Avot 2:8", "talmud-bavli|Sukkah 28a:5", "talmud-bavli|Gittin 56a:15-18", "talmud-bavli|Gittin 56b:1-6"]
+  go: [{ label: "The story of the Temple’s fall", href: "/stories/the-temple-falls" }]
+- id: eliezer-and-joshua
+  name: Eliezer and Joshua
+  title: Rabbi Eliezer and Rabbi Joshua
+  from: yohanan-ben-zakkai
+  tie: Two of his five best students
+  basis: bible
+  when: About 70 to 120 CE
+  line: "Two colleagues who often disagreed."
+  text: "In the Talmud’s best-known argument, Rabbi Eliezer calls on miracles to prove that he is right, and at last a voice from heaven agrees with him. Rabbi Joshua stands up and says that the Torah “is not in heaven.” It was given to people, so people must decide by majority. God laughs and says: “My children have defeated me.”"
+  cites: ["mishnah|Avot 2:8", "talmud-bavli|Bava Metzia 59b:1-5"]
+- id: akiva
+  name: Rabbi Akiva
+  also: [akiva, akiba, rabbi akiba, akiva ben yosef]
+  from: eliezer-and-joshua
+  tie: Calls Rabbi Eliezer “my teacher”
+  basis: bible
+  when: Lived about 50 to 135 CE
+  line: "One of the greatest of the early rabbis."
+  text: "In one story, Moses visits Akiva’s classroom and cannot follow the lesson. Then Akiva tells his students that the law they are learning was given to Moses at Sinai, and Moses is calmed. The story admits that the teaching had changed a great deal, and still calls it the Torah of Moses. The Romans banned the teaching of Torah. Akiva went on, and they put him to death."
+  cites: ["talmud-bavli|Pesachim 66a:2", "talmud-bavli|Menachot 29b:3-5", "talmud-bavli|Berakhot 61b:6-8"]
+  see: [Rabbi Akiva’s students]
+- id: shimon-bar-yochai
+  name: Shimon bar Yochai
+  title: Rabbi Shimon bar Yochai
+  from: akiva
+  side: true
+  tie: One of his last five students
+  basis: bible
+  when: Second century CE
+  line: "A teacher who hid from the Romans in a cave."
+  text: "Jewish mystics honor him as the author of the Zohar, their most important book. Scholars say that it was written in Spain more than a thousand years after him. Many Jews visit his grave in the north of Israel on Lag BaOmer, a spring holiday."
+  cites: ["talmud-bavli|Yevamot 62b:10", "talmud-bavli|Shabbat 33b:5-8", "wikipedia|Shimon bar Yochai"]
+  see: [Shimon bar Yochai in the cave]
+  holidays: [lag-baomer]
+- id: meir
+  name: Rabbi Meir
+  also: [rabbi meir, beruriah, bruriah]
+  from: akiva
+  tie: One of Akiva’s last five students
+  basis: bible
+  when: Second century CE
+  line: "A teacher so sharp that the others could not always follow him."
+  text: "The Mishnah is the first written book of the rabbis’ laws. When it gives a law without a name, the Talmud says, the opinion is Rabbi Meir’s. His wife, Beruriah, is one of the few women the Talmud shows as a scholar. When he prayed for some criminals to die, she corrected him from a verse in Psalms: pray for the sins to end, not the sinners. He did, and they changed."
+  cites: ["talmud-bavli|Yevamot 62b:10", "talmud-bavli|Eruvin 13b:3-4", "talmud-bavli|Sanhedrin 86a:3", "talmud-bavli|Berakhot 10a:2-4"]
+- id: judah-the-prince
+  name: Rabbi Judah the Prince
+  also: [judah ha-nasi, yehuda hanasi, judah hanasi]
+  group: books
+  from: meir
+  tie: Sat behind Rabbi Meir as a student
+  basis: bible
+  when: Born about 135, died about 220 CE
+  line: "The man who put the Mishnah together, in Galilee, about 200 CE."
+  text: "Until then the rabbis had passed on their laws mostly by memory. He gathered them into one work with six parts, and it kept the losing opinions beside the winning ones. He said that he was sharper than the others because he had seen Rabbi Meir from behind, and that he would have been sharper still if he had seen his face. He was a descendant of Hillel."
+  cites: ["talmud-bavli|Eruvin 13b:5", "talmud-bavli|Bava Metzia 86a:1", "jewish-encyclopedia|Judah I"]
+  go: [{ label: "His family on the timeline", href: "/timeline#judah-ha-nasi" }]
+- id: rav
+  name: Rav
+  title: Rav, also called Abba Arikha
+  also: [abba arikha]
+  from: judah-the-prince
+  tie: Sat in Rabbi Judah’s court as its youngest member
+  basis: bible
+  when: Died in 247 CE
+  line: "The teacher who brought the Mishnah home to Babylonia, now Iraq."
+  text: "“Rav” simply means “master.” He founded a school in the town of Sura. The Jews of Babylonia lived outside the Roman Empire, and for the next 800 years their schools were among the most important in the Jewish world. The Talmud grew out of the discussions there."
+  cites: ["talmud-bavli|Gittin 59a:1", "talmud-bavli|Chullin 95b:10", "wikipedia|Abba Arikha"]
+- id: rav-huna
+  name: Rav Huna
+  from: rav
+  tie: Rav’s main student, and later head of his school
+  basis: bible
+  when: Died about 297 CE
+  line: "A farmer who became head of the school at Sura for about 40 years."
+  text: "He was poor when he was young and rich when he was old. The stories say that at mealtimes he opened his doors and called out: “Whoever is hungry, let him come and eat.” Jews still say almost the same words at the start of the seder, the Passover meal."
+  cites: ["talmud-bavli|Taanit 20b:15", "wikipedia|Rav Huna"]
+  go: [{ label: Passover, href: /holidays/passover }]
+- id: rav-ashi
+  name: Rav Ashi
+  from: rav-huna
+  tie: Led the same school about a century later
+  basis: later
+  when: Lived about 352 to 427 CE
+  line: "The teacher who began to put the Babylonian Talmud in order."
+  text: "The Talmud records the arguments of hundreds of rabbis about the Mishnah. It names Rav Ashi and his colleague Ravina as “the end of instruction.” Later teachers went on adding and editing, probably into the 500s or 600s. Another Talmud, shorter and older, was made in the land of Israel. When people say “the Talmud,” they mean the Babylonian one."
+  cites: ["talmud-bavli|Bava Metzia 86a:1", "wikipedia|Rav Ashi"]
+- id: rashi
+  name: Rashi
+  group: now
+  from: rav-ashi
+  tie: Explained the Talmud some 600 years later
+  basis: later
+  when: Lived from 1040 to 1105 CE
+  line: "A rabbi in Troyes, in the north of France."
+  text: "His name is short for Rabbi Shlomo Yitzchaki. He wrote notes that explain nearly the whole Talmud, a few words at a time, and more notes on the Bible. They have been printed beside the text ever since there were printed Talmuds. Many Jewish children still learn the Torah with them."
+  cites: ["wikipedia|Rashi", "rashi|Genesis 1:1"]
+- id: rabbis-today
+  name: Rabbis today
+  also: [semikhah, smicha, ordination, how do you become a rabbi]
+  from: rashi
+  tie: Teachers still make their students rabbis
+  basis: later
+  when: To the present day
+  line: "A rabbi is a teacher of Jewish law and life, not a priest."
+  text: "A new rabbi still receives semikhah, the title given by a teacher or a school. The old form was said to go back hand to hand to Moses. It ended in the 300s or 400s CE, so today’s form is a later one with the same name. Jews do not agree on the Oral Torah either. Orthodox Jews hold that God gave it to Moses. Many other Jews see it as the work of the rabbis over time. Karaite Jews do not accept it at all and follow only the Bible."
+  cites: ["wikipedia|Semikhah", "wikipedia|Karaite Judaism"]

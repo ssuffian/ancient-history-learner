@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { readdirSync } from "node:fs";
 import { afterEach, beforeAll, describe, expect, it } from "vitest";
 import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { setVoice } from "@/lib/torah/voice-store";
@@ -25,7 +26,10 @@ function open(id: string) {
   return story;
 }
 
-describe.each(["the-flood", "the-binding-of-isaac", "out-of-egypt", "david-and-goliath"])("story page: %s", (id) => {
+/** Every written story, one file each. */
+const WRITTEN = readdirSync("content/torah/stories").map((f) => f.replace(/\.yaml$/, ""));
+
+describe.each(WRITTEN)("story page: %s", (id) => {
   const timeline = () => screen.getByRole("region", { name: "When, and who is telling it" });
   const rows = () => [...timeline().querySelectorAll<HTMLButtonElement>("button[aria-expanded]")];
   const row = (name: string) => rows().find((b) => b.textContent!.startsWith(name))!;

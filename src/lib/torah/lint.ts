@@ -29,6 +29,12 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
       for (const x of list) yield { owner: `timeline ${kind} "${x.id}"`, cites: x.cites };
     for (const w of works) yield { owner: `timeline work "${w.title}"`, cites: w.cites };
   }
+  for (const b of t.books ?? []) yield { owner: `book "${b.id}"`, cites: b.cites };
+  for (const c of t.cards ?? []) {
+    yield { owner: `card "${c.term}"`, cites: c.cites };
+    if (c.when?.set.cites.length) yield { owner: `card "${c.term}" (date)`, cites: c.when.set.cites };
+  }
+  for (const x of t.traditions ?? []) yield { owner: `tradition "${x.name}"`, cites: x.cites };
   for (const x of t.map?.territories ?? []) yield { owner: `map "${x.id}"`, cites: x.cites };
   for (const s of t.stories) {
     if (s.status !== "ready") continue;
@@ -113,6 +119,22 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     for (const id of p.holidays) need(holidays, id, `podcast "${p.title}" holiday`);
     for (const id of p.stories) need(stories, id, `podcast "${p.title}" story`);
     if (p.portions.length + p.holidays.length + p.stories.length === 0) err(`podcast "${p.title}" is not tied to anything`);
+  }
+  const cards = new Set((t.cards ?? []).map((c) => c.term));
+  const books = unique("book", (t.books ?? []).map((b) => b.id));
+  // Two cards may not answer to the same words, or a search could not choose.
+  unique("card or tradition phrase", [...(t.cards ?? []).map((c) => [c.term, ...c.also]), ...(t.traditions ?? []).map((x) => x.also)].flatMap((l) => [...new Set(l.map((x) => x.toLowerCase()))]));
+  for (const c of t.cards ?? []) {
+    for (const id of [...c.stories, ...(c.tells ? [c.tells] : [])]) need(stories, id, `card "${c.term}" story`);
+    for (const id of c.questions) need(new Set(t.questions.map((q) => q.id)), id, `card "${c.term}" question`);
+    if (c.when) {
+      need(books, c.when.wrote, `card "${c.term}" book`);
+      if (!["beginnings", "family", "egypt", "wilderness", "after"].includes(c.when.group)) need(new Set(t.later.map((p) => p.period)), c.when.group, `card "${c.term}" period`);
+    }
+  }
+  for (const x of t.traditions ?? []) {
+    if (!cards.has(x.story)) need(stories, x.story, `tradition "${x.name}" story`);
+    need(holidays, x.holiday, `tradition "${x.name}" holiday`);
   }
   unique("glossary word", t.glossary.flatMap((g) => g.match ?? [g.term]));
   unique("name", t.names.map((n) => n.id));

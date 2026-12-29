@@ -3,312 +3,96 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
-import { runSearch, type SearchDoc, type SearchDocType } from "@/lib/search";
+import { find } from "@/lib/find/match";
+import type { Entry } from "@/lib/find/types";
 import { cn } from "@/lib/utils";
+import { useEntries } from "./find/use-find";
 
-/** How many suggestions the empty-query zero-state offers. */
-const ZERO_STATE_COUNT = 8;
-
-/** Display order + human label for each type group in the results. */
-const TYPE_GROUPS: { type: SearchDocType; label: string }[] = [
-  { type: "person", label: "People" },
-  { type: "deity", label: "Deities" },
-  { type: "people", label: "Peoples" },
-  { type: "place", label: "Places" },
-  { type: "event", label: "Events" },
-  { type: "story", label: "Stories" },
-  { type: "era", label: "Periods" },
-  { type: "question", label: "Questions" },
-];
+const searchFor = (q: string) => `/search?q=${encodeURIComponent(q)}`;
 
 function isTypingTarget(el: EventTarget | null): boolean {
-  if (!(el instanceof HTMLElement)) return false;
-  const tag = el.tagName;
-  return (
-    tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || el.isContentEditable
-  );
+  return el instanceof HTMLElement && (["INPUT", "TEXTAREA", "SELECT"].includes(el.tagName) || el.isContentEditable);
 }
 
 /**
- * The site-wide command palette. Mounted once in the root layout with a
- * server-built index; it renders nothing until opened. Opens on ⌘K / Ctrl-K,
- * on "/" (unless focus is in a field), and on a window `open-search` event (the
- * channel the header's Search button uses). A focus-trapped `role="dialog"`,
- * arrow keys move the highlight, Enter navigates, Escape closes.
+ * The quick search box, mounted once in the root layout. It opens on ⌘K or Ctrl-K,
+ * on "/" outside a field, and on a window `open-search` event from the header.
+ * The first answer can be read here; the last row leads to the search page.
  */
-export function SearchPalette({ docs }: { docs: SearchDoc[] }) {
+export function SearchPalette({ entries: given }: { entries?: Entry[] }) {
   const router = useRouter();
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
-  const panelRef = useRef<HTMLDivElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  const { data, failed } = useEntries(open && !given);
+  const entries = given ?? data;
 
-  // Zero-state: the highest-importance docs, precomputed once.
-  const zeroState = useMemo(
-    () =>
-      [...docs]
-        .sort((a, b) => b.importance - a.importance || a.name.localeCompare(b.name))
-        .slice(0, ZERO_STATE_COUNT),
-    [docs],
-  );
+  const q = query.trim();
+  const result = useMemo(() => (entries && q ? find(entries, q, 7) : undefined), [entries, q]);
+  const rows = useMemo(() => [
+    ...(result?.hits ?? []).map(({ entry: e }) => ({ key: e.id, name: e.name, kind: e.kind, text: e.text, href: e.href ?? searchFor(e.name) })),
+    ...(q ? [{ key: "all", name: `See everything for “${q}”`, kind: "", text: undefined, href: searchFor(q) }] : []),
+  ], [result, q]);
+  const at = Math.min(active, Math.max(0, rows.length - 1));
 
-  const trimmed = query.trim();
-  const search = useMemo(
-    () => (trimmed ? runSearch(docs, trimmed) : null),
-    [trimmed, docs],
-  );
-
-  // Type-group a doc list in display order. For an ACTIVE query the groups are
-  // reordered by their best (earliest-ranked) hit, so the top overall result
-  // leads rather than always deferring to the People group — otherwise an exact
-  // name match in a later group (e.g. the deity "Baal") gets buried under
-  // aka-substring people matches. The zero-state keeps the fixed taxonomy order.
-  const groupByType = useCallback(
-    (list: SearchDoc[], reorder: boolean) => {
-      const built = TYPE_GROUPS.map((g) => ({
-        key: g.type as string,
-        eyebrow: g.label,
-        concept: false,
-        items: list.filter((r) => r.type === g.type),
-      })).filter((g) => g.items.length > 0);
-      if (!reorder) return built;
-      return built.sort(
-        (a, b) => list.indexOf(a.items[0]) - list.indexOf(b.items[0]),
-      );
-    },
-    [],
-  );
-
-  // A section is one labelled block in the palette. Concept + did-you-mean hits
-  // carry a distinct eyebrow; literal + zero-state hits reuse the type labels.
-  // `sections` is the render order; `flat` mirrors it for stable keyboard nav.
-  const { sections, leadNote } = useMemo((): {
-    sections: { key: string; eyebrow: string; concept: boolean; items: SearchDoc[] }[];
-    leadNote?: string;
-  } => {
-    if (!search) {
-      // Blank query: highest-importance docs, fixed taxonomy order.
-      return { sections: groupByType(zeroState, false) };
-    }
-    const secs: { key: string; eyebrow: string; concept: boolean; items: SearchDoc[] }[] = [];
-    const conceptIds = new Set<string>();
-    if (search.concept && search.concept.docs.length > 0) {
-      for (const d of search.concept.docs) conceptIds.add(d.id);
-      secs.push({
-        key: "concept",
-        eyebrow: `Concept · ${search.concept.term} → ${search.concept.note}`,
-        concept: true,
-        items: search.concept.docs,
-      });
-    }
-    // Drop any literal hit already shown in the concept block so a doc never
-    // renders (or takes a nav slot) twice.
-    secs.push(...groupByType(search.results.filter((d) => !conceptIds.has(d.id)), true));
-    if (search.results.length === 0 && !search.concept) {
-      if (search.didYouMean && search.didYouMean.docs.length > 0) {
-        const { term, note } = search.didYouMean;
-        secs.push({
-          key: "did-you-mean",
-          eyebrow: `Did you mean — ${term}${note ? ` (${note})` : ""}`,
-          concept: true,
-          items: search.didYouMean.docs,
-        });
-      } else if (search.suggestions.length > 0) {
-        secs.push({
-          key: "suggestions",
-          eyebrow: "Closest matches",
-          concept: false,
-          items: search.suggestions,
-        });
-        return { sections: secs, leadNote: `Nothing matches “${trimmed}”. Did you mean:` };
-      }
-    }
-    return { sections: secs };
-  }, [search, zeroState, groupByType, trimmed]);
-
-  const flat = useMemo(() => sections.flatMap((s) => s.items), [sections]);
-
-  const close = useCallback(() => setOpen(false), []);
-
-  // Every open path resets to a fresh palette (blank query, first result
-  // highlighted). The input focuses itself via autoFocus on mount.
-  const openPalette = useCallback(() => {
-    setQuery("");
-    setActive(0);
-    setOpen(true);
-  }, []);
-
-  // The highlight is clamped at render time, so shrinking result sets never
-  // strand it out of range (no state sync needed).
-  const activeIdx = flat.length === 0 ? 0 : Math.min(active, flat.length - 1);
-
-  // Global open/close shortcuts + the header button's event channel.
+  const show = useCallback(() => { setQuery(""); setActive(0); setOpen(true); }, []);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      const isK = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k";
-      if (!open) {
-        if (isK || (e.key === "/" && !isTypingTarget(e.target))) {
-          e.preventDefault();
-          openPalette();
-        }
-      } else if (e.key === "Escape" || isK) {
-        e.preventDefault();
-        setOpen(false);
-      }
+      const k = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k";
+      if (!open && (k || (e.key === "/" && !isTypingTarget(e.target)))) { e.preventDefault(); show(); }
+      else if (open && (e.key === "Escape" || k)) { e.preventDefault(); setOpen(false); }
     };
     document.addEventListener("keydown", onKey);
-    window.addEventListener("open-search", openPalette);
-    return () => {
-      document.removeEventListener("keydown", onKey);
-      window.removeEventListener("open-search", openPalette);
-    };
-  }, [open, openPalette]);
-
-  const go = useCallback(
-    (href: string) => {
-      setOpen(false);
-      router.push(href);
-    },
-    [router],
-  );
+    window.addEventListener("open-search", show);
+    return () => { document.removeEventListener("keydown", onKey); window.removeEventListener("open-search", show); };
+  }, [open, show]);
 
   if (!open) return null;
-
-  const onInputKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (flat.length === 0) return;
-    if (e.key === "ArrowDown") {
-      e.preventDefault();
-      setActive((activeIdx + 1) % flat.length);
-    } else if (e.key === "ArrowUp") {
-      e.preventDefault();
-      setActive((activeIdx - 1 + flat.length) % flat.length);
-    } else if (e.key === "Enter") {
-      e.preventDefault();
-      const hit = flat[activeIdx];
-      if (hit) go(hit.href);
-    }
+  const go = (href: string) => { setOpen(false); router.push(href); };
+  const onInput = (e: React.KeyboardEvent) => {
+    if (rows.length === 0) return;
+    if (e.key === "ArrowDown") { e.preventDefault(); setActive((at + 1) % rows.length); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); setActive((at - 1 + rows.length) % rows.length); }
+    else if (e.key === "Enter") { e.preventDefault(); go(rows[at].href); }
   };
-
-  // Minimal focus trap: keep Tab within the panel.
-  const onPanelKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+  const trap = (e: React.KeyboardEvent) => {
     if (e.key !== "Tab") return;
-    const focusable = panelRef.current?.querySelectorAll<HTMLElement>(
-      'button, [href], input, [tabindex]:not([tabindex="-1"])',
-    );
-    if (!focusable || focusable.length === 0) return;
-    const first = focusable[0];
-    const last = focusable[focusable.length - 1];
-    if (e.shiftKey && document.activeElement === first) {
-      e.preventDefault();
-      last.focus();
-    } else if (!e.shiftKey && document.activeElement === last) {
-      e.preventDefault();
-      first.focus();
-    }
+    const all = [...(panel.current?.querySelectorAll<HTMLElement>("input, button") ?? [])];
+    const end = e.shiftKey ? all[0] : all.at(-1);
+    if (document.activeElement === end) { e.preventDefault(); (e.shiftKey ? all.at(-1) : all[0])?.focus(); }
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center p-4 pt-[10vh] sm:pt-[14vh]">
-      <div
-        aria-hidden
-        onClick={close}
-        className="absolute inset-0 bg-black/40 transition-opacity"
-      />
-      <div
-        ref={panelRef}
-        role="dialog"
-        aria-modal="true"
-        aria-label="Search"
-        onKeyDown={onPanelKeyDown}
-        className={cn(
-          "relative flex max-h-[70vh] w-full max-w-xl flex-col overflow-hidden rounded-lg",
-          "border border-[var(--limestone-line)] bg-background text-foreground shadow-2xl outline-none",
-        )}
-      >
+    <div className="fixed inset-0 z-50 flex items-start justify-center p-4 pt-[8vh] sm:pt-[14vh]">
+      <div aria-hidden onClick={() => setOpen(false)} className="absolute inset-0 bg-black/40" />
+      <div ref={panel} role="dialog" aria-modal="true" aria-label="Search" onKeyDown={trap} className="relative flex max-h-[75vh] w-full max-w-xl flex-col overflow-hidden rounded-lg border border-[var(--limestone-line)] bg-background text-foreground shadow-2xl">
         <div className="flex items-center gap-3 border-b border-[var(--limestone-line)] px-4 py-3">
-          <Search className="size-4 shrink-0 text-foreground/50" aria-hidden />
+          <Search className="size-4 shrink-0 text-foreground/60" aria-hidden />
           <input
-            role="combobox"
-            aria-expanded="true"
-            aria-controls="search-results"
-            aria-autocomplete="list"
-            type="text"
-            value={query}
-            autoFocus
-            onChange={(e) => {
-              setQuery(e.target.value);
-              setActive(0); // a new query re-anchors the highlight to the top hit
-            }}
-            onKeyDown={onInputKeyDown}
-            placeholder="Search people, places, events, stories…"
-            className="w-full bg-transparent font-prose text-lg outline-none placeholder:text-foreground/40"
+            role="combobox" aria-expanded={rows.length > 0} aria-controls="search-results" aria-autocomplete="list" aria-label="What did you hear?"
+            aria-activedescendant={rows.length > 0 ? `hit-${at}` : undefined}
+            type="text" value={query} autoFocus autoComplete="off" spellCheck={false} maxLength={200}
+            onChange={(e) => { setQuery(e.target.value); setActive(0); }} onKeyDown={onInput}
+            placeholder="A name, a story, a saying…"
+            className="w-full bg-transparent text-lg outline-none placeholder:text-foreground/55"
           />
-          <kbd className="hidden shrink-0 rounded border border-[var(--limestone-line)] px-1.5 py-0.5 text-[0.65rem] text-foreground/50 sm:inline">
-            Esc
-          </kbd>
+          <button type="button" onClick={() => setOpen(false)} className="shrink-0 text-sm text-foreground/70 hover:text-foreground">Close</button>
         </div>
-
-        <div id="search-results" role="listbox" aria-label="Results" className="min-h-0 flex-1 overflow-y-auto py-2">
-          {flat.length === 0 ? (
-            <p className="px-4 py-8 text-center font-prose italic text-foreground/60">
-              Nothing matches “{trimmed}”.
-            </p>
-          ) : (
-            <>
-              {!trimmed && (
-                <p className="eyebrow px-4 pb-1 pt-2">Suggestions</p>
-              )}
-              {leadNote && (
-                <p className="px-4 pb-1 pt-2 font-prose text-sm italic text-foreground/60">
-                  {leadNote}
-                </p>
-              )}
-              {sections.map((group) => (
-                <div key={group.key} className="pb-1">
-                  <p
-                    className={cn(
-                      "eyebrow px-4 pb-1 pt-2",
-                      group.concept ? "text-lapis" : "text-foreground/45",
-                    )}
-                  >
-                    {group.eyebrow}
-                  </p>
-                  {group.items.map((doc) => {
-                    const idx = flat.indexOf(doc);
-                    const isActive = idx === activeIdx;
-                    return (
-                      <button
-                        key={doc.id}
-                        type="button"
-                        role="option"
-                        aria-selected={isActive}
-                        onMouseMove={() => setActive(idx)}
-                        onClick={() => go(doc.href)}
-                        className={cn(
-                          "flex w-full flex-col items-start gap-0.5 px-4 py-2 text-left transition-colors",
-                          isActive ? "bg-lapis/10" : "hover:bg-foreground/5",
-                        )}
-                      >
-                        <span
-                          className={cn(
-                            "font-display text-base font-medium leading-tight",
-                            isActive ? "text-lapis" : "text-foreground",
-                          )}
-                        >
-                          {doc.name}
-                        </span>
-                        {doc.tagline && (
-                          <span className="font-prose text-sm italic text-foreground/60">
-                            {doc.tagline}
-                          </span>
-                        )}
-                      </button>
-                    );
-                  })}
-                </div>
-              ))}
-            </>
-          )}
+        {!q && <p className="px-4 py-5 text-foreground/75">Heard something and not sure what it is? Type it in, however you think it is spelled.</p>}
+        {q && !entries && <p role="status" className="px-4 pt-4 text-foreground/75">{failed ? "The answers could not be loaded." : "Loading…"}</p>}
+        {result?.guess && result.hits[0] && <p className="px-4 pt-3 text-sm text-foreground/75">Nothing is called “{q}”. This is for {result.hits[0].entry.name}.</p>}
+        {result && result.hits.length === 0 && <p className="px-4 pt-4 text-foreground/80">No answer for “{q}” yet. It may still come up inside a story.</p>}
+        <div id="search-results" role="listbox" aria-label="Results" className="min-h-0 flex-1 overflow-y-auto py-1">
+          {rows.map((r, i) => (
+            <button key={r.key} id={`hit-${i}`} type="button" role="option" aria-selected={i === at} onMouseMove={() => setActive(i)} onClick={() => go(r.href)} className={cn("block w-full px-4 py-2.5 text-left", i === at && "bg-lapis/10")}>
+              <span className="flex flex-wrap items-baseline gap-x-3">
+                <span className={cn("font-medium", r.key === "all" ? "text-lapis" : "font-display text-lg leading-tight")}>{r.name}</span>
+                {r.kind && <span className="text-xs text-foreground/70">{r.kind}</span>}
+              </span>
+              {r.text && <span className={cn("text-sm leading-relaxed text-foreground/80", i === 0 ? "line-clamp-6" : "line-clamp-1")}>{r.text}</span>}
+            </button>
+          ))}
         </div>
       </div>
     </div>

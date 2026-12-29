@@ -81,7 +81,7 @@ export function Scenes({ story, places, sources, works = [] }: { story: ReadySto
     <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)] lg:gap-12">
       <ol ref={list} className="order-2 space-y-14 lg:order-1">
         {story.scenes.map((s, i) => (
-          <li key={s.title} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-x-3">
+          <li key={s.title} id={`step-${i + 1}`} className="grid scroll-mt-6 grid-cols-[2rem_minmax(0,1fr)] gap-x-3">
             <span aria-hidden className="pt-0.5 font-display text-2xl leading-none text-bronze">{i + 1}</span>
             <div className="space-y-6">
               <div data-scene={i} className="space-y-2">

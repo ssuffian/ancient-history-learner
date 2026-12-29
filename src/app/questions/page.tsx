@@ -1,12 +1,39 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { questionList } from "@/lib/find/build";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { torahPageData } from "@/lib/torah/page-data";
 
 export const metadata: Metadata = { title: "Questions", description: "The mysteries of the Torah, and how settled each answer is." };
 
+/** Questions answered on other pages. The short answer opens here. */
+function More({ id, title, note, items }: { id: string; title: string; note: string; items: { q: string; text: string; href: string; about: string }[] }) {
+  return (
+    <section aria-labelledby={id} className="max-w-3xl space-y-4">
+      <div>
+        <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{title}</h2>
+        <p className="text-foreground/75">{note}</p>
+      </div>
+      <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
+        {items.map((x) => (
+          <li key={x.href + x.q}>
+            <details className="py-3">
+              <summary className="cursor-pointer"><span className="font-medium">{x.q}</span> <span className="text-sm text-foreground/70">{x.about}</span></summary>
+              <div className="space-y-2 pt-2 pl-4">
+                <p className="leading-relaxed text-foreground/85">{x.text}</p>
+                <Link href={x.href} className="text-lapis underline underline-offset-2">Read more at {x.about}</Link>
+              </div>
+            </details>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export default async function QuestionsPage() {
   const { torah } = await torahPageData();
+  const list = questionList(torah);
   return (
     <TorahPage title="Questions" intro="Each has a short answer, how settled it is, and who says what." filter={false}>
       <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
@@ -22,6 +49,8 @@ export default async function QuestionsPage() {
           </li>
         ))}
       </ul>
+      <More id="stories" title="Argued about in the stories" note="Each opens at the end of its story, with the sides explained." items={list.stories} />
+      <More id="table" title="To talk about at the table" note="One for each holiday and each weekly Torah reading." items={list.table} />
     </TorahPage>
   );
 }

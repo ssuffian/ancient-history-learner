@@ -3,6 +3,7 @@ import Link from "next/link";
 import { RelationFinder } from "@/components/torah/FamilyTree";
 import { TimelineChart } from "@/components/torah/TimelineChart";
 import { TimelineList } from "@/components/torah/TimelineList";
+import { TimelineTabs } from "@/components/torah/TimelineTabs";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { Words } from "@/components/torah/Words";
 import { Cites } from "@/components/torah/Cites";
@@ -25,6 +26,7 @@ export default async function TimelinePage() {
       intro="One family, from Adam to today. Each bar is a life. After Abraham the line splits in two: Isaac’s side leads to Moses, King David and Jesus, and Ishmael’s side leads to Muhammad."
       filter={false}
     >
+      <TimelineTabs on="people" />
       <TimelineChart data={data} />
 
       <section aria-labelledby="how" className="space-y-6 border-t border-[var(--limestone-line)] pt-8">

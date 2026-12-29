@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SearchBox } from "@/components/find/SearchBox";
 import { StoryPath } from "@/components/torah/StoryPath";
 import { VoiceMark } from "@/components/torah/VoiceMark";
 import { storyLine } from "@/lib/torah/line";
@@ -8,6 +9,7 @@ const DOORS = [
   { href: "/calendar", label: "Calendar", text: "This week’s portion and the next holidays, tied to the stories." },
   { href: "/places", label: "Places", text: "A map you can move through time. Tap a spot to see who was there." },
   { href: "/timeline", label: "Timeline", text: "Adam to today on one chart, with David, Jesus and Muhammad." },
+  { href: "/timeline/stories", label: "Story timeline", text: "Every story: when it is set, when it was written, and the holidays that came from it." },
   { href: "/tree", label: "Family tree", text: "Adam to Moses to King David, and how any two are related." },
   { href: "/when-where", label: "When & where", text: "Maps, who was alive, and what else was going on, up to 70 CE." },
   { href: "/names", label: "Names", text: "What they mean, and who gets a new one." },
@@ -27,6 +29,10 @@ export default async function Home() {
         <p className="font-prose text-xl leading-relaxed text-foreground/85">
           The Torah follows one family from Adam to Moses. Read it here as fourteen stories in order, with the people, the places, and how other traditions tell it. Then keep going, to the kings, the exile and Rome.
         </p>
+        <div className="space-y-2">
+          <h2 className="font-display text-xl font-semibold">Heard something and not sure what it is?</h2>
+          <SearchBox />
+        </div>
         <Link href="/stories/the-flood" className="inline-flex min-h-11 items-center rounded-sm bg-foreground px-5 font-medium text-background hover:opacity-90">Start with the Flood</Link>
       </header>
 

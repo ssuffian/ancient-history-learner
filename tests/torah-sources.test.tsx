@@ -28,8 +28,14 @@ const WORDLESS = new Set(["ugaritic-texts|KTU 1.4"]);
 describe("source passages", () => {
   it("has the words, or says why not, for every passage cited", async () => {
     const { passages } = await loadPassages();
-    const missing = [...citedPassages(data.torah)].filter((c) => parseCite(c).locus && !WORDLESS.has(c) && !(passages[c]?.lines.length || passages[c]?.note));
+    const missing = [...citedPassages(data.torah)].filter((c) => parseCite(c).locus && !c.startsWith("wikipedia|") && !WORDLESS.has(c) && !(passages[c]?.lines.length || passages[c]?.note));
     expect(missing).toEqual([]);
+  });
+
+  it("opens a Wikipedia article at the article itself", async () => {
+    const view = await passageView("wikipedia|Isra' and Mi'raj", data.kb.sources);
+    expect(view!.link).toBe("https://en.wikipedia.org/wiki/Isra'_and_Mi'raj");
+    expect(view!.note).toContain("Isra' and Mi'raj");
   });
 
   it("keeps no empty or marked-up line", async () => {

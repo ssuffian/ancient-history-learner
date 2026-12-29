@@ -1,0 +1,133 @@
+import { cache } from "react";
+import type { KnowledgeBase } from "../content";
+import type { Graph } from "../graph";
+import { getGraph, getKB } from "../kb";
+import { citeHref, citeKey, citeLabel, type Cite } from "../torah/cite";
+import { loadTorah } from "../torah/load";
+import type { ReadyStory, Torah } from "../torah/schema";
+import { plain } from "./match";
+import type { Entry, FindCite, FindLink, SceneText } from "./types";
+
+const ROUTE: Record<string, [route: string, kind: string]> = {
+  person: ["people", "Person"], people: ["peoples", "People"], place: ["places", "Place"], event: ["events", "Event"], deity: ["deities", "God"],
+};
+const CARD_KIND = { story: "Story", saying: "Saying", person: "Person", being: "Legend", idea: "Idea" } as const;
+export const searchLink = (term: string) => `/search?q=${encodeURIComponent(term)}`;
+
+export const readyStories = (torah: Torah) => torah.stories.filter((s): s is ReadyStory => s.status === "ready");
+/** Every explained question on the site, with where it is answered. */
+export function questionList(torah: Torah) {
+  return {
+    full: torah.questions.map((q) => ({ q: q.question, text: q.short, href: `/questions/${q.id}`, about: "" })),
+    stories: readyStories(torah).flatMap((s) => s.debates.map((d) => ({ q: d.question, text: d.short, href: `/stories/${s.id}#debates`, about: s.title }))),
+    table: [...torah.holidays, ...torah.portions].map((r) => ({ q: r.ask.q, text: r.ask.text, href: `/calendar/${r.id}#ask`, about: r.name })),
+  };
+}
+
+/** The words of a story, step by step. */
+export function buildScenes(torah: Torah): SceneText[] {
+  return readyStories(torah).flatMap((s) => s.scenes.map((c, i) => ({
+    story: s.title, title: c.title, href: `/stories/${s.id}#step-${i + 1}`,
+    text: [c.text, ...c.accounts.flatMap((a) => [a.text, a.matters ?? "", ...(a.more?.telling ?? [])]), ...c.brief.map((b) => b.text)].filter(Boolean).join(" "),
+  })));
+}
+
+/** How sure we are that a text answers "what is this?". A card is written for it; a tagline is not. */
+const RANK = { note: 1, tagline: 2, word: 3, card: 4 } as const;
+
+/** Everything the site can explain, one entry for each name. */
+export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Entry[] {
+  const cite = (c: Cite): FindCite => ({ cite: citeKey(c), label: citeLabel(c.sourceId, c.locus, kb.sources.get(c.sourceId)?.reference), href: citeHref(c.sourceId, c.locus) });
+  const out: Entry[] = [];
+  const things = new Map<string, Entry>();
+  const ranks = new Map<Entry, number>();
+  /** The exact forms to look for in the stories, capitals and all. */
+  const forms = new Map<Entry, Set<string>>();
+
+  type Part = Omit<Partial<Entry>, "cites" | "more"> & { kind: string; name: string; rank?: number; cites?: Cite[]; link?: FindLink; match?: string[] };
+  function add(p: Part, alone = false): Entry {
+    const keys = [p.name, ...(p.match ?? [])].map(plain);
+    let e = alone ? undefined : keys.map((k) => things.get(k)).find(Boolean);
+    if (!e) {
+      e = { id: `${p.kind}-${p.name}`, kind: p.kind, name: p.name, also: [], weight: 0 };
+      out.push(e);
+      if (!alone) for (const k of keys) if (!things.has(k)) things.set(k, e);
+    }
+    const rank = p.rank ?? RANK.tagline;
+    if (p.text && rank > (ranks.get(e) ?? 0)) {
+      e.text = p.text;
+      e.cites = p.cites?.map(cite);
+      ranks.set(e, rank);
+    }
+    const names = new Set([e.name, ...e.also].map(plain));
+    for (const a of [p.name, ...(p.match ?? []), ...(p.also ?? [])]) if (!names.has(plain(a))) { names.add(plain(a)); e.also.push(a); }
+    if (!alone) forms.set(e, new Set([...(forms.get(e) ?? []), p.name, ...(p.match ?? [])]));
+    e.hebrew ??= p.hebrew;
+    e.href ??= p.href;
+    if (p.link && p.link.href !== e.href && !e.more?.some((m) => m.href === p.link!.href)) (e.more ??= []).push(p.link);
+    if (p.stories) for (const s of p.stories) if (!e.stories?.some((x) => x.href === s.href)) (e.stories ??= []).push(s);
+    e.weight = Math.max(e.weight, p.weight ?? 0);
+    return e;
+  }
+
+  const title = new Map(readyStories(torah).map((s) => [s.id, { label: s.title, href: `/stories/${s.id}` }]));
+  const storyLinks = (ids: string[]) => ids.flatMap((id) => title.get(id) ?? []);
+
+  for (const { entity: e } of kb.entities.values()) {
+    const [route, kind] = ROUTE[e.type] ?? [e.type, e.type];
+    add({ kind, name: e.name, also: e.aka, text: e.tagline ?? e.summary, href: `/${route}/${e.id}`, weight: Math.min(60, graph.importanceOf(e.id) / 8) }, e.type === "event");
+  }
+  for (const p of torah.people) add({ kind: "Person", name: p.name, text: p.note, rank: RANK.note, cites: p.cites, link: { label: "In the family tree", href: `/tree/${p.id}` }, weight: 12 });
+  for (const p of torah.timeline?.people ?? []) add({ kind: "Person", name: p.name, text: p.note, rank: RANK.note, cites: p.cites, link: { label: "On the timeline", href: `/timeline#${p.id}` }, weight: 10 });
+  for (const w of torah.glossary) add({ kind: "Word", name: w.term, match: w.match, text: w.text, rank: RANK.word, hebrew: w.hebrew, weight: 20 });
+  for (const h of torah.holidays) add({ kind: "Holiday", name: h.name, also: [h.means], text: `${h.line} ${h.when}.`, rank: RANK.word, hebrew: h.hebrew, href: `/calendar/${h.id}`, stories: storyLinks(h.stories), weight: 45 });
+  const cards = new Map((torah.cards ?? []).map((c) => [c.term, c]));
+  for (const c of cards.values()) add({ kind: CARD_KIND[c.kind], name: c.term, also: c.also, text: c.text, rank: RANK.card, cites: c.cites, stories: storyLinks(c.stories), link: c.when && { label: "On the story timeline", href: `/timeline/stories#${c.id}` }, weight: 50 })
+    .more = [...(things.get(plain(c.term))!.more ?? []), ...c.questions.map((id) => ({ label: torah.questions.find((q) => q.id === id)!.question, href: `/questions/${id}` }))];
+  for (const t of torah.traditions ?? []) {
+    const card = cards.get(t.story);
+    const e = add({ kind: "Tradition", name: t.name, also: t.also, text: `${t.text} When: ${t.when}.`, rank: RANK.card, cites: t.cites, stories: storyLinks([t.story]), link: card && { label: `The story: ${card.term}`, href: searchLink(card.term) }, weight: 46 });
+    if (e.kind === "Word") e.kind = "Holiday";
+  }
+  for (const n of torah.names) add({ kind: "Name", name: n.name, text: n.torah.text, rank: RANK.note, hebrew: n.hebrew, cites: n.torah.cites, link: { label: "What the name means", href: `/names#${n.id}` }, weight: 14 });
+  for (const n of torah.neighbors) add({ kind: "People", name: n.name, text: n.line, rank: RANK.note, link: { label: "Israel’s neighbors", href: `/neighbors#${n.id}` }, weight: 14 });
+  for (const p of torah.places) add({ kind: "Place", name: p.name, text: p.note, rank: RANK.note, cites: p.cites, weight: 8 });
+  for (const w of torah.works) add({ kind: "Ancient text", name: w.name, text: [`${w.who}. ${w.when}.`, w.about[0]].join(" "), rank: RANK.tagline, cites: w.cites, weight: 9 });
+
+  // Stories, questions and readings keep their own entry, even when a name is shared.
+  const told = new Set([...cards.values()].map((c) => c.tells));
+  for (const s of torah.stories) {
+    if (s.status === "ready") add({ kind: "Story", name: s.title, text: s.line, href: `/stories/${s.id}`, weight: 70 }, true);
+    else if (!told.has(s.id)) add({ kind: "Story", name: s.title, text: `${s.line} It is in ${s.reference}. We have not written this one yet.`, weight: 20 }, true);
+  }
+  for (const { era } of kb.eras.values()) add({ kind: "Period", name: era.title, text: era.hook, href: `/when-where/${era.id}`, weight: 11 }, true);
+  for (const p of torah.portions) add({ kind: "Weekly reading", name: p.name, also: [p.means], text: p.line, hebrew: p.hebrew, href: `/calendar/${p.id}`, weight: 7 }, true);
+  const asked = questionList(torah);
+  for (const [list, weight] of [[asked.full, 25], [asked.stories, 16], [asked.table, 6]] as const)
+    for (const q of list) add({ kind: q.about ? `Question · ${q.about}` : "Question", name: q.q, also: q.about ? [`${q.q} ${q.about}`] : [], text: q.text, href: q.href, weight }, true);
+
+  const missing: string[] = [];
+  for (const [name, also] of Object.entries(torah.also ?? {})) {
+    const e = out.find((x) => x.kind === "Story" && x.name === name && x.href) ?? things.get(plain(name)) ?? out.find((x) => x.name === name);
+    if (!e) { missing.push(name); continue; }
+    for (const a of also) if (![e.name, ...e.also].some((x) => plain(x) === plain(a))) e.also.push(a);
+  }
+
+  if (missing.length > 0) throw new Error(`also.yaml: nothing on the site is called: ${missing.join(", ")}`);
+
+  // Where each name comes up in the stories, and in the questions.
+  const whole = new Map<string, string>();
+  for (const s of buildScenes(torah)) { const id = s.href.slice(9, s.href.indexOf("#")); whole.set(id, `${whole.get(id) ?? ""} ${s.title}. ${s.text}`); }
+  const questions = [...asked.full, ...asked.stories];
+  for (const [e, names] of forms) {
+    const list = [...names].filter((n) => n.length > 2 && /^\p{Lu}/u.test(n)).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    if (list.length === 0) continue;
+    const re = new RegExp(`(?<![\\p{L}\\p{N}-])(?:${list.join("|")})(?![\\p{L}\\p{N}-])`, "gu");
+    const seen = [...whole].map(([id, text]) => ({ id, n: text.match(re)?.length ?? 0 })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n);
+    for (const l of storyLinks(seen.map((x) => x.id))) if ((e.stories?.length ?? 0) < 5 && !e.stories?.some((x) => x.href === l.href)) (e.stories ??= []).push(l);
+    for (const q of questions) if (q.q.match(re) && (e.more?.length ?? 0) < 5) (e.more ??= []).push({ label: q.q, href: q.href });
+  }
+  return out;
+}
+
+export const getEntries = cache(async () => buildEntries(await loadTorah(), await getKB(), await getGraph()));

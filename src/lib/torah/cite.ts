@@ -18,7 +18,7 @@ export const HEBREW: Record<string, string> = {
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
   neh: "Nehemiah",
   ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah", dan: "Daniel",
-  mal: "Malachi",
+  mal: "Malachi", job: "Job", prov: "Proverbs", eccl: "Ecclesiastes",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
@@ -46,12 +46,16 @@ const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   hosea: [[1, 10, 11, 2, -9], [2, 1, 23, 2, 2], [11, 12, 12, 12, -11], [12, 1, 14, 12, 1], [13, 16, 16, 14, -15], [14, 1, 9, 14, 1]],
   deut: [[12, 32, 32, 13, -31], [13, 1, 18, 13, 1], [22, 30, 30, 23, -29], [23, 1, 25, 23, 1], [29, 1, 1, 28, 68], [29, 2, 29, 29, -1]],
   "1sam": [[21, 1, 15, 21, 1], [23, 29, 29, 24, -28], [24, 1, 22, 24, 1]],
+  "2sam": [[18, 33, 33, 19, -32], [19, 1, 43, 19, 1]],
   // Verse 0 is the heading, which the Hebrew counts as a verse.
   ps: [[34, 0, 22, 34, 1], [52, 0, 9, 52, 2], [59, 0, 17, 59, 1]],
   isa: [[9, 1, 1, 8, 22], [9, 2, 21, 9, -1]],
   jer: [[9, 1, 1, 8, 22], [9, 2, 26, 9, -1]],
   dan: [[4, 1, 3, 3, 30], [4, 4, 37, 4, -3], [5, 31, 31, 6, -30], [6, 1, 28, 6, 1]],
   mal: [[4, 1, 6, 3, 18]],
+  jonah: [[1, 17, 17, 2, -16], [2, 1, 10, 2, 1]],
+  job: [[41, 1, 8, 40, 24], [41, 9, 34, 41, -8]],
+  eccl: [[5, 1, 1, 4, 16], [5, 2, 20, 5, -1]],
 };
 
 export function hebrewVerses(book: string, chapter: number, verse: number): [number, number] {
@@ -139,6 +143,7 @@ const SHORT: Record<string, string> = {
   "suetonius": "Suetonius,", "sulpicius-severus": "Sulpicius Severus, Chronicle", "eusebius": "Eusebius, Church History", "eutychius": "Eutychius,",
   "musnad-ahmad": "Musnad Ahmad", "temple-warning": "Warning stone from the Temple", "trumpeting-place": "The “place of trumpeting” stone", "antigonus-coin": "Menorah coin of King Antigonus",
   "judaea-capta": "“Judea captured” coins", "ameling-2018": "Ameling, review of Zollschan’s Rome and Judaea", "lendering-siege": "Lendering, on the destruction of Jerusalem", "iaa-2011": "Israel Antiquities Authority, 2011",
+  "wikipedia": "Wikipedia:", "pilate-stone": "Pilate Stone",
   "cassius-dio": "Cassius Dio, Roman History", "arch-of-titus": "Arch of Titus",
 };
 

@@ -12,7 +12,7 @@ import { SearchPalette } from "@/components/SearchPalette";
 import { SiteHeader } from "@/components/SiteHeader";
 import { ProfileHeader } from "@/components/ProfileHeader";
 import NotFound from "@/app/not-found";
-import type { SearchDoc } from "@/lib/search";
+import type { Entry } from "@/lib/find/types";
 import type { Profile } from "@/lib/projections/types";
 
 afterEach(() => {
@@ -20,27 +20,26 @@ afterEach(() => {
   push.mockReset();
 });
 
-const DOCS: SearchDoc[] = [
-  { id: "david", href: "/people/david", name: "David", aka: ["Dawud"], type: "person", tagline: "Shepherd king.", importance: 100 },
-  { id: "saul", href: "/people/saul", name: "Saul", aka: [], type: "person", tagline: "First king.", importance: 80 },
-  { id: "hebron", href: "/places/hebron", name: "Hebron", aka: [], type: "place", importance: 40 },
-  { id: "goliath-story", href: "/stories/david-and-goliath", name: "David & Goliath", aka: [], type: "story", tagline: "A shepherd, a giant.", importance: 2 },
+const ENTRIES: Entry[] = [
+  { id: "david", href: "/people/david", name: "David", also: ["Dawud"], kind: "Person", text: "Shepherd king.", weight: 60 },
+  { id: "saul", href: "/people/saul", name: "Saul", also: [], kind: "Person", text: "First king.", weight: 50 },
+  { id: "hebron", href: "/places/hebron", name: "Hebron", also: [], kind: "Place", weight: 40 },
+  { id: "goliath", href: "/stories/david-and-goliath", name: "David & Goliath", also: [], kind: "Story", text: "A shepherd, a giant.", weight: 2 },
+  { id: "shibboleth", name: "Shibboleth", also: [], kind: "Saying", text: "A word that shows who belongs.", weight: 5 },
 ];
 
 function openWith(fire: () => void) {
-  render(<SearchPalette docs={DOCS} />);
+  render(<SearchPalette entries={ENTRIES} />);
   expect(screen.queryByRole("dialog")).toBeNull();
   fire();
   return screen.getByRole("dialog", { name: "Search" });
 }
 
 describe("SearchPalette", () => {
-  it("opens on ⌘K and shows zero-state suggestions", () => {
+  it("opens on ⌘K and says what it is for", () => {
     const dialog = openWith(() => fireEvent.keyDown(document, { key: "k", metaKey: true }));
     expect(dialog).toBeTruthy();
-    // Zero-state: highest-importance docs surface as suggestions.
-    expect(screen.getByText("David")).toBeTruthy();
-    expect(screen.getByText("Saul")).toBeTruthy();
+    expect(screen.getByText(/Heard something/)).toBeTruthy();
   });
 
   it("opens on Ctrl+K", () => {
@@ -89,21 +88,14 @@ describe("SearchPalette", () => {
     expect(screen.queryByRole("dialog")).toBeNull();
   });
 
-  it("renders the top-ranked hit first even across type groups (exact name beats aka)", () => {
-    // Query "baal": the deity Baal is an exact name match (top rank); Gideon and
-    // Ish-bosheth match only via their akas. The palette groups by type, but the
-    // group carrying the best hit must render first so Baal isn't buried under
-    // the People group.
-    const docs: SearchDoc[] = [
-      { id: "baal", href: "/deities/baal", name: "Baal", aka: ["Hadad"], type: "deity", importance: 1 },
-      { id: "gideon", href: "/people/gideon", name: "Gideon", aka: ["Jerubbaal"], type: "person", importance: 100 },
-      { id: "ish-bosheth", href: "/people/ish-bosheth", name: "Ish-bosheth", aka: ["Ish-baal"], type: "person", importance: 80 },
-    ];
-    render(<SearchPalette docs={docs} />);
-    fireEvent.keyDown(document, { key: "k", metaKey: true });
-    fireEvent.change(screen.getByRole("combobox"), { target: { value: "baal" } });
+  it("sends an answer without its own page to the search page, and offers everything last", () => {
+    openWith(() => fireEvent.keyDown(document, { key: "k", metaKey: true }));
+    fireEvent.change(screen.getByRole("combobox"), { target: { value: "shibboleth" } });
     const options = screen.getAllByRole("option");
-    expect(options[0].textContent).toContain("Baal");
+    expect(options[0].textContent).toContain("A word that shows who belongs.");
+    expect(options.at(-1)!.textContent).toContain("See everything for “shibboleth”");
+    fireEvent.click(options[0]);
+    expect(push).toHaveBeenCalledWith("/search?q=Shibboleth");
   });
 });
 
@@ -112,7 +104,7 @@ describe("SiteHeader search", () => {
     render(
       <>
         <SiteHeader />
-        <SearchPalette docs={DOCS} />
+        <SearchPalette entries={ENTRIES} />
       </>,
     );
     expect(screen.queryByRole("dialog")).toBeNull();

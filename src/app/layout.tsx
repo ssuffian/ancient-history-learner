@@ -4,7 +4,6 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SearchPalette } from "@/components/SearchPalette";
 import { GlossaryProvider } from "@/components/torah/Words";
-import { getSearchIndex } from "@/lib/kb";
 import { loadTorah } from "@/lib/torah/load";
 
 const geistSans = Geist({
@@ -43,7 +42,7 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const [searchIndex, { glossary }] = await Promise.all([getSearchIndex(), loadTorah()]);
+  const { glossary } = await loadTorah();
   return (
     <html
       lang="en"
@@ -51,7 +50,7 @@ export default async function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <SiteHeader />
-        <SearchPalette docs={searchIndex} />
+        <SearchPalette />
         <GlossaryProvider words={glossary}><div className="flex-1">{children}</div></GlossaryProvider>
       </body>
     </html>

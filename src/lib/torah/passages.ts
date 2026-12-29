@@ -81,6 +81,7 @@ export function everyCite(torah: Torah): string[] {
   return [...found];
 }
 
+const WIKIPEDIA = "wikipedia";
 const site = (url: string) => new URL(url).hostname.replace(/^www\./, "");
 
 export async function passageView(raw: string, sources: Map<string, Source>): Promise<PassageView | undefined> {
@@ -91,14 +92,14 @@ export async function passageView(raw: string, sources: Map<string, Source>): Pr
   const { about, passages } = await loadPassages();
   const card = about[sourceId];
   const passage = passages[raw];
-  const link = passage?.link ?? citeHref(sourceId, locus) ?? card?.link ?? source.url;
+  const link = (sourceId === WIKIPEDIA && locus ? `https://en.wikipedia.org/wiki/${encodeURIComponent(locus.replace(/ /g, "_"))}` : undefined) ?? passage?.link ?? citeHref(sourceId, locus) ?? card?.link ?? source.url;
   return {
     title: citeLabel(sourceId, locus, reference),
     reference,
     about: card?.about,
     photo: card?.photo,
     lines: passage?.lines ?? [],
-    note: passage?.note,
+    note: passage?.note ?? (sourceId === WIKIPEDIA ? `We used the article “${locus}” for background and dates. We read it in December 2026.` : undefined),
     edition: passage?.edition,
     link,
     linkText: (link === card?.link && card?.linkText) || (link ? `Open it at ${site(link)}` : ""),

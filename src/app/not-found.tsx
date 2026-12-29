@@ -1,19 +1,15 @@
 import Link from "next/link";
-import { getSearchIndex } from "@/lib/kb";
+import { getGraph, getKB } from "@/lib/kb";
 import { PageHeader } from "@/components/PageHeader";
 import { EntityCard } from "@/components/EntityCard";
-import type { SearchDocType } from "@/lib/search";
 
-// The global 404 net offers profile suggestions from these entity types.
-const SUGGESTION_TYPES = new Set<SearchDocType>(["person", "people", "place", "event", "deity"]);
-const SUGGESTION_COUNT = 8;
+const COUNT = 8;
 
 export default async function NotFound() {
-  const index = await getSearchIndex();
-  const suggestions = index
-    .filter((d) => SUGGESTION_TYPES.has(d.type))
-    .sort((a, b) => b.importance - a.importance || a.name.localeCompare(b.name))
-    .slice(0, SUGGESTION_COUNT);
+  const [kb, graph] = await Promise.all([getKB(), getGraph()]);
+  const suggestions = [...kb.entities.values()].map((e) => e.entity)
+    .sort((x, y) => graph.importanceOf(y.id) - graph.importanceOf(x.id) || x.name.localeCompare(y.name))
+    .slice(0, COUNT);
 
   return (
     <main className="mx-auto max-w-6xl px-4 py-16 sm:py-24 space-y-12">

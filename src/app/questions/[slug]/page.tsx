@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Positions } from "@/components/torah/Positions";
 import { TorahPage } from "@/components/torah/TorahPage";
+import { getEntries } from "@/lib/find/build";
 import { loadTorah } from "@/lib/torah/load";
 import { torahPageData } from "@/lib/torah/page-data";
 
@@ -23,10 +24,18 @@ export default async function QuestionPage({ params }: Props) {
   const { torah, sources } = await torahPageData();
   const q = torah.questions.find((x) => x.id === slug);
   if (!q) notFound();
+  // Cards and glossary words that lead here from the search page.
+  const background = (await getEntries()).filter((e) => e.text && !e.kind.startsWith("Question") && e.more?.some((m) => m.href === `/questions/${q.id}`)).slice(0, 5);
   return (
     <TorahPage title={q.question} intro={q.short}>
       <p><span className="eyebrow block">How settled</span><span className="inline-block text-lg font-semibold first-letter:uppercase">{q.settled}</span></p>
       <Positions items={q.positions} sources={sources} />
+      {background.length > 0 && (
+        <section aria-labelledby="background" className="max-w-3xl space-y-3">
+          <h2 id="background" className="font-display text-xl font-semibold">Good to know first</h2>
+          <dl className="space-y-3">{background.map((e) => <div key={e.id}><dt className="font-semibold">{e.name}</dt><dd className="leading-relaxed text-foreground/85">{e.text}</dd></div>)}</dl>
+        </section>
+      )}
       <p className="flex flex-wrap gap-x-6 gap-y-2 border-t border-[var(--limestone-line)] pt-6 text-sm">
         {torah.stories.filter((s) => s.status === "ready" && q.stories.includes(s.id)).map((s) => (
           <Link key={s.id} href={`/stories/${s.id}`} className="text-lapis underline underline-offset-2">Read {s.title}</Link>

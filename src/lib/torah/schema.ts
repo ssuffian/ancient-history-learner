@@ -225,6 +225,45 @@ export type Work = z.infer<typeof Work>;
 export const Word = z.object({ term: z.string(), match: z.array(z.string()).optional(), hebrew: z.string().optional(), text: z.string() });
 export type Word = z.infer<typeof Word>;
 
+/** When a book was probably written, for stories that only have a card. */
+export const Book = z.object({
+  id: z.string(), name: z.string(), from: z.number().int(), to: z.number().int(), label: z.string(), text: z.string(), cites: Cites,
+}).refine(...inOrder);
+export type Book = z.infer<typeof Book>;
+
+export const CARD_KINDS = ["story", "saying", "person", "being", "idea"] as const;
+/** The groups of the story timeline: the Torah's own, the periods after it, and what came after 70 CE. */
+const slug = (s: string) => s.normalize("NFD").replace(/[^\p{L}\p{N}\s-]/gu, "").trim().toLowerCase().replace(/\s+/g, "-");
+/** A short answer for something people say or mention. */
+export const Card = z.object({
+  term: z.string(), kind: z.enum(CARD_KINDS),
+  /** Other spellings, and phrases people use. */
+  also: z.array(z.string()).default([]),
+  text: z.string(), cites: Cites,
+  /** The unwritten story this card stands in for. */
+  tells: z.string().optional(),
+  stories: z.array(z.string()).default([]),
+  questions: z.array(z.string()).default([]),
+  when: z.object({
+    group: z.string(),
+    set: z.object({ from: z.number().int().optional(), to: z.number().int().optional(), label: z.string(), guess: z.boolean().default(false), cites: Cites.default([]) })
+      .refine((s) => (s.from === undefined) === (s.to === undefined) && (s.from ?? 0) <= (s.to ?? 0), "needs both years, in order"),
+    /** Id of an entry in books.yaml. */
+    wrote: z.string(),
+  }).optional(),
+}).transform((c) => ({ ...c, id: slug(c.term) }));
+export type Card = z.infer<typeof Card>;
+
+/** Something people still do because of a story outside the Torah. */
+export const Tradition = z.object({
+  id: z.string(), name: z.string(), also: z.array(z.string()).default([]),
+  /** A story id, or a card's term. */
+  story: z.string(),
+  holiday: z.string().optional(),
+  when: z.string(), text: z.string(), cites: Cites,
+});
+export type Tradition = z.infer<typeof Tradition>;
+
 export const SETTLED = ["widely agreed", "debated", "cannot be known", "a matter of faith"] as const;
 export const Question = z.object({
   id: z.string(),
@@ -345,6 +384,11 @@ export const Timeline = z.object({
 export type Timeline = z.infer<typeof Timeline>;
 
 export interface Torah {
+  books?: Book[];
+  cards?: Card[];
+  traditions?: Tradition[];
+  /** Other spellings for things explained elsewhere, by the name they have on the site. */
+  also?: Record<string, string[]>;
   timeline?: Timeline;
   map?: Territories;
   podcasts: Podcast[];

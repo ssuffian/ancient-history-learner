@@ -9,7 +9,7 @@ import { Scenes } from "@/components/torah/Scenes";
 import { StoryPath } from "@/components/torah/StoryPath";
 import { getGraph } from "@/lib/kb";
 import { buildMap, buildTimeline } from "@/lib/projections/build";
-import { buildSearchIndex } from "@/lib/search";
+import { buildEntries } from "@/lib/find/build";
 import { citeHref } from "@/lib/torah/cite";
 import { lineTo, relationship } from "@/lib/torah/kin";
 import { lintTorah } from "@/lib/torah/lint";
@@ -102,8 +102,8 @@ describe("retired pages", () => {
       expect(fs.readFileSync(f, "utf8"), f).not.toMatch(/["'`(]\/(web|browse|connections|eras|map|after)(["'`?#)/]|$)/m);
   });
   it("leave search pointing at the periods", () => {
-    const docs = buildSearchIndex(data.kb, graph, data.torah);
-    expect(docs.find((d) => d.id === "judges")!.href).toBe("/when-where/judges");
+    const entries = buildEntries(data.torah, data.kb, graph);
+    expect(entries.find((e) => e.kind === "Period" && e.name.includes("Judges"))!.href).toBe("/when-where/judges");
   });
 });
 

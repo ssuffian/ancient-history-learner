@@ -11,7 +11,7 @@ import { setVoice } from "@/lib/torah/voice-store";
 import type { Filter } from "@/lib/torah/voices";
 import { NearEastMap } from "@/components/torah/NearEastMap";
 import { WhenWhereView, type WhenWhereData } from "@/components/torah/WhenWhere";
-import { buildSearchIndex } from "@/lib/search";
+import { buildEntries } from "@/lib/find/build";
 import { buildGraph } from "@/lib/graph";
 import { torahPageData } from "@/lib/torah/page-data";
 
@@ -149,11 +149,8 @@ describe("map", () => {
 
 describe("search", () => {
   it("finds Torah people without their own page, stories and questions", () => {
-    const docs = buildSearchIndex(data.kb, buildGraph(data.kb), data.torah);
-    const href = (id: string) => docs.find((d) => d.id === id)?.href;
-    expect(href("the-flood")).toBe("/stories/the-flood");
-    expect(href("question-which-son")).toBe("/questions/which-son");
-    for (const p of data.torah.people) expect(href(p.id)).toMatch(/^\/(people|tree)/);
-    expect(new Set(docs.map((d) => d.href)).size).toBe(docs.length);
+    const entries = buildEntries(data.torah, data.kb, buildGraph(data.kb));
+    const links = new Set(entries.flatMap((e) => [e.href, ...(e.more ?? []).map((m) => m.href)]));
+    for (const h of ["/stories/the-flood", "/questions/which-son", ...data.torah.people.map((p) => `/tree/${p.id}`)]) expect(links.has(h), h).toBe(true);
   });
 });

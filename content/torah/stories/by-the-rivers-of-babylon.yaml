@@ -44,7 +44,7 @@ written:
 meanwhile: []
 timeline:
   line: "Jerusalem was taken in 597 BCE and burned in about 586. The exiles were allowed to go home from 539 BCE on. Much of the Hebrew Bible was written down in and around those years."
-  band: { from: -590, to: -400, label: Kings, Jeremiah and Lamentations are written down }
+  band: { from: -590, to: -400, label: "Kings, Jeremiah and Lamentations are written down" }
   set:
     - { title: "Jehoiachin gives up Jerusalem", from: -597, to: -597, when: "597 BCE", voice: scholars, text: "The date comes from a Babylonian tablet.", cites: ["babylonian-chronicle|the seventh year"] }
     - { title: "Jerusalem burns", from: -587, to: -586, when: "587 or 586 BCE", voice: scholars, text: "Scholars disagree about the year, because it depends on how Judah counted its kings’ reigns.", cites: [albertz-2003] }

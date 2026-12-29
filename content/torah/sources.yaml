@@ -617,6 +617,18 @@ about:
     about: "A Dutch historian tells the story of the siege of 70 CE, and argues that the Temple was burned on purpose."
   "iaa-2011":
     about: "A report by the archaeologists of the state of Israel on coins found under the lowest stones of the Western Wall."
+  wikipedia:
+    about: "The encyclopedia that anyone can edit. It is good for dates and for finding books, and it can be wrong."
+  job:
+    about: "A long Hebrew poem about a good man who loses everything and asks God why."
+  prov:
+    about: "A book of short wise sayings in the Hebrew Bible. Tradition gives most of them to King Solomon."
+  eccl:
+    about: "A short book of the Hebrew Bible. A teacher asks what is worth doing, if everyone dies."
+  "pilate-stone":
+    about: "A block of limestone found in 1961 at Caesarea, on the coast of Israel. Part of its Latin writing is lost. What is left names Pontius Pilate as prefect, or governor, of Judea."
+  "george-1992":
+    about: "A book by Andrew George, a scholar of ancient Iraq, on the clay tablets that describe the city of Babylon and its temples."
   "cassius-dio":
     about: "A history of Rome in Greek by a Roman senator, from about 220 CE. The part about the siege of Jerusalem survives only in a shortened form."
   "arch-of-titus":
@@ -3869,3 +3881,52 @@ passages:
     link: "https://www.gutenberg.org/ebooks/2848"
     lines:
       - { text: "Alexander also and Aristobulus were brought to Sebaste, by their father's command, and there strangled;" }
+  "josephus-antiquities|18.5.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "But Herodias, their sister, was married to Herod [Philip], the son of Herod the Great, who was born of Mariamne, the daughter of Simon the high priest, who had a daughter, Salome; after whose birth Herodias took upon her to confound the laws of our country, and divorced herself from her husband while he was alive, and was married to Herod [Antipas], her husband's brother by the father's side …" }
+  "josephus-antiquities|18.3.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "But now Pilate, the procurator of Judea, removed the army from Cæsarea to Jerusalem, to take their winter quarters there, in order to abolish the Jewish laws. So he introduced Cæsar's effigies, which were upon the ensigns, and brought them into the city; whereas our law forbids us the very making of images …" }
+      - { text: "Pilate was the first who brought those images to Jerusalem, and set them up there; which was done without the knowledge of the people, because it was done in the night time; but as soon as they knew it, they came in multitudes to Cæsarea, and interceded with Pilate many days that he would remove the images …" }
+  "josephus-wars|7.9.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Yet was there an ancient woman, and another who was of kin to Eleazar, and superior to most women in prudence and learning, with five children, who had concealed themselves in caverns under ground, and had carried water thither for their drink, and were hidden there when the rest were intent upon the slaughter of one another." }
+      - { text: "Those others were nine hundred and sixty in number, the women and children being withal included in that computation. This calamitous slaughter was made on the fifteenth day of the month Xanthicus [Nisan]." }
+  "josephus-wars|2.8.14":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "… the Pharisees are those who are esteemed most skillful in the exact explication of their laws, and introduce the first sect. These ascribe all to fate [or providence], and to God, and yet allow, that to act what is right, or the contrary, is principally in the power of men, although fate does co-operate in every action." }
+      - { text: "But the Sadducees are those that compose the second order, and take away fate entirely …" }
+      - { text: "They also take away the belief of the immortal duration of the soul …" }
+  "herodotus|2.104":
+    edition: "Translation: G. C. Macaulay, 1890 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2707"
+    lines:
+      - { text: "… the Colchians, Egyptians, and Ethiopians alone of all the races of men have practised circumcision from the first. The Phenicians and the Syrians who dwell in Palestine confess themselves that they have learnt it from the Egyptians …" }
+  "hammurabi-laws|196":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { text: "If a man has caused the loss of a gentleman's eye, his eye one shall cause to be lost." }
+  "cassius-dio|69.12-14":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/69*.html"
+    lines:
+      - { text: "At Jerusalem he founded a city in place of the one which had been razed to the ground, naming it Aelia Capitolina, and on the site of the temple of the god he raised a new temple to Jupiter. This brought on a war of no slight importance nor of brief duration …" }
+      - { text: "Fifty of their most important outposts and nine hundred and eighty-five of their most famous villages were razed to the ground. Five hundred and eighty thousand men were slain in the various raids and battles, and the number of those that perished by famine, disease and fire was past finding out. Thus nearly the whole of Judaea was made desolate …" }
+  "bukhari|3364":
+    note: "A long report about Hagar. Abraham leaves her and the baby Ishmael in an empty valley, with some dates and a little water. When the water is gone, she runs seven times between two hills to look for help. An angel digs, and the spring called Zamzam comes up."
+    link: "https://sunnah.com/bukhari:3364"
+  "bukhari|349":
+    note: "Muhammad tells how the angel Gabriel took him up through the heavens. At each gate a guard asks who is there. He meets Adam and other prophets."
+    link: "https://sunnah.com/bukhari:349"
+  "bukhari|3356":
+    note: "A one-line report: Abraham was circumcised at the age of eighty."
+    link: "https://sunnah.com/bukhari:3356"

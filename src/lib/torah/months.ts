@@ -24,5 +24,10 @@ export function dayRange({ start, end }: Pick<HolidayDate, "start" | "end">): st
   const say = (iso: string) => new Intl.DateTimeFormat("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" }).format(Date.parse(`${iso}T00:00:00Z`));
   return start === end ? say(start) : `${say(start)} to ${say(end)}`;
 }
+/** The same with the year, or with both years when it runs past New Year. */
+export function datedRange({ start, end }: Pick<HolidayDate, "start" | "end">): string {
+  const [a, b] = [start.slice(0, 4), end.slice(0, 4)];
+  return a === b ? `${dayRange({ start, end })}, ${a}` : `${dayRange({ start, end: start })}, ${a} to ${dayRange({ start: end, end })}, ${b}`;
+}
 export const weekday = (iso: string) => new Intl.DateTimeFormat("en-US", { weekday: "long", timeZone: "UTC" }).format(Date.parse(`${iso}T00:00:00Z`));
 export const monthName = (id: string) => new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" }).format(Date.parse(`${id}-01T00:00:00Z`));

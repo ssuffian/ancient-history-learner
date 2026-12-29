@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState, type CSSProperties } from "react";
 import { addDays, daysBetween, holidaysFrom, shortDate, type HolidayDate } from "@/lib/torah/calendar";
-import { dayRange, monthName, monthsFrom, weekday, type MonthOf } from "@/lib/torah/months";
+import { datedRange, dayRange, monthName, monthsFrom, weekday, type MonthOf } from "@/lib/torah/months";
 import type { Calendar, Holiday } from "@/lib/torah/schema";
 import { useToday } from "@/lib/torah/use-today";
 import { cn } from "@/lib/utils";
@@ -70,7 +70,7 @@ export function HolidayCalendar({ built, calendar, holidays }: { built: string; 
               <ul className="space-y-2">
                 {holidays.filter((h) => h.faith === f.id).map((h) => {
                   const date = holidaysFrom(calendar, day).find((d) => d.holiday === h.id);
-                  return <li key={h.id}><Link href={`/holidays/${h.id}`} className={LINK}>{h.name}</Link> <span className="block text-sm text-foreground/70">{date ? `${dayRange(date)}, ${date.start.slice(0, 4)}` : "Every week"}</span></li>;
+                  return <li key={h.id}><Link href={`/holidays/${h.id}`} className={LINK}>{h.name}</Link> <span className="block text-sm text-foreground/70">{date ? datedRange(date) : "Every week"}</span></li>;
                 })}
               </ul>
             </div>

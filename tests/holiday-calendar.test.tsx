@@ -39,7 +39,7 @@ describe("the holidays on the calendar", () => {
     await at("2026-12-29");
     const links = within(screen.getByRole("region", { name: "Find a holiday by name" })).getAllByRole("link");
     expect(links.map((a) => a.getAttribute("href")).sort()).toEqual((await loadTorah()).holidays.map((h) => `/holidays/${h.id}`).sort());
-    expect(links.find((a) => a.textContent === "Hanukkah")!.parentElement!.textContent).toMatch(/2027$/);
+    expect(links.find((a) => a.textContent === "Hanukkah")!.parentElement!.textContent).toBe("Hanukkah Sat, Dec 25, 2027 to Sat, Jan 1, 2028");
   });
   it("has dates in every year for every holiday but the Sabbath, with Lag BaOmer 33 days into the count from Passover", async () => {
     const { calendar, holidays } = await loadTorah();

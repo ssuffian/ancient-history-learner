@@ -727,6 +727,13 @@ about:
     about: "A history of Rome in Greek by a Roman senator, from about 220 CE. The part about the siege of Jerusalem survives only in a shortened form."
   "arch-of-titus":
     about: "A stone arch in Rome, built about 81 CE to honor the emperor Titus. A carving inside it shows soldiers with the things from the Temple."
+  "irenaeus":
+    about: "A long book against other Christian groups, by a bishop in Lyon, now in France. About 180 CE."
+  "martyrdom-of-polycarp":
+    about: "A letter from the Christians of Smyrna, now Izmir in Turkey, on how their bishop Polycarp was killed. From the 100s CE."
+  colossians:
+    about: "An early Christian letter in Paul’s name, to a church in what is now Turkey. Scholars do not agree on whether Paul wrote it."
+
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -4558,3 +4565,59 @@ passages:
   "shulchan-arukh|Orach Chaim 605:1":
     note: "This law code and its notes set out the argument over the custom with a chicken."
     link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.605.1"
+  "irenaeus|3.3.3":
+    edition: "Translation: Alexander Roberts and James Donaldson, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0103303.htm"
+    lines:
+      - { text: "The blessed apostles, then, having founded and built up the Church, committed into the hands of Linus the office of the episcopate. Of this Linus, Paul makes mention in the Epistles to Timothy. To him succeeded Anacletus; and after him, in the third place from the apostles, Clement was allotted the bishopric. This man, as he had seen the blessed apostles, and had been conversant with them, might be said to have the preaching of the apostles still echoing [in his ears], and their traditions before his eyes." }
+  "irenaeus|3.3.4":
+    edition: "Translation: Alexander Roberts and James Donaldson, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0103303.htm"
+    lines:
+      - { text: "But Polycarp also was not only instructed by apostles, and conversed with many who had seen Christ, but was also, by apostles in Asia, appointed bishop of the Church in Smyrna, whom I also saw in my early youth, for he tarried [on earth] a very long time, and, when a very old man, gloriously and most nobly suffering martyrdom, departed this life, having always taught the things which he had learned from the apostles, and which the Church has handed down, and which alone are true." }
+  "irenaeus|3.11.8":
+    edition: "Translation: Alexander Roberts and James Donaldson, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0103311.htm"
+    lines:
+      - { text: "It is not possible that the Gospels can be either more or fewer in number than they are. For, since there are four zones of the world in which we live, and four principal winds, while the Church is scattered throughout all the world, and the pillar and ground of the Church is the Gospel and the spirit of life; it is fitting that she should have four pillars, breathing out immortality on every side, and vivifying men afresh. From which fact, it is evident that the Word, the Artificer of all, He that sits upon the cherubim, and contains all things, He who was manifested to men, has given us the Gospel under four aspects, but bound together by one Spirit." }
+  "eusebius|5.20.5-6":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://www.newadvent.org/fathers/250105.htm"
+    lines:
+      - { text: "For when I was a boy, I saw you in lower Asia with Polycarp, moving in splendor in the royal court, and endeavoring to gain his approbation. 6. I remember the events of that time more clearly than those of recent years. For what boys learn, growing with their mind, becomes joined with it; so that I am able to describe the very place in which the blessed Polycarp sat as he discoursed, and his goings out and his comings in, and the manner of his life, and his physical appearance, and his discourses to the people, and the accounts which he gave of his intercourse with John and with the others who had seen the Lord." }
+  "eusebius|3.39.6":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://www.newadvent.org/fathers/250103.htm"
+    lines:
+      - { text: "This shows that the statement of those is true, who say that there were two persons in Asia that bore the same name, and that there were two tombs in Ephesus, each of which, even to the present day, is called John’s." }
+  "eusebius|2.16.1":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://www.newadvent.org/fathers/250102.htm"
+    lines:
+      - { text: "And they say that this Mark was the first that was sent to Egypt, and that he proclaimed the Gospel which he had written, and first established churches in Alexandria." }
+  "eusebius|3.4.7":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://www.newadvent.org/fathers/250103.htm"
+    lines:
+      - { text: "But Luke, who was of Antiochian parentage and a physician by profession, and who was especially intimate with Paul and well acquainted with the rest of the apostles, has left us, in two inspired books, proofs of that spiritual healing art which he learned from them." }
+  "1-clement|5:3-7":
+    edition: "Translation: Alexander Roberts and James Donaldson, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/1010.htm"
+    lines:
+      - { text: "Let us set before our eyes the illustrious apostles. Peter, through unrighteous envy, endured not one or two, but numerous labours; and when he had at length suffered martyrdom, departed to the place of glory due to him. Owing to envy, Paul also obtained the reward of patient endurance, after being seven times thrown into captivity, compelled to flee, and stoned. After preaching both in the east and west, he gained the illustrious reputation due to his faith, having taught righteousness to the whole world, and come to the extreme limit of the west, and suffered martyrdom under the prefects. Thus was he removed from the world, and went into the holy place, having proved himself a striking example of patience." }
+  "martyrdom-of-polycarp|9.3":
+    edition: "Translation: Alexander Roberts and James Donaldson, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0102.htm"
+    lines:
+      - { text: "Then, the proconsul urging him, and saying, Swear, and I will set you at liberty, reproach Christ; Polycarp declared, Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?" }
+  "josephus-antiquities|20.9.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Festus was now dead, and Albinus was but upon the road; so he assembled the sanhedrim of judges, and brought before them the brother of Jesus, who was called Christ, whose name was James, and some others, [or, some of his companions]; and when he had formed an accusation against them as breakers of the law, he delivered them to be stoned:" }
+  "wikipedia|Pope":
+    note: "Says that Catholics count Peter as the first pope, and that the office of a single bishop in Rome took shape over time. Its box of current facts names Leo XIV, elected on May 8, 2025, as today’s pope."
+    link: "https://en.wikipedia.org/wiki/Pope"
+  "wikipedia|Saint Thomas Christians":
+    note: "Says that this community in Kerala, in south India, traces its start to the apostle Thomas in the first century, and that an organized church there dates from settlers and missionaries from Persia in around the third century."
+    link: "https://en.wikipedia.org/wiki/Saint_Thomas_Christians"

@@ -1,0 +1,191 @@
+# The tree at /followers: how the teaching of Jesus passed from person to person.
+# This is not a family tree. `from` is the person above; `tie` says what joins the two.
+# basis: bible (the New Testament says so) or later (only a later writer or church does).
+# `group` splits the people under Jesus: knew (in his lifetime) or after.
+- id: john-the-baptist
+  name: John the Baptist
+  also: [the baptist]
+  when: Put to death about 30 CE
+  line: "A Jewish preacher who washed people in the Jordan River, as a sign that they would change."
+  text: "Baptism is the Christian ceremony of washing with water, and it goes back to John. The Gospels, the four books about the life of Jesus, say that John baptized Jesus. In John’s Gospel, two of the Baptist’s own followers leave him to follow Jesus. The ruler Herod Antipas had him killed. The Qur’an honors him as a prophet, under the name Yahya."
+  cites: ["mark|Mark 1:4-9", "john|John 1:35-40", "mark|Mark 6:17-28", "quran|Q 19:12-15"]
+  see: [Salome and John the Baptist]
+- id: jesus
+  name: Jesus
+  from: john-the-baptist
+  tie: Baptized by John the Baptist
+  basis: bible
+  when: Born about 5 BCE, put to death about 30 CE
+  line: "A Jewish teacher from Galilee, in the north of the land of Israel."
+  text: "He chose twelve men as his closest followers. They are called the disciples, which means students, or the apostles, which means people who are sent out. Women followed him too, and Luke says that some of them paid the group’s costs. The Qur’an also tells of his disciples, who say that they are God’s helpers."
+  cites: ["luke|Luke 6:13-16", "luke|Luke 8:1-3", "quran|Q 3:52"]
+  see: [The birth of Jesus, The death of Jesus]
+  holidays: [christmas, easter]
+- id: peter
+  name: Peter
+  also: [saint peter, simon peter, apostle peter]
+  from: jesus
+  group: knew
+  tie: One of his twelve closest followers
+  basis: bible
+  when: Died about 65 CE
+  line: "A fisherman, and the leader of the twelve."
+  text: "His name was Simon. Jesus called him Peter, from the Greek word for rock. On the night Jesus was arrested, Peter said three times that he did not know him. Later he led the followers in Jerusalem. A letter from Rome, written about 96 CE, says that he was killed for his faith. Later writers say that it happened in Rome."
+  cites: ["mark|Mark 1:16-18", "matthew|Matt 16:16-19", "mark|Mark 14:66-72", "1-clement|5:3-7"]
+  see: [Saint Peter]
+- id: mark
+  name: Mark
+  also: [john mark, mark the evangelist]
+  from: peter
+  tie: Wrote down what Peter remembered
+  basis: later
+  when: Lived in the first century CE
+  line: "The man after whom the Gospel of Mark is named."
+  text: "The New Testament, the Christian part of the Bible, says that the first followers met in his mother’s house in Jerusalem. A letter in Peter’s name calls him “my son,” which was a way to speak of a student. A writer of the early 100s says that Mark wrote down what Peter told him. The Gospel itself does not name its writer, so many scholars are not sure. The Coptic Church, the largest church in Egypt, counts Mark as its founder."
+  cites: ["acts|Acts 12:12", "1peter|1 Pet 5:13", "eusebius|3.39.15", "eusebius|2.16.1"]
+- id: clement
+  name: Clement of Rome
+  also: [pope clement]
+  from: peter
+  tie: Said to have known Peter and Paul
+  basis: later
+  when: Wrote about 96 CE
+  line: "A leader of the Christians in the city of Rome."
+  text: "A letter from the church in Rome to the church in Corinth, in Greece, is linked to his name. It is one of the oldest Christian writings outside the New Testament. It asks the people of Corinth to stop fighting over who leads them. The claim that he had met the apostles comes from Irenaeus, a bishop who wrote about 180 CE."
+  cites: ["1-clement|5:3-7", "irenaeus|3.3.3"]
+- id: popes
+  name: The popes
+  also: [pope, bishop of rome, pope leo]
+  from: peter
+  tie: Counted as Peter’s successors
+  basis: later
+  when: To the present day
+  line: "Each pope is the bishop of Rome, and the head of the Catholic Church."
+  text: "Catholics count Peter as the first pope and trace every pope back to him. The pope today is Leo XIV, elected in May 2025. The oldest list we have is from Irenaeus, about 180 CE. He says that Peter and Paul gave the job to a man called Linus. Many historians think that a group of elders led the church in Rome at first, and that one bishop took charge only in the 100s. Orthodox and Protestant Christians do not accept that the pope rules over all Christians."
+  cites: ["matthew|Matt 16:16-19", "irenaeus|3.3.3", "wikipedia|Pope"]
+- id: john-the-apostle
+  name: John
+  title: John the Apostle
+  also: [saint john, john the evangelist, john son of zebedee, beloved disciple]
+  from: jesus
+  group: knew
+  tie: One of his twelve closest followers
+  basis: bible
+  when: Lived in the first century CE
+  line: "A fisherman, and the brother of James."
+  text: "This is not John the Baptist. Paul, writing about 50 CE, calls this John one of three “pillars” of the group in Jerusalem, with Peter and James the brother of Jesus. Later writers say that he lived to old age in Ephesus, a city in what is now Turkey, and that he wrote the Gospel of John. Many scholars doubt that he wrote it. Eusebius, who wrote the first history of the church, thought that two men called John had lived in that region."
+  cites: ["mark|Mark 1:19-20", "galatians|Gal 2:9", "irenaeus|3.3.4", "eusebius|3.39.6"]
+- id: polycarp
+  name: Polycarp
+  from: john-the-apostle
+  tie: Said to have learned from John
+  basis: later
+  when: Killed about 155 CE, aged 86 or more
+  line: "The bishop of Smyrna, now the city of Izmir in Turkey."
+  text: "A Roman governor ordered him to curse Christ. He answered that he had served Christ for 86 years, and that Christ had never done him wrong. He was burned to death. The report of his death is one of the oldest stories of a martyr, a person killed for their faith. Irenaeus, his student, says that Polycarp used to tell what he had heard from John."
+  cites: ["martyrdom-of-polycarp|9.3", "irenaeus|3.3.4", "eusebius|5.20.5-6"]
+- id: irenaeus
+  name: Irenaeus
+  from: polycarp
+  tie: Listened to him as a boy
+  basis: later
+  when: Lived about 130 to 200 CE
+  line: "A bishop in Lyon, in what is now France."
+  text: "He says himself that he heard Polycarp as a boy, and that he could still describe the place where the old man sat. That makes a chain of three steps back to Jesus: Irenaeus, Polycarp and John. He used it to argue that his church had the true teaching and that other Christian groups did not. He is also the first writer we know who says that there are four Gospels, no more and no fewer."
+  cites: ["eusebius|5.20.5-6", "irenaeus|3.3.4", "irenaeus|3.11.8"]
+- id: james-son-of-zebedee
+  name: James
+  title: James, the brother of John
+  also: [james son of zebedee, saint james, james the great]
+  from: jesus
+  group: knew
+  tie: One of his twelve closest followers
+  basis: bible
+  when: Put to death about 44 CE
+  line: "A fisherman, and the first of the twelve to be killed."
+  text: "Jesus called him and his brother John from their father’s boat. About ten years after the death of Jesus, King Herod Agrippa, who ruled the land for Rome, had James killed with a sword. He is the only one of the twelve, apart from Judas, whose death the New Testament tells."
+  cites: ["mark|Mark 1:19-20", "acts|Acts 12:1-2"]
+- id: thomas
+  name: Thomas
+  also: [doubting thomas, thomas the apostle, saint thomas]
+  from: jesus
+  group: knew
+  tie: One of his twelve closest followers
+  basis: bible
+  when: Lived in the first century CE
+  line: "The follower who wanted proof, and the reason people say “doubting Thomas.”"
+  text: "In John’s Gospel, Thomas does not believe that Jesus is alive again until he can see and touch the wounds. Then Jesus stands before him, and he believes. A large Christian community in Kerala, in the south of India, says that Thomas brought their faith there. Historians can show Christians in India from around the 200s."
+  cites: ["john|John 20:24-29", "wikipedia|Saint Thomas Christians"]
+- id: judas
+  name: Judas
+  from: jesus
+  group: knew
+  tie: One of his twelve closest followers
+  basis: bible
+  when: Died about 30 CE
+  line: "The one who handed Jesus over to be arrested."
+  text: "He did it for thirty pieces of silver, Matthew says, and then was sorry and hanged himself. The others chose a man called Matthias to take his place, so that there would be twelve again. Twelve was the number of the tribes of Israel."
+  cites: ["matthew|Matt 26:14-16", "matthew|Matt 27:3-5", "acts|Acts 1:24-26", "matthew|Matt 19:28"]
+  see: [Judas]
+- id: mary-magdalene
+  name: Mary Magdalene
+  from: jesus
+  group: knew
+  tie: Followed him and helped pay for the group
+  basis: bible
+  when: Lived in the first century CE
+  line: "The first to see him alive again, in John’s Gospel."
+  text: "She came from Magdala, a town on the Sea of Galilee. All four Gospels say that she went to his tomb and found it empty. In John, Jesus sends her to tell the others. For that reason some Christians call her “the apostle to the apostles.” The Bible never says that she was a prostitute."
+  cites: ["luke|Luke 8:1-3", "john|John 20:11-18"]
+  see: [Mary Magdalene]
+- id: james-brother-of-jesus
+  name: James
+  title: James, the brother of Jesus
+  also: [james the just, brother of jesus, jesus brother]
+  from: jesus
+  group: knew
+  tie: Called his brother
+  basis: bible
+  when: Put to death about 62 CE
+  line: "The leader of the followers in Jerusalem."
+  text: "John’s Gospel says that Jesus’ brothers did not believe in him during his life. Paul says that Jesus appeared to James after his death. James then led the group in Jerusalem. Josephus, a Jewish historian of the time, tells how a high priest had him stoned. Christians disagree about the word “brother.” Protestants mostly take it as it stands. Catholics hold that Mary had no other children, so they read it as cousin. Orthodox Christians say he was Joseph’s son from an earlier marriage."
+  cites: ["mark|Mark 6:3", "john|John 7:5", "1corinthians|1 Cor 15:3-8", "acts|Acts 15:13-20", "josephus-antiquities|20.9.1"]
+- id: paul
+  name: Paul
+  also: [saint paul, saul of tarsus, apostle paul, road to damascus, damascus moment, saint paul the apostle]
+  from: jesus
+  group: after
+  tie: Said that he saw him in a vision
+  basis: bible
+  when: Died about 65 CE
+  line: "The man who carried the message to people who were not Jews."
+  text: "Paul was a Jew who at first hunted the followers of Jesus. Then, on the road to Damascus in Syria, he had a vision of him. He traveled through what is now Turkey and Greece and started churches. He argued that people who were not Jews could join without keeping all the laws of the Torah, such as circumcision. His letters are the oldest Christian writings that we have, older than the Gospels."
+  cites: ["galatians|Gal 1:13-19", "acts|Acts 9:3-6", "1corinthians|1 Cor 15:3-8", "galatians|Gal 2:7-9", "1-clement|5:3-7"]
+- id: barnabas
+  name: Barnabas
+  from: paul
+  tie: Vouched for Paul, then traveled with him
+  basis: bible
+  when: Lived in the first century CE
+  line: "A Jew from the island of Cyprus who joined the first group in Jerusalem."
+  text: "He sold a field and gave the money to the group. The others were afraid of Paul, because he had hunted them. Barnabas brought him in and spoke for him. The two were sent out from Antioch, in what is now Turkey, on the first of Paul’s long journeys."
+  cites: ["acts|Acts 4:36-37", "acts|Acts 9:26-27", "acts|Acts 13:2-4"]
+- id: timothy
+  name: Timothy
+  from: paul
+  tie: Traveled and worked with Paul
+  basis: bible
+  when: Lived in the first century CE
+  line: "A younger helper, whom Paul compares to a son."
+  text: "His mother was Jewish and his father was Greek. He came from Lystra, a town in what is now Turkey. Paul sent him to visit churches when he could not go himself. Two letters in the New Testament are addressed to him. They carry Paul’s name, but many scholars think that a later follower wrote them."
+  cites: ["acts|Acts 16:1-3", "philippians|Phil 2:19-22"]
+- id: luke
+  name: Luke
+  also: [luke the evangelist]
+  from: paul
+  tie: Named as Paul’s companion
+  basis: bible
+  when: Lived in the first century CE
+  line: "A doctor, after whom the Gospel of Luke is named."
+  text: "A letter in Paul’s name calls him “the beloved physician.” Later writers say that he wrote the Gospel of Luke and the Book of Acts, which tells what the followers did after the death of Jesus. The two books come from the same writer, but neither gives a name. Scholars do not agree on whether it was Luke."
+  cites: ["colossians|Col 4:14", "eusebius|3.4.7", "acts|Acts 1:1"]

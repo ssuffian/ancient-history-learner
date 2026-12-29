@@ -54,6 +54,7 @@ export default async function HolidayPage({ params }: Props) {
   const questions = torah.questions.filter((q) => h.questions.includes(q.id));
   const alike = torah.holidays.filter((x) => x.faith === h.faith);
   const at = alike.indexOf(h);
+  const followed = torah.followers?.some((f) => f.holidays.includes(id));
 
   return (
     <TorahPage title={h.name} intro={h.line} filter={false}>
@@ -145,6 +146,8 @@ export default async function HolidayPage({ params }: Props) {
           ))}
         </div>
       </section>
+
+      {followed && <p className="max-w-2xl leading-relaxed">Who were Peter, Paul and Mary Magdalene? See <Link href="/followers" className={LINK}>the followers of Jesus</Link>.</p>}
 
       {(stories.length > 0 || customs.length > 0) && (
         <section aria-labelledby="more" className="space-y-4">

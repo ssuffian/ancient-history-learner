@@ -406,6 +406,19 @@ export type Territories = z.infer<typeof Territories>;
 
 const FaithEnum = z.enum(["jewish", "christian", "islamic"]);
 /** A column on the page “Who tells it”. */
+/** Someone in the tree of the followers of Jesus. */
+export const Follower = z.object({
+  id: z.string(), name: z.string(),
+  /** The name in full, where the short one is shared. */
+  title: z.string().optional(), also: z.array(z.string()).default([]),
+  /** The person above, and what joins the two. `later`: only a later writer or church says so. */
+  from: z.string().optional(), tie: z.string().optional(), basis: z.enum(["bible", "later"]).optional(),
+  group: z.enum(["knew", "after"]).optional(),
+  when: z.string(), line: z.string(), text: z.string(), cites: Cites,
+  /** Cards and holidays to go on to. */
+  see: z.array(z.string()).default([]), holidays: z.array(z.string()).default([]),
+}).refine((f) => !f.from === !f.tie && !f.from === !f.basis, "give from, tie and basis together");
+export type Follower = z.infer<typeof Follower>;
 export const Writing = z.object({
   id: z.string(), name: z.string(), /** For the top of the column. */ short: z.string(), voice: FaithEnum,
   from: Year, when: z.string(), text: z.string(), /** Source ids that belong to it. */ sources: z.array(z.string()).min(1),
@@ -435,6 +448,7 @@ export interface Torah {
   also?: Record<string, string[]>;
   timeline?: Timeline;
   writings?: Writing[];
+  followers?: Follower[];
   map?: Territories;
   /** The explainers for the places map. */
   peoples?: PeopleMore[];

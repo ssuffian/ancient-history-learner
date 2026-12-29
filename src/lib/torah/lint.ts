@@ -38,6 +38,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     yield { owner: `card "${c.term}"`, cites: c.cites };
     if (c.when?.set.cites.length) yield { owner: `card "${c.term}" (date)`, cites: c.when.set.cites };
   }
+  for (const f of t.followers ?? []) yield { owner: `follower "${f.id}"`, cites: f.cites };
   for (const x of t.traditions ?? []) yield { owner: `tradition "${x.name}"`, cites: x.cites };
   for (const x of t.map?.territories ?? []) yield { owner: `map "${x.id}"`, cites: x.cites };
   for (const x of t.peoples ?? []) for (const p of x.parts) yield { owner: `people "${x.id}" (${p.title})`, cites: p.cites };
@@ -183,6 +184,19 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
       }
       for (const id of p.partners) if (!all.get(id)?.partners.includes(p.id)) err(`timeline "${p.id}" lists partner "${id}" but not the reverse`);
       if (p.from !== undefined && p.to !== undefined && p.from >= p.to) err(`timeline "${p.id}" ends before it starts`);
+    }
+  }
+
+  if (t.followers) {
+    unique("follower", t.followers.map((f) => f.id));
+    const above = new Set<string>();
+    for (const f of t.followers) {
+      // Everyone comes after the person they hang from, so the tree has no loops.
+      if (f.from && !above.has(f.from)) err(`follower "${f.id}" comes before "${f.from}", or that person is missing`);
+      if ((f.from === "jesus") !== Boolean(f.group)) err(`follower "${f.id}" needs a group only when it hangs from Jesus`);
+      above.add(f.id);
+      for (const s of f.see) if (!t.cards?.some((c) => c.term === s)) err(`follower "${f.id}" points to a missing card "${s}"`);
+      for (const h of f.holidays) if (!t.holidays.some((x) => x.id === h)) err(`follower "${f.id}" points to a missing holiday "${h}"`);
     }
   }
 

@@ -26,7 +26,7 @@ export const NEW_TESTAMENT: Record<string, string> = {
   galatians: "Galatians", "2peter": "2 Peter", jude: "Jude", mark: "Mark", luke: "Luke", john: "John",
   acts: "Acts", romans: "Romans", revelation: "Revelation", "1-maccabees": "1 Maccabees",
   sirach: "Sirach",
-  "2-maccabees": "2 Maccabees", philippians: "Philippians",
+  "2-maccabees": "2 Maccabees", philippians: "Philippians", colossians: "Colossians",
 };
 const TALMUD = "talmud-bavli";
 
@@ -185,7 +185,7 @@ const SHORT: Record<string, string> = {
   "kuntillet-ajrud": "Kuntillet Ajrud inscriptions", "khirbet-el-qom": "Khirbet el-Qom tomb inscription", "elephantine-papyri": "Elephantine papers",
   "aten-hymn": "Great Hymn to the Aten", "mishneh-torah": "Maimonides, Mishneh Torah,",
   "psalms-of-solomon": "Psalms of Solomon", "strabo": "Strabo, Geography", "cicero-flaccus": "Cicero, For Flaccus", "justin": "Justin, history of the world,",
-  "suetonius": "Suetonius,", "sulpicius-severus": "Sulpicius Severus, Chronicle", "eusebius": "Eusebius, Church History", "eutychius": "Eutychius,",
+  "suetonius": "Suetonius,", "sulpicius-severus": "Sulpicius Severus, Chronicle", "eusebius": "Eusebius, Church History", "irenaeus": "Irenaeus, Against Heresies", "martyrdom-of-polycarp": "The Martyrdom of Polycarp", "eutychius": "Eutychius,",
   "musnad-ahmad": "Musnad Ahmad", "temple-warning": "Warning stone from the Temple", "trumpeting-place": "The “place of trumpeting” stone", "antigonus-coin": "Menorah coin of King Antigonus",
   "judaea-capta": "“Judea captured” coins", "ameling-2018": "Ameling, review of Zollschan’s Rome and Judaea", "lendering-siege": "Lendering, on the destruction of Jerusalem", "iaa-2011": "Israel Antiquities Authority, 2011",
   "wikipedia": "Wikipedia:", "pilate-stone": "Pilate Stone",

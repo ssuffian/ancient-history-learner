@@ -417,6 +417,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
           <People label="Children shown here" people={kin.children} onPick={pick} />
           {beyond.map((g) => <p key={g.id} className="text-sm">Later: <button type="button" className={cn(link, "min-h-9 text-left")} onClick={() => setOpen({ kind: "gap", id: g.id })}>{g.label}</button></p>)}
           <People label="Brothers and sisters" people={kin.siblings} onPick={pick} />
+          {person.id === "jesus" && <p><Link href="/followers" className={link}>See his followers</Link>, from Peter and Paul to the popes.</p>}
           {hidden.length > 0 && (
             <button type="button" onClick={() => setExtra((was) => new Set([...was, ...hidden.map((p) => p.id)]))} className="min-h-11 w-full rounded-sm bg-foreground px-4 text-sm font-medium text-background hover:opacity-90">
               Show {him} whole family on the chart

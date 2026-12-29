@@ -164,6 +164,141 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1chr|1 Chr 10:1-14": {
+  "lines": [
+   {
+    "n": "10:1",
+    "text": "Now the Philistines fought against Israel; and the men of Israel fled from before the Philistines, and fell down slain in mount Gilboa.",
+    "original": "וּפְלִשְׁתִּ֖ים נִלְחֲמ֣וּ בְיִשְׂרָאֵ֑ל וַיָּ֤נׇס אִֽישׁ־יִשְׂרָאֵל֙ מִפְּנֵ֣י פְלִשְׁתִּ֔ים וַיִּפְּל֥וּ חֲלָלִ֖ים בְּהַ֥ר גִּלְבֹּֽעַ׃"
+   },
+   {
+    "n": "10:2",
+    "text": "And the Philistines followed hard after Saul and after his sons; and the Philistines slew Jonathan, and Abinadab, and Malchi-shua, the sons of Saul.",
+    "original": "וַיַּדְבְּק֣וּ פְלִשְׁתִּ֔ים אַחֲרֵ֥י שָׁא֖וּל וְאַחֲרֵ֣י בָנָ֑יו וַיַּכּ֣וּ פְלִשְׁתִּ֗ים אֶת־יוֹנָתָ֧ן וְאֶת־אֲבִינָדָ֛ב וְאֶת־מַלְכִּישׁ֖וּעַ בְּנֵ֥י שָׁאֽוּל׃"
+   },
+   {
+    "n": "10:3",
+    "text": "And the battle went sore against Saul, and the archers overtook him; and he was in anguish by reason of the archers.",
+    "original": "וַתִּכְבַּ֤ד הַמִּלְחָמָה֙ עַל־שָׁא֔וּל וַיִּמְצָאֻ֖הוּ הַמּוֹרִ֣ים בַּקָּ֑שֶׁת וַיָּ֖חֶל מִן־הַיּוֹרִֽים׃"
+   },
+   {
+    "n": "10:4",
+    "text": "Then said Saul unto his armour-bearer: ‘Draw thy sword, and thrust me through therewith; lest these uncircumcised come and make a mock of me.’ But his armour-bearer would not; for he was sore afraid. Therefore Saul took his sword, and fell upon it.",
+    "original": "וַיֹּ֣אמֶר שָׁאוּל֩ אֶל־נֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣׀ וְדׇקְרֵ֣נִי בָ֗הּ פֶּן־יָבֹ֜אוּ הָעֲרֵלִ֤ים הָאֵ֙לֶּה֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃"
+   },
+   {
+    "n": "10:5",
+    "text": "And when his armour-bearer saw that Saul was dead, he likewise fell upon his sword, and died.",
+    "original": "וַיַּ֥רְא נֹשֵֽׂא־כֵלָ֖יו כִּ֣י מֵ֣ת שָׁא֑וּל וַיִּפֹּ֥ל גַּם־ה֛וּא עַל־הַחֶ֖רֶב וַיָּמֹֽת׃"
+   },
+   {
+    "n": "10:6",
+    "text": "So Saul died, and his three sons; and all his house died together.",
+    "original": "וַיָּ֤מׇת שָׁאוּל֙ וּשְׁלֹ֣שֶׁת בָּנָ֔יו וְכׇל־בֵּית֖וֹ יַחְדָּ֥ו מֵֽתוּ׃"
+   },
+   {
+    "n": "10:7",
+    "text": "And when all the men of Israel that were in the valley saw that [Israel] fled, and that Saul and his sons were dead, they forsook their cities, and fled; and the Philistines came and dwelt in them.",
+    "original": "וַ֠יִּרְא֠וּ כׇּל־אִ֨ישׁ יִשְׂרָאֵ֤ל אֲשֶׁר־בָּעֵ֙מֶק֙ כִּ֣י נָ֔סוּ וְכִי־מֵ֖תוּ שָׁא֣וּל וּבָנָ֑יו וַיַּעַזְב֤וּ עָֽרֵיהֶם֙ וַיָּנֻ֔סוּ וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים וַיֵּשְׁב֖וּ בָּהֶֽם׃"
+   },
+   {
+    "n": "10:8",
+    "text": "And it came to pass on the morrow, when the Philistines came to strip the slain, that they found Saul and his sons fallen in mount Gilboa.",
+    "original": "וַֽיְהִי֙ מִֽמׇּחֳרָ֔ת וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים לְפַשֵּׁ֖ט אֶת־הַחֲלָלִ֑ים וַֽיִּמְצְא֤וּ אֶת־שָׁאוּל֙ וְאֶת־בָּנָ֔יו נֹפְלִ֖ים בְּהַ֥ר גִּלְבֹּֽעַ׃"
+   },
+   {
+    "n": "10:9",
+    "text": "And they stripped him, and took his head, and his armour, and sent into the land of the Philistines round about, to carry the tidings unto their idols, and to the people.",
+    "original": "וַיַּ֨פְשִׁיטֻ֔הוּ וַיִּשְׂא֥וּ אֶת־רֹאשׁ֖וֹ וְאֶת־כֵּלָ֑יו וַיְשַׁלְּח֨וּ בְאֶרֶץ־פְּלִשְׁתִּ֜ים סָבִ֗יב לְבַשֵּׂ֛ר אֶת־עֲצַבֵּיהֶ֖ם וְאֶת־הָעָֽם׃"
+   },
+   {
+    "n": "10:10",
+    "text": "And they put his armour in the house of their gods, and fastened his head in the house of Dagon.",
+    "original": "וַיָּשִׂ֙ימוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית אֱלֹהֵיהֶ֑ם וְאֶת־גֻּלְגׇּלְתּ֥וֹ תָקְע֖וּ בֵּ֥ית דָּגֽוֹן׃"
+   },
+   {
+    "n": "10:11",
+    "text": "And when all Jabesh-gilead heard all that the Philistines had done to Saul,",
+    "original": "וַֽיִּשְׁמְע֔וּ כֹּ֖ל יָבֵ֣ישׁ גִּלְעָ֑ד אֵ֛ת כׇּל־אֲשֶׁר־עָשׂ֥וּ פְלִשְׁתִּ֖ים לְשָׁאֽוּל׃"
+   },
+   {
+    "n": "10:12",
+    "text": "all the valiant men arose, and took away the body of Saul, and the bodies of his sons, and brought them to Jabesh, and buried their bones under the terebinth in Jabesh, and fasted seven days.",
+    "original": "וַיָּק֘וּמוּ֮ כׇּל־אִ֣ישׁ חַ֒יִל֒ וַיִּשְׂא֞וּ אֶת־גּוּפַ֣ת שָׁא֗וּל וְאֵת֙ גּוּפֹ֣ת בָּנָ֔יו וַיְבִיא֖וּם יָבֵ֑ישָׁה וַיִּקְבְּר֨וּ אֶת־עַצְמוֹתֵיהֶ֜ם תַּ֤חַת הָֽאֵלָה֙ בְּיָבֵ֔שׁ וַיָּצ֖וּמוּ שִׁבְעַ֥ת יָמִֽים׃"
+   },
+   {
+    "n": "10:13",
+    "text": "So Saul died for his transgression which he committed against the LORD, because of the word of the LORD, which he kept not; and also for that he asked counsel of a ghost, to inquire thereby,",
+    "original": "וַיָּ֣מׇת שָׁא֗וּל בְּמַֽעֲלוֹ֙ אֲשֶׁ֣ר מָעַ֣ל בַּיהֹוָ֔ה עַל־דְּבַ֥ר יְהֹוָ֖ה אֲשֶׁ֣ר לֹֽא־שָׁמָ֑ר וְגַם־לִשְׁא֥וֹל בָּא֖וֹב לִדְרֽוֹשׁ׃"
+   },
+   {
+    "n": "10:14",
+    "text": "and inquired not of the LORD; therefore He slew him, and turned the kingdom unto David the son of Jesse.",
+    "original": "וְלֹא־דָרַ֥שׁ בַּיהֹוָ֖ה וַיְמִיתֵ֑הוּ וַיַּסֵּב֙ אֶת־הַמְּלוּכָ֔ה לְדָוִ֖יד בֶּן־יִשָֽׁי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1chr|1 Chr 10:10": {
+  "lines": [
+   {
+    "n": "10:10",
+    "text": "And they put his armour in the house of their gods, and fastened his head in the house of Dagon.",
+    "original": "וַיָּשִׂ֙ימוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית אֱלֹהֵיהֶ֑ם וְאֶת־גֻּלְגׇּלְתּ֥וֹ תָקְע֖וּ בֵּ֥ית דָּגֽוֹן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1chr|1 Chr 10:13-14": {
+  "lines": [
+   {
+    "n": "10:13",
+    "text": "So Saul died for his transgression which he committed against the LORD, because of the word of the LORD, which he kept not; and also for that he asked counsel of a ghost, to inquire thereby,",
+    "original": "וַיָּ֣מׇת שָׁא֗וּל בְּמַֽעֲלוֹ֙ אֲשֶׁ֣ר מָעַ֣ל בַּיהֹוָ֔ה עַל־דְּבַ֥ר יְהֹוָ֖ה אֲשֶׁ֣ר לֹֽא־שָׁמָ֑ר וְגַם־לִשְׁא֥וֹל בָּא֖וֹב לִדְרֽוֹשׁ׃"
+   },
+   {
+    "n": "10:14",
+    "text": "and inquired not of the LORD; therefore He slew him, and turned the kingdom unto David the son of Jesse.",
+    "original": "וְלֹא־דָרַ֥שׁ בַּיהֹוָ֖ה וַיְמִיתֵ֑הוּ וַיַּסֵּב֙ אֶת־הַמְּלוּכָ֔ה לְדָוִ֖יד בֶּן־יִשָֽׁי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1chr|1 Chr 10:4": {
+  "lines": [
+   {
+    "n": "10:4",
+    "text": "Then said Saul unto his armour-bearer: ‘Draw thy sword, and thrust me through therewith; lest these uncircumcised come and make a mock of me.’ But his armour-bearer would not; for he was sore afraid. Therefore Saul took his sword, and fell upon it.",
+    "original": "וַיֹּ֣אמֶר שָׁאוּל֩ אֶל־נֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣׀ וְדׇקְרֵ֣נִי בָ֗הּ פֶּן־יָבֹ֜אוּ הָעֲרֵלִ֤ים הָאֵ֙לֶּה֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1chr|1 Chr 10:6": {
+  "lines": [
+   {
+    "n": "10:6",
+    "text": "So Saul died, and his three sons; and all his house died together.",
+    "original": "וַיָּ֤מׇת שָׁאוּל֙ וּשְׁלֹ֣שֶׁת בָּנָ֔יו וְכׇל־בֵּית֖וֹ יַחְדָּ֥ו מֵֽתוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1chr|1 Chr 10:9-10": {
+  "lines": [
+   {
+    "n": "10:9",
+    "text": "And they stripped him, and took his head, and his armour, and sent into the land of the Philistines round about, to carry the tidings unto their idols, and to the people.",
+    "original": "וַיַּ֨פְשִׁיטֻ֔הוּ וַיִּשְׂא֥וּ אֶת־רֹאשׁ֖וֹ וְאֶת־כֵּלָ֑יו וַיְשַׁלְּח֨וּ בְאֶרֶץ־פְּלִשְׁתִּ֜ים סָבִ֗יב לְבַשֵּׂ֛ר אֶת־עֲצַבֵּיהֶ֖ם וְאֶת־הָעָֽם׃"
+   },
+   {
+    "n": "10:10",
+    "text": "And they put his armour in the house of their gods, and fastened his head in the house of Dagon.",
+    "original": "וַיָּשִׂ֙ימוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית אֱלֹהֵיהֶ֑ם וְאֶת־גֻּלְגׇּלְתּ֥וֹ תָקְע֖וּ בֵּ֥ית דָּגֽוֹן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1chr|1 Chr 2:16": {
   "lines": [
    {
@@ -355,6 +490,61 @@
     "n": "8:33",
     "text": "And Ner begot Kish; and Kish begot Saul; and Saul begot Jonathan, and Malchi-shua, and Abinadab, and Eshbaal.",
     "original": "וְנֵר֙ הוֹלִ֣יד אֶת־קִ֔ישׁ וְקִ֖ישׁ הוֹלִ֣יד אֶת־שָׁא֑וּל וְשָׁא֗וּל הוֹלִ֤יד אֶת־יְהֽוֹנָתָן֙ וְאֶת־מַלְכִּישׁ֔וּעַ וְאֶת־אֲבִינָדָ֖ב וְאֶת־אֶשְׁבָּֽעַל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1chr|1 Chr 8:33-40": {
+  "lines": [
+   {
+    "n": "8:33",
+    "text": "And Ner begot Kish; and Kish begot Saul; and Saul begot Jonathan, and Malchi-shua, and Abinadab, and Eshbaal.",
+    "original": "וְנֵר֙ הוֹלִ֣יד אֶת־קִ֔ישׁ וְקִ֖ישׁ הוֹלִ֣יד אֶת־שָׁא֑וּל וְשָׁא֗וּל הוֹלִ֤יד אֶת־יְהֽוֹנָתָן֙ וְאֶת־מַלְכִּישׁ֔וּעַ וְאֶת־אֲבִינָדָ֖ב וְאֶת־אֶשְׁבָּֽעַל׃"
+   },
+   {
+    "n": "8:34",
+    "text": "And the son of Jonathan was Merib-baal; and Merib-baal begot Micah.",
+    "original": "וּבֶן־יְהוֹנָתָ֖ן מְרִ֣יב בָּ֑עַל וּמְרִ֥יב בַּ֖עַל הוֹלִ֥יד אֶת־מִיכָֽה׃"
+   },
+   {
+    "n": "8:35",
+    "text": "And the sons of Micah; Pithon, and Melech, and Taarea, and Ahaz.",
+    "original": "וּבְנֵ֖י מִיכָ֑ה פִּית֥וֹן וָמֶ֖לֶךְ וְתַאְרֵ֥עַ וְאָחָֽז׃"
+   },
+   {
+    "n": "8:36",
+    "text": "And Ahaz begot Jehoaddah; and Jehoaddah begot Alemeth, and Azmaveth, and Zimri; and Zimri begot Moza;",
+    "original": "וְאָחָז֙ הוֹלִ֣יד אֶת־יְהוֹעַדָּ֔ה וִיהוֹעַדָּ֗ה הוֹלִ֛יד אֶת־עָלֶ֥מֶת וְאֶת־עַזְמָ֖וֶת וְאֶת־זִמְרִ֑י וְזִמְרִ֖י הוֹלִ֥יד אֶת־מוֹצָֽא׃"
+   },
+   {
+    "n": "8:37",
+    "text": "and Moza begot Binea; Raphah was his son, Eleasah his son, Azel his son.",
+    "original": "וּמוֹצָ֖א הוֹלִ֣יד אֶת־בִּנְעָ֑א רָפָ֥ה בְנ֛וֹ אֶלְעָשָׂ֥ה בְנ֖וֹ אָצֵ֥ל בְּנֽוֹ׃"
+   },
+   {
+    "n": "8:38",
+    "text": "And Azel had six sons, whose names are these: Azrikam, Bocru, and Ishmael, and Sheariah, and Obadiah, and Hanan. All these were the sons of Azel.",
+    "original": "וּלְאָצֵל֮ שִׁשָּׁ֣ה בָנִים֒ וְאֵ֣לֶּה שְׁמוֹתָ֗ם עַזְרִיקָ֥ם׀בֹּ֙כְרוּ֙ וְיִשְׁמָעֵ֣אל וּשְׁעַרְיָ֔ה וְעֹבַדְיָ֖ה וְחָנָ֑ן כׇּל־אֵ֖לֶּה בְּנֵ֥י אָצַֽל׃"
+   },
+   {
+    "n": "8:39",
+    "text": "And the sons of Eshek his brother: Ulam his firstborn, Jeush the second, and Eliphelet the third.",
+    "original": "וּבְנֵ֖י עֵ֣שֶׁק אָחִ֑יו אוּלָ֣ם בְּכֹר֔וֹ יְעוּשׁ֙ הַשֵּׁנִ֔י וֶאֱלִיפֶ֖לֶט הַשְּׁלִשִֽׁי׃"
+   },
+   {
+    "n": "8:40",
+    "text": "And the sons of Ulam were mighty men of valour, archers; and had many sons, and sons’sons, a hundred and fifty. All these were of the sons of Benjamin.",
+    "original": "וַיִּהְי֣וּ בְנֵֽי־א֠וּלָ֠ם אֲנָשִׁ֨ים גִּבּוֹרֵי־חַ֜יִל דֹּ֣רְכֵי קֶ֗שֶׁת וּמַרְבִּ֤ים בָּנִים֙ וּבְנֵ֣י בָנִ֔ים מֵאָ֖ה וַחֲמִשִּׁ֑ים כׇּל־אֵ֖לֶּה מִבְּנֵ֥י בִנְיָמִֽן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1chr|1 Chr 8:34": {
+  "lines": [
+   {
+    "n": "8:34",
+    "text": "And the son of Jonathan was Merib-baal; and Merib-baal begot Micah.",
+    "original": "וּבֶן־יְהוֹנָתָ֖ן מְרִ֣יב בָּ֑עַל וּמְרִ֥יב בַּ֖עַל הוֹלִ֥יד אֶת־מִיכָֽה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -1375,6 +1565,66 @@
     "n": "11:1",
     "text": "Then Nahash the Ammonite came up, and encamped against Jabesh-gilead; and all the men of Jabesh said unto Nahash: ‘Make a covenant with us, and we will serve thee.’",
     "original": "וַיַּ֗עַל נָחָשׁ֙ הָעַמּוֹנִ֔י וַיִּ֖חַן עַל־יָבֵ֣ישׁ גִּלְעָ֑ד וַיֹּ֨אמְר֜וּ כׇּל־אַנְשֵׁ֤י יָבֵישׁ֙ אֶל־נָחָ֔שׁ כְּרׇת־לָ֥נוּ בְרִ֖ית וְנַעַבְדֶֽךָּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 11:1-11": {
+  "lines": [
+   {
+    "n": "11:1",
+    "text": "Then Nahash the Ammonite came up, and encamped against Jabesh-gilead; and all the men of Jabesh said unto Nahash: ‘Make a covenant with us, and we will serve thee.’",
+    "original": "וַיַּ֗עַל נָחָשׁ֙ הָעַמּוֹנִ֔י וַיִּ֖חַן עַל־יָבֵ֣ישׁ גִּלְעָ֑ד וַיֹּ֨אמְר֜וּ כׇּל־אַנְשֵׁ֤י יָבֵישׁ֙ אֶל־נָחָ֔שׁ כְּרׇת־לָ֥נוּ בְרִ֖ית וְנַעַבְדֶֽךָּ׃"
+   },
+   {
+    "n": "11:2",
+    "text": "And Nahash the Ammonite said unto them: ‘On this condition will I make it with you, that all your right eyes be put out; and I will lay it for a reproach upon all Israel.’",
+    "original": "וַיֹּ֣אמֶר אֲלֵיהֶ֗ם נָחָשׁ֙ הָעַמּוֹנִ֔י בְּזֹאת֙ אֶכְרֹ֣ת לָכֶ֔ם בִּנְק֥וֹר לָכֶ֖ם כׇּל־עֵ֣ין יָמִ֑ין וְשַׂמְתִּ֥יהָ חֶרְפָּ֖ה עַל־כׇּל־יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "11:3",
+    "text": "And the elders of Jabesh said unto him: ‘Give us seven days’respite, that we may send messengers unto all the borders of Israel; and then, if there be none to deliver us, we will come out to thee.’",
+    "original": "וַיֹּאמְר֨וּ אֵלָ֜יו זִקְנֵ֣י יָבֵ֗ישׁ הֶ֤רֶף לָ֙נוּ֙ שִׁבְעַ֣ת יָמִ֔ים וְנִשְׁלְחָה֙ מַלְאָכִ֔ים בְּכֹ֖ל גְּב֣וּל יִשְׂרָאֵ֑ל וְאִם־אֵ֥ין מוֹשִׁ֛יעַ אֹתָ֖נוּ וְיָצָ֥אנוּ אֵלֶֽיךָ׃"
+   },
+   {
+    "n": "11:4",
+    "text": "Then came the messengers to Gibeath-shaul, and spoke these words in the ears of the people; and all the people lifted up their voice, and wept.",
+    "original": "וַיָּבֹ֤אוּ הַמַּלְאָכִים֙ גִּבְעַ֣ת שָׁא֔וּל וַיְדַבְּר֥וּ הַדְּבָרִ֖ים בְּאׇזְנֵ֣י הָעָ֑ם וַיִּשְׂא֧וּ כׇל־הָעָ֛ם אֶת־קוֹלָ֖ם וַיִּבְכּֽוּ׃"
+   },
+   {
+    "n": "11:5",
+    "text": "And, behold, Saul came following the oxen out of the field; and Saul said: ‘What aileth the people that they weep?’ And they told him the words of the men of Jabesh.",
+    "original": "וְהִנֵּ֣ה שָׁא֗וּל בָּ֣א אַחֲרֵ֤י הַבָּקָר֙ מִן־הַשָּׂדֶ֔ה וַיֹּ֣אמֶר שָׁא֔וּל מַה־לָּעָ֖ם כִּ֣י יִבְכּ֑וּ וַ֨יְסַפְּרוּ־ל֔וֹ אֶת־דִּבְרֵ֖י אַנְשֵׁ֥י יָבֵֽישׁ׃"
+   },
+   {
+    "n": "11:6",
+    "text": "And the spirit of God came mightily upon Saul when he heard those words, and his anger was kindled greatly.",
+    "original": "וַתִּצְלַ֤ח רֽוּחַ־אֱלֹהִים֙ עַל־שָׁא֔וּל (בשמעו) [כְּשׇׁמְע֖וֹ] אֶת־הַדְּבָרִ֣ים הָאֵ֑לֶּה וַיִּ֥חַר אַפּ֖וֹ מְאֹֽד׃"
+   },
+   {
+    "n": "11:7",
+    "text": "And he took a yoke of oxen, and cut them in pieces, and sent them throughout all the borders of Israel by the hand of messengers, saying: ‘Whosoever cometh not forth after Saul and after Samuel, so shall it be done unto his oxen.’ And the dread of the LORD fell on the people, and they came out as one man.",
+    "original": "וַיִּקַּח֩ צֶ֨מֶד בָּקָ֜ר וַֽיְנַתְּחֵ֗הוּ וַיְשַׁלַּ֞ח בְּכׇל־גְּב֣וּל יִשְׂרָאֵל֮ בְּיַ֣ד הַמַּלְאָכִ֣ים׀לֵאמֹר֒ אֲשֶׁר֩ אֵינֶ֨נּוּ יֹצֵ֜א אַחֲרֵ֤י שָׁאוּל֙ וְאַחַ֣ר שְׁמוּאֵ֔ל כֹּ֥ה יֵעָשֶׂ֖ה לִבְקָר֑וֹ וַיִּפֹּ֤ל פַּֽחַד־יְהֹוָה֙ עַל־הָעָ֔ם וַיֵּצְא֖וּ כְּאִ֥ישׁ אֶחָֽד׃"
+   },
+   {
+    "n": "11:8",
+    "text": "And he numbered them in Bezek; and the children of Israel were three hundred thousand, and the men of Judah thirty thousand.",
+    "original": "וַֽיִּפְקְדֵ֖ם בְּבָ֑זֶק וַיִּהְי֤וּ בְנֵֽי־יִשְׂרָאֵל֙ שְׁלֹ֣שׁ מֵא֣וֹת אֶ֔לֶף וְאִ֥ישׁ יְהוּדָ֖ה שְׁלֹשִׁ֥ים אָֽלֶף׃"
+   },
+   {
+    "n": "11:9",
+    "text": "And they said unto the messengers that came: ‘Thus shall ye say unto the men of Jabesh-gilead: To-morrow, by the time the sun is hot, ye shall have deliverance.’ And the messengers came and told the men of Jabesh; and they were glad.",
+    "original": "וַיֹּאמְר֞וּ לַמַּלְאָכִ֣ים הַבָּאִ֗ים כֹּ֤ה תֹֽאמְרוּן֙ לְאִישׁ֙ יָבֵ֣ישׁ גִּלְעָ֔ד מָחָ֛ר תִּֽהְיֶֽה־לָכֶ֥ם תְּשׁוּעָ֖ה (בחם) [כְּחֹ֣ם] הַשָּׁ֑מֶשׁ וַיָּבֹ֣אוּ הַמַּלְאָכִ֗ים וַיַּגִּ֛ידוּ לְאַנְשֵׁ֥י יָבֵ֖ישׁ וַיִּשְׂמָֽחוּ׃"
+   },
+   {
+    "n": "11:10",
+    "text": "And the men of Jabesh said: ‘To-morrow we will come out unto you, and ye shall do with us all that seemeth good unto you.’",
+    "original": "וַיֹּֽאמְרוּ֙ אַנְשֵׁ֣י יָבֵ֔ישׁ מָחָ֖ר נֵצֵ֣א אֲלֵיכֶ֑ם וַעֲשִׂיתֶ֣ם לָ֔נוּ כְּכׇל־הַטּ֖וֹב בְּעֵינֵיכֶֽם׃"
+   },
+   {
+    "n": "11:11",
+    "text": "And it was so on the morrow, that Saul put the people in three companies; and they came into the midst of the camp in the morning watch, and smote the Ammonites until the heat of the day; and it came to pass, that they that remained were scattered, so that two of them were not left together.",
+    "original": "וַיְהִ֣י מִֽמׇּחֳרָ֗ת וַיָּ֨שֶׂם שָׁא֣וּל אֶת־הָעָם֮ שְׁלֹשָׁ֣ה רָאשִׁים֒ וַיָּבֹ֤אוּ בְתוֹךְ־הַֽמַּחֲנֶה֙ בְּאַשְׁמֹ֣רֶת הַבֹּ֔קֶר וַיַּכּ֥וּ אֶת־עַמּ֖וֹן עַד־חֹ֣ם הַיּ֑וֹם וַיְהִ֤י הַנִּשְׁאָרִים֙ וַיָּפֻ֔צוּ וְלֹ֥א נִשְׁאֲרוּ־בָ֖ם שְׁנַ֥יִם יָֽחַד׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -2584,6 +2834,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 15:27-28": {
+  "lines": [
+   {
+    "n": "15:27",
+    "text": "And as Samuel turned about to go away, he laid hold upon the skirt of his robe, and it rent.",
+    "original": "וַיִּסֹּ֥ב שְׁמוּאֵ֖ל לָלֶ֑כֶת וַיַּחֲזֵ֥ק בִּכְנַף־מְעִיל֖וֹ וַיִּקָּרַֽע׃"
+   },
+   {
+    "n": "15:28",
+    "text": "And Samuel said unto him: ‘The LORD hath rent the kingdom of Israel from thee this day, and hath given it to a neighbour of thine, that is better than thou.",
+    "original": "וַיֹּ֤אמֶר אֵלָיו֙ שְׁמוּאֵ֔ל קָרַ֨ע יְהֹוָ֜ה אֶֽת־מַמְלְכ֧וּת יִשְׂרָאֵ֛ל מֵעָלֶ֖יךָ הַיּ֑וֹם וּנְתָנָ֕הּ לְרֵעֲךָ֖ הַטּ֥וֹב מִמֶּֽךָּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 15:28": {
   "lines": [
    {
@@ -2745,6 +3010,26 @@
     "n": "16:1",
     "text": "And the LORD said unto Samuel: ‘How long wilt thou mourn for Saul, seeing I have rejected him from being king over Israel? fill thy horn with oil, and go, I will send thee to Jesse the Beth-lehemite; for I have provided Me a king among his sons.’",
     "original": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־שְׁמוּאֵ֗ל עַד־מָתַי֙ אַתָּה֙ מִתְאַבֵּ֣ל אֶל־שָׁא֔וּל וַאֲנִ֣י מְאַסְתִּ֔יו מִמְּלֹ֖ךְ עַל־יִשְׂרָאֵ֑ל מַלֵּ֨א קַרְנְךָ֜ שֶׁ֗מֶן וְלֵ֤ךְ אֶֽשְׁלָחֲךָ֙ אֶל־יִשַׁ֣י בֵּֽית־הַלַּחְמִ֔י כִּֽי־רָאִ֧יתִי בְּבָנָ֛יו לִ֖י מֶֽלֶךְ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 16:1-3": {
+  "lines": [
+   {
+    "n": "16:1",
+    "text": "And the LORD said unto Samuel: ‘How long wilt thou mourn for Saul, seeing I have rejected him from being king over Israel? fill thy horn with oil, and go, I will send thee to Jesse the Beth-lehemite; for I have provided Me a king among his sons.’",
+    "original": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־שְׁמוּאֵ֗ל עַד־מָתַי֙ אַתָּה֙ מִתְאַבֵּ֣ל אֶל־שָׁא֔וּל וַאֲנִ֣י מְאַסְתִּ֔יו מִמְּלֹ֖ךְ עַל־יִשְׂרָאֵ֑ל מַלֵּ֨א קַרְנְךָ֜ שֶׁ֗מֶן וְלֵ֤ךְ אֶֽשְׁלָחֲךָ֙ אֶל־יִשַׁ֣י בֵּֽית־הַלַּחְמִ֔י כִּֽי־רָאִ֧יתִי בְּבָנָ֛יו לִ֖י מֶֽלֶךְ׃"
+   },
+   {
+    "n": "16:2",
+    "text": "And Samuel said: ‘How can I go? if Saul hear it, he will kill me.’ And the LORD said: ‘Take a heifer with thee, and say: I am come to sacrifice to the LORD.",
+    "original": "וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֵ֣יךְ אֵלֵ֔ךְ וְשָׁמַ֥ע שָׁא֖וּל וַהֲרָגָ֑נִי וַיֹּ֣אמֶר יְהֹוָ֗ה עֶגְלַ֤ת בָּקָר֙ תִּקַּ֣ח בְּיָדֶ֔ךָ וְאָ֣מַרְתָּ֔ לִזְבֹּ֥חַ לַיהֹוָ֖ה בָּֽאתִי׃"
+   },
+   {
+    "n": "16:3",
+    "text": "And call Jesse to the sacrifice, and I will tell thee what thou shalt do; and thou shalt anoint unto Me him whom I name unto thee.’",
+    "original": "וְקָרָ֥אתָ לְיִשַׁ֖י בַּזָּ֑בַח וְאָנֹכִ֗י אוֹדִֽיעֲךָ֙ אֵ֣ת אֲשֶֽׁר־תַּעֲשֶׂ֔ה וּמָשַׁחְתָּ֣ לִ֔י אֵ֥ת אֲשֶׁר־אֹמַ֖ר אֵלֶֽיךָ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -3454,6 +3739,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 17:51": {
+  "lines": [
+   {
+    "n": "17:51",
+    "text": "And David ran, and stood over the Philistine, and took his sword, and drew it out of the sheath thereof, and slew him, and cut off his head therewith. And when the Philistines saw that their mighty man was dead, they fled.",
+    "original": "וַיָּ֣רׇץ דָּ֠וִ֠ד וַיַּעֲמֹ֨ד אֶל־הַפְּלִשְׁתִּ֜י וַיִּקַּ֣ח אֶת־חַ֠רְבּ֠וֹ וַֽיִּשְׁלְפָ֤הּ מִתַּעְרָהּ֙ וַיְמֹ֣תְתֵ֔הוּ וַיִּכְרׇת־בָּ֖הּ אֶת־רֹאשׁ֑וֹ וַיִּרְא֧וּ הַפְּלִשְׁתִּ֛ים כִּי־מֵ֥ת גִּבּוֹרָ֖ם וַיָּנֻֽסוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 17:52-58": {
   "lines": [
    {
@@ -4135,6 +4430,16 @@
     "n": "19:13",
     "text": "And Michal took the teraphim, and laid it in the bed, and put a quilt of goats’hair at the head thereof, and covered it with a cloth.",
     "original": "וַתִּקַּ֨ח מִיכַ֜ל אֶת־הַתְּרָפִ֗ים וַתָּ֙שֶׂם֙ אֶל־הַמִּטָּ֔ה וְאֵת֙ כְּבִ֣יר הָעִזִּ֔ים שָׂ֖מָה מְרַאֲשֹׁתָ֑יו וַתְּכַ֖ס בַּבָּֽגֶד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 19:18": {
+  "lines": [
+   {
+    "n": "19:18",
+    "text": "Now David fled, and escaped, and came to Samuel to Ramah, and told him all that Saul had done to him. And he and Samuel went and dwelt in Naioth.",
+    "original": "וְדָוִ֨ד בָּרַ֜ח וַיִּמָּלֵ֗ט וַיָּבֹ֤א אֶל־שְׁמוּאֵל֙ הָרָמָ֔תָה וַיַּ֨גֶּד־ל֔וֹ אֵ֛ת כׇּל־אֲשֶׁ֥ר עָֽשָׂה־ל֖וֹ שָׁא֑וּל וַיֵּ֤לֶךְ הוּא֙ וּשְׁמוּאֵ֔ל וַיֵּשְׁב֖וּ (בנוית) [בְּנָיֽוֹת]׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -5114,12 +5419,342 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 27:5-6": {
+  "lines": [
+   {
+    "n": "27:5",
+    "text": "And David said unto Achish: ‘If now I have found favour in thine eyes, let them give me a place in one of the cities in the country, that I may dwell there; for why should thy servant dwell in the royal city with thee?’",
+    "original": "וַיֹּ֨אמֶר דָּוִ֜ד אֶל־אָכִ֗ישׁ אִם־נָא֩ מָצָ֨אתִי חֵ֤ן בְּעֵינֶ֙יךָ֙ יִתְּנוּ־לִ֣י מָק֗וֹם בְּאַחַ֛ת עָרֵ֥י הַשָּׂדֶ֖ה וְאֵ֣שְׁבָה שָּׁ֑ם וְלָ֨מָּה יֵשֵׁ֧ב עַבְדְּךָ֛ בְּעִ֥יר הַמַּמְלָכָ֖ה עִמָּֽךְ׃"
+   },
+   {
+    "n": "27:6",
+    "text": "Then Achish gave him Ziklag that day; wherefore Ziklag belongeth unto the kings of Judah unto this day.",
+    "original": "וַיִּתֶּן־ל֥וֹ אָכִ֛ישׁ בַּיּ֥וֹם הַה֖וּא אֶת־צִֽקְלָ֑ג לָכֵ֞ן הָיְתָ֤ה צִֽקְלַג֙ לְמַלְכֵ֣י יְהוּדָ֔ה עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 27:8": {
   "lines": [
    {
     "n": "27:8",
     "text": "And David and his men went up, and made a raid upon the Geshurites, and the Gizrites, and the Amalekites; for those were the inhabitants of the land, who were of old, as thou goest to Shur, even unto the land of Egypt.",
     "original": "וַיַּ֤עַל דָּוִד֙ וַאֲנָשָׁ֔יו וַֽיִּפְשְׁט֛וּ אֶל־הַגְּשׁוּרִ֥י (והגרזי) [וְהַגִּזְרִ֖י] וְהָעֲמָלֵקִ֑י כִּ֣י הֵ֜נָּה יֹשְׁב֤וֹת הָאָ֙רֶץ֙ אֲשֶׁ֣ר מֵעוֹלָ֔ם בּוֹאֲךָ֥ שׁ֖וּרָה וְעַד־אֶ֥רֶץ מִצְרָֽיִם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:12-14": {
+  "lines": [
+   {
+    "n": "28:12",
+    "text": "And when the woman saw Samuel, she cried with a loud voice; and the woman spoke to Saul, saying: ‘Why hast thou deceived me? for thou art Saul.’",
+    "original": "וַתֵּ֤רֶא הָאִשָּׁה֙ אֶת־שְׁמוּאֵ֔ל וַתִּזְעַ֖ק בְּק֣וֹל גָּד֑וֹל וַתֹּ֩אמֶר֩ הָאִשָּׁ֨ה אֶל־שָׁא֧וּל׀לֵאמֹ֛ר לָ֥מָּה רִמִּיתָ֖נִי וְאַתָּ֥ה שָׁאֽוּל׃"
+   },
+   {
+    "n": "28:13",
+    "text": "And the king said unto her: ‘Be not afraid; for what seest thou?’ And the woman said unto Saul: ‘I see a godlike being coming up out of the earth.’",
+    "original": "וַיֹּ֨אמֶר לָ֥הּ הַמֶּ֛לֶךְ אַל־תִּֽירְאִ֖י כִּ֣י מָ֣ה רָאִ֑ית וַתֹּ֤אמֶר הָאִשָּׁה֙ אֶל־שָׁא֔וּל אֱלֹהִ֥ים רָאִ֖יתִי עֹלִ֥ים מִן־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "28:14",
+    "text": "And he said unto her: ‘What form is he of?’ And she said: ‘An old man cometh up; and he is covered with a robe.’ And Saul perceived that it was Samuel, and he bowed with his face to the ground, and prostrated himself.",
+    "original": "וַיֹּ֤אמֶר לָהּ֙ מַֽה־תׇּאֳר֔וֹ וַתֹּ֗אמֶר אִ֤ישׁ זָקֵן֙ עֹלֶ֔ה וְה֥וּא עֹטֶ֖ה מְעִ֑יל וַיֵּ֤דַע שָׁאוּל֙ כִּֽי־שְׁמוּאֵ֣ל ה֔וּא וַיִּקֹּ֥ד אַפַּ֛יִם אַ֖רְצָה וַיִּשְׁתָּֽחוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:13": {
+  "lines": [
+   {
+    "n": "28:13",
+    "text": "And the king said unto her: ‘Be not afraid; for what seest thou?’ And the woman said unto Saul: ‘I see a godlike being coming up out of the earth.’",
+    "original": "וַיֹּ֨אמֶר לָ֥הּ הַמֶּ֛לֶךְ אַל־תִּֽירְאִ֖י כִּ֣י מָ֣ה רָאִ֑ית וַתֹּ֤אמֶר הָאִשָּׁה֙ אֶל־שָׁא֔וּל אֱלֹהִ֥ים רָאִ֖יתִי עֹלִ֥ים מִן־הָאָֽרֶץ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:13-14": {
+  "lines": [
+   {
+    "n": "28:13",
+    "text": "And the king said unto her: ‘Be not afraid; for what seest thou?’ And the woman said unto Saul: ‘I see a godlike being coming up out of the earth.’",
+    "original": "וַיֹּ֨אמֶר לָ֥הּ הַמֶּ֛לֶךְ אַל־תִּֽירְאִ֖י כִּ֣י מָ֣ה רָאִ֑ית וַתֹּ֤אמֶר הָאִשָּׁה֙ אֶל־שָׁא֔וּל אֱלֹהִ֥ים רָאִ֖יתִי עֹלִ֥ים מִן־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "28:14",
+    "text": "And he said unto her: ‘What form is he of?’ And she said: ‘An old man cometh up; and he is covered with a robe.’ And Saul perceived that it was Samuel, and he bowed with his face to the ground, and prostrated himself.",
+    "original": "וַיֹּ֤אמֶר לָהּ֙ מַֽה־תׇּאֳר֔וֹ וַתֹּ֗אמֶר אִ֤ישׁ זָקֵן֙ עֹלֶ֔ה וְה֥וּא עֹטֶ֖ה מְעִ֑יל וַיֵּ֤דַע שָׁאוּל֙ כִּֽי־שְׁמוּאֵ֣ל ה֔וּא וַיִּקֹּ֥ד אַפַּ֛יִם אַ֖רְצָה וַיִּשְׁתָּֽחוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:14": {
+  "lines": [
+   {
+    "n": "28:14",
+    "text": "And he said unto her: ‘What form is he of?’ And she said: ‘An old man cometh up; and he is covered with a robe.’ And Saul perceived that it was Samuel, and he bowed with his face to the ground, and prostrated himself.",
+    "original": "וַיֹּ֤אמֶר לָהּ֙ מַֽה־תׇּאֳר֔וֹ וַתֹּ֗אמֶר אִ֤ישׁ זָקֵן֙ עֹלֶ֔ה וְה֥וּא עֹטֶ֖ה מְעִ֑יל וַיֵּ֤דַע שָׁאוּל֙ כִּֽי־שְׁמוּאֵ֣ל ה֔וּא וַיִּקֹּ֥ד אַפַּ֛יִם אַ֖רְצָה וַיִּשְׁתָּֽחוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:15": {
+  "lines": [
+   {
+    "n": "28:15",
+    "text": "And Samuel said to Saul: ‘Why hast thou disquieted me, to bring me up?’ And Saul answered: ‘I am sore distressed; for the Philistines make war against me, and God is departed from me, and answereth me no more, neither by prophets, nor by dreams; therefore I have called thee, that thou mayest make known unto me what I shall do.’",
+    "original": "וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־שָׁא֔וּל לָ֥מָּה הִרְגַּזְתַּ֖נִי לְהַעֲל֣וֹת אֹתִ֑י וַיֹּ֣אמֶר שָׁ֠א֠וּל צַר־לִ֨י מְאֹ֜ד וּפְלִשְׁתִּ֣ים׀ נִלְחָמִ֣ים בִּ֗י וֵאלֹהִ֞ים סָ֤ר מֵֽעָלַי֙ וְלֹא־עָנָ֣נִי ע֗וֹד גַּ֤ם בְּיַֽד־הַנְּבִיאִים֙ גַּם־בַּ֣חֲלֹמ֔וֹת וָאֶקְרָאֶ֣ה לְךָ֔ לְהוֹדִיעֵ֖נִי מָ֥ה אֶעֱשֶֽׂה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:15-20": {
+  "lines": [
+   {
+    "n": "28:15",
+    "text": "And Samuel said to Saul: ‘Why hast thou disquieted me, to bring me up?’ And Saul answered: ‘I am sore distressed; for the Philistines make war against me, and God is departed from me, and answereth me no more, neither by prophets, nor by dreams; therefore I have called thee, that thou mayest make known unto me what I shall do.’",
+    "original": "וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־שָׁא֔וּל לָ֥מָּה הִרְגַּזְתַּ֖נִי לְהַעֲל֣וֹת אֹתִ֑י וַיֹּ֣אמֶר שָׁ֠א֠וּל צַר־לִ֨י מְאֹ֜ד וּפְלִשְׁתִּ֣ים׀ נִלְחָמִ֣ים בִּ֗י וֵאלֹהִ֞ים סָ֤ר מֵֽעָלַי֙ וְלֹא־עָנָ֣נִי ע֗וֹד גַּ֤ם בְּיַֽד־הַנְּבִיאִים֙ גַּם־בַּ֣חֲלֹמ֔וֹת וָאֶקְרָאֶ֣ה לְךָ֔ לְהוֹדִיעֵ֖נִי מָ֥ה אֶעֱשֶֽׂה׃"
+   },
+   {
+    "n": "28:16",
+    "text": "And Samuel said: ‘Wherefore then dost thou ask of me, seeing the LORD is departed from thee, and is become thine adversary?",
+    "original": "וַיֹּ֣אמֶר שְׁמוּאֵ֔ל וְלָ֖מָּה תִּשְׁאָלֵ֑נִי וַיהֹוָ֛ה סָ֥ר מֵעָלֶ֖יךָ וַיְהִ֥י עָרֶֽךָ׃"
+   },
+   {
+    "n": "28:17",
+    "text": "And the LORD hath wrought for Himself; as He spoke by me; and the LORD hath rent the kingdom out of thy hand, and given it to thy neighbour, even to David.",
+    "original": "וַיַּ֤עַשׂ יְהֹוָה֙ ל֔וֹ כַּאֲשֶׁ֖ר דִּבֶּ֣ר בְּיָדִ֑י וַיִּקְרַ֨ע יְהֹוָ֤ה אֶת־הַמַּמְלָכָה֙ מִיָּדֶ֔ךָ וַֽיִּתְּנָ֖הּ לְרֵעֲךָ֥ לְדָוִֽד׃"
+   },
+   {
+    "n": "28:18",
+    "text": "Because thou didst not hearken to the voice of the LORD, and didst not execute His fierce wrath upon Amalek, therefore hath the LORD done this thing unto thee this day.",
+    "original": "כַּאֲשֶׁ֤ר לֹא־שָׁמַ֙עְתָּ֙ בְּק֣וֹל יְהֹוָ֔ה וְלֹֽא־עָשִׂ֥יתָ חֲרוֹן־אַפּ֖וֹ בַּעֲמָלֵ֑ק עַל־כֵּן֙ הַדָּבָ֣ר הַזֶּ֔ה עָשָֽׂה־לְךָ֥ יְהֹוָ֖ה הַיּ֥וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "28:19",
+    "text": "Moreover the LORD will deliver Israel also with thee into the hand of the Philistines; and to-morrow shalt thou and thy sons be with me; the LORD will deliver the host of Israel also into the hand of the Philistines.’",
+    "original": "וְיִתֵּ֣ן יְ֠הֹוָ֠ה גַּ֣ם אֶת־יִשְׂרָאֵ֤ל עִמְּךָ֙ בְּיַד־פְּלִשְׁתִּ֔ים וּמָחָ֕ר אַתָּ֥ה וּבָנֶ֖יךָ עִמִּ֑י גַּ֚ם אֶת־מַחֲנֵ֣ה יִשְׂרָאֵ֔ל יִתֵּ֥ן יְהֹוָ֖ה בְּיַד־פְּלִשְׁתִּֽים׃"
+   },
+   {
+    "n": "28:20",
+    "text": "Then Saul fell straightway his full length upon the earth, and was sore afraid, because of the words of Samuel; and there was no strength in him; for he had eaten no bread all the day, nor all the night.",
+    "original": "וַיְמַהֵ֣ר שָׁא֗וּל וַיִּפֹּ֤ל מְלֹא־קֽוֹמָתוֹ֙ אַ֔רְצָה וַיִּרָ֥א מְאֹ֖ד מִדִּבְרֵ֣י שְׁמוּאֵ֑ל גַּם־כֹּ֙חַ֙ לֹא־הָ֣יָה ב֔וֹ כִּ֣י לֹ֤א אָכַל֙ לֶ֔חֶם כׇּל־הַיּ֖וֹם וְכׇל־הַלָּֽיְלָה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:16-19": {
+  "lines": [
+   {
+    "n": "28:16",
+    "text": "And Samuel said: ‘Wherefore then dost thou ask of me, seeing the LORD is departed from thee, and is become thine adversary?",
+    "original": "וַיֹּ֣אמֶר שְׁמוּאֵ֔ל וְלָ֖מָּה תִּשְׁאָלֵ֑נִי וַיהֹוָ֛ה סָ֥ר מֵעָלֶ֖יךָ וַיְהִ֥י עָרֶֽךָ׃"
+   },
+   {
+    "n": "28:17",
+    "text": "And the LORD hath wrought for Himself; as He spoke by me; and the LORD hath rent the kingdom out of thy hand, and given it to thy neighbour, even to David.",
+    "original": "וַיַּ֤עַשׂ יְהֹוָה֙ ל֔וֹ כַּאֲשֶׁ֖ר דִּבֶּ֣ר בְּיָדִ֑י וַיִּקְרַ֨ע יְהֹוָ֤ה אֶת־הַמַּמְלָכָה֙ מִיָּדֶ֔ךָ וַֽיִּתְּנָ֖הּ לְרֵעֲךָ֥ לְדָוִֽד׃"
+   },
+   {
+    "n": "28:18",
+    "text": "Because thou didst not hearken to the voice of the LORD, and didst not execute His fierce wrath upon Amalek, therefore hath the LORD done this thing unto thee this day.",
+    "original": "כַּאֲשֶׁ֤ר לֹא־שָׁמַ֙עְתָּ֙ בְּק֣וֹל יְהֹוָ֔ה וְלֹֽא־עָשִׂ֥יתָ חֲרוֹן־אַפּ֖וֹ בַּעֲמָלֵ֑ק עַל־כֵּן֙ הַדָּבָ֣ר הַזֶּ֔ה עָשָֽׂה־לְךָ֥ יְהֹוָ֖ה הַיּ֥וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "28:19",
+    "text": "Moreover the LORD will deliver Israel also with thee into the hand of the Philistines; and to-morrow shalt thou and thy sons be with me; the LORD will deliver the host of Israel also into the hand of the Philistines.’",
+    "original": "וְיִתֵּ֣ן יְ֠הֹוָ֠ה גַּ֣ם אֶת־יִשְׂרָאֵ֤ל עִמְּךָ֙ בְּיַד־פְּלִשְׁתִּ֔ים וּמָחָ֕ר אַתָּ֥ה וּבָנֶ֖יךָ עִמִּ֑י גַּ֚ם אֶת־מַחֲנֵ֣ה יִשְׂרָאֵ֔ל יִתֵּ֥ן יְהֹוָ֖ה בְּיַד־פְּלִשְׁתִּֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:17": {
+  "lines": [
+   {
+    "n": "28:17",
+    "text": "And the LORD hath wrought for Himself; as He spoke by me; and the LORD hath rent the kingdom out of thy hand, and given it to thy neighbour, even to David.",
+    "original": "וַיַּ֤עַשׂ יְהֹוָה֙ ל֔וֹ כַּאֲשֶׁ֖ר דִּבֶּ֣ר בְּיָדִ֑י וַיִּקְרַ֨ע יְהֹוָ֤ה אֶת־הַמַּמְלָכָה֙ מִיָּדֶ֔ךָ וַֽיִּתְּנָ֖הּ לְרֵעֲךָ֥ לְדָוִֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:18": {
+  "lines": [
+   {
+    "n": "28:18",
+    "text": "Because thou didst not hearken to the voice of the LORD, and didst not execute His fierce wrath upon Amalek, therefore hath the LORD done this thing unto thee this day.",
+    "original": "כַּאֲשֶׁ֤ר לֹא־שָׁמַ֙עְתָּ֙ בְּק֣וֹל יְהֹוָ֔ה וְלֹֽא־עָשִׂ֥יתָ חֲרוֹן־אַפּ֖וֹ בַּעֲמָלֵ֑ק עַל־כֵּן֙ הַדָּבָ֣ר הַזֶּ֔ה עָשָֽׂה־לְךָ֥ יְהֹוָ֖ה הַיּ֥וֹם הַזֶּֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:19": {
+  "lines": [
+   {
+    "n": "28:19",
+    "text": "Moreover the LORD will deliver Israel also with thee into the hand of the Philistines; and to-morrow shalt thou and thy sons be with me; the LORD will deliver the host of Israel also into the hand of the Philistines.’",
+    "original": "וְיִתֵּ֣ן יְ֠הֹוָ֠ה גַּ֣ם אֶת־יִשְׂרָאֵ֤ל עִמְּךָ֙ בְּיַד־פְּלִשְׁתִּ֔ים וּמָחָ֕ר אַתָּ֥ה וּבָנֶ֖יךָ עִמִּ֑י גַּ֚ם אֶת־מַחֲנֵ֣ה יִשְׂרָאֵ֔ל יִתֵּ֥ן יְהֹוָ֖ה בְּיַד־פְּלִשְׁתִּֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:20-25": {
+  "lines": [
+   {
+    "n": "28:20",
+    "text": "Then Saul fell straightway his full length upon the earth, and was sore afraid, because of the words of Samuel; and there was no strength in him; for he had eaten no bread all the day, nor all the night.",
+    "original": "וַיְמַהֵ֣ר שָׁא֗וּל וַיִּפֹּ֤ל מְלֹא־קֽוֹמָתוֹ֙ אַ֔רְצָה וַיִּרָ֥א מְאֹ֖ד מִדִּבְרֵ֣י שְׁמוּאֵ֑ל גַּם־כֹּ֙חַ֙ לֹא־הָ֣יָה ב֔וֹ כִּ֣י לֹ֤א אָכַל֙ לֶ֔חֶם כׇּל־הַיּ֖וֹם וְכׇל־הַלָּֽיְלָה׃"
+   },
+   {
+    "n": "28:21",
+    "text": "And the woman came unto Saul, and saw that he was sore affrighted, and said unto him: ‘Behold, thy handmaid hath hearkened unto thy voice, and I have put my life in my hand, and have hearkened unto thy words which thou spokest unto me.",
+    "original": "וַתָּב֤וֹא הָֽאִשָּׁה֙ אֶל־שָׁא֔וּל וַתֵּ֖רֶא כִּֽי־נִבְהַ֣ל מְאֹ֑ד וַתֹּ֣אמֶר אֵלָ֗יו הִנֵּ֨ה שָֽׁמְעָ֤ה שִׁפְחָֽתְךָ֙ בְּקוֹלֶ֔ךָ וָאָשִׂ֤ים נַפְשִׁי֙ בְּכַפִּ֔י וָֽאֶשְׁמַע֙ אֶת־דְּבָרֶ֔יךָ אֲשֶׁ֥ר דִּבַּ֖רְתָּ אֵלָֽי׃"
+   },
+   {
+    "n": "28:22",
+    "text": "Now therefore, I pray thee, hearken thou also unto the voice of thy handmaid, and let me set a morsel of bread before thee; and eat, that thou mayest have strength, when thou goest on thy way.’",
+    "original": "וְעַתָּ֗ה שְׁמַֽע־נָ֤א גַם־אַתָּה֙ בְּק֣וֹל שִׁפְחָתֶ֔ךָ וְאָשִׂ֧מָה לְפָנֶ֛יךָ פַּת־לֶ֖חֶם וֶאֱכ֑וֹל וִיהִ֤י בְךָ֙ כֹּ֔חַ כִּ֥י תֵלֵ֖ךְ בַּדָּֽרֶךְ׃"
+   },
+   {
+    "n": "28:23",
+    "text": "But he refused, and said: ‘I will not eat.’ But his servants, together with the woman, urged him; and he hearkened unto their voice. So he arose from the earth, and sat upon the bed.",
+    "original": "וַיְמָאֵ֗ן וַיֹּ֙אמֶר֙ לֹ֣א אֹכַ֔ל וַיִּפְרְצוּ־ב֤וֹ עֲבָדָיו֙ וְגַם־הָ֣אִשָּׁ֔ה וַיִּשְׁמַ֖ע לְקֹלָ֑ם וַיָּ֙קׇם֙ מֵֽהָאָ֔רֶץ וַיֵּ֖שֶׁב אֶל־הַמִּטָּֽה׃"
+   },
+   {
+    "n": "28:24",
+    "text": "And the woman had a fatted calf in the house; and she made haste, and killed it; and she took flour, and kneaded it, and did bake unleavened bread thereof;",
+    "original": "וְלָאִשָּׁ֤ה עֵֽגֶל־מַרְבֵּק֙ בַּבַּ֔יִת וַתְּמַהֵ֖ר וַתִּזְבָּחֵ֑הוּ וַתִּקַּח־קֶ֣מַח וַתָּ֔לָשׁ וַתֹּפֵ֖הוּ מַצּֽוֹת׃"
+   },
+   {
+    "n": "28:25",
+    "text": "and she brought it before Saul, and before his servants; and they did eat. Then they rose up, and went away that night.",
+    "original": "וַתַּגֵּ֧שׁ לִפְנֵי־שָׁא֛וּל וְלִפְנֵ֥י עֲבָדָ֖יו וַיֹּאכֵ֑לוּ וַיָּקֻ֥מוּ וַיֵּלְכ֖וּ בַּלַּ֥יְלָה הַהֽוּא׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:21-22": {
+  "lines": [
+   {
+    "n": "28:21",
+    "text": "And the woman came unto Saul, and saw that he was sore affrighted, and said unto him: ‘Behold, thy handmaid hath hearkened unto thy voice, and I have put my life in my hand, and have hearkened unto thy words which thou spokest unto me.",
+    "original": "וַתָּב֤וֹא הָֽאִשָּׁה֙ אֶל־שָׁא֔וּל וַתֵּ֖רֶא כִּֽי־נִבְהַ֣ל מְאֹ֑ד וַתֹּ֣אמֶר אֵלָ֗יו הִנֵּ֨ה שָֽׁמְעָ֤ה שִׁפְחָֽתְךָ֙ בְּקוֹלֶ֔ךָ וָאָשִׂ֤ים נַפְשִׁי֙ בְּכַפִּ֔י וָֽאֶשְׁמַע֙ אֶת־דְּבָרֶ֔יךָ אֲשֶׁ֥ר דִּבַּ֖רְתָּ אֵלָֽי׃"
+   },
+   {
+    "n": "28:22",
+    "text": "Now therefore, I pray thee, hearken thou also unto the voice of thy handmaid, and let me set a morsel of bread before thee; and eat, that thou mayest have strength, when thou goest on thy way.’",
+    "original": "וְעַתָּ֗ה שְׁמַֽע־נָ֤א גַם־אַתָּה֙ בְּק֣וֹל שִׁפְחָתֶ֔ךָ וְאָשִׂ֧מָה לְפָנֶ֛יךָ פַּת־לֶ֖חֶם וֶאֱכ֑וֹל וִיהִ֤י בְךָ֙ כֹּ֔חַ כִּ֥י תֵלֵ֖ךְ בַּדָּֽרֶךְ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:3": {
+  "lines": [
+   {
+    "n": "28:3",
+    "text": "Now Samuel was dead, and all Israel had lamented him, and buried him in Ramah, even in his own city. And Saul had put away those that divined by a ghost or a familiar spirit out of the land.",
+    "original": "וּשְׁמוּאֵ֣ל מֵ֔ת וַיִּסְפְּדוּ־לוֹ֙ כׇּל־יִשְׂרָאֵ֔ל וַיִּקְבְּרֻ֥הוּ בָרָמָ֖ה וּבְעִיר֑וֹ וְשָׁא֗וּל הֵסִ֛יר הָאֹב֥וֹת וְאֶת־הַיִּדְּעֹנִ֖ים מֵהָאָֽרֶץ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:4": {
+  "lines": [
+   {
+    "n": "28:4",
+    "text": "And the Philistines gathered themselves together, and came and pitched in Shunem; and Saul gathered all Israel together, and they pitched in Gilboa.",
+    "original": "וַיִּקָּבְצ֣וּ פְלִשְׁתִּ֔ים וַיָּבֹ֖אוּ וַיַּחֲנ֣וּ בְשׁוּנֵ֑ם וַיִּקְבֹּ֤ץ שָׁאוּל֙ אֶת־כׇּל־יִשְׂרָאֵ֔ל וַֽיַּחֲנ֖וּ בַּגִּלְבֹּֽעַ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:4-7": {
+  "lines": [
+   {
+    "n": "28:4",
+    "text": "And the Philistines gathered themselves together, and came and pitched in Shunem; and Saul gathered all Israel together, and they pitched in Gilboa.",
+    "original": "וַיִּקָּבְצ֣וּ פְלִשְׁתִּ֔ים וַיָּבֹ֖אוּ וַיַּחֲנ֣וּ בְשׁוּנֵ֑ם וַיִּקְבֹּ֤ץ שָׁאוּל֙ אֶת־כׇּל־יִשְׂרָאֵ֔ל וַֽיַּחֲנ֖וּ בַּגִּלְבֹּֽעַ׃"
+   },
+   {
+    "n": "28:5",
+    "text": "And when Saul saw the host of the Philistines, he was afraid, and his heart trembled greatly.",
+    "original": "וַיַּ֥רְא שָׁא֖וּל אֶת־מַחֲנֵ֣ה פְלִשְׁתִּ֑ים וַיִּרָ֕א וַיֶּחֱרַ֥ד לִבּ֖וֹ מְאֹֽד׃"
+   },
+   {
+    "n": "28:6",
+    "text": "And when Saul inquired of the LORD, the LORD answered him not, neither by dreams, nor by Urim, nor by prophets.",
+    "original": "וַיִּשְׁאַ֤ל שָׁאוּל֙ בַּיהֹוָ֔ה וְלֹ֥א עָנָ֖הוּ יְהֹוָ֑ה גַּ֧ם בַּחֲלֹמ֛וֹת גַּ֥ם בָּאוּרִ֖ים גַּ֥ם בַּנְּבִיאִֽם׃"
+   },
+   {
+    "n": "28:7",
+    "text": "Then said Saul unto his servants: ‘Seek me a woman that divineth by a ghost, that I may go to her, and inquire of her.’ And his servants said to him: ‘Behold, there is a woman that divineth by a ghost at En-dor.’",
+    "original": "וַיֹּ֨אמֶר שָׁא֜וּל לַעֲבָדָ֗יו בַּקְּשׁוּ־לִי֙ אֵ֣שֶׁת בַּעֲלַת־א֔וֹב וְאֵלְכָ֥ה אֵלֶ֖יהָ וְאֶדְרְשָׁה־בָּ֑הּ וַיֹּאמְר֤וּ עֲבָדָיו֙ אֵלָ֔יו הִנֵּ֛ה אֵ֥שֶׁת בַּעֲלַת־א֖וֹב בְּעֵ֥ין דּֽוֹר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:6": {
+  "lines": [
+   {
+    "n": "28:6",
+    "text": "And when Saul inquired of the LORD, the LORD answered him not, neither by dreams, nor by Urim, nor by prophets.",
+    "original": "וַיִּשְׁאַ֤ל שָׁאוּל֙ בַּיהֹוָ֔ה וְלֹ֥א עָנָ֖הוּ יְהֹוָ֑ה גַּ֧ם בַּחֲלֹמ֛וֹת גַּ֥ם בָּאוּרִ֖ים גַּ֥ם בַּנְּבִיאִֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:7": {
+  "lines": [
+   {
+    "n": "28:7",
+    "text": "Then said Saul unto his servants: ‘Seek me a woman that divineth by a ghost, that I may go to her, and inquire of her.’ And his servants said to him: ‘Behold, there is a woman that divineth by a ghost at En-dor.’",
+    "original": "וַיֹּ֨אמֶר שָׁא֜וּל לַעֲבָדָ֗יו בַּקְּשׁוּ־לִי֙ אֵ֣שֶׁת בַּעֲלַת־א֔וֹב וְאֵלְכָ֥ה אֵלֶ֖יהָ וְאֶדְרְשָׁה־בָּ֑הּ וַיֹּאמְר֤וּ עֲבָדָיו֙ אֵלָ֔יו הִנֵּ֛ה אֵ֥שֶׁת בַּעֲלַת־א֖וֹב בְּעֵ֥ין דּֽוֹר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 28:8-11": {
+  "lines": [
+   {
+    "n": "28:8",
+    "text": "And Saul disguised himself, and put on other raiment, and went, he and two men with him, and they came to the woman by night; and he said: ‘Divine unto me, I pray thee, by a ghost, and bring me up whomsoever I shall name unto thee.’",
+    "original": "וַיִּתְחַפֵּ֣שׂ שָׁא֗וּל וַיִּלְבַּשׁ֙ בְּגָדִ֣ים אֲחֵרִ֔ים וַיֵּ֣לֶךְ ה֗וּא וּשְׁנֵ֤י אֲנָשִׁים֙ עִמּ֔וֹ וַיָּבֹ֥אוּ אֶל־הָאִשָּׁ֖ה לָ֑יְלָה וַיֹּ֗אמֶר (קסומי) [קׇסֳמִי־]נָ֥א לִי֙ בָּא֔וֹב וְהַ֣עֲלִי לִ֔י אֵ֥ת אֲשֶׁר־אֹמַ֖ר אֵלָֽיִךְ׃"
+   },
+   {
+    "n": "28:9",
+    "text": "And the woman said unto him: ‘Behold, thou knowest what Saul hath done, how he hath cut off those that divine by a ghost or a familiar spirit out of the land; wherefore then layest thou a snare for my life, to cause me to die?’",
+    "original": "וַתֹּ֨אמֶר הָאִשָּׁ֜ה אֵלָ֗יו הִנֵּ֨ה אַתָּ֤ה יָדַ֙עְתָּ֙ אֵ֣ת אֲשֶׁר־עָשָׂ֣ה שָׁא֔וּל אֲשֶׁ֥ר הִכְרִ֛ית אֶת־הָאֹב֥וֹת וְאֶת־הַיִּדְּעֹנִ֖י מִן־הָאָ֑רֶץ וְלָמָ֥ה אַתָּ֛ה מִתְנַקֵּ֥שׁ בְּנַפְשִׁ֖י לַהֲמִיתֵֽנִי׃"
+   },
+   {
+    "n": "28:10",
+    "text": "And Saul swore to her by the LORD, saying: ‘As the LORD liveth, there shall no punishment happen to thee for this thing.’",
+    "original": "וַיִּשָּׁ֤בַֽע לָהּ֙ שָׁא֔וּל בַּיהֹוָ֖ה לֵאמֹ֑ר חַי־יְהֹוָ֕ה אִֽם־יִקְּרֵ֥ךְ עָוֺ֖ן בַּדָּבָ֥ר הַזֶּֽה׃"
+   },
+   {
+    "n": "28:11",
+    "text": "Then said the woman: ‘Whom shall I bring up unto thee?’ And he said: ‘Bring me up Samuel.’",
+    "original": "וַתֹּ֙אמֶר֙ הָאִשָּׁ֔ה אֶת־מִ֖י אַעֲלֶה־לָּ֑ךְ וַיֹּ֕אמֶר אֶת־שְׁמוּאֵ֖ל הַֽעֲלִי־לִֽי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 29:1": {
+  "lines": [
+   {
+    "n": "29:1",
+    "text": "Now the Philistines gathered together all their hosts to Aphek; and the Israelites pitched by the fountain which is in Jezreel.",
+    "original": "וַיִּקְבְּצ֧וּ פְלִשְׁתִּ֛ים אֶת־כׇּל־מַחֲנֵיהֶ֖ם אֲפֵ֑קָה וְיִשְׂרָאֵ֣ל חֹנִ֔ים בַּעַ֖יִן אֲשֶׁ֥ר בְּיִזְרְעֶֽאל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 29:11": {
+  "lines": [
+   {
+    "n": "29:11",
+    "text": "So David rose up early, he and his men, to depart in the morning, to return into the land of the Philistines. And the Philistines went up to Jezreel.",
+    "original": "וַיַּשְׁכֵּ֨ם דָּוִ֜ד ה֤וּא וַאֲנָשָׁיו֙ לָלֶ֣כֶת בַּבֹּ֔קֶר לָשׁ֖וּב אֶל־אֶ֣רֶץ פְּלִשְׁתִּ֑ים וּפְלִשְׁתִּ֖ים עָל֥וּ יִזְרְעֶֽאל׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -5294,6 +5929,26 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 30:1-3": {
+  "lines": [
+   {
+    "n": "30:1",
+    "text": "And it came to pass, when David and his men were come to Ziklag on the third day, that the Amalekites had made a raid upon the South, and upon Ziklag, and had smitten Ziklag, and burned it with fire;",
+    "original": "וַיְהִ֞י בְּבֹ֨א דָוִ֧ד וַאֲנָשָׁ֛יו צִֽקְלַ֖ג בַּיּ֣וֹם הַשְּׁלִישִׁ֑י וַעֲמָלֵקִ֣י פָֽשְׁט֗וּ אֶל־נֶ֙גֶב֙ וְאֶל־צִ֣קְלַ֔ג וַיַּכּוּ֙ אֶת־צִ֣קְלַ֔ג וַיִּשְׂרְפ֥וּ אֹתָ֖הּ בָּאֵֽשׁ׃"
+   },
+   {
+    "n": "30:2",
+    "text": "and had taken captive the women and all that were therein, both small and great; they slew not any, but carried them off, and went their way.",
+    "original": "וַיִּשְׁבּ֨וּ אֶת־הַנָּשִׁ֤ים אֲשֶׁר־בָּהּ֙ מִקָּטֹ֣ן וְעַד־גָּד֔וֹל לֹ֥א הֵמִ֖יתוּ אִ֑ישׁ וַיִּֽנְהֲג֔וּ וַיֵּלְכ֖וּ לְדַרְכָּֽם׃"
+   },
+   {
+    "n": "30:3",
+    "text": "And when David and his men came to the city, behold, it was burned with fire; and their wives, and their sons, and their daughters, were taken captives.",
+    "original": "וַיָּבֹ֨א דָוִ֤ד וַאֲנָשָׁיו֙ אֶל־הָעִ֔יר וְהִנֵּ֥ה שְׂרוּפָ֖ה בָּאֵ֑שׁ וּנְשֵׁיהֶ֛ם וּבְנֵיהֶ֥ם וּבְנֹתֵיהֶ֖ם נִשְׁבּֽוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 30:17": {
   "lines": [
    {
@@ -5304,8 +5959,213 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 30:7-8": {
+  "lines": [
+   {
+    "n": "30:7",
+    "text": "And David said to Abiathar the priest, the son of Ahimelech: ‘I pray thee, bring me hither the ephod.’ And Abiathar brought thither the ephod to David.",
+    "original": "וַיֹּ֣אמֶר דָּוִ֗ד אֶל־אֶבְיָתָ֤ר הַכֹּהֵן֙ בֶּן־אֲחִימֶ֔לֶךְ הַגִּֽישָׁה־נָּ֥א לִ֖י הָאֵפ֑וֹד וַיַּגֵּ֧שׁ אֶבְיָתָ֛ר אֶת־הָאֵפ֖וֹד אֶל־דָּוִֽד׃"
+   },
+   {
+    "n": "30:8",
+    "text": "And David inquired of the LORD, saying: ‘Shall I pursue after this troop? shall I overtake them?’ And He answered him: ‘Pursue; for thou shalt surely overtake them, and shalt without fail recover all.’",
+    "original": "וַיִּשְׁאַ֨ל דָּוִ֤ד בַּֽיהֹוָה֙ לֵאמֹ֔ר אֶרְדֹּ֛ף אַחֲרֵ֥י הַגְּדוּד־הַזֶּ֖ה הַאַשִּׂגֶ֑נּוּ וַיֹּ֤אמֶר לוֹ֙ רְדֹ֔ף כִּֽי־הַשֵּׂ֥ג תַּשִּׂ֖יג וְהַצֵּ֥ל תַּצִּֽיל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:1": {
+  "lines": [
+   {
+    "n": "31:1",
+    "text": "Now the Philistines fought against Israel, and the men of Israel fled from before the Philistines, and fell down slain in mount Gilboa.",
+    "original": "וּפְלִשְׁתִּ֖ים נִלְחָמִ֣ים בְּיִשְׂרָאֵ֑ל וַיָּנֻ֜סוּ אַנְשֵׁ֤י יִשְׂרָאֵל֙ מִפְּנֵ֣י פְלִשְׁתִּ֔ים וַיִּפְּל֥וּ חֲלָלִ֖ים בְּהַ֥ר הַגִּלְבֹּֽעַ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:1-6": {
+  "lines": [
+   {
+    "n": "31:1",
+    "text": "Now the Philistines fought against Israel, and the men of Israel fled from before the Philistines, and fell down slain in mount Gilboa.",
+    "original": "וּפְלִשְׁתִּ֖ים נִלְחָמִ֣ים בְּיִשְׂרָאֵ֑ל וַיָּנֻ֜סוּ אַנְשֵׁ֤י יִשְׂרָאֵל֙ מִפְּנֵ֣י פְלִשְׁתִּ֔ים וַיִּפְּל֥וּ חֲלָלִ֖ים בְּהַ֥ר הַגִּלְבֹּֽעַ׃"
+   },
+   {
+    "n": "31:2",
+    "text": "And the Philistines followed hard upon Saul and upon his sons; and the Philistines slew Jonathan, and Abinadab, and Malchishua, the sons of Saul.",
+    "original": "וַיַּדְבְּק֣וּ פְלִשְׁתִּ֔ים אֶת־שָׁא֖וּל וְאֶת־בָּנָ֑יו וַיַּכּ֣וּ פְלִשְׁתִּ֗ים אֶת־יְהוֹנָתָ֧ן וְאֶת־אֲבִינָדָ֛ב וְאֶת־מַלְכִּישׁ֖וּעַ בְּנֵ֥י שָׁאֽוּל׃"
+   },
+   {
+    "n": "31:3",
+    "text": "And the battle went sore against Saul, an the archers overtook him; and he was in great anguish by reason of the archers.",
+    "original": "וַתִּכְבַּ֤ד הַמִּלְחָמָה֙ אֶל־שָׁא֔וּל וַיִּמְצָאֻ֥הוּ הַמּוֹרִ֖ים אֲנָשִׁ֣ים בַּקָּ֑שֶׁת וַיָּ֥חֶל מְאֹ֖ד מֵהַמּוֹרִֽים׃"
+   },
+   {
+    "n": "31:4",
+    "text": "Then said Saul to his armour-bearer: ‘Draw thy sword, and thrust me through therewith; lest these uncircumcised come and thrust me through, and make a mock of me.’ But his armour-bearer would not; for he was sore afraid. Therefore Saul took his sword, and fell upon it.",
+    "original": "וַיֹּ֣אמֶר שָׁאוּל֩ לְנֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣׀ וְדׇקְרֵ֣נִי בָ֗הּ פֶּן־יָ֠ב֠וֹאוּ הָעֲרֵלִ֨ים הָאֵ֤לֶּה וּדְקָרֻ֙נִי֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃"
+   },
+   {
+    "n": "31:5",
+    "text": "And when his armour-bearer saw that Saul was dead, he likewise fell upon his sword, and died with him.",
+    "original": "וַיַּ֥רְא נֹשֵֽׂא־כֵלָ֖יו כִּ֣י מֵ֣ת שָׁא֑וּל וַיִּפֹּ֥ל גַּם־ה֛וּא עַל־חַרְבּ֖וֹ וַיָּ֥מׇת עִמּֽוֹ׃"
+   },
+   {
+    "n": "31:6",
+    "text": "So Saul died, and his three sons, and his armour-bearer, and all his men, that same day together.",
+    "original": "וַיָּ֣מׇת שָׁא֡וּל וּשְׁלֹ֣שֶׁת בָּנָיו֩ וְנֹשֵׂ֨א כֵלָ֜יו גַּ֧ם כׇּל־אֲנָשָׁ֛יו בַּיּ֥וֹם הַה֖וּא יַחְדָּֽו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 31:10": {
   "lines": [
+   {
+    "n": "31:10",
+    "text": "And they put his armour in the house of the Ashtaroth; and they fastened his body to the wall of Beth-shan.",
+    "original": "וַיָּשִׂ֙ימוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית עַשְׁתָּר֑וֹת וְאֶת־גְּוִיָּתוֹ֙ תָּֽקְע֔וּ בְּחוֹמַ֖ת בֵּ֥ית שָֽׁן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:11-13": {
+  "lines": [
+   {
+    "n": "31:11",
+    "text": "And when the inhabitants of Jabesh-gilead heard concerning him that which the Philistines had done to Saul,",
+    "original": "וַיִּשְׁמְע֣וּ אֵלָ֔יו יֹשְׁבֵ֖י יָבֵ֣ישׁ גִּלְעָ֑ד אֵ֛ת אֲשֶׁר־עָשׂ֥וּ פְלִשְׁתִּ֖ים לְשָׁאֽוּל׃"
+   },
+   {
+    "n": "31:12",
+    "text": "all the valiant men arose, and went all night, and took the body of Saul and the bodies of his sons from the wall of Beth-shan; and they came to Jabesh, and burnt them there.",
+    "original": "וַיָּק֜וּמוּ כׇּל־אִ֣ישׁ חַ֘יִל֮ וַיֵּלְכ֣וּ כׇל־הַלַּ֒יְלָה֒ וַיִּקְח֞וּ אֶת־גְּוִיַּ֣ת שָׁא֗וּל וְאֵת֙ גְּוִיֹּ֣ת בָּנָ֔יו מֵחוֹמַ֖ת בֵּ֣ית שָׁ֑ן וַיָּבֹ֣אוּ יָבֵ֔שָׁה וַיִּשְׂרְפ֥וּ אֹתָ֖ם שָֽׁם׃"
+   },
+   {
+    "n": "31:13",
+    "text": "And they took their bones, and buried them under the tamarisk-tree in Jabesh, and fasted seven days.",
+    "original": "וַיִּקְחוּ֙ אֶת־עַצְמֹ֣תֵיהֶ֔ם וַיִּקְבְּר֥וּ תַחַת־הָאֶ֖שֶׁל בְּיָבֵ֑שָׁה וַיָּצֻ֖מוּ שִׁבְעַ֥ת יָמִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:12": {
+  "lines": [
+   {
+    "n": "31:12",
+    "text": "all the valiant men arose, and went all night, and took the body of Saul and the bodies of his sons from the wall of Beth-shan; and they came to Jabesh, and burnt them there.",
+    "original": "וַיָּק֜וּמוּ כׇּל־אִ֣ישׁ חַ֘יִל֮ וַיֵּלְכ֣וּ כׇל־הַלַּ֒יְלָה֒ וַיִּקְח֞וּ אֶת־גְּוִיַּ֣ת שָׁא֗וּל וְאֵת֙ גְּוִיֹּ֣ת בָּנָ֔יו מֵחוֹמַ֖ת בֵּ֣ית שָׁ֑ן וַיָּבֹ֣אוּ יָבֵ֔שָׁה וַיִּשְׂרְפ֥וּ אֹתָ֖ם שָֽׁם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:3-5": {
+  "lines": [
+   {
+    "n": "31:3",
+    "text": "And the battle went sore against Saul, an the archers overtook him; and he was in great anguish by reason of the archers.",
+    "original": "וַתִּכְבַּ֤ד הַמִּלְחָמָה֙ אֶל־שָׁא֔וּל וַיִּמְצָאֻ֥הוּ הַמּוֹרִ֖ים אֲנָשִׁ֣ים בַּקָּ֑שֶׁת וַיָּ֥חֶל מְאֹ֖ד מֵהַמּוֹרִֽים׃"
+   },
+   {
+    "n": "31:4",
+    "text": "Then said Saul to his armour-bearer: ‘Draw thy sword, and thrust me through therewith; lest these uncircumcised come and thrust me through, and make a mock of me.’ But his armour-bearer would not; for he was sore afraid. Therefore Saul took his sword, and fell upon it.",
+    "original": "וַיֹּ֣אמֶר שָׁאוּל֩ לְנֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣׀ וְדׇקְרֵ֣נִי בָ֗הּ פֶּן־יָ֠ב֠וֹאוּ הָעֲרֵלִ֨ים הָאֵ֤לֶּה וּדְקָרֻ֙נִי֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃"
+   },
+   {
+    "n": "31:5",
+    "text": "And when his armour-bearer saw that Saul was dead, he likewise fell upon his sword, and died with him.",
+    "original": "וַיַּ֥רְא נֹשֵֽׂא־כֵלָ֖יו כִּ֣י מֵ֣ת שָׁא֑וּל וַיִּפֹּ֥ל גַּם־ה֛וּא עַל־חַרְבּ֖וֹ וַיָּ֥מׇת עִמּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:4": {
+  "lines": [
+   {
+    "n": "31:4",
+    "text": "Then said Saul to his armour-bearer: ‘Draw thy sword, and thrust me through therewith; lest these uncircumcised come and thrust me through, and make a mock of me.’ But his armour-bearer would not; for he was sore afraid. Therefore Saul took his sword, and fell upon it.",
+    "original": "וַיֹּ֣אמֶר שָׁאוּל֩ לְנֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣׀ וְדׇקְרֵ֣נִי בָ֗הּ פֶּן־יָ֠ב֠וֹאוּ הָעֲרֵלִ֨ים הָאֵ֤לֶּה וּדְקָרֻ֙נִי֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:4-5": {
+  "lines": [
+   {
+    "n": "31:4",
+    "text": "Then said Saul to his armour-bearer: ‘Draw thy sword, and thrust me through therewith; lest these uncircumcised come and thrust me through, and make a mock of me.’ But his armour-bearer would not; for he was sore afraid. Therefore Saul took his sword, and fell upon it.",
+    "original": "וַיֹּ֣אמֶר שָׁאוּל֩ לְנֹשֵׂ֨א כֵלָ֜יו שְׁלֹ֥ף חַרְבְּךָ֣׀ וְדׇקְרֵ֣נִי בָ֗הּ פֶּן־יָ֠ב֠וֹאוּ הָעֲרֵלִ֨ים הָאֵ֤לֶּה וּדְקָרֻ֙נִי֙ וְהִתְעַלְּלוּ־בִ֔י וְלֹ֤א אָבָה֙ נֹשֵׂ֣א כֵלָ֔יו כִּ֥י יָרֵ֖א מְאֹ֑ד וַיִּקַּ֤ח שָׁאוּל֙ אֶת־הַחֶ֔רֶב וַיִּפֹּ֖ל עָלֶֽיהָ׃"
+   },
+   {
+    "n": "31:5",
+    "text": "And when his armour-bearer saw that Saul was dead, he likewise fell upon his sword, and died with him.",
+    "original": "וַיַּ֥רְא נֹשֵֽׂא־כֵלָ֖יו כִּ֣י מֵ֣ת שָׁא֑וּל וַיִּפֹּ֥ל גַּם־ה֛וּא עַל־חַרְבּ֖וֹ וַיָּ֥מׇת עִמּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:6": {
+  "lines": [
+   {
+    "n": "31:6",
+    "text": "So Saul died, and his three sons, and his armour-bearer, and all his men, that same day together.",
+    "original": "וַיָּ֣מׇת שָׁא֡וּל וּשְׁלֹ֣שֶׁת בָּנָיו֩ וְנֹשֵׂ֨א כֵלָ֜יו גַּ֧ם כׇּל־אֲנָשָׁ֛יו בַּיּ֥וֹם הַה֖וּא יַחְדָּֽו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:8-13": {
+  "lines": [
+   {
+    "n": "31:8",
+    "text": "And it came to pass on the morrow, when the Philistines came to strip the slain, that they found Saul and his three sons fallen in mount Gilboa.",
+    "original": "וַֽיְהִי֙ מִֽמׇּחֳרָ֔ת וַיָּבֹ֣אוּ פְלִשְׁתִּ֔ים לְפַשֵּׁ֖ט אֶת־הַחֲלָלִ֑ים וַֽיִּמְצְא֤וּ אֶת־שָׁאוּל֙ וְאֶת־שְׁלֹ֣שֶׁת בָּנָ֔יו נֹפְלִ֖ים בְּהַ֥ר הַגִּלְבֹּֽעַ׃"
+   },
+   {
+    "n": "31:9",
+    "text": "And they cut off his head, and stripped off his armour, and sent into the land of the Philistines round about, to carry the tidings unto the house of their idols, and to the people.",
+    "original": "וַֽיִּכְרְתוּ֙ אֶת־רֹאשׁ֔וֹ וַיַּפְשִׁ֖טוּ אֶת־כֵּלָ֑יו וַיְשַׁלְּח֨וּ בְאֶֽרֶץ־פְּלִשְׁתִּ֜ים סָבִ֗יב לְבַשֵּׂ֛ר בֵּ֥ית עֲצַבֵּיהֶ֖ם וְאֶת־הָעָֽם׃"
+   },
+   {
+    "n": "31:10",
+    "text": "And they put his armour in the house of the Ashtaroth; and they fastened his body to the wall of Beth-shan.",
+    "original": "וַיָּשִׂ֙ימוּ֙ אֶת־כֵּלָ֔יו בֵּ֖ית עַשְׁתָּר֑וֹת וְאֶת־גְּוִיָּתוֹ֙ תָּֽקְע֔וּ בְּחוֹמַ֖ת בֵּ֥ית שָֽׁן׃"
+   },
+   {
+    "n": "31:11",
+    "text": "And when the inhabitants of Jabesh-gilead heard concerning him that which the Philistines had done to Saul,",
+    "original": "וַיִּשְׁמְע֣וּ אֵלָ֔יו יֹשְׁבֵ֖י יָבֵ֣ישׁ גִּלְעָ֑ד אֵ֛ת אֲשֶׁר־עָשׂ֥וּ פְלִשְׁתִּ֖ים לְשָׁאֽוּל׃"
+   },
+   {
+    "n": "31:12",
+    "text": "all the valiant men arose, and went all night, and took the body of Saul and the bodies of his sons from the wall of Beth-shan; and they came to Jabesh, and burnt them there.",
+    "original": "וַיָּק֜וּמוּ כׇּל־אִ֣ישׁ חַ֘יִל֮ וַיֵּלְכ֣וּ כׇל־הַלַּ֒יְלָה֒ וַיִּקְח֞וּ אֶת־גְּוִיַּ֣ת שָׁא֗וּל וְאֵת֙ גְּוִיֹּ֣ת בָּנָ֔יו מֵחוֹמַ֖ת בֵּ֣ית שָׁ֑ן וַיָּבֹ֣אוּ יָבֵ֔שָׁה וַיִּשְׂרְפ֥וּ אֹתָ֖ם שָֽׁם׃"
+   },
+   {
+    "n": "31:13",
+    "text": "And they took their bones, and buried them under the tamarisk-tree in Jabesh, and fasted seven days.",
+    "original": "וַיִּקְחוּ֙ אֶת־עַצְמֹ֣תֵיהֶ֔ם וַיִּקְבְּר֥וּ תַחַת־הָאֶ֖שֶׁל בְּיָבֵ֑שָׁה וַיָּצֻ֖מוּ שִׁבְעַ֥ת יָמִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:9": {
+  "lines": [
+   {
+    "n": "31:9",
+    "text": "And they cut off his head, and stripped off his armour, and sent into the land of the Philistines round about, to carry the tidings unto the house of their idols, and to the people.",
+    "original": "וַֽיִּכְרְתוּ֙ אֶת־רֹאשׁ֔וֹ וַיַּפְשִׁ֖טוּ אֶת־כֵּלָ֑יו וַיְשַׁלְּח֨וּ בְאֶֽרֶץ־פְּלִשְׁתִּ֜ים סָבִ֗יב לְבַשֵּׂ֛ר בֵּ֥ית עֲצַבֵּיהֶ֖ם וְאֶת־הָעָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 31:9-10": {
+  "lines": [
+   {
+    "n": "31:9",
+    "text": "And they cut off his head, and stripped off his armour, and sent into the land of the Philistines round about, to carry the tidings unto the house of their idols, and to the people.",
+    "original": "וַֽיִּכְרְתוּ֙ אֶת־רֹאשׁ֔וֹ וַיַּפְשִׁ֖טוּ אֶת־כֵּלָ֑יו וַיְשַׁלְּח֨וּ בְאֶֽרֶץ־פְּלִשְׁתִּ֜ים סָבִ֗יב לְבַשֵּׂ֛ר בֵּ֥ית עֲצַבֵּיהֶ֖ם וְאֶת־הָעָֽם׃"
+   },
    {
     "n": "31:10",
     "text": "And they put his armour in the house of the Ashtaroth; and they fastened his body to the wall of Beth-shan.",
@@ -5984,6 +6844,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 7:5-6": {
+  "lines": [
+   {
+    "n": "7:5",
+    "text": "And Samuel said: ‘Gather all Israel to Mizpah, and I will pray for you unto the LORD.’",
+    "original": "וַיֹּ֣אמֶר שְׁמוּאֵ֔ל קִבְצ֥וּ אֶת־כׇּל־יִשְׂרָאֵ֖ל הַמִּצְפָּ֑תָה וְאֶתְפַּלֵּ֥ל בַּעַדְכֶ֖ם אֶל־יְהֹוָֽה׃"
+   },
+   {
+    "n": "7:6",
+    "text": "And they gathered together to Mizpah, and drew water, and poured it out before the LORD, and fasted on that day, and said there: ‘We have sinned against the LORD.’ And Samuel judged the children of Israel in Mizpah.",
+    "original": "וַיִּקָּבְצ֣וּ הַ֠מִּצְפָּ֠תָה וַיִּֽשְׁאֲבוּ־מַ֜יִם וַֽיִּשְׁפְּכ֣וּ׀ לִפְנֵ֣י יְהֹוָ֗ה וַיָּצ֙וּמוּ֙ בַּיּ֣וֹם הַה֔וּא וַיֹּ֣אמְרוּ שָׁ֔ם חָטָ֖אנוּ לַֽיהֹוָ֑ה וַיִּשְׁפֹּ֧ט שְׁמוּאֵ֛ל אֶת־בְּנֵ֥י יִשְׂרָאֵ֖ל בַּמִּצְפָּֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 8:1-3": {
   "lines": [
    {
@@ -6574,6 +7449,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 9:2": {
+  "lines": [
+   {
+    "n": "9:2",
+    "text": "And he had a son, whose name was Saul, young and goodly, and there was not among the children of Israel a goodlier person than he: from his shoulders and upward he was higher than any of the people.",
+    "original": "וְלוֹ־הָיָ֨ה בֵ֜ן וּשְׁמ֤וֹ שָׁאוּל֙ בָּח֣וּר וָט֔וֹב וְאֵ֥ין אִ֛ישׁ מִבְּנֵ֥י יִשְׂרָאֵ֖ל ט֣וֹב מִמֶּ֑נּוּ מִשִּׁכְמ֣וֹ וָמַ֔עְלָה גָּבֹ֖הַּ מִכׇּל־הָעָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 9:6-10": {
   "lines": [
    {
@@ -6905,6 +7790,46 @@
     "n": "19:9",
     "text": "And when he heard say of Tirhakah king of Ethiopia: ‘Behold, he is come out to fight against thee’; he sent messengers again unto Hezekiah, saying:",
     "original": "וַיִּשְׁמַ֗ע אֶל־תִּרְהָ֤קָה מֶֽלֶךְ־כּוּשׁ֙ לֵאמֹ֔ר הִנֵּ֥ה יָצָ֖א לְהִלָּחֵ֣ם אִתָּ֑ךְ וַיָּ֙שׇׁב֙ וַיִּשְׁלַ֣ח מַלְאָכִ֔ים אֶל־חִזְקִיָּ֖הוּ לֵאמֹֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2kgs|2 Kgs 2:9-15": {
+  "lines": [
+   {
+    "n": "2:9",
+    "text": "And it came to pass, when they were gone over, that Elijah said unto Elisha: ‘Ask what I shall do for thee, before I am taken from thee.’ And Elisha said: ‘I pray thee, let a double portion of thy spirit be upon me.’",
+    "original": "וַיְהִ֣י כְעׇבְרָ֗ם וְאֵ֨לִיָּ֜הוּ אָמַ֤ר אֶל־אֱלִישָׁע֙ שְׁאַל֙ מָ֣ה אֶעֱשֶׂה־לָּ֔ךְ בְּטֶ֖רֶם אֶלָּקַ֣ח מֵעִמָּ֑ךְ וַיֹּ֣אמֶר אֱלִישָׁ֔ע וִ֥יהִי נָ֛א פִּֽי־שְׁנַ֥יִם בְּרוּחֲךָ֖ אֵלָֽי׃"
+   },
+   {
+    "n": "2:10",
+    "text": "And he said: ‘Thou hast asked a hard thing; nevertheless, if thou see me when I am taken from thee, it shall be so unto thee; but if not, it shall not be so.’",
+    "original": "וַיֹּ֖אמֶר הִקְשִׁ֣יתָ לִשְׁא֑וֹל אִם־תִּרְאֶ֨ה אֹתִ֜י לֻקָּ֤ח מֵֽאִתָּךְ֙ יְהִי־לְךָ֣ כֵ֔ן וְאִם־אַ֖יִן לֹ֥א יִהְיֶֽה׃"
+   },
+   {
+    "n": "2:11",
+    "text": "And it came to pass, as they still went on, and talked, that, behold, there appeared a chariot of fire, and horses of fire, which parted them both assunder; and Elijah went up by a whirlwind into heaven.",
+    "original": "וַיְהִ֗י הֵ֣מָּה הֹלְכִ֤ים הָלוֹךְ֙ וְדַבֵּ֔ר וְהִנֵּ֤ה רֶֽכֶב־אֵשׁ֙ וְס֣וּסֵי אֵ֔שׁ וַיַּפְרִ֖דוּ בֵּ֣ין שְׁנֵיהֶ֑ם וַיַּ֙עַל֙ אֵ֣לִיָּ֔הוּ בַּֽסְעָרָ֖ה הַשָּׁמָֽיִם׃"
+   },
+   {
+    "n": "2:12",
+    "text": "And Elisha saw it, and he cried: ‘My father, my father, the chariots of Israel and the horsemen thereof! ’ And he saw him no more; and he took hold of his own clothes, and rent them in two pieces.",
+    "original": "וֶאֱלִישָׁ֣ע רֹאֶ֗ה וְה֤וּא מְצַעֵק֙ אָבִ֣י׀ אָבִ֗י רֶ֤כֶב יִשְׂרָאֵל֙ וּפָ֣רָשָׁ֔יו וְלֹ֥א רָאָ֖הוּ ע֑וֹד וַֽיַּחֲזֵק֙ בִּבְגָדָ֔יו וַיִּקְרָעֵ֖ם לִשְׁנַ֥יִם קְרָעִֽים׃"
+   },
+   {
+    "n": "2:13",
+    "text": "He took up also the mantle of Elijah that fell from him, and went back, and stood by the bank of the Jordan.",
+    "original": "וַיָּ֙רֶם֙ אֶת־אַדֶּ֣רֶת אֵלִיָּ֔הוּ אֲשֶׁ֥ר נָפְלָ֖ה מֵעָלָ֑יו וַיָּ֥שׇׁב וַֽיַּעֲמֹ֖ד עַל־שְׂפַ֥ת הַיַּרְדֵּֽן׃"
+   },
+   {
+    "n": "2:14",
+    "text": "And he took the mantle of Elijah that fell from him, and smote the waters, and said: ‘Where is the LORD, the God of Elijah?’ and when he also had smitten the waters, they were divided hither and thither; and Elisha went over.",
+    "original": "וַיִּקַּח֩ אֶת־אַדֶּ֨רֶת אֵלִיָּ֜הוּ אֲשֶׁר־נָפְלָ֤ה מֵֽעָלָיו֙ וַיַּכֶּ֣ה אֶת־הַמַּ֔יִם וַיֹּאמַ֕ר אַיֵּ֕ה יְהֹוָ֖ה אֱלֹהֵ֣י אֵלִיָּ֑הוּ אַף־ה֣וּא׀ וַיַּכֶּ֣ה אֶת־הַמַּ֗יִם וַיֵּֽחָצוּ֙ הֵ֣נָּה וָהֵ֔נָּה וַֽיַּעֲבֹ֖ר אֱלִישָֽׁע׃"
+   },
+   {
+    "n": "2:15",
+    "text": "And when the sons of the prophets that were at Jericho some way off saw him, they said: ‘The spirit of Elijah doth rest on Elisha.’ And they came to meet him, and bowed down to the ground before him.",
+    "original": "וַיִּרְאֻ֨הוּ בְנֵי־הַנְּבִיאִ֤ים אֲשֶׁר־בִּֽירִיחוֹ֙ מִנֶּ֔גֶד וַיֹּ֣אמְר֔וּ נָ֛חָה ר֥וּחַ אֵלִיָּ֖הוּ עַל־אֱלִישָׁ֑ע וַיָּבֹ֙אוּ֙ לִקְרָאת֔וֹ וַיִּשְׁתַּחֲווּ־ל֖וֹ אָֽרְצָה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -7328,6 +8253,306 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "2sam|2 Sam 1:1-16": {
+  "lines": [
+   {
+    "n": "1:1",
+    "text": "And it came to pass after the death of Saul, when David was returned from the slaughter of the Amalekites, and David had abode two days in Ziklag;",
+    "original": "וַֽיְהִ֗י אַֽחֲרֵי֙ מ֣וֹת שָׁא֔וּל וְדָוִ֣ד שָׁ֔ב מֵהַכּ֖וֹת אֶת־הָעֲמָלֵ֑ק וַיֵּ֧שֶׁב דָּוִ֛ד בְּצִֽקְלָ֖ג יָמִ֥ים שְׁנָֽיִם׃"
+   },
+   {
+    "n": "1:2",
+    "text": "it came even to pass on the third day, that, behold, a man came out of the camp from Saul with his clothes rent, and earth upon his head; and so it was, when he came to David, that he fell to the earth, and prostrated himself.",
+    "original": "וַיְהִ֣י׀ בַּיּ֣וֹם הַשְּׁלִישִׁ֗י וְהִנֵּה֩ אִ֨ישׁ בָּ֤א מִן־הַֽמַּחֲנֶה֙ מֵעִ֣ם שָׁא֔וּל וּבְגָדָ֣יו קְרֻעִ֔ים וַאֲדָמָ֖ה עַל־רֹאשׁ֑וֹ וַֽיְהִי֙ בְּבֹא֣וֹ אֶל־דָּוִ֔ד וַיִּפֹּ֥ל אַ֖רְצָה וַיִּשְׁתָּֽחוּ׃"
+   },
+   {
+    "n": "1:3",
+    "text": "And David said unto him: ‘From whence comest thou?’ And he said unto him: ‘Out of the camp of Israel am I escaped.’",
+    "original": "וַיֹּ֤אמֶר לוֹ֙ דָּוִ֔ד אֵ֥י מִזֶּ֖ה תָּב֑וֹא וַיֹּ֣אמֶר אֵלָ֔יו מִמַּחֲנֵ֥ה יִשְׂרָאֵ֖ל נִמְלָֽטְתִּי׃"
+   },
+   {
+    "n": "1:4",
+    "text": "And David said unto him: ‘How went the matter? I pray thee, tell me.’ And he answered: ‘The people are fled from the battle, and many of the people also are fallen and dead; and Saul and Jonathan his son are dead also.’",
+    "original": "וַיֹּ֨אמֶר אֵלָ֥יו דָּוִ֛ד מֶה־הָיָ֥ה הַדָּבָ֖ר הַגֶּד־נָ֣א לִ֑י וַ֠יֹּ֠אמֶר אֲשֶׁר־נָ֨ס הָעָ֜ם מִן־הַמִּלְחָמָ֗ה וְגַם־הַרְבֵּ֞ה נָפַ֤ל מִן־הָעָם֙ וַיָּמֻ֔תוּ וְגַ֗ם שָׁא֛וּל וִיהוֹנָתָ֥ן בְּנ֖וֹ מֵֽתוּ׃"
+   },
+   {
+    "n": "1:5",
+    "text": "And David said unto the young man that told him: ‘How knowest thou that Saul and Jonathan his son are dead?’",
+    "original": "וַיֹּ֣אמֶר דָּוִ֔ד אֶל־הַנַּ֖עַר הַמַּגִּ֣יד ל֑וֹ אֵ֣יךְ יָדַ֔עְתָּ כִּֽי־מֵ֥ת שָׁא֖וּל וִיהוֹנָתָ֥ן בְּנֽוֹ׃"
+   },
+   {
+    "n": "1:6",
+    "text": "And the young man that told him said: ‘As I happened by chance upon mount Gilboa, behold, Saul leaned upon his spear; and, lo, the chariots and the horsemen pressed hard upon him.",
+    "original": "וַיֹּ֜אמֶר הַנַּ֣עַר׀ הַמַּגִּ֣יד ל֗וֹ נִקְרֹ֤א נִקְרֵ֙יתִי֙ בְּהַ֣ר הַגִּלְבֹּ֔עַ וְהִנֵּ֥ה שָׁא֖וּל נִשְׁעָ֣ן עַל־חֲנִית֑וֹ וְהִנֵּ֥ה הָרֶ֛כֶב וּבַעֲלֵ֥י הַפָּרָשִׁ֖ים הִדְבִּקֻֽהוּ׃"
+   },
+   {
+    "n": "1:7",
+    "text": "And when he looked behind him, he saw me, and called unto me. And I answered: Here am I.",
+    "original": "וַיִּ֥פֶן אַחֲרָ֖יו וַיִּרְאֵ֑נִי וַיִּקְרָ֣א אֵלַ֔י וָאֹמַ֖ר הִנֵּֽנִי׃"
+   },
+   {
+    "n": "1:8",
+    "text": "And he said unto me: Who art thou? And I answered him: I am an Amalekite.",
+    "original": "וַיֹּ֥אמֶר לִ֖י מִי־אָ֑תָּה (ויאמר) [וָאֹמַ֣ר] אֵלָ֔יו עֲמָלֵקִ֖י אָנֹֽכִי׃"
+   },
+   {
+    "n": "1:9",
+    "text": "And he said unto me: Stand, I pray thee, beside me, and slay me, for the agony hath taken hold of me; because my life is just yet in me.",
+    "original": "וַיֹּ֣אמֶר אֵלַ֗י עֲמׇד־נָ֤א עָלַי֙ וּמֹ֣תְתֵ֔נִי כִּ֥י אֲחָזַ֖נִי הַשָּׁבָ֑ץ כִּֽי־כׇל־ע֥וֹד נַפְשִׁ֖י בִּֽי׃"
+   },
+   {
+    "n": "1:10",
+    "text": "So I stood beside him, and slew him, because I was sure that he could not live after that he was fallen; and I took the crown that was upon his head, and the bracelet that was on his arm, and have brought them hither unto my lord.’",
+    "original": "וָאֶעֱמֹ֤ד עָלָיו֙ וַאֲמֹ֣תְתֵ֔הוּ כִּ֣י יָדַ֔עְתִּי כִּ֛י לֹ֥א יִֽחְיֶ֖ה אַחֲרֵ֣י נִפְל֑וֹ וָאֶקַּ֞ח הַנֵּ֣זֶר׀ אֲשֶׁ֣ר עַל־רֹאשׁ֗וֹ וְאֶצְעָדָה֙ אֲשֶׁ֣ר עַל־זְרֹע֔וֹ וָאֲבִיאֵ֥ם אֶל־אֲדֹנִ֖י הֵֽנָּה׃"
+   },
+   {
+    "n": "1:11",
+    "text": "Then David took hold on his clothes, and rent them; and likewise all the men that were with him.",
+    "original": "וַיַּחֲזֵ֥ק דָּוִ֛ד בִּבְגָדָ֖ו וַיִּקְרָעֵ֑ם וְגַ֥ם כׇּל־הָאֲנָשִׁ֖ים אֲשֶׁ֥ר אִתּֽוֹ׃"
+   },
+   {
+    "n": "1:12",
+    "text": "And they wailed, and wept, and fasted until even, for Saul, and for Jonathan his son, and for the people of the LORD, and for the house of Israel; because they were fallen by the sword.",
+    "original": "וַֽיִּסְפְּדוּ֙ וַיִּבְכּ֔וּ וַיָּצֻ֖מוּ עַד־הָעָ֑רֶב עַל־שָׁא֞וּל וְעַל־יְהוֹנָתָ֣ן בְּנ֗וֹ וְעַל־עַ֤ם יְהֹוָה֙ וְעַל־בֵּ֣ית יִשְׂרָאֵ֔ל כִּ֥י נָפְל֖וּ בֶּחָֽרֶב׃"
+   },
+   {
+    "n": "1:13",
+    "text": "And David said unto the young man that told him: ‘Whence art thou?’ And he answered: ‘I am the son of an Amalekite stranger.’",
+    "original": "וַיֹּ֣אמֶר דָּוִ֗ד אֶל־הַנַּ֙עַר֙ הַמַּגִּ֣יד ל֔וֹ אֵ֥י מִזֶּ֖ה אָ֑תָּה וַיֹּ֕אמֶר בֶּן־אִ֛ישׁ גֵּ֥ר עֲמָלֵקִ֖י אָנֹֽכִי׃"
+   },
+   {
+    "n": "1:14",
+    "text": "And David said unto him: ‘How wast thou not afraid to put forth thy hand to destroy the LORD’S anointed?’",
+    "original": "וַיֹּ֥אמֶר אֵלָ֖יו דָּוִ֑ד אֵ֚יךְ לֹ֣א יָרֵ֔אתָ לִשְׁלֹ֙חַ֙ יָֽדְךָ֔ לְשַׁחֵ֖ת אֶת־מְשִׁ֥יחַ יְהֹוָֽה׃"
+   },
+   {
+    "n": "1:15",
+    "text": "And David called one of the young men, and said: ‘Go near, and fall upon him.’ And he smote him that he died.",
+    "original": "וַיִּקְרָ֣א דָוִ֗ד לְאַחַד֙ מֵֽהַנְּעָרִ֔ים וַיֹּ֖אמֶר גַּ֣שׁ פְּגַע־בּ֑וֹ וַיַּכֵּ֖הוּ וַיָּמֹֽת׃"
+   },
+   {
+    "n": "1:16",
+    "text": "And David said unto him: ‘Thy blood be upon thy head; for thy mouth hath testified against thee, saying: I have slain the LORD’S anointed.’",
+    "original": "וַיֹּ֤אמֶר אֵלָיו֙ דָּוִ֔ד (דמיך) [דָּמְךָ֖] עַל־רֹאשֶׁ֑ךָ כִּ֣י פִ֗יךָ עָנָ֤ה בְךָ֙ לֵאמֹ֔ר אָנֹכִ֥י מֹתַ֖תִּי אֶת־מְשִׁ֥יחַ יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:10": {
+  "lines": [
+   {
+    "n": "1:10",
+    "text": "So I stood beside him, and slew him, because I was sure that he could not live after that he was fallen; and I took the crown that was upon his head, and the bracelet that was on his arm, and have brought them hither unto my lord.’",
+    "original": "וָאֶעֱמֹ֤ד עָלָיו֙ וַאֲמֹ֣תְתֵ֔הוּ כִּ֣י יָדַ֔עְתִּי כִּ֛י לֹ֥א יִֽחְיֶ֖ה אַחֲרֵ֣י נִפְל֑וֹ וָאֶקַּ֞ח הַנֵּ֣זֶר׀ אֲשֶׁ֣ר עַל־רֹאשׁ֗וֹ וְאֶצְעָדָה֙ אֲשֶׁ֣ר עַל־זְרֹע֔וֹ וָאֲבִיאֵ֥ם אֶל־אֲדֹנִ֖י הֵֽנָּה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:14-16": {
+  "lines": [
+   {
+    "n": "1:14",
+    "text": "And David said unto him: ‘How wast thou not afraid to put forth thy hand to destroy the LORD’S anointed?’",
+    "original": "וַיֹּ֥אמֶר אֵלָ֖יו דָּוִ֑ד אֵ֚יךְ לֹ֣א יָרֵ֔אתָ לִשְׁלֹ֙חַ֙ יָֽדְךָ֔ לְשַׁחֵ֖ת אֶת־מְשִׁ֥יחַ יְהֹוָֽה׃"
+   },
+   {
+    "n": "1:15",
+    "text": "And David called one of the young men, and said: ‘Go near, and fall upon him.’ And he smote him that he died.",
+    "original": "וַיִּקְרָ֣א דָוִ֗ד לְאַחַד֙ מֵֽהַנְּעָרִ֔ים וַיֹּ֖אמֶר גַּ֣שׁ פְּגַע־בּ֑וֹ וַיַּכֵּ֖הוּ וַיָּמֹֽת׃"
+   },
+   {
+    "n": "1:16",
+    "text": "And David said unto him: ‘Thy blood be upon thy head; for thy mouth hath testified against thee, saying: I have slain the LORD’S anointed.’",
+    "original": "וַיֹּ֤אמֶר אֵלָיו֙ דָּוִ֔ד (דמיך) [דָּמְךָ֖] עַל־רֹאשֶׁ֑ךָ כִּ֣י פִ֗יךָ עָנָ֤ה בְךָ֙ לֵאמֹ֔ר אָנֹכִ֥י מֹתַ֖תִּי אֶת־מְשִׁ֥יחַ יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:17-27": {
+  "lines": [
+   {
+    "n": "1:17",
+    "text": "And David lamented with this lamentation over Saul and over Jonathan his son,",
+    "original": "וַיְקֹנֵ֣ן דָּוִ֔ד אֶת־הַקִּינָ֖ה הַזֹּ֑את עַל־שָׁא֖וּל וְעַל־יְהוֹנָתָ֥ן בְּנֽוֹ׃"
+   },
+   {
+    "n": "1:18",
+    "text": "and said—To teach the sons of Judah the bow. Behold, it is written in the book of Jashar:",
+    "original": "וַיֹּ֕אמֶר לְלַמֵּ֥ד בְּנֵֽי־יְהוּדָ֖ה קָ֑שֶׁת הִנֵּ֥ה כְתוּבָ֖ה עַל־סֵ֥פֶר הַיָּשָֽׁר׃"
+   },
+   {
+    "n": "1:19",
+    "text": "Thy beauty, O Israel, upon thy high places is slain! How are the mighty fallen!",
+    "original": "הַצְּבִי֙ יִשְׂרָאֵ֔ל עַל־בָּמוֹתֶ֖יךָ חָלָ֑ל אֵ֖יךְ נָפְל֥וּ גִבּוֹרִֽים׃"
+   },
+   {
+    "n": "1:20",
+    "text": "Tell it not in Gath, Publish it not in the streets of Ashkelon; Lest the daughters of the Philistines rejoice, Lest the daughters of the uncircumcised triumph.",
+    "original": "אַל־תַּגִּ֣ידֽוּ בְגַ֔ת אַֽל־תְּבַשְּׂר֖וּ בְּחוּצֹ֣ת אַשְׁקְל֑וֹן פֶּן־תִּשְׂמַ֙חְנָה֙ בְּנ֣וֹת פְּלִשְׁתִּ֔ים פֶּֽן־תַּעֲלֹ֖זְנָה בְּנ֥וֹת הָעֲרֵלִֽים׃"
+   },
+   {
+    "n": "1:21",
+    "text": "Ye mountains of Gilboa, Let there be no dew nor rain upon you, Neither fields of choice fruits; For there the shield of the mighty was vilely cast away, The shield of Saul, not anointed with oil.",
+    "original": "הָרֵ֣י בַגִּלְבֹּ֗עַ אַל־טַ֧ל וְאַל־מָטָ֛ר עֲלֵיכֶ֖ם וּשְׂדֵ֣י תְרוּמֹ֑ת כִּ֣י שָׁ֤ם נִגְעַל֙ מָגֵ֣ן גִּבּוֹרִ֔ים מָגֵ֣ן שָׁא֔וּל בְּלִ֖י מָשִׁ֥יחַ בַּשָּֽׁמֶן׃"
+   },
+   {
+    "n": "1:22",
+    "text": "From the blood of the slain, from the fat of the mighty, The bow of Jonathan turned not back, And the sword of Saul returned not empty.",
+    "original": "מִדַּ֣ם חֲלָלִ֗ים מֵחֵ֙לֶב֙ גִּבּוֹרִ֔ים קֶ֚שֶׁת יְה֣וֹנָתָ֔ן לֹ֥א נָשׂ֖וֹג אָח֑וֹר וְחֶ֣רֶב שָׁא֔וּל לֹ֥א תָשׁ֖וּב רֵיקָֽם׃"
+   },
+   {
+    "n": "1:23",
+    "text": "Saul and Jonathan, the lovely and the pleasant In their lives, even in their death they were not divided; They were swifter than eagles, They were stronger than lions.",
+    "original": "שָׁא֣וּל וִיהוֹנָתָ֗ן הַנֶּאֱהָבִ֤ים וְהַנְּעִימִם֙ בְּחַיֵּיהֶ֔ם וּבְמוֹתָ֖ם לֹ֣א נִפְרָ֑דוּ מִנְּשָׁרִ֣ים קַ֔לּוּ מֵאֲרָי֖וֹת גָּבֵֽרוּ׃"
+   },
+   {
+    "n": "1:24",
+    "text": "Ye daughters of Israel, weep over Saul, Who clothed you in scarlet, with other delights, Who put ornaments of gold upon your apparel.",
+    "original": "בְּנוֹת֙ יִשְׂרָאֵ֔ל אֶל־שָׁא֖וּל בְּכֶ֑ינָה הַמַּלְבִּֽשְׁכֶ֤ם שָׁנִי֙ עִם־עֲדָנִ֔ים הַֽמַּעֲלֶה֙ עֲדִ֣י זָהָ֔ב עַ֖ל לְבוּשְׁכֶֽן׃"
+   },
+   {
+    "n": "1:25",
+    "text": "How are the mighty fallen in the midst of the battle! Jonathan upon thy high places is slain!",
+    "original": "אֵ֚יךְ נָפְל֣וּ גִבֹּרִ֔ים בְּת֖וֹךְ הַמִּלְחָמָ֑ה יְה֣וֹנָתָ֔ן עַל־בָּמוֹתֶ֖יךָ חָלָֽל׃"
+   },
+   {
+    "n": "1:26",
+    "text": "I am distressed for thee, my brother Jonathan; Very pleasant hast thou been unto me; Wonderful was thy love to me, Passing the love of women.",
+    "original": "צַר־לִ֣י עָלֶ֗יךָ אָחִי֙ יְה֣וֹנָתָ֔ן נָעַ֥מְתָּ לִּ֖י מְאֹ֑ד נִפְלְאַ֤תָה אַהֲבָֽתְךָ֙ לִ֔י מֵאַהֲבַ֖ת נָשִֽׁים׃"
+   },
+   {
+    "n": "1:27",
+    "text": "How are the mighty fallen, And the weapons of war perished!",
+    "original": "אֵ֚יךְ נָפְל֣וּ גִבּוֹרִ֔ים וַיֹּאבְד֖וּ כְּלֵ֥י מִלְחָמָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:18": {
+  "lines": [
+   {
+    "n": "1:18",
+    "text": "and said—To teach the sons of Judah the bow. Behold, it is written in the book of Jashar:",
+    "original": "וַיֹּ֕אמֶר לְלַמֵּ֥ד בְּנֵֽי־יְהוּדָ֖ה קָ֑שֶׁת הִנֵּ֥ה כְתוּבָ֖ה עַל־סֵ֥פֶר הַיָּשָֽׁר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:19-27": {
+  "lines": [
+   {
+    "n": "1:19",
+    "text": "Thy beauty, O Israel, upon thy high places is slain! How are the mighty fallen!",
+    "original": "הַצְּבִי֙ יִשְׂרָאֵ֔ל עַל־בָּמוֹתֶ֖יךָ חָלָ֑ל אֵ֖יךְ נָפְל֥וּ גִבּוֹרִֽים׃"
+   },
+   {
+    "n": "1:20",
+    "text": "Tell it not in Gath, Publish it not in the streets of Ashkelon; Lest the daughters of the Philistines rejoice, Lest the daughters of the uncircumcised triumph.",
+    "original": "אַל־תַּגִּ֣ידֽוּ בְגַ֔ת אַֽל־תְּבַשְּׂר֖וּ בְּחוּצֹ֣ת אַשְׁקְל֑וֹן פֶּן־תִּשְׂמַ֙חְנָה֙ בְּנ֣וֹת פְּלִשְׁתִּ֔ים פֶּֽן־תַּעֲלֹ֖זְנָה בְּנ֥וֹת הָעֲרֵלִֽים׃"
+   },
+   {
+    "n": "1:21",
+    "text": "Ye mountains of Gilboa, Let there be no dew nor rain upon you, Neither fields of choice fruits; For there the shield of the mighty was vilely cast away, The shield of Saul, not anointed with oil.",
+    "original": "הָרֵ֣י בַגִּלְבֹּ֗עַ אַל־טַ֧ל וְאַל־מָטָ֛ר עֲלֵיכֶ֖ם וּשְׂדֵ֣י תְרוּמֹ֑ת כִּ֣י שָׁ֤ם נִגְעַל֙ מָגֵ֣ן גִּבּוֹרִ֔ים מָגֵ֣ן שָׁא֔וּל בְּלִ֖י מָשִׁ֥יחַ בַּשָּֽׁמֶן׃"
+   },
+   {
+    "n": "1:22",
+    "text": "From the blood of the slain, from the fat of the mighty, The bow of Jonathan turned not back, And the sword of Saul returned not empty.",
+    "original": "מִדַּ֣ם חֲלָלִ֗ים מֵחֵ֙לֶב֙ גִּבּוֹרִ֔ים קֶ֚שֶׁת יְה֣וֹנָתָ֔ן לֹ֥א נָשׂ֖וֹג אָח֑וֹר וְחֶ֣רֶב שָׁא֔וּל לֹ֥א תָשׁ֖וּב רֵיקָֽם׃"
+   },
+   {
+    "n": "1:23",
+    "text": "Saul and Jonathan, the lovely and the pleasant In their lives, even in their death they were not divided; They were swifter than eagles, They were stronger than lions.",
+    "original": "שָׁא֣וּל וִיהוֹנָתָ֗ן הַנֶּאֱהָבִ֤ים וְהַנְּעִימִם֙ בְּחַיֵּיהֶ֔ם וּבְמוֹתָ֖ם לֹ֣א נִפְרָ֑דוּ מִנְּשָׁרִ֣ים קַ֔לּוּ מֵאֲרָי֖וֹת גָּבֵֽרוּ׃"
+   },
+   {
+    "n": "1:24",
+    "text": "Ye daughters of Israel, weep over Saul, Who clothed you in scarlet, with other delights, Who put ornaments of gold upon your apparel.",
+    "original": "בְּנוֹת֙ יִשְׂרָאֵ֔ל אֶל־שָׁא֖וּל בְּכֶ֑ינָה הַמַּלְבִּֽשְׁכֶ֤ם שָׁנִי֙ עִם־עֲדָנִ֔ים הַֽמַּעֲלֶה֙ עֲדִ֣י זָהָ֔ב עַ֖ל לְבוּשְׁכֶֽן׃"
+   },
+   {
+    "n": "1:25",
+    "text": "How are the mighty fallen in the midst of the battle! Jonathan upon thy high places is slain!",
+    "original": "אֵ֚יךְ נָפְל֣וּ גִבֹּרִ֔ים בְּת֖וֹךְ הַמִּלְחָמָ֑ה יְה֣וֹנָתָ֔ן עַל־בָּמוֹתֶ֖יךָ חָלָֽל׃"
+   },
+   {
+    "n": "1:26",
+    "text": "I am distressed for thee, my brother Jonathan; Very pleasant hast thou been unto me; Wonderful was thy love to me, Passing the love of women.",
+    "original": "צַר־לִ֣י עָלֶ֗יךָ אָחִי֙ יְה֣וֹנָתָ֔ן נָעַ֥מְתָּ לִּ֖י מְאֹ֑ד נִפְלְאַ֤תָה אַהֲבָֽתְךָ֙ לִ֔י מֵאַהֲבַ֖ת נָשִֽׁים׃"
+   },
+   {
+    "n": "1:27",
+    "text": "How are the mighty fallen, And the weapons of war perished!",
+    "original": "אֵ֚יךְ נָפְל֣וּ גִבּוֹרִ֔ים וַיֹּאבְד֖וּ כְּלֵ֥י מִלְחָמָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:4": {
+  "lines": [
+   {
+    "n": "1:4",
+    "text": "And David said unto him: ‘How went the matter? I pray thee, tell me.’ And he answered: ‘The people are fled from the battle, and many of the people also are fallen and dead; and Saul and Jonathan his son are dead also.’",
+    "original": "וַיֹּ֨אמֶר אֵלָ֥יו דָּוִ֛ד מֶה־הָיָ֥ה הַדָּבָ֖ר הַגֶּד־נָ֣א לִ֑י וַ֠יֹּ֠אמֶר אֲשֶׁר־נָ֨ס הָעָ֜ם מִן־הַמִּלְחָמָ֗ה וְגַם־הַרְבֵּ֞ה נָפַ֤ל מִן־הָעָם֙ וַיָּמֻ֔תוּ וְגַ֗ם שָׁא֛וּל וִיהוֹנָתָ֥ן בְּנ֖וֹ מֵֽתוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:6": {
+  "lines": [
+   {
+    "n": "1:6",
+    "text": "And the young man that told him said: ‘As I happened by chance upon mount Gilboa, behold, Saul leaned upon his spear; and, lo, the chariots and the horsemen pressed hard upon him.",
+    "original": "וַיֹּ֜אמֶר הַנַּ֣עַר׀ הַמַּגִּ֣יד ל֗וֹ נִקְרֹ֤א נִקְרֵ֙יתִי֙ בְּהַ֣ר הַגִּלְבֹּ֔עַ וְהִנֵּ֥ה שָׁא֖וּל נִשְׁעָ֣ן עַל־חֲנִית֑וֹ וְהִנֵּ֥ה הָרֶ֛כֶב וּבַעֲלֵ֥י הַפָּרָשִׁ֖ים הִדְבִּקֻֽהוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:6-10": {
+  "lines": [
+   {
+    "n": "1:6",
+    "text": "And the young man that told him said: ‘As I happened by chance upon mount Gilboa, behold, Saul leaned upon his spear; and, lo, the chariots and the horsemen pressed hard upon him.",
+    "original": "וַיֹּ֜אמֶר הַנַּ֣עַר׀ הַמַּגִּ֣יד ל֗וֹ נִקְרֹ֤א נִקְרֵ֙יתִי֙ בְּהַ֣ר הַגִּלְבֹּ֔עַ וְהִנֵּ֥ה שָׁא֖וּל נִשְׁעָ֣ן עַל־חֲנִית֑וֹ וְהִנֵּ֥ה הָרֶ֛כֶב וּבַעֲלֵ֥י הַפָּרָשִׁ֖ים הִדְבִּקֻֽהוּ׃"
+   },
+   {
+    "n": "1:7",
+    "text": "And when he looked behind him, he saw me, and called unto me. And I answered: Here am I.",
+    "original": "וַיִּ֥פֶן אַחֲרָ֖יו וַיִּרְאֵ֑נִי וַיִּקְרָ֣א אֵלַ֔י וָאֹמַ֖ר הִנֵּֽנִי׃"
+   },
+   {
+    "n": "1:8",
+    "text": "And he said unto me: Who art thou? And I answered him: I am an Amalekite.",
+    "original": "וַיֹּ֥אמֶר לִ֖י מִי־אָ֑תָּה (ויאמר) [וָאֹמַ֣ר] אֵלָ֔יו עֲמָלֵקִ֖י אָנֹֽכִי׃"
+   },
+   {
+    "n": "1:9",
+    "text": "And he said unto me: Stand, I pray thee, beside me, and slay me, for the agony hath taken hold of me; because my life is just yet in me.",
+    "original": "וַיֹּ֣אמֶר אֵלַ֗י עֲמׇד־נָ֤א עָלַי֙ וּמֹ֣תְתֵ֔נִי כִּ֥י אֲחָזַ֖נִי הַשָּׁבָ֑ץ כִּֽי־כׇל־ע֥וֹד נַפְשִׁ֖י בִּֽי׃"
+   },
+   {
+    "n": "1:10",
+    "text": "So I stood beside him, and slew him, because I was sure that he could not live after that he was fallen; and I took the crown that was upon his head, and the bracelet that was on his arm, and have brought them hither unto my lord.’",
+    "original": "וָאֶעֱמֹ֤ד עָלָיו֙ וַאֲמֹ֣תְתֵ֔הוּ כִּ֣י יָדַ֔עְתִּי כִּ֛י לֹ֥א יִֽחְיֶ֖ה אַחֲרֵ֣י נִפְל֑וֹ וָאֶקַּ֞ח הַנֵּ֣זֶר׀ אֲשֶׁ֣ר עַל־רֹאשׁ֗וֹ וְאֶצְעָדָה֙ אֲשֶׁ֣ר עַל־זְרֹע֔וֹ וָאֲבִיאֵ֥ם אֶל־אֲדֹנִ֖י הֵֽנָּה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 1:9-10": {
+  "lines": [
+   {
+    "n": "1:9",
+    "text": "And he said unto me: Stand, I pray thee, beside me, and slay me, for the agony hath taken hold of me; because my life is just yet in me.",
+    "original": "וַיֹּ֣אמֶר אֵלַ֗י עֲמׇד־נָ֤א עָלַי֙ וּמֹ֣תְתֵ֔נִי כִּ֥י אֲחָזַ֖נִי הַשָּׁבָ֑ץ כִּֽי־כׇל־ע֥וֹד נַפְשִׁ֖י בִּֽי׃"
+   },
+   {
+    "n": "1:10",
+    "text": "So I stood beside him, and slew him, because I was sure that he could not live after that he was fallen; and I took the crown that was upon his head, and the bracelet that was on his arm, and have brought them hither unto my lord.’",
+    "original": "וָאֶעֱמֹ֤ד עָלָיו֙ וַאֲמֹ֣תְתֵ֔הוּ כִּ֣י יָדַ֔עְתִּי כִּ֛י לֹ֥א יִֽחְיֶ֖ה אַחֲרֵ֣י נִפְל֑וֹ וָאֶקַּ֞ח הַנֵּ֣זֶר׀ אֲשֶׁ֣ר עַל־רֹאשׁ֗וֹ וְאֶצְעָדָה֙ אֲשֶׁ֣ר עַל־זְרֹע֔וֹ וָאֲבִיאֵ֥ם אֶל־אֲדֹנִ֖י הֵֽנָּה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "2sam|2 Sam 11:2-27": {
   "lines": [
    {
@@ -7583,6 +8808,51 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "2sam|2 Sam 16:5-12": {
+  "lines": [
+   {
+    "n": "16:5",
+    "text": "And when king David came to Bahurim, behold, there came out thence a man of the family of the house of Saul, whose name was Shimei, the son of Gera; he came out, and kept on cursing as he came.",
+    "original": "וּבָ֛א הַמֶּ֥לֶךְ דָּוִ֖ד עַד־בַּחוּרִ֑ים וְהִנֵּ֣ה מִשָּׁם֩ אִ֨ישׁ יוֹצֵ֜א מִמִּשְׁפַּ֣חַת בֵּית־שָׁא֗וּל וּשְׁמוֹ֙ שִׁמְעִ֣י בֶן־גֵּרָ֔א יֹצֵ֥א יָצ֖וֹא וּמְקַלֵּֽל׃"
+   },
+   {
+    "n": "16:6",
+    "text": "And he cast stones at David, and at all the servants of king David; and all the people and all the mighty men were on his right hand and on his left.",
+    "original": "וַיְסַקֵּ֤ל בָּֽאֲבָנִים֙ אֶת־דָּוִ֔ד וְאֶת־כׇּל־עַבְדֵ֖י הַמֶּ֣לֶךְ דָּוִ֑ד וְכׇל־הָעָם֙ וְכׇל־הַגִּבֹּרִ֔ים מִימִינ֖וֹ וּמִשְּׂמֹאלֽוֹ׃"
+   },
+   {
+    "n": "16:7",
+    "text": "And thus said Shimei when he cursed: ‘Begone, begone, thou man of blood, and base fellow;",
+    "original": "וְכֹה־אָמַ֥ר שִׁמְעִ֖י בְּקַֽלְל֑וֹ צֵ֥א צֵ֛א אִ֥ישׁ הַדָּמִ֖ים וְאִ֥ישׁ הַבְּלִיָּֽעַל׃"
+   },
+   {
+    "n": "16:8",
+    "text": "the LORD hath returned upon thee all the blood of the house of Saul, in whose stead thou hast reigned; and the LORD hath delivered the kingdom into the hand of Absalom thy son; and, behold, thou art taken in thine own mischief, because thou art a man of blood.’",
+    "original": "הֵשִׁיב֩ עָלֶ֨יךָ יְהֹוָ֜ה כֹּ֣ל׀ דְּמֵ֣י בֵית־שָׁא֗וּל אֲשֶׁ֤ר מָלַ֙כְתָּ֙ תַּחְתָּ֔ו וַיִּתֵּ֤ן יְהֹוָה֙ אֶת־הַמְּלוּכָ֔ה בְּיַ֖ד אַבְשָׁל֣וֹם בְּנֶ֑ךָ וְהִנְּךָ֙ בְּרָ֣עָתֶ֔ךָ כִּ֛י אִ֥ישׁ דָּמִ֖ים אָֽתָּה׃"
+   },
+   {
+    "n": "16:9",
+    "text": "Then said Abishai the son of Zeruiah unto the king: ‘Why should this dead dog curse my lord the king? let me go over, I pray thee, and take off his head.’",
+    "original": "וַיֹּ֨אמֶר אֲבִישַׁ֤י בֶּן־צְרוּיָה֙ אֶל־הַמֶּ֔לֶךְ לָ֣מָּה יְקַלֵּ֞ל הַכֶּ֤לֶב הַמֵּת֙ הַזֶּ֔ה אֶת־אֲדֹנִ֖י הַמֶּ֑לֶךְ אֶעְבְּרָה־נָּ֖א וְאָסִ֥ירָה אֶת־רֹאשֽׁוֹ׃"
+   },
+   {
+    "n": "16:10",
+    "text": "And the king said: ‘What have I to do with you, ye sons of Zeruiah? So let him curse, because the LORD hath said unto him: Curse David; who then shall say: Wherefore hast thou done so?’",
+    "original": "וַיֹּ֣אמֶר הַמֶּ֔לֶךְ מַה־לִּ֥י וְלָכֶ֖ם בְּנֵ֣י צְרֻיָ֑ה (כי) [כֹּ֣ה] יְקַלֵּ֗ל (וכי) [כִּ֤י] יְהֹוָה֙ אָ֤מַר לוֹ֙ קַלֵּ֣ל אֶת־דָּוִ֔ד וּמִ֣י יֹאמַ֔ר מַדּ֖וּעַ עָשִׂ֥יתָה כֵּֽן׃"
+   },
+   {
+    "n": "16:11",
+    "text": "And David said to Abishai, and to all his servants: ‘Behold, my son, who came forth of my body, seeketh my life; how much more this Benjamite now? let him alone, and let him curse; for the LORD hath bidden him.",
+    "original": "וַיֹּ֨אמֶר דָּוִ֤ד אֶל־אֲבִישַׁי֙ וְאֶל־כׇּל־עֲבָדָ֔יו הִנֵּ֥ה בְנִ֛י אֲשֶׁר־יָצָ֥א מִמֵּעַ֖י מְבַקֵּ֣שׁ אֶת־נַפְשִׁ֑י וְאַ֨ף כִּֽי־עַתָּ֜ה בֶּן־הַיְמִינִ֗י הַנִּ֤חוּ לוֹ֙ וִֽיקַלֵּ֔ל כִּ֥י אָמַר־ל֖וֹ יְהֹוָֽה׃"
+   },
+   {
+    "n": "16:12",
+    "text": "It may be that the LORD will look on mine eye, and that the LORD will requite me good for his cursing of me this day.’",
+    "original": "אוּלַ֛י יִרְאֶ֥ה יְהֹוָ֖ה (בעוני) [בְּעֵינִ֑י] וְהֵשִׁ֨יב יְהֹוָ֥ה לִי֙ טוֹבָ֔ה תַּ֥חַת קִלְלָת֖וֹ הַיּ֥וֹם הַזֶּֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "2sam|2 Sam 16:5-8": {
   "lines": [
    {
@@ -7614,6 +8884,221 @@
     "n": "18:14",
     "text": "Then said Joab: ‘I may not tarry thus with thee.’ And he took three darts in his hand, and thrust them through the heart of Absalom, while he was yet alive in the midst of the terebinth.",
     "original": "וַיֹּ֣אמֶר יוֹאָ֔ב לֹא־כֵ֖ן אֹחִ֣ילָה לְפָנֶ֑יךָ וַיִּקַּח֩ שְׁלֹשָׁ֨ה שְׁבָטִ֜ים בְּכַפּ֗וֹ וַיִּתְקָעֵם֙ בְּלֵ֣ב אַבְשָׁל֔וֹם עוֹדֶ֥נּוּ חַ֖י בְּלֵ֥ב הָאֵלָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 2:1-32": {
+  "lines": [
+   {
+    "n": "2:1",
+    "text": "And it came to pass after this, that David inquired of the LORD, saying: ‘Shall I go up into any of the cities of Judah?’ And the LORD said unto him: ‘Go up.’ And David said: ‘Whither shall I go up?’ And He said: ‘Unto Hebron.’",
+    "original": "וַיְהִ֣י אַחֲרֵי־כֵ֗ן וַיִּשְׁאַל֩ דָּוִ֨ד בַּיהֹוָ֤ה׀לֵאמֹר֙ הַאֶֽעֱלֶ֗ה בְּאַחַת֙ עָרֵ֣י יְהוּדָ֔ה וַיֹּ֧אמֶר יְהֹוָ֛ה אֵלָ֖יו עֲלֵ֑ה וַיֹּ֧אמֶר דָּוִ֛ד אָ֥נָה אֶעֱלֶ֖ה וַיֹּ֥אמֶר חֶבְרֹֽנָה׃"
+   },
+   {
+    "n": "2:2",
+    "text": "So David went up thither, and his two wives also, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite.",
+    "original": "וַיַּ֤עַל שָׁם֙ דָּוִ֔ד וְגַ֖ם שְׁתֵּ֣י נָשָׁ֑יו אֲחִינֹ֙עַם֙ הַיִּזְרְעֵלִ֔ית וַאֲבִיגַ֕יִל אֵ֖שֶׁת נָבָ֥ל הַֽכַּרְמְלִֽי׃"
+   },
+   {
+    "n": "2:3",
+    "text": "And his men that were with him did David bring up, every man with his household; and they dwelt in the cities of Hebron.",
+    "original": "וַאֲנָשָׁ֧יו אֲשֶׁר־עִמּ֛וֹ הֶעֱלָ֥ה דָוִ֖ד אִ֣ישׁ וּבֵית֑וֹ וַיֵּשְׁב֖וּ בְּעָרֵ֥י חֶבְרֽוֹן׃"
+   },
+   {
+    "n": "2:4",
+    "text": "And the men of Judah came, and they there anointed David king over the house of Judah. And they told David, saying: ‘The men of Jabesh-gilead were they that buried Saul.’",
+    "original": "וַיָּבֹ֙אוּ֙ אַנְשֵׁ֣י יְהוּדָ֔ה וַיִּמְשְׁחוּ־שָׁ֧ם אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עַל־בֵּ֣ית יְהוּדָ֑ה וַיַּגִּ֤דוּ לְדָוִד֙ לֵאמֹ֔ר אַנְשֵׁי֙ יָבֵ֣ישׁ גִּלְעָ֔ד אֲשֶׁ֥ר קָבְר֖וּ אֶת־שָׁאֽוּל׃"
+   },
+   {
+    "n": "2:5",
+    "text": "And David sent messengers unto the men of Jabesh-gilead, and said unto them: ‘Blessed be ye of the LORD, that ye have shown this kindness unto your lord, even unto Saul, and have buried him.",
+    "original": "וַיִּשְׁלַ֤ח דָּוִד֙ מַלְאָכִ֔ים אֶל־אַנְשֵׁ֖י יָבֵ֣ישׁ גִּלְעָ֑ד וַיֹּ֣אמֶר אֲלֵיהֶ֗ם בְּרֻכִ֤ים אַתֶּם֙ לַֽיהֹוָ֔ה אֲשֶׁ֨ר עֲשִׂיתֶ֜ם הַחֶ֣סֶד הַזֶּ֗ה עִם־אֲדֹֽנֵיכֶם֙ עִם־שָׁא֔וּל וַֽתִּקְבְּר֖וּ אֹתֽוֹ׃"
+   },
+   {
+    "n": "2:6",
+    "text": "And now the LORD show kindness and truth unto you; and I also will requite you this kindness, because ye have done this thing.",
+    "original": "וְעַתָּ֕ה יַעַשׂ־יְהֹוָ֥ה עִמָּכֶ֖ם חֶ֣סֶד וֶאֱמֶ֑ת וְגַ֣ם אָנֹכִ֗י אֶעֱשֶׂ֤ה אִתְּכֶם֙ הַטּוֹבָ֣ה הַזֹּ֔את אֲשֶׁ֥ר עֲשִׂיתֶ֖ם הַדָּבָ֥ר הַזֶּֽה׃"
+   },
+   {
+    "n": "2:7",
+    "text": "Now therefore let your hands be strong, and be ye valiant; for Saul your lord is dead, and also the house of Judah have anointed me king over them.’",
+    "original": "וְעַתָּ֣ה׀ תֶּחֱזַ֣קְנָה יְדֵיכֶ֗ם וִֽהְיוּ֙ לִבְנֵי־חַ֔יִל כִּי־מֵ֖ת אֲדֹנֵיכֶ֣ם שָׁא֑וּל וְגַם־אֹתִ֗י מָשְׁח֧וּ בֵית־יְהוּדָ֛ה לְמֶ֖לֶךְ עֲלֵיהֶֽם׃"
+   },
+   {
+    "n": "2:8",
+    "text": "Now Abner the son of Ner, captain of Saul’s host, had taken Ish-bosheth the son of Saul, and brought him over to Mahanaim;",
+    "original": "וְאַבְנֵ֣ר בֶּן־נֵ֔ר שַׂר־צָבָ֖א אֲשֶׁ֣ר לְשָׁא֑וּל לָקַ֗ח אֶת־אִ֥ישׁ בֹּ֙שֶׁת֙ בֶּן־שָׁא֔וּל וַיַּעֲבִרֵ֖הוּ מַחֲנָֽיִם׃"
+   },
+   {
+    "n": "2:9",
+    "text": "and he made him king over Gilead, and over the Ashurites, and over Jezreel, and over Ephraim, and over Benjamin, and over all Israel.",
+    "original": "וַיַּמְלִכֵ֙הוּ֙ אֶל־הַגִּלְעָ֔ד וְאֶל־הָאֲשׁוּרִ֖י וְאֶֽל־יִזְרְעֶ֑אל וְעַל־אֶפְרַ֙יִם֙ וְעַל־בִּנְיָמִ֔ן וְעַל־יִשְׂרָאֵ֖ל כֻּלֹּֽה׃"
+   },
+   {
+    "n": "2:10",
+    "text": "Ish-bosheth Saul’s son was forty years old when he began to reign over Israel, and he reigned two years. But the house of Judah followed David.",
+    "original": "בֶּן־אַרְבָּעִ֨ים שָׁנָ֜ה אִֽישׁ־בֹּ֣שֶׁת בֶּן־שָׁא֗וּל בְּמׇלְכוֹ֙ עַל־יִשְׂרָאֵ֔ל וּשְׁתַּ֥יִם שָׁנִ֖ים מָלָ֑ךְ אַ֚ךְ בֵּ֣ית יְהוּדָ֔ה הָי֖וּ אַחֲרֵ֥י דָוִֽד׃"
+   },
+   {
+    "n": "2:11",
+    "text": "And the time that David was king in Hebron over the house of Judah was seven years and six months.",
+    "original": "וַֽיְהִי֙ מִסְפַּ֣ר הַיָּמִ֔ים אֲשֶׁר֩ הָיָ֨ה דָוִ֥ד מֶ֛לֶךְ בְּחֶבְר֖וֹן עַל־בֵּ֣ית יְהוּדָ֑ה שֶׁ֥בַע שָׁנִ֖ים וְשִׁשָּׁ֥ה חֳדָשִֽׁים׃"
+   },
+   {
+    "n": "2:12",
+    "text": "And Abner the son of Ner, and the servants of Ish-bosheth the son of Saul, went out from Mahanaim to Gibeon.",
+    "original": "וַיֵּצֵא֙ אַבְנֵ֣ר בֶּן־נֵ֔ר וְעַבְדֵ֖י אִֽישׁ־בֹּ֣שֶׁת בֶּן־שָׁא֑וּל מִֽמַּחֲנַ֖יִם גִּבְעֽוֹנָה׃"
+   },
+   {
+    "n": "2:13",
+    "text": "And Joab the son of Zeruiah, and the servants of David, went out; and they met together by the pool of Gibeon, and sat down, the one on the one side of the pool, and the other on the other side of the pool.",
+    "original": "וְיוֹאָ֨ב בֶּן־צְרוּיָ֜ה וְעַבְדֵ֤י דָוִד֙ יָֽצְא֔וּ וַֽיִּפְגְּשׁ֛וּם עַל־בְּרֵכַ֥ת גִּבְע֖וֹן יַחְדָּ֑ו וַיֵּ֨שְׁב֜וּ אֵ֤לֶּה עַל־הַבְּרֵכָה֙ מִזֶּ֔ה וְאֵ֥לֶּה עַל־הַבְּרֵכָ֖ה מִזֶּֽה׃"
+   },
+   {
+    "n": "2:14",
+    "text": "And Abner said to Joab: ‘Let the young men, I pray thee, arise and play before us.’ And Joab said: ‘Let them arise.’",
+    "original": "וַיֹּ֤אמֶר אַבְנֵר֙ אֶל־יוֹאָ֔ב יָק֤וּמוּ נָא֙ הַנְּעָרִ֔ים וִישַׂחֲק֖וּ לְפָנֵ֑ינוּ וַיֹּ֥אמֶר יוֹאָ֖ב יָקֻֽמוּ׃"
+   },
+   {
+    "n": "2:15",
+    "text": "Then they arose and passed over by number: twelve for Benjamin, and for Ish-bosheth the son of Saul, and twelve of the servants of David.",
+    "original": "וַיָּקֻ֖מוּ וַיַּעַבְר֣וּ בְמִסְפָּ֑ר שְׁנֵ֧ים עָשָׂ֣ר לְבִנְיָמִ֗ן וּלְאִ֥ישׁ בֹּ֙שֶׁת֙ בֶּן־שָׁא֔וּל וּשְׁנֵ֥ים עָשָׂ֖ר מֵעַבְדֵ֥י דָוִֽד׃"
+   },
+   {
+    "n": "2:16",
+    "text": "And they caught every one his fellow by the head, and thrust his sword in his fellow’s side; so they fell down together; wherefore that place was called Helkath-hazzurim, which is in Gibeon.",
+    "original": "וַֽיַּחֲזִ֜קוּ אִ֣ישׁ׀ בְּרֹ֣אשׁ רֵעֵ֗הוּ וְחַרְבּוֹ֙ בְּצַ֣ד רֵעֵ֔הוּ וַֽיִּפְּל֖וּ יַחְדָּ֑ו וַיִּקְרָא֙ לַמָּק֣וֹם הַה֔וּא חֶלְקַ֥ת הַצֻּרִ֖ים אֲשֶׁ֥ר בְּגִבְעֽוֹן׃"
+   },
+   {
+    "n": "2:17",
+    "text": "And the battle was very sore that day; and Abner was beaten, and the men of Israel, before the servants of David.",
+    "original": "וַתְּהִ֧י הַמִּלְחָמָ֛ה קָשָׁ֥ה עַד־מְאֹ֖ד בַּיּ֣וֹם הַה֑וּא וַיִּנָּ֤גֶף אַבְנֵר֙ וְאַנְשֵׁ֣י יִשְׂרָאֵ֔ל לִפְנֵ֖י עַבְדֵ֥י דָוִֽד׃"
+   },
+   {
+    "n": "2:18",
+    "text": "And the three sons of Zeruiah were there, Joab, and Abishai, and Asahel; and Asahel was as light of foot as one of the roes that are in the field.",
+    "original": "וַיִּֽהְיוּ־שָׁ֗ם שְׁלֹשָׁה֙ בְּנֵ֣י צְרוּיָ֔ה יוֹאָ֥ב וַאֲבִישַׁ֖י וַעֲשָׂהאֵ֑ל וַֽעֲשָׂהאֵל֙ קַ֣ל בְּרַגְלָ֔יו כְּאַחַ֥ד הַצְּבָיִ֖ם אֲשֶׁ֥ר בַּשָּׂדֶֽה׃"
+   },
+   {
+    "n": "2:19",
+    "text": "And Asahel pursued after Abner; and in going he turned not to the right hand nor to the left from following Abner.",
+    "original": "וַיִּרְדֹּ֥ף עֲשָׂהאֵ֖ל אַחֲרֵ֣י אַבְנֵ֑ר וְלֹא־נָטָ֣ה לָלֶ֗כֶת עַל־הַיָּמִין֙ וְעַֽל־הַשְּׂמֹ֔אול מֵאַחֲרֵ֖י אַבְנֵֽר׃"
+   },
+   {
+    "n": "2:20",
+    "text": "Then Abner looked behind him, and said: ‘Is it thou, Asahel?’ And he answered: ‘It is I.’",
+    "original": "וַיִּ֤פֶן אַבְנֵר֙ אַֽחֲרָ֔יו וַיֹּ֕אמֶר הַאַתָּ֥ה זֶ֖ה עֲשָׂהאֵ֑ל וַיֹּ֖אמֶר אָנֹֽכִי׃"
+   },
+   {
+    "n": "2:21",
+    "text": "And Abner said to him: ‘Turn thee aside to thy right hand or to thy left, and lay thee hold on one of the young men, and take thee his armour.’ But Asahel would not turn aside from following him.",
+    "original": "וַיֹּ֧אמֶר ל֣וֹ אַבְנֵ֗ר נְטֵ֤ה לְךָ֙ עַל־יְמִֽינְךָ֙ א֣וֹ עַל־שְׂמֹאלֶ֔ךָ וֶאֱחֹ֣ז לְךָ֗ אֶחָד֙ מֵֽהַנְּעָרִ֔ים וְקַח־לְךָ֖ אֶת־חֲלִצָת֑וֹ וְלֹא־אָבָ֣ה עֲשָׂהאֵ֔ל לָס֖וּר מֵאַחֲרָֽיו׃"
+   },
+   {
+    "n": "2:22",
+    "text": "And Abner said again to Asahel: ‘Turn thee aside from following me; wherefore should I smite thee to the ground? how then should I hold up my face to Joab thy brother?’",
+    "original": "וַיֹּ֧סֶף ע֣וֹד אַבְנֵ֗ר לֵאמֹר֙ אֶל־עֲשָׂהאֵ֔ל ס֥וּר לְךָ֖ מֵאַֽחֲרָ֑י לָ֤מָּה אַכֶּ֙כָּה֙ אַ֔רְצָה וְאֵיךְ֙ אֶשָּׂ֣א פָנַ֔י אֶל־יוֹאָ֖ב אָחִֽיךָ׃"
+   },
+   {
+    "n": "2:23",
+    "text": "Howbeit he refused to turn aside; wherefore Abner with the hinder end of the spear smote him in the groin, that the spear came out behind him; and he fell down there, and died in the same place; and it came to pass, that as many as came to the place where Asahel fell down and died stood still.",
+    "original": "וַיְמָאֵ֣ן לָס֗וּר וַיַּכֵּ֣הוּ אַבְנֵר֩ בְּאַחֲרֵ֨י הַחֲנִ֜ית אֶל־הַחֹ֗מֶשׁ וַתֵּצֵ֤א הַֽחֲנִית֙ מֵֽאַחֲרָ֔יו וַיִּפׇּל־שָׁ֖ם וַיָּ֣מׇת תַּחְתָּ֑ו וַיְהִ֡י כׇּל־הַבָּ֣א אֶל־הַמָּקוֹם֩ אֲשֶׁר־נָ֨פַל שָׁ֧ם עֲשָׂהאֵ֛ל וַיָּמֹ֖ת וַֽיַּעֲמֹֽדוּ׃"
+   },
+   {
+    "n": "2:24",
+    "text": "But Joab and Abishai pursued after Abner; and the sun went down when they were come to the hill of Ammah, that lieth before Giah by the way of the wilderness of Gibeon.",
+    "original": "וַֽיִּרְדְּפ֛וּ יוֹאָ֥ב וַאֲבִישַׁ֖י אַחֲרֵ֣י אַבְנֵ֑ר וְהַשֶּׁ֣מֶשׁ בָּ֔אָה וְהֵ֗מָּה בָּ֚אוּ עַד־גִּבְעַ֣ת אַמָּ֔ה אֲשֶׁר֙ עַל־פְּנֵי־גִ֔יחַ דֶּ֖רֶךְ מִדְבַּ֥ר גִּבְעֽוֹן׃"
+   },
+   {
+    "n": "2:25",
+    "text": "And the children of Benjamin gathered themselves together after Abner, and became one band, and stood on the top of a hill.",
+    "original": "וַיִּֽתְקַבְּצ֤וּ בְנֵֽי־בִנְיָמִן֙ אַחֲרֵ֣י אַבְנֵ֔ר וַיִּהְי֖וּ לַאֲגֻדָּ֣ה אֶחָ֑ת וַיַּ֣עַמְד֔וּ עַ֥ל רֹאשׁ־גִּבְעָ֖ה אֶחָֽת׃"
+   },
+   {
+    "n": "2:26",
+    "text": "Then Abner called to Joab, and said: ‘Shall the sword devour for ever? knowest thou not that it will be bitterness in the end? how long shall it be then, ere thou bid the people return from following their brethren?’",
+    "original": "וַיִּקְרָ֨א אַבְנֵ֜ר אֶל־יוֹאָ֗ב וַיֹּ֙אמֶר֙ הֲלָנֶ֙צַח֙ תֹּ֣אכַל חֶ֔רֶב הֲל֣וֹא יָדַ֔עְתָּה כִּי־מָרָ֥ה תִֽהְיֶ֖ה בָּאַֽחֲרוֹנָ֑ה וְעַד־מָתַי֙ לֹא־תֹאמַ֣ר לָעָ֔ם לָשׁ֖וּב מֵאַחֲרֵ֥י אֲחֵיהֶֽם׃"
+   },
+   {
+    "n": "2:27",
+    "text": "And Joab said: ‘As God liveth, if thou hadst not spoken, surely then only after the morning the people had gone away, every one from following his brother.’",
+    "original": "וַיֹּ֣אמֶר יוֹאָ֔ב חַ֚י הָאֱלֹהִ֔ים כִּ֥י לוּלֵ֖א דִּבַּ֑רְתָּ כִּ֣י אָ֤ז מֵהַבֹּ֙קֶר֙ נַעֲלָ֣ה הָעָ֔ם אִ֖ישׁ מֵאַחֲרֵ֥י אָחִֽיו׃"
+   },
+   {
+    "n": "2:28",
+    "text": "So Joab blew the horn, and all the people stood still, and pursued after Israel no more, neither fought they any more.",
+    "original": "וַיִּתְקַ֤ע יוֹאָב֙ בַּשּׁוֹפָ֔ר וַיַּֽעַמְדוּ֙ כׇּל־הָעָ֔ם וְלֹא־יִרְדְּפ֥וּ ע֖וֹד אַחֲרֵ֣י יִשְׂרָאֵ֑ל וְלֹא־יָסְפ֥וּ ע֖וֹד לְהִלָּחֵֽם׃"
+   },
+   {
+    "n": "2:29",
+    "text": "And Abner and his men went all that night through the Arabah; and they passed over the Jordan, and went through all Bithron, and came to Mahanaim.",
+    "original": "וְאַבְנֵ֣ר וַאֲנָשָׁ֗יו הָֽלְכוּ֙ בָּעֲרָבָ֔ה כֹּ֖ל הַלַּ֣יְלָה הַה֑וּא וַיַּעַבְר֣וּ אֶת־הַיַּרְדֵּ֗ן וַיֵּֽלְכוּ֙ כׇּל־הַבִּתְר֔וֹן וַיָּבֹ֖אוּ מַחֲנָֽיִם׃"
+   },
+   {
+    "n": "2:30",
+    "text": "And Joab returned from following Abner; and when he had gathered all the people together, there lacked of David’s servants nineteen men and Asahel.",
+    "original": "וְיוֹאָ֗ב שָׁ֚ב מֵאַחֲרֵ֣י אַבְנֵ֔ר וַיִּקְבֹּ֖ץ אֶת־כׇּל־הָעָ֑ם וַיִּפָּ֨קְד֜וּ מֵעַבְדֵ֥י דָוִ֛ד תִּשְׁעָה־עָשָׂ֥ר אִ֖ישׁ וַעֲשָׂהאֵֽל׃"
+   },
+   {
+    "n": "2:31",
+    "text": "But the servants of David had smitten of Benjamin, even of Abner’s men—three hundred and threescore men died.",
+    "original": "וְעַבְדֵ֣י דָוִ֗ד הִכּוּ֙ מִבִּנְיָמִ֔ן וּבְאַנְשֵׁ֖י אַבְנֵ֑ר שְׁלֹשׁ־מֵא֧וֹת וְשִׁשִּׁ֛ים אִ֖ישׁ מֵֽתוּ׃"
+   },
+   {
+    "n": "2:32",
+    "text": "And they took up Asahel, and buried him in the sepulchre of his father, which was in Beth-lehem. And Joab and his men went all night, and the day broke upon them at Hebron.",
+    "original": "וַיִּשְׂאוּ֙ אֶת־עֲשָׂהאֵ֔ל וַֽיִּקְבְּרֻ֙הוּ֙ בְּקֶ֣בֶר אָבִ֔יו אֲשֶׁ֖ר בֵּ֣ית לָ֑חֶם וַיֵּלְכ֣וּ כׇל־הַלַּ֗יְלָה יוֹאָב֙ וַאֲנָשָׁ֔יו וַיֵּאֹ֥ר לָהֶ֖ם בְּחֶבְרֽוֹן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 2:10-11": {
+  "lines": [
+   {
+    "n": "2:10",
+    "text": "Ish-bosheth Saul’s son was forty years old when he began to reign over Israel, and he reigned two years. But the house of Judah followed David.",
+    "original": "בֶּן־אַרְבָּעִ֨ים שָׁנָ֜ה אִֽישׁ־בֹּ֣שֶׁת בֶּן־שָׁא֗וּל בְּמׇלְכוֹ֙ עַל־יִשְׂרָאֵ֔ל וּשְׁתַּ֥יִם שָׁנִ֖ים מָלָ֑ךְ אַ֚ךְ בֵּ֣ית יְהוּדָ֔ה הָי֖וּ אַחֲרֵ֥י דָוִֽד׃"
+   },
+   {
+    "n": "2:11",
+    "text": "And the time that David was king in Hebron over the house of Judah was seven years and six months.",
+    "original": "וַֽיְהִי֙ מִסְפַּ֣ר הַיָּמִ֔ים אֲשֶׁר֩ הָיָ֨ה דָוִ֥ד מֶ֛לֶךְ בְּחֶבְר֖וֹן עַל־בֵּ֣ית יְהוּדָ֑ה שֶׁ֥בַע שָׁנִ֖ים וְשִׁשָּׁ֥ה חֳדָשִֽׁים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 2:12-17": {
+  "lines": [
+   {
+    "n": "2:12",
+    "text": "And Abner the son of Ner, and the servants of Ish-bosheth the son of Saul, went out from Mahanaim to Gibeon.",
+    "original": "וַיֵּצֵא֙ אַבְנֵ֣ר בֶּן־נֵ֔ר וְעַבְדֵ֖י אִֽישׁ־בֹּ֣שֶׁת בֶּן־שָׁא֑וּל מִֽמַּחֲנַ֖יִם גִּבְעֽוֹנָה׃"
+   },
+   {
+    "n": "2:13",
+    "text": "And Joab the son of Zeruiah, and the servants of David, went out; and they met together by the pool of Gibeon, and sat down, the one on the one side of the pool, and the other on the other side of the pool.",
+    "original": "וְיוֹאָ֨ב בֶּן־צְרוּיָ֜ה וְעַבְדֵ֤י דָוִד֙ יָֽצְא֔וּ וַֽיִּפְגְּשׁ֛וּם עַל־בְּרֵכַ֥ת גִּבְע֖וֹן יַחְדָּ֑ו וַיֵּ֨שְׁב֜וּ אֵ֤לֶּה עַל־הַבְּרֵכָה֙ מִזֶּ֔ה וְאֵ֥לֶּה עַל־הַבְּרֵכָ֖ה מִזֶּֽה׃"
+   },
+   {
+    "n": "2:14",
+    "text": "And Abner said to Joab: ‘Let the young men, I pray thee, arise and play before us.’ And Joab said: ‘Let them arise.’",
+    "original": "וַיֹּ֤אמֶר אַבְנֵר֙ אֶל־יוֹאָ֔ב יָק֤וּמוּ נָא֙ הַנְּעָרִ֔ים וִישַׂחֲק֖וּ לְפָנֵ֑ינוּ וַיֹּ֥אמֶר יוֹאָ֖ב יָקֻֽמוּ׃"
+   },
+   {
+    "n": "2:15",
+    "text": "Then they arose and passed over by number: twelve for Benjamin, and for Ish-bosheth the son of Saul, and twelve of the servants of David.",
+    "original": "וַיָּקֻ֖מוּ וַיַּעַבְר֣וּ בְמִסְפָּ֑ר שְׁנֵ֧ים עָשָׂ֣ר לְבִנְיָמִ֗ן וּלְאִ֥ישׁ בֹּ֙שֶׁת֙ בֶּן־שָׁא֔וּל וּשְׁנֵ֥ים עָשָׂ֖ר מֵעַבְדֵ֥י דָוִֽד׃"
+   },
+   {
+    "n": "2:16",
+    "text": "And they caught every one his fellow by the head, and thrust his sword in his fellow’s side; so they fell down together; wherefore that place was called Helkath-hazzurim, which is in Gibeon.",
+    "original": "וַֽיַּחֲזִ֜קוּ אִ֣ישׁ׀ בְּרֹ֣אשׁ רֵעֵ֗הוּ וְחַרְבּוֹ֙ בְּצַ֣ד רֵעֵ֔הוּ וַֽיִּפְּל֖וּ יַחְדָּ֑ו וַיִּקְרָא֙ לַמָּק֣וֹם הַה֔וּא חֶלְקַ֥ת הַצֻּרִ֖ים אֲשֶׁ֥ר בְּגִבְעֽוֹן׃"
+   },
+   {
+    "n": "2:17",
+    "text": "And the battle was very sore that day; and Abner was beaten, and the men of Israel, before the servants of David.",
+    "original": "וַתְּהִ֧י הַמִּלְחָמָ֛ה קָשָׁ֥ה עַד־מְאֹ֖ד בַּיּ֣וֹם הַה֑וּא וַיִּנָּ֤גֶף אַבְנֵר֙ וְאַנְשֵׁ֣י יִשְׂרָאֵ֔ל לִפְנֵ֖י עַבְדֵ֥י דָוִֽד׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -7673,6 +9158,106 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "2sam|2 Sam 2:8-9": {
+  "lines": [
+   {
+    "n": "2:8",
+    "text": "Now Abner the son of Ner, captain of Saul’s host, had taken Ish-bosheth the son of Saul, and brought him over to Mahanaim;",
+    "original": "וְאַבְנֵ֣ר בֶּן־נֵ֔ר שַׂר־צָבָ֖א אֲשֶׁ֣ר לְשָׁא֑וּל לָקַ֗ח אֶת־אִ֥ישׁ בֹּ֙שֶׁת֙ בֶּן־שָׁא֔וּל וַיַּעֲבִרֵ֖הוּ מַחֲנָֽיִם׃"
+   },
+   {
+    "n": "2:9",
+    "text": "and he made him king over Gilead, and over the Ashurites, and over Jezreel, and over Ephraim, and over Benjamin, and over all Israel.",
+    "original": "וַיַּמְלִכֵ֙הוּ֙ אֶל־הַגִּלְעָ֔ד וְאֶל־הָאֲשׁוּרִ֖י וְאֶֽל־יִזְרְעֶ֑אל וְעַל־אֶפְרַ֙יִם֙ וְעַל־בִּנְיָמִ֔ן וְעַל־יִשְׂרָאֵ֖ל כֻּלֹּֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 21:1": {
+  "lines": [
+   {
+    "n": "21:1",
+    "text": "And there was a famine in the days of David three years, year after year; and David sought the face of the LORD. And the LORD said: ‘It is for Saul, and for his bloody house, because he put to death the Gibeonites.’",
+    "original": "וַיְהִ֣י רָעָב֩ בִּימֵ֨י דָוִ֜ד שָׁלֹ֣שׁ שָׁנִ֗ים שָׁנָה֙ אַחֲרֵ֣י שָׁנָ֔ה וַיְבַקֵּ֥שׁ דָּוִ֖ד אֶת־פְּנֵ֣י יְהֹוָ֑ה וַיֹּ֣אמֶר יְהֹוָ֗ה אֶל־שָׁאוּל֙ וְאֶל־בֵּ֣ית הַדָּמִ֔ים עַ֥ל אֲשֶׁר־הֵמִ֖ית אֶת־הַגִּבְעֹנִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 21:1-14": {
+  "lines": [
+   {
+    "n": "21:1",
+    "text": "And there was a famine in the days of David three years, year after year; and David sought the face of the LORD. And the LORD said: ‘It is for Saul, and for his bloody house, because he put to death the Gibeonites.’",
+    "original": "וַיְהִ֣י רָעָב֩ בִּימֵ֨י דָוִ֜ד שָׁלֹ֣שׁ שָׁנִ֗ים שָׁנָה֙ אַחֲרֵ֣י שָׁנָ֔ה וַיְבַקֵּ֥שׁ דָּוִ֖ד אֶת־פְּנֵ֣י יְהֹוָ֑ה וַיֹּ֣אמֶר יְהֹוָ֗ה אֶל־שָׁאוּל֙ וְאֶל־בֵּ֣ית הַדָּמִ֔ים עַ֥ל אֲשֶׁר־הֵמִ֖ית אֶת־הַגִּבְעֹנִֽים׃"
+   },
+   {
+    "n": "21:2",
+    "text": "And the king called the Gibeonites, and said unto them—now the Gibeonites were not of the children of Israel, but of the remnant of the Amorites; and the children of Israel had sworn unto them; and Saul sought to slay them in his zeal for the children of Israel and Judah—",
+    "original": "וַיִּקְרָ֥א הַמֶּ֛לֶךְ לַגִּבְעֹנִ֖ים וַיֹּ֣אמֶר אֲלֵיהֶ֑ם וְהַגִּבְעֹנִ֞ים לֹ֣א מִבְּנֵ֧י יִשְׂרָאֵ֣ל הֵ֗מָּה כִּ֚י אִם־מִיֶּ֣תֶר הָאֱמֹרִ֔י וּבְנֵ֤י יִשְׂרָאֵל֙ נִשְׁבְּע֣וּ לָהֶ֔ם וַיְבַקֵּ֤שׁ שָׁאוּל֙ לְהַכֹּתָ֔ם בְּקַנֹּאת֥וֹ לִבְנֵֽי־יִשְׂרָאֵ֖ל וִיהוּדָֽה׃"
+   },
+   {
+    "n": "21:3",
+    "text": "and David said unto the Gibeonites: ‘What shall I do for you? and wherewith shall I make atonement, that ye may bless the inheritance of the LORD?’",
+    "original": "וַיֹּ֤אמֶר דָּוִד֙ אֶל־הַגִּבְעֹנִ֔ים מָ֥ה אֶעֱשֶׂ֖ה לָכֶ֑ם וּבַמָּ֣ה אֲכַפֵּ֔ר וּבָרְכ֖וּ אֶת־נַחֲלַ֥ת יְהֹוָֽה׃"
+   },
+   {
+    "n": "21:4",
+    "text": "And the Gibeonites said unto him: ‘It is no matter of silver or gold between us and Saul, or his house; neither is it for us to put any man to death in Israel.’ And he said: ‘What say ye that I should do for you?’",
+    "original": "וַיֹּ֧אמְרוּ ל֣וֹ הַגִּבְעֹנִ֗ים אֵֽין־[לָ֜נוּ] (לי) כֶּ֤סֶף וְזָהָב֙ עִם־שָׁא֣וּל וְעִם־בֵּית֔וֹ וְאֵֽין־לָ֥נוּ אִ֖ישׁ לְהָמִ֣ית בְּיִשְׂרָאֵ֑ל וַיֹּ֛אמֶר מָה־אַתֶּ֥ם אֹמְרִ֖ים אֶעֱשֶׂ֥ה לָכֶֽם׃"
+   },
+   {
+    "n": "21:5",
+    "text": "And they said unto the king: ‘The man that consumed us, and that devised against us, so that we have been destroyed from remaining in any of the borders of Israel,",
+    "original": "וַיֹּֽאמְרוּ֙ אֶל־הַמֶּ֔לֶךְ הָאִישׁ֙ אֲשֶׁ֣ר כִּלָּ֔נוּ וַאֲשֶׁ֖ר דִּמָּה־לָ֑נוּ נִשְׁמַ֕דְנוּ מֵהִתְיַצֵּ֖ב בְּכׇל־גְּבֻ֥ל יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "21:6",
+    "text": "let seven men of his sons be delivered unto us, and we will hang them up unto the LORD in Gibeah of Saul, the chosen of the LORD.’ And the king said: ‘I will deliver them.’",
+    "original": "(ינתן) [יֻתַּן־]לָ֜נוּ שִׁבְעָ֤ה אֲנָשִׁים֙ מִבָּנָ֔יו וְהוֹקַֽעֲנוּם֙ לַיהֹוָ֔ה בְּגִבְעַ֥ת שָׁא֖וּל בְּחִ֣יר יְהֹוָ֑ה וַיֹּ֥אמֶר הַמֶּ֖לֶךְ אֲנִ֥י אֶתֵּֽן׃"
+   },
+   {
+    "n": "21:7",
+    "text": "But the king spared Mephibosheth, the son of Jonathan the son of Saul, because of the LORD’S oath that was between them, between David and Jonathan the son of Saul.",
+    "original": "וַיַּחְמֹ֣ל הַמֶּ֔לֶךְ עַל־מְפִיבֹ֖שֶׁת בֶּן־יְהוֹנָתָ֣ן בֶּן־שָׁא֑וּל עַל־שְׁבֻעַ֤ת יְהֹוָה֙ אֲשֶׁ֣ר בֵּינֹתָ֔ם בֵּ֣ין דָּוִ֔ד וּבֵ֖ין יְהוֹנָתָ֥ן בֶּן־שָׁאֽוּל׃"
+   },
+   {
+    "n": "21:8",
+    "text": "But the king took the two sons of Rizpah the daughter of Aiah, whom she bore unto Saul, Armoni and Mephibosheth; and the five sons of Michal the daughter of Saul, whom she bore to Adriel the son of Barzillai the Meholathite;",
+    "original": "וַיִּקַּ֣ח הַמֶּ֡לֶךְ אֶת־שְׁ֠נֵ֠י בְּנֵ֨י רִצְפָּ֤ה בַת־אַיָּה֙ אֲשֶׁ֣ר יָלְדָ֣ה לְשָׁא֔וּל אֶת־אַרְמֹנִ֖י וְאֶת־מְפִבֹ֑שֶׁת וְאֶת־חֲמֵ֗שֶׁת בְּנֵי֙ מִיכַ֣ל בַּת־שָׁא֔וּל אֲשֶׁ֥ר יָלְדָ֛ה לְעַדְרִיאֵ֥ל בֶּן־בַּרְזִלַּ֖י הַמְּחֹלָתִֽי׃"
+   },
+   {
+    "n": "21:9",
+    "text": "and he delivered them into the hands of the Gibeonites, and they hanged them in the mountain before the LORD, and they fell all seven together; and they were put to death in the days of harvest, in the first days, at the beginning of barley harvest.",
+    "original": "וַֽיִּתְּנֵ֞ם בְּיַ֣ד הַגִּבְעֹנִ֗ים וַיֹּקִיעֻ֤ם בָּהָר֙ לִפְנֵ֣י יְהֹוָ֔ה וַיִּפְּל֥וּ (שבעתים) [שְׁבַעְתָּ֖ם] יָ֑חַד (והם) [וְהֵ֨מָּה] הֻמְת֜וּ בִּימֵ֤י קָצִיר֙ בָּרִ֣אשֹׁנִ֔ים (תחלת) [בִּתְחִלַּ֖ת] קְצִ֥יר שְׂעֹרִֽים׃"
+   },
+   {
+    "n": "21:10",
+    "text": "And Rizpah the daughter of Aiah took sackcloth, and spread it for her upon the rock, from the beginning of harvest until water was poured upon them from heaven; and she suffered neither the birds of the air to rest on them by day, nor the beasts of the field by night.",
+    "original": "וַתִּקַּ֣ח רִצְפָּה֩ בַת־אַיָּ֨ה אֶת־הַשַּׂ֜ק וַתַּטֵּ֨הוּ לָ֤הּ אֶל־הַצּוּר֙ מִתְּחִלַּ֣ת קָצִ֔יר עַ֛ד נִתַּךְ־מַ֥יִם עֲלֵיהֶ֖ם מִן־הַשָּׁמָ֑יִם וְלֹֽא־נָתְנָה֩ ע֨וֹף הַשָּׁמַ֜יִם לָנ֤וּחַ עֲלֵיהֶם֙ יוֹמָ֔ם וְאֶת־חַיַּ֥ת הַשָּׂדֶ֖ה לָֽיְלָה׃"
+   },
+   {
+    "n": "21:11",
+    "text": "And it was told David what Rizpah the daughter of Aiah, the concubine of Saul, had done.",
+    "original": "וַיֻּגַּ֖ד לְדָוִ֑ד אֵ֧ת אֲשֶׁר־עָשְׂתָ֛ה רִצְפָּ֥ה בַת־אַיָּ֖ה פִּלֶ֥גֶשׁ שָׁאֽוּל׃"
+   },
+   {
+    "n": "21:12",
+    "text": "And David went and took the bones of Saul and the bones of Jonathan his son from the men of Jabesh-gilead, who had stolen them from the broad place of Beth-shan, where the Philistines had hanged them, in the day that the Philistines slew Saul in Gilboa;",
+    "original": "וַיֵּ֣לֶךְ דָּוִ֗ד וַיִּקַּ֞ח אֶת־עַצְמ֤וֹת שָׁאוּל֙ וְאֶת־עַצְמוֹת֙ יְהוֹנָתָ֣ן בְּנ֔וֹ מֵאֵ֕ת בַּעֲלֵ֖י יָבֵ֣ישׁ גִּלְעָ֑ד אֲשֶׁר֩ גָּנְב֨וּ אֹתָ֜ם מֵרְחֹ֣ב בֵּֽית־שַׁ֗ן אֲשֶׁ֨ר (תלום שם הפלשתים) [תְּלָא֥וּם שָׁ֙מָּה֙ פְּלִשְׁתִּ֔ים] בְּי֨וֹם הַכּ֧וֹת פְּלִשְׁתִּ֛ים אֶת־שָׁא֖וּל בַּגִּלְבֹּֽעַ׃"
+   },
+   {
+    "n": "21:13",
+    "text": "and he brought up from thence the bones of Saul and the bones of Jonathan his son; and they gathered the bones of them that were hanged.",
+    "original": "וַיַּ֤עַל מִשָּׁם֙ אֶת־עַצְמ֣וֹת שָׁא֔וּל וְאֶת־עַצְמ֖וֹת יְהוֹנָתָ֣ן בְּנ֑וֹ וַיַּ֣אַסְפ֔וּ אֶת־עַצְמ֖וֹת הַמּוּקָעִֽים׃"
+   },
+   {
+    "n": "21:14",
+    "text": "And they buried the bones of Saul and Jonathan his son in the country of Benjamin in Zela, in the sepulchre of Kish his father; and they performed all that the king commanded. And after that God was entreated for the land.",
+    "original": "וַיִּקְבְּר֣וּ אֶת־עַצְמוֹת־שָׁא֣וּל וִיהוֹנָֽתָן־בְּ֠נ֠וֹ בְּאֶ֨רֶץ בִּנְיָמִ֜ן בְּצֵלָ֗ע בְּקֶ֙בֶר֙ קִ֣ישׁ אָבִ֔יו וַֽיַּעֲשׂ֔וּ כֹּ֥ל אֲשֶׁר־צִוָּ֖ה הַמֶּ֑לֶךְ וַיֵּעָתֵ֧ר אֱלֹהִ֛ים לָאָ֖רֶץ אַחֲרֵי־כֵֽן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "2sam|2 Sam 21:19": {
   "lines": [
    {
@@ -7714,6 +9299,16 @@
     "n": "21:9",
     "text": "and he delivered them into the hands of the Gibeonites, and they hanged them in the mountain before the LORD, and they fell all seven together; and they were put to death in the days of harvest, in the first days, at the beginning of barley harvest.",
     "original": "וַֽיִּתְּנֵ֞ם בְּיַ֣ד הַגִּבְעֹנִ֗ים וַיֹּקִיעֻ֤ם בָּהָר֙ לִפְנֵ֣י יְהֹוָ֔ה וַיִּפְּל֥וּ (שבעתים) [שְׁבַעְתָּ֖ם] יָ֑חַד (והם) [וְהֵ֨מָּה] הֻמְת֜וּ בִּימֵ֤י קָצִיר֙ בָּרִ֣אשֹׁנִ֔ים (תחלת) [בִּתְחִלַּ֖ת] קְצִ֥יר שְׂעֹרִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 3:1": {
+  "lines": [
+   {
+    "n": "3:1",
+    "text": "Now there was long war between the house of Saul and the house of David; and David waxed stronger and stronger, but the house of Saul waxed weaker and weaker.",
+    "original": "וַתְּהִ֤י הַמִּלְחָמָה֙ אֲרֻכָּ֔ה בֵּ֚ין בֵּ֣ית שָׁא֔וּל וּבֵ֖ין בֵּ֣ית דָּוִ֑ד וְדָוִד֙ הֹלֵ֣ךְ וְחָזֵ֔ק וּבֵ֥ית שָׁא֖וּל הֹלְכִ֥ים וְדַלִּֽים׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -7798,12 +9393,32 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "2sam|2 Sam 3:28": {
+  "lines": [
+   {
+    "n": "3:28",
+    "text": "And afterward when David heard it, he said: ‘I and my kingdom are guiltless before the LORD for ever from the blood of Abner the son of Ner;",
+    "original": "וַיִּשְׁמַ֤ע דָּוִד֙ מֵאַ֣חֲרֵי כֵ֔ן וַיֹּ֗אמֶר נָקִ֨י אָנֹכִ֧י וּמַמְלַכְתִּ֛י מֵעִ֥ם יְהֹוָ֖ה עַד־עוֹלָ֑ם מִדְּמֵ֖י אַבְנֵ֥ר בֶּן־נֵֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "2sam|2 Sam 3:3": {
   "lines": [
    {
     "n": "3:3",
     "text": "and his second, Chileab, of Abigail the wife of Nabal the Carmelite; and the third, Absalom the son of Maacah the daughter of Talmai king of Geshur;",
     "original": "וּמִשְׁנֵ֣הוּ כִלְאָ֔ב (לאביגל) [לַאֲבִיגַ֕יִל] אֵ֖שֶׁת נָבָ֣ל הַֽכַּרְמְלִ֑י וְהַשְּׁלִשִׁי֙ אַבְשָׁל֣וֹם בֶּֽן־מַעֲכָ֔ה בַּת־תַּלְמַ֖י מֶ֥לֶךְ גְּשֽׁוּר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 3:37": {
+  "lines": [
+   {
+    "n": "3:37",
+    "text": "So all the people and all Israel understood that day that it was not of the king to slay Abner the son of Ner.",
+    "original": "וַיֵּדְע֧וּ כׇל־הָעָ֛ם וְכׇל־יִשְׂרָאֵ֖ל בַּיּ֣וֹם הַה֑וּא כִּ֣י לֹ֤א הָֽיְתָה֙ מֵֽהַמֶּ֔לֶךְ לְהָמִ֖ית אֶת־אַבְנֵ֥ר בֶּן־נֵֽר׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -7818,12 +9433,307 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "2sam|2 Sam 3:6-39": {
+  "lines": [
+   {
+    "n": "3:6",
+    "text": "And it came to pass, while there was war between the house of Saul and the house of David, that Abner showed himself strong in the house of Saul.",
+    "original": "וַיְהִ֗י בִּֽהְיוֹת֙ הַמִּלְחָמָ֔ה בֵּ֚ין בֵּ֣ית שָׁא֔וּל וּבֵ֖ין בֵּ֣ית דָּוִ֑ד וְאַבְנֵ֛ר הָיָ֥ה מִתְחַזֵּ֖ק בְּבֵ֥ית שָׁאֽוּל׃"
+   },
+   {
+    "n": "3:7",
+    "text": "Now Saul had a concubine, whose name was Rizpah, the daughter of Aiah; and [Ish-bosheth] said to Abner: ‘Wherefore hast thou gone in unto my father’s concubine?’",
+    "original": "וּלְשָׁא֣וּל פִּלֶ֔גֶשׁ וּשְׁמָ֖הּ רִצְפָּ֣ה בַת־אַיָּ֑ה וַיֹּ֙אמֶר֙ אֶל־אַבְנֵ֔ר מַדּ֥וּעַ בָּ֖אתָה אֶל־פִּילֶ֥גֶשׁ אָבִֽי׃"
+   },
+   {
+    "n": "3:8",
+    "text": "Then was Abner very wroth for the words of Ish-bosheth, and said: ‘Am I a dog’s head that belongeth to Judah? This day do I show kindness unto the house of Saul thy father, to his brethren, and to his friends, and have not delivered thee into the hand of David, and yet thou chargest me this day with a fault concerning this woman.",
+    "original": "וַיִּ֩חַר֩ לְאַבְנֵ֨ר מְאֹ֜ד עַל־דִּבְרֵ֣י אִֽישׁ־בֹּ֗שֶׁת וַיֹּ֙אמֶר֙ הֲרֹ֨אשׁ כֶּ֥לֶב אָנֹ֘כִי֮ אֲשֶׁ֣ר לִֽיהוּדָה֒ הַיּ֨וֹם אֶעֱשֶׂה־חֶ֜סֶד עִם־בֵּ֣ית׀ שָׁא֣וּל אָבִ֗יךָ אֶל־אֶחָיו֙ וְאֶל־מֵ֣רֵעֵ֔הוּ וְלֹ֥א הִמְצִיתִ֖ךָ בְּיַד־דָּוִ֑ד וַתִּפְקֹ֥ד עָלַ֛י עֲוֺ֥ן הָאִשָּׁ֖ה הַיּֽוֹם׃"
+   },
+   {
+    "n": "3:9",
+    "text": "God do so to Abner, and more also, if, as the LORD hath sworn to David, I do not even so to him;",
+    "original": "כֹּֽה־יַעֲשֶׂ֤ה אֱלֹהִים֙ לְאַבְנֵ֔ר וְכֹ֖ה יֹסִ֣יף ל֑וֹ כִּ֗י כַּאֲשֶׁ֨ר נִשְׁבַּ֤ע יְהֹוָה֙ לְדָוִ֔ד כִּי־כֵ֖ן אֶעֱשֶׂה־לּֽוֹ׃"
+   },
+   {
+    "n": "3:10",
+    "text": "to transfer the kingdom from the house of Saul, and to set up the throne of David over Israel and over Judah, from Dan even to Beer-sheba.’",
+    "original": "לְהַעֲבִ֥יר הַמַּמְלָכָ֖ה מִבֵּ֣ית שָׁא֑וּל וּלְהָקִ֞ים אֶת־כִּסֵּ֣א דָוִ֗ד עַל־יִשְׂרָאֵל֙ וְעַל־יְהוּדָ֔ה מִדָּ֖ן וְעַד־בְּאֵ֥ר שָֽׁבַע׃"
+   },
+   {
+    "n": "3:11",
+    "text": "And he could not answer Abner another word, because he feared him.",
+    "original": "וְלֹא־יָכֹ֣ל ע֔וֹד לְהָשִׁ֥יב אֶת־אַבְנֵ֖ר דָּבָ֑ר מִיִּרְאָת֖וֹ אֹתֽוֹ׃"
+   },
+   {
+    "n": "3:12",
+    "text": "And Abner sent messengers to David straightway, saying: ‘Whose is the land?’ saying also: ‘Make thy league with me, and, behold, my hand shall be with thee, to bring over all Israel unto thee.’",
+    "original": "וַיִּשְׁלַח֩ אַבְנֵ֨ר מַלְאָכִ֧ים׀אֶל־דָּוִ֛ד תַּחְתָּ֥ו לֵאמֹ֖ר לְמִי־אָ֑רֶץ לֵאמֹ֗ר כׇּרְתָ֤ה בְרִֽיתְךָ֙ אִתִּ֔י וְהִנֵּה֙ יָדִ֣י עִמָּ֔ךְ לְהָסֵ֥ב אֵלֶ֖יךָ אֶת־כׇּל־יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "3:13",
+    "text": "And he said: ‘Well; I will make a league with thee; but one thing I require of thee, that is, thou shalt not see my face, except thou first bring Michal Saul’s daughter, when thou comest to see my face.’",
+    "original": "וַיֹּ֣אמֶר ט֔וֹב אֲנִ֕י אֶכְרֹ֥ת אִתְּךָ֖ בְּרִ֑ית אַ֣ךְ דָּבָ֣ר אֶחָ֡ד אָנֹכִי֩ שֹׁאֵ֨ל מֵאִתְּךָ֤ לֵאמֹר֙ לֹא־תִרְאֶ֣ה אֶת־פָּנַ֔י כִּ֣י׀ אִם־לִפְנֵ֣י הֱבִיאֲךָ֗ אֵ֚ת מִיכַ֣ל בַּת־שָׁא֔וּל בְּבֹאֲךָ֖ לִרְא֥וֹת אֶת־פָּנָֽי׃"
+   },
+   {
+    "n": "3:14",
+    "text": "And David sent messengers to Ish-bosheth Saul’s son, saying: ‘Deliver me my wife Michal, whom I betrothed to me for a hundred foreskins of the Philistines.’",
+    "original": "וַיִּשְׁלַ֤ח דָּוִד֙ מַלְאָכִ֔ים אֶל־אִֽישׁ־בֹּ֥שֶׁת בֶּן־שָׁא֖וּל לֵאמֹ֑ר תְּנָ֤ה אֶת־אִשְׁתִּי֙ אֶת־מִיכַ֔ל אֲשֶׁר֙ אֵרַ֣שְׂתִּי לִ֔י בְּמֵאָ֖ה עׇרְל֥וֹת פְּלִשְׁתִּֽים׃"
+   },
+   {
+    "n": "3:15",
+    "text": "And Ish-bosheth sent, and took her from her husband, even from Paltiel the son of Laish.",
+    "original": "וַיִּשְׁלַח֙ אִ֣ישׁ בֹּ֔שֶׁת וַיִּקָּחֶ֖הָ מֵ֣עִֽם אִ֑ישׁ מֵעִ֖ם פַּלְטִיאֵ֥ל בֶּן־[לָֽיִשׁ] (לוש)׃"
+   },
+   {
+    "n": "3:16",
+    "text": "And her husband went with her, weeping as he went, and followed her to Bahurim. Then said Abner unto him: ‘Go, return’; and he returned.",
+    "original": "וַיֵּ֨לֶךְ אִתָּ֜הּ אִישָׁ֗הּ הָל֧וֹךְ וּבָכֹ֛ה אַחֲרֶ֖יהָ עַד־בַּחֻרִ֑ים וַיֹּ֨אמֶר אֵלָ֥יו אַבְנֵ֛ר לֵ֥ךְ שׁ֖וּב וַיָּשֹֽׁב׃"
+   },
+   {
+    "n": "3:17",
+    "text": "And Abner had communication with the elders of Israel, saying: ‘In times past ye sought for David to be king over you;",
+    "original": "וּדְבַר־אַבְנֵ֣ר הָיָ֔ה עִם־זִקְנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר גַּם־תְּמוֹל֙ גַּם־שִׁלְשֹׁ֔ם הֱיִיתֶ֞ם מְבַקְשִׁ֧ים אֶת־דָּוִ֛ד לְמֶ֖לֶךְ עֲלֵיכֶֽם׃"
+   },
+   {
+    "n": "3:18",
+    "text": "now then do it; for the LORD hath spoken of David, saying: By the hand of My servant David I will save My people Israel out of the hand of the Philistines, and out of the hand of all their enemies.’",
+    "original": "וְעַתָּ֖ה עֲשׂ֑וּ כִּ֣י יְהֹוָ֗ה אָמַ֤ר אֶל־דָּוִד֙ לֵאמֹ֔ר בְּיַ֣ד׀ דָּוִ֣ד עַבְדִּ֗י הוֹשִׁ֜יעַ אֶת־עַמִּ֤י יִשְׂרָאֵל֙ מִיַּ֣ד פְּלִשְׁתִּ֔ים וּמִיַּ֖ד כׇּל־אֹיְבֵיהֶֽם׃"
+   },
+   {
+    "n": "3:19",
+    "text": "And Abner also spoke in the ears of Benjamin; and Abner went also to speak in the ears of David in Hebron all that seemed good to Israel, and to the whole house of Benjamin.",
+    "original": "וַיְדַבֵּ֥ר גַּם־אַבְנֵ֖ר בְּאׇזְנֵ֣י בִנְיָמִ֑ין וַיֵּ֣לֶךְ גַּם־אַבְנֵ֗ר לְדַבֵּ֞ר בְּאׇזְנֵ֤י דָוִד֙ בְּחֶבְר֔וֹן אֵ֤ת כׇּל־אֲשֶׁר־טוֹב֙ בְּעֵינֵ֣י יִשְׂרָאֵ֔ל וּבְעֵינֵ֖י כׇּל־בֵּ֥ית בִּנְיָמִֽן׃"
+   },
+   {
+    "n": "3:20",
+    "text": "So Abner came to David to Hebron, and twenty men with him. And David made Abner and the men that were with him a feast.",
+    "original": "וַיָּבֹ֨א אַבְנֵ֤ר אֶל־דָּוִד֙ חֶבְר֔וֹן וְאִתּ֖וֹ עֶשְׂרִ֣ים אֲנָשִׁ֑ים וַיַּ֨עַשׂ דָּוִ֧ד לְאַבְנֵ֛ר וְלַאֲנָשִׁ֥ים אֲשֶׁר־אִתּ֖וֹ מִשְׁתֶּֽה׃"
+   },
+   {
+    "n": "3:21",
+    "text": "And Abner said unto David: ‘I will arise and go, and will gather all Israel unto my lord the king, that they may make a covenant with thee, and that thou mayest reign over all that thy soul desireth.’ And David sent Abner away; and he went in peace.",
+    "original": "וַיֹּ֣אמֶר אַבְנֵ֣ר אֶל־דָּוִ֡ד אָק֣וּמָה׀וְֽאֵלֵ֡כָה וְאֶקְבְּצָה֩ אֶל־אֲדֹנִ֨י הַמֶּ֜לֶךְ אֶת־כׇּל־יִשְׂרָאֵ֗ל וְיִכְרְת֤וּ אִתְּךָ֙ בְּרִ֔ית וּמָ֣לַכְתָּ֔ בְּכֹ֥ל אֲשֶׁר־תְּאַוֶּ֖ה נַפְשֶׁ֑ךָ וַיְשַׁלַּ֥ח דָּוִ֛ד אֶת־אַבְנֵ֖ר וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃"
+   },
+   {
+    "n": "3:22",
+    "text": "And, behold, the servants of David and Joab came from a foray, and brought in a great spoil with them; but Abner was not with David in Hebron; for he had sent him away, and he was gone in peace.",
+    "original": "וְהִנֵּה֩ עַבְדֵ֨י דָוִ֤ד וְיוֹאָב֙ בָּ֣א מֵֽהַגְּד֔וּד וְשָׁלָ֥ל רָ֖ב עִמָּ֣ם הֵבִ֑יאוּ וְאַבְנֵ֗ר אֵינֶ֤נּוּ עִם־דָּוִד֙ בְּחֶבְר֔וֹן כִּ֥י שִׁלְּח֖וֹ וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃"
+   },
+   {
+    "n": "3:23",
+    "text": "When Joab and all the host that was with him were come, they told Joab, saying: ‘Abner the son of Ner came to the king, and he hath sent him away, and he is gone in peace.’",
+    "original": "וְיוֹאָ֛ב וְכׇל־הַצָּבָ֥א אֲשֶׁר־אִתּ֖וֹ בָּ֑אוּ וַיַּגִּ֤דוּ לְיוֹאָב֙ לֵאמֹ֔ר בָּֽא־אַבְנֵ֤ר בֶּן־נֵר֙ אֶל־הַמֶּ֔לֶךְ וַֽיְשַׁלְּחֵ֖הוּ וַיֵּ֥לֶךְ בְּשָׁלֽוֹם׃"
+   },
+   {
+    "n": "3:24",
+    "text": "Then Joab came to the king, and said: ‘What hast thou done? behold, Abner came unto thee; why is it that thou hast sent him away, and he is quite gone?",
+    "original": "וַיָּבֹ֤א יוֹאָב֙ אֶל־הַמֶּ֔לֶךְ וַיֹּ֖אמֶר מֶ֣ה עָשִׂ֑יתָה הִנֵּה־בָ֤א אַבְנֵר֙ אֵלֶ֔יךָ לָמָּה־זֶּ֥ה שִׁלַּחְתּ֖וֹ וַיֵּ֥לֶךְ הָלֽוֹךְ׃"
+   },
+   {
+    "n": "3:25",
+    "text": "Thou knowest Abner the son of Ner, that he came to deceive thee, and to know thy going out and thy coming in, and to know all that thou doest.’",
+    "original": "יָדַ֙עְתָּ֙ אֶת־אַבְנֵ֣ר בֶּן־נֵ֔ר כִּ֥י לְפַתֹּתְךָ֖ בָּ֑א וְלָדַ֜עַת אֶת־מוֹצָֽאֲךָ֙ וְאֶת־[מ֣וֹבָאֶ֔ךָ] (מבואך) וְלָדַ֕עַת אֵ֛ת כׇּל־אֲשֶׁ֥ר אַתָּ֖ה עֹשֶֽׂה׃"
+   },
+   {
+    "n": "3:26",
+    "text": "And when Joab was come out from David, he sent messengers after Abner, and they brought him back from Bor-sirah; but David knew it not.",
+    "original": "וַיֵּצֵ֤א יוֹאָב֙ מֵעִ֣ם דָּוִ֔ד וַיִּשְׁלַ֤ח מַלְאָכִים֙ אַחֲרֵ֣י אַבְנֵ֔ר וַיָּשִׁ֥בוּ אֹת֖וֹ מִבּ֣וֹר הַסִּרָ֑ה וְדָוִ֖ד לֹ֥א יָדָֽע׃"
+   },
+   {
+    "n": "3:27",
+    "text": "And when Abner was returned to Hebron, Joab took him aside into the midst of the gate to speak with him quietly, and smote him there in the groin, that he died, for the blood of Asahel his brother.",
+    "original": "וַיָּ֤שׇׁב אַבְנֵר֙ חֶבְר֔וֹן וַיַּטֵּ֤הוּ יוֹאָב֙ אֶל־תּ֣וֹךְ הַשַּׁ֔עַר לְדַבֵּ֥ר אִתּ֖וֹ בַּשֶּׁ֑לִי וַיַּכֵּ֤הוּ שָׁם֙ הַחֹ֔מֶשׁ וַיָּ֕מׇת בְּדַ֖ם עֲשָׂהאֵ֥ל אָחִֽיו׃"
+   },
+   {
+    "n": "3:28",
+    "text": "And afterward when David heard it, he said: ‘I and my kingdom are guiltless before the LORD for ever from the blood of Abner the son of Ner;",
+    "original": "וַיִּשְׁמַ֤ע דָּוִד֙ מֵאַ֣חֲרֵי כֵ֔ן וַיֹּ֗אמֶר נָקִ֨י אָנֹכִ֧י וּמַמְלַכְתִּ֛י מֵעִ֥ם יְהֹוָ֖ה עַד־עוֹלָ֑ם מִדְּמֵ֖י אַבְנֵ֥ר בֶּן־נֵֽר׃"
+   },
+   {
+    "n": "3:29",
+    "text": "let it fall upon the head of Joab, and upon all his father’s house; and let there not fail from the house of Joab one that hath an issue, or that is a leper, or that leaneth on a staff, or that falleth by the sword, or that lacketh bread.’",
+    "original": "יָחֻ֙לוּ֙ עַל־רֹ֣אשׁ יוֹאָ֔ב וְאֶ֖ל כׇּל־בֵּ֣ית אָבִ֑יו וְֽאַל־יִכָּרֵ֣ת מִבֵּ֣ית יוֹאָ֡ב זָ֠ב וּמְצֹרָ֞ע וּמַחֲזִ֥יק בַּפֶּ֛לֶךְ וְנֹפֵ֥ל בַּחֶ֖רֶב וַחֲסַר־לָֽחֶם׃"
+   },
+   {
+    "n": "3:30",
+    "text": "So Joab and Abishai his brother slew Abner, because he had killed their brother Asahel at Gibeon in the battle.",
+    "original": "וְיוֹאָב֙ וַאֲבִישַׁ֣י אָחִ֔יו הָרְג֖וּ לְאַבְנֵ֑ר עַל֩ אֲשֶׁ֨ר הֵמִ֜ית אֶת־עֲשָׂהאֵ֧ל אֲחִיהֶ֛ם בְּגִבְע֖וֹן בַּמִּלְחָמָֽה׃"
+   },
+   {
+    "n": "3:31",
+    "text": "And David said to Joab, and to all the people that were with him: ‘Rend your clothes, and gird you with sackcloth, and wail before Abner.’ And king David followed the bier.",
+    "original": "וַיֹּ֩אמֶר֩ דָּוִ֨ד אֶל־יוֹאָ֜ב וְאֶל־כׇּל־הָעָ֣ם אֲשֶׁר־אִתּ֗וֹ קִרְע֤וּ בִגְדֵיכֶם֙ וְחִגְר֣וּ שַׂקִּ֔ים וְסִפְד֖וּ לִפְנֵ֣י אַבְנֵ֑ר וְהַמֶּ֣לֶךְ דָּוִ֔ד הֹלֵ֖ךְ אַחֲרֵ֥י הַמִּטָּֽה׃"
+   },
+   {
+    "n": "3:32",
+    "text": "And they buried Abner in Hebron; and the king lifted up his voice, and wept at the grave of Abner; and all the people wept.",
+    "original": "וַיִּקְבְּר֥וּ אֶת־אַבְנֵ֖ר בְּחֶבְר֑וֹן וַיִּשָּׂ֧א הַמֶּ֣לֶךְ אֶת־קוֹל֗וֹ וַיֵּבְךְּ֙ אֶל־קֶ֣בֶר אַבְנֵ֔ר וַיִּבְכּ֖וּ כׇּל־הָעָֽם׃"
+   },
+   {
+    "n": "3:33",
+    "text": "And the king lamented for Abner, and said: Should Abner die as a churl dieth?",
+    "original": "וַיְקֹנֵ֥ן הַמֶּ֛לֶךְ אֶל־אַבְנֵ֖ר וַיֹּאמַ֑ר הַכְּמ֥וֹת נָבָ֖ל יָמ֥וּת אַבְנֵֽר׃"
+   },
+   {
+    "n": "3:34",
+    "text": "Thy hands were not bound, nor thy feet put into fetters; As a man falleth before the children of iniquity, so didst thou fall. And all the people wept again over him.",
+    "original": "יָדֶ֣ךָ לֹא־אֲסֻר֗וֹת וְרַגְלֶ֙יךָ֙ לֹא־לִנְחֻשְׁתַּ֣יִם הֻגָּ֔שׁוּ כִּנְפ֛וֹל לִפְנֵ֥י בְנֵֽי־עַוְלָ֖ה נָפָ֑לְתָּ וַיֹּסִ֥פוּ כׇל־הָעָ֖ם לִבְכּ֥וֹת עָלָֽיו׃"
+   },
+   {
+    "n": "3:35",
+    "text": "And all the people came to cause David to eat bread while it was yet day; but David swore, saying: ‘God do so to me, and more also, if I taste bread, or aught else, till the sun be down.’",
+    "original": "וַיָּבֹ֣א כׇל־הָעָ֗ם לְהַבְר֧וֹת אֶת־דָּוִ֛ד לֶ֖חֶם בְּע֣וֹד הַיּ֑וֹם וַיִּשָּׁבַ֨ע דָּוִ֜ד לֵאמֹ֗ר כֹּ֣ה יַֽעֲשֶׂה־לִּ֤י אֱלֹהִים֙ וְכֹ֣ה יֹסִ֔יף כִּ֣י אִם־לִפְנֵ֧י בוֹא־הַשֶּׁ֛מֶשׁ אֶטְעַם־לֶ֖חֶם א֥וֹ כׇל־מְאֽוּמָה׃"
+   },
+   {
+    "n": "3:36",
+    "text": "And all the people took notice of it, and it pleased them; whatsoever the king did, pleased all the people.",
+    "original": "וְכׇל־הָעָ֣ם הִכִּ֔ירוּ וַיִּיטַ֖ב בְּעֵינֵיהֶ֑ם כְּכֹל֙ אֲשֶׁ֣ר עָשָׂ֣ה הַמֶּ֔לֶךְ בְּעֵינֵ֥י כׇל־הָעָ֖ם טֽוֹב׃"
+   },
+   {
+    "n": "3:37",
+    "text": "So all the people and all Israel understood that day that it was not of the king to slay Abner the son of Ner.",
+    "original": "וַיֵּדְע֧וּ כׇל־הָעָ֛ם וְכׇל־יִשְׂרָאֵ֖ל בַּיּ֣וֹם הַה֑וּא כִּ֣י לֹ֤א הָֽיְתָה֙ מֵֽהַמֶּ֔לֶךְ לְהָמִ֖ית אֶת־אַבְנֵ֥ר בֶּן־נֵֽר׃"
+   },
+   {
+    "n": "3:38",
+    "text": "And the king said unto his servants: ‘Know ye not that there is a prince and a great man fallen this day in Israel?",
+    "original": "וַיֹּ֥אמֶר הַמֶּ֖לֶךְ אֶל־עֲבָדָ֑יו הֲל֣וֹא תֵֽדְע֔וּ כִּֽי־שַׂ֣ר וְגָד֗וֹל נָפַ֛ל הַיּ֥וֹם הַזֶּ֖ה בְּיִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "3:39",
+    "text": "And I am this day weak, and just anointed king; and these men the sons of Zeruiah are too hard for me; the LORD reward the evildoer according to his wickedness.’",
+    "original": "וְאָנֹכִ֨י הַיּ֥וֹם רַךְ֙ וּמָשׁ֣וּחַ מֶ֔לֶךְ וְהָאֲנָשִׁ֥ים הָאֵ֛לֶּה בְּנֵ֥י צְרוּיָ֖ה קָשִׁ֣ים מִמֶּ֑נִּי יְשַׁלֵּ֧ם יְהֹוָ֛ה לְעֹשֵׂ֥ה הָרָעָ֖ה כְּרָעָתֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 4:1": {
+  "lines": [
+   {
+    "n": "4:1",
+    "text": "And when Saul’s son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were affrighted.",
+    "original": "וַיִּשְׁמַ֣ע בֶּן־שָׁא֗וּל כִּ֣י מֵ֤ת אַבְנֵר֙ בְּחֶבְר֔וֹן וַיִּרְפּ֖וּ יָדָ֑יו וְכׇל־יִשְׂרָאֵ֖ל נִבְהָֽלוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 4:1-12": {
+  "lines": [
+   {
+    "n": "4:1",
+    "text": "And when Saul’s son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were affrighted.",
+    "original": "וַיִּשְׁמַ֣ע בֶּן־שָׁא֗וּל כִּ֣י מֵ֤ת אַבְנֵר֙ בְּחֶבְר֔וֹן וַיִּרְפּ֖וּ יָדָ֑יו וְכׇל־יִשְׂרָאֵ֖ל נִבְהָֽלוּ׃"
+   },
+   {
+    "n": "4:2",
+    "text": "And Saul’s son had two men that were captains of bands; the name of the one was Baanah, and the name of the other Rechab, the sons of Rimmon the Beerothite, of the children of Benjamin; for Beeroth also is reckoned to Benjamin;",
+    "original": "וּשְׁנֵ֣י אֲנָשִׁ֣ים שָׂרֵֽי־גְדוּדִ֣ים הָי֪וּ בֶן־שָׁא֟וּל שֵׁם֩ הָאֶחָ֨ד בַּעֲנָ֜ה וְשֵׁ֧ם הַשֵּׁנִ֣י רֵכָ֗ב בְּנֵ֛י רִמּ֥וֹן הַבְּאֵרֹתִ֖י מִבְּנֵ֣י בִנְיָמִ֑ן כִּ֚י גַּם־בְּאֵר֔וֹת תֵּחָשֵׁ֖ב עַל־בִּנְיָמִֽן׃"
+   },
+   {
+    "n": "4:3",
+    "text": "and the Beerothites fled to Gittaim, and have been sojourners there until this day.",
+    "original": "וַיִּבְרְח֥וּ הַבְּאֵרֹתִ֖ים גִּתָּ֑יְמָה וַיִּהְיוּ־שָׁ֣ם גָּרִ֔ים עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "4:4",
+    "text": "Now Jonathan, Saul’s son, had a son that was lame of his feet. He was five years old when the tidings came of Saul and Jonathan out of Jezreel, and his nurse took him up, and fled; and it came to pass, as she made haste to flee, that he fell, and became lame. And his name was Mephibosheth.",
+    "original": "וְלִיהֽוֹנָתָן֙ בֶּן־שָׁא֔וּל בֵּ֖ן נְכֵ֣ה רַגְלָ֑יִם בֶּן־חָמֵ֣שׁ שָׁנִ֣ים הָיָ֡ה בְּבֹ֣א שְׁמֻעַת֩ שָׁא֨וּל וִיהוֹנָתָ֜ן מִֽיִּזְרְעֶ֗אל וַתִּשָּׂאֵ֤הוּ אֹֽמַנְתּוֹ֙ וַתָּנֹ֔ס וַיְהִ֞י בְּחׇפְזָ֥הּ לָנ֛וּס וַיִּפֹּ֥ל וַיִּפָּסֵ֖חַ וּשְׁמ֥וֹ מְפִיבֹֽשֶׁת׃"
+   },
+   {
+    "n": "4:5",
+    "text": "And the sons of Rimmon the Beerothite, Rechab and Baanah, went, and came about the heat of the day to the house of Ish-bosheth, as he took his rest at noon.",
+    "original": "וַיֵּ֨לְכ֜וּ בְּנֵֽי־רִמּ֤וֹן הַבְּאֵֽרֹתִי֙ רֵכָ֣ב וּבַעֲנָ֔ה וַיָּבֹ֙אוּ֙ כְּחֹ֣ם הַיּ֔וֹם אֶל־בֵּ֖ית אִ֣ישׁ בֹּ֑שֶׁת וְה֣וּא שֹׁכֵ֔ב אֵ֖ת מִשְׁכַּ֥ב הַֽצׇּהֳרָֽיִם׃"
+   },
+   {
+    "n": "4:6",
+    "text": "And they came thither into the midst of the house, as though they would have fetched wheat; and they smote him in the groin; and Rechab and Baanah his brother escaped.",
+    "original": "וְ֠הֵ֠נָּה בָּ֜אוּ עַד־תּ֤וֹךְ הַבַּ֙יִת֙ לֹקְחֵ֣י חִטִּ֔ים וַיַּכֻּ֖הוּ אֶל־הַחֹ֑מֶשׁ וְרֵכָ֛ב וּבַעֲנָ֥ה אָחִ֖יו נִמְלָֽטוּ׃"
+   },
+   {
+    "n": "4:7",
+    "text": "Now when they came into the house, as he lay on his bed in his bed-chamber, they smote him, and slew him, and beheaded him, and took his head, and went by the way of the Arabah all night.",
+    "original": "וַיָּבֹ֣אוּ הַבַּ֗יִת וְהֽוּא־שֹׁכֵ֤ב עַל־מִטָּתוֹ֙ בַּחֲדַ֣ר מִשְׁכָּב֔וֹ וַיַּכֻּ֙הוּ֙ וַיְמִתֻ֔הוּ וַיָּסִ֖ירוּ אֶת־רֹאשׁ֑וֹ וַיִּקְחוּ֙ אֶת־רֹאשׁ֔וֹ וַיֵּ֥לְכ֛וּ דֶּ֥רֶךְ הָעֲרָבָ֖ה כׇּל־הַלָּֽיְלָה׃"
+   },
+   {
+    "n": "4:8",
+    "text": "And they brought the head of Ish-bosheth unto David to Hebron, and said to the king: ‘Behold the head of Ish-bosheth the son of Saul thine enemy, who sought thy life; and the LORD hath avenged my lord the king this day of Saul, and of his seed.’",
+    "original": "וַ֠יָּבִ֠אוּ אֶת־רֹ֨אשׁ אִֽישׁ־בֹּ֥שֶׁת אֶל־דָּוִד֮ חֶבְרוֹן֒ וַיֹּֽאמְרוּ֙ אֶל־הַמֶּ֔לֶךְ הִנֵּה־רֹ֣אשׁ אִֽישׁ־בֹּ֗שֶׁת בֶּן־שָׁאוּל֙ אֹֽיִבְךָ֔ אֲשֶׁ֥ר בִּקֵּ֖שׁ אֶת־נַפְשֶׁ֑ךָ וַיִּתֵּ֣ן יְ֠הֹוָ֠ה לַאדֹנִ֨י הַמֶּ֤לֶךְ נְקָמוֹת֙ הַיּ֣וֹם הַזֶּ֔ה מִשָּׁא֖וּל וּמִזַּרְעֽוֹ׃"
+   },
+   {
+    "n": "4:9",
+    "text": "And David answered Rechab and Baanah his brother, the sons of Rimmon the Beerothite, and said unto them: ‘As the LORD liveth, who hath redeemed my soul out of all adversity,",
+    "original": "וַיַּ֨עַן דָּוִ֜ד אֶת־רֵכָ֣ב׀ וְאֶת־בַּעֲנָ֣ה אָחִ֗יו בְּנֵ֛י רִמּ֥וֹן הַבְּאֵרֹתִ֖י וַיֹּ֣אמֶר לָהֶ֑ם חַי־יְהֹוָ֕ה אֲשֶׁר־פָּדָ֥ה אֶת־נַפְשִׁ֖י מִכׇּל־צָרָֽה׃"
+   },
+   {
+    "n": "4:10",
+    "text": "when one told me, saying: Behold, Saul is dead, and he was in his own eyes as though he brought good tidings, I took hold of him, and slew him in Ziklag, instead of giving a reward for his tidings.",
+    "original": "כִּ֣י הַמַּגִּיד֩ לִ֨י לֵאמֹ֜ר הִנֵּה־מֵ֣ת שָׁא֗וּל וְהֽוּא־הָיָ֤ה כִמְבַשֵּׂר֙ בְּעֵינָ֔יו וָאֹחֲזָ֣ה ב֔וֹ וָאֶהְרְגֵ֖הוּ בְּצִֽקְלָ֑ג אֲשֶׁ֥ר לְתִתִּי־ל֖וֹ בְּשֹׂרָֽה׃"
+   },
+   {
+    "n": "4:11",
+    "text": "How much more, when wicked men have slain a righteous person in his own house upon his bed, shall I not now require his blood of your hand, and take you away from the earth?’",
+    "original": "אַ֞ף כִּֽי־אֲנָשִׁ֣ים רְשָׁעִ֗ים הָרְג֧וּ אֶת־אִישׁ־צַדִּ֛יק בְּבֵית֖וֹ עַל־מִשְׁכָּב֑וֹ וְעַתָּ֗ה הֲל֨וֹא אֲבַקֵּ֤שׁ אֶת־דָּמוֹ֙ מִיֶּדְכֶ֔ם וּבִעַרְתִּ֥י אֶתְכֶ֖ם מִן־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "4:12",
+    "text": "And David commanded his young men, and they slew them, and cut off their hands and their feet, and hanged them up beside the pool in Hebron. But they took the head of Ish-bosheth, and buried it in the grave of Abner in Hebron.",
+    "original": "וַיְצַו֩ דָּוִ֨ד אֶת־הַנְּעָרִ֜ים וַיַּהַרְג֗וּם וַֽיְקַצְּצ֤וּ אֶת־יְדֵיהֶם֙ וְאֶת־רַגְלֵיהֶ֔ם וַיִּתְל֥וּ עַל־הַבְּרֵכָ֖ה בְּחֶבְר֑וֹן וְאֵ֨ת רֹ֤אשׁ אִֽישׁ־בֹּ֙שֶׁת֙ לָקָ֔חוּ וַיִּקְבְּר֥וּ בְקֶבֶר־אַבְנֵ֖ר בְּחֶבְרֽוֹן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "2sam|2 Sam 4:4": {
   "lines": [
    {
     "n": "4:4",
     "text": "Now Jonathan, Saul’s son, had a son that was lame of his feet. He was five years old when the tidings came of Saul and Jonathan out of Jezreel, and his nurse took him up, and fled; and it came to pass, as she made haste to flee, that he fell, and became lame. And his name was Mephibosheth.",
     "original": "וְלִיהֽוֹנָתָן֙ בֶּן־שָׁא֔וּל בֵּ֖ן נְכֵ֣ה רַגְלָ֑יִם בֶּן־חָמֵ֣שׁ שָׁנִ֣ים הָיָ֡ה בְּבֹ֣א שְׁמֻעַת֩ שָׁא֨וּל וִיהוֹנָתָ֜ן מִֽיִּזְרְעֶ֗אל וַתִּשָּׂאֵ֤הוּ אֹֽמַנְתּוֹ֙ וַתָּנֹ֔ס וַיְהִ֞י בְּחׇפְזָ֥הּ לָנ֛וּס וַיִּפֹּ֥ל וַיִּפָּסֵ֖חַ וּשְׁמ֥וֹ מְפִיבֹֽשֶׁת׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 4:5-7": {
+  "lines": [
+   {
+    "n": "4:5",
+    "text": "And the sons of Rimmon the Beerothite, Rechab and Baanah, went, and came about the heat of the day to the house of Ish-bosheth, as he took his rest at noon.",
+    "original": "וַיֵּ֨לְכ֜וּ בְּנֵֽי־רִמּ֤וֹן הַבְּאֵֽרֹתִי֙ רֵכָ֣ב וּבַעֲנָ֔ה וַיָּבֹ֙אוּ֙ כְּחֹ֣ם הַיּ֔וֹם אֶל־בֵּ֖ית אִ֣ישׁ בֹּ֑שֶׁת וְה֣וּא שֹׁכֵ֔ב אֵ֖ת מִשְׁכַּ֥ב הַֽצׇּהֳרָֽיִם׃"
+   },
+   {
+    "n": "4:6",
+    "text": "And they came thither into the midst of the house, as though they would have fetched wheat; and they smote him in the groin; and Rechab and Baanah his brother escaped.",
+    "original": "וְ֠הֵ֠נָּה בָּ֜אוּ עַד־תּ֤וֹךְ הַבַּ֙יִת֙ לֹקְחֵ֣י חִטִּ֔ים וַיַּכֻּ֖הוּ אֶל־הַחֹ֑מֶשׁ וְרֵכָ֛ב וּבַעֲנָ֥ה אָחִ֖יו נִמְלָֽטוּ׃"
+   },
+   {
+    "n": "4:7",
+    "text": "Now when they came into the house, as he lay on his bed in his bed-chamber, they smote him, and slew him, and beheaded him, and took his head, and went by the way of the Arabah all night.",
+    "original": "וַיָּבֹ֣אוּ הַבַּ֗יִת וְהֽוּא־שֹׁכֵ֤ב עַל־מִטָּתוֹ֙ בַּחֲדַ֣ר מִשְׁכָּב֔וֹ וַיַּכֻּ֙הוּ֙ וַיְמִתֻ֔הוּ וַיָּסִ֖ירוּ אֶת־רֹאשׁ֑וֹ וַיִּקְחוּ֙ אֶת־רֹאשׁ֔וֹ וַיֵּ֥לְכ֛וּ דֶּ֥רֶךְ הָעֲרָבָ֖ה כׇּל־הַלָּֽיְלָה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 4:9-12": {
+  "lines": [
+   {
+    "n": "4:9",
+    "text": "And David answered Rechab and Baanah his brother, the sons of Rimmon the Beerothite, and said unto them: ‘As the LORD liveth, who hath redeemed my soul out of all adversity,",
+    "original": "וַיַּ֨עַן דָּוִ֜ד אֶת־רֵכָ֣ב׀ וְאֶת־בַּעֲנָ֣ה אָחִ֗יו בְּנֵ֛י רִמּ֥וֹן הַבְּאֵרֹתִ֖י וַיֹּ֣אמֶר לָהֶ֑ם חַי־יְהֹוָ֕ה אֲשֶׁר־פָּדָ֥ה אֶת־נַפְשִׁ֖י מִכׇּל־צָרָֽה׃"
+   },
+   {
+    "n": "4:10",
+    "text": "when one told me, saying: Behold, Saul is dead, and he was in his own eyes as though he brought good tidings, I took hold of him, and slew him in Ziklag, instead of giving a reward for his tidings.",
+    "original": "כִּ֣י הַמַּגִּיד֩ לִ֨י לֵאמֹ֜ר הִנֵּה־מֵ֣ת שָׁא֗וּל וְהֽוּא־הָיָ֤ה כִמְבַשֵּׂר֙ בְּעֵינָ֔יו וָאֹחֲזָ֣ה ב֔וֹ וָאֶהְרְגֵ֖הוּ בְּצִֽקְלָ֑ג אֲשֶׁ֥ר לְתִתִּי־ל֖וֹ בְּשֹׂרָֽה׃"
+   },
+   {
+    "n": "4:11",
+    "text": "How much more, when wicked men have slain a righteous person in his own house upon his bed, shall I not now require his blood of your hand, and take you away from the earth?’",
+    "original": "אַ֞ף כִּֽי־אֲנָשִׁ֣ים רְשָׁעִ֗ים הָרְג֧וּ אֶת־אִישׁ־צַדִּ֛יק בְּבֵית֖וֹ עַל־מִשְׁכָּב֑וֹ וְעַתָּ֗ה הֲל֨וֹא אֲבַקֵּ֤שׁ אֶת־דָּמוֹ֙ מִיֶּדְכֶ֔ם וּבִעַרְתִּ֥י אֶתְכֶ֖ם מִן־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "4:12",
+    "text": "And David commanded his young men, and they slew them, and cut off their hands and their feet, and hanged them up beside the pool in Hebron. But they took the head of Ish-bosheth, and buried it in the grave of Abner in Hebron.",
+    "original": "וַיְצַו֩ דָּוִ֨ד אֶת־הַנְּעָרִ֜ים וַיַּהַרְג֗וּם וַֽיְקַצְּצ֤וּ אֶת־יְדֵיהֶם֙ וְאֶת־רַגְלֵיהֶ֔ם וַיִּתְל֥וּ עַל־הַבְּרֵכָ֖ה בְּחֶבְר֑וֹן וְאֵ֨ת רֹ֤אשׁ אִֽישׁ־בֹּ֙שֶׁת֙ לָקָ֔חוּ וַיִּקְבְּר֥וּ בְקֶבֶר־אַבְנֵ֖ר בְּחֶבְרֽוֹן׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -7994,6 +9904,46 @@
     "n": "8:17",
     "text": "and Zadok the son of Ahitub, and Ahimelech the son of Abiathar, were priests; and Seraiah was scribe;",
     "original": "וְצָד֧וֹק בֶּן־אֲחִיט֛וּב וַאֲחִימֶ֥לֶךְ בֶּן־אֶבְיָתָ֖ר כֹּהֲנִ֑ים וּשְׂרָיָ֖ה סוֹפֵֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 9:1-7": {
+  "lines": [
+   {
+    "n": "9:1",
+    "text": "And David said: ‘Is there yet any that is left of the house of Saul, that I may show him kindness for Jonathan’s sake?’",
+    "original": "וַיֹּ֣אמֶר דָּוִ֔ד הֲכִ֣י יֶשׁ־ע֔וֹד אֲשֶׁ֥ר נוֹתַ֖ר לְבֵ֣ית שָׁא֑וּל וְאֶעֱשֶׂ֤ה עִמּוֹ֙ חֶ֔סֶד בַּעֲב֖וּר יְהוֹנָתָֽן׃"
+   },
+   {
+    "n": "9:2",
+    "text": "Now there was of the house of Saul a servant whose name was Ziba, and they called him unto David; and the king said unto him: ‘Art thou Ziba?’ And he said: ‘Thy servant is he.’",
+    "original": "וּלְבֵ֨ית שָׁא֥וּל עֶ֙בֶד֙ וּשְׁמ֣וֹ צִיבָ֔א וַיִּקְרְאוּ־ל֖וֹ אֶל־דָּוִ֑ד וַיֹּ֨אמֶר הַמֶּ֧לֶךְ אֵלָ֛יו הַאַתָּ֥ה צִיבָ֖א וַיֹּ֥אמֶר עַבְדֶּֽךָ׃"
+   },
+   {
+    "n": "9:3",
+    "text": "And the king said: ‘Is there not yet any of the house of Saul, that I may show the kindness of God unto him?’ And Ziba said unto the king: ‘Jonathan hath yet a son, who is lame on his feet.’",
+    "original": "וַיֹּ֣אמֶר הַמֶּ֗לֶךְ הַאֶ֨פֶס ע֥וֹד אִישׁ֙ לְבֵ֣ית שָׁא֔וּל וְאֶעֱשֶׂ֥ה עִמּ֖וֹ חֶ֣סֶד אֱלֹהִ֑ים וַיֹּ֤אמֶר צִיבָא֙ אֶל־הַמֶּ֔לֶךְ ע֛וֹד בֵּ֥ן לִיהוֹנָתָ֖ן נְכֵ֥ה רַגְלָֽיִם׃"
+   },
+   {
+    "n": "9:4",
+    "text": "And the king said unto him: ‘Where is he?’ And Ziba said unto the king: ‘Behold, he is in the house of Machir the son of Ammiel, in Lo-debar.’",
+    "original": "וַיֹּֽאמֶר־ל֥וֹ הַמֶּ֖לֶךְ אֵיפֹ֣ה ה֑וּא וַיֹּ֤אמֶר צִיבָא֙ אֶל־הַמֶּ֔לֶךְ הִנֵּה־ה֗וּא בֵּ֛ית מָכִ֥יר בֶּן־עַמִּיאֵ֖ל בְּל֥וֹ דְבָֽר׃"
+   },
+   {
+    "n": "9:5",
+    "text": "Then king David sent, and fetched him out of the house of Machir the son of Ammiel, from Lo-debar.",
+    "original": "וַיִּשְׁלַ֖ח הַמֶּ֣לֶךְ דָּוִ֑ד וַיִּקָּחֵ֗הוּ מִבֵּ֛ית מָכִ֥יר בֶּן־עַמִּיאֵ֖ל מִלּ֥וֹ דְבָֽר׃"
+   },
+   {
+    "n": "9:6",
+    "text": "And Mephibosheth, the son of Jonathan, the son of Saul, came unto David, and fell on his face, and prostrated himself. And David said: ‘Mephibosheth! ’ And he answered: ‘Behold thy servant! ’",
+    "original": "וַ֠יָּבֹ֠א מְפִיבֹ֨שֶׁת בֶּן־יְהוֹנָתָ֤ן בֶּן־שָׁאוּל֙ אֶל־דָּוִ֔ד וַיִּפֹּ֥ל עַל־פָּנָ֖יו וַיִּשְׁתָּ֑חוּ וַיֹּ֤אמֶר דָּוִד֙ מְפִיבֹ֔שֶׁת וַיֹּ֖אמֶר הִנֵּ֥ה עַבְדֶּֽךָ׃"
+   },
+   {
+    "n": "9:7",
+    "text": "And David said unto him: ‘Fear not; for I will surely show thee kindness for Jonathan thy father’s sake, and will restore thee all the land of Saul thy father; and thou shalt eat bread at my table continually.’",
+    "original": "וַיֹּ֩אמֶר֩ ל֨וֹ דָוִ֜ד אַל־תִּירָ֗א כִּ֣י עָשֹׂה֩ אֶעֱשֶׂ֨ה עִמְּךָ֥ חֶ֙סֶד֙ בַּֽעֲבוּר֙ יְהוֹנָתָ֣ן אָבִ֔יךָ וַהֲשִׁבֹתִ֣י לְךָ֔ אֶֽת־כׇּל־שְׂדֵ֖ה שָׁא֣וּל אָבִ֑יךָ וְאַתָּ֗ה תֹּ֥אכַל לֶ֛חֶם עַל־שֻׁלְחָנִ֖י תָּמִֽיד׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -8644,6 +10594,21 @@
     "n": "17:6",
     "text": "At the mouth of two witnesses, or three witnesses, shall he that is to die be put to death; at the mouth of one witness he shall not be put to death.",
     "original": "עַל־פִּ֣י׀ שְׁנַ֣יִם עֵדִ֗ים א֛וֹ שְׁלֹשָׁ֥ה עֵדִ֖ים יוּמַ֣ת הַמֵּ֑ת לֹ֣א יוּמַ֔ת עַל־פִּ֖י עֵ֥ד אֶחָֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "deut|Deut 18:10-11": {
+  "lines": [
+   {
+    "n": "18:10",
+    "text": "There shall not be found among you any one that maketh his son or his daughter to pass through the fire, one that useth divination, a soothsayer, or an enchanter, or a sorcerer,",
+    "original": "לֹֽא־יִמָּצֵ֣א בְךָ֔ מַעֲבִ֥יר בְּנֽוֹ־וּבִתּ֖וֹ בָּאֵ֑שׁ קֹסֵ֣ם קְסָמִ֔ים מְעוֹנֵ֥ן וּמְנַחֵ֖שׁ וּמְכַשֵּֽׁף׃"
+   },
+   {
+    "n": "18:11",
+    "text": "or a charmer, or one that consulteth a ghost or a familiar spirit, or a necromancer.",
+    "original": "וְחֹבֵ֖ר חָ֑בֶר וְשֹׁאֵ֥ל אוֹב֙ וְיִדְּעֹנִ֔י וְדֹרֵ֖שׁ אֶל־הַמֵּתִֽים׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -18038,6 +20003,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 35:11": {
+  "lines": [
+   {
+    "n": "35:11",
+    "text": "And God said unto him: ‘I am God Almighty. Be fruitful and multiply; a nation and a company of nations shall be of thee, and kings shall come out of thy loins;",
+    "original": "וַיֹּ֩אמֶר֩ ל֨וֹ אֱלֹהִ֜ים אֲנִ֨י אֵ֤ל שַׁדַּי֙ פְּרֵ֣ה וּרְבֵ֔ה גּ֛וֹי וּקְהַ֥ל גּוֹיִ֖ם יִהְיֶ֣ה מִמֶּ֑ךָּ וּמְלָכִ֖ים מֵחֲלָצֶ֥יךָ יֵצֵֽאוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 35:16-19": {
   "lines": [
    {
@@ -18289,6 +20264,16 @@
     "n": "37:4",
     "text": "And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him.",
     "original": "וַיִּרְא֣וּ אֶחָ֗יו כִּֽי־אֹת֞וֹ אָהַ֤ב אֲבִיהֶם֙ מִכׇּל־אֶחָ֔יו וַֽיִּשְׂנְא֖וּ אֹת֑וֹ וְלֹ֥א יָכְל֖וּ דַּבְּר֥וֹ לְשָׁלֹֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 37:35": {
+  "lines": [
+   {
+    "n": "37:35",
+    "text": "And all his sons and all his daughters rose up to comfort him; but he refused to be comforted; and he said: ‘Nay, but I will go down to the grave to my son mourning.’ And his father wept for him.",
+    "original": "וַיָּקֻ֩מוּ֩ כׇל־בָּנָ֨יו וְכׇל־בְּנֹתָ֜יו לְנַחֲמ֗וֹ וַיְמָאֵן֙ לְהִתְנַחֵ֔ם וַיֹּ֕אמֶר כִּֽי־אֵרֵ֧ד אֶל־בְּנִ֛י אָבֵ֖ל שְׁאֹ֑לָה וַיֵּ֥בְךְּ אֹת֖וֹ אָבִֽיו׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -21409,6 +23394,15 @@
   ],
   "edition": "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
  },
+ "genesis-rabbah|34:13": {
+  "lines": [
+   {
+    "text": "“Every crawling creature that lives shall be yours to eat; like green vegetation, I have given you everything” (Genesis 9:3). “But flesh with its life, its blood, you shall not eat” (Genesis 9:4). “Every crawling creature that lives…but flesh with its life, its blood [you shall not eat]” – Rabbi Yosei bar Aivu in the name of Rabbi Yoḥanan: Adam the first man, for whom the consumption of meat for pleasure was not permitted, was not warned regarding a limb taken from a living animal, but the descendants of Noah, for whom the consumption of meat for pleasure was permitted, were warned regarding a limb taken from a living animal. “But I will demand your blood of your lives; from every beast I will demand it, and from man; from every man for his brother, I will demand the life of man” (Genesis 9:5). “But [akh] [I will demand your blood of your lives]” – to include one who strangles himself. One might think that this applies [even] to cases like Saul? The verse states akh.is an exclusionary term, which teaches that there are circumstances when it is permitted for one to take his life. One might think that this applies [even] to cases like Ḥananya, Mishael, and Azarya? The verse states akh. “From every beast” – this refers to one who makes his fellow man available to a wild beast to kill him. “From every man for his brother” – this refers to one who hires others to kill his fellow man. Another interpretation, “from every beast I will demand it” – these are the four kingdoms. “From man [adam], from every man for his brother” – this is Esau, as it is written: “Deliver me, please, from the hand of my brother, from the hand of Esau” (Genesis 32:12). “I will demand the life of man” – these are Israel, as it is stated: “You are My flock” (Ezekiel 34:17); “Flock of My pasture, you are man” (Ezekiel 34:31).",
+    "original": "כָּל רֶמֶשׂ אֲשֶׁר הוּא חַי, אַךְ בָּשָׂר בְּנַפְשׁוֹ דָּמוֹ (בראשית ט, ג ד), רַבִּי יוֹסֵי בַּר אַיְּבוּ בְּשֵׁם רַבִּי יוֹחָנָן אָדָם הָרִאשׁוֹן שֶׁלֹא הֻתַּר לִבְשַׂר תַּאֲוָה לֹא הֻזְהַר עַל אֵבָר מִן הֶחָי, אֲבָל בְּנֵי נֹחַ שֶׁהֻתְּרוּ לִבְשַׂר תַּאֲוָה הֻזְהֲרוּ עַל אֵבָר מִן הֶחָי. (בראשית ט, ד): אַךְ לְהָבִיא אֶת הַחוֹנֵק עַצְמוֹ, יָכוֹל כְּשָׁאוּל, תַּלְמוּד לוֹמַר אַךְ יָכוֹל כַּחֲנַנְיָה מִישָׁאֵל וַעֲזַרְיָה, תַּלְמוּד לוֹמַר אַךְ. (בראשית ט, ה): מִיַּד כָּל חַיָּה, זֶה הַמּוֹסֵר אֶת חֲבֵרוֹ לְחַיָּה לְהָרְגוֹ. (בראשית ט, ה): מִיַּד אִישׁ אָחִיו, זֶה הַשֹּׂוֹכֵר אֶת אֲחֵרִים לַהֲרֹג אֶת חֲבֵרוֹ. דָּבָר אַחֵר, מִיַּד כָּל חַיָּה אֶדְרְשֶׁנּוּ, אֵלּוּ אַרְבַּע מַלְכֻיּוֹת. מִיַּד הָאָדָם מִיַּד אִישׁ אָחִיו, זֶה עֵשָׂו, דִּכְתִיב (בראשית לב, יב): הַצִּילֵנִי נָא מִיַּד אָחִי מִיַּד עֵשָׂו. אֶדְרשׁ אֶת נֶפֶשׁ הָאָדָם, אֵלּוּ יִשְׂרָאֵל, שֶׁנֶּאֱמַר (יחזקאל לד, יז): וְאַתֵּנָה צֹאנִי (יחזקאל לד, לא): צֹאן מַרְעִיתִי אָדָם אַתֶּם."
+   }
+  ],
+  "edition": "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
+ },
  "genesis-rabbah|36:7": {
   "lines": [
    {
@@ -23393,6 +25387,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "isa|Isa 29:4": {
+  "lines": [
+   {
+    "n": "29:4",
+    "text": "And brought down thou shalt speak out of the ground, And thy speech shall be low out of the dust; And thy voice shall be as of a ghost out of the ground, And thy speech shall chirp out of the dust.",
+    "original": "וְשָׁפַלְתְּ֙ מֵאֶ֣רֶץ תְּדַבֵּ֔רִי וּמֵעָפָ֖ר תִּשַּׁ֣ח אִמְרָתֵ֑ךְ וְֽ֠הָיָ֠ה כְּא֤וֹב מֵאֶ֙רֶץ֙ קוֹלֵ֔ךְ וּמֵעָפָ֖ר אִמְרָתֵ֥ךְ תְּצַפְצֵֽף׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "isa|Isa 43:16-19": {
   "lines": [
    {
@@ -23459,6 +25463,16 @@
     "n": "6:1",
     "text": "In the year that king Uzziah died I saw the Lord sitting upon a throne high and lifted up, and His train filled the temple.",
     "original": "בִּשְׁנַת־מוֹת֙ הַמֶּ֣לֶךְ עֻזִּיָּ֔הוּ וָאֶרְאֶ֧ה אֶת־אֲדֹנָ֛י יֹשֵׁ֥ב עַל־כִּסֵּ֖א רָ֣ם וְנִשָּׂ֑א וְשׁוּלָ֖יו מְלֵאִ֥ים אֶת־הַהֵיכָֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "isa|Isa 8:19": {
+  "lines": [
+   {
+    "n": "8:19",
+    "text": "And when they shall say unto you: ‘Seek unto the ghosts and the familiar spirits, that chirp and that mutter; should not a people seek unto their God? on behalf of the living unto the dead",
+    "original": "וְכִֽי־יֹאמְר֣וּ אֲלֵיכֶ֗ם דִּרְשׁ֤וּ אֶל־הָֽאֹבוֹת֙ וְאֶל־הַיִּדְּעֹנִ֔ים הַֽמְצַפְצְפִ֖ים וְהַמַּהְגִּ֑ים הֲלוֹא־עַם֙ אֶל־אֱלֹהָ֣יו יִדְרֹ֔שׁ בְּעַ֥ד הַחַיִּ֖ים אֶל־הַמֵּתִֽים׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -23707,6 +25721,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "josh|Josh 10:13": {
+  "lines": [
+   {
+    "n": "10:13",
+    "text": "And the sun stood still, and the moon stayed, Until the nation had avenged themselves of their enemies. Is not this written in the book of Jashar? And the sun stayed in the midst of heaven, and hasted not to go down about a whole day.",
+    "original": "וַיִּדֹּ֨ם הַשֶּׁ֜מֶשׁ וְיָרֵ֣חַ עָמָ֗ד עַד־יִקֹּ֥ם גּוֹי֙ אֹֽיְבָ֔יו הֲלֹא־הִ֥יא כְתוּבָ֖ה עַל־סֵ֣פֶר הַיָּשָׁ֑ר וַיַּעֲמֹ֤ד הַשֶּׁ֙מֶשׁ֙ בַּחֲצִ֣י הַשָּׁמַ֔יִם וְלֹא־אָ֥ץ לָב֖וֹא כְּי֥וֹם תָּמִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "josh|Josh 11:10": {
   "lines": [
    {
@@ -23748,6 +25772,16 @@
     "n": "11:19",
     "text": "There was not a city that made peace with the children of Israel, save the Hivites the inhabitants of Gibeon; they took all in battle.",
     "original": "לֹא־הָיְתָ֣ה עִ֗יר אֲשֶׁ֤ר הִשְׁלִ֙ימָה֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל בִּלְתִּ֥י הַחִוִּ֖י יֹשְׁבֵ֣י גִבְע֑וֹן אֶת־הַכֹּ֖ל לָקְח֥וּ בַמִּלְחָמָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 17:11": {
+  "lines": [
+   {
+    "n": "17:11",
+    "text": "And Manasseh had in Issachar and in Asher Beth-shean and its towns, and Ibleam and its towns, and the inhabitants of Dor and its towns, and the inhabitants of En-dor and its towns, and the inhabitants of Taanach and its towns, and the inhabitants of Megiddo and its towns, even the three regions.",
+    "original": "וַיְהִ֨י לִמְנַשֶּׁ֜ה בְּיִשָּׂשכָ֣ר וּבְאָשֵׁ֗ר בֵּית־שְׁאָ֣ן וּ֠בְנוֹתֶ֠יהָ וְיִבְלְעָ֨ם וּבְנוֹתֶ֜יהָ וְֽאֶת־יֹשְׁבֵ֧י דֹ֣אר וּבְנוֹתֶ֗יהָ וְיֹשְׁבֵ֤י עֵֽין־דֹּר֙ וּבְנוֹתֶ֔יהָ וְיֹשְׁבֵ֤י תַעְנַךְ֙ וּבְנֹתֶ֔יהָ וְיֹשְׁבֵ֥י מְגִדּ֖וֹ וּבְנוֹתֶ֑יהָ שְׁלֹ֖שֶׁת הַנָּֽפֶת׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -24043,6 +26077,21 @@
     "n": "4:19",
     "text": "And the people came up out of the Jordan on the tenth day of the first month, and encamped in Gilgal, on the east border of Jericho.",
     "original": "וְהָעָ֗ם עָלוּ֙ מִן־הַיַּרְדֵּ֔ן בֶּעָשׂ֖וֹר לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַֽיַּחֲנוּ֙ בַּגִּלְגָּ֔ל בִּקְצֵ֖ה מִזְרַ֥ח יְרִיחֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 4:19-20": {
+  "lines": [
+   {
+    "n": "4:19",
+    "text": "And the people came up out of the Jordan on the tenth day of the first month, and encamped in Gilgal, on the east border of Jericho.",
+    "original": "וְהָעָ֗ם עָלוּ֙ מִן־הַיַּרְדֵּ֔ן בֶּעָשׂ֖וֹר לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַֽיַּחֲנוּ֙ בַּגִּלְגָּ֔ל בִּקְצֵ֖ה מִזְרַ֥ח יְרִיחֽוֹ׃"
+   },
+   {
+    "n": "4:20",
+    "text": "And those twelve stones, which they took out of the Jordan, did Joshua set up in Gilgal.",
+    "original": "וְאֵת֩ שְׁתֵּ֨ים עֶשְׂרֵ֤ה הָֽאֲבָנִים֙ הָאֵ֔לֶּה אֲשֶׁ֥ר לָקְח֖וּ מִן־הַיַּרְדֵּ֑ן הֵקִ֥ים יְהוֹשֻׁ֖עַ בַּגִּלְגָּֽל׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -26294,6 +28343,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "lev|Lev 19:31": {
+  "lines": [
+   {
+    "n": "19:31",
+    "text": "Turn ye not unto the ghosts, nor unto familiar spirits; seek them not out, to be defiled by them: I am the LORD your God.",
+    "original": "אַל־תִּפְנ֤וּ אֶל־הָאֹבֹת֙ וְאֶל־הַיִּדְּעֹנִ֔ים אַל־תְּבַקְשׁ֖וּ לְטׇמְאָ֣ה בָהֶ֑ם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "lev|Lev 19:9-10": {
   "lines": [
    {
@@ -26305,6 +28364,16 @@
     "n": "19:10",
     "text": "And thou shalt not glean thy vineyard, neither shalt thou gather the fallen fruit of thy vineyard; thou shalt leave them for the poor and for the stranger: I am the LORD your God.",
     "original": "וְכַרְמְךָ֙ לֹ֣א תְעוֹלֵ֔ל וּפֶ֥רֶט כַּרְמְךָ֖ לֹ֣א תְלַקֵּ֑ט לֶֽעָנִ֤י וְלַגֵּר֙ תַּעֲזֹ֣ב אֹתָ֔ם אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "lev|Lev 20:27": {
+  "lines": [
+   {
+    "n": "20:27",
+    "text": "A man also or a woman that divineth by a ghost or a familiar spirit, shall surely be put to death; they shall stone them with stones; their blood shall be upon them.",
+    "original": "וְאִ֣ישׁ אֽוֹ־אִשָּׁ֗ה כִּי־יִהְיֶ֨ה בָהֶ֥ם א֛וֹב א֥וֹ יִדְּעֹנִ֖י מ֣וֹת יוּמָ֑תוּ בָּאֶ֛בֶן יִרְגְּמ֥וּ אֹתָ֖ם דְּמֵיהֶ֥ם בָּֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -32297,6 +34366,15 @@
   ],
   "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
  },
+ "rashi|I Samuel 31:12": {
+  "lines": [
+   {
+    "text": "And burned them there. [Targum renders,] \"And they burned for them as they burn for the kings there.\" As we learned: We perform the burning [ritual] at [the burial of] kings, and it is not [considered] an Amorite custom.",
+    "original": "וַיִּשְׂרְפוּ אוֹתָם שָׁם. תַּרְגּוּם: ״וּקְלוֹ עֲלֵיהוֹן כְּמָא דְקָלָן עַל מַלְכַיָּא״ תַּמָּן, כִּדְתְנַן (עבודה זרה יא א) שׂוֹרְפִין עַל הַמְּלָכִים וְלֹא מִדַּרְכֵי הָאֱמוֹרִי:"
+   }
+  ],
+  "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
+ },
  "rashi|I Samuel 4:12": {
   "lines": [
    {
@@ -32333,6 +34411,33 @@
    {
     "text": "Seventy men, fifty thousand men. Targum Yonoson renders, 'And He killed of the elders of the people seventy men, and of the community fifty thousand men.' Our Rabbis, however said, 'Seventy men, each of whom was equal to fifty thousand, or fifty thousand men each of whom was equal to the seventy of Sanhedrin.'",
     "original": "שִׁבְעִים אִישׁ חֲמִשִּׁים אֶלֶף אִישׁ. תִּרְגֵּם יוֹנָתָן: ״וּקְטַל בְּסָבֵי עַמָּא שִׁבְעִין גַּבְרָא, וּבְקַהֲלָא חַמְשִׁין אַלְפֵי גַּבְרָא״. וְרַבּוֹתֵינוּ אָמְרוּ (סוטה לה ב): שִׁבְעִים אִישׁ, שֶׁכָּל אֶחָד הָיָה שָׁקוּל כַּחֲמִשִּׁים אֶלֶף, אוֹ חֲמִשִּׁים אֶלֶף אִישׁ, שֶׁכָּל אֶחָד שָׁקוּל כְּשִׁבְעִים סַנְהֶדְרִין:"
+   }
+  ],
+  "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
+ },
+ "rashi|II Samuel 1:10": {
+  "lines": [
+   {
+    "text": "And the bracelet that was on his arm. The tefilin that was on his arm.",
+    "original": "וְאֶצְעָדָה אֲשֶׁר עַל זְרֹעוֹ. (תרגום:) ״וְטוֹטַפְתָּא דְעַל דְּרָעֵיהּ״:"
+   }
+  ],
+  "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
+ },
+ "rashi|II Samuel 1:2": {
+  "lines": [
+   {
+    "text": "Behold a man came from the camp. The Pesikta brings an opinion that this man is Doeig, but the explanation is indefensible in my heart.",
+    "original": "וְהִנֵּה אִישׁ בָּא מִן הַמַּחֲנֶה. יֵשׁ בַּפְּסִקְתָּא שֶׁזֶּה דּוֹאֵג וְאֵינוֹ מְיֻשָּׁב עַל לִבִּי:"
+   }
+  ],
+  "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
+ },
+ "rashi|II Samuel 2:8": {
+  "lines": [
+   {
+    "text": "Took Ish Boshes. He extrapolated from a verse that two kings were destined to come from Binyomin. Because the Holy One, blessed is He told Yakov, \"Kings will come forth from you,\" and [by this time] all of his children had been born except for Binyomin.",
+    "original": "לָקַח אֶת אִישׁ בֹּשֶׁת. מִקְרָא הָיָה דוֹרֵשׁ שֶׁעֲתִידִין שְׁנֵי מְלָכִים לַעֲמוֹד מִבִּנְיָמִן, שֶׁאָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְיַעֲקֹב (בראשית לה:יב) ״וּמְלָכִים מֵחֲלָצֶיךָ יֵצֵאוּ״, וּכְבָר נוֹלְדוּ כָּל בָּנָיו חוּץ מִבִּנְיָמִין:"
    }
   ],
   "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
@@ -32768,6 +34873,27 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Avodah Zarah 25a:11-14": {
+  "lines": [
+   {
+    "text": "The Gemara cites another exposition with regard to the book of Yashar. It is written: “And said: To teach the sons of Judah the bow. Behold, it is written in the book of Yashar” (II Samuel 1:18). The Gemara again asks: What is the book of Yashar? Rabbi Ḥiyya bar Abba says that Rabbi Yoḥanan says: This is the book of Abraham, Isaac, and Jacob, who were called righteous [yesharim], as it is written with regard to them: “Let me die the death of the righteous [yesharim] and let my end be like his” (Numbers 23:10).",
+    "original": "כְּתִיב ״וַיֹּאמֶר לְלַמֵּד בְּנֵי יְהוּדָה קָשֶׁת הִנֵּה כְתוּבָה עַל סֵפֶר הַיָּשָׁר״, מַאי ״סֵפֶר הַיָּשָׁר״? אָמַר רַבִּי חִיָּיא בַּר אַבָּא אָמַר רַבִּי יוֹחָנָן: זֶה סֵפֶר אַבְרָהָם יִצְחָק וְיַעֲקֹב, שֶׁנִּקְרְאוּ ״יְשָׁרִים״, דִּכְתִיב בְּהוּ ״תָּמֹת נַפְשִׁי מוֹת יְשָׁרִים וּתְהִי אַחֲרִיתִי כָּמוֹהוּ״."
+   },
+   {
+    "text": "The Gemara further analyzes the verse in Samuel: And where is it alluded to in Genesis that Judah must be taught to use the bow? The verse states: “Judah, your brothers shall praise you; your hand shall be on the nape of your enemies” (Genesis 49:8). The Gemara explains: What is the form of warfare that requires one’s hand to be held opposite the nape? You must say that this is referring to the use of a bow. This is the referent of the verse in Samuel.",
+    "original": "וְהֵיכָא רְמִיזָא? ״יְהוּדָה אַתָּה יוֹדוּךָ אַחֶיךָ יָדְךָ בְּעֹרֶף אֹיְבֶיךָ״, וְאֵיזוֹ הִיא מִלְחָמָה שֶׁצְּרִיכָה יָד כְּנֶגֶד עוֹרֶף? הֱוֵי אוֹמֵר: זוֹ קֶשֶׁת."
+   },
+   {
+    "text": "The Gemara cites a different interpretation: Rabbi Elazar says that the book of Yashar is the book of Deuteronomy. And why did they call it the book of Yashar? As it is written: “And you shall do that which is right [yashar] and good in the sight of the Lord” (Deuteronomy 6:18). And where is it alluded to in Deuteronomy that Judah must be taught to use the bow? The verse states: “And this for Judah, and he said: Hear, Lord, the voice of Judah, and bring him in unto his people; his hands shall contend for him” (Deuteronomy 33:7). What is the form of warfare that requires the use of two hands? You must say that this is referring to the use of a bow. This is the referent of the verse in Samuel.",
+    "original": "רַבִּי אֶלְעָזָר אוֹמֵר: זֶה סֵפֶר מִשְׁנֵה תּוֹרָה, וְאַמַּאי קָרוּ לֵיהּ ״סֵפֶר הַיָּשָׁר״? דִּכְתִיב: ״וְעָשִׂיתָ הַיָּשָׁר וְהַטּוֹב בְּעֵינֵי ה׳״. וְהֵיכָא רְמִיזָא? ״יָדָיו רַב לוֹ״, וְאֵיזוֹ הִיא מִלְחָמָה שֶׁצְּרִיכָה שְׁתֵּי יָדַיִם? הֱוֵי אוֹמֵר: זוֹ קֶשֶׁת."
+   },
+   {
+    "text": "The Gemara provides yet another explanation: Rabbi Shmuel bar Naḥmani says that the book of Yashar is the book of Judges. And why did they call it the book of Yashar? As it is written: “In those days there was no king in Israel; every man did that which was right [yashar] in his own eyes” (Judges 17:6). And where is it alluded to in Judges that Judah must be taught to use the bow? The verse states: “Only that the generations of the children of Israel might know, to teach them war” (Judges 3:2). What is the form of warfare that requires teaching? You must say that this is referring to the use of a bow. This is the referent of the verse in Samuel.",
+    "original": "רַבִּי שְׁמוּאֵל בַּר נַחְמָנִי אָמַר: זֶה סֵפֶר שׁוֹפְטִים, וְאַמַּאי קָרוּ לֵיהּ ״סֵפֶר הַיָּשָׁר״? דִּכְתִיב: ״בַּיָּמִים הָהֵם אֵין מֶלֶךְ בְּיִשְׂרָאֵל אִישׁ הַיָּשָׁר בְּעֵינָיו יַעֲשֶׂה״, וְהֵיכָא רְמִיזָא? ״לְמַעַן דַּעַת דֹּרוֹת בְּנֵי יִשְׂרָאֵל לְלַמְּדָם מִלְחָמָה״, וְאֵיזוֹ הִיא מִלְחָמָה שֶׁצְּרִיכָה לִימּוּד? הֱוֵי אוֹמֵר: זוֹ קֶשֶׁת."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Avodah Zarah 41b:4": {
   "lines": [
    {
@@ -32931,6 +35057,58 @@
    {
     "text": "MISHNA: One may not intermingle produce bought from one supplier with other produce, even if he intermingles new produce with other new produce and ostensibly the buyer suffers no loss from his doing so.",
     "original": "מַתְנִי׳ אֵין מְעָרְבִין פֵּירוֹת בְּפֵירוֹת, אֲפִילּוּ חֲדָשִׁים בַּחֲדָשִׁים."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 12b:10-13": {
+  "lines": [
+   {
+    "text": "However this proof is rejected: Perhaps a community is different, as a community is forgiven more easily than an individual. Rather, proof that an individual ashamed of his actions is forgiven for his transgressions is cited from here, when King Saul consulted Samuel by means of a necromancer before his final war with the Philistines: “And Samuel said to Saul, why have you angered me to bring me up? And Saul said, I am very pained, and the Philistines are waging war against me, and God has removed Himself from me and answers me no more, neither by the hands of the prophets nor by dreams. And I call to you to tell me what to do” (I Samuel 28:15). Saul says that he consulted prophets and dreams, but he did not say that he consulted the Urim VeTummim.",
+    "original": "דִּילְמָא צִבּוּר שָׁאנֵי. אֶלָּא מֵהָכָא: ״וַיֹּאמֶר שְׁמוּאֵל אֶל שָׁאוּל לָמָּה הִרְגַּזְתַּנִי לְהַעֲלוֹת אֹתִי וַיֹּאמֶר שָׁאוּל צַר לִי מְאֹד וּפְלִשְׁתִּים נִלְחָמִים בִּי וַה׳ סָר מֵעָלַי וְלֹא עָנָנִי עוֹד גַּם בְּיַד הַנְּבִיאִים גַּם בַּחֲלֹמוֹת וָאֶקְרָאֶה לְךָ לְהוֹדִיעֵנִי מָה אֶעֱשֶׂה״. וְאִילּוּ ״אוּרִים וְתֻמִּים״ לָא קָאָמַר."
+   },
+   {
+    "text": "The reason for this is because he killed all the residents of Nov, the city of priests, and because of this transgression Saul was ashamed to consult the Urim VeTummim, which was accomplished by means of a priest.",
+    "original": "מִשּׁוּם דְּקַטְלֵיהּ לְנוֹב עִיר הַכֹּהֲנִים."
+   },
+   {
+    "text": "The Gemara concludes: And from where is it derived that Saul was pardoned by God in the heavens for his transgressions? As it is stated: “And Samuel said to Saul: Tomorrow you and your sons will be with me” (I Samuel 28:19). And Rabbi Yoḥanan said: With me does not only mean that they will die, but also means, in a statement that contains an aspect of consolation, that they will be in my company among the righteous in heaven, as Saul was pardoned for his transgressions.",
+    "original": "וּמִנַּיִן דְּאַחִילוּ לֵיהּ מִן שְׁמַיָּא — שֶׁנֶּאֱמַר: ״וַיֹּאמֶר שְׁמוּאֵל אֶל שָׁאוּל (מָחָר) [וּמָחָר] אַתָּה וּבָנֶיךָ עִמִּי״, וְאָמַר רַבִּי יוֹחָנָן ״עִמִּי״ — בִּמְחִיצָתִי."
+   },
+   {
+    "text": "And the Rabbis say that proof that Saul was pardoned is derived from here, from what the Gibeonites said to David: “Let seven men of his sons be given to us and we will hang them up unto the Lord in the Giva of Saul, the chosen of the Lord” (II Samuel 21:6). Certainly the Gibeonites, who were furious at Saul, would not refer to him as the chosen of the Lord. Therefore, this phrase must be understood as having been spoken by a Divine Voice that emerged and said the chosen of the Lord, because Saul had been pardoned for his transgressions and included among the completely righteous. The Gemara returns to the primary focus of the chapter, the recitation of Shema.",
+    "original": "וְרַבָּנַן אָמְרִי, מֵהָכָא: ״וְהוֹקַעְנוּם לַה׳ בְּגִבְעַת שָׁאוּל בְּחִיר ה׳״. יָצְתָה בַּת קוֹל וְאָמְרָה ״בְּחִיר ה׳״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 12b:11": {
+  "lines": [
+   {
+    "text": "The reason for this is because he killed all the residents of Nov, the city of priests, and because of this transgression Saul was ashamed to consult the Urim VeTummim, which was accomplished by means of a priest.",
+    "original": "מִשּׁוּם דְּקַטְלֵיהּ לְנוֹב עִיר הַכֹּהֲנִים."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 12b:12": {
+  "lines": [
+   {
+    "text": "The Gemara concludes: And from where is it derived that Saul was pardoned by God in the heavens for his transgressions? As it is stated: “And Samuel said to Saul: Tomorrow you and your sons will be with me” (I Samuel 28:19). And Rabbi Yoḥanan said: With me does not only mean that they will die, but also means, in a statement that contains an aspect of consolation, that they will be in my company among the righteous in heaven, as Saul was pardoned for his transgressions.",
+    "original": "וּמִנַּיִן דְּאַחִילוּ לֵיהּ מִן שְׁמַיָּא — שֶׁנֶּאֱמַר: ״וַיֹּאמֶר שְׁמוּאֵל אֶל שָׁאוּל (מָחָר) [וּמָחָר] אַתָּה וּבָנֶיךָ עִמִּי״, וְאָמַר רַבִּי יוֹחָנָן ״עִמִּי״ — בִּמְחִיצָתִי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 12b:12-13": {
+  "lines": [
+   {
+    "text": "The Gemara concludes: And from where is it derived that Saul was pardoned by God in the heavens for his transgressions? As it is stated: “And Samuel said to Saul: Tomorrow you and your sons will be with me” (I Samuel 28:19). And Rabbi Yoḥanan said: With me does not only mean that they will die, but also means, in a statement that contains an aspect of consolation, that they will be in my company among the righteous in heaven, as Saul was pardoned for his transgressions.",
+    "original": "וּמִנַּיִן דְּאַחִילוּ לֵיהּ מִן שְׁמַיָּא — שֶׁנֶּאֱמַר: ״וַיֹּאמֶר שְׁמוּאֵל אֶל שָׁאוּל (מָחָר) [וּמָחָר] אַתָּה וּבָנֶיךָ עִמִּי״, וְאָמַר רַבִּי יוֹחָנָן ״עִמִּי״ — בִּמְחִיצָתִי."
+   },
+   {
+    "text": "And the Rabbis say that proof that Saul was pardoned is derived from here, from what the Gibeonites said to David: “Let seven men of his sons be given to us and we will hang them up unto the Lord in the Giva of Saul, the chosen of the Lord” (II Samuel 21:6). Certainly the Gibeonites, who were furious at Saul, would not refer to him as the chosen of the Lord. Therefore, this phrase must be understood as having been spoken by a Divine Voice that emerged and said the chosen of the Lord, because Saul had been pardoned for his transgressions and included among the completely righteous. The Gemara returns to the primary focus of the chapter, the recitation of Shema.",
+    "original": "וְרַבָּנַן אָמְרִי, מֵהָכָא: ״וְהוֹקַעְנוּם לַה׳ בְּגִבְעַת שָׁאוּל בְּחִיר ה׳״. יָצְתָה בַּת קוֹל וְאָמְרָה ״בְּחִיר ה׳״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -33195,6 +35373,19 @@
    {
     "text": "Additional proof that these two chapters comprise a single portion is cited from what Rabbi Shmuel bar Naḥmani said that Rabbi Yoḥanan said:",
     "original": "דְּאָמַר רַבִּי שְׁמוּאֵל בַּר נַחְמָנִי אָמַר רַבִּי יוֹחָנָן:"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Chagigah 4b:8-9": {
+  "lines": [
+   {
+    "text": "The Gemara similarly relates: When Rabbi Elazar reached this verse, he cried: “And his brethren could not answer him, for they were affrighted at his presence” (Genesis 45:3). He said, in explanation of his emotional reaction: If the rebuke of a man of flesh and blood was such that the brothers were unable to respond, when it comes to the rebuke of the Holy One, Blessed be He, all the more so. When Rabbi Elazar reached this verse, he cried: “And Samuel said to Saul: Why have you disquieted me, to bring me up” (I Samuel 28:15). He said: If Samuel the righteous was afraid of judgment when he was raised by necromancy, as he thought he was being summoned for a Divine judgment, all the more so that we should be afraid.",
+    "original": "רַבִּי אֶלְעָזָר כִּי מָטֵי לְהַאי קְרָא, בָּכֵי: ״וְלֹא יָכְלוּ אֶחָיו לַעֲנוֹת אֹתוֹ כִּי נִבְהֲלוּ מִפָּנָיו״, וּמָה תּוֹכֵחָה שֶׁל בָּשָׂר וָדָם כָּךְ, תּוֹכֵחָה שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא — עַל אַחַת כַּמָּה וְכַמָּה. רַבִּי אֶלְעָזָר כִּי מָטֵי לְהַאי קְרָא, בָּכֵי: ״וַיֹּאמֶר שְׁמוּאֵל אֶל שָׁאוּל לָמָּה הִרְגַּזְתַּנִי לְהַעֲלוֹת אוֹתִי״, וּמָה שְׁמוּאֵל הַצַּדִּיק הָיָה מִתְיָירֵא מִן הַדִּין, אָנוּ — עַל אַחַת כַּמָּה וְכַמָּה!"
+   },
+   {
+    "text": "The Gemara asks: In the case of Samuel, what is it that he feared? As it is written: “And the woman said to Saul, I see a godlike being coming up [olim] out of the earth” (I Samuel 28:13). “Olim,” in the plural form, indicates that there were two of them. One of them was Samuel, but the other, who was he? The Gemara explains that Samuel went and brought Moses with him. He said to Moses: Perhaps, Heaven forbid, I was summoned for judgment by God; stand with me and testify on my behalf that there is nothing that you wrote in the Torah that I did not fulfill.",
+    "original": "שְׁמוּאֵל מַאי הִיא — דִּכְתִיב: ״וַתֹּאמֶר הָאִשָּׁה אֶל שָׁאוּל אֱלֹהִים רָאִיתִי עוֹלִים״. ״עוֹלִים״ — תְּרֵי מַשְׁמַע: חַד שְׁמוּאֵל, וְאִידָּךְ — דַּאֲזַל שְׁמוּאֵל וְאַתְיֵיהּ לְמֹשֶׁה בַּהֲדֵיהּ. אֲמַר לֵיהּ: דִּלְמָא חַס וְשָׁלוֹם לְדִינָא מִתְבְּעֵינָא, קוּם בַּהֲדַאי, דְּלֵיכָּא מִילְּתָא דִּכְתַבְתְּ בְּאוֹרָיְיתָא דְּלָא קַיֵּימְתַּיהּ."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -34127,11 +36318,37 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Sanhedrin 20a:11-12": {
+  "lines": [
+   {
+    "text": "The Gemara explains how each Sage understands the verse: The one who says he did not protest explains that this is what the verse is saying: As “your hands were not bound, nor your feet put into fetters,” what is the reason you did not protest against Saul? Therefore, since you could have protested but did not, then “as a man falls before the children of iniquity, so did you fall.” And the one who says he protested and was not answered explains that this is what the verse is saying: David wondered: “Should Abner die as a churl dies? Your hands were not bound, nor your feet put into fetters,” since you protested at the right time. Since that is the case, what is the reason that “as a man falls before the children of iniquity, so did you fall”?",
+    "original": "מַאן דְּאָמַר לָא מִיחָה, הָכִי קָאָמַר: ״יָדֶיךָ לֹא אֲסֻרוֹת וְרַגְלֶיךָ לֹא לִנְחֻשְׁתַּיִם הוּגָּשׁוּ״, מַאי טַעְמָא לָא מַחֵית? ״כִּנְפוֹל לִפְנֵי בְנֵי עַוְלָה נָפָלְתָּ״. וּמַאן דְּאָמַר מִיחָה וְלֹא נַעֲנָה, אַתְמוֹהֵי מַתְמַהּ: ״הַכְּמוֹת נָבָל יָמוּת״? ״יָדֶיךָ לֹא אֲסוּרוֹת וְרַגְלֶיךָ לֹא לִנְחֻשְׁתַּיִם״, מִכְּדֵי מַחוֹיֵי מַחֵית, מַאי טַעְמָא ״כִּנְפוֹל לִפְנֵי בְנֵי עַוְלָה נָפָלְתָּ״?"
+   },
+   {
+    "text": "The Gemara asks: According to the one who says that Abner protested, what is the reason he was punished with this death? Rav Naḥman, son of Rabbi Yitzḥak, says: It is because he delayed the kingdom of the house of David two and a half years, by supporting the kingdom of Ish-bosheth, the son of Saul, for this period of time.",
+    "original": "לְמַאן דְּאָמַר מִיחָה, מַאי טַעְמָא אִיעֲנַשׁ? אָמַר רַב נַחְמָן בְּרַבִּי יִצְחָק: שֶׁשִּׁהָא מַלְכוּת בֵּית דָּוִד שְׁתֵּי שָׁנִים וּמֶחֱצָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Sanhedrin 20a:2": {
   "lines": [
    {
     "text": "Rabbi Yoḥanan says: What is the meaning of that which is written: “Many daughters have done valiantly, but you excel above them all” (Proverbs 31:29)? “Many daughters have done valiantly”; this is a reference to Joseph and Boaz. “But you excel above them all”; this is a reference to Palti, son of Laish, who exceeded Joseph and Boaz in restraint, as discussed above.",
     "original": "אָמַר רַבִּי יוֹחָנָן: מַאי דִּכְתִיב ״רַבּוֹת בָּנוֹת עָשׂוּ חָיִל וְאַתְּ עָלִית עַל כֻּלָּנָה״? ״רַבּוֹת בָּנוֹת עָשׂוּ חָיִל״ – זֶה יוֹסֵף וּבוֹעַז. ״וְאַתְּ עָלִית עַל כֻּלָּנָה״ – זֶה פַּלְטִי בֶּן לַיִשׁ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sanhedrin 20a:9-10": {
+  "lines": [
+   {
+    "text": "Rava interpreted a verse homiletically: What is the meaning of that which is written: “And all the people came to comfort David” (II Samuel 3:35)? It is written: “To destroy [lehakhrot],” and we read: “To comfort [lehavrot],” meaning, in the beginning they wanted to destroy him, as they suspected him of ordering Abner’s assassination, and ultimately, when they saw that he was truly mourning, they decided to comfort him.",
+    "original": "דָּרֵשׁ רָבָא, מַאי דִּכְתִיב: ״וַיָּבֹא כׇל הָעָם לְהַבְרוֹת אֶת דָּוִד״? כְּתִיב ״לְהַכְרוֹת״, וְקָרֵינַן ״לְהַבְרוֹת״. בַּתְּחִלָּה לְהַכְרוֹתוֹ, וּלְבַסּוֹף לְהַבְרוֹתוֹ."
+   },
+   {
+    "text": "Rav Yehuda says that Rav says: For what reason was Abner punished by being killed? It is because he should have protested to Saul about the killing of the priests of Nob (see I Samuel 22:17–19), but he did not protest. Rabbi Yitzḥak says: He did protest, so that is not the reason for his death, but he was not answered. And both of these Sages interpreted one verse: “And the king lamented for Abner, and said: Should Abner die as a churl dies? Your hands were not bound, nor your feet put into fetters; as a man falls before the children of iniquity, so did you fall” (II Samuel 3:33–34).",
+    "original": "אָמַר רַב יְהוּדָה אָמַר רַב: מִפְּנֵי מָה נֶעֱנַשׁ אַבְנֵר? מִפְּנֵי שֶׁהָיָה לוֹ לְמַחוֹת בְּשָׁאוּל וְלֹא מִיחָה. רַבִּי יִצְחָק אָמַר: מִיחָה וְלֹא נַעֲנָה. וּשְׁנֵיהֶן מִקְרָא אֶחָד דָּרְשׁוּ: ״וַיְקֹנֵן הַמֶּלֶךְ אֶל אַבְנֵר וַיֹּאמַר הַכְּמוֹת נָבָל יָמוּת אַבְנֵר יָדֶיךָ לֹא אֲסֻרוֹת וְרַגְלֶיךָ לֹא לִנְחֻשְׁתַּיִם הֻגָּשׁוּ״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -35143,6 +37360,23 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Yevamot 78b:19-21": {
+  "lines": [
+   {
+    "text": "The verse continues: “And the Lord said: It is for Saul, and for his bloody house, because he put to death the Gibeonites” (II Samuel 21:1). The Gemara explains: “For Saul” means that the Jewish people were punished because he was not eulogized properly. “And for his bloody house” is “because he put to death the Gibeonites.” The Gemara is puzzled by this explanation: Now, where do we find that Saul put to death the Gibeonites? The Gemara clarifies: Rather, because he killed the people of Nob, the city of priests, who would provide the Gibeonites with water and food in exchange for their services, the verse ascribes to him as if he himself had killed them.",
+    "original": "״וַיֹּאמֶר ה׳ אֶל שָׁאוּל וְאֶל בֵּית הַדָּמִים עַל אֲשֶׁר הֵמִית הַגִּבְעוֹנִים״. ״אֶל שָׁאוּל״ — שֶׁלֹּא נִסְפַּד כַּהֲלָכָה, ״וְאֶל בֵּית הַדָּמִים״ — ״עַל אֲשֶׁר הֵמִית הַגִּבְעוֹנִים״. וְכִי הֵיכָן מָצִינוּ בְּשָׁאוּל שֶׁהֵמִית הַגִּבְעוֹנִים? אֶלָּא מִתּוֹךְ שֶׁהָרַג נוֹב עִיר הַכֹּהֲנִים שֶׁהָיוּ מַסְפִּיקִין לָהֶם מַיִם וּמָזוֹן, מַעֲלֶה עָלָיו הַכָּתוּב כְּאִילּוּ הֲרָגָן."
+   },
+   {
+    "text": "The Gemara questions this understanding: On one hand, God demands retribution because Saul was not eulogized properly, while on the other hand, He demands retribution because Saul himself put to death the Gibeonites. The Gemara answers: Yes, this is how it should be. As Reish Lakish said: What is the meaning of that which is written: “Seek the Lord, all the humble of the earth, that have executed [pa’alu] His justice” (Zephaniah 2:3)? Where mention is made of the justice to be carried out against a person, his good deeds [pa’alo] should be mentioned there as well.",
+    "original": "קָא תָבַע אֶל שָׁאוּל שֶׁלֹּא נִסְפַּד כַּהֲלָכָה, וְקָא תָבַע עַל אֲשֶׁר הֵמִית הַגִּבְעוֹנִים?! אִין, דְּאָמַר רֵישׁ לָקִישׁ: מַאי דִּכְתִיב: ״בַּקְּשׁוּ אֶת ה׳ כׇּל עַנְוֵי אֶרֶץ אֲשֶׁר מִשְׁפָּטוֹ פָּעָלוּ״, בַּאֲשֶׁר מִשְׁפָּטוֹ — שָׁם פׇּעֳלוֹ."
+   },
+   {
+    "text": "David said: With regard to the eulogy for Saul, there have already passed",
+    "original": "אָמַר דָּוִד: שָׁאוּל, נְפַקוּ לְהוּ"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Yoma 22b:10": {
   "lines": [
    {
@@ -35167,6 +37401,15 @@
     "text": "§ The Gemara continues its discussion of Saul and David. It is written: “Saul was one year old when he began to reign” (I Samuel 13:1), which cannot be understood literally, as Saul was appointed king when he was a young man. Rav Huna said: The verse means that when he began to reign he was like a one-year–old, in that he had never tasted the taste of sin but was wholly innocent and upright.",
     "original": "״בֶּן שָׁנָה שָׁאוּל בְּמׇלְכוֹ״, אָמַר רַב הוּנָא: כְּבֶן שָׁנָה, שֶׁלֹּא טָעַם טַעַם חֵטְא."
    },
+   {
+    "text": "Rav Naḥman bar Yitzḥak strongly objects to this interpretation of the verse, saying: You could just as well say that he was like a one-year-old in that he was always filthy with mud and excrement. Rav Naḥman was shown a frightful dream that night, and he understood it as a punishment for having disparaged Saul. He said: I humbly submit myself to you, O bones of Saul, son of Kish, and beg your forgiveness. But once again he was shown a frightful dream, and he understood that he had not shown enough deference in his first apology. He therefore said this time: I humbly submit myself to you, O bones of Saul, son of Kish, king of Israel, and beg your forgiveness. Subsequently, the nightmares ceased.",
+    "original": "מַתְקֵיף לַהּ רַב נַחְמָן בַּר יִצְחָק: וְאֵימָא ״כְּבֶן שָׁנָה״, שֶׁמְּלוּכְלָךְ בְּטִיט וּבְצוֹאָה? אַחְוִיאוּ לֵיהּ לְרַב נַחְמָן סִיּוּטָא בְּחֶלְמֵיהּ. אָמַר: נַעֲנֵיתִי לָכֶם עַצְמוֹת שָׁאוּל בֶּן קִישׁ. הֲדַר חֲזָא סִיּוּטָא בְּחֶלְמֵיהּ. אָמַר: נַעֲנֵיתִי לָכֶם עַצְמוֹת שָׁאוּל בֶּן קִישׁ מֶלֶךְ יִשְׂרָאֵל."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Yoma 22b:18": {
+  "lines": [
    {
     "text": "Rav Naḥman bar Yitzḥak strongly objects to this interpretation of the verse, saying: You could just as well say that he was like a one-year-old in that he was always filthy with mud and excrement. Rav Naḥman was shown a frightful dream that night, and he understood it as a punishment for having disparaged Saul. He said: I humbly submit myself to you, O bones of Saul, son of Kish, and beg your forgiveness. But once again he was shown a frightful dream, and he understood that he had not shown enough deference in his first apology. He therefore said this time: I humbly submit myself to you, O bones of Saul, son of Kish, king of Israel, and beg your forgiveness. Subsequently, the nightmares ceased.",
     "original": "מַתְקֵיף לַהּ רַב נַחְמָן בַּר יִצְחָק: וְאֵימָא ״כְּבֶן שָׁנָה״, שֶׁמְּלוּכְלָךְ בְּטִיט וּבְצוֹאָה? אַחְוִיאוּ לֵיהּ לְרַב נַחְמָן סִיּוּטָא בְּחֶלְמֵיהּ. אָמַר: נַעֲנֵיתִי לָכֶם עַצְמוֹת שָׁאוּל בֶּן קִישׁ. הֲדַר חֲזָא סִיּוּטָא בְּחֶלְמֵיהּ. אָמַר: נַעֲנֵיתִי לָכֶם עַצְמוֹת שָׁאוּל בֶּן קִישׁ מֶלֶךְ יִשְׂרָאֵל."

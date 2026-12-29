@@ -279,3 +279,9 @@
 - { term: "Ahimelech", match: ["Ahimelech"], text: "The chief priest at the town of Nob. He gave David bread and Goliath’s sword." }
 - { term: "Teraphim", match: ["teraphim"], text: "The Hebrew word for figures kept in a house, probably images of gods or of ancestors." }
 - { term: "Talut", match: ["Talut"], text: "The name of King Saul in the Qur’an and in Islamic stories." }
+- { term: "Odysseus", match: ["Odysseus"], text: "The hero of the Odyssey, a Greek poem of about 700 BCE. He needs ten years to get home from the war at Troy." }
+- { term: "Eustathius", match: ["Eustathius"], text: "The bishop of Antioch, now in Turkey, in the early 300s CE. He wrote a book against the sermon that Origen, an earlier Christian teacher, gave about the woman of Endor." }
+- { term: "Tertullian", match: ["Tertullian"], text: "A Christian writer in Carthage, in North Africa, who wrote about 200 CE. He was one of the first Christians to write in Latin." }
+- { term: "Ben Sira", match: ["Ben Sira"], text: "A Jewish teacher in Jerusalem about 180 BCE. His book of advice is in Catholic and Orthodox Bibles." }
+- { term: "Asahel", match: ["Asahel"], text: "A brother of Joab, David’s commander. He was a very fast runner, and died chasing Abner." }
+- { term: "Eshbaal", match: ["Eshbaal"], text: "Probably the real name of the son of Saul who is called Ish-bosheth in the books of Samuel." }

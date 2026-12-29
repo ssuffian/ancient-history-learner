@@ -629,6 +629,100 @@ about:
     about: "A block of limestone found in 1961 at Caesarea, on the coast of Israel. Part of its Latin writing is lost. What is left names Pontius Pilate as prefect, or governor, of Judea."
   "george-1992":
     about: "A book by Andrew George, a scholar of ancient Iraq, on the clay tablets that describe the city of Babylon and its temples."
+  "geo-news":
+    about: "A Pakistani news report, based on a press release from the Bohra community."
+  "haci-bektas-institute":
+    about: "A Turkish university institute describes the prayers and fasts of the Alevis."
+  "joslyn-siemiatkoski-2019":
+    about: "A short article by a historian who teaches Christian ministers about anti-Jewish ideas in church services."
+  "nostra-aetate":
+    about: "The Catholic Church’s statement on other religions, which rejects blaming Jews for the death of Jesus."
+  "bede-reckoning":
+    about: "A book about calendars by an English monk, and the only old text that names the goddess Eostre."
+  "ismaili-gnosis":
+    about: "An article by Ismaili Muslims that explains their own community’s teaching on fasting."
+  "wikishia":
+    about: "An online encyclopedia that explains Shia Islam from the inside."
+  "druze-council":
+    about: "The official council of the Druze in Lebanon explains what the feast means to them."
+  "druze-worldwide":
+    about: "A Druze writer explains the feast for Druze who live abroad."
+  "ynet-2026":
+    about: "A news article in which a historian explains how Muslims came to name Ishmael."
+  "rothblatt-lighting":
+    about: "An essay on why some Jewish homes light one Hanukkah lamp and others light many."
+  "huc-yemen-hanukkah":
+    about: "A college library’s description of a Yemenite prayer book copied in 1646."
+  "blue-thread-hanukkah":
+    about: "An article on a website about Karaite Jews, written by one of them."
+  "encyclopedia-northeast-africa":
+    about: "An encyclopedia article on the religion of the Jews of Ethiopia."
+  "beneimikra":
+    about: "A Karaite writer's explanation of the Karaite calendar."
+  "jewish-virtual-library":
+    about: "A free online copy of articles from a large encyclopedia of Jewish life and history."
+  "jimena":
+    about: "A Jewish organization's guides to how Jews of the Middle East and North Africa keep each holiday."
+  "karaites-org":
+    about: "An account by the Karaite community of its own holidays, mostly as they were kept in Egypt."
+  "my-jewish-learning":
+    about: "A large website that explains Jewish holidays and beliefs."
+  "schechter-meron":
+    about: "A historian's short history of the yearly gathering at a rabbi's tomb in the Galilee."
+  "posen-library":
+    about: "A large online collection of Jewish texts and objects, with short notes by scholars."
+  "cojs":
+    about: "A website of ancient Jewish texts and finds, with translations and notes."
+  "shalom-passover":
+    about: "An article on the old Passover customs of Ethiopian Jews, by a rabbi and scholar from that community."
+  "comparing-purims":
+    about: "An article by a Karaite Jew on how his community keeps Purim."
+  "express-tribune":
+    about: "A newspaper report from Lahore on how the Bohra community kept Eid al-Fitr."
+  "fanack":
+    about: "An online guide to the religions of the Middle East, with a page on the Alevis."
+  "iyun-unetaneh-tokef":
+    about: "An article on the legend and the real age of a famous new year poem."
+  "nacoej-ethiopian-holidays":
+    about: "A teachers' guide to the holidays Ethiopian Jews kept in Ethiopia."
+  "thetorah-rosh-hashanah":
+    about: "Short essays by Bible scholars and rabbis on where the Jewish new year came from."
+  "encyclopedia-of-religion":
+    about: "A large encyclopedia in which scholars explain the religions of the world."
+  "ono-college":
+    about: "A lesson from an Israeli college on how Ethiopian Jews kept the Sabbath."
+  "oztorah":
+    about: "Short articles on Jewish customs by an Australian rabbi, who died in 2024."
+  "jewish-link":
+    about: "Columns on Jewish law and custom in an American Jewish newspaper."
+  "israel-national-news":
+    about: "A short news report on a synagogue that keeps Yemenite customs."
+  "soferim":
+    about: "A small rabbinic book of rules for writing scrolls and reading them aloud."
+  "encyclopaedia-judaica":
+    about: "A large standard encyclopedia of Jewish history, religion and life."
+  "peninei-halakha":
+    about: "A modern Orthodox guide to Jewish law and custom, written in Israel."
+  "sephardicu":
+    about: "A website that teaches the customs of Sephardi Jews."
+  "thetorah":
+    about: "A website where scholars write about the Torah and Jewish holidays for general readers."
+  "israelite-samaritans":
+    about: "A website where Samaritans explain their own beliefs and customs."
+  "zech":
+    about: "A book of the Hebrew Bible named for a prophet who spoke about 520 BCE."
+  "huji-beta-israel":
+    about: "Recordings of Ethiopian Jewish prayers, with notes by scholars."
+  "huji-melton":
+    about: "A short article on Ethiopian Jews and their Sukkot customs, from a university education program."
+  "jewish-dispatch-yemen":
+    about: "A rabbi's newspaper column on the customs of Yemenite Jews."
+  "open-siddur":
+    about: "A free library of Jewish prayers, with notes on where each one comes from."
+  "moment-tu-bishvat":
+    about: "A magazine article on the fruit meal of the Jewish mystics."
+  "reform-judaism":
+    about: "The website of the Reform movement, the largest liberal branch of Judaism in North America."
   "cassius-dio":
     about: "A history of Rome in Greek by a Roman senator, from about 220 CE. The part about the siege of Jerusalem survives only in a shortened form."
   "arch-of-titus":
@@ -3930,3 +4024,522 @@ passages:
   "bukhari|3356":
     note: "A one-line report: Abraham was circumcised at the age of eighty."
     link: "https://sunnah.com/bukhari:3356"
+  "bukhari|2002":
+    note: "Aisha, Muhammad’s wife, is reported to have said that his tribe fasted on Ashura before Islam, and that the fast became optional after Ramadan was commanded. Aisha is reported to have said that Muhammad’s tribe fasted on Ashura before Islam, and that this fast became optional when Ramadan was commanded."
+    link: "https://sunnah.com/bukhari:2002"
+  "bukhari|2004":
+    note: "Muhammad is reported to have found the Jews of Medina fasting on Ashura, because God saved Israel on that day, and to have fasted too."
+    link: "https://sunnah.com/bukhari:2004"
+  "jewish-encyclopedia|Ashura":
+    note: "Says that the fast and its name come from the Jewish Day of Atonement, and tells the report about the ninth day."
+    link: "https://www.jewishencyclopedia.com/articles/2007-ashura.html"
+  "wikipedia|Ashura":
+    note: "Describes the Sunni and Shia meanings of the day, the battle of Karbala, the link with Yom Kippur, and the attacks on mourners. Says that the Jewish and Muslim calendars moved apart when Muhammad, following the Qur’an, stopped the adding of extra months."
+    link: "https://en.wikipedia.org/wiki/Ashura"
+  "wikipedia|Ramadan":
+    note: "Says that the fast of Ramadan was commanded in 624, the second year after the move to Medina. Gives the meaning of the name, the year of the command, who is excused, the moving calendar, the days for Ali, and the debate about Lent."
+    link: "https://en.wikipedia.org/wiki/Ramadan"
+  "wikipedia|Mourning of Muharram":
+    note: "Tells the history of Shia mourning, from the women of Husayn’s family to the first processions in 963 and modern Iran."
+    link: "https://en.wikipedia.org/wiki/Mourning_of_Muharram"
+  "wikipedia|Arba'in pilgrimage":
+    note: "Describes the walk to Karbala forty days after Ashura, and how it grew after 2003."
+    link: "https://en.wikipedia.org/wiki/Arba%27in_pilgrimage"
+  "wikipedia|Tatbir":
+    note: "Explains the custom of drawing blood, and why a large part of the Shia clergy forbids it."
+    link: "https://en.wikipedia.org/wiki/Tatbir"
+  "wikipedia|Alevism":
+    note: "Describes the Alevi fast of twelve days, and the dish shared at the end of it."
+    link: "https://en.wikipedia.org/wiki/Alevism"
+  "geo-news|Bohra Muharram sermons, 2024":
+    note: "Reports the ten days of sermons by the leader of the Dawoodi Bohras in Karachi in July 2024."
+    link: "https://www.geo.tv/latest/553334-dawoodi-bohra-communitys-muharram-sermons-begin-with-syednas-address"
+  "haci-bektas-institute|Traditional Alevism":
+    note: "Describes how Alevis fast without water, meat or music for twelve days, and then share the dish called ashura. Describes the twelve-day Alevi fast in Muharram and its link to Husayn."
+    link: "https://hbvenstitu.nevsehir.edu.tr/en/traditional-alevism"
+  "wikipedia|Date of the birth of Jesus":
+    note: "Gives the early guesses at the date, the Roman calendar of 336, and both sides of the argument about the sun god."
+    link: "https://en.wikipedia.org/wiki/Date_of_the_birth_of_Jesus"
+  "wikipedia|Christmas":
+    note: "Traces how the feast spread, was banned and was revived, and which churches use which calendar."
+    link: "https://en.wikipedia.org/wiki/Christmas"
+  "wikipedia|Nativity scene":
+    note: "Tells of the scene that Francis of Assisi staged in 1223, and says that it was written down about 1260."
+    link: "https://en.wikipedia.org/wiki/Nativity_scene"
+  "wikipedia|Christmas tree":
+    note: "Says that the tree is first recorded among German Lutherans in the 1500s, with one in Strasbourg in 1539."
+    link: "https://en.wikipedia.org/wiki/Christmas_tree"
+  "wikipedia|Midnight Mass":
+    note: "Describes the night service that Egeria saw about 381, and the three Masses of Christmas Day."
+    link: "https://en.wikipedia.org/wiki/Midnight_Mass"
+  "wikipedia|Nativity Fast":
+    note: "Compares the forty-day fast of the eastern churches with the four weeks of Advent in the West."
+    link: "https://en.wikipedia.org/wiki/Nativity_Fast"
+  "wikipedia|Epiphany (holiday)":
+    note: "Explains that the Armenian church marks the birth and the baptism of Jesus together on 6 January."
+    link: "https://en.wikipedia.org/wiki/Epiphany_(holiday)"
+  "wikipedia|Ethiopian Christmas":
+    note: "Describes the 43-day fast, the night service and the date of 7 January."
+    link: "https://en.wikipedia.org/wiki/Ethiopian_Christmas"
+  "wikipedia|Nativity of Jesus":
+    note: "Sets the two birth stories side by side, and gives the range of views on how they fit."
+    link: "https://en.wikipedia.org/wiki/Nativity_of_Jesus"
+  "wikipedia|Easter":
+    note: "Covers the early argument over the day, the two calendars, and how eastern, western and Protestant churches keep the feast."
+    link: "https://en.wikipedia.org/wiki/Easter"
+  "wikipedia|First Council of Nicaea":
+    note: "Explains that the council separated Easter from the Jewish calendar but gave no detailed rule for the date."
+    link: "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
+  "wikipedia|Good Friday prayer for the Jews":
+    note: "Gives the wording of the prayer over the centuries, and the changes of 1959 and 1970."
+    link: "https://en.wikipedia.org/wiki/Good_Friday_prayer_for_the_Jews"
+  "joslyn-siemiatkoski-2019|Good Friday in the Middle Ages":
+    note: "A historian of Jewish and Christian relations describes the medieval service, the attacks on Jews and the changes since."
+    link: "https://www.juancole.com/2019/04/friday-dangerous-changed.html"
+  "wikipedia|Kishinev pogrom":
+    note: "Describes the lie in the newspaper, the attack that began on Easter Sunday, and the number of dead."
+    link: "https://en.wikipedia.org/wiki/Kishinev_pogrom"
+  "nostra-aetate|4":
+    note: "The Catholic bishops say that the death of Jesus cannot be charged against all Jews, then or now."
+    link: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
+  "wikipedia|Easter Vigil":
+    note: "Describes the Catholic night service and the twelve oldest readings, kept in an Armenian book."
+    link: "https://en.wikipedia.org/wiki/Easter_Vigil"
+  "wikipedia|Holy Fire":
+    note: "Describes the fire ceremony in Jerusalem, and what Orthodox believers say about it."
+    link: "https://en.wikipedia.org/wiki/Holy_Fire"
+  "wikipedia|Fasika":
+    note: "Describes the 55-day fast, the night service and the link to Isaac."
+    link: "https://en.wikipedia.org/wiki/Fasika"
+  "bede-reckoning|15":
+    note: "Bede says that April was named after a goddess, Eostre, and that the English kept the name for the Christian feast."
+    link: "https://tertullian.org/rpearse/bede_on_eostre.htm"
+  "wikipedia|Ēostre":
+    note: "Reviews the argument over whether the goddess was real, and the stones found in Germany in 1958."
+    link: "https://en.wikipedia.org/wiki/%C4%92ostre"
+  "wikipedia|Easter egg":
+    note: "Says that no evidence ties the eggs to a goddess, and that eggs were forbidden in the fast before Easter."
+    link: "https://en.wikipedia.org/wiki/Easter_egg"
+  "bukhari|1643":
+    note: "Muslims are reported to have asked whether they might walk between the two hills, since people had done it before Islam."
+    link: "https://sunnah.com/bukhari:1643"
+  "bukhari|1597":
+    note: "Umar is reported to have told the black stone that it was only a stone, and that he kissed it because Muhammad did."
+    link: "https://sunnah.com/bukhari:1597"
+  "wikipedia|Eid al-Adha":
+    note: "Tells the story as Muslims tell it, and explains how the meat is shared and why scholars differ about the duty."
+    link: "https://en.wikipedia.org/wiki/Eid_al-Adha"
+  "wikipedia|Hajj":
+    note: "Describes each step of the pilgrimage, its history from Muhammad to air travel, and the numbers of pilgrims and deaths."
+    link: "https://en.wikipedia.org/wiki/Hajj"
+  "wikipedia|Kaaba":
+    note: "Gives the traditions and debates about the shrine before Islam, and the theft of the black stone in 930."
+    link: "https://en.wikipedia.org/wiki/Kaaba"
+  "wikipedia|Day of Arafah":
+    note: "Describes the day before the feast: the prayer on the plain, the fast of those at home, and the Shia prayer of Husayn."
+    link: "https://en.wikipedia.org/wiki/Day_of_Arafah"
+  "wikipedia|Eid al-Ghadir":
+    note: "Explains the Shia feast on 18 Dhu al-Hijja and what Shia Muslims believe Muhammad said about Ali."
+    link: "https://en.wikipedia.org/wiki/Eid_al-Ghadir"
+  "wikipedia|Druze":
+    note: "Says that Eid al-Adha is the most important Druze feast, and that Druze are not bound by most religious rituals."
+    link: "https://en.wikipedia.org/wiki/Druze"
+  "wikishia|Tawaf al-Nisa'":
+    note: "Explains the extra walk round the Kaaba, which Shia law requires and Sunni law does not have."
+    link: "https://en.wikishia.net/view/Tawaf_al-Nisa'"
+  "ismaili-gnosis|Do Ismailis have to fast in Ramadan?":
+    note: "An Ismaili site says that the imam ended the duty of the Hajj in the early 1900s, and that inner meanings stay. An Ismaili site explains the Fatimid use of calculation, and why the fast from food is now a free choice for its community."
+    link: "https://ismailignosis.com/p/do-ismailis-have-to-fast-in-ramadan"
+  "druze-council|Al-Adha holiday":
+    note: "The Druze council of Lebanon explains the feast, the ten days before it, and the story of Abraham."
+    link: "https://mouwahidoundruze.gov.lb/maaref/1/58"
+  "druze-worldwide|Eid al-Adha":
+    note: "A Druze writer explains why this is the one religious feast, and what the pilgrimage means in Druze teaching."
+    link: "https://druzeworldwide.com/EidAlAdha.html"
+  "ynet-2026|Isaac or Ishmael?":
+    note: "The historian Uriel Simonsohn explains that many early Muslim traditions named Isaac, and that Ishmael became the main view later."
+    link: "https://www.ynetnews.com/jewish-world/article/bk00a5ag6gl"
+  "wikipedia|Hanukkah":
+    note: "Covers the likeness to Sukkot, the rules for lighting, Zionism, and the public lamps of the 1970s."
+    link: "https://en.wikipedia.org/wiki/Hanukkah"
+  "wikipedia|Dreidel":
+    note: "Says that the tale of hidden Torah study was first written down in 1890."
+    link: "https://en.wikipedia.org/wiki/Dreidel"
+  "golinkin-dreidel|The game before Hanukkah":
+    note: "A rabbi and scholar shows that the dreidel comes from a European betting game with a lettered top."
+    link: "https://www.myjewishlearning.com/article/the-origin-of-the-dreidel/"
+  "shulchan-arukh|Orach Chaim 671:2":
+    note: "Karo says one set of lights for the home, and Isserles adds that in his lands each person lights."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.671.2"
+  "rothblatt-lighting|One set or many":
+    note: "Traces why Ashkenazi and Sephardi homes light differently, and quotes the medieval rabbis."
+    link: "https://seforimblog.com/?p=4808"
+  "huc-yemen-hanukkah|The 1646 prayer book":
+    note: "A library describes its Yemenite prayer book, with the Scroll of Antiochus for all eight days."
+    link: "https://huc.edu/?p=20230"
+  "blue-thread-hanukkah|Karaite objections":
+    note: "A Karaite writer explains why his people did not keep Hanukkah, and readers say that some now do."
+    link: "https://abluethread.com/2015/12/14/are-the-historical-karaite-jewish-objections-to-hanukkah-still-relevant-today/"
+  "encyclopedia-northeast-africa|Holidays":
+    note: "Lists the holidays that Beta Israel kept, and those that they did not keep before the 1900s. Says that Beta Israel did not celebrate Purim but did keep the Fast of Esther."
+    link: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/judaism-judaism-northeast-africa"
+  "wikipedia|Beta Israel":
+    note: "Quotes a rabbi of the 1430s, who was told that these Jews had the Book of Esther but not Hanukkah. Quotes a rabbi of the 1430s, who was told that these Jews had the Book of Esther."
+    link: "https://en.wikipedia.org/wiki/Beta_Israel"
+  "wikipedia|Lag BaOmer":
+    note: "Gives the early mentions of the day, the printing mistake, the customs and the Zionist hero."
+    link: "https://en.wikipedia.org/wiki/Lag_BaOmer"
+  "jewish-virtual-library|Omer":
+    note: "An encyclopedia article on how little is known about the mourning season and the 33rd day."
+    link: "https://www.jewishvirtuallibrary.org/omer"
+  "jimena|Lag BaOmer":
+    note: "Describes the customs of Jews in Morocco, Tunisia, Libya and Yemen, and the song from Tripoli."
+    link: "https://www.jimena.org/lag-baomer"
+  "wikipedia|Tomb of Rabbi Shimon bar Yochai":
+    note: "Gives the history of the tomb at Meron, the pilgrimage and the disaster of 2021."
+    link: "https://en.wikipedia.org/wiki/Tomb_of_Rabbi_Shimon_bar_Yochai"
+  "wikipedia|Shimon bar Yochai":
+    note: "Explains why scholars do not think Rabbi Shimon wrote the Zohar."
+    link: "https://en.wikipedia.org/wiki/Shimon_bar_Yochai"
+  "schechter-meron|Lag B'Omer at Mt. Meron":
+    note: "A historian describes how the gathering at Meron grew and changed."
+    link: "https://schechter.edu/a-historical-treatise-on-the-lag-bomer-celebration-at-mt-meron/"
+  "shulchan-arukh|Orach Chaim 493:1-2":
+    note: "This law code gives the Sephardi custom of waiting for the 34th day and the Ashkenazi custom of the 33rd."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.493"
+  "beneimikra|The Jewish Calendar":
+    note: "A Karaite writer explains that Karaites do not keep Lag BaOmer. A Karaite writer explains that Karaites have one new year and do not keep the one for trees."
+    link: "https://beneimikra.com/2017/01/11/the-jewish-calendar/"
+  "karaites-org|Shavuot":
+    note: "Karaite Jews explain why their Shavuot always falls on a Sunday."
+    link: "https://karaites.org/karaite-customs-and-traditons/"
+  "my-jewish-learning|Lag Ba'omer":
+    note: "Explains the idea that the pupils died in the revolt against Rome."
+    link: "https://www.myjewishlearning.com/article/lag-baomer/"
+  "posen-library|Passover Letter from Elephantine":
+    note: "A translation of the torn letter of 419 or 418 BCE, with the two main ways that experts fill its gaps."
+    link: "https://www.posenlibrary.com/entry/passover-letter-elephantine"
+  "cojs|The Passover Papyrus from Elephantine":
+    note: "Says that the word Passover is not in the surviving pieces, and marks which words of the translation are guesses."
+    link: "https://cojs.org/The_Passover_Papyrus_from_Elephantine-_419_BCE/"
+  "wikipedia|Haggadah":
+    note: "How the text of the Seder grew, its oldest copies, and the separate versions of the Karaites and Samaritans."
+    link: "https://en.wikipedia.org/wiki/Haggadah"
+  "wikipedia|Blood libel":
+    note: "The history of the false charge that Jews killed Christian children, from Norwich in 1144 to modern times."
+    link: "https://en.wikipedia.org/wiki/Blood_libel"
+  "wikipedia|Passover Seder":
+    note: "The steps of the Seder, the Moroccan custom with the plate, and the Seders of 1969 and 1976."
+    link: "https://en.wikipedia.org/wiki/Passover_Seder"
+  "wikipedia|Passover":
+    note: "How long different groups keep the holiday, how Karaites set the date, and the theories about its beginnings."
+    link: "https://en.wikipedia.org/wiki/Passover"
+  "wikipedia|Kitniyot":
+    note: "When and where the custom of avoiding rice and beans began, and the reasons people have given for it."
+    link: "https://en.wikipedia.org/wiki/Kitniyot"
+  "shulchan-arukh|Orach Chaim 453:1":
+    note: "A law code of 1565 allows rice, and the note for Ashkenazi readers says their custom is to avoid it."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.453.1"
+  "shalom-passover|Passover in Ethiopia":
+    note: "A rabbi and scholar from the community describes the lamb, the altar and the reading from Exodus in Ethiopia. Explains that Ethiopian Jews counted the weeks from the last festival day of Passover."
+    link: "https://www.ynetnews.com/jewish-world/article/rjnfikdibl"
+  "wikipedia|Haymanot":
+    note: "Says that Ethiopian Jews did not have the Talmud, and lived by the Bible and other ancient books. Lists the Fast of Esther among the holy days of Beta Israel, on 11 to 13 Adar. Gives the festival calendar of Ethiopian Jews, with the harvest feast on 12 Sivan."
+    link: "https://en.wikipedia.org/wiki/Haymanot"
+  "wikipedia|Karaite Judaism":
+    note: "Describes the Karaite Passover meal, with no Seder plate and traditionally no wine. Explains why Karaites do not light Sabbath candles, and how the movement grew from the 700s. Says that Karaites use the four plants for the roof of the hut and do not shake them."
+    link: "https://en.wikipedia.org/wiki/Karaite_Judaism"
+  "wikipedia|Passover (Samaritan holiday)":
+    note: "Describes the sheep offering on Mount Gerizim and the meal at midnight."
+    link: "https://en.wikipedia.org/wiki/Passover_(Samaritan_holiday)"
+  "wikipedia|Samaritanism":
+    note: "Says that Samaritans still have high priests and still offer lambs at Passover, and set their dates in their own way. Describes the long prayers of the Samaritans at Shavuot and the festival week before it. Explains what Samaritans believe and which books they hold sacred."
+    link: "https://en.wikipedia.org/wiki/Samaritanism"
+  "wikipedia|Yom tov sheni shel galuyot":
+    note: "Explains why Jews outside Israel keep an extra festival day, and which movements stopped doing so."
+    link: "https://en.wikipedia.org/wiki/Yom_tov_sheni_shel_galuyot"
+  "wikipedia|Purim":
+    note: "Covers the views of historians, the burning of Haman’s figure, the noise, the masks and the day kept in Jerusalem."
+    link: "https://en.wikipedia.org/wiki/Purim"
+  "wikipedia|Book of Esther":
+    note: "Gives the likely date of the book, the Greek additions, and why most scholars call it a historical novel."
+    link: "https://en.wikipedia.org/wiki/Book_of_Esther"
+  "wikipedia|Fast of Esther":
+    note: "Explains that the fast is not in the Talmud, and that it does not recall Esther’s own three days."
+    link: "https://en.wikipedia.org/wiki/Fast_of_Esther"
+  "wikipedia|Purim spiel":
+    note: "Says that Purim plays were common among Ashkenazi Jews by the mid-1500s."
+    link: "https://en.wikipedia.org/wiki/Purim_spiel"
+  "shulchan-arukh|Orach Chaim 690:17":
+    note: "Says to spread out the scroll like a letter, and gives the reason for striking at Haman’s name."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.690.17"
+  "shulchan-arukh|Orach Chaim 692:1":
+    note: "Karo says one blessing at night only, and Isserles says that in his lands it is said by day too."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.692.1"
+  "shulchan-arukh|Orach Chaim 695:2":
+    note: "Quotes the rule about drinking, and the milder view of drinking a little more than usual and sleeping."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.695.2"
+  "shulchan-arukh|Orach Chaim 696:8":
+    note: "Allows masks on Purim because they are worn for joy, and names the ruling of Judah Minz."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.696.8"
+  "comparing-purims|Karaite and Rabbinic Purim":
+    note: "Explains how and why Karaites keep Purim on two days, and in a different month in leap years."
+    link: "https://www.thetorah.com/article/comparing-purims"
+  "bukhari|3":
+    note: "Aisha, Muhammad’s wife, is reported to have told how an angel came to him in the cave of Hira and told him to read."
+    link: "https://sunnah.com/bukhari:3"
+  "bukhari|2010":
+    note: "A witness tells how Umar gathered the people behind one reader for the night prayers of Ramadan."
+    link: "https://sunnah.com/bukhari:2010"
+  "wikipedia|Eid al-Fitr":
+    note: "Tells the report that Muhammad set up two feasts in Medina, and describes the prayer and the gift to the poor."
+    link: "https://en.wikipedia.org/wiki/Eid_al-Fitr"
+  "wikipedia|Tarawih":
+    note: "Describes the Sunni night prayers of Ramadan, how Umar organized them, and why Shia Muslims do not say them as a group."
+    link: "https://en.wikipedia.org/wiki/Tarawih"
+  "wikipedia|Fasting during Ramadan":
+    note: "Says that Sunnis break the fast at sunset, while Shia Muslims wait for full darkness and also mourn Ali on three days."
+    link: "https://en.wikipedia.org/wiki/Fasting_during_Ramadan"
+  "express-tribune|Bohras welcome Eid, 2014":
+    note: "Reports that the Bohras of Lahore held the feast a day before the official date, because they follow the Fatimid calendar."
+    link: "https://tribune.com.pk/story/742285/celebrations-all-around-bohras-welcome-eid-behind-closed-doors"
+  "fanack|Alevism":
+    note: "Says that Alevis are not required to fast in Ramadan, and fast in Muharram instead."
+    link: "https://fanack.com/religions-in-the-middle-east-and-north-africa/islam/alevism/"
+  "jimena|Rosh Hashanah":
+    note: "Explains the wishes over foods, the forty days of prayers and the Yemenite dawn blasts."
+    link: "https://www.jimena.org/rosh-hashanah"
+  "wikipedia|Rosh Hashanah":
+    note: "Compares how Ashkenazi, Sephardi, Yemenite, Karaite and Reform Jews keep the day."
+    link: "https://en.wikipedia.org/wiki/Rosh_Hashanah"
+  "thetorah-rosh-hashanah|Farber and Brettler":
+    note: "Two scholars trace how the Torah’s day of blasts became the new year."
+    link: "https://cdn.prod.website-files.com/5b8fd783bee52c8fb59b1fac/632c87436841a5132e72a57d_Rosh%20Hashanah%20Reader%20-%20TheTorah%202022.pdf"
+  "thetorah-rosh-hashanah|Gabbay":
+    note: "A scholar of Babylonia compares its new year festival with the Jewish one."
+    link: "https://cdn.prod.website-files.com/5b8fd783bee52c8fb59b1fac/632c87436841a5132e72a57d_Rosh%20Hashanah%20Reader%20-%20TheTorah%202022.pdf"
+  "wikipedia|Unetanneh Tokef":
+    note: "Tells the legend of Rabbi Amnon and the evidence that the poem is older."
+    link: "https://en.wikipedia.org/wiki/Unetanneh_Tokef"
+  "iyun-unetaneh-tokef|Unetaneh Tokef":
+    note: "Explains why the poem comes from the land of Israel, centuries before the legend."
+    link: "https://iyun.org.il/en/sedersheni/unetaneh-tokef-from-legend-to-liturgy/"
+  "wikipedia|Tashlikh":
+    note: "Traces the walk to the water back to a German rabbi who died in 1427."
+    link: "https://en.wikipedia.org/wiki/Tashlikh"
+  "karaites-org|Yom Teruah":
+    note: "Karaite Jews explain why they do not blow the horn and how they spent the day in Egypt."
+    link: "https://karaites.org/karaite-customs-and-traditons/"
+  "nacoej-ethiopian-holidays|Rosh Hashana":
+    note: "Describes the Ethiopian Jewish festival of the first day of the seventh month."
+    link: "https://nacoej.org/media/attachments/2022/04/20/topic_3_teacher_resource_holiday.pdf"
+  "wikipedia|Yom Kippur":
+    note: "Describes the sermon and the large crowds at Reform services on both holidays. Describes the prayers, how different branches change them, and how Israel stops for the day."
+    link: "https://en.wikipedia.org/wiki/Yom_Kippur"
+  "shulchan-arukh|Orach Chaim 583:1":
+    note: "This law code lists the new year foods, and a note adds the apple with honey."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.583.1"
+  "mishneh-torah|Repentance 3:4":
+    note: "Maimonides says the horn tells sleepers to wake up and look at their deeds."
+    link: "https://www.sefaria.org/Mishneh_Torah%2C_Repentance.3.4"
+  "wikipedia|Yavne-Yam ostracon":
+    note: "Gives the text of the letter, in which a reaper complains that his garment was taken."
+    link: "https://en.wikipedia.org/wiki/Yavne-Yam_ostracon"
+  "wikipedia|Moses Isserles":
+    note: "Says who the Rema was: a rabbi of Kraków in the 1500s, and an expert in Ashkenazi law."
+    link: "https://en.wikipedia.org/wiki/Moses_Isserles"
+  "wikipedia|Biblical Sabbath":
+    note: "Describes the pottery letter from the 600s BCE that may mention the Sabbath, and why some scholars doubt it."
+    link: "https://en.wikipedia.org/wiki/Biblical_Sabbath"
+  "wikipedia|Shabbat":
+    note: "Describes how the day is kept, the ideas about Babylon, and the views of Orthodox, Conservative and Reform Jews."
+    link: "https://en.wikipedia.org/wiki/Shabbat"
+  "wikipedia|Lord's Day":
+    note: "Tells how Christians came to worship on Sunday, quotes Constantine’s law of 321, and names churches that keep other days."
+    link: "https://en.wikipedia.org/wiki/Lord%27s_Day"
+  "wikipedia|Lekha Dodi":
+    note: "Says that Solomon Alkabetz of Safed wrote this Friday evening song in the 1500s."
+    link: "https://en.wikipedia.org/wiki/Lekha_Dodi"
+  "encyclopedia-of-religion|Shabbat":
+    note: "Louis Jacobs, a British rabbi and scholar, explains the laws, the mystics of Safed, the Karaites, and modern differences."
+    link: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shabbat"
+  "encyclopedia-of-religion|Judaism in Northeast Africa":
+    note: "Describes how strictly the Jews of Ethiopia kept the Sabbath, and how contact with other Jews changed their customs."
+    link: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/judaism-judaism-northeast-africa"
+  "ono-college|Shabbat in the Ethiopian tradition":
+    note: "Explains that Ethiopian Jews lit no Sabbath candles, and that saving a life did not come before the Sabbath."
+    link: "https://www.ono.ac.il/eng/unit-5-shabbat/"
+  "oztorah|Song of Songs on Friday night":
+    note: "Rabbi Raymond Apple explains why Sephardi Jews, and some Ashkenazi Jews, chant the Song of Songs before the Sabbath."
+    link: "https://oztorah.com/?p=19179"
+  "jewish-link|Sephardic guests and water challah":
+    note: "Explains why Sephardi law asks for plain bread on the Sabbath, while Ashkenazi law allows sweet bread."
+    link: "https://jewishlink.news/features/22118-hosting-sephardic-guests-for-shabbat-be-sure-to-serve-water-challot"
+  "jewish-link|Introduction to Yemenite practice":
+    note: "Says that only Yemenite Jews still read the Aramaic translation with the Torah, and that each person called up reads for himself."
+    link: "https://jewishlink.news/introduction-to-yemenite-practice/"
+  "israel-national-news|Yemenite synagogue in Be'er Sheva":
+    note: "Reports that each verse is followed by its translation, and that children are called up from the age of six."
+    link: "https://www.israelnationalnews.com/news/45719"
+  "jubilees|6:11-17":
+    note: "Links the covenant with Noah, the covenant at Sinai and the feast of weeks to the same month."
+    link: "https://pseudepigrapha.com/jubilees/6.htm"
+  "soferim|14:18":
+    note: "Says that the Book of Ruth is read at this feast, half at the end of the first day and half at the end of the last."
+    link: "https://www.sefaria.org/Tractate_Soferim.14.18"
+  "my-jewish-learning|Why Do We Read the Book of Ruth on Shavuot":
+    note: "Dates the book of Soferim and gives the main reasons for reading Ruth on this day."
+    link: "https://www.myjewishlearning.com/article/why-do-we-read-the-book-of-ruth-on-shavuot/"
+  "wikipedia|Pentecost":
+    note: "How the Greek name of the Jewish feast passed to a Christian holiday counted from Easter."
+    link: "https://en.wikipedia.org/wiki/Pentecost"
+  "wikipedia|Shavuot":
+    note: "The history of the holiday, the all-night study, milk foods, and the customs of different communities."
+    link: "https://en.wikipedia.org/wiki/Shavuot"
+  "wikipedia|Tikkun Leil Shavuot":
+    note: "Describes the order of readings for the night of Shavuot and where its name comes from. Says that the Zohar was widely spread from the thirteenth century."
+    link: "https://en.wikipedia.org/wiki/Tikkun_Leil_Shavuot"
+  "wikipedia|Akdamut":
+    note: "Says who wrote the poem, when, and how Ashkenazi synagogues read it."
+    link: "https://en.wikipedia.org/wiki/Akdamut"
+  "wikipedia|Azharot":
+    note: "Explains the poems that list the commandments, and which communities read which ones."
+    link: "https://en.wikipedia.org/wiki/Azharot"
+  "wikipedia|Counting of the Omer":
+    note: "Explains how rabbinic, Karaite, Samaritan and Ethiopian counts to Shavuot differ."
+    link: "https://en.wikipedia.org/wiki/Counting_of_the_Omer"
+  "wikipedia|Book of Ruth":
+    note: "Sums up the story and the reasons that many scholars date it to the Persian period."
+    link: "https://en.wikipedia.org/wiki/Book_of_Ruth"
+  "shulchan-arukh|Orach Chaim 494:3":
+    note: "A note by Moses Isserles records the customs of greenery and milk foods, and offers a reason for the milk."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.494.3"
+  "encyclopaedia-judaica|Simhat Torah":
+    note: "The history of the day from the Talmud to the Soviet Union, with its readings, flags and customs."
+    link: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/simhat-torah"
+  "wikipedia|Simchat Torah":
+    note: "Quotes the early reports of dancing and feasting, and describes the day in modern times."
+    link: "https://en.wikipedia.org/wiki/Simchat_Torah"
+  "benjamin-tudela|p. 98":
+    note: "The traveler describes the two synagogues of old Cairo, their two ways of reading, and their shared celebration."
+    link: "https://www.gutenberg.org/ebooks/14981"
+  "shulchan-arukh|Orach Chaim 669:1":
+    note: "A law code of 1565, with a note by Moses Isserles on taking out the scrolls, singing and circling."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.669.1"
+  "wikipedia|Hakafot":
+    note: "When the circles with the scrolls began, and which communities did not accept them."
+    link: "https://en.wikipedia.org/wiki/Hakafot"
+  "wikipedia|Shemini Atzeret":
+    note: "How rabbinic Jews, Karaites and Samaritans keep the eighth day, and the attack of 7 October 2023."
+    link: "https://en.wikipedia.org/wiki/Shemini_Atzeret"
+  "wikipedia|Triennial cycle":
+    note: "The old three-year reading of the Torah, and the new form that some synagogues use today."
+    link: "https://en.wikipedia.org/wiki/Triennial_cycle"
+  "peninei-halakha|Customs of Hakafot":
+    note: "Compares the Ashkenazi and Sephardi ways of dancing with the scrolls."
+    link: "https://ph.yhb.org.il/en/13-07-07"
+  "sephardicu|Simchat Torah":
+    note: "Describes the day in Sephardi synagogues, with scrolls in upright cases and the extra honor before the end."
+    link: "https://sephardicu.com/holidays/simchat-torah/"
+  "israelite-samaritans|The Sukkah and the Israelite Samaritan Tradition":
+    note: "Samaritans describe their service on the eighth day, which begins after midnight. Samaritans explain their indoor hut of fruit, its link to Eden, and how they keep the week."
+    link: "https://www.israelite-samaritans.com/?p=4241"
+  "thetorah|A Fruity Sukkah Made from the Four Species":
+    note: "A Samaritan writer says that their Torah reading cycle ends on the Sabbath after the eighth day."
+    link: "https://www.thetorah.com/article/fruity-sukkah-made-from-the-four-species"
+  "wikipedia|Sukkot":
+    note: "The early harvest laws, likenesses to other ancient feasts, and the seven guests of the Zohar and Isaac Luria."
+    link: "https://en.wikipedia.org/wiki/Sukkot"
+  "wikipedia|Simchat Beit HaShoeivah":
+    note: "Tells how the Temple’s water celebration was brought back as a yearly party, from Izmir in 1726."
+    link: "https://en.wikipedia.org/wiki/Simchat_Beit_HaShoeivah"
+  "wikipedia|Hakhel":
+    note: "The public reading of the Law every seven years, and how it was brought back in Jerusalem in 1945."
+    link: "https://en.wikipedia.org/wiki/Hakhel"
+  "wikipedia|Hoshana Rabbah":
+    note: "The customs of the seventh day, with its seven circuits, and how Ashkenazi and Sephardi Jews keep it."
+    link: "https://en.wikipedia.org/wiki/Hoshana_Rabbah"
+  "wikipedia|Sukkah":
+    note: "The rules for the hut, and why Jews in cold places often do not sleep in it."
+    link: "https://en.wikipedia.org/wiki/Sukkah"
+  "wikipedia|Four species":
+    note: "How the plants are held and blessed, and the Karaite view that they are for building."
+    link: "https://en.wikipedia.org/wiki/Four_species"
+  "huji-melton|The Jewish Man Who Worked for the Emperor of Ethiopia":
+    note: "Says that in Ethiopia one large hut was built for the whole community, and many guests were invited."
+    link: "https://masterjewishprogram.huji.ac.il/node/3133397"
+  "huji-beta-israel|Watətfesāḥ Bəba’əleka":
+    note: "Describes an Ethiopian Jewish prayer for the feast, and says when the hut and the four plants were taken up."
+    link: "https://jewish-music.huji.ac.il/en/node/24914"
+  "wikipedia|Tisha B'Av":
+    note: "Covers the customs, the later disasters, the old visitors’ reports and how each branch keeps the day."
+    link: "https://en.wikipedia.org/wiki/Tisha_B%27Av"
+  "jimena|Tisha B'Av":
+    note: "Describes Sephardi customs and checks the date of the expulsion from Spain."
+    link: "https://www.jimena.org/tisha-bav"
+  "wikipedia|The Three Weeks":
+    note: "Compares how long Ashkenazi, Sephardi and Yemenite Jews mourn before the fast."
+    link: "https://en.wikipedia.org/wiki/The_Three_Weeks"
+  "wikipedia|Fast of Gedalia":
+    note: "Explains the small fast for Gedaliah, the murdered governor."
+    link: "https://en.wikipedia.org/wiki/Fast_of_Gedalia"
+  "open-siddur|Count of years since the destruction":
+    note: "Gives the Yemenite announcement of the years since both Temples fell, and the reason for it."
+    link: "https://opensiddur.org/shared/prayers/lunisolar/commemorative-days/mourning-days/tishah-bav/"
+  "jewish-dispatch-yemen|Yemen and the 9th of Av":
+    note: "A rabbi explains why many Yemenite Jews give up meat only at the last meal before the fast."
+    link: "https://jewishdispatch.com/post/yemen-the-9th-of-av"
+  "karaites-org|Days of fasting":
+    note: "Karaite Jews list their fast days and their weeks of mourning."
+    link: "https://karaites.org/karaite-customs-and-traditons/"
+  "nacoej-ethiopian-holidays|Fasts":
+    note: "Lists the fasts that Ethiopian Jews kept for the fall of Jerusalem."
+    link: "https://nacoej.org/media/attachments/2022/04/20/topic_3_teacher_resource_holiday.pdf"
+  "wikipedia|Tu BiShvat":
+    note: "Gives the history of the day, from the tithe laws to school tree planting and the Jewish Earth Day."
+    link: "https://en.wikipedia.org/wiki/Tu_BiShvat"
+  "wikipedia|Tu BiShvat seder":
+    note: "Describes the mystics’ fruit meal, its closing prayer and the ecological meals of the 1970s."
+    link: "https://en.wikipedia.org/wiki/Tu_BiShvat_seder"
+  "jimena|Tu BiShvat":
+    note: "Describes how Sephardi, Iraqi and Kurdish Jews kept the day and dates the booklet to Venice in 1728."
+    link: "https://www.jimena.org/tu-bishvat"
+  "moment-tu-bishvat|Tu B'Shevat seder":
+    note: "Explains the order of the fruits and why the meal did not catch on among Ashkenazi Jews."
+    link: "https://momentmag.com/tu-bshevat-seder-mystics/"
+  "my-jewish-learning|Tu Bishvat":
+    note: "Explains carob, the parsley custom and modern meals, and dates the booklet to 1753."
+    link: "https://www.myjewishlearning.com/article/tu-bishvat-practices/"
+  "reform-judaism|Tu BiShvat":
+    note: "The Reform movement describes the day as a time to protect creation and hold a fruit meal."
+    link: "https://reformjudaism.org/jewish-holidays/tu-bishvat"
+  "shulchan-arukh|Orach Chaim 131:6":
+    note: "This law code’s notes list the 15th of Shvat among the days when sad prayers are left out."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.131.6"
+  "jewish-virtual-library|Kol Nidrei":
+    note: "Gives the history of the Kol Nidre prayer, from the first rabbis who condemned it to Reform Jews who restored it."
+    link: "https://www.jewishvirtuallibrary.org/kol-nidrei"
+  "jewish-encyclopedia|Kol Nidre":
+    note: "Shows that Kol Nidre was known in the 800s and so was not written for forced converts in Spain."
+    link: "https://jewishencyclopedia.com/articles/9443-kol-nidre"
+  "wikipedia|Kol Nidre":
+    note: "Explains the limits of the prayer and the special oaths forced on Jews in European courts."
+    link: "https://en.wikipedia.org/wiki/Kol_Nidre"
+  "jimena|Yom Kippur":
+    note: "Describes Sephardi and Mizrahi prayers, poems and customs for the day."
+    link: "https://www.jimena.org/yom-kippur"
+  "karaites-org|Yom Kippur":
+    note: "Karaite Jews describe how they fasted and carried the scrolls in Egypt."
+    link: "https://karaites.org/karaite-customs-and-traditons/"
+  "nacoej-ethiopian-holidays|Yom Kippur":
+    note: "Describes the fast, the prayers and the seeds for the birds among Ethiopian Jews."
+    link: "https://nacoej.org/media/attachments/2022/04/20/topic_3_teacher_resource_holiday.pdf"
+  "israelite-samaritans|Day of Atonement":
+    note: "The Samaritan community describes its one yearly fast in its own words."
+    link: "https://www.israelite-samaritans.com/festival/"
+  "wikipedia|Kapparot":
+    note: "Traces the custom to the 800s and lists the rabbis for and against it."
+    link: "https://en.wikipedia.org/wiki/Kapparot"
+  "shulchan-arukh|Orach Chaim 605:1":
+    note: "This law code and its notes set out the argument over the custom with a chicken."
+    link: "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.605.1"

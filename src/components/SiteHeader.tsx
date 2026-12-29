@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 
 const NAV: { href: string; label: string }[] = [
   { href: "/stories", label: "Stories" },
+  { href: "/holidays", label: "Holidays" },
   { href: "/calendar", label: "Calendar" },
   { href: "/timeline", label: "Timeline" },
   { href: "/places", label: "Places" },

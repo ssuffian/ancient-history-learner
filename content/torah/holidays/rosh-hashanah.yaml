@@ -1,0 +1,128 @@
+id: rosh-hashanah
+name: Rosh Hashanah
+also:
+  - Jewish new year
+  - Rosh Hashana
+  - shofar
+  - shana tova
+faith: jewish
+hebrew: רֹאשׁ הַשָּׁנָה
+means: Head of the year
+when: The first two days of the Hebrew month of Tishrei, in September or early October
+season: 9
+line: The Jewish new year, when a ram’s horn is blown and people think about how they have lived.
+story:
+  - title: A day of loud blasts
+    text: In the desert, God gives Moses a list of holy days for the people of Israel. One falls on the first day of the seventh month. Nobody is to work, and there are to be loud blasts, which later readers take to mean a horn. The list gives no reason. It does not call the day a new year. Nine days later comes the Day of Atonement, a day of fasting.
+    cites: [lev|Lev 23:23-32, num|Num 29:1-6]
+  - title: A boy in the desert
+    text: On the first day, Jews read about Hagar and her son Ishmael. Ishmael’s father is Abraham, the ancestor of the people of Israel. Abraham sends mother and son away with bread and a skin of water. The water runs out in the desert. Hagar cannot bear to watch her child die. An angel calls to her, and she sees a well.
+    cites: [gen|Gen 21:14-19]
+  - title: A boy on the altar
+    text: On the second day, Jews read about Isaac, Abraham’s other son. God has told Abraham to offer him up. Abraham ties Isaac on an altar and picks up the knife. An angel tells him to stop. Abraham looks up and sees a ram, caught in a bush by its horns. He offers the ram in place of his son.
+    cites: [gen|Gen 22:9-14]
+  - title: The people weep, then eat
+    text: Many years later, some of the people have come back from exile in Babylon. On the first day of the seventh month they gather in Jerusalem. Ezra, a priest and teacher, reads the law of Moses aloud from early morning until noon. The people cry when they hear it. Their leaders tell them not to weep. “Go, eat choice foods and drink sweet drinks,” they say, and share with anyone who has none.
+    cites: [neh|Neh 8:1-10]
+  - title: Three books are opened
+    text: In the Talmud, the great collection of the rabbis’ teachings, the day becomes a day of judgment. Three books lie open before God. The very good are written down at once for life, and the very bad for death. Most people are in the middle. Their case stays open for ten days, until the Day of Atonement. What they do in those days can change the answer.
+    cites: [talmud-bavli|Rosh Hashanah 16b:12]
+rests: The day is in the Torah, but the new year and the judgment are not. Ezra’s reading is set in the 400s BCE and is told in the Book of Nehemiah. The three books come from the Talmud, finished about 500 to 600 CE, long after any of these stories are set.
+changed:
+  - from: -450
+    to: -400
+    when: By about 400 BCE
+    title: A holy day without a name
+    text: Two lists in the Torah mention the day. The other lists of festivals in the Torah leave it out. The Bible’s year begins in spring. When Ezra reads to the people on this date, the Book of Nehemiah says nothing about a horn or a new year. Some scholars wonder whether the writer knew the festival at all.
+    cites: [lev|Lev 23:23-25, neh|Neh 8:1-10, thetorah-rosh-hashanah|Farber and Brettler]
+  - from: 1
+    to: 100
+    when: 1st century CE
+    title: Trumpets, and a judgment
+    text: Philo, a Jewish thinker in Egypt, calls it the Trumpet Feast and says the trumpet is blown in the Temple. Another Jewish book, probably from just after the Temple fell in 70 CE, retells the Bible’s stories. In it God uses this day to decide who will be born and who will die. Two scholars call it the oldest text to describe the holiday as Jews know it.
+    cites: [thetorah-rosh-hashanah|Farber and Brettler]
+  - from: 70
+    to: 200
+    when: 70 to 200 CE
+    title: The horn leaves the Temple
+    text: The Temple in Jerusalem is gone. The rabbi Yohanan ben Zakkai rules that the horn may be blown on a Sabbath in other places too, wherever there is a court. By about 200 CE the Mishnah, the first big book of rabbis’ law, calls the day a new year. It says that everyone passes before God on it, one by one, like sheep.
+    cites: [mishnah|Rosh Hashanah 4:1, mishnah|Rosh Hashanah 1:1-2]
+  - from: 300
+    to: 600
+    when: 300s to 500s
+    title: Foods with a wish
+    text: Abaye, a rabbi in Babylonia in the 300s, says people should make a habit of seeing certain foods on the new year. He names squash, fenugreek, leeks, beets and dates. Later rabbis add a short wish for each food, built on a pun on its name. This grows into a small ceremony at the table.
+    cites: [talmud-bavli|Horayot 12a:12, jimena|Rosh Hashanah]
+  - from: 330
+    to: 638
+    when: Between about 330 and 638
+    title: Who will live, and who will die
+    text: A poet in the land of Israel writes “Unetaneh Tokef,” which means “let us tell the power of this day.” It pictures God writing down who will live and who will die in the coming year. It adds that repentance, prayer and charity can soften the decree. The poet’s name is not certain. Many congregations still sing it.
+    cites: [wikipedia|Unetanneh Tokef, iyun-unetaneh-tokef|Unetaneh Tokef]
+  - from: 1300
+    to: 1571
+    when: 1300s to 1500s
+    title: Apples and honey
+    text: A law book of the 1300s, by Jacob ben Asher, mentions eating a sweet apple with honey. In the 1500s Moses Isserles, a rabbi in Poland, writes that some people do this and ask for a sweet year. He adds it to the main code of Jewish law. The older foods, such as dates, leeks and squash, are listed there too.
+    cites: [shulchan-arukh|Orach Chaim 583:1]
+  - from: 1400
+    to: 1427
+    when: Early 1400s
+    title: Sins thrown into the water
+    text: Jacob Moelin, a rabbi in Germany who died in 1427, describes walking to a river on the new year. The custom is called tashlikh, “you will cast.” The name comes from the prophet Micah, who says that God will throw our sins into the depths of the sea. Moelin links the river to the story of Isaac.
+    cites: [micah|Mic 7:18-20, wikipedia|Tashlikh]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose families come from Central and Eastern Europe
+    title: Prayers for forgiveness begin late
+    text: Special prayers for forgiveness, called Selihot, begin only a few days before the new year. The horn is blown on weekday mornings for the whole month before. The poem “Unetaneh Tokef” has a central place in the service. In many communities, the men or the prayer leader wear a plain white robe.
+    cites: [wikipedia|Rosh Hashanah, wikipedia|Unetanneh Tokef]
+  - place: Spain, North Africa and the Middle East
+    who: Sephardi and Mizrahi Jews, from Spain, North Africa and the Middle East
+    title: Forty days of asking
+    text: Prayers for forgiveness are said for the whole month before the new year, and on to the Day of Atonement. The forty days recall the time Moses spent on Mount Sinai. Before the horn, many congregations sing a poem about Isaac from the 1100s. At home, a wish is said over each special food.
+    cites: [jimena|Rosh Hashanah]
+  - place: Yemen
+    who: Yemenite Jews who keep the old local form of prayer, called Baladi
+    title: The horn at dawn
+    text: Some people rise very early and sound thirty blasts at dawn or before it. The horn is then blown again later in the morning. Some Yemenite Jews do not go to the water to cast off their sins. A Yemenite movement that opposed later mystical customs rejects that ceremony.
+    cites: [jimena|Rosh Hashanah, wikipedia|Rosh Hashanah, wikipedia|Tashlikh]
+  - place: Ethiopia
+    who: Ethiopian Jews, also called Beta Israel
+    title: The Rising Light
+    text: In Ethiopia the day was called Berhan Saraka, “the Rising Light.” It lasted one day, as the Torah says. The people said they had forgotten how to make and blow the horn, so they beat drums and cymbals. The prayers still spoke of the horn, and of Isaac bound on the altar.
+    cites: [nacoej-ethiopian-holidays|Rosh Hashana]
+  - place: Egypt
+    who: Karaite Jews, who follow the written Bible and not the Talmud
+    title: Not a new year
+    text: Karaites keep the Bible’s name, Yom Teruah, the day of shouting or blasts. For them the year begins in spring. They keep one day, because the Torah gives one. They do not blow the horn, because the Temple and its altar no longer stand. It is a joyful day of prayer, rest and visits.
+    cites: [karaites-org|Yom Teruah, wikipedia|Rosh Hashanah]
+  - place: Germany and North America
+    who: Reform Jews, a liberal branch that began in Germany in the 1800s
+    title: Often one day
+    text: Most Reform congregations in North America keep one day, as the Torah does. Some keep two, to stand with other Jews. The sermon has long been a central part of the service. For many families, this day and the Day of Atonement bring the largest crowds of the year.
+    cites: [wikipedia|Rosh Hashanah, wikipedia|Yom Kippur]
+disputed:
+  - claim: The Torah calls this day the new year.
+    text: It does not. The Torah counts its months from spring and calls this the first day of the seventh month. The words “rosh hashanah” appear once in the Bible, in the Book of Ezekiel. There they do not name this festival. The rabbis’ books are the first to call it a new year by that name.
+    cites: [exod|Exod 12:1-2, lev|Lev 23:23-25, thetorah-rosh-hashanah|Farber and Brettler]
+  - claim: The holiday was copied from the Babylonian new year.
+    text: The Babylonians also had a new year with creation, a god made king, and a judgment. Some scholars see a direct influence. Others think the ideas were shared across the region. The Torah’s own short law mentions none of them. So a link is possible, but nobody can show how or when it happened.
+    cites: [thetorah-rosh-hashanah|Gabbay]
+  - claim: A dying rabbi wrote the poem “Unetaneh Tokef.”
+    text: A story from the 1200s says that Rabbi Amnon of Mainz, in Germany, spoke it as he died after refusing to become a Christian. No other record mentions him. A copy was found among old papers in a Cairo synagogue, and the style points to the land of Israel centuries earlier. Scholars treat the story as a legend.
+    cites: [wikipedia|Unetanneh Tokef, iyun-unetaneh-tokef|Unetaneh Tokef]
+matters: On the day when people ask to be judged kindly, the readings are about children who are nearly lost and are seen by God in time.
+asks:
+  - q: What are you meant to hear in the ram’s horn?
+    text: 'The Torah does not say, so people have given many answers. One rabbi in the Talmud says it reminds God of Isaac and the ram. The Talmud also ties it to crowning God as king. Maimonides, a Jewish thinker of the 1100s, hears an alarm clock: “Wake up, you sleepy ones,” and look at how you live. Philo, in the 1st century, thought of the trumpets of war, and of thanking God for peace. Which one sounds right to you?'
+    cites: [talmud-bavli|Rosh Hashanah 16a:15-16, mishneh-torah|Repentance 3:4, thetorah-rosh-hashanah|Farber and Brettler]
+  - q: How is the seventh month the new year?
+    text: The Torah counts months from spring, when Israel left Egypt. The rabbis debated whether the world was made in the autumn or the spring. The year number goes up in the autumn.
+    cites: [exod|Exod 12:1-2]
+tells: ["Hagar and Ishmael","the-binding-of-isaac"]
+stories: []
+portions:
+  - vayera
+questions:
+  - which-son

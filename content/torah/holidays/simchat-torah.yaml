@@ -1,0 +1,122 @@
+id: simchat-torah
+name: Shemini Atzeret and Simchat Torah
+also:
+  - Simchat Torah
+  - Shemini Atzeret
+  - Simchas Torah
+faith: jewish
+hebrew: שִׂמְחַת תּוֹרָה
+means: Joy of the Torah
+when: 'Right after Sukkot: 22 Tishrei in Israel, and 22 and 23 Tishrei for many Jews elsewhere'
+season: 10.5
+line: Jews finish reading the Torah, dance with the scrolls, and start again at the first word.
+story:
+  - title: Read it to everyone
+    text: 'Moses is near the end of his life. He writes down the Law and gives it to the priests and elders. He tells them to read it aloud every seventh year, at the feast of Sukkot. Everyone must come to hear it: men, women, children and strangers. Children who do not know it yet will learn it then.'
+    cites: [deut|Deut 31:9-13]
+  - title: The view from the mountain
+    text: Moses climbs Mount Nebo, across the river from Jericho. God shows him the whole land that was promised to Abraham, Isaac and Jacob. He may see it, but he will not cross over. Moses dies there. God buries him in a valley, and nobody knows where the grave is.
+    cites: [deut|Deut 34:1-6]
+  - title: The last words
+    text: The people weep for Moses for thirty days. Then the mourning ends, and they listen to Joshua, whom Moses has chosen. The Torah closes by saying that no prophet like Moses has come since, one whom God knew face to face. It stops there, with the people still outside the land.
+    cites: [deut|Deut 34:8-12]
+  - title: The first words
+    text: On this holiday the reader does not stop. A second scroll is opened at once, at the first page of Genesis. The earth has no shape, and darkness covers the deep water. God says, “Let there be light,” and there is light. The story that ended with a death begins again with the making of the world.
+    cites: [gen|Gen 1:1-5]
+rests: The death of Moses and the making of the world are in the Torah. So is the eighth day after Sukkot, called Shemini Atzeret. The joy of finishing the Torah is not in the Bible or the Talmud, and it grew up in the Middle Ages.
+changed:
+  - from: -700
+    to: -400
+    when: In the laws of the Torah
+    title: One more day
+    text: After the seven days of Sukkot, the Torah adds an eighth. It is a day of rest, with its own smaller offering. No story or reason is given. The name Shemini Atzeret means the eighth day of gathering, or of stopping. Scholars debate when these laws were written.
+    cites: [num|Num 29:35-38, lev|Lev 23:36]
+  - from: 200
+    to: 600
+    when: 200 to 600 CE
+    title: One year or three
+    text: Jews in Babylonia, now Iraq, read the whole Torah in one year. Jews in the land of Israel took about three. The Talmud, finished in Babylonia, gives the last chapters of the Torah as the reading for the second day of this feast. It does not yet use the name Simchat Torah.
+    cites: [talmud-bavli|Megillah 29b:20, talmud-bavli|Megillah 31a:15, encyclopaedia-judaica|Simhat Torah]
+  - from: 850
+    to: 1100
+    when: About 850 to 1100
+    title: The dancing starts
+    text: A prayer book of the 800s adds a new reading, the start of the Book of Joshua. Around the year 1000 Hai, the head of a great Jewish academy in Iraq, was asked about customs for the day. He is reported to say that even many elders danced while they praised the Torah.
+    cites: [encyclopaedia-judaica|Simhat Torah, wikipedia|Simchat Torah]
+  - from: 1170
+    to: 1170
+    when: About 1170
+    title: Two synagogues, one party
+    text: Benjamin of Tudela, a Jewish traveler from Spain, visited old Cairo. He found two synagogues there. One finished the Torah every year, and the other took three years. Yet both came together to pray on the day of the Rejoicing of the Law. So the party was shared even where the reading was not.
+    cites: [benjamin-tudela|p. 98]
+  - from: 1200
+    to: 1400
+    when: 1200s and 1300s
+    title: Straight back to the beginning
+    text: Some communities began to read the opening of Genesis as soon as Deuteronomy ended. A law code of the 1300s gives a reason. Satan must not be able to say that the Jews were only glad to be finished. The person who reads the end came to be called the bridegroom of the Torah.
+    cites: [wikipedia|Simchat Torah, encyclopaedia-judaica|Simhat Torah]
+  - from: 1500
+    to: 1600
+    when: 1500s
+    title: Circles with the scrolls
+    text: Moses Isserles, a rabbi in Poland, describes the custom of his region. All the scrolls are taken out, at night and in the morning. People sing and carry them around the reading platform. Children are called up too. The custom is often linked to the mystics of Safed, a town in Galilee.
+    cites: [shulchan-arukh|Orach Chaim 669:1, wikipedia|Hakafot]
+  - from: 1960
+    to: 1973
+    when: 1960s and 1970s
+    title: Dancing in Moscow
+    text: The Soviet Union held down religion and would not let most Jews leave. Yet young Jews gathered at the synagogues on this night to sing and dance. In Moscow the crowds grew to tens of thousands. Jews in other countries marched in support. In 1973 more than 100,000 people joined a rally in New York.
+    cites: [encyclopaedia-judaica|Simhat Torah, wikipedia|Simchat Torah]
+  - from: 2023
+    to: 2023
+    when: '2023'
+    title: A day of joy and grief
+    text: On the morning of the holiday, 7 October 2023, Hamas led an attack from Gaza on Israel. About 1,140 people were killed and over 250 were taken hostage. The war in Gaza followed. For many Jews the date now holds mourning as well as joy, and communities look for ways to keep both.
+    cites: [wikipedia|Shemini Atzeret, wikipedia|Simchat Torah]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose tradition began in the Rhineland
+    title: Every scroll is danced
+    text: The custom is to take out all the scrolls and dance with them in people’s arms. Children carry paper flags, a custom known since 1672. Not all Ashkenazi Jews did the circles. The old community of Frankfurt, in Germany, refused them as a Polish custom. Many Hasidic Jews dance on the night before as well.
+    cites: [peninei-halakha|Customs of Hakafot, encyclopaedia-judaica|Simhat Torah, wikipedia|Hakafot]
+  - place: Spain, North Africa and the Middle East
+    who: Sephardi Jews, whose families trace back to Spain, and many Jews of Arab lands
+    title: Dancing around the Torah
+    text: In many Sephardi synagogues, most scrolls stand on the reading platform. One person holds a scroll, and everyone else dances around it. The scrolls are often kept in tall upright cases. Most of these communities also give a special honor for verses near the end of Deuteronomy, just before the last reading.
+    cites: [peninei-halakha|Customs of Hakafot, sephardicu|Simchat Torah]
+  - place: Israel and the wider world
+    who: Jews in Israel, and Jews who live elsewhere
+    title: One day or two
+    text: In Israel the eighth day and the joy of the Torah are one day. Orthodox and Conservative Jews elsewhere keep two, and dance on the second. Many Reform synagogues keep one day everywhere. In Israel, many people dance again on the night after the holiday, just as Jews abroad begin.
+    cites: [encyclopaedia-judaica|Simhat Torah, wikipedia|Shemini Atzeret]
+  - place: Iraq and Egypt
+    who: Karaite Jews, who follow the Hebrew Bible and not the Talmud
+    title: A quiet day of rest
+    text: Karaites keep the eighth day because the Torah commands it. They do not keep the dancing and circles, which they see as an addition by the rabbis. They hold one day only, wherever they live. Their yearly reading of the Torah also ends on this day, so some Karaites do call it Simchat Torah.
+    cites: [wikipedia|Shemini Atzeret]
+  - place: Mount Gerizim, near Nablus
+    who: Samaritans, a small people who trace themselves to ancient Israel and keep their own Torah
+    title: Prayer from midnight
+    text: Samaritans count this as the eighth day of Sukkot. Prayers begin after midnight and last about nine hours. They say that the gates of heaven open then. The service honors the Torah, but it does not mark the end of the yearly reading. For them, that comes on the next Sabbath.
+    cites: [israelite-samaritans|The Sukkah and the Israelite Samaritan Tradition, thetorah|A Fruity Sukkah Made from the Four Species]
+disputed:
+  - claim: Jews have always read the whole Torah in one year.
+    text: The Talmud says that Jews in the land of Israel took three years. The one-year cycle was the custom of Babylonia, and it slowly won. In about 1170 a synagogue in old Cairo still used the three-year cycle. Some modern synagogues again spread the reading over three years, in a new way.
+    cites: [talmud-bavli|Megillah 29b:20, benjamin-tudela|p. 98, wikipedia|Triennial cycle]
+  - claim: The seven circles with the scrolls are an ancient custom.
+    text: Circling is old, but it was done with branches. The Mishnah says that people went around the Temple altar seven times on the last day of Sukkot. Circling with Torah scrolls on Simchat Torah is much later. It seems to have begun no earlier than the 1400s, and some communities refused it.
+    cites: [mishnah|Sukkah 4:5, wikipedia|Hakafot]
+matters: The story stops before it reaches the land, and starts again. You are meant to notice something new each time round.
+asks:
+  - q: Why start again the minute you finish?
+    text: One old answer is about love. If you stopped, someone could say that you were glad to be done with it. Another is about the ending. Moses dies outside the land, so the Torah leaves its own promise open. Some people hear the reading from Joshua, where the people get ready to cross, as the next step. Others go back to Genesis and find that they have changed, though the words have not. Is there a book, film or song that you go back to?
+    cites: [encyclopaedia-judaica|Simhat Torah, deut|Deut 34:4-5, josh|Josh 1:1-6]
+  - q: Is it in the Torah?
+    text: The eighth day is. The dancing with the scrolls is not. It grew up in the Middle Ages, along with the custom of reading the whole Torah in one year.
+    cites: [num|Num 29:35-38]
+tells: ["The death of Moses"]
+stories: []
+portions:
+  - vezot-haberachah
+  - bereshit
+questions: []

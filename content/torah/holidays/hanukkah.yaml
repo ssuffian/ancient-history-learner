@@ -1,0 +1,113 @@
+id: hanukkah
+name: Hanukkah
+faith: jewish
+hebrew: חֲנֻכָּה
+means: Dedication
+when: 25 Kislev, for eight days, in November or December
+season: 12
+line: For eight nights Jews light lamps to remember how the Temple was won back and made holy again.
+story:
+  - title: The king’s order
+    text: In 167 BCE Judea is ruled by Antiochus IV, a Greek king in Syria. He orders all his peoples to live by one set of customs. Jews must stop their offerings, their Sabbath and circumcision, the sign of the covenant on baby boys. Books of the Torah are burned. Some Jews go along with it. Those who refuse are killed.
+    cites: [1-maccabees|1 Macc 1:41-50, 1-maccabees|1 Macc 1:54-61]
+  - title: A priest says no
+    text: In the village of Modin an officer tells Mattathias, an old priest, to offer a sacrifice for the king. He refuses. Another Jew steps up to do it, and Mattathias kills him, and the officer too. Then he runs to the hills with his five sons. His son Judah, called the Maccabee, takes over the fight when he dies.
+    cites: [1-maccabees|1 Macc 2:23-28]
+  - title: The empty Temple
+    text: Judah’s small army beats the king’s troops and goes up to Jerusalem. The Temple gates are burned, and bushes grow in the courts. The fighters tear their clothes and weep. Then they pull down the altar, because it was used for other gods. They store its stones until a prophet can say what to do with them.
+    cites: [1-maccabees|1 Macc 4:36-46]
+  - title: Eight days
+    text: They build a new altar and light the lamps again. On 25 Kislev in 164 BCE they bring the first offering. It is the same date on which the altar was spoiled. They celebrate for eight days with songs and harps. Judah, his brothers and the whole people agree to keep these days every year.
+    cites: [1-maccabees|1 Macc 4:47-51, 1-maccabees|1 Macc 4:52-59]
+rests: The story is not in the Torah or anywhere in the Hebrew Bible. It is told in 1 and 2 Maccabees, written within about a hundred years of the events. Jews did not keep those books as scripture, but Catholic and Orthodox Christians did.
+changed:
+  - from: -164
+    to: -100
+    when: 164 to about 100 BCE
+    title: A late Sukkot
+    text: The second book of Maccabees says that the eight days were kept like Sukkot, the autumn feast of huts. The fighters had missed it while they hid in the hills. This may be why there are eight days. Neither book of Maccabees tells of a jar of oil that lasted.
+    cites: [2-maccabees|2 Macc 10:1-8, wikipedia|Hanukkah]
+  - from: 30
+    to: 94
+    when: First century CE
+    title: A feast called Lights
+    text: The Gospel of John sets a scene in the Temple at “the feast of the dedication,” in winter. Josephus, a Jewish historian writing for Romans about 94 CE, says that people call the feast “Lights.” He does not know why. He guesses that it is because freedom came to them like a light that they had not hoped for.
+    cites: [john|John 10:22-23, josephus-antiquities|12.7.7]
+  - from: 50
+    to: 200
+    when: First or second century CE
+    title: How many lamps?
+    text: The basic rule is one lamp a night for each home. People who want to do more add lamps. Two schools of rabbis disagree about how. The school of Shammai starts with eight and takes one away each night. The school of Hillel starts with one and adds one. Jews today follow Hillel.
+    cites: [talmud-bavli|Shabbat 21b:5, wikipedia|Hanukkah]
+  - from: 200
+    to: 600
+    when: By about 500 CE
+    title: The jar of oil
+    text: The Talmud, the great collection of rabbis’ teaching, asks, “What is Hanukkah?” It answers with a miracle. The fighters found one sealed jar of pure oil, enough for one day, and it burned for eight. The war gets only a few words. This becomes the best-known reason for the lights.
+    cites: [talmud-bavli|Shabbat 21b:10]
+  - from: 1500
+    to: 1900
+    when: 1500s to 1800s
+    title: The spinning top
+    text: 'People in England, Ireland and Germany play a betting game with a lettered top, often at Christmas. Jews in eastern Europe take it up with Hebrew letters, which stand for “nothing, all, half, put in.” Later the letters are given a new meaning: “a great miracle happened there.”'
+    cites: [golinkin-dreidel|The game before Hanukkah]
+  - from: 1880
+    to: 1948
+    when: Late 1800s on
+    title: A people’s fight for freedom
+    text: Zionists want a Jewish homeland, and they look for heroes in the past. They find the Maccabees, Jews who fought for their own land. Religious and secular Zionists can both celebrate that. In Israel today the feast is a symbol of the nation’s return, as well as of a miracle.
+    cites: [wikipedia|Hanukkah]
+  - from: 1970
+    to: 2026
+    when: 1970s on
+    title: Out in the street
+    text: In religious law Hanukkah is a small feast, and people may work. In America it grows large, partly because it falls near Christmas, and many families give presents. From the 1970s Chabad, a movement of Hasidic Jews, sets up big public lamps in cities around the world.
+    cites: [wikipedia|Hanukkah]
+around:
+  - place: The Rhineland, Germany
+    who: Ashkenazi Jews, whose tradition grew up in Germany and eastern Europe
+    title: A lamp for each person
+    text: Each person in the home lights a full set of lights. Moses Isserles, a rabbi in Poland in the 1500s, calls this the common custom and links it to Maimonides, a great teacher from Spain. He asks people to set their lamps apart, so that anyone can count the night. In some homes only the men and boys light.
+    cites: [shulchan-arukh|Orach Chaim 671:2, wikipedia|Hanukkah]
+  - place: Spain, then the Mediterranean
+    who: Sephardi Jews, whose tradition grew up in Spain
+    title: One lamp for the home
+    text: One set of lights serves the whole family. Joseph Karo, who wrote the main code of Jewish law in 1565, says not to light more, even in a large family. Some medieval rabbis gave a reason. With many lamps in one house, nobody passing by could tell which night it was.
+    cites: [shulchan-arukh|Orach Chaim 671:2, rothblatt-lighting|One set or many]
+  - place: Yemen
+    who: Yemenite Jews of the Baladi rite
+    title: The Scroll of Antiochus
+    text: A prayer book from 1646 has the Scroll of Antiochus read on each of the eight days. This is a retelling of the revolt and the oil, written in Aramaic, the everyday language of the rabbis’ time. Each verse is followed by Arabic. Yemenite Jews honor Saadia, a rabbi of the 900s who loved this book.
+    cites: [huc-yemen-hanukkah|The 1646 prayer book]
+  - place: Cairo, Egypt
+    who: Karaite Jews, who follow the Hebrew Bible and not the Talmud
+    title: Not a commanded day
+    text: Karaites did not traditionally keep Hanukkah. It is not in the Hebrew Bible, and they do not accept that rabbis can add a holy day. One Karaite writer adds that the Temple was later lost again.
+    cites: [blue-thread-hanukkah|Karaite objections]
+  - place: Gondar, Ethiopia
+    who: Beta Israel, the Jews of Ethiopia
+    title: A feast they had not heard of
+    text: Beta Israel lived far from other Jews for centuries, and did not have the Talmud. Before the 1900s they did not keep Hanukkah. A rabbi who asked about them in the 1430s was already told so. They learned of it from Jewish visitors in the last century.
+    cites: [encyclopedia-northeast-africa|Holidays, wikipedia|Beta Israel]
+disputed:
+  - claim: Hanukkah has always been about the oil.
+    text: The books written soonest after the war speak of the altar, the lamps and eight days of joy. They do not mention a miracle with oil. Josephus does not either. The story is first found in rabbis’ writings, centuries later. That does not prove that it was made up then, but we cannot trace it back any further.
+    cites: [1-maccabees|1 Macc 4:52-59, josephus-antiquities|12.7.7, talmud-bavli|Shabbat 21b:10]
+  - claim: Jews used the dreidel to hide Torah study from the Greeks.
+    text: This tale is first recorded about 1890, some two thousand years after the revolt. The dreidel is a Jewish form of a European betting top. Its letters first stood for the moves in the game. David Golinkin, a rabbi and scholar, says that the holy meanings were all added later.
+    cites: [wikipedia|Dreidel, golinkin-dreidel|The game before Hanukkah]
+matters: It is the only major Jewish holiday about events that history can date well. It is not in the Hebrew Bible, though its story is told in the books of Maccabees.
+asks:
+  - q: Is Hanukkah about a war or about a miracle?
+    text: 'The books of Maccabees praise fighters who won back their Temple. The Talmud says little of the war and tells of oil that kept burning. Some people care most about the war: a small people would not give up its way of life. Others care more about the light, and hope. The prayer for the day thanks God for giving “the many into the hands of the few,” so it calls the victory itself a miracle. It mentions lamps, but no jar of oil.'
+    cites: [1-maccabees|1 Macc 4:52-59, talmud-bavli|Shabbat 21b:10, al-hanissim|For Hanukkah]
+  - q: Where is the miracle of the oil?
+    text: 'It is not in the books of Maccabees, written soon after. It appears in the Talmud, centuries later: one jar of oil, enough for a day, burns for eight.'
+    cites: [talmud-bavli|Shabbat 21b]
+tells:
+  - the-hammer
+stories:
+  - the-roman-handshake
+portions:
+  - miketz
+questions: []

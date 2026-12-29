@@ -1,0 +1,118 @@
+id: christmas
+name: Christmas
+faith: christian
+hebrew: Χριστούγεννα
+means: Christ’s Mass, in English; Christ’s birth, in Greek
+when: 25 December; 7 January for churches that keep the older calendar; 6 January for most Armenians
+season: 12
+line: Christians celebrate the birth of Jesus, whom they believe is the Son of God.
+story:
+  - title: 'Luke: an angel visits Mary'
+    text: The Gospel of Luke, one of four books about the life of Jesus, starts in Nazareth, a town in the north. The angel Gabriel comes to Mary, a young woman who is engaged to Joseph. He says that she will have a son by the power of God, and must call him Jesus. Mary asks how this can be. Then she says yes.
+    cites: [luke|Luke 1:26-35, luke|Luke 1:36-38]
+  - title: 'Luke: a baby in a manger'
+    text: The Roman emperor orders a count of all his people. So Joseph takes Mary south to Bethlehem, the town of his ancestor King David. There is no room for them at the inn. Mary has her baby there, and lays him in a manger, a feeding box for animals. That night an angel tells shepherds in the fields, and they hurry to see him.
+    cites: [luke|Luke 2:1-7, luke|Luke 2:8-16]
+  - title: 'Matthew: Joseph’s dream'
+    text: The Gospel of Matthew tells it from Joseph’s side. He learns that Mary is pregnant, and he knows that the child is not his. He plans to end the engagement quietly. Then an angel speaks to him in a dream. The child is from the Holy Spirit, the angel says, so do not be afraid to marry her. Joseph wakes up and does as he was told.
+    cites: [matthew|Matt 1:18-25]
+  - title: 'Matthew: the star'
+    text: Wise men come from the east. They have seen a star, and they ask where the new king of the Jews is. This frightens Herod, who is already king. The star leads the wise men to a house in Bethlehem. They kneel to the child and give him gold, frankincense and myrrh. A dream warns them not to go back to Herod.
+    cites: [matthew|Matt 2:1-6, matthew|Matt 2:7-12]
+  - title: 'Matthew: the escape to Egypt'
+    text: Another dream warns Joseph that Herod wants to kill the child. The family flees to Egypt by night. Herod orders the death of all the boys in Bethlehem who are two or younger. When Herod dies, the family comes back. They are afraid of his son, who now rules in the south. So they go north and settle in Nazareth.
+    cites: [matthew|Matt 2:13-18, matthew|Matt 2:19-23]
+rests: The story is in the New Testament, the Christian part of the Bible, and not in the Torah. It is set about 4 BCE or a little before. Most scholars think Matthew and Luke wrote it down some 80 to 100 years later, and neither gives a date for the birth.
+changed:
+  - from: 200
+    to: 200
+    when: About 200 CE
+    title: Guessing the day
+    text: Clement, a Christian teacher in Egypt, reports that some people have worked out the day of the birth. Their answers fall in April and May. He does not mention December. Christians have been telling the story for over a century by now, but we have no clear sign of a yearly feast for it.
+    cites: [wikipedia|Date of the birth of Jesus]
+  - from: 336
+    to: 336
+    when: 336 CE
+    title: 25 December in Rome
+    text: A calendar made in Rome lists the birth of Christ on 25 December. The copy we have is from 354, but historians generally agree that this part was written in 336. It is the earliest firm evidence for the date.
+    cites: [wikipedia|Date of the birth of Jesus]
+  - from: 379
+    to: 500
+    when: 379 to the 400s
+    title: The date moves east
+    text: Many eastern Christians mark the birth on 6 January, together with the baptism of Jesus. Now the Roman date spreads to them. It reaches Constantinople, the eastern capital, in 379. Antioch in Syria follows by about 388, and Alexandria in Egypt in the next century. The Armenian church keeps 6 January.
+    cites: [wikipedia|Christmas]
+  - from: 567
+    to: 567
+    when: 567 CE
+    title: Twelve days
+    text: A meeting of bishops at Tours, in France, declares that the twelve days from Christmas to 6 January are one holy season. It also tells people to fast in the weeks before. In the West those weeks become Advent, a time of waiting.
+    cites: [wikipedia|Christmas]
+  - from: 1223
+    to: 1223
+    when: 1223 CE
+    title: The living manger
+    text: Francis of Assisi, an Italian preacher who chose to live in poverty, acts out the birth in the village of Greccio. Living people play the parts. He got the idea from a visit to the Holy Land. The story was written down about forty years later. Manger scenes and Christmas plays then spread across Europe.
+    cites: [wikipedia|Nativity scene, wikipedia|Christmas]
+  - from: 1539
+    to: 1539
+    when: 1500s
+    title: The tree
+    text: Lutherans are Christians who follow Martin Luther, a German who broke with the Pope. They keep Christmas and give it new songs. Records say that a Christmas tree stood in Strasbourg cathedral in 1539. The tree is first recorded among German Lutherans, and other Christians take it up much later.
+    cites: [wikipedia|Christmas tree, wikipedia|Christmas]
+  - from: 1647
+    to: 1681
+    when: 1647 to 1681
+    title: Christmas is banned
+    text: Puritans are strict Protestants who want only what the Bible commands. The Bible never tells anyone to keep Christmas, and they dislike the drinking and noise. They ban it in England in 1647, and crowds riot. Boston in America bans it in 1659. England brings it back in 1660, and Boston’s ban ends in 1681.
+    cites: [wikipedia|Christmas]
+  - from: 1843
+    to: 1900
+    when: 1800s
+    title: A family day
+    text: The English writer Charles Dickens publishes A Christmas Carol in 1843. It is about a mean man who learns to be kind. Books like this help to turn a rowdy public feast into a day for family, children and giving to the poor. The first printed Christmas card goes on sale in the same year.
+    cites: [wikipedia|Christmas]
+around:
+  - place: Rome
+    who: Roman Catholics
+    title: Mass at midnight
+    text: 'The feast begins with a Mass, the service of bread and wine, in the night before 25 December. A pilgrim called Egeria saw a midnight service in Bethlehem about 381, and the custom later came to Rome. Priests may say three Masses for the day: at midnight, at dawn and in daylight. Four weeks of Advent lead up to it.'
+    cites: [wikipedia|Midnight Mass, wikipedia|Nativity Fast]
+  - place: Constantinople and the Orthodox East
+    who: Eastern Orthodox Christians
+    title: Forty days of fasting, and two dates
+    text: Orthodox Christians prepare with forty days without meat, eggs or milk. All of them keep 25 December, but on two calendars. Greeks and Romanians use one that matches the everyday calendar. Russians and Serbs use the older Julian calendar, which now runs 13 days behind. So their Christmas falls on 7 January.
+    cites: [wikipedia|Nativity Fast, wikipedia|Christmas]
+  - place: Armenia
+    who: Armenian Apostolic Christians
+    title: Birth and baptism on one day
+    text: The Armenian church never took up 25 December. It keeps an older eastern custom, and celebrates the birth and the baptism of Jesus together on 6 January. Both are times when God is shown to the world. After the service a cross is dipped in water, as Jesus went down into the river Jordan.
+    cites: [wikipedia|Epiphany (holiday), wikipedia|Christmas]
+  - place: Ethiopia and Eritrea
+    who: Ethiopian and Eritrean Orthodox Christians
+    title: The Fast of the Prophets
+    text: Believers fast for about 43 days, with no meat, eggs or milk. It is called the Fast of the Prophets, after those who foretold the birth. The service lasts most of the night before 7 January. Many wear thin white cotton. Pilgrims go to Lalibela, a town of churches in the highlands.
+    cites: [wikipedia|Ethiopian Christmas, wikipedia|Nativity Fast]
+  - place: Germany and Scotland
+    who: Protestants
+    title: Keep it, or leave it out
+    text: Protestants split over the day. Lutherans and Anglicans, the Church of England’s family, kept it, with carols and readings. The Presbyterian church in Scotland dropped it, because the Bible does not command it. Scotland’s parliament abolished it in 1640. Today most Protestants celebrate it, and a few churches still choose not to.
+    cites: [wikipedia|Christmas]
+disputed:
+  - claim: Christmas is a pagan feast with a new name.
+    text: Nobody is sure. 25 December was the Roman date of the winter solstice, and a feast of the sun god fell on it. Some scholars think the church took over that feast. Others say the evidence for the sun feast is no older than for Christmas. They think Christians counted nine months from 25 March, when Mary became pregnant.
+    cites: [wikipedia|Date of the birth of Jesus]
+  - claim: Jesus was born on 25 December in the year 1.
+    text: No Gospel gives a day or a season. Matthew sets the birth under King Herod, and most scholars think Herod died in 4 BCE. So Jesus was probably born a few years “before Christ”. The monk who worked out our count of years, about 525 CE, seems to have been slightly off.
+    cites: [matthew|Matt 2:1-6, wikipedia|Date of the birth of Jesus]
+  - claim: Three kings and the shepherds met at the stable.
+    text: The usual manger scene joins two stories. The shepherds are only in Luke. The wise men are only in Matthew, who does not call them kings or say how many came. He names three gifts. They visit a house, and no Gospel mentions a stable, an ox or a donkey at the birth.
+    cites: [matthew|Matt 2:7-12, luke|Luke 2:8-16]
+asks:
+  - q: Why are there two different stories of one birth?
+    text: Luke starts in Nazareth, and has a count of the people, a manger and shepherds. Matthew starts in Bethlehem, and has a star, wise men and an escape to Egypt. Many Christians fit the two together as one longer story. Many scholars think each writer shaped his own. Matthew’s Jesus is like Moses, saved from a king who kills baby boys. Luke’s is good news for the poor. Both agree on Mary, Joseph, Bethlehem and King Herod’s time.
+    cites: [matthew|Matt 2:13-18, luke|Luke 2:8-16, wikipedia|Nativity of Jesus]
+tells: ["The birth of Jesus"]
+stories: []
+portions: []
+questions: []

@@ -1,0 +1,121 @@
+id: shabbat
+name: Shabbat, the Sabbath
+also:
+  - Sabbath
+  - Shabbat
+  - Shabbos
+  - Shabbes
+  - Shabbat shalom
+faith: jewish
+hebrew: שַׁבָּת
+means: Stopping, or rest
+when: Every week, from just before sunset on Friday until the stars come out on Saturday
+line: One day in every seven, work stops, because God rested and because slaves could not.
+story:
+  - title: God stops
+    text: In six days God makes the sky, the earth, and everything that lives. On the seventh day the work is finished, and God rests. He blesses that day and makes it holy. It is the first thing in the Bible to be called holy. No people is told to keep it yet.
+    cites: [gen|Gen 2:1-3]
+  - title: Bread for two days
+    text: Israel has escaped from Egypt and is hungry in the desert. Each morning God sends manna, a bread that lies on the ground. On the sixth day there is twice as much. Moses says that the seventh day is a Sabbath, and none will fall. Some people go out to look anyway. They find nothing.
+    cites: [exod|Exod 16:22-30]
+  - title: One of the Ten
+    text: 'At Mount Sinai God gives Israel the Ten Commandments. One of them is to keep the Sabbath. It is not only for the head of the house. Children, servants, animals and the stranger must rest too. When Moses repeats the law forty years later, he adds a reason: remember that you were slaves in Egypt.'
+    cites: [exod|Exod 20:8-11, deut|Deut 5:12-15]
+  - title: A sign for ever
+    text: God calls the Sabbath a sign between him and Israel for ever. The rule is hard. Anyone who breaks it is to be put to death. In one short story a man is caught gathering sticks on the Sabbath, and the people stone him. The Torah tells it in five verses and explains very little.
+    cites: [exod|Exod 31:12-17, num|Num 15:32-36]
+rests: All of this is in the Torah. The story is set at the creation of the world and in the desert after Egypt. The books were written much later, and scholars disagree about when. A Hebrew letter on a piece of pottery, from about 630 BCE, may be the oldest mention of the Sabbath outside the Bible.
+changed:
+  - from: -630
+    to: -630
+    when: About 630 BCE
+    title: A note from a farm worker
+    text: At a small fort on the coast of Judah, a worker complains in writing that his cloak was taken. He says that he had finished his work “before” a word that may be Sabbath. Others think that it only means “before stopping”. If it is the Sabbath, ordinary workers already marked the day.
+    cites: [wikipedia|Yavne-Yam ostracon, wikipedia|Biblical Sabbath]
+  - from: -445
+    to: -430
+    when: Set in the 400s BCE
+    title: The gates are shut
+    text: Nehemiah, a Jew sent by the Persian king to govern Jerusalem, finds people pressing grapes and selling fish on the Sabbath. He has the city gates shut from Friday evening until the day is over. So the law was known, but many people were not keeping it.
+    cites: [neh|Neh 13:15-22]
+  - from: -167
+    to: -166
+    when: About 167 BCE
+    title: May you fight to stay alive?
+    text: A Greek king bans Jewish law. Families hide in caves, and soldiers attack them on the Sabbath. They will not fight on that day, and about a thousand die. The rebels who hear of it decide that they will defend themselves on the Sabbath. Later the rabbis rule that saving any life comes first.
+    cites: [1-maccabees|1 Macc 2:32-41, talmud-bavli|Yoma 85b:2-3]
+  - from: 50
+    to: 321
+    when: 50–321 CE
+    title: Christians choose Sunday
+    text: The first Christians were Jews. Early on, Christians also met on Sunday, because they believe that Jesus rose from the dead on that day. In 321 the Roman emperor Constantine made Sunday a day of rest in the cities. Farmers could go on working. Most churches came to see Sunday as the day of worship.
+    cites: [acts|Acts 20:7, wikipedia|Lord's Day]
+  - from: 200
+    to: 200
+    when: About 200 CE
+    title: Thirty-nine kinds of work
+    text: The Torah says not to work, and hardly says what work is. The rabbis write a list in the Mishnah, their first book of law. It has thirty-nine kinds, such as planting, baking, writing and lighting a fire. They also ask for a lamp in every home before dark, and for a blessing over wine.
+    cites: [mishnah|Shabbat 7:2, mishnah|Shabbat 2:7, talmud-bavli|Pesachim 106a:5]
+  - from: 1500
+    to: 1600
+    when: 1500s
+    title: Here comes the bride
+    text: Jewish mystics in Safed, a town in Galilee, walk out into the fields on Friday evening to welcome the Sabbath like a bride. The rabbis of the Talmud had already called her a bride and a queen. Solomon Alkabetz of Safed writes a song for it, “Lekha Dodi”. Jews now sing it all over the world.
+    cites: [talmud-bavli|Shabbat 119a:2, wikipedia|Lekha Dodi, encyclopedia-of-religion|Shabbat]
+  - from: 1840
+    to: 2026
+    when: Since the 1800s
+    title: Trains, lights and cars
+    text: New machines raise new questions. Orthodox rabbis, who hold to the traditional law, forbid driving and switching on lights. Conservative rabbis often allow a drive to synagogue. Reform Jews mostly let each person decide what counts as work. In the late 1800s some Reform groups in America even moved their main service to Sunday.
+    cites: [encyclopedia-of-religion|Shabbat, wikipedia|Shabbat]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews
+    title: Shabbos, and a sweeter loaf
+    text: Many say “Shabbos”, not “Shabbat”. Two loaves recall the double manna in the desert. Ashkenazi law lets the bread be sweet and rich with egg, and still counts it as bread for the blessing. That follows Moses Isserles, a rabbi of Kraków in the 1500s, known as the Rema.
+    cites: [wikipedia|Shabbat, jewish-link|Sephardic guests and water challah, wikipedia|Moses Isserles, exod|Exod 16:22]
+  - place: Spain, North Africa and the Middle East
+    who: Sephardi Jews
+    title: Love poems on Friday
+    text: Sephardi Jews descend from the Jews of Spain. Many chant the whole Song of Songs, the Bible’s book of love poems, before the Sabbath. They read it as the love between God and Israel. Their law follows Joseph Karo, a rabbi of the 1500s. He held that sweet dough is cake, so many use plain bread.
+    cites: [oztorah|Song of Songs on Friday night, jewish-link|Sephardic guests and water challah]
+  - place: Yemen
+    who: Yemenite Jews
+    title: Every verse, twice
+    text: When the Torah is read on the Sabbath, each verse is followed by an old translation. It is in Aramaic, which many Jews spoke in Roman times. Other communities dropped this. The person called up also reads his own part, as was once usual. Children may be called up from the age of six.
+    cites: [jewish-link|Introduction to Yemenite practice, israel-national-news|Yemenite synagogue in Be'er Sheva]
+  - place: Northern Ethiopia
+    who: Beta Israel, the Jews of Ethiopia
+    title: No flame at all
+    text: They kept the Sabbath very strictly, by the Torah and their own holy books. They did not know the Talmud. Most lit no fire or candle, ate cold food and made no journeys. By their tradition even danger to life did not set the day aside. Most now live in Israel, and many have taken up rabbinic customs.
+    cites: [encyclopedia-of-religion|Judaism in Northeast Africa, ono-college|Shabbat in the Ethiopian tradition]
+  - place: Egypt, Crimea and Israel
+    who: Karaite Jews
+    title: Only what the Bible says
+    text: Karaites follow the Hebrew Bible and do not accept the Talmud as law. The Bible forbids fire in your home on the Sabbath. Rabbis say that a lamp lit earlier may burn on. Karaites have read the verse to rule that out too, so they light no Sabbath candles. Their movement grew from the 700s.
+    cites: [exod|Exod 35:1-3, wikipedia|Karaite Judaism]
+  - place: Rome, Ethiopia and beyond
+    who: Christians
+    title: Sunday, Saturday, or both
+    text: Most Christians keep Sunday, which they call the Lord’s Day, for worship. They recall that Jesus rose on that day. Some Protestants also rest on it, as on a Sabbath. The Ethiopian Orthodox Church honors both days. Seventh-day Adventists and a few other churches keep the seventh day, Saturday.
+    cites: [wikipedia|Lord's Day, wikipedia|Shabbat]
+disputed:
+  - claim: The Sabbath was copied from Babylon
+    text: The people of Babylon had a day called shapattu, and the names sound alike. But that was the day of the full moon, not every seventh day. They also had unlucky days, when the king avoided certain acts. Nobody has found a weekly day of rest for everyone there. Scholars still disagree about any link.
+    cites: [wikipedia|Shabbat, encyclopedia-of-religion|Shabbat]
+  - claim: The emperor Constantine moved the Sabbath to Sunday
+    text: Christians met on Sunday long before him. Justin, a Christian teacher in Rome about 150, describes it. What Constantine did in 321 was to make Sunday a day off by law. The Jewish Sabbath never moved. Some Christians who keep Saturday give Constantine a larger part in the story.
+    cites: [wikipedia|Lord's Day]
+  - claim: The Torah tells Jews to light Sabbath candles
+    text: It does not. It only forbids lighting a fire on the day itself. The rabbis asked for a lamp before dark, so that the evening would be bright and peaceful. Some scholars think that the custom grew stronger as an answer to the Karaites, who sat without light.
+    cites: [exod|Exod 35:3, mishnah|Shabbat 2:7, encyclopedia-of-religion|Shabbat]
+asks:
+  - q: Is a day of rest a gift or a rule?
+    text: The Torah makes it a command, with a heavy penalty. Yet the Talmud says that God called it a gift from his own store. Perhaps it has to be a rule. A servant can rest only if the master must stop too. Others say that too many rules can crush the gift. Jesus said that the Sabbath was made for people, and not people for the Sabbath. A rabbi in the Talmud says nearly the same. What would you stop doing for a day?
+    cites: [talmud-bavli|Shabbat 10b:4, deut|Deut 5:12-15, mark|Mark 2:27, talmud-bavli|Yoma 85b:2]
+tells:
+  - The seven days of creation
+  - Manna
+stories: []
+portions: []
+questions: []

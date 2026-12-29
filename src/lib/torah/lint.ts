@@ -18,7 +18,12 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
   for (const n of t.neighbors) for (const s of n.says) yield { owner: `neighbor "${n.id}" (${s.title})`, cites: s.cites };
   for (const w of t.works) yield { owner: `work "${w.id}"`, cites: w.cites };
   for (const q of t.questions) for (const p of q.positions) yield { owner: `question "${q.id}" (${p.title})`, cites: p.cites };
-  for (const p of [...t.portions, ...t.holidays]) {
+  for (const h of t.holidays) {
+    for (const x of [...h.story, ...h.changed, ...h.around]) yield { owner: `holiday "${h.id}" (${x.title})`, cites: x.cites };
+    for (const x of h.disputed) yield { owner: `holiday "${h.id}" (${x.claim})`, cites: x.cites };
+    for (const x of h.asks) yield { owner: `holiday "${h.id}" (${x.q})`, cites: x.cites };
+  }
+  for (const p of t.portions) {
     for (const x of p.parts) yield { owner: `reading "${p.id}" (${x.title})`, cites: x.cites };
     yield { owner: `reading "${p.id}" (question)`, cites: p.ask.cites };
   }
@@ -87,6 +92,8 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   for (const h of t.holidays) {
     for (const id of h.portions) need(portions, id, `holiday "${h.id}" portion`);
     for (const id of h.stories) if (!t.stories.some((s) => s.id === id)) need(kb.stories, id, `holiday "${h.id}" story`);
+    for (const id of h.tells) if (!t.stories.some((s) => s.id === id) && !t.cards?.some((c) => c.term === id)) err(`holiday "${h.id}" tells "${id}", which is no story or card`);
+    h.changed.forEach((x, i) => { if (x.to < x.from || (i > 0 && x.from < h.changed[i - 1].from)) err(`holiday "${h.id}": "${x.title}" is out of order`); });
     for (const id of h.questions) need(new Set(t.questions.map((q) => q.id)), id, `holiday "${h.id}" question`);
   }
 

@@ -47,7 +47,7 @@ export function readWhen(torah: Torah, story: string) {
   const range = s && parseRange(s.reference);
   return {
     portions: range ? torah.portions.filter((p) => overlaps(parseRange(p.reading)!, range)) : [],
-    holidays: torah.holidays.filter((h) => h.stories.includes(story)),
+    holidays: torah.holidays.filter((h) => [...h.tells, ...h.stories].includes(story)),
   };
 }
 

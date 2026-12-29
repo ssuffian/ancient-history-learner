@@ -39,6 +39,7 @@ export default async function CalendarPage() {
             </div>
           ))}
         </div>
+        <p><Link href="/holidays" className={LINK}>All the holidays</Link></p>
         <p className="max-w-2xl text-sm text-foreground/70">Dates are for communities outside Israel, where some holidays last a day longer and the portions can run a week behind. They come from {calendar.source}.</p>
       </section>
     </TorahPage>

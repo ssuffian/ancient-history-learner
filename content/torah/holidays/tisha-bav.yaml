@@ -1,0 +1,120 @@
+id: tisha-bav
+name: Tisha B’Av
+faith: jewish
+hebrew: תִּשְׁעָה בְּאָב
+means: The 9th of Av
+when: The 9th of the Hebrew month of Av, in July or August
+season: 7
+line: A day of fasting for the two Temples in Jerusalem, both destroyed, and for later disasters.
+story:
+  - title: The city is shut in
+    text: Nebuchadnezzar, the king of Babylon, brings his whole army to Jerusalem. It is the tenth day of the tenth month. His soldiers build towers against the walls, and nobody can get out. The siege goes on until the king of Jerusalem’s eleventh year. The food runs out. Then the wall is broken, and the king of Jerusalem runs away by night. He is caught.
+    cites: [2kgs|2 Kgs 25:1-7]
+  - title: The Temple burns
+    text: In the fifth month, called Av, a Babylonian commander comes to Jerusalem. He burns the Temple that King Solomon built, the palace and the big houses. His soldiers pull down the walls. Most of the people who are left are marched away to Babylon. Some of the poorest stay behind to work the vines and fields.
+    cites: [2kgs|2 Kgs 25:8-12, jer|Jer 52:12-14]
+  - title: The last governor
+    text: Babylon puts a local man named Gedaliah in charge of those who stay. In the seventh month a man of the royal family, Ishmael, comes to eat with him. Ishmael and ten others get up from the meal and kill him. After that, many of the people who are left run away to Egypt.
+    cites: [jer|Jer 41:1-3, wikipedia|Fast of Gedalia]
+  - title: It happens again
+    text: The Temple is built again, and it stands for more than five hundred years. Then the Jews rise up against Rome. In 70 CE Titus, a Roman general, surrounds Jerusalem. A soldier sets the Temple on fire. Josephus, a Jewish historian who was there, says it burned on the same date as the first one. He gives that date as the tenth of the month.
+    cites: [josephus-wars|6.4.5]
+  - title: The wrong guest
+    text: The Talmud, the great collection of rabbis’ teachings, tells a story to explain it. A man sends for his friend Kamtza. The servant brings Bar Kamtza, whom the man hates. Bar Kamtza begs not to be shamed and offers to pay for the whole feast. He is thrown out while the rabbis sit and watch. In his anger he turns the emperor against the Jews.
+    cites: [talmud-bavli|Gittin 55b:16-18, talmud-bavli|Gittin 56a:1-5]
+rests: The first fall of Jerusalem, in 586 BCE, is told in the books of Kings, Jeremiah and Lamentations, not in the Torah. The second, in 70 CE, is too late for the Hebrew Bible. Josephus wrote about it within ten years. The story of the wrong guest comes from the Talmud, written down centuries later.
+changed:
+  - from: -586
+    to: -518
+    when: 586 to about 518 BCE
+    title: Four fasts
+    text: After the first Temple falls, people fast in four different months. The prophet Zechariah names them, and says they will one day turn into feasts. Three smaller fasts are still kept, from dawn to dark. The 10th of Tevet recalls the siege, and the 17th of Tammuz the broken wall. The Fast of Gedaliah recalls the murdered governor.
+    cites: [zech|Zech 7:3-5, zech|Zech 8:18-19, talmud-bavli|Rosh Hashanah 18b:4-6, wikipedia|Fast of Gedalia]
+  - from: 70
+    to: 200
+    when: 70 to about 200 CE
+    title: Five disasters, one date
+    text: The Mishnah, a book of rabbis’ law, puts five disasters on this day. God says that the people who left Egypt will not enter the land. Both Temples fall. Rome captures Betar, the last fortress of a later revolt, and plows up Jerusalem. The Mishnah also bans meat and wine at the last meal before the fast.
+    cites: [mishnah|Taanit 4:6-7]
+  - from: 333
+    to: 420
+    when: 300s and early 400s
+    title: Paying to weep
+    text: Rome has banned Jews from living in Jerusalem. Two Christian writers describe them coming back once a year to mourn. A traveler in 333 sees them tear their clothes beside a stone where the Temple stood. Jerome, a scholar who lived in Bethlehem, says that Roman soldiers made them pay for the right to weep.
+    cites: [wikipedia|Tisha B'Av]
+  - from: 500
+    to: 1141
+    when: 500s to 1100s
+    title: Poems of grief
+    text: 'Poets write laments for the day, called kinot. Elazar Kallir writes some of the most important ones in the land of Israel, probably in the 500s. Later, in Spain, Judah Halevi writes a poem of longing for Jerusalem: “Zion, will you not ask?” Many poets copy its form.'
+    cites: [wikipedia|Tisha B'Av, jimena|Tisha B'Av]
+  - from: 1096
+    to: 1492
+    when: 1096 to 1492
+    title: New griefs join the old
+    text: Later disasters are remembered on this day too. Crusaders kill Jewish communities along the Rhine in 1096. England expels its Jews in 1290, and the order is dated to the 9th of Av. Spain expels its Jews in the summer of 1492. Laments for some of these losses enter the prayers.
+    cites: [wikipedia|Tisha B'Av, jimena|Tisha B'Av]
+  - from: 1400
+    to: 1565
+    when: 1400s and 1500s
+    title: Mourning grows longer
+    text: In Austria, around 1400, Rabbi Isaac Tyrnau writes that people hold no weddings for the three weeks before the day. In the 1500s Joseph Karo writes the main code of Jewish law. He says that some people give up meat and wine for a week, or even three. What a few very strict people did slowly becomes the rule for many.
+    cites: [wikipedia|The Three Weeks, wikipedia|Tisha B'Av]
+  - from: 1945
+    to: 2026
+    when: Since 1945
+    title: The Holocaust, and Jerusalem
+    text: New laments are written for the six million Jews killed in the Holocaust. In 1967 Israel takes the old city of Jerusalem. Some rabbis then suggest changing a prayer that calls the city empty and ruined. Most communities keep the old words. After the Hamas attack of 7 October 2023, some communities add laments for its victims.
+    cites: [wikipedia|Tisha B'Av]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose families come from Central and Eastern Europe
+    title: Three weeks without weddings
+    text: Mourning builds up in steps. There are no weddings or haircuts for three weeks. Many people also give up meat and wine for the last nine days. On the day itself they sit on low stools or on the floor until midday, and spend most of the morning on poems of grief.
+    cites: [wikipedia|The Three Weeks, wikipedia|Tisha B'Av]
+  - place: Spain, the Balkans and North Africa
+    who: Sephardi Jews, whose families were expelled from Spain in 1492
+    title: Job, and a black curtain
+    text: The strictest customs begin only in the week of the fast. Many congregations also read from the Book of Job, about a good man who suffers. Spanish and Portuguese synagogues hang a black curtain at the front. The loss of Spain is part of the day, since it came in the same season.
+    cites: [jimena|Tisha B'Av, wikipedia|The Three Weeks, wikipedia|Tisha B'Av]
+  - place: Yemen
+    who: Yemenite Jews
+    title: Counting from both Temples
+    text: A leader announces how many years have passed since the Temple fell. Many communities do this, but Yemenite Jews count from both Temples. Their tradition says their families left when the first one fell. Many follow the old rule of Maimonides, a thinker of the 1100s, and give up meat only at the last meal.
+    cites: [open-siddur|Count of years since the destruction, jewish-dispatch-yemen|Yemen and the 9th of Av]
+  - place: Ethiopia
+    who: Ethiopian Jews, also called Beta Israel
+    title: Seventeen days in Av
+    text: Ethiopian Jews had their own calendar and did not know the rabbis’ one. Priests and devout elders fasted by day for the first nine days of Tammuz. They fasted again for the first seventeen days of Av, in memory of the destruction of Jerusalem.
+    cites: [nacoej-ethiopian-holidays|Fasts]
+  - place: Egypt
+    who: Karaite Jews, who follow the written Bible and not the Talmud
+    title: The 7th and the 10th
+    text: The Bible never says the 9th. It gives the 7th of the month in Kings and the 10th in Jeremiah, so Karaites fast on both. They also keep the 9th of Tammuz for the broken wall, as Jeremiah says. From the start of Tammuz to the 10th of Av they eat no meat and hold no weddings.
+    cites: [karaites-org|Days of fasting, 2kgs|2 Kgs 25:8-9, jer|Jer 52:6-7, jer|Jer 52:12-13]
+  - place: Germany and North America
+    who: Reform, Conservative and other non-Orthodox Jews
+    title: To mourn the Temple, or not
+    text: Early Reform Judaism discouraged the day, since the old Temple has no central place in its beliefs. Many Reform synagogues still leave it out. Others keep it as a day to remember all Jewish suffering, or the suffering of all people. Most Conservative synagogues keep the fast and the reading.
+    cites: [wikipedia|Tisha B'Av]
+disputed:
+  - claim: Both Temples were destroyed on the 9th of Av.
+    text: The Bible gives the 7th and the 10th for the first Temple. Josephus gives the 10th for the second. The Talmud knows about the two Bible dates. It explains that the enemy came in on the 7th, lit the fire late on the 9th, and the Temple burned through the 10th. The 9th is the day tradition chose.
+    cites: [2kgs|2 Kgs 25:8-9, jer|Jer 52:12-13, josephus-wars|6.4.5, talmud-bavli|Taanit 29a:8-10]
+  - claim: Spain expelled its Jews on the 9th of Av.
+    text: It was very close. The king and queen gave Jews until 31 July 1492 to become Christians or leave. That was the 7th of Av. The last Jews are remembered as leaving on 2 August, which was the 9th. Leaders of the exiles saw a meaning in the timing, and the two have been joined ever since.
+    cites: [jimena|Tisha B'Av]
+matters: The end of the Temple could have been the end of the people. The exile in Babylon may be when much of the Torah was finished, and after Rome came the Talmud.
+asks:
+  - q: Jerusalem is a large, living city again. Should people still mourn for it?
+    text: This is an old question. When the second Temple was being built, people asked whether to go on fasting. Zechariah answered that what matters is how you treat each other. Today some Jews say the city is no longer in ruins, so the day has lost its reason. Others say the Temple is still gone, or that the day now holds many other griefs. The rabbis taught that whoever mourns for Jerusalem will share in its joy. What should a people never forget?
+    cites: [zech|Zech 7:3-10, talmud-bavli|Taanit 30b:4, wikipedia|Tisha B'Av]
+  - q: Were both on the same day?
+    text: The Bible gives the 7th and the 10th of Av for the first. The rabbis settled on the 9th, and added other disasters to it, starting with the night Israel wept over the spies’ report.
+    cites: [num|Num 14:1-4]
+tells: ["by-the-rivers-of-babylon","the-temple-falls"]
+stories: ["the-flood"]
+portions:
+  - shelach
+  - devarim
+questions: []

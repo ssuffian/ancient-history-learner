@@ -1,0 +1,116 @@
+id: ashura
+name: Ashura
+also:
+  - Karbala
+  - Muharram
+  - day of Ashura
+faith: islamic
+hebrew: عَاشُورَاء
+means: The tenth
+when: 10 Muharram, in the first month of the Islamic year. It comes about 11 days earlier each year
+season: 6
+line: A day to thank God for saving Moses, and a day to mourn Husayn, Muhammad’s grandson.
+story:
+  - title: The sea opens
+    text: Moses leads the people of Israel out of Egypt. Pharaoh’s army comes up behind them, and the sea is in front. His people cry that they are caught. God tells Moses to strike the sea with his staff. It parts, and each side stands like a mountain. Israel walks through. Pharaoh’s army is drowned.
+    cites: [quran|Q 26:61-66, exod|Exod 14:21-28]
+  - title: A fast in Medina
+    text: Many centuries later, in 622, Muhammad comes to the city of Medina in Arabia. Jews live there, and he sees them fasting. He asks why. They say that God saved Israel from its enemy on this day, and so Moses fasted. “We have more claim over Moses than you,” Muhammad says. He fasts, and tells his followers to fast too.
+    cites: [bukhari|2004]
+  - title: Husayn says no
+    text: It is the year 680, and Muhammad has been dead for 48 years. A new ruler, Yazid, wants everyone to swear loyalty to him. Husayn, the son of Muhammad’s daughter Fatima, refuses. The people of Kufa, a city in Iraq, ask him to come and lead them. He sets out with his family and a small band of men.
+    cites: [wikipedia|Ashura]
+  - title: Karbala
+    text: Yazid’s army stops them in the desert at Karbala. For days it keeps them from the river, and they have no water. On the tenth day of the month there is a battle. Husayn is killed, with most of the men of his family. The women and children are taken as prisoners to Damascus, the capital.
+    cites: [wikipedia|Ashura]
+  - title: The first tears
+    text: Husayn’s sister Zaynab lives, and so does one of his sons, who was too ill to fight. Shia tradition says that Zaynab and the other women hold the first gathering of mourning. They tell what happened, and weep. People have told it again every year since.
+    cites: [wikipedia|Mourning of Muharram]
+rests: Moses at the sea is in the Torah and in the Qur’an, but neither gives this date for it. The meeting in Medina is set in 622 and comes from reports written down in the 800s. The death of Husayn in 680 is an event of history, though the details come from later writers.
+changed:
+  - from: 622
+    to: 624
+    when: 622–624 CE
+    title: A duty, then a choice
+    text: Muhammad tells his followers to fast on Ashura. One report says that his own tribe in Mecca had fasted on it before Islam. Another says that he learned of it from the Jews of Medina. About two years later the month of Ramadan is commanded instead. From then on, people may fast on Ashura or not.
+    cites: [bukhari|2002, bukhari|2004, wikipedia|Ramadan]
+  - from: 632
+    to: 632
+    when: About 632 CE
+    title: The ninth and the tenth
+    text: Reports say that some followers were uneasy about sharing a fast with the Jews. Muhammad answered that next year they would fast on the ninth. He died before that day came. Many Sunni Muslims, the largest branch of Islam, therefore fast on both days, the ninth and the tenth.
+    cites: [jewish-encyclopedia|Ashura, wikipedia|Ashura]
+  - from: 680
+    to: 750
+    when: 680–750 CE
+    title: Quiet mourning
+    text: After Husayn’s death his family and friends mourn him in private homes. The rulers, the Umayyad family, do not want him remembered. Under the ruler Abd al-Malik the day was kept as a cheerful public holiday. Meanwhile the people loyal to Husayn’s family became a separate branch of Islam, the Shia.
+    cites: [wikipedia|Mourning of Muharram, wikipedia|Ashura]
+  - from: 963
+    to: 963
+    when: 963 CE
+    title: Grief in the streets
+    text: A Shia family, the Buyids, now rules in Baghdad. On Ashura the markets close. Mourners in black walk through the streets, weeping and striking their chests. It is the first public procession that we know of. Some Sunnis answered with riots and with processions of their own.
+    cites: [wikipedia|Mourning of Muharram]
+  - from: 1501
+    to: 1736
+    when: 1501–1736
+    title: Iran becomes Shia
+    text: The Safavids, a new family of rulers, make Shia Islam the religion of Iran. The ten days of mourning grow. Storytellers recite the events of Karbala in halls built for it. Actors begin to play them out. Some men cut themselves with blades. Early sources do not mention that custom.
+    cites: [wikipedia|Mourning of Muharram]
+  - from: 1978
+    to: 2014
+    when: 1978–2014
+    title: A day with political force
+    text: In Iran, preachers compared the king to Yazid, and this helped to bring him down in 1979. In Iraq, the ruler Saddam Hussein banned the marches until he fell in 2003. Forty days after Ashura, Shia pilgrims walk to Karbala. By 2014 there were said to be about twenty million.
+    cites: [wikipedia|Mourning of Muharram, wikipedia|Arba'in pilgrimage]
+  - from: 2004
+    to: 2015
+    when: 2004–2015
+    title: Attacks on mourners
+    text: Crowds on Ashura have been bombed several times. In March 2004 bombs in Karbala and Najaf killed over 180 Shia worshippers. In December 2011 a bomb in Kabul killed about 80. There have been attacks in Pakistan, India and Bangladesh too.
+    cites: [wikipedia|Ashura]
+around:
+  - place: Medina, Saudi Arabia
+    who: Sunni Muslims
+    title: A fast of thanks
+    text: Sunnis may choose to fast on the ninth and tenth, to thank God for saving Moses. Many also pray and give to the poor. Tradition adds that Noah left the ark on this day. Sunnis honor Husayn and call his death a tragedy. Most do not hold rites of mourning for him.
+    cites: [wikipedia|Ashura]
+  - place: Karbala, Iraq
+    who: Twelver Shia Muslims, the largest Shia group
+    title: Ten days of mourning
+    text: They gather for ten days to hear the story of Karbala, weep, and strike their chests in time. Crowds march, above all at Husayn’s tomb. In Iran the story is also acted as a play. They do not keep the day as a fast of joy, for their imams, or leaders, taught them to grieve.
+    cites: [wikipedia|Ashura, wikipedia|Mourning of Muharram]
+  - place: Western India
+    who: Dawoodi Bohras, a Shia community
+    title: Ten sermons
+    text: This community has its own leader, called the Syedna. In these ten days he gives a series of sermons on the Qur’an, the Prophet and Husayn. In 2024 he spoke in Karachi, Pakistan, to a crowd said to be over 80,000. The sermons were also shown live in other centers.
+    cites: ['geo-news|Bohra Muharram sermons, 2024']
+  - place: Anatolia, Turkey
+    who: Alevis
+    title: Twelve days without water
+    text: Alevis honor Ali, Husayn’s father, and his family. They fast for twelve days, and many drink no plain water, because Husayn had none. They eat no meat and play no music. Then they cook a dish of grains, fruit and nuts, called ashura, and share it. It gives thanks that Husayn’s son lived.
+    cites: [haci-bektas-institute|Traditional Alevism, wikipedia|Alevism]
+  - place: South Asia
+    who: Sufis, and some Sunnis who join Shia neighbors
+    title: A death that is not an end
+    text: Sufis are Muslims who seek a close, inner knowledge of God. Many have honored Husayn on this day. For them it is less a tragedy than a victory, because he gave himself up wholly to God. In South Asia some Sunnis also took part in Shia marches. This is less common now.
+    cites: [wikipedia|Ashura, wikipedia|Mourning of Muharram]
+disputed:
+  - claim: Ashura is just the Muslim Yom Kippur
+    text: The two are linked. Yom Kippur, the Jewish day of atonement, is also a fast on a tenth day. The name Ashura is close to the Hebrew word for tenth. Some scholars think that the Jews of Medina were keeping Yom Kippur. But the Torah ties that day to sin and forgiveness, not to the sea. The meaning changed.
+    cites: [lev|Lev 16:29-31, wikipedia|Ashura, jewish-encyclopedia|Ashura]
+  - claim: Shia Muslims cut themselves on Ashura
+    text: Only some do. Striking the chest with the hand is common. Drawing blood is another matter, and many Shia scholars forbid it. Iran has banned it since the 1990s. Some groups ask people to give blood to hospitals instead. Those who do cut themselves say that it lets them share a little of Husayn’s pain.
+    cites: [wikipedia|Mourning of Muharram, wikipedia|Tatbir, wikipedia|Ashura]
+  - claim: Sunnis celebrate Husayn’s death
+    text: They do not. All branches of Islam call him a martyr, someone who died for what is right. The Sunni fast is linked to Moses and is older than Karbala. It is true that some early rulers made the day a festival to drown out the mourning. That is one reason for the hurt.
+    cites: [wikipedia|Ashura, bukhari|2004]
+asks:
+  - q: Can one day be for thanks and for grief?
+    text: Some Shia Muslims say no. To be glad on the day when Husayn died would be cruel, whatever else happened on it. Many Sunnis answer that Muhammad himself fasted on this day to thank God for Moses, and that nothing later can cancel that. Others see one lesson in both stories. A cruel king has the power, and a few people refuse him. Moses gets away and Husayn does not. Does the story need a happy end to be worth telling?
+    cites: [wikipedia|Ashura, bukhari|2004, quran|Q 26:61-66]
+tells: ["out-of-egypt"]
+stories: []
+portions: []
+questions: []

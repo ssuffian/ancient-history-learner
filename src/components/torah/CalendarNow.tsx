@@ -56,7 +56,7 @@ export function CalendarNow({ built, calendar, portions, holidays, podcasts }: C
             <p className="text-sm text-foreground/70">From the Prophets this week: {now.week.haftarah}{now.week.special ? `. It is also ${now.week.special}.` : ""}</p>
           </>
         ) : now.holiday ? (
-          <p className="max-w-2xl font-prose text-xl leading-relaxed">The weekly portion waits for <Link href={`/calendar/${now.holiday.holiday}`} className={LINK}>{holiday(now.holiday.holiday).name}</Link>, which has readings of its own.</p>
+          <p className="max-w-2xl font-prose text-xl leading-relaxed">The weekly portion waits for <Link href={`/holidays/${now.holiday.holiday}`} className={LINK}>{holiday(now.holiday.holiday).name}</Link>, which has readings of its own.</p>
         ) : <p>No reading is listed for this week.</p>}
       </section>
 
@@ -70,7 +70,7 @@ export function CalendarNow({ built, calendar, portions, holidays, podcasts }: C
             return (
               <li key={h.start} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[15rem_minmax(0,1fr)]">
                 <div>
-                  <h3 className="font-display text-xl font-semibold"><Link href={`/calendar/${x.id}`} className="text-lapis hover:underline">{x.name}</Link></h3>
+                  <h3 className="font-display text-xl font-semibold"><Link href={`/holidays/${x.id}`} className="text-lapis hover:underline">{x.name}</Link></h3>
                   <p className="text-sm text-foreground/70">{inDays(daysBetween(day, h.start))}</p>
                 </div>
                 <div className="space-y-1">

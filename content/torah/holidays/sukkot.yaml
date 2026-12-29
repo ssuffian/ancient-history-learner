@@ -1,0 +1,117 @@
+id: sukkot
+name: Sukkot
+also:
+  - Sukkos
+  - Feast of Tabernacles
+  - sukkah
+  - lulav
+  - etrog
+faith: jewish
+hebrew: סֻכּוֹת
+means: Huts
+when: 15 Tishrei, for seven days, at the autumn harvest
+season: 10
+line: A harvest week of meals in a leafy hut, in memory of the desert years.
+story:
+  - title: Out into the desert
+    text: The people of Israel have just left Egypt. God does not lead them by the short road, because they might meet war and turn back. They go the long way, through the desert. By day God goes before them in a pillar of cloud. By night it is a pillar of fire, so they can see.
+    cites: [exod|Exod 13:17-22]
+  - title: Forty years on the road
+    text: At the edge of the promised land the people lose heart, and refuse to go in. God says they will wander for forty years, until their children are grown. In that time they own no fields and no houses. Moses later reminds them that God fed them, that their clothes did not wear out, and that their feet did not swell.
+    cites: [num|Num 14:31-34, deut|Deut 8:2-4]
+  - title: Live in huts for a week
+    text: 'God gives Moses a law for the time when they have land and crops. When the harvest is in, they must stop and be glad for seven days. They must live in huts. The reason is given too: so that their children will know that God made Israel live in huts on the way out of Egypt.'
+    cites: [lev|Lev 23:39-43]
+  - title: Everyone at the table
+    text: Moses adds who must be there. Sons and daughters are to be glad, and so are servants. So are the stranger, the orphan and the widow. These people own no harvest of their own. The feast is for them as much as for the farmer, because God has blessed all the work.
+    cites: [deut|Deut 16:13-15]
+rests: The law of the huts and the desert story are both in the Torah. Many scholars think they were written down centuries after the time they describe. The exodus story itself speaks of tents more than huts.
+changed:
+  - from: -800
+    to: -600
+    when: In what may be the oldest laws
+    title: The feast of gathering in
+    text: Two short laws in Exodus call this the feast of ingathering, at the end of the year. They speak of bringing in the crops, and they do not mention huts. So many scholars think it began as a harvest feast. In that view, the link to the desert was added or stressed later.
+    cites: [exod|Exod 23:16, exod|Exod 34:22, wikipedia|Sukkot]
+  - from: -445
+    to: -445
+    when: About 445 BCE
+    title: Huts on the roofs
+    text: Jews had come home from exile in Babylon. Ezra, a priest and scribe, read them the Law in Jerusalem. They found the command about huts and rushed to obey. They built with branches on roofs, in yards and at the Temple. The Bible says that Israel had not done this since the days of Joshua, long before.
+    cites: [neh|Neh 8:13-18]
+  - from: -100
+    to: 70
+    when: Until 70 CE
+    title: Water, light and dancing
+    text: Crowds came to the Temple in Jerusalem. Priests poured water on the altar, and people circled it with willow branches. At night, great lamps lit the city. Respected men danced with burning torches. The Mishnah, a law book finished about 200 CE, says that whoever has not seen this joy has never seen joy.
+    cites: [mishnah|Sukkah 4:5, mishnah|Sukkah 4:9, mishnah|Sukkah 5:1-4]
+  - from: 70
+    to: 90
+    when: After 70 CE
+    title: Branches for everyone, all week
+    text: People also held a palm branch, myrtle, willow and a citron, a fruit like a lemon. In the Temple they did this for seven days. Elsewhere it was only one day. Then Rome destroyed the Temple. Yohanan ben Zakkai, the leading rabbi of the time, told Jews everywhere to do it for seven days, to remember.
+    cites: [mishnah|Rosh Hashanah 4:3, lev|Lev 23:40]
+  - from: 1280
+    to: 1600
+    when: About 1280 to 1600
+    title: Guests from the Bible
+    text: 'The Zohar is the main book of Jewish mysticism, and it appeared in Spain in the 1200s. It speaks of seven holy guests who come to the hut: Abraham, Isaac, Jacob, Moses, Aaron, Joseph and David. Followers of Isaac Luria, a mystic in Safed in the 1500s, made a prayer to invite them, one each night.'
+    cites: [wikipedia|Sukkot, wikipedia|Tikkun Leil Shavuot]
+  - from: 1726
+    to: 1782
+    when: '1726'
+    title: The water party returns
+    text: The Temple’s nights of joy had been only a memory for over 1,600 years. In 1726 Hayyim Abulafia, a rabbi in Izmir, in what is now Turkey, set up a yearly party to recall them. He later took it to the land of Israel. By 1782 it had reached Lithuania. Many communities now hold one, with music and dancing.
+    cites: [wikipedia|Simchat Beit HaShoeivah]
+  - from: 1945
+    to: 1945
+    when: '1945'
+    title: Reading to the whole people
+    text: 'The Torah says that every seventh year, at this feast, the Law must be read to all: men, women, children and strangers. The custom had lapsed after the Temple fell. In 1945 Jews in Jerusalem held a ceremony to recall it. Similar ceremonies have been held about every seven years since then.'
+    cites: [deut|Deut 31:10-13, wikipedia|Hakhel]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose tradition began in the Rhineland
+    title: A solemn last day
+    text: Each day people circle the synagogue with their branches, and on the seventh day they do it seven times. For many, that day completes the judgment begun at the new year. In many Ashkenazi synagogues the prayer leader wears white, as on Yom Kippur. In cold countries, many eat in the hut but sleep indoors.
+    cites: [wikipedia|Hoshana Rabbah, wikipedia|Sukkah]
+  - place: Spain, North Africa and the Middle East
+    who: Sephardi Jews, whose families trace back to Spain, and many Jews of Arab lands
+    title: A night of reading
+    text: Many Sephardi Jews stay up through the last night of the week. They read all of Deuteronomy, and often the Psalms, and some say prayers for forgiveness. They also bless the palm branch first and only then pick up the citron. Ashkenazi Jews hold both, with the citron upside down until the blessing is said.
+    cites: [wikipedia|Hoshana Rabbah, wikipedia|Four species]
+  - place: Ethiopia
+    who: Ethiopian Jews, who call themselves Beta Israel
+    title: A feast of joy and prayer
+    text: Their prayers for this feast stress the command to rejoice with the needy. Notes from one Hebrew University project say that huts and the four plants came in only after 1904, through a visiting Jewish scholar. Another page from the same university describes one large hut in Ethiopia, shared by the whole community.
+    cites: [huji-beta-israel|Watətfesāḥ Bəba’əleka, huji-melton|The Jewish Man Who Worked for the Emperor of Ethiopia]
+  - place: Iraq and Egypt
+    who: Karaite Jews, who follow the Hebrew Bible and not the Talmud
+    title: The plants are the hut
+    text: The Torah says to “take” four kinds of plants, but not what to do with them. The rabbis said to hold and wave them. Karaites say they are for building the hut. They point to the Book of Nehemiah, where the people gather branches to make huts. So Karaites do not wave a palm branch.
+    cites: [wikipedia|Karaite Judaism, wikipedia|Four species, neh|Neh 8:14-16]
+  - place: Mount Gerizim, near Nablus
+    who: Samaritans, a small people who trace themselves to ancient Israel and keep their own Torah
+    title: A roof of fruit, indoors
+    text: Samaritans hang a roof of fresh fruit and branches inside the house. For them it recalls the Garden of Eden. Their tradition says a high priest moved the huts indoors long ago, because of persecution. On the first day they make a pilgrimage up Mount Gerizim. Then they eat beside the hut, not under it.
+    cites: [israelite-samaritans|The Sukkah and the Israelite Samaritan Tradition]
+disputed:
+  - claim: The four plants were always meant to be waved.
+    text: The Torah says only to take them and rejoice. Rabbinic Jews hold and wave them. Karaites and Samaritans build with them. The Book of Nehemiah seems to support building, but its list of plants is different. One scholarly view is that building was an old reading of the verse, and that waving later replaced it.
+    cites: [lev|Lev 23:40, neh|Neh 8:15, wikipedia|Four species]
+  - claim: Sukkot was copied from a Canaanite harvest feast.
+    text: There are likenesses. At Ugarit, an ancient city in Syria, huts of branches were set up on the temple roof at the new year. Canaanite harvest feasts could also last seven days. But likeness does not prove copying. The Bible presents the feast as God’s command, and it gives the huts a meaning of its own.
+    cites: [wikipedia|Sukkot, lev|Lev 23:41-43]
+matters: Just when your barns are full, you leave your solid house for a shaky one. It reminds you what the forty years felt like.
+asks:
+  - q: If you could invite anyone to your hut, who would it be?
+    text: 'Tradition gives several answers. The Torah starts with people who have least: the stranger, the orphan and the widow. The mystics invite Abraham, Moses, David and other heroes, one each night. The prophet Zechariah looks to a day when all the nations keep this feast together. And the Talmud says that all Israel could sit in one hut, because it need not belong to anyone. So is a hut a place to remember, to welcome, or to share?'
+    cites: [deut|Deut 16:14, wikipedia|Sukkot, zech|Zech 14:16, talmud-bavli|Sukkah 27b:5]
+  - q: Were there huts in the desert?
+    text: In the Exodus story the people live in tents. Two early rabbis, Akiva and Eliezer, disagreed. One said they were real huts, and the other said they were the clouds of glory that protected Israel.
+    cites: [lev|Lev 23:42-43, talmud-bavli|Sukkah 11b]
+tells: ["The twelve spies"]
+stories: ["out-of-egypt"]
+portions:
+  - emor
+questions: []

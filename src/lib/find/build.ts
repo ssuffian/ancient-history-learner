@@ -20,7 +20,10 @@ export function questionList(torah: Torah) {
   return {
     full: torah.questions.map((q) => ({ q: q.question, text: q.short, href: `/questions/${q.id}`, about: "" })),
     stories: readyStories(torah).flatMap((s) => s.debates.map((d) => ({ q: d.question, text: d.short, href: `/stories/${s.id}#debates`, about: s.title }))),
-    table: [...torah.holidays, ...torah.portions].map((r) => ({ q: r.ask.q, text: r.ask.text, href: `/calendar/${r.id}#ask`, about: r.name })),
+    table: [
+      ...torah.holidays.flatMap((h) => h.asks.map((a) => ({ q: a.q, text: a.text, href: `/holidays/${h.id}#ask`, about: h.name }))),
+      ...torah.portions.map((p) => ({ q: p.ask.q, text: p.ask.text, href: `/calendar/${p.id}#ask`, about: p.name })),
+    ],
   };
 }
 
@@ -80,7 +83,7 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
   for (const p of torah.people) add({ kind: "Person", name: p.name, text: p.note, rank: RANK.note, cites: p.cites, link: { label: "In the family tree", href: `/tree/${p.id}` }, weight: 12 });
   for (const p of torah.timeline?.people ?? []) add({ kind: "Person", name: p.name, text: p.note, rank: RANK.note, cites: p.cites, link: { label: "On the timeline", href: `/timeline#${p.id}` }, weight: 10 });
   for (const w of torah.glossary) add({ kind: "Word", name: w.term, match: w.match, text: w.text, rank: RANK.word, hebrew: w.hebrew, weight: 20 });
-  for (const h of torah.holidays) add({ kind: "Holiday", name: h.name, also: [h.means], text: `${h.line} ${h.when}.`, rank: RANK.word, hebrew: h.hebrew, href: `/calendar/${h.id}`, stories: storyLinks(h.stories), weight: 45 });
+  for (const h of torah.holidays) add({ kind: "Holiday", name: h.name, match: h.also, also: [h.means], text: `${h.line} ${h.rests} When: ${h.when}.`, rank: RANK.card, cites: h.story[0].cites, hebrew: h.hebrew, href: `/holidays/${h.id}`, stories: storyLinks([...h.tells, ...h.stories]), weight: 52 });
   const cards = new Map((torah.cards ?? []).map((c) => [c.term, c]));
   for (const c of cards.values()) add({ kind: CARD_KIND[c.kind], name: c.term, also: c.also, text: c.text, rank: RANK.card, cites: c.cites, stories: storyLinks(c.stories), link: c.when && { label: "On the story timeline", href: `/timeline/stories#${c.id}` }, weight: 50 })
     .more = [...(things.get(plain(c.term))!.more ?? []), ...c.questions.map((id) => ({ label: torah.questions.find((q) => q.id === id)!.question, href: `/questions/${id}` }))];

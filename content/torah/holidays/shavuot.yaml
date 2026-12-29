@@ -1,0 +1,130 @@
+id: shavuot
+name: Shavuot
+also:
+  - Shavuos
+  - Feast of Weeks
+  - Pentecost
+faith: jewish
+hebrew: שָׁבוּעוֹת
+means: Weeks
+when: 6 Sivan, seven weeks after Passover, in late spring; many Jews outside Israel also keep 7 Sivan
+season: 6
+line: A wheat harvest feast that became the day the Torah was given.
+story:
+  - title: A people at a mountain
+    text: In the third month after leaving Egypt, the people of Israel reach Mount Sinai. They camp in front of it, and Moses climbs up. God sends him back with a message. God carried them out of Egypt as if on eagles’ wings. If they keep God’s covenant, a binding promise, they will be a holy nation.
+    cites: [exod|Exod 19:1-6]
+  - title: Thunder and a horn
+    text: On the third morning there is thunder and lightning. A thick cloud covers the mountain, and a horn sounds louder and louder. The people tremble. Moses leads them out to meet God, and the whole mountain smokes and shakes. God speaks the Ten Commandments. Then Moses reads God’s laws aloud, and the people agree to keep them.
+    cites: [exod|Exod 19:16-20, exod|Exod 24:3-8]
+  - title: Ruth will not leave
+    text: The Book of Ruth, read on this holiday, is a quieter story. Naomi, a woman from Bethlehem, has lost her husband and both sons in the land of Moab. She starts for home and tells her sons’ widows to stay. One goes back. The other, Ruth, refuses. “Thy people shall be my people, and thy God my God,” she says.
+    cites: [ruth|Ruth 1:14-18]
+  - title: At the edge of the field
+    text: They reach Bethlehem as the barley harvest begins. They are poor, so Ruth gathers the stalks that the workers leave behind. The field belongs to Boaz, a relative of Naomi’s husband. He has heard how kind Ruth was to Naomi. He tells his men to leave extra grain for her. She works there until the wheat harvest ends.
+    cites: [ruth|Ruth 1:22, ruth|Ruth 2:8-16, ruth|Ruth 2:23]
+  - title: A child in Bethlehem
+    text: Boaz goes to the town gate, where people settle their affairs. Before ten elders he promises to marry Ruth and keep the family’s land and name alive. They have a son, Obed, and Naomi holds him in her arms. Obed becomes the grandfather of King David. So Israel’s most famous king has a great-grandmother from Moab.
+    cites: [ruth|Ruth 4:9-10, ruth|Ruth 4:13-17]
+rests: Both stories are in the Hebrew Bible, Sinai in the Torah and Ruth in a later part. The Torah never says that Shavuot marks Sinai. Ruth is set before Israel had kings, and many scholars think it was written between about 550 and 330 BCE.
+changed:
+  - from: -700
+    to: -400
+    when: In the laws of the Torah
+    title: A harvest feast
+    text: The Torah calls it the feast of the harvest, the feast of weeks, and the day of first fruits. People count seven weeks and bring two loaves of new wheat bread. It is one of three times a year to go up to God’s chosen place. Sinai is not mentioned. Scholars debate when these laws were written.
+    cites: [exod|Exod 23:14-17, lev|Lev 23:15-17, num|Num 28:26]
+  - from: -200
+    to: -100
+    when: 100s BCE
+    title: A day for promises
+    text: The Book of Jubilees retells Genesis and adds new details. It says God made a covenant with Noah in this month, and that the feast of weeks renews it every year. It also ties the month to the covenant at Sinai. This is an early step from a harvest feast to a feast about God’s promises.
+    cites: [jubilees|6:11-17]
+  - from: -100
+    to: 70
+    when: Before 70 CE
+    title: A fight about the date
+    text: The Torah says to count from the day after “the sabbath.” Which day is that? One group, the Boethusians, said it means Saturday, so Shavuot is always on a Sunday. The rabbis said it means the first day of Passover. The rabbis’ view won, but the Talmud still records the quarrel.
+    cites: [lev|Lev 23:15-16, talmud-bavli|Menachot 65a:11]
+  - from: 30
+    to: 90
+    when: First century CE
+    title: Pentecost
+    text: Greek-speaking Jews called the day Pentecost, “the fiftieth.” The Christian Book of Acts is set in Jerusalem on that day, soon after the death of Jesus. It says the Holy Spirit came to his followers with wind and fire. Christians later made Pentecost a holiday of their own, counted from Easter.
+    cites: [acts|Acts 2:1-6, wikipedia|Pentecost]
+  - from: 200
+    to: 600
+    when: 200 to 600 CE
+    title: The day of the Torah
+    text: The Temple was gone, and with it the offering of new bread. In the Talmud, the rabbis say outright that this is the day the Torah was given. They argue whether it was the sixth or the seventh of the month. The reading for the day becomes the story of Sinai.
+    cites: [talmud-bavli|Pesachim 68b:10, talmud-bavli|Shabbat 86b:5, talmud-bavli|Megillah 31a:8]
+  - from: 700
+    to: 900
+    when: About 700 to 900 CE
+    title: Ruth joins the holiday
+    text: Soferim, a small rabbinic book on scrolls and reading, says that Ruth is read at this feast. It was probably finished no earlier than the 700s. Later writers gave several reasons. The story happens at harvest time. Ruth joins Israel, as all Israel joined God at Sinai. And her family leads to King David.
+    cites: [soferim|14:18, my-jewish-learning|Why Do We Read the Book of Ruth on Shavuot]
+  - from: 1300
+    to: 1600
+    when: About 1300 to 1600
+    title: A night without sleep
+    text: The custom of studying all night is first recorded about 1300. In 1533 Joseph Karo, a leading scholar of Jewish law, held such a night in Salonika, in what is now Greece. Mystics in the town of Safed later set an order of readings. It is called Tikkun Leil Shavuot, and many communities still keep it.
+    cites: [wikipedia|Shavuot, wikipedia|Tikkun Leil Shavuot]
+  - from: 1800
+    to: 1900
+    when: 1800s
+    title: A day for young people
+    text: The early Reform movement, which wanted to fit Judaism to modern life, linked this day to finishing religious school. Teenagers stand before the open ark, where the Torah scrolls are kept. The scene recalls Israel standing at Sinai. Many Reform synagogues in North America still hold this ceremony, called confirmation.
+    cites: [wikipedia|Shavuot]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose tradition began in the Rhineland
+    title: A poem before the commandments
+    text: On the first morning, most Ashkenazi synagogues chant Akdamut. It is a long Aramaic poem in praise of God and the Torah. A prayer leader in Worms, in Germany, wrote it before 1100. Ruth is read too, on the second day outside Israel. Eating milk foods is an old custom.
+    cites: [wikipedia|Akdamut, wikipedia|Shavuot, shulchan-arukh|Orach Chaim 494:3]
+  - place: Spain, North Africa and the Middle East
+    who: Sephardi Jews, whose families trace back to Spain, and many Jews of Arab lands
+    title: A marriage contract
+    text: Many Sephardi synagogues sing Azharot, poems that list the commandments of the Torah. Some, mainly in the eastern Mediterranean, also read out a marriage contract between God and Israel. It pictures Sinai as a wedding, with the Torah as the contract. A few Hasidic communities took up the custom as well.
+    cites: [wikipedia|Azharot, wikipedia|Shavuot]
+  - place: Yemen
+    who: Yemenite Jews
+    title: Awake with green leaves
+    text: Yemenite Jews also keep a night of study. Traditionally they chewed fresh khat leaves to stay awake, a plant that is common in Yemen. They did not take on the custom of eating milk foods. This shows that a well-known custom of the day is not shared by all, and is not a law.
+    cites: [wikipedia|Shavuot]
+  - place: Ethiopia
+    who: Ethiopian Jews, who call themselves Beta Israel
+    title: Counting from the end
+    text: Ethiopian Jews began the fifty-day count after the last day of Passover, not the first. So their feast came on 12 Sivan, about a week after other Jews kept it. They called it Ma’rar, “harvest,” and fasted the day before. They also marked the twelfth day of each month as a reminder.
+    cites: [wikipedia|Haymanot, wikipedia|Counting of the Omer, shalom-passover|Passover in Ethiopia]
+  - place: Iraq and Egypt
+    who: Karaite Jews, who follow the Hebrew Bible and not the Talmud
+    title: Always a Sunday
+    text: Karaites read “the day after the sabbath” as a plain Sunday. They start counting on the Sunday that falls during Passover. Fifty days later is also a Sunday. So their Shavuot has a fixed weekday and no fixed date. This fits the Torah, which never gives a date for the feast.
+    cites: [wikipedia|Counting of the Omer, lev|Lev 23:15-16]
+  - place: Mount Gerizim, near Nablus
+    who: Samaritans, a small people who trace themselves to ancient Israel and keep their own Torah
+    title: A day of prayer on the mountain
+    text: Samaritans also count from a Sunday, but on their own calendar. Shavuot for them is a day of almost unbroken prayer. They pray on Mount Gerizim, which they hold to be God’s chosen place. The week before it celebrates that they have kept faith with the Torah since Moses.
+    cites: [wikipedia|Samaritanism, wikipedia|Counting of the Omer]
+disputed:
+  - claim: Jews have always studied all night on Shavuot.
+    text: The first clear record is from about 1300. That writer says that people of earlier times did it too, but his is the first record we have. A rabbinic story says that Israel overslept on the morning of Sinai, and the study makes up for it. The story was linked to the custom later.
+    cites: [wikipedia|Shavuot]
+  - claim: Milk foods are eaten because Israel had just received the food laws.
+    text: This is one explanation among many. Another compares the Torah to milk and honey. Moses Isserles, a rabbi in Poland in the 1500s, had another reason. He linked a milk meal and then a meat meal to the two loaves once brought to the Temple. Nobody knows which came first, or why the custom began.
+    cites: [wikipedia|Shavuot, shulchan-arukh|Orach Chaim 494:3]
+matters: Passover is about getting free, and Shavuot is about what you do with it. Counting the days between ties the two together.
+asks:
+  - q: The Torah shuts out Moabites. So how did Ruth get in?
+    text: Deuteronomy says no Moabite may join God’s people, because Moab gave Israel no bread or water on the road. Yet Ruth is from Moab, and King David comes from her. The rabbis answered that the law speaks only of men, since men were the ones who should have come out with food. Some scholars think the book was written as an argument. In their view, it spoke up for foreign wives when leaders such as Ezra opposed them. Both answers ask who gets to belong.
+    cites: [deut|Deut 23:3-4, talmud-bavli|Yevamot 77a:4-5, wikipedia|Book of Ruth]
+  - q: Does the Torah say this was the day?
+    text: No. It calls Shavuot a harvest festival and never links it to Sinai. The rabbis worked out the date. The Book of Jubilees links it to Noah’s covenant after the flood.
+    cites: [jubilees|6:17-18]
+tells: ["Moses at Mount Sinai","Ruth and Naomi"]
+stories: ["sinai-and-the-calf"]
+portions:
+  - yitro
+  - emor
+questions: []

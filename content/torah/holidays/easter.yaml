@@ -1,0 +1,112 @@
+id: easter
+name: Easter
+faith: christian
+hebrew: Πάσχα
+means: Pascha, its Greek name, comes from Pesach, the Hebrew for Passover
+when: 'A Sunday in spring: 22 March to 25 April in the West, 4 April to 8 May for most eastern churches'
+season: 4
+line: Christians celebrate their belief that Jesus rose from the dead, three days after the Romans crucified him.
+story:
+  - title: The last supper
+    text: Jesus and his followers come to Jerusalem for Passover, the feast of Israel’s escape from Egypt. He eats a last meal with his twelve closest followers. He breaks bread and says, “this is my body.” He passes a cup of wine and says that it is his blood, poured out for many.
+    cites: [mark|Mark 14:12-16, mark|Mark 14:22-25]
+  - title: The cross
+    text: Pontius Pilate, the Roman governor, has Jesus nailed to a cross and left to die. Soldiers share out his clothes. People passing by laugh at him. A sign over him reads “The King of the Jews.” The sky goes dark. Jesus cries out, “My God, my God, why hast thou forsaken me?” Then he dies.
+    cites: [mark|Mark 15:24-32, mark|Mark 15:33-39]
+  - title: The tomb
+    text: It is Friday, and the Sabbath, the day of rest, is about to begin. Joseph of Arimathea, a respected member of the Jewish council, asks Pilate for the body. He wraps it in linen and lays it in a tomb cut in the rock. He rolls a stone across the door. Two women watch where he puts it.
+    cites: [mark|Mark 15:42-47]
+  - title: The stone is moved
+    text: Early on Sunday, three women come with spices for the body. The stone has been rolled away. A young man in white is sitting inside. He tells them that Jesus has risen and is not here. They run away, shaking, and at first they tell no one, because they are afraid.
+    cites: [mark|Mark 16:1-8]
+  - title: They see him
+    text: Mary Magdalene, one of his followers, stands crying outside the tomb. She sees a man and thinks that he is the gardener. Then he says her name, and she knows that he is Jesus. That same day he walks with two others on the road to Emmaus. They do not know him until he breaks bread at their table.
+    cites: [john|John 20:11-18, luke|Luke 24:28-35]
+rests: The story is in the New Testament, the Christian part of the Bible, and not in the Torah. It is set about 30 CE. The first mention we have is in a letter by Paul, an early Christian teacher, from about 53 to 57. Mark, usually thought the oldest Gospel, was written about 70.
+changed:
+  - from: 53
+    to: 57
+    when: About 53 to 57 CE
+    title: A new meaning for Passover
+    text: The first followers of Jesus are Jews, and they know Passover well. Paul writes to Christians in Corinth, a city in Greece. He calls Christ “our passover,” sacrificed for us. He tells them to clear out the old yeast, as Jews do before the feast. He means that they should clear out wrongdoing.
+    cites: [1corinthians|1 Cor 5:7-8]
+  - from: 150
+    to: 195
+    when: Later 100s
+    title: Which day?
+    text: Christians in what is now western Turkey keep the feast on 14 Nisan, the eve of Passover, whatever the day of the week. Rome waits for the Sunday. Two bishops discuss it and part as friends. About 190 Victor, bishop of Rome, tries to cut off the other side. Fellow bishops talk him out of it.
+    cites: [wikipedia|Easter]
+  - from: 325
+    to: 325
+    when: 325 CE
+    title: Apart from the Jewish calendar
+    text: Until now many Christians have asked their Jewish neighbors when Passover month begins. A great meeting of bishops at Nicaea, in today’s Turkey, ends that. All Christians should keep one date, and work it out for themselves. Some go on using the Jewish date for years, and sermons scold them for it.
+    cites: [wikipedia|First Council of Nicaea]
+  - from: 800
+    to: 1500
+    when: Middle Ages
+    title: A week of fear for Jews
+    text: On Good Friday, the day of the cross, churches pray for the “faithless” Jews and hear words that blame them for the death. From about 800 people stop kneeling for that one prayer. Crowds often stone Jewish homes, sometimes led by clergy. Church law says Jews must be protected, and also that they must stay indoors.
+    cites: [joslyn-siemiatkoski-2019|Good Friday in the Middle Ages, wikipedia|Good Friday prayer for the Jews]
+  - from: 1582
+    to: 1582
+    when: 1582 CE
+    title: Two calendars, two Easters
+    text: Pope Gregory XIII corrects the calendar, which has slipped behind the sun. Western churches slowly follow. Most eastern churches still work out Easter with the old one. The two Easters sometimes fall together. In other years they are one, four or five weeks apart.
+    cites: [wikipedia|Easter]
+  - from: 1903
+    to: 1903
+    when: 1903 CE
+    title: Kishinev
+    text: A newspaper in Kishinev, now the capital of Moldova, spreads the lie that Jews killed a child to use the blood at Passover. On Easter Sunday crowds leave church and attack. In two days they kill nearly 50 Jews and wreck hundreds of homes. The news shocks the world, and many Jews leave the Russian Empire.
+    cites: [wikipedia|Kishinev pogrom]
+  - from: 1959
+    to: 1970
+    when: 1959 to 1970
+    title: The prayer is changed
+    text: After the murder of six million Jews in the Holocaust, churches look again at their own words. Pope John XXIII removes “faithless” in 1959. In 1965 the world’s Catholic bishops declare that the death of Jesus cannot be blamed on all Jews then, or on Jews today. A new prayer in 1970 calls Jews “the first to hear the word of God.”
+    cites: [nostra-aetate|4, wikipedia|Good Friday prayer for the Jews]
+around:
+  - place: Rome
+    who: Roman Catholics
+    title: New fire and new members
+    text: The greatest service of the year is held in the dark, on the Saturday night. A fire is lit outside, and a tall candle is carried in from it. Readings go from the creation to the crossing of the sea and on to Jesus. Then new members are baptized with water. The word “Alleluia” returns after forty days of silence.
+    cites: [wikipedia|Easter Vigil]
+  - place: Constantinople and Jerusalem
+    who: Eastern Orthodox Christians
+    title: One light at midnight
+    text: 'Pascha is the greatest feast, above Christmas. The church goes dark. At midnight the priest lights one candle, and the flame passes along. People walk around the church and greet each other: “Christ is risen!” The date comes from the older Julian calendar. In Jerusalem many believe that the Holy Fire is lit by a miracle.'
+    cites: [wikipedia|Easter, wikipedia|Holy Fire]
+  - place: Ethiopia and Eritrea
+    who: Ethiopian and Eritrean Orthodox Christians
+    title: Fifty-five days of fasting
+    text: The feast is called Fasika, from the same word as Passover. It follows a fast of 55 days without meat, milk or butter. On Good Friday people bow to the ground again and again. The service lasts through Saturday night. Many link the day to Abraham’s son Isaac, and the ram that God sent in his place.
+    cites: [wikipedia|Fasika]
+  - place: Armenia and Jerusalem
+    who: Armenian Apostolic Christians
+    title: The oldest list of readings
+    text: An old Armenian book in Jerusalem holds the earliest known readings for the night before Easter. There are twelve, all from the Hebrew Bible. They include the creation, the binding of Isaac, the first Passover, Jonah and the crossing of the sea. One scholar thinks that later churches built their own lists from this one.
+    cites: [wikipedia|Easter Vigil]
+  - place: Germany and Britain
+    who: Protestants
+    title: Sunrise, or no feast at all
+    text: Moravians, a small Protestant church, meet before dawn on Easter Sunday, often in a graveyard. It recalls the morning in the Gospels when the tomb was found empty. Many Methodists do this too. Quakers and some strict Reformed churches keep no Easter. They say that the Bible does not command a yearly feast.
+    cites: [wikipedia|Easter]
+disputed:
+  - claim: The Jews killed Jesus.
+    text: The cross was a Roman punishment, ordered by a Roman governor. The Gospels say that some Jewish leaders wanted him dead. Matthew has a crowd shout, “His blood be on us, and on our children.” For centuries many Christians blamed all Jews. In 1965 the Catholic Church said that this is wrong. Many Protestant churches changed their services too.
+    cites: [matthew|Matt 27:24-26, nostra-aetate|4, joslyn-siemiatkoski-2019|Good Friday in the Middle Ages]
+  - claim: Easter is really the feast of a pagan goddess.
+    text: Only the English and German names raise this question. Bede, an English monk, wrote in 725 that April was once named after a goddess called Eostre. Many scholars now think that she was real. The feast is centuries older than its English name, and grew out of Passover. No early source links her to eggs or hares.
+    cites: [bede-reckoning|15, wikipedia|Ēostre, wikipedia|Easter egg]
+  - claim: The bishops at Nicaea wrote the rule for Easter’s date.
+    text: The usual rule is the first Sunday after the first full moon of spring. People have long said that it was set at Nicaea in 325. The bishops there agreed only that all churches should share a date and not depend on the Jewish calendar. The details took centuries more to work out.
+    cites: [wikipedia|First Council of Nicaea, wikipedia|Easter]
+asks:
+  - q: Why do the Gospels tell Easter morning in different ways?
+    text: In Mark three women meet one young man in white, and run away afraid. In Luke there are more women and two men in shining clothes. In John Mary Magdalene comes alone and meets Jesus himself. Some readers say that honest witnesses always differ on details, and that all agree on the empty tomb. Others think each writer shaped the story for his own readers. Christians believe that he rose. Historians can study what people believed, but cannot test a miracle.
+    cites: [mark|Mark 16:1-8, luke|Luke 24:1-10, john|John 20:11-18]
+tells: ["The death of Jesus"]
+stories: []
+portions: []
+questions: []

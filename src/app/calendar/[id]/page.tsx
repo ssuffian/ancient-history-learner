@@ -18,13 +18,13 @@ const H2 = "font-display text-2xl font-semibold tracking-tight";
 
 export async function generateStaticParams() {
   const torah = await loadTorah();
-  return [...torah.portions, ...torah.holidays].map((x) => ({ id: x.id }));
+  return torah.portions.map((x) => ({ id: x.id }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const torah = await loadTorah();
-  const r = [...torah.portions, ...torah.holidays].find((x) => x.id === id);
+  const r = torah.portions.find((x) => x.id === id);
   return r ? { title: r.name, description: r.line } : {};
 }
 
@@ -37,26 +37,20 @@ const Row = ({ label, children }: { label: string; children: ReactNode }) => (
 
 export default async function ReadingPage({ params }: Props) {
   const { id } = await params;
-  const { torah, kb, sources } = await torahPageData();
-  const portion = torah.portions.find((p) => p.id === id);
-  const holiday = torah.holidays.find((h) => h.id === id);
-  const r = portion ?? holiday;
+  const { torah, sources } = await torahPageData();
+  const r = torah.portions.find((p) => p.id === id);
   if (!r) notFound();
-  const found = portion && related(torah, portion.reading);
-  const stories = found?.stories ?? torah.stories.filter((s) => holiday!.stories.includes(s.id));
-  const later = holiday ? holiday.stories.flatMap((s) => (torah.stories.some((x) => x.id === s) ? [] : [kb.stories.get(s)!.story])) : [];
-  const questions = found?.questions ?? torah.questions.filter((q) => holiday!.questions.includes(q.id));
-  const holidays = portion ? torah.holidays.filter((h) => h.portions.includes(id)) : [];
-  const portions = holiday ? holiday.portions.map((p) => torah.portions.find((x) => x.id === p)!) : [];
-  const i = portion ? torah.portions.indexOf(portion) : -1;
+  const { stories, questions, people, names, neighbors } = related(torah, r.reading);
+  const holidays = torah.holidays.filter((h) => h.portions.includes(id));
+  const i = torah.portions.indexOf(r);
 
   return (
     <TorahPage title={r.name} intro={r.line} filter={false}>
       <dl className="grid gap-x-8 gap-y-5 border-y border-[var(--limestone-line)] py-6 sm:grid-cols-3">
         <div><dt className="eyebrow">The name</dt><dd><span lang="he" dir="rtl" className="text-xl">{r.hebrew}</span><br />“{r.means}”</dd></div>
         <div>
-          <dt className="eyebrow">{portion ? "The reading" : "Every year"}</dt>
-          <dd>{portion ? <a href={`https://www.sefaria.org/${portion.reading.replace(/ /g, "_").replace(/:/g, ".")}?lang=bi`} className={LINK}>{portion.reading}</a> : <Words text={holiday!.when} />}</dd>
+          <dt className="eyebrow">The reading</dt>
+          <dd><a href={`https://www.sefaria.org/${r.reading.replace(/ /g, "_").replace(/:/g, ".")}?lang=bi`} className={LINK}>{r.reading}</a></dd>
         </div>
         <div>
           <dt className="eyebrow">Next time</dt>
@@ -64,14 +58,14 @@ export default async function ReadingPage({ params }: Props) {
             id={id}
             built={today()}
             weeks={torah.calendar.weeks.filter((w) => w.portions.includes(id))}
-            holidays={torah.calendar.holidays.filter((h) => h.holiday === id)}
+            holidays={[]}
             names={Object.fromEntries(torah.portions.map((p) => [p.id, p.name]))}
           /></dd>
         </div>
       </dl>
 
       <section aria-labelledby="what" className="space-y-6">
-        <h2 id="what" className={H2}>{portion ? "What happens" : "What it is about"}</h2>
+        <h2 id="what" className={H2}>What happens</h2>
         <ol className="grid gap-8 lg:grid-cols-3">
           {r.parts.map((p) => (
             <li key={p.title} className="space-y-2 border-t-2 border-bronze pt-3">
@@ -98,24 +92,22 @@ export default async function ReadingPage({ params }: Props) {
       <section aria-labelledby="more" className="space-y-4">
         <h2 id="more" className={H2}>Where it fits</h2>
         <dl className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
-          {stories.length + later.length > 0 && (
+          {stories.length > 0 && (
             <Row label="Stories">
               {stories.map((s) => s.status === "ready"
                 ? <span key={s.id} className="w-full"><Link href={`/stories/${s.id}`} className={`${LINK} font-medium`}>{s.title}</Link>. {s.line}</span>
                 : <span key={s.id} className="w-full"><span className="font-medium">{s.title}</span> (not written yet). {s.line}</span>)}
-              {later.map((s) => <span key={s.id} className="w-full"><Link href={`/stories/${s.id}`} className={`${LINK} font-medium`}>{s.title}</Link>. {s.hook}</span>)}
             </Row>
           )}
-          {found && found.people.length > 0 && <Row label="People">{found.people.map((p) => <Link key={p.id} href={`/tree/${p.id}`} className={LINK}>{p.name}</Link>)}</Row>}
-          {found && found.names.length > 0 && <Row label="Names explained">{found.names.map((n) => <Link key={n.id} href={`/names#${n.id}`} className={LINK}>{n.name}</Link>)}</Row>}
-          {found && found.neighbors.length > 0 && <Row label="Neighbors">{found.neighbors.map((n) => <Link key={n.id} href={`/neighbors#${n.id}`} className={LINK}>{n.name}</Link>)}</Row>}
+          {people.length > 0 && <Row label="People">{people.map((p) => <Link key={p.id} href={`/tree/${p.id}`} className={LINK}>{p.name}</Link>)}</Row>}
+          {names.length > 0 && <Row label="Names explained">{names.map((n) => <Link key={n.id} href={`/names#${n.id}`} className={LINK}>{n.name}</Link>)}</Row>}
+          {neighbors.length > 0 && <Row label="Neighbors">{neighbors.map((n) => <Link key={n.id} href={`/neighbors#${n.id}`} className={LINK}>{n.name}</Link>)}</Row>}
           {questions.length > 0 && <Row label="Open questions">{questions.map((q) => <Link key={q.id} href={`/questions/${q.id}`} className={LINK}>{q.question}</Link>)}</Row>}
-          {holidays.length > 0 && <Row label="Holidays">{holidays.map((h) => <Link key={h.id} href={`/calendar/${h.id}`} className={LINK}>{h.name}</Link>)}</Row>}
-          {portions.length > 0 && <Row label="Weekly portions">{portions.map((p) => <Link key={p.id} href={`/calendar/${p.id}`} className={LINK}>{p.name}</Link>)}</Row>}
+          {holidays.length > 0 && <Row label="Holidays">{holidays.map((h) => <Link key={h.id} href={`/holidays/${h.id}`} className={LINK}>{h.name}</Link>)}</Row>}
         </dl>
       </section>
 
-      <Podcasts episodes={podcastsFor(torah, portion ? { portions: [id] } : { holidays: [id] })} />
+      <Podcasts episodes={podcastsFor(torah, { portions: [id] })} />
 
       <nav aria-label="More readings" className="flex flex-wrap justify-between gap-x-8 gap-y-2 border-t border-[var(--limestone-line)] pt-6">
         {i > 0 && <Link href={`/calendar/${torah.portions[i - 1].id}`} className={LINK}>Before: {torah.portions[i - 1].name}</Link>}

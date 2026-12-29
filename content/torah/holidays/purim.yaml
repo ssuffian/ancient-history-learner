@@ -1,0 +1,112 @@
+id: purim
+name: Purim
+faith: jewish
+hebrew: פּוּרִים
+means: Lots, like dice thrown to choose a day
+when: 14 Adar, in February or March; 15 Adar in Jerusalem
+season: 3
+line: Jews read the story of Queen Esther, who saved her people from a plot to kill them all.
+story:
+  - title: The plot
+    text: Ahasuerus is king of Persia, a huge empire. Haman, his chief minister, is given great honor, and all the king’s servants bow to him. Mordecai, a Jew, will not. Haman is so angry that he plans to kill every Jew in the empire. He throws lots, called pur, to pick the day. They fall on the 13th of Adar. The king agrees, and letters go out.
+    cites: [esth|Esth 3:1-7, esth|Esth 3:8-15]
+  - title: Esther decides
+    text: Mordecai’s young cousin Esther has become queen, and she has kept it secret that she is a Jew. He begs her to speak to the king. Anyone who goes in without being called can be put to death. “Who knoweth whether thou art come to the kingdom for such a time as this?” he says. She asks all the Jews to fast for three days, and goes.
+    cites: [esth|Esth 4:10-17]
+  - title: The dinner
+    text: Esther invites the king and Haman to dinner, two days in a row. At the second dinner the king asks what she wants. She asks for her life, and for the life of her people. “Who is he?” the king says. She points to Haman. The king has him hanged on the gallows that Haman had built for Mordecai.
+    cites: [esth|Esth 7:1-10]
+  - title: The day is turned around
+    text: A Persian king’s order cannot be taken back. So a second order lets the Jews fight anyone who attacks them. On the 13th of Adar they win. The book says that they kill 75,000 enemies, and take none of their goods. The next day they rest and feast. In Susa, the capital, the fight lasts one day longer.
+    cites: [esth|Esth 8:8-14, esth|Esth 9:13-19]
+  - title: Keep it every year
+    text: Mordecai writes to Jews everywhere, near and far. They should keep these days each year with feasting and joy. They should send food to one another, and gifts to the poor. The days are called Purim, after the lots that Haman threw.
+    cites: [esth|Esth 9:20-28]
+rests: The story is not in the Torah. It is in the Book of Esther, a later part of the Hebrew Bible. It is set in the 400s BCE, if the king is Xerxes, as most scholars think. The book is usually dated to the 300s BCE, and most scholars read it as a historical novel.
+changed:
+  - from: -400
+    to: -300
+    when: 300s BCE
+    title: A book for a feast
+    text: The Book of Esther explains why Jews keep two days in Adar. Many scholars think that people already had the feast, and that the book was written to give it a story. Some have looked for an older Persian or Babylonian feast behind it, but they do not agree on which one.
+    cites: [wikipedia|Book of Esther, wikipedia|Purim]
+  - from: -120
+    to: -50
+    when: About 100 BCE
+    title: God is added
+    text: The Hebrew book never names God. A Greek version, made for Jews who spoke Greek, adds six passages. In them Mordecai and Esther pray, and God steps in to help. Catholic Bibles still include these parts. Jewish Bibles keep the shorter Hebrew book.
+    cites: [wikipedia|Book of Esther]
+  - from: 200
+    to: 200
+    when: About 200 CE
+    title: Rules for the reading
+    text: The Mishnah, the first written collection of the rabbis’ laws, gives Purim a section of its own. It sets the days for reading Esther aloud. Towns read on the 14th of Adar. Cities that had walls in the time of Joshua, long before, read on the 15th, as Susa did.
+    cites: [mishnah|Megillah 1:1]
+  - from: 395
+    to: 450
+    when: Early 400s CE
+    title: Rome steps in
+    text: Some Jews burn a model of Haman on Purim. The Roman emperors, who are now Christian, forbid it. The custom lives on all the same. A writer in the 1300s saw it in the south of France, with horns and riders. It was still done in Iran in the 1950s.
+    cites: [wikipedia|Purim]
+  - from: 700
+    to: 800
+    when: 700s CE
+    title: A fast before the feast
+    text: The first clear mention of the Fast of Esther comes from this century, in a book by a rabbi called Ahai. People eat nothing on the day before Purim, from dawn until the evening reading. The Talmud, finished about two centuries earlier, does not list it as a fast.
+    cites: [wikipedia|Purim, wikipedia|Fast of Esther]
+  - from: 1475
+    to: 1600
+    when: About 1500 CE
+    title: Masks and plays
+    text: Jews in Italy begin to dress up and wear masks, perhaps copying the carnival in Rome. An Italian rabbi, Judah Minz, says that it is allowed, because it is done for joy. By the mid-1500s Ashkenazi Jews, those of Germany and eastern Europe, are putting on comic plays.
+    cites: [wikipedia|Purim, wikipedia|Purim spiel, shulchan-arukh|Orach Chaim 696:8]
+around:
+  - place: Central and eastern Europe
+    who: Ashkenazi Jews, whose tradition grew up in Germany and eastern Europe
+    title: Drowning out Haman’s name
+    text: When the reader says “Haman,” people stamp, bang and shake rattles. The custom goes back to France and Germany in the 1200s. It acts out the command to blot out Amalek, the enemy people that Haman comes from. A blessing for reaching this season is said in the evening, and again in the morning.
+    cites: [wikipedia|Purim, shulchan-arukh|Orach Chaim 690:17, shulchan-arukh|Orach Chaim 692:1]
+  - place: Spain, then the Mediterranean
+    who: Sephardi Jews, whose tradition grew up in Spain
+    title: The blessing said once
+    text: Sephardi Jews follow the law code of Joseph Karo, a rabbi born in Spain. He says that the blessing for reaching this season belongs to the evening reading only. It is not said again by day. Like other Jews, they unroll the scroll and fold it like a letter, because the book calls itself a letter.
+    cites: [shulchan-arukh|Orach Chaim 692:1, shulchan-arukh|Orach Chaim 690:17]
+  - place: Jerusalem
+    who: Jews in cities with ancient walls
+    title: A day later
+    text: Jerusalem keeps Purim on 15 Adar, a day after almost everyone else. The day is called Shushan Purim, after Susa, where the fight in the story lasted longer. The rule covers cities walled in the time of Joshua. In a few old towns, such as Hebron and Tiberias, nobody is sure, so some keep both days.
+    cites: [esth|Esth 9:18-19, mishnah|Megillah 1:1, wikipedia|Purim]
+  - place: Cairo, Egypt
+    who: Karaite Jews, who follow the Hebrew Bible and not the Talmud
+    title: Two days, by the Bible’s words
+    text: Karaites keep Purim, because it is in the Bible. They read Mordecai’s letter as telling every Jew to keep both days, the 14th and the 15th. Some leap years have two months of Adar. Karaites then keep Purim in the first, and other Jews in the second. A few Karaite teachers say that it is not a duty.
+    cites: [comparing-purims|Karaite and Rabbinic Purim]
+  - place: Gondar, Ethiopia
+    who: Beta Israel, the Jews of Ethiopia
+    title: The fast without the feast
+    text: Beta Israel had the Book of Esther, but they did not keep the feast of Purim. They kept the fast. For three days, 11 to 13 Adar, they remembered the three days when Esther and her people did not eat. Jewish visitors brought the feast to them in the 1900s.
+    cites: [encyclopedia-northeast-africa|Holidays, wikipedia|Haymanot, wikipedia|Beta Israel]
+disputed:
+  - claim: Esther was a real queen of Persia.
+    text: Many Jews have always believed so. Most scholars doubt it. The Greek historian Herodotus names Xerxes’ wife as Amestris, and no Persian record mentions Esther. The book does know Persian words and palace customs well. So its writer knew that world, but may have made up the story.
+    cites: [wikipedia|Book of Esther, wikipedia|Purim]
+  - claim: The Fast of Esther recalls the three days when she fasted.
+    text: It sounds right, but her fast in the book seems to fall in Nisan, the month after Adar. The fast on 13 Adar is not in the Talmud, and is first mentioned in the 700s. The usual reason given is that Jews fasted on the day of the battle. Beta Israel did tie their own three-day fast to Esther’s.
+    cites: [esth|Esth 4:15-17, wikipedia|Fast of Esther, encyclopedia-northeast-africa|Holidays]
+  - claim: Jews must get drunk on Purim.
+    text: One rabbi in the Talmud says to drink until you cannot tell “cursed is Haman” from “blessed is Mordecai.” The very next lines tell of a Purim party where a drunk rabbi killed another, who was brought back by prayer. Later teachers mostly said to drink a little more than usual, or to drink and take a nap.
+    cites: [talmud-bavli|Megillah 7b:7-8, shulchan-arukh|Orach Chaim 695:2]
+matters: Haman is called an Agagite, from the line of the king of Amalek. The week before, Jews read the command to remember what Amalek did.
+asks:
+  - q: Should we cheer for the end of the story?
+    text: The Jews are saved, but the book also counts 75,000 dead. Some readers say that this was self-defense. The king’s first order still stood, and the second let them stop people who came to kill them. The book says three times that they took no goods. Others are troubled, because that order even speaks of women and children, and Esther asks for a second day. Many scholars think that none of it happened, and that it is a dream of justice told by people with little power.
+    cites: [esth|Esth 8:8-14, esth|Esth 9:10-16, wikipedia|Book of Esther]
+  - q: Where is God?
+    text: The Book of Esther never mentions God. Some see a hidden hand in all the lucky accidents. Many scholars think it is a story and not a record, since Persian sources know no Queen Esther.
+    cites: [esth|Esth 4:13-16]
+tells: ["Esther saves her people"]
+stories: ["to-obey-is-better"]
+portions:
+  - beshalach
+  - ki-teitzei
+questions: []

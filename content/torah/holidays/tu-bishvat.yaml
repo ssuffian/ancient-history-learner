@@ -1,0 +1,121 @@
+id: tu-bishvat
+name: Tu BiShvat
+also:
+  - Tu B'Shvat
+  - new year for trees
+  - Jewish Arbor Day
+faith: jewish
+hebrew: ט״וּ בִּשְׁבָט
+means: The 15th of Shvat
+when: The 15th of the Hebrew month of Shvat, in January or February
+season: 1
+line: 'The new year for trees: once a date for farmers, now a day for eating fruit and planting.'
+story:
+  - title: A land of fruit
+    text: No single event lies behind this day. It grows out of the Torah’s laws about fruit. Moses tells the people of Israel about the land they are going to. It has streams and springs. It has wheat and barley, vines, figs and pomegranates, olive trees and honey. When they have eaten and are full, he says, they must thank God for it.
+    cites: [deut|Deut 8:7-10]
+  - title: Wait for the tree
+    text: God tells the people what to do when they plant a fruit tree. For three years nobody may eat its fruit. In the fourth year the fruit is set apart, to praise God with. Only in the fifth year may the family eat it. So everyone who plants a tree needs to know how old it is.
+    cites: [lev|Lev 19:23-25]
+  - title: Give a tenth
+    text: 'Each year, farmers must set aside a tenth of what grows. In some years they eat it themselves at God’s chosen place. Every third year it goes to people with little: strangers, orphans, widows, and the Levites, who serve in the Temple and own no land. Fruit from one year must not be counted with fruit from another.'
+    cites: [deut|Deut 14:22-29, mishnah|Rosh Hashanah 1:1]
+  - title: Two schools choose a date
+    text: When does a tree’s year begin? Two groups of early rabbis disagree. The school of Shammai says the first day of the month of Shvat. The school of Hillel says the fifteenth, and its view wins. A later rabbi gives the reason for a date in the middle of winter. By then, most of the year’s rain has already fallen.
+    cites: [mishnah|Rosh Hashanah 1:1, talmud-bavli|Rosh Hashanah 14a:9-10]
+rests: The laws about fruit are in the Torah, but the day is not. It first appears in the Mishnah, a book of rabbis’ law put together about 200 CE. The fruit meal came many centuries after that.
+changed:
+  - from: 10
+    to: 200
+    when: By about 200 CE
+    title: A date for counting
+    text: The Mishnah lists four different new years, much as we have a school year and a tax year. One is for trees. Fruit that forms before the date belongs to the old year, and later fruit to the new one. The Mishnah mentions no meal, no prayers and no party.
+    cites: [mishnah|Rosh Hashanah 1:1]
+  - from: 1500
+    to: 1571
+    when: By the 1500s
+    title: A small happy day
+    text: The Temple is long gone, and most Jews live far from the land of Israel. Still, the date is remembered. Notes in the main code of Jewish law list it among the glad days, when sad prayers are left out. Some writers say that people already ate fruit on it in the Middle Ages. Firm early evidence is hard to find.
+    cites: [shulchan-arukh|Orach Chaim 131:6, wikipedia|Tu BiShvat seder]
+  - from: 1570
+    to: 1700
+    when: Late 1500s and 1600s
+    title: The mystics of Safed
+    text: Safed is a hill town in the Galilee, in the north of the land of Israel. Jewish mystics there teach that eating fruit with a blessing can help to mend the world. Tradition says that Isaac Luria, the most famous of them, and his pupils began a special fruit meal.
+    cites: [wikipedia|Tu BiShvat, jimena|Tu BiShvat, moment-tu-bishvat|Tu B'Shevat seder]
+  - from: 1728
+    to: 1753
+    when: 1700s
+    title: A booklet in Venice
+    text: A small book called “The Fruit of the Goodly Tree” is printed in Venice, probably in 1728. It sets out a meal like the one at Passover. There are four cups of wine, from white to red. Fruits with shells come first, then fruits with stones, then fruits eaten whole. The meal spreads among Sephardi Jews, in the Mediterranean and the Middle East.
+    cites: [moment-tu-bishvat|Tu B'Shevat seder, jimena|Tu BiShvat]
+  - from: 1890
+    to: 1908
+    when: 1890 to 1908
+    title: Children plant trees
+    text: Jews from Europe are building farms and towns in the land of Israel, then ruled by the Ottoman Turks. In 1890 the teacher and rabbi Ze’ev Yavetz takes his pupils out to plant trees on this day. In 1908 a teachers’ union makes it a custom for schools. Later the Jewish National Fund, which plants forests, takes it up.
+    cites: [wikipedia|Tu BiShvat]
+  - from: 1918
+    to: 1949
+    when: 1918 to 1949
+    title: A day for beginnings
+    text: People choose the day to open new things. The first stone of the Hebrew University in Jerusalem is laid on it in 1918. The Technion, a science university in Haifa, opens on it in 1925. In 1949 the parliament of the new State of Israel, the Knesset, meets for the first time on this day.
+    cites: [wikipedia|Tu BiShvat]
+  - from: 1970
+    to: 2026
+    when: Since the 1970s
+    title: A day for the earth
+    text: The United States sprays the forests of Vietnam with poison during its war there. Jewish protesters run a campaign called Trees for Vietnam. Partly out of this comes a new kind of fruit meal, about caring for nature. By the 1980s many North American communities treat the day as a Jewish Earth Day.
+    cites: [wikipedia|Tu BiShvat seder, wikipedia|Tu BiShvat]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose families come from Central and Eastern Europe
+    title: A quiet day
+    text: For a long time the mystics’ meal did not catch on here. Some people linked it with Shabbetai Tzvi, a man in the 1600s who falsely claimed to be the Messiah. Fresh fruit was also scarce in winter. Many people ate fifteen kinds of fruit, or dry carob pods, which could survive the long trip from the land of Israel.
+    cites: [moment-tu-bishvat|Tu B'Shevat seder, my-jewish-learning|Tu Bishvat]
+  - place: Eastern Europe
+    who: Hasidic Jews, a movement of prayer and joy that began in the 1700s
+    title: A prayer for next autumn’s fruit
+    text: Some Hasidic Jews keep the etrog, the yellow citrus fruit held at the autumn festival of Sukkot. They pickle it or cook it in sugar, and eat it on this day. Some pray for a beautiful one next autumn. So the day of trees is tied to the harvest festival.
+    cites: [wikipedia|Tu BiShvat]
+  - place: Turkey, Greece and the Balkans
+    who: Sephardi Jews who spoke Ladino, a form of Spanish
+    title: Las Frutas, the fruits
+    text: Here the mystics’ booklet was welcomed, and the day became a true feast. Its name in Ladino was Las Frutas, “the fruits.” Families set out at least twelve kinds and said a blessing over them. In Smyrna, now Izmir, each member of the family had a fruit or food of their own to bless.
+    cites: [jimena|Tu BiShvat, moment-tu-bishvat|Tu B'Shevat seder]
+  - place: Iraq and Kurdistan
+    who: Mizrahi Jews, from the Middle East
+    title: Readings first, then the feast
+    text: In Iraq, people first read from the Bible, the rabbis and the Zohar, the main book of Jewish mysticism. Then came as many as a hundred kinds of fruit, nuts and vegetables. In Kurdistan, families put sweet fruit in rings around the trees and prayed for a good season.
+    cites: [jimena|Tu BiShvat]
+  - place: Egypt
+    who: Karaite Jews, who follow the written Bible and not the Talmud
+    title: Not a holiday
+    text: Karaites do not keep this day, because it is not in the Bible. They have one new year, on the first day of the first month, in spring. The laws about young trees and tithes are still in their Torah. The date in Shvat comes from the rabbis.
+    cites: [beneimikra|The Jewish Calendar]
+  - place: North America
+    who: Reform Jews and other liberal communities
+    title: The duty to protect
+    text: Many Reform communities hold a fruit meal with new readings. They stress the duty to protect the natural world, which they see as God’s creation. At some, people plant parsley seeds, so that the leaves are ready for the table at Passover.
+    cites: [reform-judaism|Tu BiShvat, my-jewish-learning|Tu Bishvat]
+disputed:
+  - claim: The fruit meal is an ancient custom.
+    text: The date is ancient, but the meal is not. Its first known booklet was printed in the 1700s. Even that date is given in two ways, 1728 and 1753. People say Isaac Luria began it in the 1500s. That may be so, but the link rests on tradition.
+    cites: [jimena|Tu BiShvat, my-jewish-learning|Tu Bishvat, wikipedia|Tu BiShvat seder]
+  - claim: It has always been a festival of nature.
+    text: It began as a line in a farmer’s records, like the end of a tax year. The Mishnah says nothing about loving trees. Planting began in 1890, and the link with protecting the earth in the 1970s. Those ideas have older roots in the Torah, but the festival of nature is modern.
+    cites: [mishnah|Rosh Hashanah 1:1, wikipedia|Tu BiShvat, wikipedia|Tu BiShvat seder]
+matters: It started as a date for farmers, like a tax year. Mystics in the 16th century gave it a meal of its own, and today it is often about caring for the earth.
+asks:
+  - q: Why would anyone give a tree a birthday?
+    text: 'The first answer is practical: you had to know its age before you ate its fruit. The mystics gave another. Adam and Eve did wrong by eating from a tree, and eating with care could help to repair that. Many people today say it is a day to look after the earth. The Torah even tells soldiers not to cut down fruit trees around a city they attack. Is a tree useful, holy, or something that needs our care?'
+    cites: [lev|Lev 19:23-25, deut|Deut 20:19-20, wikipedia|Tu BiShvat seder]
+  - q: Is a tree like a person?
+    text: 'A law about war asks, “is the tree of the field man, that it should be besieged of thee?” The Hebrew, ki ha-adam etz ha-sadeh (כִּי הָאָדָם עֵץ הַשָּׂדֶה), can be read as a question, or as a statement: a person is a tree of the field.'
+    cites: [deut|Deut 20:19-20]
+tells: []
+stories: ["creation-and-eden"]
+portions:
+  - shoftim
+  - bereshit
+questions: []

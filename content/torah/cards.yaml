@@ -412,7 +412,7 @@
   when: { group: roman, set: { from: 72, to: 74, label: "73 or 74 CE" }, wrote: josephus-war }
 - term: Rabbi Akiva’s students
   kind: story
-  also: [lag baomer, lag b'omer, lag ba omer, omer, counting the omer, twenty four thousand students, akivas students]
+  also: [twenty four thousand students, akivas students]
   text: "The Talmud says that Rabbi Akiva, a great teacher in Roman times, had 24,000 students. They all died between Passover and Shavuot, because they did not respect each other. Many Jews hold no weddings in those weeks. Later writers say that the deaths stopped on the 33rd day, Lag BaOmer, and so that day is happy."
   cites: ["talmud-bavli|Yevamot 62b:9-11", "wikipedia|Lag BaOmer"]
   when: { group: roman, set: { from: 100, to: 135, guess: true, label: "About 100–135 CE" }, wrote: talmud }

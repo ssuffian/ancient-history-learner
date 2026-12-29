@@ -1,0 +1,117 @@
+id: ramadan
+name: Ramadan and Eid al-Fitr
+also:
+  - Ramadan
+  - Eid al-Fitr
+  - Eid
+  - Ramadhan
+  - iftar
+  - suhoor
+  - Laylat al-Qadr
+faith: islamic
+hebrew: رَمَضَان
+means: Probably “scorching heat”. Eid al-Fitr is the feast that ends the fast
+when: The ninth month of the Islamic calendar, then a feast on the first day of the tenth. It comes 10 or 11 days earlier each year
+season: 2
+line: A month of fasting from dawn to sunset, in thanks for the Qur’an, ending in a feast.
+story:
+  - title: A voice in the cave
+    text: 'Muhammad, a man of the Arabian city of Mecca, likes to be alone. He goes to a cave called Hira to pray for many days at a time. There an angel comes and tells him to read. He says that he cannot. The angel holds him tight, three times, and says: “Read in the name of your Lord.” He goes home shaking, and his wife Khadija covers him.'
+    cites: [bukhari|3, quran|Q 96:1-5]
+  - title: The Night of Power
+    text: Muslims believe that these are the first words of the Qur’an, their holy book. The Qur’an says that it came down in the month of Ramadan. It calls the night the Night of Power, and says it is better than a thousand months. It does not give the date. Many Muslims look for it in the last ten nights of the month.
+    cites: [quran|Q 97:1-5, quran|Q 2:185, wikipedia|Ramadan]
+  - title: The command to fast
+    text: Years later Muhammad and his followers leave Mecca for the city of Medina. There a new verse comes to them. Fasting is commanded for them, as it was for the people before them. It is to last for the whole month in which the Qur’an came. Anyone who is ill or on a journey may fast on other days instead, because God wants things to be easy for them, not hard.
+    cites: [quran|Q 2:183-185, wikipedia|Ramadan]
+  - title: From dawn to nightfall
+    text: Another verse sets the hours. At night they may eat, drink, and be with their husbands and wives. They stop when dawn is light enough to tell a white thread from a black one. Then they fast until night. When the month is complete, they are to praise God and give thanks. That day of thanks is the feast, Eid al-Fitr.
+    cites: [quran|Q 2:187, quran|Q 2:185, wikipedia|Eid al-Fitr]
+rests: This story is not in the Bible. The command to fast is in the Qur’an, from the 600s, the same time as the events. The story of the cave comes from reports about Muhammad. The collection used here was made in the 800s, about two centuries later.
+changed:
+  - from: 622
+    to: 624
+    when: 622–624 CE
+    title: One day before one month
+    text: Reports say that Muhammad first told his followers to fast on one day, Ashura, the tenth day of the first month. Then the fast of Ramadan was commanded, in the second year after the move to Medina. After that, people could choose whether to fast on Ashura.
+    cites: [bukhari|2002, wikipedia|Ramadan]
+  - from: 622
+    to: 632
+    when: In Muhammad’s last ten years
+    title: A feast to end it
+    text: 'One report says that Muhammad found the people of Medina keeping two days of games. He told them that God had given two feast days: Eid al-Fitr, at the end of the fast, and Eid al-Adha, the feast of sacrifice. Giving to the poor before the prayer became part of the first one.'
+    cites: [wikipedia|Eid al-Fitr]
+  - from: 622
+    to: 632
+    when: Before 632 CE
+    title: A month that moves
+    text: Twelve months of the moon are shorter than a year of the sun. Jews add an extra month in some years to keep their feasts in season. The Qur’an forbids moving the sacred months, and Muslims took this to rule out an extra month. So Ramadan travels slowly through every season.
+    cites: [quran|Q 9:36-37, wikipedia|Ashura, wikipedia|Ramadan]
+  - from: 634
+    to: 644
+    when: 634–644 CE
+    title: Night prayers together
+    text: Umar, the second leader of the Muslims after Muhammad, visits the mosque on a Ramadan night. He sees people praying alone and in small groups. He brings them together behind one reader, and calls it an excellent new thing. Sunni Muslims, the largest branch, still pray together on these nights. The prayers are called tarawih.
+    cites: [bukhari|2010, wikipedia|Tarawih]
+  - from: 661
+    to: 661
+    when: 661 CE
+    title: A death in the month
+    text: Ali, Muhammad’s cousin and son-in-law, now leads the Muslims. He is struck during morning prayer on 19 Ramadan and dies two days later. For Shia Muslims, who see Ali as Muhammad’s rightful successor, these became days of mourning in the middle of the month.
+    cites: [wikipedia|Ramadan]
+  - from: 969
+    to: 1171
+    when: About 969–1171 CE
+    title: Counting or looking
+    text: The Fatimids, a family of Shia rulers in Egypt, worked out the start of the month by calculation. Sunni scholars said that someone had to see the new moon. The two sides could begin the fast on different days. People still disagree about this, and Ramadan can start a day apart in different places.
+    cites: [ismaili-gnosis|Do Ismailis have to fast in Ramadan?, wikipedia|Ramadan]
+  - from: 1900
+    to: 2026
+    when: Since about 1900
+    title: Fasting where the sun does not set
+    text: Muslims now live in the far north too. In 2014 the fast lasted almost 22 hours in Iceland and Norway, and about 11 hours in Australia. Where the sun never sets in summer, some people follow the hours of the nearest place that has a night. Others follow the hours of Mecca.
+    cites: [wikipedia|Ramadan]
+around:
+  - place: Medina, Saudi Arabia
+    who: Sunni Muslims
+    title: The whole Qur’an, by night
+    text: Sunnis break the fast at sunset. After the night prayer many go on to tarawih, extra prayers said together. Often a part of the Qur’an is read each night, so that all of it is heard in the month. These prayers are praised but not required. Many Sunnis begin the month only when the new moon is seen.
+    cites: [wikipedia|Tarawih, wikipedia|Fasting during Ramadan, wikipedia|Ramadan]
+  - place: Najaf, Iraq
+    who: Twelver Shia Muslims, the largest Shia group
+    title: Nights of grief for Ali
+    text: They wait to eat until the sky is fully dark. On the nights around the 19th and 21st they mourn Ali, whom they count as their first imam, or God-given leader. They pray at night too, but not tarawih as a group. In their view Umar had no right to add it.
+    cites: [wikipedia|Fasting during Ramadan, wikipedia|Tarawih, wikipedia|Ramadan]
+  - place: Western India
+    who: Dawoodi Bohras, a Shia community
+    title: A calendar set in advance
+    text: The Dawoodi Bohras keep the lunar calendar of the Fatimids, the Shia rulers of medieval Egypt. They do not wait for someone to see the moon. So their fast and their feast can come a day before their neighbors’. They hold that the Night of Power is the 23rd night.
+    cites: ['express-tribune|Bohras welcome Eid, 2014', wikipedia|Ramadan]
+  - place: South and Central Asia
+    who: Nizari Ismailis, a Shia community led by the Aga Khan
+    title: The fast of the heart
+    text: 'Nizari Ismailis follow a living imam, the Aga Khan. One Ismaili teaching site says that their imam in the early 1900s made the fast from food a free choice. What is asked of everyone, all year, is an inner fast: to keep from wrong thoughts, words and acts. Some also fast from food in Ramadan.'
+    cites: [ismaili-gnosis|Do Ismailis have to fast in Ramadan?]
+  - place: Anatolia, Turkey
+    who: Alevis
+    title: A different month
+    text: Alevis honor Ali and his family, and have their own prayers and leaders. They are not required to fast in Ramadan. Their great fast comes in Muharram, the first month of the year. It mourns Husayn, Ali’s son, who was killed in the year 680.
+    cites: [fanack|Alevism, haci-bektas-institute|Traditional Alevism]
+disputed:
+  - claim: Ramadan was copied from Christian Lent
+    text: Nobody can prove this. Some scholars think the fast grew out of the strict spring fast of the Syrian churches. Other scholars disagree. The Qur’an itself says that people before had fasted too, but does not say which people. Reports also link the first Muslim fast, Ashura, with the Jews of Medina.
+    cites: [wikipedia|Ramadan, quran|Q 2:183, bukhari|2004]
+  - claim: Every Muslim has to fast
+    text: The Qur’an excuses people who are ill or traveling. They fast on other days, or feed a poor person. By long custom, children, the old, and women who are pregnant, breastfeeding or having a period are excused too. Missed days are often made up later in the year.
+    cites: [quran|Q 2:184-185, wikipedia|Ramadan]
+  - claim: Ramadan is always in the hot season
+    text: The name comes from an Arabic word for burning heat, so people often think so. But the month follows the moon, and falls 10 or 11 days earlier each year. In time it passes through summer, spring, winter and autumn.
+    cites: [wikipedia|Ramadan]
+asks:
+  - q: Why go hungry on purpose?
+    text: 'The Qur’an gives one reason: so that you become mindful of God. If you can say no to water, you can say no to worse things. It gives a second reason: to say thank you for the Qur’an. Many Muslims add a third. Hunger teaches you what poor people feel, and so you give more. Others stress the inner side. A fast from food is worth little if you still lie and hurt people. Which reason would be enough for you?'
+    cites: [quran|Q 2:183-185, wikipedia|Ramadan]
+tells: []
+stories: []
+portions: []
+questions: []

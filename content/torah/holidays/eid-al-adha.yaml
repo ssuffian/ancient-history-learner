@@ -1,0 +1,109 @@
+id: eid-al-adha
+name: Eid al-Adha and the Hajj
+also:
+  - Eid al-Adha
+  - Hajj
+  - the Hajj
+  - haj
+  - Feast of the Sacrifice
+  - Bakrid
+  - Kaaba
+faith: islamic
+hebrew: عِيد الأَضْحَىٰ
+means: Feast of the sacrifice. Hajj means pilgrimage
+when: 10 Dhu al-Hijja, in the last month of the Islamic year. The Hajj runs from the 8th to the 12th or 13th. Both come about 11 days earlier each year
+season: 5
+line: Muslims remember how Abraham was ready to give up his son, while pilgrims gather at Mecca.
+story:
+  - title: Alone in the valley
+    text: Abraham, called Ibrahim in Arabic, brings Hagar and their baby Ishmael to a dry valley. He leaves them there because God has told him to. The water runs out and the baby cries. Hagar runs seven times between two hills, looking for help. Then an angel strikes the ground, and water flows. Muslims call this spring Zamzam.
+    cites: [bukhari|3364, quran|Q 14:37]
+  - title: A house for God
+    text: Ishmael grows up there, in the place that becomes Mecca. He and his father raise the walls of the Kaaba, the house of God that Muslims face in prayer. They ask God to accept their work. God tells Abraham to call all people to come on pilgrimage, on foot and on thin camels, from every far valley.
+    cites: [quran|Q 2:125-127, quran|Q 22:26-28]
+  - title: The dream
+    text: Abraham dreams that he must sacrifice his son. He tells the boy and asks him what he thinks. “O my father! Do that which thou art commanded,” the son answers. Later tradition adds that Satan tries to stop them, and that Abraham drives him away with stones.
+    cites: [quran|Q 37:100-102, wikipedia|Eid al-Adha]
+  - title: The son is spared
+    text: Both of them give themselves over to God. Abraham lays his son face down. Then a voice calls to him. He has already done what the dream asked. It was a test, and he has passed it. God gives a great sacrifice in place of the boy. Tradition says that it was a ram.
+    cites: [quran|Q 37:103-107, wikipedia|Eid al-Adha]
+rests: The Torah tells of Hagar in the desert and of the binding of Isaac, but it has no Mecca and no pilgrimage there. The Qur’an tells of the son and the Kaaba, in the 600s CE, and leaves the son unnamed. Hagar’s run between the hills comes from reports written down in the 800s.
+changed:
+  - from: 500
+    to: 629
+    when: Before 630 CE
+    title: An older pilgrimage
+    text: Muslim tradition says that Arab tribes already came to the Kaaba each year, and that 360 idols stood there. One report says that people walked between the two hills before Islam too. Historians ask how widely known the shrine was. Some think it mattered mostly to the tribes nearby.
+    cites: [wikipedia|Kaaba, bukhari|1643]
+  - from: 630
+    to: 632
+    when: 630–632 CE
+    title: The Hajj takes its shape
+    text: Muhammad returns to Mecca with his followers and destroys the idols. Two years later he leads a great pilgrimage, and shows people what to do at each place. He dies that same year. Pilgrims still follow the pattern he set, and Muslims see it as Abraham’s own pilgrimage, put right again.
+    cites: [wikipedia|Hajj]
+  - from: 650
+    to: 1350
+    when: About 650–1350 CE
+    title: Isaac or Ishmael?
+    text: The Qur’an does not name the son. Historians say that many of the earliest Muslim teachers thought it was Isaac, as in the Bible. Others said Ishmael. Slowly Ishmael won, and today nearly all Muslims name him. The feast is then about the father and son who also built the Kaaba.
+    cites: [quran|Q 37:100-102, ynet-2026|Isaac or Ishmael?]
+  - from: 930
+    to: 952
+    when: 930–952 CE
+    title: The stolen stone
+    text: A black stone is set in one corner of the Kaaba, and pilgrims greet it as they walk round. In 930 the Qarmatians, a breakaway Shia group, attacked Mecca during the Hajj. They killed pilgrims and carried the stone away to eastern Arabia. It came back in 952, after a ransom was paid.
+    cites: [wikipedia|Kaaba]
+  - from: 1250
+    to: 1850
+    when: About 1250–1850
+    title: The great caravans
+    text: Pilgrims met in the big cities of Syria, Egypt and Iraq. They crossed the desert together, sometimes in tens of thousands. The rulers of Egypt, and later the Ottoman Turks, sent soldiers and doctors with them. The soldiers kept off robbers.
+    cites: [wikipedia|Hajj]
+  - from: 1850
+    to: 1937
+    when: 1850s–1937
+    title: Steamships and planes
+    text: Steamships began to carry pilgrims after the 1850s. In 1937 an Egyptian airline began the first flights for the Hajj. Until then most pilgrims had come overland, by camel. The faith asks every Muslim who is able to go at least once. Now that was within reach of people who lived far away.
+    cites: [wikipedia|Hajj]
+  - from: 1990
+    to: 2026
+    when: Since 1990
+    title: Millions at once
+    text: Between 2000 and 2019 more than two million people came in most years. Crowds have been deadly. A crush in a tunnel killed over 1,400 people in 1990, and another killed many hundreds, perhaps over 2,400, in 2015. More than 1,000 died in the heat of 2024. Many pilgrims now pay for a sacrifice instead of doing it themselves.
+    cites: [wikipedia|Hajj]
+around:
+  - place: Mecca, Saudi Arabia
+    who: Sunni Muslims, and most of what all pilgrims share
+    title: A sacrifice shared in three
+    text: Pilgrims stand in prayer on the plain of Arafat, throw stones at pillars that stand for Satan, and walk round the Kaaba. Families at home sacrifice an animal and share the meat with relatives and the poor. Some scholars call this a duty. Others call it a strong custom. Many who stay home fast the day before.
+    cites: [wikipedia|Hajj, wikipedia|Eid al-Adha, wikipedia|Day of Arafah]
+  - place: Iran and Iraq
+    who: Twelver Shia Muslims, the largest Shia group
+    title: One more walk, one more feast
+    text: They make the same Hajj, with an extra walk round the Kaaba near the end. On the day at Arafat they say a long prayer linked to Husayn, Muhammad’s grandson. Eight days after Eid comes another feast, Eid al-Ghadir. On that day, they believe, Muhammad named his son-in-law Ali to lead after him.
+    cites: [wikishia|Tawaf al-Nisa', wikipedia|Day of Arafah, wikipedia|Eid al-Ghadir]
+  - place: South and Central Asia
+    who: Nizari Ismailis, a Shia community led by the Aga Khan
+    title: The meaning inside the journey
+    text: Nizari Ismailis follow a living imam, the Aga Khan. One Ismaili teaching site says that each duty has an outer form and an inner meaning, and that the imam may change the outer form. It says that in the early 1900s the imam ended the duty to make the Hajj. The inner meaning remains.
+    cites: [ismaili-gnosis|Do Ismailis have to fast in Ramadan?]
+  - place: Mount Lebanon
+    who: Druze, a faith that grew out of Shia Islam about 1017
+    title: Ten nights of prayer
+    text: This is the greatest feast of the Druze. The pious spend the ten days before it in prayer, fasting and giving. They do not hold that the journey to Mecca is required. One Druze writer explains the pilgrimage as a journey towards knowing that God is one.
+    cites: [wikipedia|Druze, druze-council|Al-Adha holiday, druze-worldwide|Eid al-Adha]
+disputed:
+  - claim: The Qur’an says that the son was Ishmael
+    text: 'It gives no name. Most Muslims say Ishmael, and they have a reason: the birth of Isaac is announced after the story is over. Historians say that many early Muslim teachers thought it was Isaac. The Bible names Isaac. No evidence outside these texts can settle the question.'
+    cites: [quran|Q 37:100-113, ynet-2026|Isaac or Ishmael?, gen|Gen 22:1-2]
+  - claim: Muslims worship the Kaaba or its black stone
+    text: 'Muslims say that they worship God alone, and that the Kaaba shows them where to turn. One report makes the point. Umar, the second leader after Muhammad, kissed the stone and said: I know you are only a stone. You can do no good and no harm. I kiss you because I saw Muhammad do it.'
+    cites: [bukhari|1597, quran|Q 22:26]
+asks:
+  - q: If God does not need the meat, what is the sacrifice for?
+    text: The Qur’an says that the flesh and blood never reach God. What reaches him is your devotion. Some Muslims say that the point is to obey, as Abraham did, even when it costs you something you love. Others point to the verse that says to eat and to feed the poor. The point is that everyone has meat that day. Some scholars say you may give money instead. Others say that the act itself matters. What would be hard for you to give up?
+    cites: [quran|Q 22:37, quran|Q 22:28, wikipedia|Eid al-Adha]
+tells: ["Hagar and Ishmael","the-binding-of-isaac"]
+stories: []
+portions: []
+questions: []

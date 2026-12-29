@@ -297,8 +297,28 @@ const reading = {
 /** One of the 54 weekly portions. `reading` counts verses as the Hebrew text does. */
 export const Portion = z.object({ ...reading, reading: z.string() });
 export type Portion = z.infer<typeof Portion>;
+const Ask = z.object({ q: z.string(), text: z.string(), cites: Cites });
+/** A holiday: its story, how it changed, and how its main religious branches keep it (content/torah/holidays). */
 export const Holiday = z.object({
-  ...reading, when: z.string(),
+  id: z.string(), name: z.string(),
+  /** Other names and spellings, for the search page. */
+  also: z.array(z.string()).default([]),
+  faith: z.enum(["jewish", "christian", "islamic"]),
+  /** The name in its own script. */
+  hebrew: z.string(), means: z.string(), when: z.string(), line: z.string(),
+  /** The month it is near, 1 to 12, to put the list in order; a half comes after the whole. Left out for the Sabbath, which is every week. */
+  season: z.number().min(1).max(12.5).optional(),
+  story: z.array(Part).min(2),
+  /** Where the story comes from, and whether it is in the Torah. */
+  rests: z.string(),
+  changed: z.array(Part.extend({ from: z.number().int(), to: z.number().int(), when: z.string() })).min(3),
+  around: z.array(Part.extend({ place: z.string(), who: z.string() })).min(3),
+  disputed: z.array(z.object({ claim: z.string(), text: z.string(), cites: Cites })).default([]),
+  matters: z.string().optional(),
+  asks: z.array(Ask).min(1),
+  /** The stories it is about: story ids, or the terms of cards. */
+  tells: z.array(z.string()).default([]),
+  /** Other stories read or remembered on it. */
   stories: z.array(z.string()).default([]), portions: z.array(z.string()).default([]), questions: z.array(z.string()).default([]),
 });
 export type Holiday = z.infer<typeof Holiday>;

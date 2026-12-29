@@ -63,7 +63,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
           <div className="space-y-3">
             <h2 className="font-display text-xl font-semibold">Read aloud each year</h2>
             <p className="flex flex-wrap gap-x-4 gap-y-1">
-              {[...read.portions, ...read.holidays].map((x) => <Link key={x.id} href={`/calendar/${x.id}`} className="text-lapis underline underline-offset-2">{x.name}</Link>)}
+              {[...read.portions.map((x) => ({ ...x, href: `/calendar/${x.id}` })), ...read.holidays.map((x) => ({ ...x, href: `/holidays/${x.id}` }))].map((x) => <Link key={x.id} href={x.href} className="text-lapis underline underline-offset-2">{x.name}</Link>)}
             </p>
           </div>
         )}

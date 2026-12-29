@@ -31,8 +31,14 @@ const years = (from: number, to: number) => (from === to ? formatYear(from) : `$
 export function storyTimes(torah: Torah, kb: KnowledgeBase): StoryTimeGroup[] {
   const books = new Map((torah.books ?? []).map((b) => [b.id, b]));
   const cards = (torah.cards ?? []).filter((c) => c.when);
-  const kept = (story: string): Kept[] => (torah.traditions ?? []).filter((t) => t.story === story)
-    .map((t) => ({ name: t.name, when: t.when, text: t.text, cites: t.cites, href: t.holiday && `/calendar/${t.holiday}` }));
+  const kept = (story: string): Kept[] => {
+    const customs = (torah.traditions ?? []).filter((t) => t.story === story);
+    const days = torah.holidays.filter((h) => h.tells.includes(story) && !customs.some((t) => t.holiday === h.id));
+    return [
+      ...customs.map((t) => ({ name: t.name, when: t.when, text: t.text, cites: t.cites, href: t.holiday && `/holidays/${t.holiday}` })),
+      ...days.map((h) => ({ name: h.name, when: h.when, text: h.line, cites: h.story[0].cites, href: `/holidays/${h.id}` })),
+    ];
+  };
 
   const told = (s: ReadyStory): StoryTime => {
     const { band, set, written } = s.timeline;

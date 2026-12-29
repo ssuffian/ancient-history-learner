@@ -6,6 +6,7 @@ import { storyLine } from "@/lib/torah/line";
 import { torahPageData } from "@/lib/torah/page-data";
 
 const DOORS = [
+  { href: "/holidays", label: "Holidays", text: "Passover, Christmas, Ramadan and more: the story, how it changed, and who keeps it how." },
   { href: "/calendar", label: "Calendar", text: "This week’s portion and the next holidays, tied to the stories." },
   { href: "/places", label: "Places", text: "A map you can move through time. Tap a spot to see who was there." },
   { href: "/timeline", label: "Timeline", text: "Adam to today on one chart, with David, Jesus and Muhammad." },

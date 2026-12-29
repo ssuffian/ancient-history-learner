@@ -21,7 +21,7 @@ export function NextTime({ id, built, weeks, holidays, names }: {
     <>
       {week ? longDate(week.date)
         : next ? <>Sundown on {longDate(addDays(next.start, -1))}</>
-        : id === "vezot-haberachah" ? <>On <Link href="/calendar/simchat-torah" className={LINK}>Simchat Torah</Link></>
+        : id === "vezot-haberachah" ? <>On <Link href="/holidays/simchat-torah" className={LINK}>Simchat Torah</Link></>
         : "Not in the dates kept here"}
       {week && <span className="block text-sm text-foreground/70">With {week.haftarah} from the Prophets</span>}
       {others.length > 0 && <span className="block text-sm text-foreground/70">Read together with {others.map((p) => <Link key={p} href={`/calendar/${p}`} className={LINK}>{names[p]}</Link>)}</span>}

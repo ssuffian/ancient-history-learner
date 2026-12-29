@@ -29,6 +29,13 @@ async function readStories(dir: string) {
   return [...ready, ...(await readList(dir, "coming.yaml", TorahStory))].sort((a, b) => a.order - b.order);
 }
 
+/** One file for each holiday, in the order of the year. */
+async function readHolidays(dir: string): Promise<Holiday[]> {
+  const files = (await fs.readdir(path.join(dir, "holidays"))).filter((f) => f.endsWith(".yaml"));
+  const list = await Promise.all(files.map((f) => readOne(dir, path.join("holidays", f), Holiday)));
+  return list.sort((a, b) => (a.season ?? 0) - (b.season ?? 0) || a.name.localeCompare(b.name));
+}
+
 /** The Torah content layer (content/torah). Read once per request or build worker. */
 export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
@@ -42,7 +49,7 @@ export const loadTorah = cache(async (root: string = process.cwd()): Promise<Tor
     readList(dir, "tellers.yaml", Teller),
     readList(dir, "places.yaml", TorahPlace),
     readList(dir, "portions.yaml", Portion),
-    readList(dir, "holidays.yaml", Holiday),
+    readHolidays(dir),
     readList(dir, "works.yaml", Work),
     readList(dir, "glossary.yaml", Word),
     readList(dir, "podcasts.yaml", Podcast),

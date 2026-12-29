@@ -1,0 +1,131 @@
+id: yom-kippur
+name: Yom Kippur
+also:
+  - Day of Atonement
+  - Kol Nidre
+faith: jewish
+hebrew: יוֹם כִּפּוּר
+means: Day of atonement
+when: 10 Tishrei, ten days after the new year begins, in September or October
+season: 9
+line: A day of fasting and prayer, when Jews ask God and each other to forgive them.
+story:
+  - title: One man goes in
+    text: In the desert, the people of Israel have a holy tent where God is present. Its inner room is closed all year. On one day, the high priest may enter. He is Aaron, the brother of Moses. He carries burning coals and sweet incense, so that smoke fills the room. He asks forgiveness for himself, for his family and for all the people.
+    cites: [lev|Lev 16:11-17]
+  - title: The goat that is sent away
+    text: Aaron brings two goats and casts lots over them. One goat is offered to God. Aaron lays both hands on the head of the other and says aloud everything the people have done wrong. Then a man leads the goat out into the wilderness and lets it go. It carries their wrongs to a land where nobody lives.
+    cites: [lev|Lev 16:7-10, lev|Lev 16:20-22]
+  - title: Everyone stops
+    text: The day is not only for priests. God tells all the people to stop work completely, from one evening to the next. They must also “afflict” themselves, which has long been understood as going without food and drink. The rule covers people born in Israel and strangers who live with them. It is to be kept every year.
+    cites: [lev|Lev 16:29-34, lev|Lev 23:26-32]
+  - title: Jonah runs away
+    text: In the afternoon, Jews read the Book of Jonah. God tells the prophet Jonah to warn Nineveh, a great enemy city. Jonah takes a ship the other way. A storm comes, and he tells the sailors to throw him into the sea. A huge fish swallows him. He prays inside it for three days, and it puts him out on dry land.
+    cites: [jonah|Jonah 1:1-10, jonah|Jonah 1:11-16, jonah|Jonah 2:1-3]
+  - title: The city is spared
+    text: Jonah goes to Nineveh and says it will fall in forty days. The whole city fasts, from the king to the animals, and people stop doing wrong. God spares them. Jonah is angry. God grows a plant to shade him, then lets it die. Jonah grieves for the plant. Should I not care, God asks, about a city with more than 120,000 people?
+    cites: [jonah|Jonah 3:4-10, jonah|Jonah 4:5-11]
+rests: The day and the two goats are in the Torah. Jonah is elsewhere in the Hebrew Bible. A prophet of that name is set in the 700s BCE, and many scholars think the book was written centuries later. The rule that you must first make peace with other people is in the Mishnah, a book of rabbis’ law from about 200 CE.
+changed:
+  - from: -516
+    to: 70
+    when: Before 70 CE
+    title: A solemn day with dancing
+    text: While the Temple stands in Jerusalem, the high priest’s service is the center of the day. But the Mishnah, a later book of rabbis’ law, remembers something else too. Young women went out in borrowed white dresses and danced in the vineyards, and young men looked for wives. One rabbi says that no days were happier than this one and the 15th of the month of Av.
+    cites: [lev|Lev 16:29-34, mishnah|Taanit 4:8]
+  - from: 70
+    to: 200
+    when: 70 to 200 CE
+    title: Forgiveness without a Temple
+    text: Rome destroys the Temple, and the priests’ service ends. By about 200 CE the Mishnah tells people what to do instead. They give up food, drink, washing, oils, shoes and sex for the day. They must also be sorry. For harm done to another person, the day does nothing until that person has been asked and has made peace.
+    cites: [mishnah|Yoma 8:1, mishnah|Yoma 8:9]
+  - from: 200
+    to: 600
+    when: By about 500 to 600 CE
+    title: Jonah is read
+    text: The Talmud, the great collection of rabbis’ teachings, lists the readings for the day. In the morning comes the high priest’s service from Leviticus. After it comes a passage of the prophet Isaiah on what makes a fast worth keeping. In the afternoon comes Jonah. The Talmud notes that the book tells how Nineveh repented.
+    cites: [talmud-bavli|Megillah 31a:11]
+  - from: 700
+    to: 900
+    when: 700s to 900
+    title: Kol Nidre, against the rabbis’ wishes
+    text: People in some lands begin the evening with Kol Nidre, “all vows.” It cancels promises made to God that a person could not keep. Leading rabbis in Babylonia know of it and condemn it. One of them, Amram, calls it a foolish custom. People keep saying it anyway, and by about 1000 a version of it is widely accepted.
+    cites: [jewish-virtual-library|Kol Nidrei, jewish-encyclopedia|Kol Nidre]
+  - from: 853
+    to: 1571
+    when: 800s to 1500s
+    title: A chicken or a coin
+    text: By the 800s some people swing a live chicken over their heads the day before, and then give it to the poor. This is called kapparot, “atonements.” Joseph Karo, who wrote the main code of Jewish law in the 1500s, opposes it. Moses Isserles, a rabbi in Poland, defends it. Many who keep it today use money instead of a bird.
+    cites: [shulchan-arukh|Orach Chaim 605:1, wikipedia|Kapparot, jimena|Yom Kippur]
+  - from: 1100
+    to: 1240
+    when: 1100s to 1240
+    title: New words, and an old accusation
+    text: Rabbis in France and Germany change Kol Nidre to cover vows of the coming year, not the past one. Enemies of the Jews say it proves that a Jew’s oath is worthless. In 1240, in Paris, Rabbi Yehiel has to defend it in a public debate. He and other rabbis explain that it covers only promises to God.
+    cites: [jewish-virtual-library|Kol Nidrei]
+  - from: 1844
+    to: 1961
+    when: 1844 to 1961
+    title: Taken out, and put back
+    text: In 1844 a meeting of Reform rabbis, from a new liberal branch of Judaism in Germany, advises dropping Kol Nidre. New words are tried in its place. But the old prayer stays popular, partly because people link it with Jews who died for their faith. In 1961 the American Reform prayer book brings back the full old text.
+    cites: [jewish-virtual-library|Kol Nidrei]
+  - from: 1948
+    to: 2026
+    when: Since 1948
+    title: A silent country, and a war
+    text: In Israel, shops, airports and broadcasts close for the day. Almost nobody drives, and children ride bicycles on empty roads. In 1973 Egypt and Syria attacked on this day, and sirens broke the silence. Israelis call it the Yom Kippur War. In a 2019 survey, about six in ten Israeli Jews said they planned to fast.
+    cites: [wikipedia|Yom Kippur]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose families come from Central and Eastern Europe
+    title: Vows of the year to come
+    text: Kol Nidre is sung to a famous tune from the 1500s, and it covers vows of the year ahead. In the Eastern European form of the service, people sing the poem “Unetaneh Tokef,” about who will live and who will die. Many married men wear a kittel, a plain white robe. In some places the dead are buried in one.
+    cites: [wikipedia|Yom Kippur, jewish-virtual-library|Kol Nidrei]
+  - place: Spain, North Africa and the Middle East
+    who: Sephardi and Mizrahi Jews, from Spain, North Africa and the Middle East
+    title: Poems from Spain
+    text: 'The season is long: prayers for forgiveness begin a month earlier. Western Sephardi Jews keep the older Kol Nidre, about vows of the past year. The closing prayer opens with a poem by Moses ibn Ezra, who wrote in medieval Spain. Its refrain speaks of the hour when the gates are closing.'
+    cites: [jimena|Yom Kippur, jewish-virtual-library|Kol Nidrei]
+  - place: Ethiopia
+    who: Ethiopian Jews, also called Beta Israel
+    title: Jumping, and seeds for the birds
+    text: In Ethiopia everyone over seven fasted. People asked each other for forgiveness as the day began, and prayed for most of the night. Some jumped up and down in prayer, as a way to “afflict” the body. At the end they scattered seeds for the birds, in memory of the dead.
+    cites: [nacoej-ethiopian-holidays|Yom Kippur]
+  - place: Egypt
+    who: Karaite Jews, who follow the written Bible and not the Talmud
+    title: The scrolls go round
+    text: In Egypt, Karaites fasted for 26 or 27 hours, starting before sunset. During the ten days before, they prayed for forgiveness before dawn. Near the end of the fast, all the Torah scrolls were taken out and passed from hand to hand. People walked around the synagogue many times as they prayed.
+    cites: [karaites-org|Yom Kippur]
+  - place: Mount Gerizim, near Nablus
+    who: Samaritans, who come from ancient Israel, keep their own Torah and do not count themselves as Jews
+    title: Even small children fast
+    text: The whole community prays from one evening to the next without a break, and reads the Torah. Everyone fasts, from children who have just stopped nursing to the very old. Samaritans keep only the five books of Moses as scripture. For them this is the one fast day of the year.
+    cites: [israelite-samaritans|Day of Atonement, wikipedia|Samaritanism]
+  - place: Germany and North America
+    who: Reform, Conservative and other non-Orthodox Jews
+    title: The Temple service made smaller
+    text: Traditional prayer books retell the high priest’s service and ask God to bring it back. Many Conservative synagogues leave out that request, and some shorten the service. Reconstructionist Jews, a small liberal branch, leave the whole service out. In Reform synagogues the rabbi’s sermon has long been a high point of the evening.
+    cites: [wikipedia|Yom Kippur]
+disputed:
+  - claim: Kol Nidre was written for Jews forced to become Christians in Spain.
+    text: This is often said, because it would let them take back a forced vow. But rabbis were already arguing about Kol Nidre in the 800s, about six hundred years before the Spanish persecutions of the 1400s. Secret Jews in Spain may well have found comfort in it. Nobody knows who wrote it, or where.
+    cites: [jewish-encyclopedia|Kol Nidre, jewish-virtual-library|Kol Nidrei]
+  - claim: Kol Nidre lets Jews break their promises.
+    text: 'It does not. Rabbis have always said that it covers only vows a person makes to God about himself. A promise to someone else, or an oath in court, still stands. The false claim did real harm: courts in Europe made Jews swear special, humiliating oaths.'
+    cites: [jewish-virtual-library|Kol Nidrei, wikipedia|Kol Nidre]
+  - claim: Jonah was swallowed by a whale.
+    text: The Hebrew text says only “a big fish.” The fish has a small part in the story, only a few lines. The reading was chosen for a different reason. The Talmud points to the people of Nineveh, who changed their ways and were forgiven.
+    cites: [jonah|Jonah 2:1-3, talmud-bavli|Megillah 31a:11]
+matters: The rabbis taught that the day clears what is between a person and God. For what you did to another person, you have to ask that person first.
+asks:
+  - q: Can you say sorry to God for something you did to a friend?
+    text: The rabbis said no. The day clears what is between you and God, but a friend has to be asked first. The prophet Isaiah, read that morning, goes further. He says a fast means little if you still treat your workers badly, and that real fasting is sharing your bread. Others would say that talking to God first helps you find the courage to face your friend. And what if the friend says no? What more could you do?
+    cites: [mishnah|Yoma 8:9, isa|Isa 58:3-7]
+  - q: Why read about Azazel’s goat now?
+    text: 'The Temple is gone, so the service is remembered and not done. The odd part stays: one goat for God, and one “for Azazel,” who in the Book of Enoch is a leader of the fallen angels.'
+    cites: [lev|Lev 16:7-10, 1-enoch|10:1-8]
+tells: ["Scapegoat","Jonah and the whale"]
+stories: ["the-flood"]
+portions:
+  - acharei-mot
+questions: []

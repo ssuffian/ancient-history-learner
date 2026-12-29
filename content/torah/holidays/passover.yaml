@@ -1,0 +1,129 @@
+id: passover
+name: Passover
+also:
+  - Pesach
+  - Seder
+  - Passover Seder
+  - Haggadah
+faith: jewish
+hebrew: פֶּסַח
+means: Pass over
+when: 15 Nisan, in spring; seven days in Israel, and eight days for many Jews elsewhere
+season: 4
+line: The night Israel left Egypt, told again at the table each spring.
+story:
+  - title: Slaves in Egypt
+    text: The family of Jacob, also called Israel, has grown into a people in Egypt. A new king fears them. He sets masters over them and forces them to build cities for him. The work is hard, and the Bible says it makes their lives bitter. But the more he crushes them, the more they grow in number.
+    cites: [exod|Exod 1:8-14]
+  - title: A meal with shoes on
+    text: God sends Moses to demand that the people go free. The king keeps refusing, and disasters strike Egypt. Before the last one, each family in Israel roasts a lamb. They put its blood on their doorposts. They eat it with flat bread and bitter herbs, dressed for a journey. God says he will pass over every house with the blood.
+    cites: [exod|Exod 12:3-8, exod|Exod 12:11-13]
+  - title: Midnight
+    text: At midnight every firstborn in Egypt dies, from the king’s child to the prisoner’s child. There is a great cry, because no Egyptian house is without a death. The king calls for Moses in the dark. He tells him to take the people and go. The Egyptians beg them to hurry.
+    cites: [exod|Exod 12:29-33]
+  - title: Bread that did not rise
+    text: The people leave so fast that their dough has no time to rise. They carry it on their shoulders in its bowls. On the road they bake it into flat cakes. Other people, who are not from Israel, go up with them. Later, God tells them to eat flat bread for seven days every year.
+    cites: [exod|Exod 12:34-39, exod|Exod 13:6-10]
+  - title: Through the sea
+    text: The king changes his mind and sends his army after them. Israel is caught at the edge of the sea. Moses holds out his hand, and a strong wind blows all night. The water parts, and the people walk across on dry ground. When the army follows, the water comes back and covers it.
+    cites: [exod|Exod 14:5-10, exod|Exod 14:21-29]
+rests: This story is in the Torah, in the Book of Exodus. Many scholars think it was written down centuries after the time it describes. They disagree about how much of it happened.
+changed:
+  - from: -622
+    to: -622
+    when: About 622 BCE
+    title: A king calls everyone to Jerusalem
+    text: Josiah, a king of Judah, orders the whole people to keep Passover in Jerusalem. The Book of Kings says that no Passover like it had been kept since the time of the judges, long before. So the Bible itself remembers a change here. A meal at home had become a feast at the Temple.
+    cites: [2kgs|2 Kgs 23:21-23, exod|Exod 12:3-7]
+  - from: -419
+    to: -419
+    when: 419 BCE
+    title: A letter to Jewish soldiers
+    text: Jewish soldiers lived on Elephantine, an island in the Nile in Egypt. A Jewish official wrote to them about a spring festival. The torn letter speaks of days in the month of Nisan. It tells them to be pure, not to work, and to keep away from leaven, which makes dough rise.
+    cites: [posen-library|Passover Letter from Elephantine, cojs|The Passover Papyrus from Elephantine]
+  - from: -100
+    to: 70
+    when: Until 70 CE
+    title: Lambs at the Temple
+    text: People brought their lambs to the Temple in Jerusalem. The Mishnah, a law book finished about 200 CE, describes the scene. The crowd came in three groups. Priests stood in rows and passed bowls of blood to the altar. The people sang psalms of praise. After dark, everyone took their lamb away and roasted it.
+    cites: [mishnah|Pesachim 5:5-7, mishnah|Pesachim 5:10]
+  - from: 70
+    to: 200
+    when: 70 to 200 CE
+    title: The Seder takes shape
+    text: Rome destroyed the Temple in 70 CE, and the lambs stopped. The rabbis built the night around the table. The Mishnah lists four cups of wine, a child’s questions, flat bread and bitter herbs. It says each person must feel that they left Egypt themselves. This ordered meal is the Seder, which means “order.”
+    cites: [mishnah|Pesachim 10:1, mishnah|Pesachim 10:4-5]
+  - from: 850
+    to: 1000
+    when: About 850 to 1000 CE
+    title: A book for the night
+    text: The words of the Seder were gathered into a text called the Haggadah, “the telling.” One of the earliest examples is in a prayer book from about 850 CE. The oldest full copy that survives is from the 900s. There was never one fixed version. Each community added its own songs and passages.
+    cites: [wikipedia|Haggadah]
+  - from: 1144
+    to: 1913
+    when: From the Middle Ages
+    title: A lie that killed
+    text: Some Christians in Europe accused Jews of murdering children. Later versions claimed that Jews used the blood in Passover bread. It was never true, and Pope Innocent IV acted against it in 1247. Still, the lie led to killings for centuries. In Kishinev, in the Russian Empire, about 49 Jews were killed in 1903.
+    cites: [wikipedia|Blood libel]
+  - from: 1969
+    to: 1976
+    when: 1969 and 1976
+    title: New voices at the table
+    text: In 1969 a “Freedom Seder” in Washington joined the story of Israel in Egypt to the struggle of Black Americans. In 1976 a group of women in New York held a Seder that put the women of the story back in. Many families now add readings about freedom in their own time.
+    cites: [wikipedia|Passover Seder]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose tradition began in the Rhineland
+    title: No rice or beans
+    text: The Torah bans bread that has risen. Many Ashkenazi Jews also avoid rice, beans and similar foods, called kitniyot. This custom began in medieval France and Germany. Nobody is sure why. One idea is that wheat was often mixed in with them. Reform and Conservative rabbis now allow these foods.
+    cites: [shulchan-arukh|Orach Chaim 453:1, wikipedia|Kitniyot]
+  - place: Spain, North Africa and the Middle East
+    who: Sephardi Jews, whose families trace back to Spain, and many Jews of Arab lands
+    title: Acting out the escape
+    text: Most Sephardi Jews never took on the ban on rice, and follow the older rule. Many eat lamb or goat at the Seder, to recall the Temple offering. In many Moroccan families, the Seder plate is passed over each head with the words “In haste we left Egypt.”
+    cites: [wikipedia|Passover, wikipedia|Passover Seder]
+  - place: Ethiopia
+    who: Ethiopian Jews, who call themselves Beta Israel
+    title: A lamb, and no Haggadah
+    text: In Ethiopia the community followed the Torah and not the Talmud, which it did not have. Its priests offered a lamb at a stone altar by the prayer house. There was no Haggadah and no four cups. Instead, a priest read the Exodus story from the Torah. Some people stayed all night to listen.
+    cites: [shalom-passover|Passover in Ethiopia, wikipedia|Haymanot]
+  - place: Iraq and Egypt
+    who: Karaite Jews, who follow the Hebrew Bible and not the Talmud
+    title: Only what the Bible says
+    text: Karaites set the date by looking for ripe barley, as they read the Torah to say. So their Passover can fall on a different day. They keep seven days everywhere. They have their own Haggadah and no Seder plate. Traditionally they drink no wine that night, because wine is fermented.
+    cites: [wikipedia|Passover, wikipedia|Karaite Judaism, wikipedia|Haggadah]
+  - place: Mount Gerizim, near Nablus
+    who: Samaritans, a small people who trace themselves to ancient Israel and keep their own Torah
+    title: The sacrifice goes on
+    text: Samaritans hold that God chose Mount Gerizim, not Jerusalem. So the loss of the Jerusalem Temple did not end their offering. Each spring they gather on the mountain and slaughter sheep, as Exodus 12 commands. They roast the meat and eat it at midnight with flat bread and bitter herbs. They use their own calendar.
+    cites: [wikipedia|Passover (Samaritan holiday), wikipedia|Samaritanism]
+  - place: Israel and the wider world
+    who: Jews in Israel, and Jews who live elsewhere
+    title: Seven days or eight
+    text: The Torah says seven days. Long ago, Jews far from Jerusalem could not be sure which day the month had begun. They kept an extra day to be safe. The calendar is now fixed, but Orthodox and Conservative Jews outside Israel keep the custom. Reform Jews usually keep seven days, as in Israel.
+    cites: [talmud-bavli|Beitzah 4b:12, wikipedia|Yom tov sheni shel galuyot, wikipedia|Passover]
+disputed:
+  - claim: The Seder we know goes back to Moses.
+    text: The lamb, the flat bread and the bitter herbs are in Exodus. The four cups and the set questions are not. They first appear in the Mishnah, about 200 CE. Jewish tradition sees the rabbis as passing on and guarding the Torah’s command. Historians see them building a new kind of evening after the Temple fell.
+    cites: [exod|Exod 12:8, mishnah|Pesachim 10:1, mishnah|Pesachim 10:4]
+  - claim: Passover began as two older spring feasts.
+    text: 'Many scholars think so: a shepherds’ rite with a lamb, and a farmers’ feast of new bread. It is a theory, and no ancient text says it. Some scholars reject it. The Torah gives only one reason for both the lamb and the bread, which is the escape from Egypt.'
+    cites: [wikipedia|Passover, exod|Exod 12:27, exod|Exod 12:39]
+  - claim: The “Passover letter” from Egypt proves how Passover was kept in 419 BCE.
+    text: The letter is badly torn, and the word “Passover” is not in the pieces that survive. Experts fill the gaps with help from the Torah. Most think it gives rules for the feast of flat bread. Others think it announces a longer year, which would move the feast by a month.
+    cites: [posen-library|Passover Letter from Elephantine, cojs|The Passover Papyrus from Elephantine]
+matters: The Seder says that everyone must see themselves as if they had come out of Egypt. It is a memory you are supposed to have personally.
+asks:
+  - q: Why begin a night of freedom with the worst part?
+    text: The Mishnah says to begin with shame and end with praise. Two rabbis of the Talmud, Rav and Shmuel, disagreed about which shame. Shmuel said, “We were slaves.” For him, the story is about people set free from a cruel king. Rav said that our ancestors once worshipped idols. For him, it is about finding God. Most Seders today include both. You could also ask what your own family’s story would begin with, and where it would end.
+    cites: [mishnah|Pesachim 10:4, talmud-bavli|Pesachim 116a:11]
+  - q: Was it once two holidays?
+    text: Many scholars think a shepherds’ spring lamb and a farmers’ new barley bread were joined, and then tied to the Exodus. The Torah itself often lists them with two names.
+    cites: [lev|Lev 23:4-8]
+tells: ["out-of-egypt"]
+stories: []
+portions:
+  - bo
+  - beshalach
+questions:
+  - was-there-an-exodus

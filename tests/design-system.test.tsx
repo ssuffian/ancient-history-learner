@@ -121,10 +121,10 @@ describe("ClaimCard", () => {
 });
 
 describe("SiteHeader", () => {
-  it("links the ten Torah pages, in reading order", () => {
+  it("links the main pages, in reading order", () => {
     render(<SiteHeader />);
     const hrefs = [...document.querySelectorAll("nav a")].map((a) => a.getAttribute("href"));
-    expect(hrefs).toEqual(["/stories", "/calendar", "/timeline", "/places", "/tree", "/when-where", "/names", "/neighbors", "/questions", "/tellers", "/glossary"]);
+    expect(hrefs).toEqual(["/stories", "/holidays", "/calendar", "/timeline", "/places", "/tree", "/when-where", "/names", "/neighbors", "/questions", "/tellers", "/glossary"]);
   });
 });
 

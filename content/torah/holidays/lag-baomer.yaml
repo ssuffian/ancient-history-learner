@@ -1,0 +1,124 @@
+id: lag-baomer
+name: Lag BaOmer
+also: ["Lag B’Omer", "Lag LaOmer", "omer", "counting the omer"]
+faith: jewish
+hebrew: לַ״ג בָּעֹמֶר
+means: The 33rd day of the Omer, the count of 49 days
+when: The 18th of the Hebrew month of Iyar, in April or May, between Passover and Shavuot
+season: 5
+line: A day of bonfires, weddings and haircuts in the middle of a sad season.
+story:
+  - title: Counting the days
+    text: The Torah tells the people of Israel to bring a sheaf of the new grain in spring. The Hebrew word for it is omer. From that day they are to count seven full weeks, and on the fiftieth day bring a new offering. Jews still count each evening from Passover to the festival of Shavuot. This day is number 33.
+    cites: [lev|Lev 23:15-16]
+  - title: The pupils die
+    text: About 130 CE, Rome rules the land of Israel. Rabbi Akiva is one of its greatest teachers. The Talmud, the great collection of rabbis’ teachings, says he has 24,000 pupils. All of them die in one season, between Passover and Shavuot. It says they die of a terrible sickness, because they did not treat each other with respect.
+    cites: [talmud-bavli|Yevamot 62b:9, talmud-bavli|Yevamot 62b:11]
+  - title: He begins again
+    text: 'The world is empty of teaching, the Talmud says. But Akiva does not stop. He goes to the south and finds five new pupils: Meir, Judah, Yose, Shimon and Elazar. These five keep the teaching alive. The one who matters most for this day is Shimon, known as Shimon bar Yochai.'
+    cites: [talmud-bavli|Yevamot 62b:10]
+  - title: Twelve years in a cave
+    text: A fellow rabbi praises the Romans for their markets, bridges and baths. Shimon says they built them only for themselves. The Romans hear of it and order his death. He hides in a cave with his son Elazar. A carob tree and a spring appear by a miracle. The two sit in sand up to their necks and study for twelve years.
+    cites: [talmud-bavli|Shabbat 33b:5-6]
+  - title: Too much fire
+    text: When they come out, they see people plowing and sowing. Shimon is angry that anyone does ordinary work and not study. Whatever they look at burns up. A voice from heaven asks if they have come to destroy the world, and sends them back for a year. When they come out again, an old man runs by with sweet branches for the Sabbath. Their minds grow calm.
+    cites: [talmud-bavli|Shabbat 33b:7-8]
+rests: The counting is in the Torah, but the holiday is not in the Bible at all. The stories are set in the 100s CE and come from the Talmud, finished about 500 to 600 CE. The Talmud never mentions the 33rd day. The first clear mentions of it as a glad day come from the Middle Ages.
+changed:
+  - from: 500
+    to: 600
+    when: By about 500 to 600 CE
+    title: A story, but no holiday
+    text: The Talmud tells of the deaths of Akiva’s pupils. It does not tell anyone to mourn for them, and it does not name a day when the deaths stopped. In fact it says they went on until Shavuot, the end of the count.
+    cites: [talmud-bavli|Yevamot 62b:9-11, jewish-virtual-library|Omer]
+  - from: 700
+    to: 900
+    when: 700s or 800s
+    title: A sad season
+    text: A leading rabbi in Babylonia, Natronai, is asked about the weeks after Passover. He confirms that people hold no weddings then, and says it is because of Akiva’s pupils. This is the first record of the season as a time of mourning. Nobody knows how much older the custom is.
+    cites: [jewish-virtual-library|Omer]
+  - from: 1100
+    to: 1315
+    when: 1100s to early 1300s
+    title: The 33rd day appears
+    text: A short note in a French prayer book says that Purim and Lag BaOmer always fall on the same day of the week. It does not say what the day is for. Later Menachem Meiri, a rabbi in southern France, writes that the deaths stopped on it. He says he learned this from much older rabbis, but no older text has been found.
+    cites: [wikipedia|Lag BaOmer, jewish-virtual-library|Omer]
+  - from: 1400
+    to: 1571
+    when: 1400s and 1500s
+    title: Weddings and haircuts
+    text: A story from Germany, around 1400, shows a teacher and his pupils having a party on the day. In the 1500s the main code of Jewish law sets out two customs. Joseph Karo, a Sephardi rabbi, says to wait until the 34th day for a haircut. Moses Isserles, in Poland, says people cut it on the 33rd and are a little merry.
+    cites: [wikipedia|Lag BaOmer, shulchan-arukh|Orach Chaim 493:1-2]
+  - from: 1490
+    to: 1600
+    when: Late 1400s and 1500s
+    title: To the tomb in the Galilee
+    text: Travelers had placed Shimon’s tomb at Meron, in the Galilee, since the 1200s. Pilgrims now come in larger numbers. In nearby Safed, Jewish mystics honor Shimon as a holy teacher. They say that Isaac Luria, their leader, cut his small son’s hair at the tomb. A first haircut there at age three becomes a custom.
+    cites: [wikipedia|Tomb of Rabbi Shimon bar Yochai, jimena|Lag BaOmer]
+  - from: 1700
+    to: 1839
+    when: 1700s to 1839
+    title: A happy day becomes a day of death
+    text: Some printed books now say that Shimon died on this day. In one, a tiny printing mistake seems to have turned “the joy of Shimon” into “Shimon died.” Moses Sofer, a leading rabbi who died in 1839, objects to the bonfires and to a new feast that the old books do not mention. The crowds keep coming.
+    cites: [wikipedia|Lag BaOmer, jewish-virtual-library|Omer]
+  - from: 1900
+    to: 1948
+    when: Early 1900s to 1948
+    title: A day for fighters
+    text: Zionists, who want a Jewish state, give the day a new hero. He is Bar Kokhba, who led a revolt against Rome in 132 CE. Children play with bows and arrows and light fires for him. A Jewish fighting force, the Palmach, is founded on the day in 1941. The order to create Israel’s army is given on it in 1948.
+    cites: [wikipedia|Lag BaOmer]
+  - from: 1949
+    to: 2026
+    when: Since 1949
+    title: Great crowds, and a disaster
+    text: Hundreds of thousands of people now travel to Meron for the night, many of them very religious Jews. On 30 April 2021 about 100,000 people were there, and part of the crowd was crushed. Forty-five were killed and more than 150 were hurt. It was the worst civil disaster in Israel’s history.
+    cites: [wikipedia|Tomb of Rabbi Shimon bar Yochai, schechter-meron|Lag B'Omer at Mt. Meron]
+around:
+  - place: Central and Eastern Europe
+    who: Ashkenazi Jews, whose families come from Central and Eastern Europe
+    title: The mourning stops today
+    text: For many Ashkenazi Jews the sad customs stop on the 33rd day. People marry, cut their hair and play music. In Europe before the Second World War it was called Scholars’ Day. Pupils were let out of school to play outdoors, some with toy bows and arrows.
+    cites: [wikipedia|Lag BaOmer, shulchan-arukh|Orach Chaim 493:1-2]
+  - place: Spain, North Africa and the Middle East
+    who: Sephardi Jews, whose customs go back to Spain
+    title: Wait one more day
+    text: Many Sephardi Jews follow Joseph Karo and wait until the 34th day for haircuts and weddings. They call the day Lag LaOmer, a small change in the Hebrew. Many North African families, though, cut hair on the 33rd day itself. In Morocco, groups studied the Zohar, the main book of Jewish mysticism, until midnight.
+    cites: [jimena|Lag BaOmer, wikipedia|Lag BaOmer, shulchan-arukh|Orach Chaim 493:1-2]
+  - place: Tunisia and Libya
+    who: Jews of Tunisia and Libya
+    title: A pilgrimage and a song
+    text: Tunisian Jews gather at the Ghriba, an old synagogue on the island of Djerba. At home, families lit a lamp in a corner for Rabbi Shimon and studied by its light. The best-known song of the day, “Bar Yochai,” was written in Tripoli, in Libya, in the 1500s by Rabbi Shimon Labi.
+    cites: [jimena|Lag BaOmer]
+  - place: Meron, Israel
+    who: Hasidic Jews, a movement of prayer and joy that began in Eastern Europe in the 1700s
+    title: A wedding of heaven and earth
+    text: For Hasidic Jews the day belongs to Rabbi Shimon. His death is marked with joy and not tears, as a “wedding” of heaven and earth. A Hasidic leader lights the first great fire at his tomb. Boys of three have their first haircut. People sing, dance and study his teachings.
+    cites: [wikipedia|Lag BaOmer, wikipedia|Tomb of Rabbi Shimon bar Yochai, jewish-virtual-library|Omer]
+  - place: Yemen
+    who: Yemenite Jews
+    title: It depends on one book
+    text: Yemenite Jews who honored the Zohar lit many candles for Rabbi Shimon, studied, feasted and held weddings. Those who did not accept that book treated it as an ordinary day. The holiday showed a real disagreement about mysticism.
+    cites: [jimena|Lag BaOmer]
+  - place: Egypt
+    who: Karaite Jews, who follow the written Bible and not the Talmud
+    title: They count, but do not feast
+    text: Karaites count the fifty days too, but they start on a Sunday, so Shavuot is always a Sunday. They read “the day after the sabbath” in the Torah just as it stands. They do not keep Lag BaOmer, because it comes from the rabbis and not from the Bible.
+    cites: [beneimikra|The Jewish Calendar, karaites-org|Shavuot, lev|Lev 23:15-16]
+disputed:
+  - claim: Rabbi Shimon wrote the Zohar and died on this day.
+    text: Many religious Jews believe both. Scholars date the Zohar to Spain in the 1200s, about a thousand years after him. No early source gives the day of his death. The claim appears in print in the 1700s, though one historian traces it to Isaac Luria in the 1500s.
+    cites: [wikipedia|Lag BaOmer, wikipedia|Shimon bar Yochai, schechter-meron|Lag B'Omer at Mt. Meron]
+  - claim: The pupils really died in a war with Rome.
+    text: This is a modern idea. Akiva supported Bar Kokhba’s revolt, so “sickness” might be a careful way to speak of soldiers killed. Nachman Krochmal, a scholar of the 1800s, suggested it. It is possible, but the Talmud says sickness and gives no hint of a battle.
+    cites: [jewish-virtual-library|Omer, my-jewish-learning|Lag Ba'omer, talmud-bavli|Yevamot 62b:9-11]
+  - claim: The bonfires copy the signal fires of Bar Kokhba’s rebels.
+    text: Nobody knows how the fires began. Religious Jews usually say they stand for the light of Rabbi Shimon’s teaching. The link with the rebels became popular in the 1900s. Others compare them with spring fires in Europe. No early text explains them.
+    cites: [wikipedia|Lag BaOmer, jimena|Lag BaOmer]
+asks:
+  - q: Why does the voice from heaven send Rabbi Shimon back to the cave?
+    text: 'He has studied for twelve years, and yet he comes out burning things. One answer is that he has learned a lot but has forgotten to love people who plow and cook and trade. Another is that he is right to care so much about study, but must learn to live beside others. The old man with his branches helps: his small act is holy too. And Akiva’s pupils died, the Talmud says, for lack of respect. Can being right make a person hard to live with?'
+    cites: [talmud-bavli|Shabbat 33b:6-8, talmud-bavli|Yevamot 62b:9]
+tells: ["Rabbi Akiva’s students","Shimon bar Yochai in the cave"]
+stories: []
+portions: []
+questions: []

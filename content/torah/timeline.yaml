@@ -140,7 +140,7 @@ people:
   - { id: abdullah-i, name: Abdullah I, gender: m, father: hussein-bin-ali, from: 1882, to: 1951, note: "The first king of Jordan.", when: "1882–1951", cites: [hashemite-court] }
   - { id: talal, name: Talal, gender: m, father: abdullah-i, from: 1909, to: 1972, note: "King of Jordan in 1951 and 1952.", when: "1909–1972", cites: [hashemite-court] }
   - { id: hussein-of-jordan, name: King Hussein, gender: m, father: talal, from: 1935, to: 1999, note: "King of Jordan for 46 years.", when: "1935–1999", cites: [hashemite-court] }
-  - { id: abdullah-ii, name: Abdullah II, gender: m, father: hussein-of-jordan, from: 1962, living: true, note: "King of Jordan since 1999. The royal court says he is the 41st generation from Muhammad.", when: "Born in 1962", cites: [hashemite-court] }
+  - { id: abdullah-ii, name: Abdullah II, gender: m, father: hussein-of-jordan, from: 1962, living: true, note: "King of Jordan since 1999, after his father, King Hussein.", when: "Born in 1962", cites: [hashemite-court] }
 
 # Stretches of a family line with nobody shown. `claim`: somebody says the two ends are one family.
 gaps:
@@ -212,7 +212,7 @@ gaps:
     claim: true
     label: "Claimed: the rulers of Mecca come from Hasan"
     title: "Between Hasan and Qatada"
-    text: "Qatada’s family said they came from Hasan. The kings of Jordan come from that family. Their royal court counts 41 generations from Muhammad to King Abdullah II. It does not list them all on its page."
+    text: "Qatada’s family said they came from Hasan. The kings of Jordan come from that family. The royal family’s website calls King Hussein the 42nd generation from Muhammad. Other counts are a little lower."
     cites: [history-files-hashemites, hashemite-court]
   - id: qatada-hussein
     from: qatada

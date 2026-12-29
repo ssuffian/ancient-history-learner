@@ -88,7 +88,7 @@ export function citeHref(sourceId: string, locus?: string): string | undefined {
 
 const SHORT: Record<string, string> = {
   [TALMUD]: "Talmud,", rashi: "Rashi on", "genesis-rabbah": "Genesis Rabbah", "josephus-antiquities": "Josephus,",
-  gilgamesh: "Epic of Gilgamesh,", atrahasis: "Atrahasis,", "sargon-birth-legend": "Sargon birth legend",
+  gilgamesh: "Epic of Gilgamesh,", septuagint: "Greek Bible,", iliad: "Iliad", "psalm-151": "Psalm 151:", "4qsama": "Dead Sea Scroll of", atrahasis: "Atrahasis,", "sargon-birth-legend": "Sargon birth legend",
   "merneptah-stele": "Merneptah Stele", "ugaritic-texts": "Ugaritic tablets,", "amarna-letters": "Amarna letters",
   "mesha-stele": "Mesha Stele", "seder-olam": "Seder Olam Rabbah", mishnah: "Mishnah,", bukhari: "Sahih al-Bukhari",
   "4qdeutj": "Dead Sea Scroll of", "josephus-wars": "Josephus, The Jewish War",

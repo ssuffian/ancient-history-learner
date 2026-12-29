@@ -1,0 +1,282 @@
+id: david-and-goliath
+title: David and Goliath
+order: 101
+group: later
+status: ready
+reference: 1 Samuel 16–18
+line: "A shepherd boy kills the enemy’s best soldier with one stone, and his own king begins to fear him."
+who:
+  - { person: david, name: David, role: "The youngest of eight brothers. He looks after his father’s sheep in Bethlehem." }
+  - { name: Goliath, role: "The biggest soldier in the enemy army, the Philistines. He comes from their city of Gath." }
+  - { person: saul, name: Saul, role: "The first king of Israel. He is a head taller than everyone else." }
+  - { person: samuel, name: Samuel, role: "The prophet who made Saul king, and now has to choose the next one." }
+  - { person: jesse, name: Jesse, role: "David’s father, a farmer." }
+  - { person: eliab, name: Eliab, role: "David’s tall eldest brother, a soldier." }
+  - { person: jonathan, name: Jonathan, role: "Saul’s son, who becomes David’s closest friend." }
+places: [bethlehem, elah, gath, jerusalem, gibeah, qeiyafa]
+torahTime:
+  label: In the reign of King Saul
+  basis: stated
+  text: "The Bible gives no year for the fight. It places it near the end of Saul’s reign. David is still young. He becomes king himself when he is thirty, after Saul dies."
+  cites: ["1sam|1 Sam 17:12-14", "2sam|2 Sam 5:4"]
+history:
+  status: debated
+  label: If it happened, about 1000 BCE
+  text: "Nothing outside the Bible mentions the fight. Most historians think David was a real king, who lived about 1000 BCE. Many of them doubt that he killed Goliath, partly because the Bible itself names another man."
+  cites: ["2sam|2 Sam 21:19", mccarter-1984, finkelstein-silberman-2006]
+  windows:
+    - { label: David’s family was real, text: "A stone from Tel Dan, in the far north of Israel, was carved in the 800s BCE for an enemy king. It mentions the “House of David.” That is about 150 years after David’s time.", cites: [tel-dan-stele] }
+    - { label: The place was a real border, text: "A walled town from about 1000 BCE stands above the valley. Its ruins are called Khirbet Qeiyafa. The archaeologist who dug there, Yosef Garfinkel, thinks it guarded David’s kingdom. Others think a different kingdom built it.", cites: [garfinkel-2015-qeiyafa, finkelstein-silberman-2006] }
+    - { label: The name fits the city, text: "In 2005 archaeologists at Gath found a broken bowl with two names scratched on it, from about the 900s BCE. The names look something like “Goliath.” It is not his bowl. It does show that people in Gath had names of that kind.", cites: [maeir-2012] }
+written:
+  label: Probably between about 700 and 550 BCE
+  short: "The books of Samuel were put together from older stories, hundreds of years after David. Someone kept two stories of how David met Saul, and set them side by side."
+  settings:
+    - { voice: scholars, title: "At the court of David’s family (about 700–600 BCE)", text: "Kings from David’s family still ruled in Jerusalem. A story in which God picks David, and Saul loses his courage, explains why David’s family has the throne and Saul’s does not.", cites: [finkelstein-silberman-2006, mccarter-1980] }
+    - { voice: scholars, title: "After Jerusalem was lost (after 586 BCE)", text: "The army of Babylon had destroyed the city, and there was no king. Now the lesson was a different one: a small people with no weapons can still trust God.", cites: ["1sam|1 Sam 17:45-47", mccarter-1980] }
+    - { voice: jewish, title: "Samuel wrote it himself (about 1000 BCE)", text: "In Jewish tradition the prophet Samuel wrote the book that has his name. He dies before the end of it, so the rabbis say two other prophets, Gad and Nathan, finished it.", cites: ["talmud-bavli|Bava Batra 14b", "talmud-bavli|Bava Batra 15a:8"] }
+  clues:
+    - { title: Saul meets David twice, text: "In chapter 16 David plays music for Saul, and Saul loves him. After the fight in chapter 17, Saul asks who the boy is.", cites: ["1sam|1 Sam 16:21-23", "1sam|1 Sam 17:55-58"] }
+    - { title: Jerusalem comes too early, text: "David takes Goliath’s head to Jerusalem. But Jerusalem does not belong to Israel yet. David captures it years later, when he is king.", cites: ["1sam|1 Sam 17:54", "2sam|2 Sam 5:6-7"] }
+    - { title: The armor looks Greek, text: "A bronze helmet, body armor and bronze leg guards: some scholars say this is how Greek soldiers dressed in the 600s BCE, long after David.", cites: ["1sam|1 Sam 17:5-7", finkelstein-silberman-2006] }
+  caution: "Nobody has the older stories that the writers used. How old they are, and how much of them goes back to David’s own time, is still argued."
+meanwhile: []
+timeline:
+  line: "The fight is set about 1000 BCE. The story as we have it was put together hundreds of years later, and copies of it did not all agree."
+  band: { from: -700, to: -550, label: 1 Samuel is probably being put together }
+  set:
+    - { title: "The time of Saul and David", from: -1030, to: -970, when: "About 1000 BCE", voice: scholars, guess: true, text: "Historians count back from later kings whose dates are better known.", cites: [finkelstein-silberman-2006] }
+  written:
+    - { title: "Samuel, by tradition", from: -1010, to: -980, when: "About 1000 BCE", voice: jewish, text: "The Talmud, the great collection of the rabbis’ teaching, names Samuel as the writer.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Saul and David are joined into one long history.", cites: [mccarter-1980, finkelstein-silberman-2006] }
+    - { title: "Chronicles tells it again", from: -400, to: -300, when: "About the 4th century BCE", voice: torah, text: "The book of Chronicles goes over the history of the kings once more. It changes one line about who killed Goliath.", cites: ["1chr|1 Chr 20:5"] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Egypt and Greece"
+    when: "About 1900–700 BCE"
+    line: "Two famous stories from other peoples, in which one man steps out to fight a champion while everyone watches."
+    works: [sinuhe, iliad]
+    entries:
+      - { title: "The Story of Sinuhe", from: -1950, to: -1850, when: "About 1900 BCE", works: [sinuhe], text: "An Egyptian living in Syria is challenged by the strongest man in the land.", cites: ["sinuhe|The duel"] }
+      - { title: "The Iliad", from: -750, to: -650, when: "About 700 BCE", guess: true, works: [iliad], text: "An old Greek king remembers how he fought a giant when he was the youngest man in the army.", cites: ["iliad|7.132-160"] }
+  - id: early-jewish
+    voice: jewish
+    name: "The Greek Bible and Josephus"
+    when: "About 200 BCE–94 CE"
+    line: "Jews in the Greek and Roman world. They translated the story into Greek, copied it, and told it again. Their versions do not all match the Hebrew Bible we have today."
+    works: [septuagint, psalm-151, josephus]
+    entries:
+      - { title: "The Greek translation", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "Its oldest copies leave out almost half of the story.", cites: ["septuagint|1 Sam 17:11-32"] }
+      - { title: "A Dead Sea Scroll of Samuel", from: -60, to: -40, when: "About 50 BCE", guess: true, text: "Found in a cave by the Dead Sea. In it Goliath is shorter than in most Bibles.", cites: ["4qsama|1 Sam 17:4"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "A Jewish historian tells the story to Roman readers.", cites: ["josephus-antiquities|6.9.1"] }
+  - id: new-testament
+    voice: christian
+    name: "The New Testament"
+    when: "About 50–120 CE"
+    line: "The first Christians. They care about David mostly because Jesus is called his descendant. They never tell the story of the fight."
+    entries:
+      - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", text: "David is named often. Goliath is not named at all.", cites: ["hebrews|Heb 11:32-34", "luke|Luke 1:32-33"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "Jewish teachers whose discussions fill the Talmud, and Rashi, who explained it all in short notes. They look for the small, strange details."
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "The rabbis ask who Goliath’s mother was, and why Saul’s clothes fit David.", cites: ["talmud-bavli|Sotah 42b:9", "talmud-bavli|Yevamot 76b:14"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "He lived in France. He gives a short answer to the puzzle of who killed Goliath.", cites: ["rashi|II Samuel 21:19"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an"
+    when: "About 610–632 CE"
+    line: "The holy book of Islam. Saul is called Talut, Goliath is Jalut, and David is the prophet Dawud. The whole story takes six verses."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "A small army that trusts God beats a large one.", cites: ["quran|Q 2:249-251"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They compare the old copies, dig in the places where the story happens, and ask what lies behind it."
+    entries:
+      - { title: "The study of the text and the ground", from: 1850, to: 2025, when: "From the 1800s until now", text: "The Dead Sea Scrolls, found from 1947 on, changed the study of Samuel. They showed that some differences in the Greek Bible come from old Hebrew copies, and not from careless translators.", cites: [mccarter-1980, maeir-2012] }
+scenes:
+  - title: The youngest son
+    text: "God has turned away from King Saul. He sends the prophet Samuel to the farmer Jesse in Bethlehem, to choose a new king in secret. Jesse shows him seven tall sons. God says no to each one: people look at the outside, but God looks at the heart. The youngest, David, is out with the sheep. Samuel pours oil on his head, the sign of a king. Soon Saul is troubled by a dark mood, and David is brought to play the harp for him."
+    place: bethlehem
+    where: "Bethlehem, a farming town south of Jerusalem."
+    cites: ["1sam|1 Sam 16:6-13", "1sam|1 Sam 16:14-23"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: David tells it himself, works: [psalm-151], text: "An old Jewish song lets David speak. “I was small among my brothers, and youngest in my father’s house.” His brothers were handsome and tall, he says, but God did not choose them. God sent for the boy who made his own harp and watched the sheep.", cites: ["psalm-151|1-7"], matters: "The Bible never says what David thought about being chosen. The song gives him a voice.", more: { about: "the psalm that most Bibles leave out", telling: ["The Bible’s book of Psalms has 150 songs. The Greek Bible has one more, and it calls this one “extra.” Greek and Russian Orthodox churches still count it as part of the Bible. Jewish, Catholic and Protestant Bibles do not.", "For a long time nobody knew whether it had ever existed in Hebrew. Then a Hebrew copy turned up among the Dead Sea Scrolls, the old Jewish books found in caves by the Dead Sea.", "The song ends with the fight: “I drew his own sword and beheaded him.”"], cites: ["psalm-151|1-7"] } }
+      - { voice: christian, teller: new-testament, title: A man after God’s heart, text: "In the Book of Acts, which tells of the first Christians, the preacher Paul sums up this scene in one line. God removed Saul and raised up David, “a man after my heart.” Then Paul goes straight on to Jesus, a descendant of David.", cites: ["acts|Acts 13:22-23"], matters: "For Paul, choosing David is the first step toward choosing Jesus.", more: { about: "why Bethlehem matters so much later", telling: ["The Gospels of Matthew and Luke both say that Jesus was born in Bethlehem, David’s town. Matthew quotes an old prophecy that a ruler will come from there.", "So a small farming town became known all over the world, because of a shepherd whom nobody had thought to call in from the field."], cites: ["matthew|Matt 2:4-6", "luke|Luke 2:4"] } }
+      - { voice: jewish, teller: rabbis, title: Praise that was meant to hurt, text: "Who told Saul about the boy with the harp? The Bible says only “one of the young men.” The rabbis say it was Doeg, an official at Saul’s court who does great harm later. He praised David on purpose, line after line, to make Saul jealous.", cites: ["1sam|1 Sam 16:18", "talmud-bavli|Sanhedrin 93b:3"], matters: "In the Bible, Saul’s jealousy starts after the fight. The rabbis see it being planted on the first day.", more: { about: "the word that broke Saul", telling: ["In the rabbis’ telling, Saul can match every compliment. His servants praise David, and Saul answers that his own son Jonathan is just as good.", "Then Doeg adds: “and the LORD is with him.” Saul cannot say that about Jonathan, or about himself. That is the moment he begins to hate David."], cites: ["talmud-bavli|Sanhedrin 93b:4"] } }
+      - { voice: islamic, teller: quran, title: The king nobody wanted, text: "The Qur’an does not tell how David was chosen. It tells how Saul was. The people ask their prophet for a king. He names Talut, who is Saul. They complain: he is not even rich. The prophet answers that God gave him wisdom and a strong body, and that God gives power to anyone he wants.", cites: ["quran|Q 2:246-247"], matters: "The lesson is close to the one in Bethlehem. People judge by the wrong things, and God chooses.", more: { about: "the sign that Saul was the right king", telling: ["The people want proof. Their prophet tells them that a chest will come back to them, carried by angels. Inside it are peace from God and things left by the families of Moses and Aaron.", "This is the ark of the covenant, the holy chest that the Philistines capture in the Bible’s story."], cites: ["quran|Q 2:248"] } }
+      - { voice: scholars, teller: scholars, title: A story that defends a king, theory: "An early defense of David", text: "David took the throne from Saul’s family. Some people surely called him a thief. The American scholar P. Kyle McCarter thinks an early writer answered them, with a story in which David never grabs anything. God chooses him, and Saul himself sends for him.", cites: [mccarter-1980, "1sam|1 Sam 16:19"], matters: "It would explain why the story keeps showing that David is innocent.", more: { about: "what David’s enemies said", telling: ["The Bible keeps one of these voices. Years later, when King David is running for his life, a man from Saul’s family throws stones at him. He shouts that David is a man of blood, and that God is paying him back for Saul’s family.", "McCarter compares the story with writings by other kings of the time who came to power in unusual ways. They too explain that their god chose them, and that the king before them had failed."], cites: ["2sam|2 Sam 16:5-8", mccarter-1980] } }
+    brief:
+      - { teller: neighbors, text: "These two stories start with the fight. Nobody chooses the hero beforehand." }
+  - title: The giant’s challenge
+    text: "The Philistines, Israel’s enemies from the coast, march into the hills. The two armies camp on opposite sides of a valley. A huge soldier named Goliath steps out in bronze armor, with a spear like a wooden beam. “Choose a man,” he shouts. If the man wins, the Philistines will be Israel’s slaves. If Goliath wins, Israel will serve them. He comes every morning and evening for forty days. King Saul and all his soldiers are terrified."
+    place: elah
+    where: "The Valley of Elah, between the hills of Judah and the Philistine cities on the plain."
+    cites: ["1sam|1 Sam 17:1-11", "1sam|1 Sam 17:16"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The youngest man in the army, works: [iliad], text: "In the Iliad, the great Greek war poem, no Greek dares to face the enemy’s champion. Nestor, an old king, scolds them. When he was young, he says, a giant in famous armor challenged his army. Everyone shook with fear. Nestor was the youngest of them all, and he alone went out. He killed the biggest man he ever fought.", cites: ["iliad|7.132-160"], matters: "A giant, a frightened army, and the youngest man steps forward. It is the closest match to David that we have.", more: { about: "could one story have borrowed from the other?", telling: ["The Philistines probably came from the Greek world. Archaeologists find that their first pottery in Canaan looks like pottery from Greece and Cyprus. So stories like this one could have come with them.", "Two archaeologists, Israel Finkelstein and Neil Asher Silberman, think it happened later. In the 600s BCE Greek soldiers fought for pay in this part of the world. Judeans could have seen their armor and heard their songs.", "Nobody can prove either idea. Armies in many places may simply have told the same kind of story."], cites: [finkelstein-silberman-2006, maeir-2012] } }
+      - { voice: jewish, teller: early-jewish, title: A shorter giant, works: [septuagint, josephus], text: "How tall was Goliath? In the Hebrew Bible used today he is “six cubits and a span,” about 2.9 meters (9 feet 6 inches). But the Greek translation, a Dead Sea Scroll and Josephus all say four cubits and a span. That is about 2 meters, or 6 feet 7.", cites: ["septuagint|1 Sam 17:4", "4qsama|1 Sam 17:4", "josephus-antiquities|6.9.1"], matters: "These are the oldest witnesses we have, and they agree. He was probably a very tall man first, and grew into a giant as the story was copied.", more: { about: "how a scroll in a cave settled an old question", telling: ["For centuries people knew that the Greek Bible had a smaller Goliath. Many thought the translators had changed the number to make the story easier to believe.", "Then, in 1952, pieces of a Hebrew scroll of Samuel were found in a cave near the Dead Sea. It is about a thousand years older than the complete Hebrew Bibles we have. It says four cubits too. So the smaller number was already there in Hebrew.", "A cubit is the length of a forearm, about 45 centimeters. A span is a spread hand, half of that."], cites: ["4qsama|1 Sam 17:4", mccarter-1980] } }
+      - { voice: jewish, teller: rabbis, title: It was God he wanted to fight, text: "The rabbis listen closely to Goliath’s words. “Choose a man,” he says. In another place the Bible calls God “a man of war.” So Goliath was really challenging God. He came out each morning and evening for a reason too: those are the times when Jews say the Shema, their most important prayer. He wanted to stop them.", cites: ["talmud-bavli|Sotah 42b:2", "talmud-bavli|Sotah 42b:4"], matters: "This makes sense of David’s anger. He is not defending the army’s pride. He is defending God’s name.", more: { about: "how Goliath told his own future", telling: ["The rabbis noticed that Goliath kept saying the wrong thing. “Let him come down to me,” he shouts, and so he puts himself at the bottom. “If he is able to kill me,” he says, before he thinks of winning.", "Later he asks David, “Am I a dog?” In the rabbis’ reading, his own mouth trapped him each time."], cites: ["talmud-bavli|Sotah 42b:3"] } }
+      - { voice: islamic, teller: quran, title: "A test at the river", text: "On the way to battle, Saul gives his army a test. They come to a river. Anyone who drinks his fill must go home. One handful is allowed. Almost all of them drink. The few who cross look at Goliath’s army and say they have no strength left. The believers among them answer: how often has a small group beaten a large one, with God’s help!", cites: ["quran|Q 2:249"], matters: "Everyone in the Bible’s army is afraid. In the Qur’an a few are not, and they are the ones who win.", more: { about: "another army that was tested with water", telling: ["The Bible has a story much like this one, about someone else. Gideon, a leader who lived before there were kings, has too many soldiers. God tells him to watch how they drink from a spring. Only the three hundred who lift the water in their hands may stay.", "Muslim readers often connect Saul’s small army with the Battle of Badr in 624 CE. There Muhammad’s few hundred followers beat a much larger force from Mecca."], cites: ["judg|Judg 7:4-7", "quran|Q 3:123"] } }
+      - { voice: scholars, teller: scholars, title: "Why send one man?", text: "Goliath’s offer is simple: two men fight, so that two armies do not have to. Scholars disagree about whether armies here really did this. Some think it is a habit from Greek war stories. Others point to the much older Egyptian story of Sinuhe, where a whole people gathers to watch two men fight.", cites: [finkelstein-silberman-2006, "sinuhe|The duel"], matters: "If single combat is a Greek idea, that helps to date the story. If it was known everywhere, it does not.", more: { about: "the words that call Goliath a champion", telling: ["The Hebrew does not say “champion.” It says ish ha-benayim, “the man of the in-between.” That seems to mean the man who stands in the space between two armies.", "The words are used for nobody else in the Bible. Even the ancient rabbis were unsure of them, and gave four different explanations."], cites: ["1sam|1 Sam 17:4", "talmud-bavli|Sotah 42b:5"] } }
+    brief:
+      - { teller: new-testament, text: "It never mentions Goliath or his challenge." }
+  - title: Bread and cheese
+    text: "David’s three oldest brothers are in the army. Jesse sends David with roasted grain and bread for them, and ten cheeses for their officer. David arrives just as Goliath comes out to shout. The soldiers run. They talk about the prize: whoever kills this man will be rich and marry the king’s daughter. David asks about it again and again. His brother Eliab is furious. Who is looking after the sheep? You only came to watch the fight!"
+    place: elah
+    where: "Bethlehem to the valley is about 25 kilometers, a long day’s walk with food to carry."
+    cites: ["1sam|1 Sam 17:12-22", "1sam|1 Sam 17:23-30"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: The part that is not there, works: [septuagint], text: "In the oldest copies of the Greek Bible, this whole scene is missing. There is no food, no walk and no angry brother. Goliath shouts, everyone is afraid, and in the very next line David says to Saul: I will go. He is already there, because he carries Saul’s armor.", cites: ["septuagint|1 Sam 17:11-32", "1sam|1 Sam 16:21"], matters: "Without this part the story runs smoothly. That is why many scholars think it once stood alone.", more: { about: "what else is missing from the Greek", telling: ["The oldest Greek copies also leave out the end of the chapter, where Saul asks whose son David is, and the lines where Jonathan gives David his own robe and sword. Altogether nearly half of the story is not there.", "Later Greek copies have the missing parts. Someone added them, to match the Hebrew.", "Josephus, writing about 94 CE, knows about the food and the angry brother. So both versions were being read at about the same time."], cites: ["septuagint|1 Sam 17:11-32", "josephus-antiquities|6.9.2", mccarter-1980] } }
+      - { voice: jewish, teller: rabbis, title: The brother who lost a crown, text: "When Samuel came to Bethlehem, he was sure that Eliab was the next king. God told him, “I have rejected him.” God says no to the other brothers too, but only about Eliab does he say that. So, the rabbis ask, what had Eliab done? Their answer is this scene. He lost his temper with David.", cites: ["1sam|1 Sam 16:6-7", "talmud-bavli|Pesachim 66b:9"], matters: "The rabbis turn a family quarrel into a lesson: anger can cost you what you were meant to have.", more: { about: "how he was punished before he did it", telling: ["Eliab loses his temper in chapter 17. God turned him down in chapter 16. The rabbis do not mind that. God already knew what kind of man he was.", "The teacher who said this, Rabbi Mani, was talking about anger in general. Even a person marked by heaven for greatness, he said, is brought low by it."], cites: ["talmud-bavli|Pesachim 66b:9"] } }
+      - { voice: scholars, teller: scholars, title: A second beginning, theory: "Two stories joined into one", text: "Chapter 16 has already introduced David, his father and his brothers. Here they are all introduced again, as if we had never met them. Many scholars think a different story starts at this point. In the first, David is the king’s musician. In this one he is an unknown boy who turns up with lunch.", cites: ["1sam|1 Sam 17:12-15", mccarter-1980], matters: "One line seems to be glue. It says that David “went back and forth” between Saul and the sheep.", more: { about: "the other side of the argument", telling: ["Not everyone agrees that the short version came first. Some scholars think a Greek or Hebrew editor saw the problems in the long story, and cut out the parts that did not fit.", "Both sides look at the same facts. Did someone add a second story, or did someone remove the difficulties? The missing parts make a fairly complete story when you read them alone. That is the best argument for two stories."], cites: ["1sam|1 Sam 17:12-15", mccarter-1980] } }
+    brief:
+      - { teller: neighbors, text: "Neither hero is sent on an errand. Both are already with the army or the people." }
+      - { teller: new-testament, text: "It does not mention this scene." }
+      - { teller: quran, text: "It says nothing about David’s family or how he came to the battle." }
+  - title: The king’s armor
+    text: "David tells Saul that he will fight. Saul says he is only a boy. David answers that he has killed a lion and a bear to save his sheep, and that God will help him again. Saul puts his own helmet, armor and sword on him. David tries to walk and cannot. He takes them off. He picks five smooth stones from the stream, puts them in his bag, and goes out with his stick and his sling."
+    place: elah
+    where: "A stream runs through the valley. In the dry months you can still pick up smooth stones there."
+    cites: ["1sam|1 Sam 17:31-40"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The night before, works: [sinuhe], text: "In the Egyptian story, Sinuhe is a stranger in Syria. A strong man comes to his tent and challenges him, hoping to take his cattle. Sinuhe lies down to rest. Then he strings his bow, gets his arrows ready and polishes his weapons. By dawn all the tribes have gathered. Men and women cry out for him, and ask who could ever beat this man.", cites: ["sinuhe|The duel"], matters: "Sinuhe wins because he prepares well. David’s story makes a point of how little he takes with him.", more: { about: "why the strong man picked a fight", telling: ["Sinuhe insists that he did nothing wrong. “Have I ever opened his door, or leaped over his fence?” he asks. He thinks the man is jealous, because a foreigner has done so well.", "He leaves the result to heaven, much as David does: “Will God forget what He has ordained?” But he sharpens his weapons too."], cites: ["sinuhe|The duel"] } }
+      - { voice: jewish, teller: early-jewish, title: A lion by the tail, works: [josephus], text: "Josephus makes the boy sound like a Roman hero. David tells the king not to be afraid. He caught a lion by the tail, he says, and smashed it on the ground. He wants people to laugh at Goliath, a great soldier killed by someone who looks like a child. Then he hands the armor back politely: let it be yours, king, you are able to carry it.", cites: ["josephus-antiquities|6.9.2", "josephus-antiquities|6.9.3", "josephus-antiquities|6.9.4"], matters: "Josephus wrote for Romans, who admired courage and good manners. His David has both.", more: { about: "what Josephus does with Saul", telling: ["In the Bible Saul says, “Go, and the LORD be with you.” Josephus adds a worried king, who prays that the boy’s courage will not end badly.", "Josephus likes Saul. Elsewhere he praises him at length, as a brave man who went into his last battle knowing that he would die."], cites: ["josephus-antiquities|6.9.4", "josephus-antiquities|6.14.4"] } }
+      - { voice: jewish, teller: rabbis, title: The armor fits, text: "Saul was taller than everyone in Israel, and David was a boy. Saul’s clothes should have hung off him. But the rabbis notice a Hebrew word that can mean “his size.” They say that when Saul dressed David, the king’s clothes fit him perfectly. Saul looked at him and was afraid. Was this the next king?", cites: ["1sam|1 Sam 17:38", "talmud-bavli|Yevamot 76b:14"], matters: "The usual reading is that David is too small for the armor. Here the trouble is that he is not.", more: { about: "the word that made them think so", telling: ["The Bible says Saul dressed David in his madim, his clothes. The word is close to midah, “size” or “measure.” So the rabbis hear “clothes of his own size.”", "It also answers a question about the story. In the Bible David says he cannot walk in the armor because he is not used to it. He does not say that it is too big."], cites: ["1sam|1 Sam 17:38-39", "talmud-bavli|Yevamot 76b:14"] } }
+      - { voice: islamic, teller: quran, title: "The prayer before battle", text: "There is no armor in this scene in the Qur’an. The small army walks out together and prays: “Our Lord! Bestow on us endurance, make our foothold sure, and give us help.” Only after that does the Qur’an name David.", cites: ["quran|Q 2:250"], matters: "In the Bible one boy speaks for God while the army watches. In the Qur’an the whole group trusts God together.", more: { about: "the prophet who made armor", telling: ["In other places the Qur’an does connect David with armor. God made iron soft for him, and taught him to make coats of linked metal rings, to protect people in battle.", "So the boy who could not walk in armor in the Bible is, in Islam, the first man to make it well. The Qur’an also says that the mountains and the birds sang God’s praise along with him."], cites: ["quran|Q 21:79-80", "quran|Q 34:10-11"] } }
+      - { voice: scholars, teller: scholars, title: "A sling was no toy", works: [], text: "Ancient armies had whole units of slingers. When the Assyrians, the great power of the region, attacked the city of Lachish in Judah in 701 BCE, their artists carved the battle in stone. Rows of soldiers swing slings beside the archers. Many sling stones were found in the ruins, some as big as a fist.", cites: [lachish-reliefs, ussishkin-1982], matters: "David’s first readers knew this. He looks unarmed to Goliath, but he has a weapon that kills from far away.", more: { about: "the left-handed men who never missed", telling: ["The Book of Judges, which comes before Samuel in the Hebrew Bible, tells of seven hundred left-handed men from the tribe of Benjamin. Each could sling a stone at a hair and not miss.", "So a reader could see the fight in two ways. God helps a helpless boy. Or a skilled shepherd refuses to fight on the giant’s terms. The Bible gives its own answer through David: “the battle is the LORD’s.”"], cites: ["judg|Judg 20:16", "1sam|1 Sam 17:47"] } }
+    brief:
+      - { teller: new-testament, text: "Nothing on this scene. One letter does tell Christians to put on “the whole armor of God,” but it does not mention David." }
+  - title: One stone
+    text: "Goliath laughs at the boy and curses him. David answers: you come with a sword, a spear and a javelin, but I come in the name of God. Goliath moves toward him. David runs to meet him, takes out a stone and slings it. It sinks into Goliath’s forehead, and he falls on his face. David has no sword of his own. He takes Goliath’s, and cuts off his head. The Philistines see it, and run."
+    place: elah
+    where: "Still in the valley, between the two armies."
+    cites: ["1sam|1 Sam 17:41-51"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Killed with his own weapon, works: [sinuhe], text: "The strong man has a shield, a battle axe and an armful of javelins. Sinuhe steps aside and lets them hit the ground. Then he shoots once. The arrow sticks in the man’s neck. He cries out and falls on his face. Sinuhe kills him with the man’s own weapon, and shouts in victory, standing on his back.", cites: ["sinuhe|The duel"], matters: "One shot, a fall on the face, and death by his own weapon: the same steps, about nine hundred years before David.", more: { about: "what the winner takes", telling: ["Sinuhe takes everything the man owned, his goods and his cattle: “that which he had wished to do to me, I did even so unto him.” He becomes richer than ever, and still longs to go home to Egypt.", "Did an Israelite writer know this story? Schoolboys in Egypt copied it for centuries, but no copy has been found in Canaan. Most scholars call it a likeness and not a source."], cites: ["sinuhe|The duel"] } }
+      - { voice: jewish, teller: early-jewish, title: The helper nobody could see, works: [josephus], text: "Josephus says that David did not go out alone. He had an invisible helper, who was God himself. Goliath comes slowly, because his armor is so heavy, and because he expects no trouble from an unarmed child. The stone sinks through his forehead into his brain.", cites: ["josephus-antiquities|6.9.4", "josephus-antiquities|6.9.5"], matters: "Josephus gives a reason of each kind: God was there, and the giant was slow.", more: { about: "the insult that Josephus added", telling: ["In the Bible Goliath asks, “Am I a dog, that you come to me with sticks?” David does not answer the question. In Josephus he does: no, not a dog, but something worse than a dog.", "Josephus also counts the dead. Thirty thousand Philistines are killed, he says, and twice as many are hurt. The Bible gives no number."], cites: ["josephus-antiquities|6.9.4", "josephus-antiquities|6.9.5"] } }
+      - { voice: christian, teller: new-testament, title: Strong out of weakness, text: "The Letter to the Hebrews, an early Christian letter, has a long list of people who trusted God. David is on it, with only his name. The next lines sound like this fight, though they do not say so. By faith such people won wars, and “from weakness were made strong.”", cites: ["hebrews|Heb 11:32-34"], matters: "The writer expects readers to know the story already. One name is enough.", more: { about: "what the list is for", telling: ["The letter was written to Christians who were tired and tempted to give up. The writer goes through the Hebrew Bible, name after name, to show that others kept going.", "Then he says he does not have time to tell about David and the rest. That is as close as the New Testament comes to the story of Goliath."], cites: ["hebrews|Heb 11:32-34", "hebrews|Heb 12:1"] } }
+      - { voice: jewish, teller: rabbis, title: Two women on a road, text: "The Book of Ruth tells of two young widows, Ruth and Orpah. Their mother-in-law, Naomi, sets out for home. Orpah kisses her and turns back. Ruth stays with her. Ruth becomes David’s great-grandmother. The rabbis say that Orpah became the mother of Goliath. So the children of the one who kissed fell before the child of the one who stayed.", cites: ["ruth|Ruth 1:14", "talmud-bavli|Sotah 42b:7", "talmud-bavli|Sotah 42b:9"], matters: "The fight in the valley becomes the end of a family story, about loyalty.", more: { about: "Orpah’s reward", telling: ["The rabbis are hard on Orpah, and say ugly things about her. But one of them, Rava, sees something good. She cried when she left Naomi. For four tears, he says, she was given four mighty sons.", "The four are the giants whom David and his men kill in the Second Book of Samuel. One of them is Goliath."], cites: ["talmud-bavli|Sotah 42b:8", "talmud-bavli|Sotah 42b:9", "2sam|2 Sam 21:22"] } }
+      - { voice: islamic, teller: quran, title: Three words, text: "In the Qur’an the whole fight is one short sentence: “and David slew Goliath.” There is no sling, no stone and no speech. The words before it say that the small army won with God’s permission.", cites: ["quran|Q 2:251"], matters: "How David won is not the point. That God allowed it is.", more: { about: "the reason the Qur’an gives for war", telling: ["The verse ends with a general rule. If God did not hold back some people by means of others, the earth would be ruined.", "When these verses were first recited, the Muslims had been driven out of Mecca and were beginning to fight back. The people in the story say that they too were driven from their homes, so why should they not fight?"], cites: ["quran|Q 2:251", "quran|Q 2:246"] } }
+      - { voice: scholars, teller: scholars, title: Did someone else kill him?, theory: "An older story about another man", text: "Near the end of the Second Book of Samuel is a list of battles. It says that Elhanan, a soldier from Bethlehem, killed Goliath of Gath, whose spear was like a wooden beam. It is the same town, the same giant and the same spear, but a different man. Many scholars think this short note is older, and that the deed was later given to David.", cites: ["2sam|2 Sam 21:19", mccarter-1984], matters: "Famous people attract stories. If the scholars are right, a forgotten soldier’s victory became the king’s.", more: { about: "how the Bible tried to fix it", telling: ["The Book of Chronicles, written later, copies the same list but changes this line. There Elhanan kills Lahmi, “the brother of Goliath.” The name Lahmi seems to be made from the end of the Hebrew word for “from Bethlehem.”", "Rashi, the great French rabbi of the 11th century, had another answer: Elhanan is simply another name for David. Other readers have said that there were two Goliaths.", "In the story itself, Goliath’s name comes up only twice. The rest of the time he is just “the Philistine.” Some scholars think his name was added to a story about a giant with no name."], cites: ["1chr|1 Chr 20:5", "rashi|II Samuel 21:19", mccarter-1984] } }
+  - title: “Whose son are you?”
+    text: "Israel’s army chases the Philistines home to their cities. David takes Goliath’s head to Jerusalem, and keeps his armor. Then something odd happens. Saul asks his general, Abner, whose son the boy is. Abner does not know. David comes in with the head still in his hand, and says: I am the son of your servant Jesse, of Bethlehem. Saul’s son Jonathan loves him from that moment, and gives him his own robe and sword."
+    place: elah
+    where: "The chase goes down the valley to Gath, Goliath’s own city."
+    cites: ["1sam|1 Sam 17:52-58", "1sam|1 Sam 18:1-4"]
+    accounts:
+      - { voice: jewish, teller: rabbis, title: What Saul was really asking, text: "Saul knew David’s name. David had been playing music for him. So, the Talmud says, he was asking about something else: which family does this boy come from? One branch of the tribe of Judah would have kings. If David came from that branch, Saul was looking at the next king.", cites: ["talmud-bavli|Yevamot 76b:11", "talmud-bavli|Yevamot 76b:13"], matters: "A mistake in the story becomes a frightened man’s question.", more: { about: "the attempt to throw David out", telling: ["In the Talmud’s story Doeg, Saul’s jealous official, sees his chance. Do not ask whether he can be king, he says. Ask whether he may be one of us at all. David’s great-grandmother Ruth came from Moab, and the Torah does not let people from Moab join Israel.", "Abner argues back. The Torah means the men of Moab and not the women. He runs out of arguments, and they send to the house of study. The answer comes: Abner is right. Women from Moab may join. David belongs."], cites: ["talmud-bavli|Yevamot 76b:14", "talmud-bavli|Yevamot 76b:17", "deut|Deut 23:3"] } }
+      - { voice: scholars, teller: scholars, title: Two first meetings, theory: "Two stories joined into one", text: "In chapter 16 Saul sends to Jesse for David, loves him, and makes him his armor carrier. Here he has no idea who he is. Many scholars think each scene was once the first meeting in its own story. In one, Saul finds a musician. In the other, he finds a hero. Whoever joined them kept both.", cites: ["1sam|1 Sam 16:21-23", "1sam|1 Sam 17:55-58", mccarter-1980], matters: "Ancient editors often did this. Keeping both stories mattered more to them than making them agree.", more: { about: "the two stories, side by side", telling: ["The first story is in both the Hebrew and the oldest Greek copies. Saul needs a musician. A servant recommends David, who is already “a man of war.” David becomes Saul’s armor carrier, and is with him when Goliath comes.", "The second is only in the Hebrew. An unknown shepherd brings food to his brothers, hears Goliath, and kills him. Saul asks who he is, and keeps him from that day on.", "Other readers explain it more simply. Saul was ill and confused when David played for him. Or he needed the father’s name, because he had promised that the winner’s family would pay no taxes."], cites: ["1sam|1 Sam 16:18", "1sam|1 Sam 17:25", "1sam|1 Sam 18:2", mccarter-1980] } }
+    brief:
+      - { teller: neighbors, text: "Everyone already knows who these heroes are." }
+      - { teller: early-jewish, text: "The oldest Greek copies leave this scene out. So does Josephus. He tells of the food and the angry brother, but not of Saul’s strange question.", cites: ["josephus-antiquities|6.9.5"] }
+      - { teller: new-testament, text: "It does not mention this scene. But “son of David” becomes one of its names for Jesus.", cites: ["matthew|Matt 1:1"] }
+      - { teller: quran, text: "It leaves this out. Saul is not mentioned again after the battle." }
+  - title: The song
+    text: "The army comes home. Women come out of every town with drums, dancing and singing: “Saul has killed his thousands, and David his ten thousands.” Saul is furious. They give David ten times as much as me, he says. What else can he get but the kingdom? From that day on, Saul watches David. The next day, while David plays the harp, Saul throws a spear at him. David gets away."
+    place: gibeah
+    where: "Gibeah, Saul’s home town, a little north of Jerusalem."
+    cites: ["1sam|1 Sam 18:6-9", "1sam|1 Sam 18:10-12"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Two choirs, works: [josephus], text: "Josephus turns the song into a conversation. The married women sing that Saul has killed thousands. The young unmarried women answer that David has killed ten thousands. Saul works out that he came second, and begins to be afraid. He moves David out of his own guard, and sends him to lead soldiers, hoping that he will be killed.", cites: ["josephus-antiquities|6.10.1"], matters: "The Bible lets us see that Saul is jealous. Josephus lets us see his plan.", more: { about: "Saul’s next trap", telling: ["In the Bible Saul offers David his daughter if he brings back proof that he has killed a hundred Philistines. The proof is a hundred foreskins.", "Josephus was writing for Romans, and seems to have found that embarrassing. In his version Saul asks for six hundred heads."], cites: ["1sam|1 Sam 18:25", "josephus-antiquities|6.10.2"] } }
+      - { voice: christian, teller: new-testament, title: David’s throne, text: "In the Gospel of Luke an angel tells Mary that she will have a son, Jesus. God will give him “the throne of his father David,” and his kingdom will never end. The first Christians used the word “David” to mean the king that people were waiting for.", cites: ["luke|Luke 1:32-33"], matters: "Saul was afraid that the boy would take the kingdom. For Christians, the kingdom he took has no end.", more: { about: "the promise behind it", telling: ["Later in the Bible the prophet Nathan gives King David a message from God: your family will rule forever.", "Then the Babylonians destroyed Jerusalem, and the last king from David’s family died in Babylon. Jews began to hope for a new king from the same family. The Hebrew word for him is mashiach, “the one with oil on his head,” or messiah. In Greek it is christos, the word that became “Christ.”"], cites: ["2sam|2 Sam 7:16", "luke|Luke 1:32-33"] } }
+      - { voice: islamic, teller: quran, title: Kingdom and wisdom, text: "After the battle God gives David “the kingdom and wisdom,” and teaches him what he wants him to know. There is no song and no jealous king. In Islam David is a prophet. He rules justly and prays beautifully, and God gives him a holy book, the Psalms.", cites: ["quran|Q 2:251", "quran|Q 4:163"], matters: "The Bible follows this moment with years of trouble. The Qur’an goes straight to the reward.", more: { about: "the prayer that God loved most", telling: ["Muhammad is reported to have said that the prayer God loves most is David’s. He slept half the night, prayed for a third of it, and slept again.", "The fasting that God loves most is David’s too: he ate one day and fasted the next. Some Muslims still fast this way."], cites: ["bukhari|1131"] } }
+      - { voice: scholars, teller: scholars, title: The oldest words in the story?, text: "The song has two short lines that match. That is how old Hebrew poetry works. It is quoted again later, by Philistines who remember it as a song that people danced to. Songs are easy to remember, so some scholars think these words could be older than the story around them.", cites: ["1sam|1 Sam 18:7", "1sam|1 Sam 29:5", mccarter-1980], matters: "If so, people once sang about David as a great fighter, whatever happened with Goliath.", more: { about: "whether it was meant as an insult", telling: ["In Hebrew poems a number is often followed by a bigger one, just to make the line stronger. “Thousands” and “ten thousands” are such a pair.", "So the women may have meant to praise both men together: Saul and David have killed huge numbers! In that case Saul hears an insult that nobody intended. The story lets us decide."], cites: ["1sam|1 Sam 18:7-8", "ps|Ps 91:7"] } }
+    brief:
+      - { teller: neighbors, text: "Sinuhe’s neighbors are happy when he wins, and his chief hugs him. Nobody is jealous.", cites: ["sinuhe|The duel"] }
+      - { teller: rabbis, text: "For the rabbis, Saul was already jealous before the song. It only made things worse." }
+retellings:
+  - voice: jewish
+    title: A family story
+    same: "The rabbis had the long Hebrew story, with every detail in it."
+    different: "They tie the fight to the Book of Ruth, and make Goliath and David almost cousins. Saul’s armor fits, his odd question has a reason, and David’s right to be king is argued in a house of study."
+    cites: ["talmud-bavli|Sotah 42b:9", "talmud-bavli|Yevamot 76b:14"]
+  - voice: christian
+    title: The king who comes first
+    same: "David is the shepherd from Bethlehem whom God chose."
+    different: "The New Testament skips the fight. It looks past David to Jesus, who is born in the same town and is promised the same throne."
+    cites: ["hebrews|Heb 11:32-34", "luke|Luke 1:32-33"]
+  - voice: islamic
+    title: The few who trusted
+    same: "Saul leads the army, the enemy has Goliath, and David kills him."
+    different: "The story is about the whole group. A test at a river sends most of the army home, and the few who stay pray together. David is a prophet, and Saul is never shown as jealous."
+    cites: ["quran|Q 2:246-251"]
+  - voice: neighbors
+    from: Egypt and Greece
+    title: Champions
+    same: "Two men fight in front of everyone, and the strong one loses."
+    different: "The heroes tell the stories themselves, and are proud of their skill. They thank their gods, but they do not say that weapons are useless."
+    cites: ["sinuhe|The duel", "iliad|7.132-160"]
+  - voice: scholars
+    title: "A story that grew"
+    same: "They read the same chapters, in Hebrew and in Greek."
+    different: "They see layers: a list with another man’s name on it, a short story, a longer one, and a giant who became taller. For them the growth shows how much David came to mean."
+    cites: ["2sam|2 Sam 21:19", mccarter-1980, mccarter-1984]
+compare:
+  texts:
+    - { voice: torah, name: "The Hebrew Bible" }
+    - { voice: jewish, name: "The oldest Greek copies" }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: The Qur’an }
+  rows:
+    - label: How tall Goliath is
+      cells:
+        - { text: "Six cubits and a span, about 2.9 meters.", cites: ["1sam|1 Sam 17:4"] }
+        - { text: "Four cubits and a span, about 2 meters.", cites: ["septuagint|1 Sam 17:4"] }
+        - { text: "Four cubits and a span, about 2 meters.", cites: ["josephus-antiquities|6.9.1"] }
+        - { text: "It does not say.", cites: ["quran|Q 2:249-251"] }
+    - label: How David comes to the battle
+      cells:
+        - { text: "He brings food to his brothers. An earlier chapter says he already works for Saul.", cites: ["1sam|1 Sam 17:17-20", "1sam|1 Sam 16:21"] }
+        - { text: "He is already there, as Saul’s armor carrier.", cites: ["septuagint|1 Sam 17:11-32"] }
+        - { text: "Saul had sent him home. He comes back with food.", cites: ["josephus-antiquities|6.9.2"] }
+        - { text: "He is one of the few who passed the test at the river.", cites: ["quran|Q 2:249-251"] }
+    - label: How Goliath dies
+      cells:
+        - { text: "A stone in the forehead, then his own sword.", cites: ["1sam|1 Sam 17:49-51"] }
+        - { text: "The same.", cites: ["septuagint|1 Sam 17:49-51"] }
+        - { text: "The same. The stone reaches his brain.", cites: ["josephus-antiquities|6.9.5"] }
+        - { text: "“David slew Goliath.” It does not say how.", cites: ["quran|Q 2:251"] }
+    - label: What Saul does afterward
+      cells:
+        - { text: "He asks who the boy is. Then he grows jealous.", cites: ["1sam|1 Sam 17:55-58", "1sam|1 Sam 18:8-9"] }
+        - { text: "He is jealous. The question is missing.", cites: ["septuagint|1 Sam 18:6-8"] }
+        - { text: "He is afraid, and plans to get David killed.", cites: ["josephus-antiquities|6.10.1"] }
+        - { text: "It does not say. David becomes king.", cites: ["quran|Q 2:251"] }
+fuller:
+  teller: early-jewish
+  voice: jewish
+  title: "The short version, start to finish"
+  intro: "This is the whole story as the oldest Greek copies have it. Nothing here is missing from the longer Hebrew version. It is what remains when the errand, the angry brother and Saul’s question are not there."
+  parts:
+    - { title: "Saul finds a musician", text: "Saul is troubled by a dark mood. His servants tell him about a son of Jesse who plays the harp and is a good fighter. Saul sends for him. He loves David, and makes him the man who carries his armor.", cites: ["1sam|1 Sam 16:14-23"] }
+    - { title: "The challenge", text: "The Philistines and Israel face each other across a valley. Goliath steps out. He is a very tall man, about two meters. He asks for one man to fight him. Saul and all Israel are terrified.", cites: ["septuagint|1 Sam 17:4", "1sam|1 Sam 17:1-11"] }
+    - { title: "David offers to fight", text: "In the very next line David tells the king not to lose heart. He will go. Saul says he is too young. David tells him about the lion and the bear. He tries on the king’s armor, and takes it off.", cites: ["septuagint|1 Sam 17:11-32", "1sam|1 Sam 17:31-40"] }
+    - { title: "The fight", text: "Goliath insults him. David says that the battle is God’s. He slings one stone into Goliath’s forehead, stands over him, and cuts off his head with his own sword. The Philistines run.", cites: ["septuagint|1 Sam 17:49-51"] }
+    - { title: "The song", text: "The women come out dancing, and give David ten thousands and Saul only thousands. Saul is displeased. He becomes afraid of David, and sends him away to lead a thousand men.", cites: ["septuagint|1 Sam 18:6-8"] }
+debates:
+  - question: "Who killed Goliath?"
+    short: "The Bible names David in one place and Elhanan in another."
+    sides:
+      - { voice: scholars, teller: scholars, title: "Elhanan, and the story moved to David", text: "A short note in an army list has no reason to invent anything. It is easier to see how a soldier’s deed was given to his king than the other way around.", cites: ["2sam|2 Sam 21:19", mccarter-1984] }
+      - { voice: jewish, teller: rabbis, title: "Elhanan is David", text: "Rashi reads the two verses together. We know that David killed Goliath, so Elhanan must be another name for him.", cites: ["rashi|II Samuel 21:19"] }
+      - { voice: torah, title: "Elhanan killed his brother", text: "The Book of Chronicles says that Elhanan killed Lahmi, the brother of Goliath. Some readers think this is the correct line, and that a copyist damaged the one in Samuel.", cites: ["1chr|1 Chr 20:5"] }
+  - question: "Which version came first, the long one or the short one?"
+    short: "The oldest Greek copies are much shorter than the Hebrew. Someone added, or someone cut."
+    sides:
+      - { voice: scholars, teller: scholars, title: "The short one", text: "The short story makes sense alone, and so do the extra parts. Two complete stories were probably joined after the Greek translators’ copy was made.", cites: [mccarter-1980, "septuagint|1 Sam 17:11-32"] }
+      - { voice: scholars, teller: scholars, title: "The long one", text: "Other scholars answer that the long story is full of problems, and the short one has none. An editor who wanted a tidy story would cut exactly the parts that are missing.", cites: ["1sam|1 Sam 17:55-58", "septuagint|1 Sam 17:11-32"] }
+remember:
+  - "David wins without armor, and says that the battle belongs to God."
+  - "The oldest copies we have make Goliath about two meters tall, and another verse says that a man named Elhanan killed him."
+  - "The victory begins David’s rise, and Saul’s jealousy."
+check:
+  - { q: "Why does David take off Saul’s armor?", a: "He is not used to it and cannot walk in it. The rabbis add that it fit him, and that this frightened Saul." }
+  - { q: "What is odd about Saul’s question after the fight?", a: "He asks whose son David is, although David has already been playing music for him. Many scholars think two stories were joined." }
+  - { q: "How does Saul choose his army in the Qur’an?", a: "He tests them at a river. Only those who drink no more than a handful may go on." }
+next: "Saul now wants David dead. Next, he offers him a daughter in marriage, at a price that he hopes will kill him."

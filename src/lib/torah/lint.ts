@@ -187,9 +187,10 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     unique("period", t.later.map((p) => p.period));
     for (const p of t.later) {
       need(kb.eras, p.period, "period");
-      for (const s of p.stories) need(kb.stories, s, `period "${p.period}" story`);
+      for (const s of p.stories) if (!stories.has(s)) need(kb.stories, s, `period "${p.period}" story`);
       for (const x of p.places) need(kb.entities, x, `period "${p.period}" place`);
     }
+    for (const s of t.stories) if (s.group === "later" && !later.has(s.id)) err(`story "${s.id}" is missing from later.yaml`);
     for (const id of kb.stories.keys())
       if (!stories.has(id) && !later.has(id)) err(`story "${id}" is missing from later.yaml`);
   }

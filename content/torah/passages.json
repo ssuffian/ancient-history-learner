@@ -120,6 +120,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1chr|1 Chr 20:5": {
+  "lines": [
+   {
+    "n": "20:5",
+    "text": "And there was again war with the Philistines; and Elhanan the son of Jair slew Lahmi the brother of Goliath the Gittite, the staff of whose spear was like a weaver’s beam.",
+    "original": "וַתְּהִי־ע֥וֹד מִלְחָמָ֖ה אֶת־פְּלִשְׁתִּ֑ים וַיַּ֞ךְ אֶלְחָנָ֣ן בֶּן־[יָעִ֗יר] (יעור) אֶת־לַחְמִי֙ אֲחִי֙ גׇּלְיָ֣ת הַגִּתִּ֔י וְעֵ֣ץ חֲנִית֔וֹ כִּמְנ֖וֹר אֹרְגִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1chr|1 Chr 22:9": {
   "lines": [
    {
@@ -696,6 +706,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 10:26": {
+  "lines": [
+   {
+    "n": "10:26",
+    "text": "And Saul also went to his house to Gibeah; and there went with him the men of valour, whose hearts God had touched.",
+    "original": "וְגַ֨ם־שָׁא֔וּל הָלַ֥ךְ לְבֵית֖וֹ גִּבְעָ֑תָה וַיֵּלְכ֣וּ עִמּ֔וֹ הַחַ֕יִל אֲשֶׁר־נָגַ֥ע אֱלֹהִ֖ים בְּלִבָּֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 11:15": {
   "lines": [
    {
@@ -791,6 +811,156 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 16:14-23": {
+  "lines": [
+   {
+    "n": "16:14",
+    "text": "Now the spirit of the LORD had departed from Saul, and an evil spirit from the LORD terrified him.",
+    "original": "וְר֧וּחַ יְהֹוָ֛ה סָ֖רָה מֵעִ֣ם שָׁא֑וּל וּבִעֲתַ֥תּוּ רֽוּחַ־רָעָ֖ה מֵאֵ֥ת יְהֹוָֽה׃"
+   },
+   {
+    "n": "16:15",
+    "text": "And Saul’s servants said unto him: ‘Behold now, an evil spirit from God terrifieth thee.",
+    "original": "וַיֹּאמְר֥וּ עַבְדֵֽי־שָׁא֖וּל אֵלָ֑יו הִנֵּה־נָ֧א רוּחַ־אֱלֹהִ֛ים רָעָ֖ה מְבַעִתֶּֽךָ׃"
+   },
+   {
+    "n": "16:16",
+    "text": "Let our lord now command thy servants, that are before thee, to seek out a man who is a skilful player on the harp; and it shall be, when the evil spirit from God cometh upon thee, that he shall play with his hand, and thou shalt be well.’",
+    "original": "יֹֽאמַר־נָ֤א אֲדֹנֵ֙נוּ֙ עֲבָדֶ֣יךָ לְפָנֶ֔יךָ יְבַקְשׁ֕וּ אִ֕ישׁ יֹדֵ֖עַ מְנַגֵּ֣ן בַּכִּנּ֑וֹר וְהָיָ֗ה בִּֽהְי֨וֹת עָלֶ֤יךָ רֽוּחַ־אֱלֹהִים֙ רָעָ֔ה וְנִגֵּ֥ן בְּיָד֖וֹ וְט֥וֹב לָֽךְ׃"
+   },
+   {
+    "n": "16:17",
+    "text": "And Saul said unto his servants: ‘Provide me now a man that can play well, and bring him to me.’",
+    "original": "וַיֹּ֥אמֶר שָׁא֖וּל אֶל־עֲבָדָ֑יו רְאוּ־נָ֣א לִ֗י אִ֚ישׁ מֵיטִ֣יב לְנַגֵּ֔ן וַהֲבִיאוֹתֶ֖ם אֵלָֽי׃"
+   },
+   {
+    "n": "16:18",
+    "text": "Then answered one of the young men, and said: ‘Behold, I have seen a son of Jesse the Beth-lehemite, that is skilful in playing, and a mighty man of valour, and a man of war, and prudent in affairs, and a comely person, and the LORD is with him.’",
+    "original": "וַיַּ֩עַן֩ אֶחָ֨ד מֵהַנְּעָרִ֜ים וַיֹּ֗אמֶר הִנֵּ֨ה רָאִ֜יתִי בֵּ֣ן לְיִשַׁי֮ בֵּ֣ית הַלַּחְמִי֒ יֹדֵ֣עַ נַ֠גֵּ֠ן וְגִבּ֨וֹר חַ֜יִל וְאִ֧ישׁ מִלְחָמָ֛ה וּנְב֥וֹן דָּבָ֖ר וְאִ֣ישׁ תֹּ֑אַר וַיהֹוָ֖ה עִמּֽוֹ׃"
+   },
+   {
+    "n": "16:19",
+    "text": "Wherefore Saul sent messengers unto Jesse, and said: ‘Send me David thy son, who is with the sheep.’",
+    "original": "וַיִּשְׁלַ֥ח שָׁא֛וּל מַלְאָכִ֖ים אֶל־יִשָׁ֑י וַיֹּ֕אמֶר שִׁלְחָ֥ה אֵלַ֛י אֶת־דָּוִ֥ד בִּנְךָ֖ אֲשֶׁ֥ר בַּצֹּֽאן׃"
+   },
+   {
+    "n": "16:20",
+    "text": "And Jesse took an ass laden with bread, and a bottle of wine, and a kid, and sent them by David his son unto Saul.",
+    "original": "וַיִּקַּ֨ח יִשַׁ֜י חֲמ֥וֹר לֶ֙חֶם֙ וְנֹ֣אד יַ֔יִן וּגְדִ֥י עִזִּ֖ים אֶחָ֑ד וַיִּשְׁלַ֛ח בְּיַד־דָּוִ֥ד בְּנ֖וֹ אֶל־שָׁאֽוּל׃"
+   },
+   {
+    "n": "16:21",
+    "text": "And David came to Saul, and stood before him; and he loved him greatly; and he became his armour-bearer.",
+    "original": "וַיָּבֹ֤א דָוִד֙ אֶל־שָׁא֔וּל וַֽיַּעֲמֹ֖ד לְפָנָ֑יו וַיֶּאֱהָבֵ֣הֽוּ מְאֹ֔ד וַֽיְהִי־ל֖וֹ נֹשֵׂ֥א כֵלִֽים׃"
+   },
+   {
+    "n": "16:22",
+    "text": "And Saul sent to Jesse, saying: ‘Let David, I pray thee, stand before me; for he hath found favour in my sight.’",
+    "original": "וַיִּשְׁלַ֣ח שָׁא֔וּל אֶל־יִשַׁ֖י לֵאמֹ֑ר יַעֲמׇד־נָ֤א דָוִד֙ לְפָנַ֔י כִּי־מָ֥צָא חֵ֖ן בְּעֵינָֽי׃"
+   },
+   {
+    "n": "16:23",
+    "text": "And it came to pass, when the [evil] spirit from God was upon Saul, that David took the harp, and played with his hand; so Saul found relief, and it was well with him, and the evil spirit departed from him.",
+    "original": "וְהָיָ֗ה בִּֽהְי֤וֹת רֽוּחַ־אֱלֹהִים֙ אֶל־שָׁא֔וּל וְלָקַ֥ח דָּוִ֛ד אֶת־הַכִּנּ֖וֹר וְנִגֵּ֣ן בְּיָד֑וֹ וְרָוַ֤ח לְשָׁאוּל֙ וְט֣וֹב ל֔וֹ וְסָ֥רָה מֵעָלָ֖יו ר֥וּחַ הָרָעָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 16:18": {
+  "lines": [
+   {
+    "n": "16:18",
+    "text": "Then answered one of the young men, and said: ‘Behold, I have seen a son of Jesse the Beth-lehemite, that is skilful in playing, and a mighty man of valour, and a man of war, and prudent in affairs, and a comely person, and the LORD is with him.’",
+    "original": "וַיַּ֩עַן֩ אֶחָ֨ד מֵהַנְּעָרִ֜ים וַיֹּ֗אמֶר הִנֵּ֨ה רָאִ֜יתִי בֵּ֣ן לְיִשַׁי֮ בֵּ֣ית הַלַּחְמִי֒ יֹדֵ֣עַ נַ֠גֵּ֠ן וְגִבּ֨וֹר חַ֜יִל וְאִ֧ישׁ מִלְחָמָ֛ה וּנְב֥וֹן דָּבָ֖ר וְאִ֣ישׁ תֹּ֑אַר וַיהֹוָ֖ה עִמּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 16:19": {
+  "lines": [
+   {
+    "n": "16:19",
+    "text": "Wherefore Saul sent messengers unto Jesse, and said: ‘Send me David thy son, who is with the sheep.’",
+    "original": "וַיִּשְׁלַ֥ח שָׁא֛וּל מַלְאָכִ֖ים אֶל־יִשָׁ֑י וַיֹּ֕אמֶר שִׁלְחָ֥ה אֵלַ֛י אֶת־דָּוִ֥ד בִּנְךָ֖ אֲשֶׁ֥ר בַּצֹּֽאן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 16:21": {
+  "lines": [
+   {
+    "n": "16:21",
+    "text": "And David came to Saul, and stood before him; and he loved him greatly; and he became his armour-bearer.",
+    "original": "וַיָּבֹ֤א דָוִד֙ אֶל־שָׁא֔וּל וַֽיַּעֲמֹ֖ד לְפָנָ֑יו וַיֶּאֱהָבֵ֣הֽוּ מְאֹ֔ד וַֽיְהִי־ל֖וֹ נֹשֵׂ֥א כֵלִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 16:21-23": {
+  "lines": [
+   {
+    "n": "16:21",
+    "text": "And David came to Saul, and stood before him; and he loved him greatly; and he became his armour-bearer.",
+    "original": "וַיָּבֹ֤א דָוִד֙ אֶל־שָׁא֔וּל וַֽיַּעֲמֹ֖ד לְפָנָ֑יו וַיֶּאֱהָבֵ֣הֽוּ מְאֹ֔ד וַֽיְהִי־ל֖וֹ נֹשֵׂ֥א כֵלִֽים׃"
+   },
+   {
+    "n": "16:22",
+    "text": "And Saul sent to Jesse, saying: ‘Let David, I pray thee, stand before me; for he hath found favour in my sight.’",
+    "original": "וַיִּשְׁלַ֣ח שָׁא֔וּל אֶל־יִשַׁ֖י לֵאמֹ֑ר יַעֲמׇד־נָ֤א דָוִד֙ לְפָנַ֔י כִּי־מָ֥צָא חֵ֖ן בְּעֵינָֽי׃"
+   },
+   {
+    "n": "16:23",
+    "text": "And it came to pass, when the [evil] spirit from God was upon Saul, that David took the harp, and played with his hand; so Saul found relief, and it was well with him, and the evil spirit departed from him.",
+    "original": "וְהָיָ֗ה בִּֽהְי֤וֹת רֽוּחַ־אֱלֹהִים֙ אֶל־שָׁא֔וּל וְלָקַ֥ח דָּוִ֛ד אֶת־הַכִּנּ֖וֹר וְנִגֵּ֣ן בְּיָד֑וֹ וְרָוַ֤ח לְשָׁאוּל֙ וְט֣וֹב ל֔וֹ וְסָ֥רָה מֵעָלָ֖יו ר֥וּחַ הָרָעָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 16:6-13": {
+  "lines": [
+   {
+    "n": "16:6",
+    "text": "And it came to pass, when they were come, that he beheld Eliab, and said: ‘Surely the LORD’S anointed is before Him.’",
+    "original": "וַיְהִ֣י בְּבוֹאָ֔ם וַיַּ֖רְא אֶת־אֱלִיאָ֑ב וַיֹּ֕אמֶר אַ֛ךְ נֶ֥גֶד יְהֹוָ֖ה מְשִׁיחֽוֹ׃"
+   },
+   {
+    "n": "16:7",
+    "text": "But the LORD said unto Samuel: ‘Look not on his countenance, or on the height of his stature; because I have rejected him; for it is not as man seeth: for man looketh on the outward appearance, but the LORD looketh on the heart.’",
+    "original": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־שְׁמוּאֵ֗ל אַל־תַּבֵּ֧ט אֶל־מַרְאֵ֛הוּ וְאֶל־גְּבֹ֥הַּ קוֹמָת֖וֹ כִּ֣י מְאַסְתִּ֑יהוּ כִּ֣י׀ לֹ֗א אֲשֶׁ֤ר יִרְאֶה֙ הָאָדָ֔ם כִּ֤י הָאָדָם֙ יִרְאֶ֣ה לַעֵינַ֔יִם וַיהֹוָ֖ה יִרְאֶ֥ה לַלֵּבָֽב׃"
+   },
+   {
+    "n": "16:8",
+    "text": "Then Jesse called Abinadab, and made him pass before Samuel. And he said: ‘Neither hath the LORD chosen this.’",
+    "original": "וַיִּקְרָ֤א יִשַׁי֙ אֶל־אֲבִ֣ינָדָ֔ב וַיַּעֲבִרֵ֖הוּ לִפְנֵ֣י שְׁמוּאֵ֑ל וַיֹּ֕אמֶר גַּם־בָּזֶ֖ה לֹא־בָחַ֥ר יְהֹוָֽה׃"
+   },
+   {
+    "n": "16:9",
+    "text": "Then Jesse made Shammah to pass by. And he said: ‘Neither hath the LORD chosen this.’",
+    "original": "וַיַּעֲבֵ֥ר יִשַׁ֖י שַׁמָּ֑ה וַיֹּ֕אמֶר גַּם־בָּזֶ֖ה לֹא־בָחַ֥ר יְהֹוָֽה׃"
+   },
+   {
+    "n": "16:10",
+    "text": "And Jesse made seven of his sons to pass before Samuel. And Samuel said unto Jesse: ‘The LORD hath not chosen these.’",
+    "original": "וַיַּעֲבֵ֥ר יִשַׁ֛י שִׁבְעַ֥ת בָּנָ֖יו לִפְנֵ֣י שְׁמוּאֵ֑ל וַיֹּ֤אמֶר שְׁמוּאֵל֙ אֶל־יִשַׁ֔י לֹא־בָחַ֥ר יְהֹוָ֖ה בָּאֵֽלֶּה׃"
+   },
+   {
+    "n": "16:11",
+    "text": "And Samuel said unto Jesse: ‘Are here all thy children?’ And he said: ‘There remaineth yet the youngest, and, behold, he keepeth the sheep.’ And Samuel said unto Jesse: ‘Send and fetch him; for we will not sit down till he come hither.’",
+    "original": "וַיֹּ֨אמֶר שְׁמוּאֵ֣ל אֶל־יִשַׁי֮ הֲתַ֣מּוּ הַנְּעָרִים֒ וַיֹּ֗אמֶר ע֚וֹד שָׁאַ֣ר הַקָּטָ֔ן וְהִנֵּ֥ה רֹעֶ֖ה בַּצֹּ֑אן וַיֹּ֨אמֶר שְׁמוּאֵ֤ל אֶל־יִשַׁי֙ שִׁלְחָ֣ה וְקָחֶ֔נּוּ כִּ֥י לֹֽא־נָסֹ֖ב עַד־בֹּא֥וֹ פֹֽה׃"
+   },
+   {
+    "n": "16:12",
+    "text": "And he sent, and brought him in. Now he was ruddy, and withal of beautiful eyes, and goodly to look upon. And the LORD said: ‘Arise, anoint him; for this is he.’",
+    "original": "וַיִּשְׁלַ֤ח וַיְבִיאֵ֙הוּ֙ וְה֣וּא אַדְמוֹנִ֔י עִם־יְפֵ֥ה עֵינַ֖יִם וְט֣וֹב רֹ֑אִי וַיֹּ֧אמֶר יְהֹוָ֛ה ק֥וּם מְשָׁחֵ֖הוּ כִּי־זֶ֥ה הֽוּא׃"
+   },
+   {
+    "n": "16:13",
+    "text": "Then Samuel took the horn of oil, and anointed him in the midst of his brethren; and the spirit of the LORD came mightily upon David from that day forward. So Samuel rose up, and went to Ramah.",
+    "original": "וַיִּקַּ֨ח שְׁמוּאֵ֜ל אֶת־קֶ֣רֶן הַשֶּׁ֗מֶן וַיִּמְשַׁ֣ח אֹתוֹ֮ בְּקֶ֣רֶב אֶחָיו֒ וַתִּצְלַ֤ח רֽוּחַ־יְהֹוָה֙ אֶל־דָּוִ֔ד מֵהַיּ֥וֹם הַה֖וּא וָמָ֑עְלָה וַיָּ֣קׇם שְׁמוּאֵ֔ל וַיֵּ֖לֶךְ הָרָמָֽתָה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 16:6-7": {
   "lines": [
    {
@@ -806,12 +976,622 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 17:1-11": {
+  "lines": [
+   {
+    "n": "17:1",
+    "text": "Now the Philistines gathered together their armies to battle, and they were gathered together at Socoh, which belongeth to Judah, and pitched between Socoh and Azekah, in Ephes-dammim.",
+    "original": "וַיַּאַסְפ֨וּ פְלִשְׁתִּ֤ים אֶת־מַֽחֲנֵיהֶם֙ לַמִּלְחָמָ֔ה וַיֵּאָ֣סְפ֔וּ שֹׂכֹ֖ה אֲשֶׁ֣ר לִֽיהוּדָ֑ה וַֽיַּחֲנ֛וּ בֵּין־שׂוֹכֹ֥ה וּבֵין־עֲזֵקָ֖ה בְּאֶ֥פֶס דַּמִּֽים׃"
+   },
+   {
+    "n": "17:2",
+    "text": "And Saul and the men of Israel were gathered together, and pitched in the vale of Elah, and set the battle in array against the Philistines.",
+    "original": "וְשָׁא֤וּל וְאִֽישׁ־יִשְׂרָאֵל֙ נֶֽאֶסְפ֔וּ וַֽיַּחֲנ֖וּ בְּעֵ֣מֶק הָאֵלָ֑ה וַיַּעַרְכ֥וּ מִלְחָמָ֖ה לִקְרַ֥את פְּלִשְׁתִּֽים׃"
+   },
+   {
+    "n": "17:3",
+    "text": "And the Philistines stood on the mountain on the one side, and Israel stood on the mountain on the other side; and there was a valley between them.",
+    "original": "וּפְלִשְׁתִּ֞ים עֹמְדִ֤ים אֶל־הָהָר֙ מִזֶּ֔ה וְיִשְׂרָאֵ֛ל עֹמְדִ֥ים אֶל־הָהָ֖ר מִזֶּ֑ה וְהַגַּ֖יְא בֵּינֵיהֶֽם׃"
+   },
+   {
+    "n": "17:4",
+    "text": "And there went out a champion from the camp of the Philistines, named Goliath, of Gath, whose height was six cubits and a span.",
+    "original": "וַיֵּצֵ֤א אִֽישׁ־הַבֵּנַ֙יִם֙ מִמַּחֲנ֣וֹת פְּלִשְׁתִּ֔ים גׇּלְיָ֥ת שְׁמ֖וֹ מִגַּ֑ת גׇּבְה֕וֹ שֵׁ֥שׁ אַמּ֖וֹת וָזָֽרֶת׃"
+   },
+   {
+    "n": "17:5",
+    "text": "And he had a helmet of brass upon his head, and he was clad with a coat of mail; and the weight of the coat was five thousand shekels of brass.",
+    "original": "וְכ֤וֹבַע נְחֹ֙שֶׁת֙ עַל־רֹאשׁ֔וֹ וְשִׁרְי֥וֹן קַשְׂקַשִּׂ֖ים ה֣וּא לָב֑וּשׁ וּמִשְׁקַל֙ הַשִּׁרְי֔וֹן חֲמֵשֶׁת־אֲלָפִ֥ים שְׁקָלִ֖ים נְחֹֽשֶׁת׃"
+   },
+   {
+    "n": "17:6",
+    "text": "And he had greaves of brass upon his legs, and a javelin of brass between his shoulders.",
+    "original": "וּמִצְחַ֥ת נְחֹ֖שֶׁת עַל־רַגְלָ֑יו וְכִיד֥וֹן נְחֹ֖שֶׁת בֵּ֥ין כְּתֵפָֽיו׃"
+   },
+   {
+    "n": "17:7",
+    "text": "And the shaft of his spear was like a weaver’s beam; and his spear’s head weighed six hundred shekels of iron; and his shield-bearer went before him.",
+    "original": "(וחץ) [וְעֵ֣ץ] חֲנִית֗וֹ כִּמְנוֹר֙ אֹֽרְגִ֔ים וְלַהֶ֣בֶת חֲנִית֔וֹ שֵׁשׁ־מֵא֥וֹת שְׁקָלִ֖ים בַּרְזֶ֑ל וְנֹשֵׂ֥א הַצִּנָּ֖ה הֹלֵ֥ךְ לְפָנָֽיו׃"
+   },
+   {
+    "n": "17:8",
+    "text": "And he stood and cried unto the armies of Israel, and said unto them: ‘Why do ye come out to set your battle in array? am not I a Philistine, and ye servants to Saul? choose you a man for you, and let him come down to me.",
+    "original": "וַֽיַּעֲמֹ֗ד וַיִּקְרָא֙ אֶל־מַעַרְכֹ֣ת יִשְׂרָאֵ֔ל וַיֹּ֣אמֶר לָהֶ֔ם לָ֥מָּה תֵצְא֖וּ לַעֲרֹ֣ךְ מִלְחָמָ֑ה הֲל֧וֹא אָנֹכִ֣י הַפְּלִשְׁתִּ֗י וְאַתֶּם֙ עֲבָדִ֣ים לְשָׁא֔וּל בְּרוּ־לָכֶ֥ם אִ֖ישׁ וְיֵרֵ֥ד אֵלָֽי׃"
+   },
+   {
+    "n": "17:9",
+    "text": "If he be able to fight with me, and kill me, then will we be your servants; but if I prevail against him, and kill him, then shall ye be our servants, and serve us.’",
+    "original": "אִם־יוּכַ֞ל לְהִלָּחֵ֤ם אִתִּי֙ וְהִכָּ֔נִי וְהָיִ֥ינוּ לָכֶ֖ם לַעֲבָדִ֑ים וְאִם־אֲנִ֤י אֽוּכַל־לוֹ֙ וְהִכִּיתִ֔יו וִהְיִ֤יתֶם לָ֙נוּ֙ לַעֲבָדִ֔ים וַעֲבַדְתֶּ֖ם אֹתָֽנוּ׃"
+   },
+   {
+    "n": "17:10",
+    "text": "And the Philistine said: ‘I do taunt the armies of Israel this day; give me a man, that we may fight together.’",
+    "original": "וַיֹּ֙אמֶר֙ הַפְּלִשְׁתִּ֔י אֲנִ֗י חֵרַ֛פְתִּי אֶת־מַעַרְכ֥וֹת יִשְׂרָאֵ֖ל הַיּ֣וֹם הַזֶּ֑ה תְּנוּ־לִ֣י אִ֔ישׁ וְנִֽלָּחֲמָ֖ה יָֽחַד׃"
+   },
+   {
+    "n": "17:11",
+    "text": "And when Saul and all Israel heard those words of the Philistine, they were dismayed, and greatly afraid.",
+    "original": "וַיִּשְׁמַ֤ע שָׁאוּל֙ וְכׇל־יִשְׂרָאֵ֔ל אֶת־דִּבְרֵ֥י הַפְּלִשְׁתִּ֖י הָאֵ֑לֶּה וַיֵּחַ֥תּוּ וַיִּֽרְא֖וּ מְאֹֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:12-14": {
+  "lines": [
+   {
+    "n": "17:12",
+    "text": "Now David was the son of that Ephrathite of Beth-lehem in Judah, whose name was Jesse; and he had eight sons; and the man was an old man in the days of Saul, stricken in years among men.",
+    "original": "וְדָוִד֩ בֶּן־אִ֨ישׁ אֶפְרָתִ֜י הַזֶּ֗ה מִבֵּ֥ית לֶ֙חֶם֙ יְהוּדָ֔ה וּשְׁמ֣וֹ יִשַׁ֔י וְל֖וֹ שְׁמֹנָ֣ה בָנִ֑ים וְהָאִישׁ֙ בִּימֵ֣י שָׁא֔וּל זָקֵ֖ן בָּ֥א בַאֲנָשִֽׁים׃"
+   },
+   {
+    "n": "17:13",
+    "text": "And the three eldest sons of Jesse had gone after Saul to the battle; and the names of his three sons that went to the battle were Eliab the first-born, and next unto him Abinadab, and the third Shammah.",
+    "original": "וַיֵּ֨לְכ֜וּ שְׁלֹ֤שֶׁת בְּנֵֽי־יִשַׁי֙ הַגְּדֹלִ֔ים הָלְכ֥וּ אַחֲרֵֽי־שָׁא֖וּל לַמִּלְחָמָ֑ה וְשֵׁ֣ם׀ שְׁלֹ֣שֶׁת בָּנָ֗יו אֲשֶׁ֤ר הָֽלְכוּ֙ בַּמִּלְחָמָ֔ה אֱלִיאָ֣ב הַבְּכ֗וֹר וּמִשְׁנֵ֙הוּ֙ אֲבִ֣ינָדָ֔ב וְהַשְּׁלִשִׁ֖י שַׁמָּֽה׃"
+   },
+   {
+    "n": "17:14",
+    "text": "And David was the youngest; and the three eldest followed Saul.—",
+    "original": "וְדָוִ֖ד ה֣וּא הַקָּטָ֑ן וּשְׁלֹשָׁה֙ הַגְּדֹלִ֔ים הָלְכ֖וּ אַחֲרֵ֥י שָׁאֽוּל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:12-15": {
+  "lines": [
+   {
+    "n": "17:12",
+    "text": "Now David was the son of that Ephrathite of Beth-lehem in Judah, whose name was Jesse; and he had eight sons; and the man was an old man in the days of Saul, stricken in years among men.",
+    "original": "וְדָוִד֩ בֶּן־אִ֨ישׁ אֶפְרָתִ֜י הַזֶּ֗ה מִבֵּ֥ית לֶ֙חֶם֙ יְהוּדָ֔ה וּשְׁמ֣וֹ יִשַׁ֔י וְל֖וֹ שְׁמֹנָ֣ה בָנִ֑ים וְהָאִישׁ֙ בִּימֵ֣י שָׁא֔וּל זָקֵ֖ן בָּ֥א בַאֲנָשִֽׁים׃"
+   },
+   {
+    "n": "17:13",
+    "text": "And the three eldest sons of Jesse had gone after Saul to the battle; and the names of his three sons that went to the battle were Eliab the first-born, and next unto him Abinadab, and the third Shammah.",
+    "original": "וַיֵּ֨לְכ֜וּ שְׁלֹ֤שֶׁת בְּנֵֽי־יִשַׁי֙ הַגְּדֹלִ֔ים הָלְכ֥וּ אַחֲרֵֽי־שָׁא֖וּל לַמִּלְחָמָ֑ה וְשֵׁ֣ם׀ שְׁלֹ֣שֶׁת בָּנָ֗יו אֲשֶׁ֤ר הָֽלְכוּ֙ בַּמִּלְחָמָ֔ה אֱלִיאָ֣ב הַבְּכ֗וֹר וּמִשְׁנֵ֙הוּ֙ אֲבִ֣ינָדָ֔ב וְהַשְּׁלִשִׁ֖י שַׁמָּֽה׃"
+   },
+   {
+    "n": "17:14",
+    "text": "And David was the youngest; and the three eldest followed Saul.—",
+    "original": "וְדָוִ֖ד ה֣וּא הַקָּטָ֑ן וּשְׁלֹשָׁה֙ הַגְּדֹלִ֔ים הָלְכ֖וּ אַחֲרֵ֥י שָׁאֽוּל׃"
+   },
+   {
+    "n": "17:15",
+    "text": "Now David went to and fro from Saul to feed his father’s sheep at Beth-lehem.—",
+    "original": "וְדָוִ֛ד הֹלֵ֥ךְ וָשָׁ֖ב מֵעַ֣ל שָׁא֑וּל לִרְע֛וֹת אֶת־צֹ֥אן אָבִ֖יו בֵּ֥ית לָֽחֶם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:12-22": {
+  "lines": [
+   {
+    "n": "17:12",
+    "text": "Now David was the son of that Ephrathite of Beth-lehem in Judah, whose name was Jesse; and he had eight sons; and the man was an old man in the days of Saul, stricken in years among men.",
+    "original": "וְדָוִד֩ בֶּן־אִ֨ישׁ אֶפְרָתִ֜י הַזֶּ֗ה מִבֵּ֥ית לֶ֙חֶם֙ יְהוּדָ֔ה וּשְׁמ֣וֹ יִשַׁ֔י וְל֖וֹ שְׁמֹנָ֣ה בָנִ֑ים וְהָאִישׁ֙ בִּימֵ֣י שָׁא֔וּל זָקֵ֖ן בָּ֥א בַאֲנָשִֽׁים׃"
+   },
+   {
+    "n": "17:13",
+    "text": "And the three eldest sons of Jesse had gone after Saul to the battle; and the names of his three sons that went to the battle were Eliab the first-born, and next unto him Abinadab, and the third Shammah.",
+    "original": "וַיֵּ֨לְכ֜וּ שְׁלֹ֤שֶׁת בְּנֵֽי־יִשַׁי֙ הַגְּדֹלִ֔ים הָלְכ֥וּ אַחֲרֵֽי־שָׁא֖וּל לַמִּלְחָמָ֑ה וְשֵׁ֣ם׀ שְׁלֹ֣שֶׁת בָּנָ֗יו אֲשֶׁ֤ר הָֽלְכוּ֙ בַּמִּלְחָמָ֔ה אֱלִיאָ֣ב הַבְּכ֗וֹר וּמִשְׁנֵ֙הוּ֙ אֲבִ֣ינָדָ֔ב וְהַשְּׁלִשִׁ֖י שַׁמָּֽה׃"
+   },
+   {
+    "n": "17:14",
+    "text": "And David was the youngest; and the three eldest followed Saul.—",
+    "original": "וְדָוִ֖ד ה֣וּא הַקָּטָ֑ן וּשְׁלֹשָׁה֙ הַגְּדֹלִ֔ים הָלְכ֖וּ אַחֲרֵ֥י שָׁאֽוּל׃"
+   },
+   {
+    "n": "17:15",
+    "text": "Now David went to and fro from Saul to feed his father’s sheep at Beth-lehem.—",
+    "original": "וְדָוִ֛ד הֹלֵ֥ךְ וָשָׁ֖ב מֵעַ֣ל שָׁא֑וּל לִרְע֛וֹת אֶת־צֹ֥אן אָבִ֖יו בֵּ֥ית לָֽחֶם׃"
+   },
+   {
+    "n": "17:16",
+    "text": "And the Philistine drew near morning and evening, and presented himself forty days.",
+    "original": "וַיִּגַּ֥שׁ הַפְּלִשְׁתִּ֖י הַשְׁכֵּ֣ם וְהַעֲרֵ֑ב וַיִּתְיַצֵּ֖ב אַרְבָּעִ֥ים יֽוֹם׃"
+   },
+   {
+    "n": "17:17",
+    "text": "And Jesse said unto David his son: ‘Take now for thy brethren an ephah of this parched corn, and these ten loaves, and carry them quickly to the camp to thy brethren.",
+    "original": "וַיֹּ֨אמֶר יִשַׁ֜י לְדָוִ֣ד בְּנ֗וֹ קַח־נָ֤א לְאַחֶ֙יךָ֙ אֵיפַ֤ת הַקָּלִיא֙ הַזֶּ֔ה וַעֲשָׂרָ֥ה לֶ֖חֶם הַזֶּ֑ה וְהָרֵ֥ץ הַֽמַּחֲנֶ֖ה לְאַחֶֽיךָ׃"
+   },
+   {
+    "n": "17:18",
+    "text": "And bring these ten cheeses unto the captain of their thousand, and to thy brethren shalt thou bring greetings, and take their pledge;",
+    "original": "וְ֠אֵ֠ת עֲשֶׂ֜רֶת חֲרִצֵ֤י הֶחָלָב֙ הָאֵ֔לֶּה תָּבִ֖יא לְשַׂר־הָאָ֑לֶף וְאֶת־אַחֶ֙יךָ֙ תִּפְקֹ֣ד לְשָׁל֔וֹם וְאֶת־עֲרֻבָּתָ֖ם תִּקָּֽח׃"
+   },
+   {
+    "n": "17:19",
+    "text": "now Saul, and they, and all the men of Israel, are in the vale of Elah, fighting with the Philistines.’",
+    "original": "וְשָׁא֤וּל וְהֵ֙מָּה֙ וְכׇל־אִ֣ישׁ יִשְׂרָאֵ֔ל בְּעֵ֖מֶק הָאֵלָ֑ה נִלְחָמִ֖ים עִם־פְּלִשְׁתִּֽים׃"
+   },
+   {
+    "n": "17:20",
+    "text": "And David rose up early in the morning, and left the sheep with a keeper, and took, and went, as Jesse had commanded him; and he came to the barricade, as the host which was going forth to the fight shouted for the battle.",
+    "original": "וַיַּשְׁכֵּ֨ם דָּוִ֜ד בַּבֹּ֗קֶר וַיִּטֹּ֤שׁ אֶת־הַצֹּאן֙ עַל־שֹׁמֵ֔ר וַיִּשָּׂ֣א וַיֵּ֔לֶךְ כַּאֲשֶׁ֥ר צִוָּ֖הוּ יִשָׁ֑י וַיָּבֹא֙ הַמַּעְגָּ֔לָה וְהַחַ֗יִל הַיֹּצֵא֙ אֶל־הַמַּ֣עֲרָכָ֔ה וְהֵרֵ֖עוּ בַּמִּלְחָמָֽה׃"
+   },
+   {
+    "n": "17:21",
+    "text": "And Israel and the Philistines put the battle in array, army against army.",
+    "original": "וַתַּעֲרֹ֤ךְ יִשְׂרָאֵל֙ וּפְלִשְׁתִּ֔ים מַעֲרָכָ֖ה לִקְרַ֥את מַעֲרָכָֽה׃"
+   },
+   {
+    "n": "17:22",
+    "text": "And David left his baggage in the hand of the keeper of the baggage, and ran to the army, and came and greeted his brethren.",
+    "original": "וַיִּטֹּשׁ֩ דָּוִ֨ד אֶת־הַכֵּלִ֜ים מֵעָלָ֗יו עַל־יַד֙ שׁוֹמֵ֣ר הַכֵּלִ֔ים וַיָּ֖רׇץ הַמַּעֲרָכָ֑ה וַיָּבֹ֕א וַיִּשְׁאַ֥ל לְאֶחָ֖יו לְשָׁלֽוֹם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 17:13": {
   "lines": [
    {
     "n": "17:13",
     "text": "And the three eldest sons of Jesse had gone after Saul to the battle; and the names of his three sons that went to the battle were Eliab the first-born, and next unto him Abinadab, and the third Shammah.",
     "original": "וַיֵּ֨לְכ֜וּ שְׁלֹ֤שֶׁת בְּנֵֽי־יִשַׁי֙ הַגְּדֹלִ֔ים הָלְכ֥וּ אַחֲרֵֽי־שָׁא֖וּל לַמִּלְחָמָ֑ה וְשֵׁ֣ם׀ שְׁלֹ֣שֶׁת בָּנָ֗יו אֲשֶׁ֤ר הָֽלְכוּ֙ בַּמִּלְחָמָ֔ה אֱלִיאָ֣ב הַבְּכ֗וֹר וּמִשְׁנֵ֙הוּ֙ אֲבִ֣ינָדָ֔ב וְהַשְּׁלִשִׁ֖י שַׁמָּֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:16": {
+  "lines": [
+   {
+    "n": "17:16",
+    "text": "And the Philistine drew near morning and evening, and presented himself forty days.",
+    "original": "וַיִּגַּ֥שׁ הַפְּלִשְׁתִּ֖י הַשְׁכֵּ֣ם וְהַעֲרֵ֑ב וַיִּתְיַצֵּ֖ב אַרְבָּעִ֥ים יֽוֹם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:17-20": {
+  "lines": [
+   {
+    "n": "17:17",
+    "text": "And Jesse said unto David his son: ‘Take now for thy brethren an ephah of this parched corn, and these ten loaves, and carry them quickly to the camp to thy brethren.",
+    "original": "וַיֹּ֨אמֶר יִשַׁ֜י לְדָוִ֣ד בְּנ֗וֹ קַח־נָ֤א לְאַחֶ֙יךָ֙ אֵיפַ֤ת הַקָּלִיא֙ הַזֶּ֔ה וַעֲשָׂרָ֥ה לֶ֖חֶם הַזֶּ֑ה וְהָרֵ֥ץ הַֽמַּחֲנֶ֖ה לְאַחֶֽיךָ׃"
+   },
+   {
+    "n": "17:18",
+    "text": "And bring these ten cheeses unto the captain of their thousand, and to thy brethren shalt thou bring greetings, and take their pledge;",
+    "original": "וְ֠אֵ֠ת עֲשֶׂ֜רֶת חֲרִצֵ֤י הֶחָלָב֙ הָאֵ֔לֶּה תָּבִ֖יא לְשַׂר־הָאָ֑לֶף וְאֶת־אַחֶ֙יךָ֙ תִּפְקֹ֣ד לְשָׁל֔וֹם וְאֶת־עֲרֻבָּתָ֖ם תִּקָּֽח׃"
+   },
+   {
+    "n": "17:19",
+    "text": "now Saul, and they, and all the men of Israel, are in the vale of Elah, fighting with the Philistines.’",
+    "original": "וְשָׁא֤וּל וְהֵ֙מָּה֙ וְכׇל־אִ֣ישׁ יִשְׂרָאֵ֔ל בְּעֵ֖מֶק הָאֵלָ֑ה נִלְחָמִ֖ים עִם־פְּלִשְׁתִּֽים׃"
+   },
+   {
+    "n": "17:20",
+    "text": "And David rose up early in the morning, and left the sheep with a keeper, and took, and went, as Jesse had commanded him; and he came to the barricade, as the host which was going forth to the fight shouted for the battle.",
+    "original": "וַיַּשְׁכֵּ֨ם דָּוִ֜ד בַּבֹּ֗קֶר וַיִּטֹּ֤שׁ אֶת־הַצֹּאן֙ עַל־שֹׁמֵ֔ר וַיִּשָּׂ֣א וַיֵּ֔לֶךְ כַּאֲשֶׁ֥ר צִוָּ֖הוּ יִשָׁ֑י וַיָּבֹא֙ הַמַּעְגָּ֔לָה וְהַחַ֗יִל הַיֹּצֵא֙ אֶל־הַמַּ֣עֲרָכָ֔ה וְהֵרֵ֖עוּ בַּמִּלְחָמָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:2-3": {
+  "lines": [
+   {
+    "n": "17:2",
+    "text": "And Saul and the men of Israel were gathered together, and pitched in the vale of Elah, and set the battle in array against the Philistines.",
+    "original": "וְשָׁא֤וּל וְאִֽישׁ־יִשְׂרָאֵל֙ נֶֽאֶסְפ֔וּ וַֽיַּחֲנ֖וּ בְּעֵ֣מֶק הָאֵלָ֑ה וַיַּעַרְכ֥וּ מִלְחָמָ֖ה לִקְרַ֥את פְּלִשְׁתִּֽים׃"
+   },
+   {
+    "n": "17:3",
+    "text": "And the Philistines stood on the mountain on the one side, and Israel stood on the mountain on the other side; and there was a valley between them.",
+    "original": "וּפְלִשְׁתִּ֞ים עֹמְדִ֤ים אֶל־הָהָר֙ מִזֶּ֔ה וְיִשְׂרָאֵ֛ל עֹמְדִ֥ים אֶל־הָהָ֖ר מִזֶּ֑ה וְהַגַּ֖יְא בֵּינֵיהֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:23-30": {
+  "lines": [
+   {
+    "n": "17:23",
+    "text": "And as he talked with them, behold, there came up the champion, the Philistine of Gath, Goliath by name, out of the ranks of the Philistines, and spoke according to the same words; and David heard them.",
+    "original": "וְה֣וּא׀ מְדַבֵּ֣ר עִמָּ֗ם וְהִנֵּ֣ה אִ֣ישׁ הַבֵּנַ֡יִם עוֹלֶ֞ה גׇּלְיָת֩ הַפְּלִשְׁתִּ֨י שְׁמ֤וֹ מִגַּת֙ (ממערות) [מִמַּעַרְכ֣וֹת] פְּלִשְׁתִּ֔ים וַיְדַבֵּ֖ר כַּדְּבָרִ֣ים הָאֵ֑לֶּה וַיִּשְׁמַ֖ע דָּוִֽד׃"
+   },
+   {
+    "n": "17:24",
+    "text": "And all the men of Israel, when they saw the man, fled from him, and were sore afraid.",
+    "original": "וְכֹל֙ אִ֣ישׁ יִשְׂרָאֵ֔ל בִּרְאוֹתָ֖ם אֶת־הָאִ֑ישׁ וַיָּנֻ֙סוּ֙ מִפָּנָ֔יו וַיִּֽירְא֖וּ מְאֹֽד׃"
+   },
+   {
+    "n": "17:25",
+    "text": "And the men of Israel said: ‘Have ye seen this man that is come up? surely to taunt Israel is he come up; and it shall be, that the man who killeth him, the king will enrich him with great riches, and will give him his daughter, and make his father’s house free in Israel.’",
+    "original": "וַיֹּ֣אמֶר׀ אִ֣ישׁ יִשְׂרָאֵ֗ל הַרְּאִיתֶם֙ הָאִ֤ישׁ הָֽעֹלֶה֙ הַזֶּ֔ה כִּ֛י לְחָרֵ֥ף אֶת־יִשְׂרָאֵ֖ל עֹלֶ֑ה וְֽ֠הָיָ֠ה הָאִ֨ישׁ אֲשֶׁר־יַכֶּ֜נּוּ יַעְשְׁרֶ֥נּוּ הַמֶּ֣לֶךְ׀ עֹ֣שֶׁר גָּד֗וֹל וְאֶת־בִּתּוֹ֙ יִתֶּן־ל֔וֹ וְאֵת֙ בֵּ֣ית אָבִ֔יו יַעֲשֶׂ֥ה חׇפְשִׁ֖י בְּיִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "17:26",
+    "text": "And David spoke to the men that stood by him, saying: ‘What shall be done to the man that killeth this Philistine, and taketh away the taunt from Israel? for who is this uncircumcised Philistine, that he should have taunted the armies of the living God?’",
+    "original": "וַיֹּ֣אמֶר דָּוִ֗ד אֶֽל־הָאֲנָשִׁ֞ים הָעֹמְדִ֣ים עִמּוֹ֮ לֵאמֹר֒ מַה־יֵּעָשֶׂ֗ה לָאִישׁ֙ אֲשֶׁ֤ר יַכֶּה֙ אֶת־הַפְּלִשְׁתִּ֣י הַלָּ֔ז וְהֵסִ֥יר חֶרְפָּ֖ה מֵעַ֣ל יִשְׂרָאֵ֑ל כִּ֣י מִ֗י הַפְּלִשְׁתִּ֤י הֶעָרֵל֙ הַזֶּ֔ה כִּ֣י חֵרֵ֔ף מַעַרְכ֖וֹת אֱלֹהִ֥ים חַיִּֽים׃"
+   },
+   {
+    "n": "17:27",
+    "text": "And the people answered him after this manner, saying: ‘So shall it be done to the man that killeth him.’",
+    "original": "וַיֹּ֤אמֶר לוֹ֙ הָעָ֔ם כַּדָּבָ֥ר הַזֶּ֖ה לֵאמֹ֑ר כֹּ֣ה יֵעָשֶׂ֔ה לָאִ֖ישׁ אֲשֶׁ֥ר יַכֶּֽנּוּ׃"
+   },
+   {
+    "n": "17:28",
+    "text": "And Eliab his eldest brother heard when he spoke unto the men; and Eliab’s anger was kindled against David, and he said: ‘Why art thou come down? and with whom hast thou left those few sheep in the wilderness? I know thy presumptuousness, and the naughtiness of thy heart; for thou art come down that thou mightest see the battle.’",
+    "original": "וַיִּשְׁמַ֤ע אֱלִיאָב֙ אָחִ֣יו הַגָּד֔וֹל בְּדַבְּר֖וֹ אֶל־הָאֲנָשִׁ֑ים וַיִּֽחַר־אַף֩ אֱלִיאָ֨ב בְּדָוִ֜ד וַיֹּ֣אמֶר׀ לָמָּה־זֶּ֣ה יָרַ֗דְתָּ וְעַל־מִ֨י נָטַ֜שְׁתָּ מְעַ֨ט הַצֹּ֤אן הָהֵ֙נָּה֙ בַּמִּדְבָּ֔ר אֲנִ֧י יָדַ֣עְתִּי אֶת־זְדֹנְךָ֗ וְאֵת֙ רֹ֣עַ לְבָבֶ֔ךָ כִּ֗י לְמַ֛עַן רְא֥וֹת הַמִּלְחָמָ֖ה יָרָֽדְתָּ׃"
+   },
+   {
+    "n": "17:29",
+    "text": "And David said: ‘What have I now done? Was it not but a word?’",
+    "original": "וַיֹּ֣אמֶר דָּוִ֔ד מֶ֥ה עָשִׂ֖יתִי עָ֑תָּה הֲל֖וֹא דָּבָ֥ר הֽוּא׃"
+   },
+   {
+    "n": "17:30",
+    "text": "And he turned away from him toward another, and spoke after the same manner; and the people answered him after the former manner.",
+    "original": "וַיִּסֹּ֤ב מֵֽאֶצְלוֹ֙ אֶל־מ֣וּל אַחֵ֔ר וַיֹּ֖אמֶר כַּדָּבָ֣ר הַזֶּ֑ה וַיְשִׁבֻ֤הוּ הָעָם֙ דָּבָ֔ר כַּדָּבָ֖ר הָרִאשֽׁוֹן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:25": {
+  "lines": [
+   {
+    "n": "17:25",
+    "text": "And the men of Israel said: ‘Have ye seen this man that is come up? surely to taunt Israel is he come up; and it shall be, that the man who killeth him, the king will enrich him with great riches, and will give him his daughter, and make his father’s house free in Israel.’",
+    "original": "וַיֹּ֣אמֶר׀ אִ֣ישׁ יִשְׂרָאֵ֗ל הַרְּאִיתֶם֙ הָאִ֤ישׁ הָֽעֹלֶה֙ הַזֶּ֔ה כִּ֛י לְחָרֵ֥ף אֶת־יִשְׂרָאֵ֖ל עֹלֶ֑ה וְֽ֠הָיָ֠ה הָאִ֨ישׁ אֲשֶׁר־יַכֶּ֜נּוּ יַעְשְׁרֶ֥נּוּ הַמֶּ֣לֶךְ׀ עֹ֣שֶׁר גָּד֗וֹל וְאֶת־בִּתּוֹ֙ יִתֶּן־ל֔וֹ וְאֵת֙ בֵּ֣ית אָבִ֔יו יַעֲשֶׂ֥ה חׇפְשִׁ֖י בְּיִשְׂרָאֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:31-40": {
+  "lines": [
+   {
+    "n": "17:31",
+    "text": "And when the words were heard which David spoke, they rehearsed them before Saul; and he was taken to him.",
+    "original": "וַיִּשָּֽׁמְעוּ֙ הַדְּבָרִ֔ים אֲשֶׁ֖ר דִּבֶּ֣ר דָּוִ֑ד וַיַּגִּ֥דוּ לִפְנֵֽי־שָׁא֖וּל וַיִּקָּחֵֽהוּ׃"
+   },
+   {
+    "n": "17:32",
+    "text": "And David said to Saul: ‘Let no man’s heart fail within him; thy servant will go and fight with this Philistine.’",
+    "original": "וַיֹּ֤אמֶר דָּוִד֙ אֶל־שָׁא֔וּל אַל־יִפֹּ֥ל לֵב־אָדָ֖ם עָלָ֑יו עַבְדְּךָ֣ יֵלֵ֔ךְ וְנִלְחַ֖ם עִם־הַפְּלִשְׁתִּ֥י הַזֶּֽה׃"
+   },
+   {
+    "n": "17:33",
+    "text": "And Saul said to David: ‘Thou art not able to go against this Philistine to fight with him; for thou art but a youth, and he a man of war from his youth.’",
+    "original": "וַיֹּ֨אמֶר שָׁא֜וּל אֶל־דָּוִ֗ד לֹ֤א תוּכַל֙ לָלֶ֙כֶת֙ אֶל־הַפְּלִשְׁתִּ֣י הַזֶּ֔ה לְהִלָּחֵ֖ם עִמּ֑וֹ כִּֽי־נַ֣עַר אַ֔תָּה וְה֛וּא אִ֥ישׁ מִלְחָמָ֖ה מִנְּעֻרָֽיו׃"
+   },
+   {
+    "n": "17:34",
+    "text": "And David said unto Saul: ‘Thy servant kept his father’s sheep; and when there came a lion, or a bear, and took a lamb out of the flock,",
+    "original": "וַיֹּ֤אמֶר דָּוִד֙ אֶל־שָׁא֔וּל רֹעֶ֨ה הָיָ֧ה עַבְדְּךָ֛ לְאָבִ֖יו בַּצֹּ֑אן וּבָ֤א הָאֲרִי֙ וְאֶת־הַדּ֔וֹב וְנָשָׂ֥א שֶׂ֖ה מֵהָעֵֽדֶר׃"
+   },
+   {
+    "n": "17:35",
+    "text": "I went out after him, and smote him, and delivered it out of his mouth; and when he arose against me, I caught him by his beard, and smote him, and slew him.",
+    "original": "וְיָצָ֧אתִי אַחֲרָ֛יו וְהִכִּתִ֖יו וְהִצַּ֣לְתִּי מִפִּ֑יו וַיָּ֣קׇם עָלַ֔י וְהֶחֱזַ֙קְתִּי֙ בִּזְקָנ֔וֹ וְהִכִּתִ֖יו וַהֲמִיתִּֽיו׃"
+   },
+   {
+    "n": "17:36",
+    "text": "Thy servant smote both the lion and the bear; and this uncircumcised Philistine shall be as one of them, seeing he hath taunted the armies of the living God.’",
+    "original": "גַּ֧ם אֶֽת־הָאֲרִ֛י גַּם־הַדֹּ֖ב הִכָּ֣ה עַבְדֶּ֑ךָ וְֽ֠הָיָ֠ה הַפְּלִשְׁתִּ֨י הֶעָרֵ֤ל הַזֶּה֙ כְּאַחַ֣ד מֵהֶ֔ם כִּ֣י חֵרֵ֔ף מַעַרְכֹ֖ת אֱלֹהִ֥ים חַיִּֽים׃"
+   },
+   {
+    "n": "17:37",
+    "text": "And David said: ‘The LORD that delivered me out of the paw of the lion, and out of the paw of the bear, He will deliver me out of the hand of this Philistine.’ And Saul said unto David: ‘Go, and the LORD shall be with thee.’",
+    "original": "וַיֹּ֘אמֶר֮ דָּוִד֒ יְהֹוָ֗ה אֲשֶׁ֨ר הִצִּלַ֜נִי מִיַּ֤ד הָֽאֲרִי֙ וּמִיַּ֣ד הַדֹּ֔ב ה֣וּא יַצִּילֵ֔נִי מִיַּ֥ד הַפְּלִשְׁתִּ֖י הַזֶּ֑ה וַיֹּ֨אמֶר שָׁא֤וּל אֶל־דָּוִד֙ לֵ֔ךְ וַיהֹוָ֖ה יִהְיֶ֥ה עִמָּֽךְ׃"
+   },
+   {
+    "n": "17:38",
+    "text": "And Saul clad David with his apparel, and he put a helmet of brass upon his head, and he clad him with a coat of mail.",
+    "original": "וַיַּלְבֵּ֨שׁ שָׁא֤וּל אֶת־דָּוִד֙ מַדָּ֔יו וְנָתַ֛ן ק֥וֹבַע נְחֹ֖שֶׁת עַל־רֹאשׁ֑וֹ וַיַּלְבֵּ֥שׁ אֹת֖וֹ שִׁרְיֽוֹן׃"
+   },
+   {
+    "n": "17:39",
+    "text": "And David girded his sword upon his apparel, and he essayed to go, [but could not]; for he had not tried it. And David said unto Saul: ‘I cannot go with these; for I have not tried them.’ And David put them off him.",
+    "original": "וַיַּחְגֹּ֣ר דָּוִ֣ד אֶת־חַ֠רְבּ֠וֹ מֵעַ֨ל לְמַדָּ֜יו וַיֹּ֣אֶל לָלֶ֘כֶת֮ כִּ֣י לֹֽא־נִסָּה֒ וַיֹּ֨אמֶר דָּוִ֜ד אֶל־שָׁא֗וּל לֹ֥א אוּכַ֛ל לָלֶ֥כֶת בָּאֵ֖לֶּה כִּ֣י לֹ֣א נִסִּ֑יתִי וַיְסִרֵ֥ם דָּוִ֖ד מֵעָלָֽיו׃"
+   },
+   {
+    "n": "17:40",
+    "text": "And he took his staff in his hand, and chose him five smooth stones out of the brook, and put them in the shepherd’s bag which he had, even in his scrip; and his sling was in his hand; and he drew near to the Philistine.",
+    "original": "וַיִּקַּ֨ח מַקְל֜וֹ בְּיָד֗וֹ וַיִּבְחַר־ל֣וֹ חֲמִשָּׁ֣ה חַלֻּקֵֽי־אֲבָנִ֣ים׀מִן־הַנַּ֡חַל וַיָּ֣שֶׂם אֹ֠תָ֠ם בִּכְלִ֨י הָרֹעִ֧ים אֲשֶׁר־ל֛וֹ וּבַיַּלְק֖וּט וְקַלְע֣וֹ בְיָד֑וֹ וַיִּגַּ֖שׁ אֶל־הַפְּלִשְׁתִּֽי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:38": {
+  "lines": [
+   {
+    "n": "17:38",
+    "text": "And Saul clad David with his apparel, and he put a helmet of brass upon his head, and he clad him with a coat of mail.",
+    "original": "וַיַּלְבֵּ֨שׁ שָׁא֤וּל אֶת־דָּוִד֙ מַדָּ֔יו וְנָתַ֛ן ק֥וֹבַע נְחֹ֖שֶׁת עַל־רֹאשׁ֑וֹ וַיַּלְבֵּ֥שׁ אֹת֖וֹ שִׁרְיֽוֹן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:38-39": {
+  "lines": [
+   {
+    "n": "17:38",
+    "text": "And Saul clad David with his apparel, and he put a helmet of brass upon his head, and he clad him with a coat of mail.",
+    "original": "וַיַּלְבֵּ֨שׁ שָׁא֤וּל אֶת־דָּוִד֙ מַדָּ֔יו וְנָתַ֛ן ק֥וֹבַע נְחֹ֖שֶׁת עַל־רֹאשׁ֑וֹ וַיַּלְבֵּ֥שׁ אֹת֖וֹ שִׁרְיֽוֹן׃"
+   },
+   {
+    "n": "17:39",
+    "text": "And David girded his sword upon his apparel, and he essayed to go, [but could not]; for he had not tried it. And David said unto Saul: ‘I cannot go with these; for I have not tried them.’ And David put them off him.",
+    "original": "וַיַּחְגֹּ֣ר דָּוִ֣ד אֶת־חַ֠רְבּ֠וֹ מֵעַ֨ל לְמַדָּ֜יו וַיֹּ֣אֶל לָלֶ֘כֶת֮ כִּ֣י לֹֽא־נִסָּה֒ וַיֹּ֨אמֶר דָּוִ֜ד אֶל־שָׁא֗וּל לֹ֥א אוּכַ֛ל לָלֶ֥כֶת בָּאֵ֖לֶּה כִּ֣י לֹ֣א נִסִּ֑יתִי וַיְסִרֵ֥ם דָּוִ֖ד מֵעָלָֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:4": {
+  "lines": [
+   {
+    "n": "17:4",
+    "text": "And there went out a champion from the camp of the Philistines, named Goliath, of Gath, whose height was six cubits and a span.",
+    "original": "וַיֵּצֵ֤א אִֽישׁ־הַבֵּנַ֙יִם֙ מִמַּחֲנ֣וֹת פְּלִשְׁתִּ֔ים גׇּלְיָ֥ת שְׁמ֖וֹ מִגַּ֑ת גׇּבְה֕וֹ שֵׁ֥שׁ אַמּ֖וֹת וָזָֽרֶת׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:41-51": {
+  "lines": [
+   {
+    "n": "17:41",
+    "text": "And the Philistine came nearer and nearer unto David; and the man that bore the shield went before him.",
+    "original": "וַיֵּ֙לֶךְ֙ הַפְּלִשְׁתִּ֔י הֹלֵ֥ךְ וְקָרֵ֖ב אֶל־דָּוִ֑ד וְהָאִ֛ישׁ נֹשֵׂ֥א הַצִּנָּ֖ה לְפָנָֽיו׃"
+   },
+   {
+    "n": "17:42",
+    "text": "And when the Philistine looked about, and saw David, he disdained him; for he was but a youth, and ruddy, and withal of a fair countenance.",
+    "original": "וַיַּבֵּ֧ט הַפְּלִשְׁתִּ֛י וַיִּרְאֶ֥ה אֶת־דָּוִ֖ד וַיִּבְזֵ֑הוּ כִּֽי־הָיָ֣ה נַ֔עַר וְאַדְמֹנִ֖י עִם־יְפֵ֥ה מַרְאֶֽה׃"
+   },
+   {
+    "n": "17:43",
+    "text": "And the Philistine said unto David: ‘Am I a dog, that thou comest to me with staves?’ And the Philistine cursed David by his god.",
+    "original": "וַיֹּ֤אמֶר הַפְּלִשְׁתִּי֙ אֶל־דָּוִ֔ד הֲכֶ֣לֶב אָנֹ֔כִי כִּֽי־אַתָּ֥ה בָֽא־אֵלַ֖י בַּמַּקְל֑וֹת וַיְקַלֵּ֧ל הַפְּלִשְׁתִּ֛י אֶת־דָּוִ֖ד בֵּאלֹהָֽיו׃"
+   },
+   {
+    "n": "17:44",
+    "text": "And the Philistine said to David: ‘Come to me, and I will give thy flesh unto the fowls of the air, and to the beasts of the field.’",
+    "original": "וַיֹּ֥אמֶר הַפְּלִשְׁתִּ֖י אֶל־דָּוִ֑ד לְכָ֣ה אֵלַ֔י וְאֶתְּנָה֙ אֶת־בְּשָׂ֣רְךָ֔ לְע֥וֹף הַשָּׁמַ֖יִם וּלְבֶהֱמַ֥ת הַשָּׂדֶֽה׃"
+   },
+   {
+    "n": "17:45",
+    "text": "Then said David to the Philistine: ‘Thou comest to me with a sword, and with a spear, and with a javelin; but I come to thee in the name of the LORD of hosts, the God of the armies of Israel, whom thou hast taunted.",
+    "original": "וַיֹּ֤אמֶר דָּוִד֙ אֶל־הַפְּלִשְׁתִּ֔י אַתָּה֙ בָּ֣א אֵלַ֔י בְּחֶ֖רֶב וּבַחֲנִ֣ית וּבְכִיד֑וֹן וְאָנֹכִ֣י בָֽא־אֵלֶ֗יךָ בְּשֵׁם֙ יְהֹוָ֣ה צְבָא֔וֹת אֱלֹהֵ֛י מַעַרְכ֥וֹת יִשְׂרָאֵ֖ל אֲשֶׁ֥ר חֵרַֽפְתָּ׃"
+   },
+   {
+    "n": "17:46",
+    "text": "This day will the LORD deliver thee into my hand; and I will smite thee, and take thy head from off thee; and I will give the carcasses of the host of the Philistines this day unto the fowls of the air, and to the wild beasts of the earth; that all the earth may know that there is a God in Israel;",
+    "original": "הַיּ֣וֹם הַזֶּ֡ה יְסַגֶּרְךָ֩ יְהֹוָ֨ה בְּיָדִ֜י וְהִכִּיתִ֗ךָ וַהֲסִרֹתִ֤י אֶת־רֹֽאשְׁךָ֙ מֵעָלֶ֔יךָ וְנָ֨תַתִּ֜י פֶּ֣גֶר מַחֲנֵ֤ה פְלִשְׁתִּים֙ הַיּ֣וֹם הַזֶּ֔ה לְע֥וֹף הַשָּׁמַ֖יִם וּלְחַיַּ֣ת הָאָ֑רֶץ וְיֵֽדְעוּ֙ כׇּל־הָאָ֔רֶץ כִּ֛י יֵ֥שׁ אֱלֹהִ֖ים לְיִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "17:47",
+    "text": "and that all this assembly may know that the LORD saveth not with sword and spear; for the battle is the LORD’S, and He will give you into our hand.’",
+    "original": "וְיֵֽדְעוּ֙ כׇּל־הַקָּהָ֣ל הַזֶּ֔ה כִּי־לֹ֛א בְּחֶ֥רֶב וּבַחֲנִ֖ית יְהוֹשִׁ֣יעַ יְהֹוָ֑ה כִּ֤י לַֽיהֹוָה֙ הַמִּלְחָמָ֔ה וְנָתַ֥ן אֶתְכֶ֖ם בְּיָדֵֽנוּ׃"
+   },
+   {
+    "n": "17:48",
+    "text": "And it came to pass, when the Philistine arose, and came and drew nigh to meet David, that David hastened, and ran toward the army to meet the Philistine.",
+    "original": "וְהָיָה֙ כִּי־קָ֣ם הַפְּלִשְׁתִּ֔י וַיֵּ֥לֶךְ וַיִּקְרַ֖ב לִקְרַ֣את דָּוִ֑ד וַיְמַהֵ֣ר דָּוִ֔ד וַיָּ֥רׇץ הַמַּעֲרָכָ֖ה לִקְרַ֥את הַפְּלִשְׁתִּֽי׃"
+   },
+   {
+    "n": "17:49",
+    "text": "And David put his hand in his bag, and took thence a stone, and slung it, and smote the Philistine in his forehead; and the stone sank into his forehead, and he fell upon his face to the earth.",
+    "original": "וַיִּשְׁלַח֩ דָּוִ֨ד אֶת־יָד֜וֹ אֶל־הַכֶּ֗לִי וַיִּקַּ֨ח מִשָּׁ֥ם אֶ֙בֶן֙ וַיְקַלַּ֔ע וַיַּ֥ךְ אֶת־הַפְּלִשְׁתִּ֖י אֶל־מִצְח֑וֹ וַתִּטְבַּ֤ע הָאֶ֙בֶן֙ בְּמִצְח֔וֹ וַיִּפֹּ֥ל עַל־פָּנָ֖יו אָֽרְצָה׃"
+   },
+   {
+    "n": "17:50",
+    "text": "So David prevailed over the Philistine with a sling and with a stone, and smote the Philistine, and slew him; but there was no sword in the hand of David.",
+    "original": "וַיֶּחֱזַ֨ק דָּוִ֤ד מִן־הַפְּלִשְׁתִּי֙ בַּקֶּ֣לַע וּבָאֶ֔בֶן וַיַּ֥ךְ אֶת־הַפְּלִשְׁתִּ֖י וַיְמִתֵ֑הוּ וְחֶ֖רֶב אֵ֥ין בְּיַד־דָּוִֽד׃"
+   },
+   {
+    "n": "17:51",
+    "text": "And David ran, and stood over the Philistine, and took his sword, and drew it out of the sheath thereof, and slew him, and cut off his head therewith. And when the Philistines saw that their mighty man was dead, they fled.",
+    "original": "וַיָּ֣רׇץ דָּ֠וִ֠ד וַיַּעֲמֹ֨ד אֶל־הַפְּלִשְׁתִּ֜י וַיִּקַּ֣ח אֶת־חַ֠רְבּ֠וֹ וַֽיִּשְׁלְפָ֤הּ מִתַּעְרָהּ֙ וַיְמֹ֣תְתֵ֔הוּ וַיִּכְרׇת־בָּ֖הּ אֶת־רֹאשׁ֑וֹ וַיִּרְא֧וּ הַפְּלִשְׁתִּ֛ים כִּי־מֵ֥ת גִּבּוֹרָ֖ם וַיָּנֻֽסוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:45-47": {
+  "lines": [
+   {
+    "n": "17:45",
+    "text": "Then said David to the Philistine: ‘Thou comest to me with a sword, and with a spear, and with a javelin; but I come to thee in the name of the LORD of hosts, the God of the armies of Israel, whom thou hast taunted.",
+    "original": "וַיֹּ֤אמֶר דָּוִד֙ אֶל־הַפְּלִשְׁתִּ֔י אַתָּה֙ בָּ֣א אֵלַ֔י בְּחֶ֖רֶב וּבַחֲנִ֣ית וּבְכִיד֑וֹן וְאָנֹכִ֣י בָֽא־אֵלֶ֗יךָ בְּשֵׁם֙ יְהֹוָ֣ה צְבָא֔וֹת אֱלֹהֵ֛י מַעַרְכ֥וֹת יִשְׂרָאֵ֖ל אֲשֶׁ֥ר חֵרַֽפְתָּ׃"
+   },
+   {
+    "n": "17:46",
+    "text": "This day will the LORD deliver thee into my hand; and I will smite thee, and take thy head from off thee; and I will give the carcasses of the host of the Philistines this day unto the fowls of the air, and to the wild beasts of the earth; that all the earth may know that there is a God in Israel;",
+    "original": "הַיּ֣וֹם הַזֶּ֡ה יְסַגֶּרְךָ֩ יְהֹוָ֨ה בְּיָדִ֜י וְהִכִּיתִ֗ךָ וַהֲסִרֹתִ֤י אֶת־רֹֽאשְׁךָ֙ מֵעָלֶ֔יךָ וְנָ֨תַתִּ֜י פֶּ֣גֶר מַחֲנֵ֤ה פְלִשְׁתִּים֙ הַיּ֣וֹם הַזֶּ֔ה לְע֥וֹף הַשָּׁמַ֖יִם וּלְחַיַּ֣ת הָאָ֑רֶץ וְיֵֽדְעוּ֙ כׇּל־הָאָ֔רֶץ כִּ֛י יֵ֥שׁ אֱלֹהִ֖ים לְיִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "17:47",
+    "text": "and that all this assembly may know that the LORD saveth not with sword and spear; for the battle is the LORD’S, and He will give you into our hand.’",
+    "original": "וְיֵֽדְעוּ֙ כׇּל־הַקָּהָ֣ל הַזֶּ֔ה כִּי־לֹ֛א בְּחֶ֥רֶב וּבַחֲנִ֖ית יְהוֹשִׁ֣יעַ יְהֹוָ֑ה כִּ֤י לַֽיהֹוָה֙ הַמִּלְחָמָ֔ה וְנָתַ֥ן אֶתְכֶ֖ם בְּיָדֵֽנוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:47": {
+  "lines": [
+   {
+    "n": "17:47",
+    "text": "and that all this assembly may know that the LORD saveth not with sword and spear; for the battle is the LORD’S, and He will give you into our hand.’",
+    "original": "וְיֵֽדְעוּ֙ כׇּל־הַקָּהָ֣ל הַזֶּ֔ה כִּי־לֹ֛א בְּחֶ֥רֶב וּבַחֲנִ֖ית יְהוֹשִׁ֣יעַ יְהֹוָ֑ה כִּ֤י לַֽיהֹוָה֙ הַמִּלְחָמָ֔ה וְנָתַ֥ן אֶתְכֶ֖ם בְּיָדֵֽנוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:49-51": {
+  "lines": [
+   {
+    "n": "17:49",
+    "text": "And David put his hand in his bag, and took thence a stone, and slung it, and smote the Philistine in his forehead; and the stone sank into his forehead, and he fell upon his face to the earth.",
+    "original": "וַיִּשְׁלַח֩ דָּוִ֨ד אֶת־יָד֜וֹ אֶל־הַכֶּ֗לִי וַיִּקַּ֨ח מִשָּׁ֥ם אֶ֙בֶן֙ וַיְקַלַּ֔ע וַיַּ֥ךְ אֶת־הַפְּלִשְׁתִּ֖י אֶל־מִצְח֑וֹ וַתִּטְבַּ֤ע הָאֶ֙בֶן֙ בְּמִצְח֔וֹ וַיִּפֹּ֥ל עַל־פָּנָ֖יו אָֽרְצָה׃"
+   },
+   {
+    "n": "17:50",
+    "text": "So David prevailed over the Philistine with a sling and with a stone, and smote the Philistine, and slew him; but there was no sword in the hand of David.",
+    "original": "וַיֶּחֱזַ֨ק דָּוִ֤ד מִן־הַפְּלִשְׁתִּי֙ בַּקֶּ֣לַע וּבָאֶ֔בֶן וַיַּ֥ךְ אֶת־הַפְּלִשְׁתִּ֖י וַיְמִתֵ֑הוּ וְחֶ֖רֶב אֵ֥ין בְּיַד־דָּוִֽד׃"
+   },
+   {
+    "n": "17:51",
+    "text": "And David ran, and stood over the Philistine, and took his sword, and drew it out of the sheath thereof, and slew him, and cut off his head therewith. And when the Philistines saw that their mighty man was dead, they fled.",
+    "original": "וַיָּ֣רׇץ דָּ֠וִ֠ד וַיַּעֲמֹ֨ד אֶל־הַפְּלִשְׁתִּ֜י וַיִּקַּ֣ח אֶת־חַ֠רְבּ֠וֹ וַֽיִּשְׁלְפָ֤הּ מִתַּעְרָהּ֙ וַיְמֹ֣תְתֵ֔הוּ וַיִּכְרׇת־בָּ֖הּ אֶת־רֹאשׁ֑וֹ וַיִּרְא֧וּ הַפְּלִשְׁתִּ֛ים כִּי־מֵ֥ת גִּבּוֹרָ֖ם וַיָּנֻֽסוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:5-7": {
+  "lines": [
+   {
+    "n": "17:5",
+    "text": "And he had a helmet of brass upon his head, and he was clad with a coat of mail; and the weight of the coat was five thousand shekels of brass.",
+    "original": "וְכ֤וֹבַע נְחֹ֙שֶׁת֙ עַל־רֹאשׁ֔וֹ וְשִׁרְי֥וֹן קַשְׂקַשִּׂ֖ים ה֣וּא לָב֑וּשׁ וּמִשְׁקַל֙ הַשִּׁרְי֔וֹן חֲמֵשֶׁת־אֲלָפִ֥ים שְׁקָלִ֖ים נְחֹֽשֶׁת׃"
+   },
+   {
+    "n": "17:6",
+    "text": "And he had greaves of brass upon his legs, and a javelin of brass between his shoulders.",
+    "original": "וּמִצְחַ֥ת נְחֹ֖שֶׁת עַל־רַגְלָ֑יו וְכִיד֥וֹן נְחֹ֖שֶׁת בֵּ֥ין כְּתֵפָֽיו׃"
+   },
+   {
+    "n": "17:7",
+    "text": "And the shaft of his spear was like a weaver’s beam; and his spear’s head weighed six hundred shekels of iron; and his shield-bearer went before him.",
+    "original": "(וחץ) [וְעֵ֣ץ] חֲנִית֗וֹ כִּמְנוֹר֙ אֹֽרְגִ֔ים וְלַהֶ֣בֶת חֲנִית֔וֹ שֵׁשׁ־מֵא֥וֹת שְׁקָלִ֖ים בַּרְזֶ֑ל וְנֹשֵׂ֥א הַצִּנָּ֖ה הֹלֵ֥ךְ לְפָנָֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:52-58": {
+  "lines": [
+   {
+    "n": "17:52",
+    "text": "And the men of Israel and of Judah arose, and shouted, and pursued the Philistines, until thou comest to Gai, and to the gates of Ekron. And the wounded of the Philistines fell down by the way to Shaaraim, even unto Gath, and unto Ekron.",
+    "original": "וַיָּקֻ֣מוּ אַנְשֵׁי֩ יִשְׂרָאֵ֨ל וִיהוּדָ֜ה וַיָּרִ֗עוּ וַֽיִּרְדְּפוּ֙ אֶת־הַפְּלִשְׁתִּ֔ים עַד־בּוֹאֲךָ֣ גַ֔יְא וְעַ֖ד שַׁעֲרֵ֣י עֶקְר֑וֹן וַֽיִּפְּל֞וּ חַֽלְלֵ֤י פְלִשְׁתִּים֙ בְּדֶ֣רֶךְ שַׁעֲרַ֔יִם וְעַד־גַּ֖ת וְעַד־עֶקְרֽוֹן׃"
+   },
+   {
+    "n": "17:53",
+    "text": "And the children of Israel returned from chasing after the Philistines, and they spoiled their camp.",
+    "original": "וַיָּשֻׁ֙בוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל מִדְּלֹ֖ק אַחֲרֵ֣י פְלִשְׁתִּ֑ים וַיָּשֹׁ֖סּוּ אֶת־מַחֲנֵיהֶֽם׃"
+   },
+   {
+    "n": "17:54",
+    "text": "And David took the head of the philistine, and brought it to Jerusalem; but he put his armour in his tent.",
+    "original": "וַיִּקַּ֤ח דָּוִד֙ אֶת־רֹ֣אשׁ הַפְּלִשְׁתִּ֔י וַיְבִאֵ֖הוּ יְרוּשָׁלָ֑͏ִם וְאֶת־כֵּלָ֖יו שָׂ֥ם בְּאׇהֳלֽוֹ׃"
+   },
+   {
+    "n": "17:55",
+    "text": "And when Saul saw David go forth against the Philistine, he said unto Abner, the captain of the host: ‘Abner, whose son is this youth?’ And Abner said: ‘As thy soul liveth, O king, I cannot tell.’",
+    "original": "וְכִרְא֨וֹת שָׁא֜וּל אֶת־דָּוִ֗ד יֹצֵא֙ לִקְרַ֣את הַפְּלִשְׁתִּ֔י אָמַ֗ר אֶל־אַבְנֵר֙ שַׂ֣ר הַצָּבָ֔א בֶּן־מִי־זֶ֥ה הַנַּ֖עַר אַבְנֵ֑ר וַיֹּ֣אמֶר אַבְנֵ֔ר חֵֽי־נַפְשְׁךָ֥ הַמֶּ֖לֶךְ אִם־יָדָֽעְתִּי׃"
+   },
+   {
+    "n": "17:56",
+    "text": "And the king said: ‘Inquire thou whose son the stripling is.’",
+    "original": "וַיֹּ֖אמֶר הַמֶּ֑לֶךְ שְׁאַ֣ל אַתָּ֔ה בֶּן־מִי־זֶ֖ה הָעָֽלֶם׃"
+   },
+   {
+    "n": "17:57",
+    "text": "And as David returned from the slaughter of the Philistine, Abner took him, and brought him before Saul with the head of the Philistine in his hand.",
+    "original": "וּכְשׁ֣וּב דָּוִ֗ד מֵֽהַכּוֹת֙ אֶת־הַפְּלִשְׁתִּ֔י וַיִּקַּ֤ח אֹתוֹ֙ אַבְנֵ֔ר וַיְבִאֵ֖הוּ לִפְנֵ֣י שָׁא֑וּל וְרֹ֥אשׁ הַפְּלִשְׁתִּ֖י בְּיָדֽוֹ׃"
+   },
+   {
+    "n": "17:58",
+    "text": "And Saul said to him: ‘Whose son art thou, thou young man?’ And David answered: ‘I am the son of thy servant Jesse the Beth-lehemite.’",
+    "original": "וַיֹּ֤אמֶר אֵלָיו֙ שָׁא֔וּל בֶּן־מִ֥י אַתָּ֖ה הַנָּ֑עַר וַיֹּ֣אמֶר דָּוִ֔ד בֶּֽן־עַבְדְּךָ֥ יִשַׁ֖י בֵּ֥ית הַלַּחְמִֽי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:54": {
+  "lines": [
+   {
+    "n": "17:54",
+    "text": "And David took the head of the philistine, and brought it to Jerusalem; but he put his armour in his tent.",
+    "original": "וַיִּקַּ֤ח דָּוִד֙ אֶת־רֹ֣אשׁ הַפְּלִשְׁתִּ֔י וַיְבִאֵ֖הוּ יְרוּשָׁלָ֑͏ִם וְאֶת־כֵּלָ֖יו שָׂ֥ם בְּאׇהֳלֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 17:55-58": {
+  "lines": [
+   {
+    "n": "17:55",
+    "text": "And when Saul saw David go forth against the Philistine, he said unto Abner, the captain of the host: ‘Abner, whose son is this youth?’ And Abner said: ‘As thy soul liveth, O king, I cannot tell.’",
+    "original": "וְכִרְא֨וֹת שָׁא֜וּל אֶת־דָּוִ֗ד יֹצֵא֙ לִקְרַ֣את הַפְּלִשְׁתִּ֔י אָמַ֗ר אֶל־אַבְנֵר֙ שַׂ֣ר הַצָּבָ֔א בֶּן־מִי־זֶ֥ה הַנַּ֖עַר אַבְנֵ֑ר וַיֹּ֣אמֶר אַבְנֵ֔ר חֵֽי־נַפְשְׁךָ֥ הַמֶּ֖לֶךְ אִם־יָדָֽעְתִּי׃"
+   },
+   {
+    "n": "17:56",
+    "text": "And the king said: ‘Inquire thou whose son the stripling is.’",
+    "original": "וַיֹּ֖אמֶר הַמֶּ֑לֶךְ שְׁאַ֣ל אַתָּ֔ה בֶּן־מִי־זֶ֖ה הָעָֽלֶם׃"
+   },
+   {
+    "n": "17:57",
+    "text": "And as David returned from the slaughter of the Philistine, Abner took him, and brought him before Saul with the head of the Philistine in his hand.",
+    "original": "וּכְשׁ֣וּב דָּוִ֗ד מֵֽהַכּוֹת֙ אֶת־הַפְּלִשְׁתִּ֔י וַיִּקַּ֤ח אֹתוֹ֙ אַבְנֵ֔ר וַיְבִאֵ֖הוּ לִפְנֵ֣י שָׁא֑וּל וְרֹ֥אשׁ הַפְּלִשְׁתִּ֖י בְּיָדֽוֹ׃"
+   },
+   {
+    "n": "17:58",
+    "text": "And Saul said to him: ‘Whose son art thou, thou young man?’ And David answered: ‘I am the son of thy servant Jesse the Beth-lehemite.’",
+    "original": "וַיֹּ֤אמֶר אֵלָיו֙ שָׁא֔וּל בֶּן־מִ֥י אַתָּ֖ה הַנָּ֑עַר וַיֹּ֣אמֶר דָּוִ֔ד בֶּֽן־עַבְדְּךָ֥ יִשַׁ֖י בֵּ֥ית הַלַּחְמִֽי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 18:1-4": {
+  "lines": [
+   {
+    "n": "18:1",
+    "text": "And it came to pass, when he had made an end of speaking unto Saul, that the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul.",
+    "original": "וַיְהִ֗י כְּכַלֹּתוֹ֙ לְדַבֵּ֣ר אֶל־שָׁא֔וּל וְנֶ֙פֶשׁ֙ יְה֣וֹנָתָ֔ן נִקְשְׁרָ֖ה בְּנֶ֣פֶשׁ דָּוִ֑ד (ויאהבו) [וַיֶּֽאֱהָבֵ֥הוּ] יְהוֹנָתָ֖ן כְּנַפְשֽׁוֹ׃"
+   },
+   {
+    "n": "18:2",
+    "text": "And Saul took him that day, and would let him go no more home to his father’s house.",
+    "original": "וַיִּקָּחֵ֥הוּ שָׁא֖וּל בַּיּ֣וֹם הַה֑וּא וְלֹ֣א נְתָנ֔וֹ לָשׁ֖וּב בֵּ֥ית אָבִֽיו׃"
+   },
+   {
+    "n": "18:3",
+    "text": "Then Jonathan made a covenant with David, because he loved him as his own soul.",
+    "original": "וַיִּכְרֹ֧ת יְהוֹנָתָ֛ן וְדָוִ֖ד בְּרִ֑ית בְּאַהֲבָת֥וֹ אֹת֖וֹ כְּנַפְשֽׁוֹ׃"
+   },
+   {
+    "n": "18:4",
+    "text": "And Jonathan stripped himself of the robe that was upon him, and gave it to David, and his apparel, even to his sword, and to his bow, and to his girdle.",
+    "original": "וַיִּתְפַּשֵּׁ֣ט יְהוֹנָתָ֗ן אֶֽת־הַמְּעִיל֙ אֲשֶׁ֣ר עָלָ֔יו וַֽיִּתְּנֵ֖הוּ לְדָוִ֑ד וּמַדָּ֕יו וְעַד־חַרְבּ֥וֹ וְעַד־קַשְׁתּ֖וֹ וְעַד־חֲגֹרֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 18:10-12": {
+  "lines": [
+   {
+    "n": "18:10",
+    "text": "And it came to pass on the morrow, that an evil spirit from God came mightily upon Saul, and he raved in the midst of the house; and David played with his hand, as he did day by day; and Saul had his spear in his hand.",
+    "original": "וַיְהִ֣י מִֽמׇּחֳרָ֗ת וַתִּצְלַ֣ח ר֩וּחַ֩ אֱלֹהִ֨ים׀רָעָ֤ה׀אֶל־שָׁאוּל֙ וַיִּתְנַבֵּ֣א בְתוֹךְ־הַבַּ֔יִת וְדָוִ֛ד מְנַגֵּ֥ן בְּיָד֖וֹ כְּי֣וֹם׀בְּי֑וֹם וְהַחֲנִ֖ית בְּיַד־שָׁאֽוּל׃"
+   },
+   {
+    "n": "18:11",
+    "text": "And Saul cast the spear; for he said: ‘I will smite David even to the wall.’ And David stepped aside out of his presence twice.",
+    "original": "וַיָּ֤טֶל שָׁאוּל֙ אֶֽת־הַחֲנִ֔ית וַיֹּ֕אמֶר אַכֶּ֥ה בְדָוִ֖ד וּבַקִּ֑יר וַיִּסֹּ֥ב דָּוִ֛ד מִפָּנָ֖יו פַּעֲמָֽיִם׃"
+   },
+   {
+    "n": "18:12",
+    "text": "And Saul was afraid of David, because the LORD was with him, and was departed from Saul.",
+    "original": "וַיִּרָ֥א שָׁא֖וּל מִלִּפְנֵ֣י דָוִ֑ד כִּֽי־הָיָ֤ה יְהֹוָה֙ עִמּ֔וֹ וּמֵעִ֥ם שָׁא֖וּל סָֽר׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -832,6 +1612,16 @@
     "n": "18:19",
     "text": "But it came to pass at the time when Merab Saul’s daughter should have been given to David, that she was given unto Adriel the Meholathite to wife.",
     "original": "וַיְהִ֗י בְּעֵ֛ת תֵּ֛ת אֶת־מֵרַ֥ב בַּת־שָׁא֖וּל לְדָוִ֑ד וְהִ֧יא נִתְּנָ֛ה לְעַדְרִיאֵ֥ל הַמְּחֹלָתִ֖י לְאִשָּֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 18:2": {
+  "lines": [
+   {
+    "n": "18:2",
+    "text": "And Saul took him that day, and would let him go no more home to his father’s house.",
+    "original": "וַיִּקָּחֵ֥הוּ שָׁא֖וּל בַּיּ֣וֹם הַה֑וּא וְלֹ֣א נְתָנ֔וֹ לָשׁ֖וּב בֵּ֥ית אָבִֽיו׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -881,12 +1671,87 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1sam|1 Sam 18:25": {
+  "lines": [
+   {
+    "n": "18:25",
+    "text": "And Saul said: ‘Thus shall ye say to David: The king desireth not any dowry, but a hundred foreskins of the Philistines, to be avenged of the king’s enemies.’ For Saul thought to make David fall by the hand of the Philistines.",
+    "original": "וַיֹּ֨אמֶר שָׁא֜וּל כֹּה־תֹאמְר֣וּ לְדָוִ֗ד אֵֽין־חֵ֤פֶץ לַמֶּ֙לֶךְ֙ בְּמֹ֔הַר כִּ֗י בְּמֵאָה֙ עׇרְל֣וֹת פְּלִשְׁתִּ֔ים לְהִנָּקֵ֖ם בְּאֹיְבֵ֣י הַמֶּ֑לֶךְ וְשָׁא֣וּל חָשַׁ֔ב לְהַפִּ֥יל אֶת־דָּוִ֖ד בְּיַד־פְּלִשְׁתִּֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1sam|1 Sam 18:3": {
   "lines": [
    {
     "n": "18:3",
     "text": "Then Jonathan made a covenant with David, because he loved him as his own soul.",
     "original": "וַיִּכְרֹ֧ת יְהוֹנָתָ֛ן וְדָוִ֖ד בְּרִ֑ית בְּאַהֲבָת֥וֹ אֹת֖וֹ כְּנַפְשֽׁוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 18:6-9": {
+  "lines": [
+   {
+    "n": "18:6",
+    "text": "And it came to pass as they came, when David returned from the slaughter of the Philistine, that the women came out of all the cities of Israel, singing and dancing, to meet king Saul, with timbrels, with joy, and with three-stringed instruments.",
+    "original": "וַיְהִ֣י בְּבוֹאָ֗ם בְּשׁ֤וּב דָּוִד֙ מֵהַכּ֣וֹת אֶת־הַפְּלִשְׁתִּ֔י וַתֵּצֶ֨אנָה הַנָּשִׁ֜ים מִכׇּל־עָרֵ֤י יִשְׂרָאֵל֙ (לשור) [לָשִׁ֣יר] וְהַמְּחֹל֔וֹת לִקְרַ֖את שָׁא֣וּל הַמֶּ֑לֶךְ בְּתֻפִּ֥ים בְּשִׂמְחָ֖ה וּבְשָׁלִשִֽׁים׃"
+   },
+   {
+    "n": "18:7",
+    "text": "And the women sang one to another in their play, and said: Saul hath slain his thousands, And David his ten thousands.",
+    "original": "וַֽתַּעֲנֶ֛ינָה הַנָּשִׁ֥ים הַֽמְשַׂחֲק֖וֹת וַתֹּאמַ֑רְןָ הִכָּ֤ה שָׁאוּל֙ בַּאֲלָפָ֔ו וְדָוִ֖ד בְּרִבְבֹתָֽיו׃"
+   },
+   {
+    "n": "18:8",
+    "text": "And Saul was very wroth, and this saying displeased him; and he said: ‘They have ascribed unto David ten thousands, and to me they have ascribed but thousands; and all he lacketh is the kingdom! ’",
+    "original": "וַיִּ֨חַר לְשָׁא֜וּל מְאֹ֗ד וַיֵּ֤רַע בְּעֵינָיו֙ הַדָּבָ֣ר הַזֶּ֔ה וַיֹּ֗אמֶר נָתְנ֤וּ לְדָוִד֙ רְבָב֔וֹת וְלִ֥י נָתְנ֖וּ הָאֲלָפִ֑ים וְע֥וֹד ל֖וֹ אַ֥ךְ הַמְּלוּכָֽה׃"
+   },
+   {
+    "n": "18:9",
+    "text": "And Saul eyed David from that day and forward.",
+    "original": "וַיְהִ֥י שָׁא֖וּל (עון) [עוֹיֵ֣ן] אֶת־דָּוִ֑ד מֵהַיּ֥וֹם הַה֖וּא וָהָֽלְאָה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 18:7": {
+  "lines": [
+   {
+    "n": "18:7",
+    "text": "And the women sang one to another in their play, and said: Saul hath slain his thousands, And David his ten thousands.",
+    "original": "וַֽתַּעֲנֶ֛ינָה הַנָּשִׁ֥ים הַֽמְשַׂחֲק֖וֹת וַתֹּאמַ֑רְןָ הִכָּ֤ה שָׁאוּל֙ בַּאֲלָפָ֔ו וְדָוִ֖ד בְּרִבְבֹתָֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 18:7-8": {
+  "lines": [
+   {
+    "n": "18:7",
+    "text": "And the women sang one to another in their play, and said: Saul hath slain his thousands, And David his ten thousands.",
+    "original": "וַֽתַּעֲנֶ֛ינָה הַנָּשִׁ֥ים הַֽמְשַׂחֲק֖וֹת וַתֹּאמַ֑רְןָ הִכָּ֤ה שָׁאוּל֙ בַּאֲלָפָ֔ו וְדָוִ֖ד בְּרִבְבֹתָֽיו׃"
+   },
+   {
+    "n": "18:8",
+    "text": "And Saul was very wroth, and this saying displeased him; and he said: ‘They have ascribed unto David ten thousands, and to me they have ascribed but thousands; and all he lacketh is the kingdom! ’",
+    "original": "וַיִּ֨חַר לְשָׁא֜וּל מְאֹ֗ד וַיֵּ֤רַע בְּעֵינָיו֙ הַדָּבָ֣ר הַזֶּ֔ה וַיֹּ֗אמֶר נָתְנ֤וּ לְדָוִד֙ רְבָב֔וֹת וְלִ֥י נָתְנ֖וּ הָאֲלָפִ֑ים וְע֥וֹד ל֖וֹ אַ֥ךְ הַמְּלוּכָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 18:8-9": {
+  "lines": [
+   {
+    "n": "18:8",
+    "text": "And Saul was very wroth, and this saying displeased him; and he said: ‘They have ascribed unto David ten thousands, and to me they have ascribed but thousands; and all he lacketh is the kingdom! ’",
+    "original": "וַיִּ֨חַר לְשָׁא֜וּל מְאֹ֗ד וַיֵּ֤רַע בְּעֵינָיו֙ הַדָּבָ֣ר הַזֶּ֔ה וַיֹּ֗אמֶר נָתְנ֤וּ לְדָוִד֙ רְבָב֔וֹת וְלִ֥י נָתְנ֖וּ הָאֲלָפִ֑ים וְע֥וֹד ל֖וֹ אַ֥ךְ הַמְּלוּכָֽה׃"
+   },
+   {
+    "n": "18:9",
+    "text": "And Saul eyed David from that day and forward.",
+    "original": "וַיְהִ֥י שָׁא֖וּל (עון) [עוֹיֵ֣ן] אֶת־דָּוִ֑ד מֵהַיּ֥וֹם הַה֖וּא וָהָֽלְאָה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -962,6 +1827,16 @@
     "n": "25:42",
     "text": "And Abigail hastened, and arose, and rode upon an ass, with five damsels of hers that followed her; and she went after the messengers of David, and became his wife.",
     "original": "וַתְּמַהֵ֞ר וַתָּ֣קׇם אֲבִיגַ֗יִל וַתִּרְכַּב֙ עַֽל־הַחֲמ֔וֹר וְחָמֵשׁ֙ נַעֲרֹתֶ֔יהָ הַהֹלְכ֖וֹת לְרַגְלָ֑הּ וַתֵּ֗לֶךְ אַֽחֲרֵי֙ מַלְאֲכֵ֣י דָוִ֔ד וַתְּהִי־ל֖וֹ לְאִשָּֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 29:5": {
+  "lines": [
+   {
+    "n": "29:5",
+    "text": "Is not this David, of whom they sang one to another in dances, saying: Saul hath slain his thousands, And David his ten thousands?’",
+    "original": "הֲלוֹא־זֶ֣ה דָוִ֔ד אֲשֶׁ֧ר יַעֲנוּ־ל֛וֹ בַּמְּחֹל֖וֹת לֵאמֹ֑ר הִכָּ֤ה שָׁאוּל֙ בַּאֲלָפָ֔יו וְדָוִ֖ד בְּרִבְבֹתָֽו׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -1875,6 +2750,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "2sam|2 Sam 16:5-8": {
+  "lines": [
+   {
+    "n": "16:5",
+    "text": "And when king David came to Bahurim, behold, there came out thence a man of the family of the house of Saul, whose name was Shimei, the son of Gera; he came out, and kept on cursing as he came.",
+    "original": "וּבָ֛א הַמֶּ֥לֶךְ דָּוִ֖ד עַד־בַּחוּרִ֑ים וְהִנֵּ֣ה מִשָּׁם֩ אִ֨ישׁ יוֹצֵ֜א מִמִּשְׁפַּ֣חַת בֵּית־שָׁא֗וּל וּשְׁמוֹ֙ שִׁמְעִ֣י בֶן־גֵּרָ֔א יֹצֵ֥א יָצ֖וֹא וּמְקַלֵּֽל׃"
+   },
+   {
+    "n": "16:6",
+    "text": "And he cast stones at David, and at all the servants of king David; and all the people and all the mighty men were on his right hand and on his left.",
+    "original": "וַיְסַקֵּ֤ל בָּֽאֲבָנִים֙ אֶת־דָּוִ֔ד וְאֶת־כׇּל־עַבְדֵ֖י הַמֶּ֣לֶךְ דָּוִ֑ד וְכׇל־הָעָם֙ וְכׇל־הַגִּבֹּרִ֔ים מִימִינ֖וֹ וּמִשְּׂמֹאלֽוֹ׃"
+   },
+   {
+    "n": "16:7",
+    "text": "And thus said Shimei when he cursed: ‘Begone, begone, thou man of blood, and base fellow;",
+    "original": "וְכֹה־אָמַ֥ר שִׁמְעִ֖י בְּקַֽלְל֑וֹ צֵ֥א צֵ֛א אִ֥ישׁ הַדָּמִ֖ים וְאִ֥ישׁ הַבְּלִיָּֽעַל׃"
+   },
+   {
+    "n": "16:8",
+    "text": "the LORD hath returned upon thee all the blood of the house of Saul, in whose stead thou hast reigned; and the LORD hath delivered the kingdom into the hand of Absalom thy son; and, behold, thou art taken in thine own mischief, because thou art a man of blood.’",
+    "original": "הֵשִׁיב֩ עָלֶ֨יךָ יְהֹוָ֜ה כֹּ֣ל׀ דְּמֵ֣י בֵית־שָׁא֗וּל אֲשֶׁ֤ר מָלַ֙כְתָּ֙ תַּחְתָּ֔ו וַיִּתֵּ֤ן יְהֹוָה֙ אֶת־הַמְּלוּכָ֔ה בְּיַ֖ד אַבְשָׁל֣וֹם בְּנֶ֑ךָ וְהִנְּךָ֙ בְּרָ֣עָתֶ֔ךָ כִּ֛י אִ֥ישׁ דָּמִ֖ים אָֽתָּה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "2sam|2 Sam 18:14": {
   "lines": [
    {
@@ -1936,6 +2836,26 @@
     "n": "2:10",
     "text": "Ish-bosheth Saul’s son was forty years old when he began to reign over Israel, and he reigned two years. But the house of Judah followed David.",
     "original": "בֶּן־אַרְבָּעִ֨ים שָׁנָ֜ה אִֽישׁ־בֹּ֣שֶׁת בֶּן־שָׁא֗וּל בְּמׇלְכוֹ֙ עַל־יִשְׂרָאֵ֔ל וּשְׁתַּ֥יִם שָׁנִ֖ים מָלָ֑ךְ אַ֚ךְ בֵּ֣ית יְהוּדָ֔ה הָי֖וּ אַחֲרֵ֥י דָוִֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 21:19": {
+  "lines": [
+   {
+    "n": "21:19",
+    "text": "And there was again war with the Philistines at Gob; and Elhanan the son of Jaare-oregim the Beth-lehemite slew Goliath the Gittite, the staff of whose spear was like a weaver’s beam.",
+    "original": "וַתְּהִי־ע֧וֹד הַמִּלְחָמָ֛ה בְּג֖וֹב עִם־פְּלִשְׁתִּ֑ים וַיַּ֡ךְ אֶלְחָנָן֩ בֶּן־יַעְרֵ֨י אֹרְגִ֜ים בֵּ֣ית הַלַּחְמִ֗י אֵ֚ת גׇּלְיָ֣ת הַגִּתִּ֔י וְעֵ֣ץ חֲנִית֔וֹ כִּמְנ֖וֹר אֹרְגִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 21:22": {
+  "lines": [
+   {
+    "n": "21:22",
+    "text": "These four were born to the giant in Gath; and they fell by the hand of David, and by the hand of his servants.",
+    "original": "אֶת־אַרְבַּ֥עַת אֵ֛לֶּה יֻלְּד֥וּ לְהָרָפָ֖ה בְּגַ֑ת וַיִּפְּל֥וּ בְיַד־דָּוִ֖ד וּבְיַ֥ד עֲבָדָֽיו׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -2020,6 +2940,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "2sam|2 Sam 5:6-7": {
+  "lines": [
+   {
+    "n": "5:6",
+    "text": "And the king and his men went to Jerusalem against the Jebusites, the inhabitants of the land, who spoke unto David, saying: ‘Except thou take away the blind and the lame, thou shalt not come in hither’; thinking: ‘David cannot come in hither.’",
+    "original": "וַיֵּ֨לֶךְ הַמֶּ֤לֶךְ וַֽאֲנָשָׁיו֙ יְר֣וּשָׁלַ֔͏ִם אֶל־הַיְבֻסִ֖י יוֹשֵׁ֣ב הָאָ֑רֶץ וַיֹּ֨אמֶר לְדָוִ֤ד לֵאמֹר֙ לֹא־תָב֣וֹא הֵ֔נָּה כִּ֣י אִם־הֱסִֽירְךָ֗ הַעִוְרִ֤ים וְהַפִּסְחִים֙ לֵאמֹ֔ר לֹא־יָב֥וֹא דָוִ֖ד הֵֽנָּה׃"
+   },
+   {
+    "n": "5:7",
+    "text": "Nevertheless David took the stronghold of Zion; the same is the city of David.",
+    "original": "וַיִּלְכֹּ֣ד דָּוִ֔ד אֵ֖ת מְצֻדַ֣ת צִיּ֑וֹן הִ֖יא עִ֥יר דָּוִֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "2sam|2 Sam 7:16": {
+  "lines": [
+   {
+    "n": "7:16",
+    "text": "And thy house and thy kingdom shall be made sure for ever before thee; thy throne shall be established for ever.’",
+    "original": "וְנֶאְמַ֨ן בֵּיתְךָ֧ וּמַֽמְלַכְתְּךָ֛ עַד־עוֹלָ֖ם לְפָנֶ֑יךָ כִּֽסְאֲךָ֔ יִהְיֶ֥ה נָכ֖וֹן עַד־עוֹלָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "2sam|2 Sam 8:16": {
   "lines": [
    {
@@ -2044,6 +2989,19 @@
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "acts|Acts 13:22-23": {
+  "lines": [
+   {
+    "n": "13:22",
+    "text": "When he had removed him, he raised up David to be their king, to whom he also testified, ‘I have found David the son of Jesse, a man after my heart, who will do all my will.’"
+   },
+   {
+    "n": "13:23",
+    "text": "From this man’s offspring, God has brought salvation to Israel according to his promise,"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
  },
  "acts|Acts 22:3": {
   "lines": [
@@ -2654,6 +3612,16 @@
     "n": "22:7",
     "text": "thou shalt in any wise let the dam go, but the young thou mayest take unto thyself; that it may be well with thee, and that thou mayest prolong thy days.",
     "original": "שַׁלֵּ֤חַ תְּשַׁלַּח֙ אֶת־הָאֵ֔ם וְאֶת־הַבָּנִ֖ים תִּֽקַּֽח־לָ֑ךְ לְמַ֙עַן֙ יִ֣יטַב לָ֔ךְ וְהַאֲרַכְתָּ֖ יָמִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "deut|Deut 23:3": {
+  "lines": [
+   {
+    "n": "23:3",
+    "text": "An Ammonite or a Moabite shall not enter into the assembly of the LORD; even to the tenth generation shall none of them enter into the assembly of the LORD for ever;",
+    "original": "לֹֽא־יָבֹ֧א עַמּוֹנִ֛י וּמוֹאָבִ֖י בִּקְהַ֣ל יְהֹוָ֑ה גַּ֚ם דּ֣וֹר עֲשִׂירִ֔י לֹא־יָבֹ֥א לָהֶ֛ם בִּקְהַ֥ל יְהֹוָ֖ה עַד־עוֹלָֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -16563,11 +17531,37 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "hebrews|Heb 11:32-34": {
+  "lines": [
+   {
+    "n": "11:32",
+    "text": "What more shall I say? For the time would fail me if I told of Gideon, Barak, Samson, Jephthah, David, Samuel, and the prophets;"
+   },
+   {
+    "n": "11:33",
+    "text": "who, through faith subdued kingdoms, worked out righteousness, obtained promises, stopped the mouths of lions,"
+   },
+   {
+    "n": "11:34",
+    "text": "quenched the power of fire, escaped the edge of the sword, from weakness were made strong, grew mighty in war, and caused foreign armies to flee."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "hebrews|Heb 11:7": {
   "lines": [
    {
     "n": "11:7",
     "text": "By faith, Noah, being warned about things not yet seen, moved with godly fear, prepared a ship for the saving of his house, through which he condemned the world, and became heir of the righteousness which is according to faith."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "hebrews|Heb 12:1": {
+  "lines": [
+   {
+    "n": "12:1",
+    "text": "Therefore let us also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let us run with perseverance the race that is set before us,"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -16853,6 +17847,16 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "judg|Judg 20:16": {
+  "lines": [
+   {
+    "n": "20:16",
+    "text": "All this people, even seven hundred chosen men, were left-handed; every one could sling stones at a hair-breadth, and not miss.",
+    "original": "מִכֹּ֣ל׀ הָעָ֣ם הַזֶּ֗ה שְׁבַ֤ע מֵאוֹת֙ אִ֣ישׁ בָּח֔וּר אִטֵּ֖ר יַד־יְמִינ֑וֹ כׇּל־זֶ֗ה קֹלֵ֧עַ בָּאֶ֛בֶן אֶל־הַֽשַּׂעֲרָ֖ה וְלֹ֥א יַחֲטִֽא׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "judg|Judg 4:11": {
   "lines": [
    {
@@ -16874,6 +17878,31 @@
     "n": "5:5",
     "text": "The mountains quaked at the presence of the LORD, Even yon Sinai at the presence of the LORD, the God of Israel.",
     "original": "הָרִ֥ים נָזְל֖וּ מִפְּנֵ֣י יְהֹוָ֑ה זֶ֣ה סִינַ֔י מִפְּנֵ֕י יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 7:4-7": {
+  "lines": [
+   {
+    "n": "7:4",
+    "text": "And the LORD said unto Gideon: ‘The people are yet too many; bring them down unto the water, and I will try them for thee there; and it shall be, that of whom I say to thee: This shall go with thee, the same shall go with thee; and of whomsoever I say unto thee: This shall not go with thee, the same shall not go.’",
+    "original": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־גִּדְע֗וֹן עוֹד֮ הָעָ֣ם רָב֒ הוֹרֵ֤ד אוֹתָם֙ אֶל־הַמַּ֔יִם וְאֶצְרְפֶ֥נּוּ לְךָ֖ שָׁ֑ם וְהָיָ֡ה אֲשֶׁר֩ אֹמַ֨ר אֵלֶ֜יךָ זֶ֣ה׀ יֵלֵ֣ךְ אִתָּ֗ךְ ה֚וּא יֵלֵ֣ךְ אִתָּ֔ךְ וְכֹ֨ל אֲשֶׁר־אֹמַ֜ר אֵלֶ֗יךָ זֶ֚ה לֹא־יֵלֵ֣ךְ עִמָּ֔ךְ ה֖וּא לֹ֥א יֵלֵֽךְ׃"
+   },
+   {
+    "n": "7:5",
+    "text": "So he brought down the people unto the water; and the LORD said unto Gideon: ‘Everyone that lappeth of the water with his tongue, as a dog lappeth, him shalt thou set by himself; likewise every one that boweth down upon his knees to drink.’",
+    "original": "וַיּ֥וֹרֶד אֶת־הָעָ֖ם אֶל־הַמָּ֑יִם וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־גִּדְע֗וֹן כֹּ֣ל אֲשֶׁר־יָלֹק֩ בִּלְשׁוֹנ֨וֹ מִן־הַמַּ֜יִם כַּאֲשֶׁ֧ר יָלֹ֣ק הַכֶּ֗לֶב תַּצִּ֤יג אוֹתוֹ֙ לְבָ֔ד וְכֹ֛ל אֲשֶׁר־יִכְרַ֥ע עַל־בִּרְכָּ֖יו לִשְׁתּֽוֹת׃"
+   },
+   {
+    "n": "7:6",
+    "text": "And the number of them that lapped, putting their hand to their mouth, was three hundred men; but all the rest of the people bowed down upon their knees to drink water.",
+    "original": "וַיְהִ֗י מִסְפַּ֞ר הַֽמְלַקְקִ֤ים בְּיָדָם֙ אֶל־פִּיהֶ֔ם שְׁלֹ֥שׁ מֵא֖וֹת אִ֑ישׁ וְכֹל֙ יֶ֣תֶר הָעָ֔ם כָּרְע֥וּ עַל־בִּרְכֵיהֶ֖ם לִשְׁתּ֥וֹת מָֽיִם׃"
+   },
+   {
+    "n": "7:7",
+    "text": "And the LORD said unto Gideon: ‘By the three hundred men that lapped will I save you, and deliver the Midianites into thy hand; and let all the people go every man unto his place.’",
+    "original": "וַיֹּ֨אמֶר יְהֹוָ֜ה אֶל־גִּדְע֗וֹן בִּשְׁלֹשׁ֩ מֵא֨וֹת הָאִ֤ישׁ הַֽמְלַֽקְקִים֙ אוֹשִׁ֣יעַ אֶתְכֶ֔ם וְנָתַתִּ֥י אֶת־מִדְיָ֖ן בְּיָדֶ֑ךָ וְכׇ֨ל־הָעָ֔ם יֵלְכ֖וּ אִ֥ישׁ לִמְקֹמֽוֹ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -18198,6 +19227,28 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "luke|Luke 1:32-33": {
+  "lines": [
+   {
+    "n": "1:32",
+    "text": "He will be great, and will be called the Son of the Most High. The Lord God will give him the throne of his father, David,"
+   },
+   {
+    "n": "1:33",
+    "text": "and he will reign over the house of Jacob forever. There will be no end to his Kingdom.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "luke|Luke 2:4": {
+  "lines": [
+   {
+    "n": "2:4",
+    "text": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "luke|Luke 3:23": {
   "lines": [
    {
@@ -18287,6 +19338,15 @@
    {
     "n": "14:16",
     "text": "His disciples went out, and came into the city, and found things as he had said to them, and they prepared the Passover."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 1:1": {
+  "lines": [
+   {
+    "n": "1:1",
+    "text": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -18431,6 +19491,23 @@
    {
     "n": "2:20",
     "text": "“Arise and take the young child and his mother, and go into the land of Israel, for those who sought the young child’s life are dead.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 2:4-6": {
+  "lines": [
+   {
+    "n": "2:4",
+    "text": "Gathering together all the chief priests and scribes of the people, he asked them where the Christ would be born."
+   },
+   {
+    "n": "2:5",
+    "text": "They said to him, “In Bethlehem of Judea, for this is written through the prophet,"
+   },
+   {
+    "n": "2:6",
+    "text": "‘You Bethlehem, land of Judah, are in no way least among the princes of Judah: for out of you shall come a governor, who shall shepherd my people, Israel.’”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -20540,6 +21617,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "ps|Ps 91:7": {
+  "lines": [
+   {
+    "n": "91:7",
+    "text": "A thousand may fall at Thy side, And ten thousand at Thy right hand; It shall not come nigh thee.",
+    "original": "יִפֹּ֤ל מִצִּדְּךָ֨׀ אֶ֗לֶף וּרְבָבָ֥ה מִימִינֶ֑ךָ אֵ֝לֶ֗יךָ לֹ֣א יִגָּֽשׁ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "quran|Q 10:90-92": {
   "lines": [
    {
@@ -21025,6 +22112,126 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:246": {
+  "lines": [
+   {
+    "n": "2:246",
+    "text": "Bethink thee of the leaders of the Children of Israel after Moses, how they said unto a prophet whom they had: Set up for us a king and we will fight in Allah's way. He said: Would ye then refrain from fighting if fighting were prescribed for you? They said: Why should we not fight in Allah's way when we have been driven from our dwellings with our children? Yet, when fighting was prescribed for them, they turned away, all save a few of them. Allah is aware of evil-doers.",
+    "original": "أَلَمْ تَرَ إِلَى ٱلْمَلَإِ مِنۢ بَنِىٓ إِسْرَٰٓءِيلَ مِنۢ بَعْدِ مُوسَىٰٓ إِذْ قَالُوا۟ لِنَبِىٍّۢ لَّهُمُ ٱبْعَثْ لَنَا مَلِكًۭا نُّقَٰتِلْ فِى سَبِيلِ ٱللَّهِ ۖ قَالَ هَلْ عَسَيْتُمْ إِن كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ أَلَّا تُقَٰتِلُوا۟ ۖ قَالُوا۟ وَمَا لَنَآ أَلَّا نُقَٰتِلَ فِى سَبِيلِ ٱللَّهِ وَقَدْ أُخْرِجْنَا مِن دِيَٰرِنَا وَأَبْنَآئِنَا ۖ فَلَمَّا كُتِبَ عَلَيْهِمُ ٱلْقِتَالُ تَوَلَّوْا۟ إِلَّا قَلِيلًۭا مِّنْهُمْ ۗ وَٱللَّهُ عَلِيمٌۢ بِٱلظَّٰلِمِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:246-247": {
+  "lines": [
+   {
+    "n": "2:246",
+    "text": "Bethink thee of the leaders of the Children of Israel after Moses, how they said unto a prophet whom they had: Set up for us a king and we will fight in Allah's way. He said: Would ye then refrain from fighting if fighting were prescribed for you? They said: Why should we not fight in Allah's way when we have been driven from our dwellings with our children? Yet, when fighting was prescribed for them, they turned away, all save a few of them. Allah is aware of evil-doers.",
+    "original": "أَلَمْ تَرَ إِلَى ٱلْمَلَإِ مِنۢ بَنِىٓ إِسْرَٰٓءِيلَ مِنۢ بَعْدِ مُوسَىٰٓ إِذْ قَالُوا۟ لِنَبِىٍّۢ لَّهُمُ ٱبْعَثْ لَنَا مَلِكًۭا نُّقَٰتِلْ فِى سَبِيلِ ٱللَّهِ ۖ قَالَ هَلْ عَسَيْتُمْ إِن كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ أَلَّا تُقَٰتِلُوا۟ ۖ قَالُوا۟ وَمَا لَنَآ أَلَّا نُقَٰتِلَ فِى سَبِيلِ ٱللَّهِ وَقَدْ أُخْرِجْنَا مِن دِيَٰرِنَا وَأَبْنَآئِنَا ۖ فَلَمَّا كُتِبَ عَلَيْهِمُ ٱلْقِتَالُ تَوَلَّوْا۟ إِلَّا قَلِيلًۭا مِّنْهُمْ ۗ وَٱللَّهُ عَلِيمٌۢ بِٱلظَّٰلِمِينَ"
+   },
+   {
+    "n": "2:247",
+    "text": "Their Prophet said unto them: Lo! Allah hath raised up Saul to be a king for you. They said: How can he have kingdom over us when we are more deserving of the kingdom than he is, since he hath not been given wealth enough? He said: Lo! Allah hath chosen him above you, and hath increased him abundantly in wisdom and stature. Allah bestoweth His Sovereignty on whom He will. Allah is All-Embracing, All-Knowing.",
+    "original": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ٱللَّهَ قَدْ بَعَثَ لَكُمْ طَالُوتَ مَلِكًۭا ۚ قَالُوٓا۟ أَنَّىٰ يَكُونُ لَهُ ٱلْمُلْكُ عَلَيْنَا وَنَحْنُ أَحَقُّ بِٱلْمُلْكِ مِنْهُ وَلَمْ يُؤْتَ سَعَةًۭ مِّنَ ٱلْمَالِ ۚ قَالَ إِنَّ ٱللَّهَ ٱصْطَفَىٰهُ عَلَيْكُمْ وَزَادَهُۥ بَسْطَةًۭ فِى ٱلْعِلْمِ وَٱلْجِسْمِ ۖ وَٱللَّهُ يُؤْتِى مُلْكَهُۥ مَن يَشَآءُ ۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌۭ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:246-251": {
+  "lines": [
+   {
+    "n": "2:246",
+    "text": "Bethink thee of the leaders of the Children of Israel after Moses, how they said unto a prophet whom they had: Set up for us a king and we will fight in Allah's way. He said: Would ye then refrain from fighting if fighting were prescribed for you? They said: Why should we not fight in Allah's way when we have been driven from our dwellings with our children? Yet, when fighting was prescribed for them, they turned away, all save a few of them. Allah is aware of evil-doers.",
+    "original": "أَلَمْ تَرَ إِلَى ٱلْمَلَإِ مِنۢ بَنِىٓ إِسْرَٰٓءِيلَ مِنۢ بَعْدِ مُوسَىٰٓ إِذْ قَالُوا۟ لِنَبِىٍّۢ لَّهُمُ ٱبْعَثْ لَنَا مَلِكًۭا نُّقَٰتِلْ فِى سَبِيلِ ٱللَّهِ ۖ قَالَ هَلْ عَسَيْتُمْ إِن كُتِبَ عَلَيْكُمُ ٱلْقِتَالُ أَلَّا تُقَٰتِلُوا۟ ۖ قَالُوا۟ وَمَا لَنَآ أَلَّا نُقَٰتِلَ فِى سَبِيلِ ٱللَّهِ وَقَدْ أُخْرِجْنَا مِن دِيَٰرِنَا وَأَبْنَآئِنَا ۖ فَلَمَّا كُتِبَ عَلَيْهِمُ ٱلْقِتَالُ تَوَلَّوْا۟ إِلَّا قَلِيلًۭا مِّنْهُمْ ۗ وَٱللَّهُ عَلِيمٌۢ بِٱلظَّٰلِمِينَ"
+   },
+   {
+    "n": "2:247",
+    "text": "Their Prophet said unto them: Lo! Allah hath raised up Saul to be a king for you. They said: How can he have kingdom over us when we are more deserving of the kingdom than he is, since he hath not been given wealth enough? He said: Lo! Allah hath chosen him above you, and hath increased him abundantly in wisdom and stature. Allah bestoweth His Sovereignty on whom He will. Allah is All-Embracing, All-Knowing.",
+    "original": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ٱللَّهَ قَدْ بَعَثَ لَكُمْ طَالُوتَ مَلِكًۭا ۚ قَالُوٓا۟ أَنَّىٰ يَكُونُ لَهُ ٱلْمُلْكُ عَلَيْنَا وَنَحْنُ أَحَقُّ بِٱلْمُلْكِ مِنْهُ وَلَمْ يُؤْتَ سَعَةًۭ مِّنَ ٱلْمَالِ ۚ قَالَ إِنَّ ٱللَّهَ ٱصْطَفَىٰهُ عَلَيْكُمْ وَزَادَهُۥ بَسْطَةًۭ فِى ٱلْعِلْمِ وَٱلْجِسْمِ ۖ وَٱللَّهُ يُؤْتِى مُلْكَهُۥ مَن يَشَآءُ ۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌۭ"
+   },
+   {
+    "n": "2:248",
+    "text": "And their Prophet said unto them: Lo! the token of his kingdom is that there shall come unto you the ark wherein is peace of reassurance from your Lord, and a remnant of that which the house of Moses and the house of Aaron left behind, the angels bearing it. Lo! herein shall be a token for you if (in truth) ye are believers.",
+    "original": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ءَايَةَ مُلْكِهِۦٓ أَن يَأْتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٌۭ مِّن رَّبِّكُمْ وَبَقِيَّةٌۭ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحْمِلُهُ ٱلْمَلَٰٓئِكَةُ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ"
+   },
+   {
+    "n": "2:249",
+    "text": "And when Saul set out with the army, he said: Lo! Allah will try you by (the ordeal of) a river. Whosoever therefore drinketh thereof he is not of me, and whosoever tasteth it not he is of me, save him who taketh (thereof) in the hollow of his hand. But they drank thereof, all save a few of them. And after he had crossed (the river), he and those who believed with him, they said: We have no power this day against Goliath and his hosts. But those who knew that they would meet Allah exclaimed: How many a little company hath overcome a mighty host by Allah's leave! Allah is with the steadfast.",
+    "original": "فَلَمَّا فَصَلَ طَالُوتُ بِٱلْجُنُودِ قَالَ إِنَّ ٱللَّهَ مُبْتَلِيكُم بِنَهَرٍۢ فَمَن شَرِبَ مِنْهُ فَلَيْسَ مِنِّى وَمَن لَّمْ يَطْعَمْهُ فَإِنَّهُۥ مِنِّىٓ إِلَّا مَنِ ٱغْتَرَفَ غُرْفَةًۢ بِيَدِهِۦ ۚ فَشَرِبُوا۟ مِنْهُ إِلَّا قَلِيلًۭا مِّنْهُمْ ۚ فَلَمَّا جَاوَزَهُۥ هُوَ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ قَالُوا۟ لَا طَاقَةَ لَنَا ٱلْيَوْمَ بِجَالُوتَ وَجُنُودِهِۦ ۚ قَالَ ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُوا۟ ٱللَّهِ كَم مِّن فِئَةٍۢ قَلِيلَةٍ غَلَبَتْ فِئَةًۭ كَثِيرَةًۢ بِإِذْنِ ٱللَّهِ ۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ"
+   },
+   {
+    "n": "2:250",
+    "text": "And when they went into the field against Goliath and his hosts they said: Our Lord! Bestow on us endurance, make our foothold sure, and give us help against the disbelieving folk.",
+    "original": "وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ"
+   },
+   {
+    "n": "2:251",
+    "text": "So they routed them by Allah's leave and David slew Goliath; and Allah gave him the kingdom and wisdom, and taught him of that which He willeth. And if Allah had not repelled some men by others the earth would have been corrupted. But Allah is a Lord of Kindness to (His) creatures.",
+    "original": "فَهَزَمُوهُم بِإِذْنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ وَءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ وَٱلْحِكْمَةَ وَعَلَّمَهُۥ مِمَّا يَشَآءُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّفَسَدَتِ ٱلْأَرْضُ وَلَٰكِنَّ ٱللَّهَ ذُو فَضْلٍ عَلَى ٱلْعَٰلَمِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:248": {
+  "lines": [
+   {
+    "n": "2:248",
+    "text": "And their Prophet said unto them: Lo! the token of his kingdom is that there shall come unto you the ark wherein is peace of reassurance from your Lord, and a remnant of that which the house of Moses and the house of Aaron left behind, the angels bearing it. Lo! herein shall be a token for you if (in truth) ye are believers.",
+    "original": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ ءَايَةَ مُلْكِهِۦٓ أَن يَأْتِيَكُمُ ٱلتَّابُوتُ فِيهِ سَكِينَةٌۭ مِّن رَّبِّكُمْ وَبَقِيَّةٌۭ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ تَحْمِلُهُ ٱلْمَلَٰٓئِكَةُ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:249": {
+  "lines": [
+   {
+    "n": "2:249",
+    "text": "And when Saul set out with the army, he said: Lo! Allah will try you by (the ordeal of) a river. Whosoever therefore drinketh thereof he is not of me, and whosoever tasteth it not he is of me, save him who taketh (thereof) in the hollow of his hand. But they drank thereof, all save a few of them. And after he had crossed (the river), he and those who believed with him, they said: We have no power this day against Goliath and his hosts. But those who knew that they would meet Allah exclaimed: How many a little company hath overcome a mighty host by Allah's leave! Allah is with the steadfast.",
+    "original": "فَلَمَّا فَصَلَ طَالُوتُ بِٱلْجُنُودِ قَالَ إِنَّ ٱللَّهَ مُبْتَلِيكُم بِنَهَرٍۢ فَمَن شَرِبَ مِنْهُ فَلَيْسَ مِنِّى وَمَن لَّمْ يَطْعَمْهُ فَإِنَّهُۥ مِنِّىٓ إِلَّا مَنِ ٱغْتَرَفَ غُرْفَةًۢ بِيَدِهِۦ ۚ فَشَرِبُوا۟ مِنْهُ إِلَّا قَلِيلًۭا مِّنْهُمْ ۚ فَلَمَّا جَاوَزَهُۥ هُوَ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ قَالُوا۟ لَا طَاقَةَ لَنَا ٱلْيَوْمَ بِجَالُوتَ وَجُنُودِهِۦ ۚ قَالَ ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُوا۟ ٱللَّهِ كَم مِّن فِئَةٍۢ قَلِيلَةٍ غَلَبَتْ فِئَةًۭ كَثِيرَةًۢ بِإِذْنِ ٱللَّهِ ۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:249-251": {
+  "lines": [
+   {
+    "n": "2:249",
+    "text": "And when Saul set out with the army, he said: Lo! Allah will try you by (the ordeal of) a river. Whosoever therefore drinketh thereof he is not of me, and whosoever tasteth it not he is of me, save him who taketh (thereof) in the hollow of his hand. But they drank thereof, all save a few of them. And after he had crossed (the river), he and those who believed with him, they said: We have no power this day against Goliath and his hosts. But those who knew that they would meet Allah exclaimed: How many a little company hath overcome a mighty host by Allah's leave! Allah is with the steadfast.",
+    "original": "فَلَمَّا فَصَلَ طَالُوتُ بِٱلْجُنُودِ قَالَ إِنَّ ٱللَّهَ مُبْتَلِيكُم بِنَهَرٍۢ فَمَن شَرِبَ مِنْهُ فَلَيْسَ مِنِّى وَمَن لَّمْ يَطْعَمْهُ فَإِنَّهُۥ مِنِّىٓ إِلَّا مَنِ ٱغْتَرَفَ غُرْفَةًۢ بِيَدِهِۦ ۚ فَشَرِبُوا۟ مِنْهُ إِلَّا قَلِيلًۭا مِّنْهُمْ ۚ فَلَمَّا جَاوَزَهُۥ هُوَ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ قَالُوا۟ لَا طَاقَةَ لَنَا ٱلْيَوْمَ بِجَالُوتَ وَجُنُودِهِۦ ۚ قَالَ ٱلَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَٰقُوا۟ ٱللَّهِ كَم مِّن فِئَةٍۢ قَلِيلَةٍ غَلَبَتْ فِئَةًۭ كَثِيرَةًۢ بِإِذْنِ ٱللَّهِ ۗ وَٱللَّهُ مَعَ ٱلصَّٰبِرِينَ"
+   },
+   {
+    "n": "2:250",
+    "text": "And when they went into the field against Goliath and his hosts they said: Our Lord! Bestow on us endurance, make our foothold sure, and give us help against the disbelieving folk.",
+    "original": "وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ"
+   },
+   {
+    "n": "2:251",
+    "text": "So they routed them by Allah's leave and David slew Goliath; and Allah gave him the kingdom and wisdom, and taught him of that which He willeth. And if Allah had not repelled some men by others the earth would have been corrupted. But Allah is a Lord of Kindness to (His) creatures.",
+    "original": "فَهَزَمُوهُم بِإِذْنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ وَءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ وَٱلْحِكْمَةَ وَعَلَّمَهُۥ مِمَّا يَشَآءُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّفَسَدَتِ ٱلْأَرْضُ وَلَٰكِنَّ ٱللَّهَ ذُو فَضْلٍ عَلَى ٱلْعَٰلَمِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:250": {
+  "lines": [
+   {
+    "n": "2:250",
+    "text": "And when they went into the field against Goliath and his hosts they said: Our Lord! Bestow on us endurance, make our foothold sure, and give us help against the disbelieving folk.",
+    "original": "وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:251": {
+  "lines": [
+   {
+    "n": "2:251",
+    "text": "So they routed them by Allah's leave and David slew Goliath; and Allah gave him the kingdom and wisdom, and taught him of that which He willeth. And if Allah had not repelled some men by others the earth would have been corrupted. But Allah is a Lord of Kindness to (His) creatures.",
+    "original": "فَهَزَمُوهُم بِإِذْنِ ٱللَّهِ وَقَتَلَ دَاوُۥدُ جَالُوتَ وَءَاتَىٰهُ ٱللَّهُ ٱلْمُلْكَ وَٱلْحِكْمَةَ وَعَلَّمَهُۥ مِمَّا يَشَآءُ ۗ وَلَوْلَا دَفْعُ ٱللَّهِ ٱلنَّاسَ بَعْضَهُم بِبَعْضٍۢ لَّفَسَدَتِ ٱلْأَرْضُ وَلَٰكِنَّ ٱللَّهَ ذُو فَضْلٍ عَلَى ٱلْعَٰلَمِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 20:17-23": {
   "lines": [
    {
@@ -21186,6 +22393,21 @@
     "n": "20:14",
     "text": "Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance.",
     "original": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 21:79-80": {
+  "lines": [
+   {
+    "n": "21:79",
+    "text": "And We made Solomon to understand (the case); and unto each of them We gave judgment and knowledge. And we subdued the hills and the birds to hymn (His) praise along with David. We were the doers (thereof).",
+    "original": "فَفَهَّمْنَٰهَا سُلَيْمَٰنَ ۚ وَكُلًّا ءَاتَيْنَا حُكْمًۭا وَعِلْمًۭا ۚ وَسَخَّرْنَا مَعَ دَاوُۥدَ ٱلْجِبَالَ يُسَبِّحْنَ وَٱلطَّيْرَ ۚ وَكُنَّا فَٰعِلِينَ"
+   },
+   {
+    "n": "21:80",
+    "text": "And We taught him the art of making garments (of mail) to protect you in your daring. Are ye then thankful?",
+    "original": "وَعَلَّمْنَٰهُ صَنْعَةَ لَبُوسٍۢ لَّكُمْ لِتُحْصِنَكُم مِّنۢ بَأْسِكُمْ ۖ فَهَلْ أَنتُمْ شَٰكِرُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -21525,6 +22747,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 3:123": {
+  "lines": [
+   {
+    "n": "3:123",
+    "text": "Allah had already given you the victory at Badr, when ye were contemptible. So observe your duty to Allah in order that ye may be thankful.",
+    "original": "وَلَقَدْ نَصَرَكُمُ ٱللَّهُ بِبَدْرٍۢ وَأَنتُمْ أَذِلَّةٌۭ ۖ فَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تَشْكُرُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 3:45-47": {
   "lines": [
    {
@@ -21561,6 +22793,21 @@
     "n": "33:40",
     "text": "Muhammad is not the father of any man among you, but he is the messenger of Allah and the Seal of the Prophets; and Allah is ever Aware of all things.",
     "original": "مَّا كَانَ مُحَمَّدٌ أَبَآ أَحَدٍۢ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ ٱللَّهِ وَخَاتَمَ ٱلنَّبِيِّۦنَ ۗ وَكَانَ ٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمًۭا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 34:10-11": {
+  "lines": [
+   {
+    "n": "34:10",
+    "text": "And assuredly We gave David grace from Us, (saying): O ye hills and birds, echo his psalms of praise! And We made the iron supple unto him,",
+    "original": "۞ وَلَقَدْ ءَاتَيْنَا دَاوُۥدَ مِنَّا فَضْلًۭا ۖ يَٰجِبَالُ أَوِّبِى مَعَهُۥ وَٱلطَّيْرَ ۖ وَأَلَنَّا لَهُ ٱلْحَدِيدَ"
+   },
+   {
+    "n": "34:11",
+    "text": "Saying: Make thou long coats of mail and measure the links (thereof). And do ye right. Lo! I am Seer of what ye do.",
+    "original": "أَنِ ٱعْمَلْ سَٰبِغَٰتٍۢ وَقَدِّرْ فِى ٱلسَّرْدِ ۖ وَٱعْمَلُوا۟ صَٰلِحًا ۖ إِنِّى بِمَا تَعْمَلُونَ بَصِيرٌۭ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -21761,6 +23008,16 @@
     "n": "37:113",
     "text": "And We blessed him and Isaac. And of their seed are some who do good, and some who plainly wrong themselves.",
     "original": "وَبَٰرَكْنَا عَلَيْهِ وَعَلَىٰٓ إِسْحَٰقَ ۚ وَمِن ذُرِّيَّتِهِمَا مُحْسِنٌۭ وَظَالِمٌۭ لِّنَفْسِهِۦ مُبِينٌۭ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 4:163": {
+  "lines": [
+   {
+    "n": "4:163",
+    "text": "Lo! We inspire thee as We inspired Noah and the prophets after him, as We inspired Abraham and Ishmael and Isaac and Jacob and the tribes, and Jesus and Job and Jonah and Aaron and Solomon, and as We imparted unto David the Psalms;",
+    "original": "۞ إِنَّآ أَوْحَيْنَآ إِلَيْكَ كَمَآ أَوْحَيْنَآ إِلَىٰ نُوحٍۢ وَٱلنَّبِيِّۦنَ مِنۢ بَعْدِهِۦ ۚ وَأَوْحَيْنَآ إِلَىٰٓ إِبْرَٰهِيمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَٰرُونَ وَسُلَيْمَٰنَ ۚ وَءَاتَيْنَا دَاوُۥدَ زَبُورًۭا"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -22346,6 +23603,23 @@
   ],
   "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
  },
+ "rashi|II Samuel 21:19": {
+  "lines": [
+   {
+    "text": "Elchonon. Dovid.",
+    "original": "אֶלְחָנָן. דָּוִד:"
+   },
+   {
+    "text": "The son of Yari [whose family] were weavers. His family weaved the partition curtain of the Beis Hamikdosh that is [also] called a forest.",
+    "original": "בֶּן יַעְרֵי אֹרְגִים. שֶׁהָיוּ מִשְׁפַּחְתּוֹ אוֹרְגִים פָּרֹכֶת לַמִּקְדָּשׁ הַקָּרוּי יַעַר:"
+   },
+   {
+    "text": "Like that of the weaver's rod. [Yonoson translates:] \"Like the weaver's rod,\" that is called \"ensouple\" in O.F. Let a weaver come and stand up against a weaver['s instrument].",
+    "original": "כִּמְנוֹר אֹרְגִים. (תרגום:) ״כְּאַכְסָן דְּגַרְדָאִין״, הַקָּרוּי אינשובל״א בלע״ז, תָּבֹא אֲרִיגָה וְתַעֲמֹד כְּנֶגֶד אֲרִיגָה:"
+   }
+  ],
+  "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
+ },
  "rashi|Leviticus 10:2": {
   "lines": [
    {
@@ -22495,6 +23769,16 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "ruth|Ruth 1:14": {
+  "lines": [
+   {
+    "n": "1:14",
+    "text": "And they lifted up their voice, and wept again; and Orpah kissed her mother-in-law; but Ruth cleaved unto her.",
+    "original": "וַתִּשֶּׂ֣נָה קוֹלָ֔ן וַתִּבְכֶּ֖ינָה ע֑וֹד וַתִּשַּׁ֤ק עׇרְפָּה֙ לַחֲמוֹתָ֔הּ וְר֖וּת דָּ֥בְקָה בָּֽהּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "ruth|Ruth 1:16": {
   "lines": [
    {
@@ -22639,6 +23923,15 @@
    {
     "text": "The baraita now considers the authors of the biblical books: And who wrote the books of the Bible? Moses wrote his own book, i.e., the Torah, and the portion of Balaam in the Torah, and the book of Job. Joshua wrote his own book and eight verses in the Torah, which describe the death of Moses. Samuel wrote his own book, the book of Judges, and the book of Ruth. David wrote the book of Psalms by means of ten elders of previous generations, assembling a collection that included compositions of others along with his own. He included psalms authored by Adam the first man, by Melchizedek king of Salem, and by Abraham, and by Moses, and by Heman, and by Jeduthun, and by Asaph,",
     "original": "וּמִי כְּתָבָן? מֹשֶׁה כָּתַב סִפְרוֹ וּפָרָשַׁת בִּלְעָם וְאִיּוֹב. יְהוֹשֻׁעַ כָּתַב סִפְרוֹ וּשְׁמוֹנָה פְּסוּקִים שֶׁבַּתּוֹרָה. שְׁמוּאֵל כָּתַב סִפְרוֹ וְשׁוֹפְטִים וְרוּת. דָּוִד כָּתַב סֵפֶר תְּהִלִּים – עַל יְדֵי עֲשָׂרָה זְקֵנִים: עַל יְדֵי אָדָם הָרִאשׁוֹן, עַל יְדֵי מַלְכִּי צֶדֶק, וְעַל יְדֵי אַבְרָהָם, וְעַל יְדֵי מֹשֶׁה, וְעַל יְדֵי הֵימָן, וְעַל יְדֵי יְדוּתוּן, וְעַל יְדֵי אָסָף,"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Bava Batra 15a:8": {
+  "lines": [
+   {
+    "text": "It is also stated in the baraita that Samuel wrote his own book. The Gemara asks: But isn’t it written: “And Samuel died” (I Samuel 28:3)? The Gemara answers: Gad the seer and Nathan the prophet finished it.",
+    "original": "שְׁמוּאֵל כָּתַב סִפְרוֹ. וְהָכְתִיב: ״וּשְׁמוּאֵל מֵת״! דְּאַסְּקֵיהּ גָּד הַחוֹזֶה וְנָתָן הַנָּבִיא."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -23112,6 +24405,15 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Pesachim 66b:9": {
+  "lines": [
+   {
+    "text": "Rabbi Mani bar Patish said: Whoever becomes angry, even if greatness has been apportioned to him from heaven, he is lowered from his greatness. From where do we derive this? From Eliab, David’s older brother, as it is stated: “And Eliab’s anger burned against David and he said: Why did you come down, and with whom have you left those few sheep in the wilderness? I know your insolence and the evil of your heart, for you have come down to see the battle” (I Samuel 17:28); we see that Eliab became angry. And when Samuel went to anoint him after God had told him that one of Yishai’s sons was to be the king, concerning all of the other brothers it is written: “The Lord has not chosen this one” (I Samuel 16:8), whereas with regard to Eliab it is written: “And the Lord said to Samuel: Look not at his appearance, nor at the height of his stature, for I have rejected him” (I Samuel 16:7). This proves by inference that until now He had loved him, and it was only at this point that Eliab was rejected. Had it not been for his anger, Eliab would have been fit for greatness; but owing to this shortcoming, God rejected him.",
+    "original": "אָמַר רַבִּי מָנִי בַּר פַּטִּישׁ: כׇּל שֶׁכּוֹעֵס, אֲפִילּוּ פּוֹסְקִין עָלָיו גְּדוּלָּה מִן הַשָּׁמַיִם — מוֹרִידִין אוֹתוֹ. מְנָלַן? מֵאֱלִיאָב, שֶׁנֶּאֱמַר: ״וַיִּחַר אַף אֱלִיאָב בְּדָוִד וַיֹּאמֶר לָמָּה [זֶּה] יָרַדְתָּ וְעַל מִי נָטַשְׁתָּ מְעַט הַצֹּאן הָהֵנָּה בַּמִּדְבָּר אֲנִי יָדַעְתִּי אֶת זְדֹנְךָ וְאֵת רוֹעַ לְבָבֶךָ כִּי לְמַעַן רְאוֹת הַמִּלְחָמָה יָרָדְתָּ״. וְכִי אֲזַל שְׁמוּאֵל לְמִמְשְׁחִינְהוּ, בְּכֻלְּהוּ כְּתִיב: ״לֹא בָּזֶה בָחַר ה׳״, וּבֶאֱלִיאָב כְּתִיב: ״וַיֹּאמֶר ה׳ אֶל שְׁמוּאֵל אַל תַּבֵּיט אֶל מַרְאֵהוּ וְאֶל גְּבֹהַּ קוֹמָתוֹ כִּי מְאַסְתִּיהוּ״, מִכְּלָל דַּהֲוָה רָחֵים לֵיהּ עַד הָאִידָּנָא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Rosh Hashanah 16a": {
   "lines": [
    {
@@ -23578,6 +24880,24 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Sanhedrin 93b:3": {
+  "lines": [
+   {
+    "text": "Rav Yehuda says that Rav says: Doeg the Edomite, one of Saul’s servants, stated this entire verse only as malicious speech, in an attempt to incite Saul to be jealous of David. “Who knows how to play” means that he knows how to ask complex and germane questions about Torah matters. “A fine warrior” means that he knows how to answer questions raised with regard to matters of Torah. “A man of war,” means that he knows to negotiate his way in the battle to understand the Torah. “A comely man” is one who displays understanding in facets of halakha and explains it well. “And prudent in speech [davar]” means that he infers one matter [davar] from another matter. “And the Lord is with him” means that the halakha is ruled in accordance with his opinion in every area of halakha.",
+    "original": "וְאָמַר רַב יְהוּדָה אָמַר רַב: כׇּל הַפָּסוּק הַזֶּה לֹא אֲמָרוֹ דּוֹאֵג אֶלָּא בְּלָשׁוֹן הָרָע. ״יֹדֵעַ נַגֵּן״ – שֶׁיּוֹדֵעַ לִישָּׁאֵל, ״גִּבּוֹר״ – שֶׁיּוֹדֵעַ לְהָשִׁיב, ״אִישׁ מִלְחָמָה״ – שֶׁיּוֹדֵעַ לִישָּׂא וְלִיתֵּן בְּמִלְחַמְתָּהּ שֶׁל תּוֹרָה, ״אִישׁ תֹּאַר״ – שֶׁמַּרְאֶה פָּנִים בַּהֲלָכָה, ״וּנְבוֹן דָּבָר״ – שֶׁמֵּבִין דָּבָר מִתּוֹךְ דָּבָר, ״וַה׳ עִמּוֹ״ – שֶׁהֲלָכָה כְּמוֹתוֹ בְּכׇל מָקוֹם."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sanhedrin 93b:4": {
+  "lines": [
+   {
+    "text": "The Gemara relates: In response to all of these virtues listed in praise of David, Saul said to his servants: My son Jonathan is his equal. Once Doeg said to Saul: “And the Lord is with him,” meaning that the halakha is ruled in accordance with his opinion in every area of halakha, a matter that did not apply even to Saul himself, he was offended and grew jealous of David. As with regard to Saul it is written: “And wherever he turned he put them to the worse” (I Samuel 14:47), and with regard to David it is written: And wherever he turns he does prosper. Although the verse about Saul is referring to his victories and his prominence in Torah, he was not privileged to have all of his conclusions accepted as halakha.",
+    "original": "בְּכוּלְּהוּ אֲמַר לְהוּ יְהוֹנָתָן בְּנִי כָּמוֹהוּ. כֵּיוָן דַּאֲמַר לֵיהּ ״וַה׳ עִמּוֹ״, מִילְּתָא דִּבְדִידֵיהּ נָמֵי לָא הֲוָה בֵּיהּ, חֲלַשׁ דַּעְתֵּיהּ וְאִיקַּנִּי בֵּיהּ. דִּבְשָׁאוּל כְּתִיב: ״וּבְכֹל אֲשֶׁר יִפְנֶה יַרְשִׁיעַ״, וּבְדָוִד כְּתִיב: ״וּבְכֹל אֲשֶׁר יִפְנֶה יַצְלִיחַ״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Shabbat 10b": {
   "lines": [
    {
@@ -23928,6 +25248,69 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Sotah 42b:2": {
+  "lines": [
+   {
+    "text": "The mishna recorded the particulars of the priest’s address: The Philistines came championed by Goliath. The Gemara describes the battle between David and Goliath. What is implied by the name Goliath? Rabbi Yoḥanan says: The verse indicates that he stood before the Holy One, Blessed be He, with brazenness [gilui panim], as it is stated: “Choose yourselves a man [ish], and let him come down to me” (I Samuel 17:8), and man [ish] is referring to none other than the Holy One, Blessed be He, as it is stated: “The Lord is a man [ish] of war” (Exodus 15:3). The Holy One, Blessed be He, said: I will hereby fell him by the son of a man [ben ish], as it is stated: “Now David was the son of that man [ben ish] of Ephrath” (I Samuel 17:12).",
+    "original": "פְּלִשְׁתִּים בָּאוּ בְּנִצְחוֹנוֹ שֶׁל גׇּלְיָת כּוּ׳. גׇּלְיָת, אָמַר רַבִּי יוֹחָנָן: שֶׁעָמַד בְּגִילּוּי פָּנִים לִפְנֵי הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁנֶּאֱמַר: ״בְּרוּ לָכֶם אִישׁ וְיֵרֵד אֵלָי״, וְאֵין ״אִישׁ״ אֶלָּא הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁנֶּאֱמַר: ״ה׳ אִישׁ מִלְחָמָה״. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: הֲרֵינִי מַפִּילוֹ עַל יַד בֶּן אִישׁ, שֶׁנֶּאֱמַר: ״וְדָוִד בֶּן אִישׁ אֶפְרָתִי הַזֶּה״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sotah 42b:3": {
+  "lines": [
+   {
+    "text": "Rabbi Yoḥanan said in the name of Rabbi Meir: In three instances, his own mouth ensnared that wicked one and unwittingly foretold his own downfall. One time he said: “Choose yourselves a man, and let him come down to me,” describing himself at the bottom. And another time, he said: “If he is able to fight with me and kill me then will we be your servants; but if I prevail against him, and kill him, then shall you be our servants, and serve us” (I Samuel 17:9). There, he supposed that his opponent would defeat him, before supposing that he, Goliath, would be victorious. Finally, the other time was when he said to David (I Samuel 17:43): “Am I a dog, that you come to me with staves?” The Gemara asks: But didn’t David also speak in this manner? David also said to him: “You come to me with a sword, and with a spear, and with a javelin” (I Samuel 17:45). The Gemara answers: David then said to him, immediately afterward: “But I come to you in the name of the Lord of hosts, the God of the armies of Israel, whom you have taunted” (I Samuel 17:45).",
+    "original": "אָמַר רַבִּי יוֹחָנָן מִשּׁוּם רַבִּי מֵאִיר: בִּשְׁלֹשָׁה מְקוֹמוֹת לְכָדוֹ פִּיו לְאוֹתוֹ רָשָׁע. אֶחָד: ״בְּרוּ לָכֶם אִישׁ וְיֵרֵד אֵלָי״, וְאִידַּךְ: ״אִם יוּכַל לְהִלָּחֵם אִתִּי וְהִכָּנִי וְגוֹ׳״. וְאִידַּךְ, דְּקָאָמַר לֵיהּ לְדָוִד: ״הֲכֶלֶב אָנֹכִי כִּי אַתָּה בָא אֵלַי בַּמַּקְלוֹת״. דָּוִד נָמֵי אֲמַר לֵיהּ ״אַתָּה בָּא אֵלַי בְּחֶרֶב וּבַחֲנִית וּבְכִידוֹן״! הֲדַר אֲמַר לֵיהּ: ״וְאָנֹכִי בָא אֵלֶיךָ בְּשֵׁם ה׳ צְבָאוֹת אֱלֹהֵי (יִשְׂרָאֵל) מַעַרְכוֹת יִשְׂרָאֵל אֲשֶׁר חֵרַפְתָּ״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sotah 42b:4": {
+  "lines": [
+   {
+    "text": "The verse says: “And the Philistine drew near morning and evening” (I Samuel 17:16). Rabbi Yoḥanan says: He did this specifically in order to prevent them from completing the recitation of Shema in the required times of morning and evening. “And Goliath presented himself forty days” (I Samuel 17:16). Rabbi Yoḥanan says: These days correspond to the forty days over which the Torah was given, as he wanted to do away with it.",
+    "original": "״וַיִּגַּשׁ הַפְּלִשְׁתִּי הַשְׁכֵּם וְהַעֲרֵב״, אָמַר רַבִּי יוֹחָנָן: כְּדֵי לְבַטְּלָן מִקְּרִיאַת שְׁמַע שַׁחֲרִית וְעַרְבִית. ״וַיִּתְיַצַּב אַרְבָּעִים יוֹם״, אָמַר רַבִּי יוֹחָנָן: כְּנֶגֶד אַרְבָּעִים יוֹם שֶׁנִּתְּנָה בָּהֶן תּוֹרָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sotah 42b:5": {
+  "lines": [
+   {
+    "text": "The verse introduces Goliath: “And a champion [ish habeinayim] went out from the camp of the Philistines, named Goliath” (I Samuel 17:4). The Gemara asks: What is indicated by the term beinayim? Rav said: The word is related to the root beit, nun, heh, meaning build, and means that he is built [muvneh] perfectly and free of any blemish. And Shmuel said: The word is related to the word bein, meaning between, and means that he was the middle [beinoni] among his brothers. A Sage from the school of Rabbi Sheila said: The word is related to the root beit, nun, heh, meaning build, and means that he was made strong as a building [binyan]. Rabbi Yoḥanan said: The word is related to the word bein, meaning between, and means that he was born from among many, as follows: He was the son of one hundred fathers [pappi] and one dog [nanai], as his mother engaged in sexual intercourse with one hundred men and a dog, and he was fathered from among them.",
+    "original": "״וַיֵּצֵא אִישׁ הַבֵּינַיִם מִמַּחֲנוֹת פְּלִשְׁתִּים וְגוֹ׳״. מַאי ״בֵּינַיִם״? אָמַר רַב: שֶׁמְּבוּנֶּה מִכׇּל מוּם. וּשְׁמוּאֵל אָמַר: בֵּינוֹנִי שֶׁבְּאֶחָיו. דְּבֵי רַבִּי שֵׁילָא אָמַר: שֶׁהוּא עָשׂוּי כְּבִנְיַן. רַבִּי יוֹחָנָן אָמַר: בַּר מְאָה פָּפֵי וַחֲדָא נָאנָאי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sotah 42b:7": {
+  "lines": [
+   {
+    "text": "It is written that Goliath’s mother was: “Harafa” (II Samuel 21:16), and in another place it is written: “Orpah” (Ruth 1:4), and the Gemara will soon explain that this was the same woman. Rav and Shmuel engaged in a dispute concerning this matter. One of them said: Her name was Harafa, and why is she called by the name Orpah? It is because everyone came at her from behind [orfin] her, i.e., sodomized her. And one of them said: Her name was Orpah, and why is she called by the name Harafa? It is because everyone threshed her like groats [harifot], i.e., engaged in sexual intercourse with her, and so it says that this word means groats: “And the woman took and spread the covering over the well’s mouth, and strewed groats [harifot] thereon” (II Samuel 17:19). And if you wish, you can say from here: “Though you should crush a fool in a mortar with a pestle among groats [harifot], yet will not his foolishness depart from him” (Proverbs 27:22).",
+    "original": "כְּתִיב ״הָרָפָה״, וּכְתִיב ״עׇרְפָּה״, רַב וּשְׁמוּאֵל חַד אָמַר: ״הָרָפָה״ שְׁמָהּ, וְלָמָּה נִקְרָא שְׁמָהּ ״עׇרְפָּה״ — שֶׁהַכֹּל עוֹרְפִין אוֹתָהּ מֵאַחֲרֶיהָ, וְחַד אָמַר: ״עׇרְפָּה״ שְׁמָהּ, וְלָמָּה נִקְרָא שְׁמָהּ ״הָרָפָה״ — שֶׁהַכֹּל דָּשִׁין אוֹתָהּ כְּהָרִיפוֹת, וְכֵן הוּא אוֹמֵר: ״וַתִּקַּח הָאִשָּׁה וְתִפְרֹשׁ הַמָּסָךְ עַל פְּנֵי הַבְּאֵר וַתִּשְׁטַח עָלָיו הָרִפוֹת״. וְאִי בָּעֵית אֵימָא מֵהָכָא: ״אִם תִּכְתּוֹשׁ אֶת הָאֱוִיל בַּמַּכְתֵּשׁ בְּתוֹךְ הָרִיפוֹת בַּעֱלִי״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sotah 42b:8": {
+  "lines": [
+   {
+    "text": "The Gemara continues its discussion of the battle of David and Goliath. “These four were born to Harafa in Gath; and they fell by the hand of David, and by the hand of his servants” (II Samuel 21:22). The Gemara asks: What are the names of the four siblings mentioned here? Rav Ḥisda said: They are Saph, and Madon, Goliath, and Ishbi in Nob (see II Samuel 21:16–20).",
+    "original": "״וְאֶת אַרְבַּעַת אֵלֶּה יֻלְּדוּ לְהָרָפָה בְּגַת וַיִּפְּלוּ בְיַד דָּוִד וּבְיַד עֲבָדָיו״. מַאי נִינְהוּ? אָמַר רַב חִסְדָּא: סַף וּמָדוֹן גׇּלְיָת וְיִשְׁבִּי בְּנוֹב."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sotah 42b:9": {
+  "lines": [
+   {
+    "text": "It says: “And they fell into the hands of David and his servants.” Why? It is because of the acts of their forebears, as it is written: “And Orpah kissed her mother-in-law, and Ruth cleaved to her” (Ruth 1:14). Rabbi Yitzḥak says: The Holy One, Blessed be He, said: The children of the one who kissed, referring to the four giants descended from Orpah, will come and fall into the hand of the children of the one who cleaved, referring to David, who was descended from Ruth. Rava taught: As a reward for the four tears that Orpah shed in sadness over her mother-in-law, she merited four mighty warriors descended from her, as it is stated: “And they lifted up their voice and wept again” (Ruth 1:14).",
+    "original": "״וַיִּפְּלוּ בְיַד דָּוִד וּבְיַד עֲבָדָיו״, דִּכְתִיב: ״וַתִּשַּׁק עׇרְפָּה לַחֲמוֹתָהּ וְרוּת דָּבְקָה בָּהּ״. אָמַר רַבִּי יִצְחָק, אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: יָבוֹאוּ בְּנֵי הַנְּשׁוּקָה, וְיִפְּלוּ בְּיַד בְּנֵי הַדְּבוּקָה. דָּרֵשׁ רָבָא: בִּשְׂכַר אַרְבַּע דְּמָעוֹת שֶׁהוֹרִידָה עׇרְפָּה עַל חֲמוֹתָהּ — זָכְתָה וְיָצְאוּ מִמֶּנָּה אַרְבָּעָה גִּבּוֹרִים, שֶׁנֶּאֱמַר: ״וַתִּשֶּׂנָה קוֹלָן וַתִּבְכֶּינָה עוֹד״,"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Sukkah 11b": {
   "lines": [
    {
@@ -24062,6 +25445,42 @@
    {
     "text": "And some say a different version of this discussion: Let us say",
     "original": "וְאִיכָּא דְאָמְרִי: לֵימָא"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Yevamot 76b:11": {
+  "lines": [
+   {
+    "text": "GEMARA: The Gemara asks: From where are these matters derived that female Ammonites and Moabites are permitted immediately? Rabbi Yoḥanan said: As the verse states: “And when Saul saw David go forth against the Philistine, he said to Abner, the captain of the host: Abner, whose son is this youth? And Abner said: As your soul lives, O king, I cannot tell” (I Samuel 17:55). This verse is puzzling: Did Saul really not recognize him? But isn’t it previously written: “And David came to Saul, and stood before him; and he loved him greatly; and he became his armor-bearer” (I Samuel 16:21)? Rather, it must be that he was asking about David’s father.",
+    "original": "גְּמָ׳ מְנָא הָנֵי מִילֵּי? אָמַר רַבִּי יוֹחָנָן, דְּאָמַר קְרָא: ״וְכִרְאוֹת שָׁאוּל אֶת דָּוִד יוֹצֵא לִקְרַאת הַפְּלִשְׁתִּי אָמַר אֶל אַבְנֵר שַׂר הַצָּבָא בֶּן מִי זֶה הַנַּעַר אַבְנֵר וַיֹּאמֶר אַבְנֵר חֵי נַפְשְׁךָ הַמֶּלֶךְ אִם יָדָעְתִּי״. וְלָא יְדַע לֵיהּ? וְהָכְתִיב: ״וַיֶּאֱהָבֵהוּ מְאֹד וַיְהִי לוֹ נוֹשֵׂא כֵּלִים״! אֶלָּא אַאֲבוּהּ קָא מְשַׁאֵיל."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Yevamot 76b:13": {
+  "lines": [
+   {
+    "text": "Rather, this is what Saul was saying, in his attempt to clarify David’s lineage: Does he come from the descendants of Perez, or does he come from the descendants of Zerah? What is the significance of this question? If he comes from Perez he will be king, as a king may breach [poretz] a way for himself and no one can stop him. And if he comes from Zerah he will be merely a man of importance, but not a king.",
+    "original": "הָכִי קָאָמַר שָׁאוּל: אִי מִפֶּרֶץ אָתֵי, אִי מִזֶּרַח אָתֵי? אִי מִפֶּרֶץ אָתֵי — מַלְכָּא הָוֵי, שֶׁהַמֶּלֶךְ פּוֹרֵץ לַעֲשׂוֹת דֶּרֶךְ וְאֵין מְמַחִין בְּיָדוֹ. אִי מִזֶּרַח אָתֵי — חֲשִׁיבָא בְּעָלְמָא הָוֵי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Yevamot 76b:14": {
+  "lines": [
+   {
+    "text": "The Gemara continues with its explanation: For what reason did Saul say to Abner that he should inquire about David? As it is written: “And Saul clad David with his apparel [maddav]” (I Samuel 17:38), which indicates that the clothes were of David’s size [kemiddato]. And it is written with regard to Saul: “From his shoulders and upward he was higher than any of the people” (I Samuel 9:2). Upon seeing that his clothes fit David, Saul began to fear that it might be David who was destined for the throne, and he therefore inquired into his background. At that point, Doeg the Edomite said to Saul: Before you inquire as to whether or not he is fit for kingship, inquire as to whether or not he is even fit to enter into the congregation. What is the reason for such doubts? It is that he descends from Ruth the Moabite, and Moabites are permanently barred from entering the congregation.",
+    "original": "מַאי טַעְמָא אֲמַר לֵיהּ שַׁאֵל עֲלֵיהּ, דִּכְתִיב: ״וַיַּלְבֵּשׁ שָׁאוּל אֶת דָּוִד מַדָּיו״, כְּמִדָּתוֹ. וּכְתִיב בֵּיהּ בְּשָׁאוּל: ״מִשִּׁכְמוֹ וָמַעְלָה גָּבוֹהַּ מִכׇּל הָעָם״. אֲמַר לֵיהּ דּוֹאֵג הָאֲדוֹמִי: עַד שֶׁאַתָּה מְשַׁאֵיל עָלָיו אִם הָגוּן הוּא לַמַּלְכוּת אִם לָאו, שְׁאַל עָלָיו אִם רָאוּי לָבֹא בַּקָּהָל אִם לָאו. מַאי טַעְמָא? דְּקָאָתֵי מֵרוּת הַמּוֹאֲבִיָּה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Yevamot 76b:17": {
+  "lines": [
+   {
+    "text": "Immediately: “And the king said, inquire you whose son is this lad” (I Samuel 17:56). The Gemara comments: There, in the previous verse, Saul calls him youth [na’ar], and here he calls him lad [elem]. This change in the wording hints at the following discussion. Saul said to Doeg as follows: The halakha is hidden [nitalma] from you, and you are ignorant of the law. Go and inquire about the matter in the study hall. He went to the study hall and asked. They said to him: The halakha is: An Ammonite man is forbidden, but not an Ammonite woman; a Moabite man is forbidden, but not a Moabite woman.",
+    "original": "מִיָּד: ״וַיֹּאמֶר הַמֶּלֶךְ שְׁאַל אַתָּה בֶּן מִי זֶה הָעָלֶם״. הָתָם קָרֵי לֵיהּ ״נַעַר״, הָכָא קָרֵי לֵיהּ ״עֶלֶם״? הָכִי קָא אֲמַר לֵיהּ: הֲלָכָה נִתְעַלְּמָה מִמְּךָ — צֵא וּשְׁאַל בְּבֵית הַמִּדְרָשׁ. שָׁאַל, אֲמַרוּ לֵיהּ: ״עַמּוֹנִי״, וְלֹא עַמּוֹנִית. ״מוֹאָבִי״, וְלֹא מוֹאָבִית."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

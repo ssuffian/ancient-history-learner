@@ -226,3 +226,28 @@
     - "In some versions she dies. In others Artemis puts a deer in her place and takes her away. Three great plays from the 400s BCE use the story."
     - "There is no sign that the writer of Genesis knew it, or that the Greeks knew Genesis."
   cites: ["iphigenia"]
+- id: "septuagint"
+  name: "The Greek Bible (Septuagint)"
+  who: "Jews in Egypt and the Greek world"
+  when: "About 250–100 BCE"
+  about:
+    - "After Alexander the Great, many Jews lived in Greek cities and no longer read Hebrew. So the Bible was translated into Greek, book by book."
+    - "Sometimes the Greek does not match the Hebrew Bible we have. People used to blame the translators. The Dead Sea Scrolls showed that some of them were working from Hebrew copies that were simply different."
+    - "It became the Bible of the first Christians. The oldest nearly complete copies are from the 300s CE."
+  cites: ["septuagint|1 Sam 17:4"]
+- id: "psalm-151"
+  name: "Psalm 151"
+  who: "A Jewish poet, speaking as David"
+  when: "Before about 100 BCE"
+  about:
+    - "A short song in which David remembers how he was chosen, and how he beat Goliath."
+    - "Orthodox churches keep it in their Bibles. A Hebrew version was found among the Dead Sea Scrolls."
+  cites: ["psalm-151|1-7"]
+- id: "iliad"
+  name: "The Iliad"
+  who: "Greece"
+  when: "About 700 BCE"
+  about:
+    - "A long poem about a few weeks in the war between the Greeks and the city of Troy. Singers performed it for generations before it was written down. The Greeks called its poet Homer."
+    - "Its battles often stop so that two heroes can fight alone, in the space between the armies. They describe their armor, boast, and insult each other first."
+  cites: ["iliad|7.132-160"]

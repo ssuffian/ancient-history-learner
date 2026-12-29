@@ -107,8 +107,10 @@ export function NearEastMap({ places, active, title, className, focus }: {
   const all = marksFor(places);
   const aim = Array.isArray(focus) ? all.filter((m) => focus.includes(m.placeId)) : [];
   const { near, far } = focus ? { near: all, far: [] } : split(all);
+  // When every place is within a day or two on foot, come closer still, or the dots would pile up.
+  const local = all.length > 1 && frame(all, 1).w < 60;
   // The target window decides where labels go, so they hold still while the map moves.
-  const view = all.length === 0 ? { x: 0, y: 0, w: WIDTH, h: WIDTH / SHAPE } : !focus ? frame(near) : aim.length === 0 ? wide(all) : frame(aim, 300);
+  const view = all.length === 0 ? { x: 0, y: 0, w: WIDTH, h: WIDTH / SHAPE } : !focus ? frame(near, local ? 45 : undefined) : aim.length === 0 ? wide(all) : frame(local ? all : aim, local ? 45 : 300);
   const seen = useGlide(view);
   if (all.length === 0) return null;
   const unit = view.w / 460; // one CSS pixel at the usual width

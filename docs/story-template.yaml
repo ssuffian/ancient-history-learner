@@ -1,0 +1,65 @@
+# Copy to content/torah/stories/<id>.yaml and replace every <…>. Read docs/style-guide.md first.
+# All fields: src/lib/torah/schema.ts. Full example: content/torah/stories/the-flood.yaml.
+id: <kebab-case-id>
+title: <Plain title>
+order: <a number no other story uses>
+group: <beginnings | family | egypt | wilderness | later>   # later = after Moses; also list it in later.yaml
+status: ready
+reference: <Book and chapter, such as 1 Samuel 17>
+line: "<The whole story in one sentence.>"
+who:   # Everyone the reader will meet, each with a few plain words
+  - { person: <id in people.yaml, or leave out>, name: <Name>, role: "<Who they are.>" }
+places: [<ids from places.yaml>]
+torahTime:   # The Bible's own dating
+  { label: <When>, basis: stated, text: "<How the Bible places it.>", cites: ["<source|passage>"] }
+history:   # What evidence there is outside the Bible
+  { status: <none | setting | debated>, label: <A few words>, text: "<…>", cites: [<source>] }
+written:   # When it was written down, and why
+  label: <When>
+  short: "<Two sentences.>"
+  settings:   # At least two
+    - { voice: scholars, title: "<When and where>", text: "<Why someone would write it then.>", cites: [<source>] }
+    - { voice: jewish, title: "<The traditional view>", text: "<…>", cites: ["<source|passage>"] }
+  clues:
+    - { title: "<Clue>", text: "<What it shows.>", cites: ["<source|passage>"] }
+  caution: "<What nobody knows.>"
+timeline:   # Years BCE are negative. guess: true draws a dashed bar
+  line: "<Two sentences: when it is set, and when it was written.>"
+  band: { from: <-700>, to: <-550>, label: <Book is probably being written> }
+  set:
+    - { title: "<…>", from: <year>, to: <year>, when: "<…>", voice: torah, text: "<…>", cites: ["<source|passage>"] }
+  written:
+    - { title: "<…>", from: <year>, to: <year>, when: "<…>", voice: scholars, guess: true, text: "<…>", cites: [<source>] }
+cast:   # Tellers, in the order they are heard. Only those with something to say
+  - id: <rabbis>
+    voice: <neighbors | jewish | christian | islamic | scholars>
+    name: "<The rabbis>"
+    when: "<About 200–600 CE>"
+    line: "<Who they are, for someone who has never heard of them.>"
+    entries:
+      - { title: "<Work>", from: <year>, to: <year>, when: "<…>", text: "<…>", cites: ["<source|passage>"] }
+scenes:   # 5 to 9. Every teller is heard once in each, in accounts or in brief
+  - title: <A short, concrete title>
+    text: "<What happens. 40–85 words, present tense, nobody's opinion.>"
+    place: <place id>
+    where: "<One line under the map.>"
+    cites: ["<source|passage>"]
+    accounts:
+      - voice: jewish
+        teller: rabbis
+        title: <What is different here>
+        text: "<What they say. 30–75 words.>"
+        matters: "<What it changes, and why they wanted it.>"
+        more: { about: "<finishes “Read more: …”>", telling: ["<Something the card does not say.>"], cites: ["<source|passage>"] }
+        cites: ["<source|passage>"]
+    brief:
+      - { teller: <id>, text: "<One line, or that they leave it out.>" }
+retellings:   # One for each voice in the cast
+  - { voice: jewish, title: "<…>", same: "<…>", different: "<…>", cites: ["<source|passage>"] }
+debates: []   # { question, short, sides: [two or more] }
+remember: ["<…>", "<…>", "<…>"]   # Exactly three
+check:   # Exactly three
+  - { q: "<…>", a: "<…>" }
+  - { q: "<…>", a: "<…>" }
+  - { q: "<…>", a: "<…>" }
+next: "<What comes next, to lead the reader on.>"

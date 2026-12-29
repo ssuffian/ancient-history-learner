@@ -8,7 +8,8 @@ import type { Torah, TorahPlace, TorahStory } from "./schema";
 export interface LineStop { id: string; order: number; title: string; line: string; reference?: string; ready: boolean }
 export interface LineGroup { id: string; label: string; note?: string; stories: LineStop[] }
 
-const TORAH_GROUPS: Record<TorahStory["group"], string> = {
+/** `later` stories are listed under their period, in later.yaml. */
+const TORAH_GROUPS: Record<Exclude<TorahStory["group"], "later">, string> = {
   beginnings: "Beginnings", family: "The family", egypt: "Out of Egypt", wilderness: "The wilderness",
 };
 
@@ -17,14 +18,14 @@ export const years = (from: number, to: number) =>
 
 /** Every story in reading order: the Torah's own, then Joshua to 70 CE. */
 export function storyLine(torah: Torah, kb: KnowledgeBase): LineGroup[] {
-  const own = (Object.keys(TORAH_GROUPS) as TorahStory["group"][]).map((g) => ({
+  const own = (Object.keys(TORAH_GROUPS) as (keyof typeof TORAH_GROUPS)[]).map((g) => ({
     id: g,
     label: TORAH_GROUPS[g],
     stories: torah.stories.filter((s) => s.group === g).map((s) => ({
       id: s.id, order: s.order, title: s.title, line: s.line, reference: s.reference, ready: s.status === "ready",
     })),
   }));
-  let order = torah.stories.length;
+  let order = torah.stories.filter((s) => s.group !== "later").length;
   const later = torah.later.map(({ period, stories }) => {
     const { era } = kb.eras.get(period)!;
     return {
@@ -32,6 +33,8 @@ export function storyLine(torah: Torah, kb: KnowledgeBase): LineGroup[] {
       label: era.title,
       note: years(era.from, era.to),
       stories: stories.map((id) => {
+        const told = torah.stories.find((s) => s.id === id);
+        if (told) return { id, order: ++order, title: told.title, line: told.line, reference: told.reference, ready: true };
         const { story } = kb.stories.get(id)!;
         return { id, order: ++order, title: story.title, line: story.hook, ready: true };
       }),

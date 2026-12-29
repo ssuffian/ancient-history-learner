@@ -4,7 +4,7 @@ import type { Podcast, ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
 import type { LineStop } from "@/lib/torah/line";
 import type { StrandRun } from "@/lib/torah/strands";
 import { Cites, type SourceNames } from "./Cites";
-import { bookOf } from "@/lib/torah/book";
+import { bookOf, textOf } from "@/lib/torah/book";
 import { Compare, Debates, TwoAccounts, Written } from "./Deeper";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
@@ -42,7 +42,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
           <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">{story.title}</h1>
           <p className="max-w-2xl font-prose text-xl leading-relaxed text-foreground/85">{story.line}</p>
         </div>
-        <VoiceSwitch />
+        <VoiceSwitch text={textOf(story)} />
       </header>
 
       <section aria-label="Who" className="grid gap-10 border-y border-[var(--limestone-line)] py-8 lg:grid-cols-2">

@@ -20,3 +20,9 @@
 - { id: memphis, name: Memphis, voice: jewish, lat: 29.85, lng: 31.25, note: "Old capital of Egypt. Artapanus says its people explained the crossing of the sea by the low tide.", cites: ["artapanus|the sea"] }
 - { id: byblos, name: Byblos, voice: neighbors, lat: 34.12, lng: 35.65, note: "Phoenician port in Lebanon, home of Philo, who wrote down the story of El and his only son.", cites: ["philo-byblos|El and his son"] }
 - { id: kir-moab, name: Kir of Moab, voice: neighbors, lat: 31.18, lng: 35.70, note: "The city, probably today’s Kerak in Jordan, where the king of Moab offered his son on the wall.", cites: ["2kgs|2 Kgs 3:26-27"] }
+- { id: bethlehem, name: Bethlehem, lat: 31.705, lng: 35.207, note: "The farming town south of Jerusalem where David’s family lived.", cites: ["1sam|1 Sam 16:1"] }
+- { id: elah, name: Valley of Elah, lat: 31.690, lng: 34.963, note: "The valley where the two armies faced each other. It leads from the Philistine plain up into the hills of Judah.", cites: ["1sam|1 Sam 17:2-3"] }
+- { id: gath, name: Gath, lat: 31.700, lng: 34.847, note: "Goliath’s city, one of the five cities of the Philistines. Its ruins are at Tell es-Safi.", cites: ["1sam|1 Sam 17:4", maeir-2012] }
+- { id: jerusalem, name: Jerusalem, lat: 31.776, lng: 35.234, note: "David brings Goliath’s head here. Years later he captures the city and makes it his capital.", cites: ["1sam|1 Sam 17:54", "2sam|2 Sam 5:6-7"] }
+- { id: gibeah, name: Gibeah, lat: 31.824, lng: 35.231, note: "King Saul’s home town. It is usually placed on a hill just north of Jerusalem.", cites: ["1sam|1 Sam 10:26"] }
+- { id: qeiyafa, name: Khirbet Qeiyafa, voice: scholars, lat: 31.696, lng: 34.957, note: "Ruins of a walled town above the Valley of Elah, from about 1000 BCE.", cites: [garfinkel-2015-qeiyafa] }

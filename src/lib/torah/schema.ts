@@ -87,7 +87,7 @@ const Dated = z.object(dated).refine(...inOrder);
 const VoicedDated = z.object({ ...dated, voice: VoiceEnum }).refine(...inOrder);
 export type Dated = z.infer<typeof Dated>;
 
-export const GROUPS = ["beginnings", "family", "egypt", "wilderness"] as const;
+export const GROUPS = ["beginnings", "family", "egypt", "wilderness", "later"] as const;
 const storyBase = {
   id: z.string(),
   title: z.string(),

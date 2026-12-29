@@ -26,7 +26,7 @@ export function WhenWhereNav({ stories, periods, story, period }: {
       <nav aria-labelledby="pick-story" className="space-y-2">
         <h2 id="pick-story" className="eyebrow">A story in the Torah</h2>
         <ol className="flex flex-wrap gap-2">
-          {stories.map((s) => (
+          {stories.filter((s) => s.group !== "later").map((s) => (
             <li key={s.id}>
               {s.status === "ready"
                 ? <Choice href={`/when-where/${s.id}`} on={s.id === story} label={s.title} />

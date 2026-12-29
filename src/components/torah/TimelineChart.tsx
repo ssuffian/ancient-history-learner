@@ -15,6 +15,8 @@ import { Words } from "./Words";
 type Open = { kind: "person" | "gap" | "moment" | "writing"; id: string } | { kind: "seam" };
 
 const HEAD = 104;
+/** How far down the chart the row of years is. */
+const RULER_FROM = 60;
 const WRITING_LANE = 28;
 const JUMPS: { label: string; to: string }[] = [
   { label: "Adam", to: "adam" }, { label: "Abraham", to: "abraham" }, { label: "Moses", to: "moses" }, { label: "King David", to: "david" },
@@ -102,6 +104,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
   const [at, setAt] = useState("adam");
   const scroller = useRef<HTMLDivElement>(null);
   const view = useRef<HTMLSpanElement>(null);
+  const ruler = useRef<HTMLDivElement>(null);
   const pan = useRef<{ x: number; left: number; moved: boolean } | null>(null);
   const goal = useRef<string | null>(null);
 
@@ -175,9 +178,20 @@ export function TimelineChart({ data }: { data: ChartData }) {
   };
   const track = () => {
     const box = scroller.current;
+    if (box && ruler.current) {
+      // The years follow down the page once their own row has scrolled away.
+      const { top, bottom } = box.getBoundingClientRect();
+      ruler.current.style.visibility = top < -RULER_FROM && bottom > 60 ? "visible" : "hidden";
+      (ruler.current.firstElementChild as HTMLElement).style.transform = `translateX(${-box.scrollLeft}px)`;
+    }
     if (box && view.current) { view.current.style.left = `${(box.scrollLeft / plan.width) * 100}%`; view.current.style.width = `${(box.clientWidth / plan.width) * 100}%`; }
   };
-  useEffect(() => { track(); window.addEventListener("resize", track); return () => window.removeEventListener("resize", track); });
+  useEffect(() => {
+    track();
+    window.addEventListener("resize", track);
+    window.addEventListener("scroll", track, { passive: true });
+    return () => { window.removeEventListener("resize", track); window.removeEventListener("scroll", track); };
+  });
 
   const onKey = (e: KeyboardEvent) => {
     const list = plan.bars.map((b) => b.id);
@@ -254,6 +268,15 @@ export function TimelineChart({ data }: { data: ChartData }) {
             {plan.bars.map((b) => <rect key={b.id} x={b.x} y={b.lane + 1.2} width={Math.max(b.end - b.x, 14)} height={0.7} style={{ fill: INK[branch.get(b.id)!] }} opacity={0.75} />)}
           </svg>
           <span ref={view} className="absolute inset-y-0 border-2 border-lapis bg-lapis/15" />
+        </div>
+
+        <div aria-hidden className="pointer-events-none sticky top-0 z-20 -mx-4 h-0 sm:mx-0">
+          <div ref={ruler} className="h-6 overflow-hidden border-b border-[var(--limestone-line)] bg-background" style={{ visibility: "hidden" }}>
+            <div className="relative h-full" style={{ width: plan.width }}>
+              <span className={cn("absolute inset-y-0 left-0", PAPER)} style={{ width: seamX }} />
+              {ticks.map((t) => <span key={t.x} className="absolute border-l border-foreground/35 pl-1 text-xs leading-6 whitespace-nowrap text-foreground/80 tabular-nums" style={{ left: t.x }}>{t.label}</span>)}
+            </div>
+          </div>
         </div>
 
         <div

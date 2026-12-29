@@ -5,7 +5,7 @@ description: Turn a historical question into permanent, gate-checked knowledge-b
 
 # /ask — question-driven knowledge growth
 
-The user asked a historical question. Your job is NOT just to answer it in chat — it is to make the **site** able to answer it forever, by landing the answer as schema-valid, cited content that flows into the periods on When & where, the profiles, and the stories automatically. A new story also needs a line in `content/torah/later.yaml`.
+The user asked a historical question. Your job is NOT just to answer it in chat — it is to make the **site** able to answer it forever, by landing the answer as schema-valid, cited content that flows into the periods on When & where, the profiles, and the stories automatically. A new story starts from `docs/story-template.yaml`. One set after Moses also needs a line in `content/torah/later.yaml`.
 
 ## The contract
 
@@ -18,7 +18,7 @@ The user asked a historical question. Your job is NOT just to answer it in chat 
    - Register new sources in `content/sources/` and scholar agents in `content/agents/` as needed; reuse existing registries first.
    - Model disagreement with parallel tradition-tagged claims and `relatedClaims` (contradicts/supports/refines). Honesty about uncertainty is the site's soul — never flatten a dispute.
    - Events need `date` (negative = BCE; `byFramework` for early/late-exodus or high/low-chronology when genuinely relevant), `lane` (a peoples id), `participants`, `place?`. Era membership is COMPUTED from dates — do not hand-tag `eras` unless the entity is genuinely date-less.
-   - Prose bodies in the house voice: pop-culture-fluent scholar, hooks that grab, scholarship that holds.
+   - Write all prose by `docs/style-guide.md`: plain, short sentences for a reader who knows no ancient history, and no name drops.
    - Prefer enriching an existing entity (adding claims) over creating near-duplicates.
 
 4. **Validate — the gate is strict and non-negotiable.**

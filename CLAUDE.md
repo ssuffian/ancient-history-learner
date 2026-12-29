@@ -1,0 +1,12 @@
+# Canaan Academy
+
+## Write for a reader who does not know the subject
+
+This applies to all text on the site: stories, cards, captions, labels, pop-ups and search results. `docs/style-guide.md` has the full rules for stories.
+
+- Do not assume background knowledge. Say who a person is, what a thing is, and where a place is, in the same sentence where it first comes up.
+- Do not hint at a fact. State it. "Their neighbors left stones that tell of wars" means nothing to someone who has not heard of those stones.
+- Each piece must make sense alone. A reader may see only one caption, card or pop-up.
+- Explain what labels, dates, symbols and colors mean where they appear. If a date is only the first written record, or only where the map stops, say so.
+- Do not mention how something was made ("the dataset", "the schema") unless the reader needs it.
+- Before finishing, reread it as someone who has never heard of the topic. Rewrite any sentence that they would have to ask about.

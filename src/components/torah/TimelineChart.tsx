@@ -8,6 +8,7 @@ import {
 } from "@/lib/torah/chart";
 import type { ChartData } from "@/lib/torah/chart-data";
 import { VOICE_LABEL } from "@/lib/torah/voices";
+import { PillRow } from "@/components/torah/PillRow";
 import { cn } from "@/lib/utils";
 import { Cites } from "./Cites";
 import { Words } from "./Words";
@@ -246,11 +247,11 @@ export function TimelineChart({ data }: { data: ChartData }) {
       <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
         <div className="min-w-0 space-y-1.5">
           <p id="jump" className="text-sm font-medium">Jump to</p>
-          <div role="group" aria-labelledby="jump" className="-mx-4 flex gap-2 overflow-x-auto px-4 py-1 lg:mx-0 lg:flex-wrap lg:px-0">
+          <PillRow><div role="group" aria-labelledby="jump" className="flex w-max gap-2 lg:w-auto lg:flex-wrap">
             {JUMPS.map((j) => (
               <button key={j.to} type="button" onClick={() => pick(j.to)} className="min-h-10 shrink-0 rounded-full border border-foreground/40 px-3.5 text-sm font-medium hover:border-foreground">{j.label}</button>
             ))}
-          </div>
+          </div></PillRow>
         </div>
         <label className="block shrink-0 space-y-1.5 text-sm font-medium lg:w-64">
           <span>Find a person</span>

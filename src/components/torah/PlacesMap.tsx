@@ -11,6 +11,7 @@ import type { Territories, Territory } from "@/lib/torah/schema";
 import type { PeopleAbout } from "@/lib/find/build";
 import { Cites, type SourceNames } from "./Cites";
 import { PeopleWindow } from "./PeopleWindow";
+import { PillRow } from "./PillRow";
 import { Words } from "./Words";
 
 export interface MapPlace { name: string; lat: number; lng: number; href?: string; stories: { id: string; title: string; from: number; to: number }[] }
@@ -328,13 +329,13 @@ export function PlacesMap({ territories, moments, places, sources, titles, about
             </div>
           </div>
 
-          <div className="-mx-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0">
+          <PillRow at={moment?.year}>
             <ul aria-label="Moments" className="flex w-max gap-2 lg:w-auto lg:flex-wrap">
               {moments.map((m) => (
                 <li key={m.year}><button type="button" aria-pressed={m.year === year} onClick={() => go(m.year)} className={cn("rounded-full border px-3 py-1.5 text-sm whitespace-nowrap", m.year === year ? "border-foreground bg-foreground text-background" : "border-[var(--limestone-line)] hover:border-foreground/50")}>{m.title}</button></li>
               ))}
             </ul>
-          </div>
+          </PillRow>
           {moment && (
             <p className="max-w-2xl leading-relaxed text-foreground/85">
               <strong className="font-semibold text-foreground">{formatYear(moment.year)}.</strong> <Words text={moment.text} />{" "}

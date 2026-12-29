@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Story timeline", description: "Every
 export default async function StoryTimelinePage() {
   const { torah, kb, sources } = await torahPageData();
   return (
-    <TorahPage title="Story timeline" intro="When each story is set, and when it was probably written. The two can be more than a thousand years apart." filter={false}>
+    <TorahPage title="Story timeline" intro="When each story is set, and when it was probably written. The two can be more than a thousand years apart. Turn on Modern scholarship to see what historians say." filter={false}>
       <TimelineTabs on="stories" />
       <StoryTimes groups={storyTimes(torah, kb)} sources={sources} />
     </TorahPage>

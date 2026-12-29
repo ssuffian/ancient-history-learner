@@ -8,9 +8,10 @@ import {
 } from "@/lib/torah/chart";
 import type { ChartData } from "@/lib/torah/chart-data";
 import { VOICE_LABEL } from "@/lib/torah/voices";
-import { PillRow } from "@/components/torah/PillRow";
 import { cn } from "@/lib/utils";
 import { Cites } from "./Cites";
+import { Layers, LAYERS_AT_FIRST, type LayersOn } from "./Layers";
+import { PillRow } from "./PillRow";
 import { Words } from "./Words";
 
 type Open = { kind: "person" | "gap" | "moment" | "writing"; id: string } | { kind: "seam" };
@@ -101,6 +102,7 @@ const link = "text-lapis underline underline-offset-2";
 export function TimelineChart({ data }: { data: ChartData }) {
   const { chart, stretches, moments, writings, seam, stories, sources } = data;
   const [extra, setExtra] = useState<ReadonlySet<string>>(new Set());
+  const [on, setOn] = useState(LAYERS_AT_FIRST);
   const [open, setOpen] = useState<Open | null>(null);
   const [at, setAt] = useState("adam");
   const scroller = useRef<HTMLDivElement>(null);
@@ -124,19 +126,28 @@ export function TimelineChart({ data }: { data: ChartData }) {
   const alive = useMemo(() => (moment ? aliveThen(chart.people, moment) : []), [chart, moment]);
   const living = new Set(alive.map((p) => p.id));
 
-  const writingLanes = useMemo(() => {
-    const ends: number[] = [];
-    return writings.map((w) => {
-      const x = xOf({ count: "history", year: w.from });
-      const room = Math.max(xOf({ count: "history", year: w.to }), x + w.title.length * 6.6 + 18) + 8;
-      let lane = ends.findIndex((e) => e <= x);
-      if (lane < 0) lane = ends.length;
-      ends[lane] = room;
-      return { ...w, x, end: xOf({ count: "history", year: w.to }), room: room - 8, lane };
-    });
+  /** The two bands under the family: what was written, and what scholars did later. */
+  const bands = useMemo(() => {
+    const pack = (list: typeof writings) => {
+      const ends: number[] = [];
+      const bars = list.map((w) => {
+        const x = xOf({ count: "history", year: w.from });
+        const room = Math.max(xOf({ count: "history", year: w.to }), x + w.title.length * 6.6 + 18) + 8;
+        let lane = ends.findIndex((e) => e <= x);
+        if (lane < 0) lane = ends.length;
+        ends[lane] = room;
+        return { ...w, x, end: xOf({ count: "history", year: w.to }), room: room - 8, lane };
+      });
+      return { bars, tall: 30 + ends.length * WRITING_LANE + 6 };
+    };
+    return {
+      authorship: { title: "Authorship: what was written, and when", ...pack(writings.filter((w) => w.voice !== "scholars")) },
+      scholarship: { title: "Modern scholarship: what was found and argued", ...pack(writings.filter((w) => w.voice === "scholars")) },
+    };
   }, [writings]);
-  const deep = HEAD + plan.lanes * LANE + 8;
-  const height = deep + 30 + (Math.max(...writingLanes.map((w) => w.lane)) + 1) * WRITING_LANE + 26;
+  const deep = HEAD + (on.biblical ? plan.lanes * LANE : 0) + 8;
+  const under = (["authorship", "scholarship"] as const).filter((id) => on[id]).map((id, i, ids) => ({ id, ...bands[id], top: deep + ids.slice(0, i).reduce((sum, x) => sum + bands[x].tall, 0) }));
+  const height = Math.max(deep + under.reduce((sum, b) => sum + b.tall, 0) + 20, 200);
 
   const scrollTo = useCallback((x: number, smooth = true) => {
     const box = scroller.current;
@@ -157,12 +168,13 @@ export function TimelineChart({ data }: { data: ChartData }) {
     if (!by.has(id)) return;
     setOpen({ kind: "person", id });
     setAt(id);
+    setOn((was) => (was.biblical ? was : { ...was, biblical: true }));
     if (!main.has(id)) setExtra((was) => (was.has(id) ? was : new Set([...was, id])));
     window.history.replaceState(window.history.state, "", `#${id}`);
     // A hidden person's bar appears only after the chart is drawn again.
     goal.current = showBar(id, smooth) ? null : id;
   }, [by, main, showBar]);
-  useEffect(() => { if (goal.current && showBar(goal.current)) goal.current = null; }, [plan, showBar]);
+  useEffect(() => { if (goal.current && showBar(goal.current)) goal.current = null; }, [plan, on, showBar]);
 
   useEffect(() => {
     const read = () => { const id = decodeURIComponent(window.location.hash.slice(1)); if (by.has(id)) pick(id, false); };
@@ -176,6 +188,11 @@ export function TimelineChart({ data }: { data: ChartData }) {
     setOpen(null);
     window.history.replaceState(window.history.state, "", window.location.pathname);
     if (id) document.getElementById(`bar-${id}`)?.focus({ preventScroll: true });
+  };
+  const change = (next: LayersOn) => {
+    // A window about something that is now hidden would be left over.
+    if ((!next.biblical && open && open.kind !== "writing") || (writing && !next[writing.voice === "scholars" ? "scholarship" : "authorship"])) close();
+    setOn(next);
   };
   const track = () => {
     const box = scroller.current;
@@ -244,6 +261,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
 
   return (
     <section aria-label="Chart" className="space-y-4">
+      <Layers on={on} set={change} says={{ biblical: "The families and events in the Bible, and the families that trace themselves to them.", authorship: "The books and letters about them, by when they were written.", scholarship: "Digs, finds and studies, from the 1700s to today. At the bottom of the chart." }} />
       <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
         <div className="min-w-0 space-y-1.5">
           <p id="jump" className="text-sm font-medium">Jump to</p>
@@ -313,7 +331,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
                 <span className="absolute bottom-1 left-1 text-xs whitespace-nowrap text-foreground/70 tabular-nums">{t.label}</span>
               </span>
             ))}
-            {moments.map((m) => (
+            {on.biblical && moments.map((m) => (
               <span key={m.id} className={cn("absolute w-0.5", moment?.id === m.id ? "z-10 bg-bronze" : "bg-bronze/40")} style={{ left: xOf(m), top: 80, height: deep - 80 }}>
                 <button type="button" onClick={() => { setOpen({ kind: "moment", id: m.id }); scrollTo(xOf(m)); }} className="absolute left-0 h-6 rounded-r-sm bg-bronze px-2 text-xs font-medium whitespace-nowrap text-white">{m.title}</button>
               </span>
@@ -323,15 +341,15 @@ export function TimelineChart({ data }: { data: ChartData }) {
             </span>
 
             {/* Family lines, behind the bars */}
-            <svg aria-hidden width={plan.width} height={plan.lanes * LANE} className="pointer-events-none absolute left-0 overflow-visible" style={{ top: HEAD }}>
+            {on.biblical && <svg aria-hidden width={plan.width} height={plan.lanes * LANE} className="pointer-events-none absolute left-0 overflow-visible" style={{ top: HEAD }}>
               {plan.links.map((l) => {
                 const on = lit?.has(l.from) && lit.has(l.to) && l.kind !== "partner";
                 const color = l.kind === "partner" ? "var(--foreground)" : INK[branch.get(l.to)!];
                 return <path key={l.id} d={l.d} fill="none" style={{ stroke: color }} strokeWidth={l.kind === "partner" ? 1 : on ? 3 : 1.5} strokeDasharray={l.kind === "gap" ? "2 5" : l.kind === "raised" ? "5 4" : undefined} opacity={on ? 1 : lit ? 0.2 : l.kind === "partner" ? 0.5 : 0.7} />;
               })}
-            </svg>
+            </svg>}
 
-            <div role="group" aria-label="Lives on the chart. Use the arrow keys: left and right through time, up to a parent, down to a child. The same people are in a list below." onKeyDown={onKey}>
+            {on.biblical && <div role="group" aria-label="Lives on the chart. Use the arrow keys: left and right through time, up to a parent, down to a child. The same people are in a list below." onKeyDown={onKey}>
               {plan.bars.map((b) => {
                 const p = by.get(b.id)!;
                 const color = INK[branch.get(b.id)!];
@@ -368,20 +386,22 @@ export function TimelineChart({ data }: { data: ChartData }) {
                   </button>
                 );
               })}
-            </div>
+            </div>}
 
-            {/* What was written */}
-            <div className="absolute inset-x-0 border-t border-foreground/25" style={{ top: deep, height: 30 }}>
-              <p className="sticky left-0 inline-block px-3 pt-1.5 text-sm font-semibold">What was written, and when</p>
-            </div>
-            {writingLanes.map((w) => (
-              <button
-                key={w.title} type="button" onClick={() => setOpen({ kind: "writing", id: w.title })}
-                className="absolute text-left" style={{ left: w.x, width: w.room - w.x, top: deep + 30 + w.lane * WRITING_LANE, height: WRITING_LANE - 4 }}
-              >
-                <span className="absolute inset-y-0 left-0 min-w-1.5" style={{ width: Math.max(w.end - w.x, 6) }}><Shape color={`var(--voice-${w.voice})`} about={w.guess ? ["from", "to"] : []} /></span>
-                <span className="sticky left-1 inline-block px-2 text-xs leading-6 whitespace-nowrap">{w.title}</span>
-              </button>
+            {/* What was written, and what scholars did later */}
+            {under.map((b) => (
+              <div key={b.id} role="group" aria-label={b.title} className="absolute inset-x-0 border-t border-foreground/25" style={{ top: b.top, height: b.tall }}>
+                <p className="sticky left-0 inline-block px-3 pt-1.5 text-sm font-semibold">{b.title}{b.id === "scholarship" && <> <button type="button" onClick={() => scrollTo(xOf({ count: "history", year: 1780 }))} className={cn(link, "ml-2 font-medium")}>Go to the 1700s</button></>}</p>
+                {b.bars.map((w, i) => (
+                  <button
+                    key={`${w.title}${i}`} type="button" onClick={() => setOpen({ kind: "writing", id: w.title })}
+                    className="absolute text-left" style={{ left: w.x, width: w.room - w.x, top: 30 + w.lane * WRITING_LANE, height: WRITING_LANE - 4 }}
+                  >
+                    <span className="absolute inset-y-0 left-0 min-w-1.5" style={{ width: Math.max(w.end - w.x, 6) }}><Shape color={`var(--voice-${w.voice})`} about={w.guess ? ["from", "to"] : []} /></span>
+                    <span className="sticky left-1 inline-block px-2 text-xs leading-6 whitespace-nowrap">{w.title}</span>
+                  </button>
+                ))}
+              </div>
             ))}
           </div>
         </div>

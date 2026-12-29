@@ -39,7 +39,24 @@ describe("story timeline", () => {
     const before = screen.getAllByRole("listitem").length;
     fireEvent.click(screen.getByRole("button", { name: /Only stories behind/ }));
     expect(screen.getAllByRole("listitem").length).toBeLessThan(before);
-    fireEvent.click(screen.getByRole("button", { name: "When it was written" }));
+    fireEvent.click(screen.getByRole("button", { name: "Oldest writing first" }));
     expect(screen.getByRole("heading", { name: /Oldest writing first/ })).toBeTruthy();
+  });
+  it("hides modern scholarship until it is asked for, and each kind can be turned off", () => {
+    render(<StoryTimes groups={groups} sources={{}} />);
+    const row = () => screen.getByRole("button", { name: /^David and Goliath/ });
+    const box = (name: string) => screen.getByRole("checkbox", { name }) as HTMLInputElement;
+    expect([box("Biblical").checked, box("Authorship").checked, box("Modern scholarship").checked]).toEqual([true, true, false]);
+    expect(row().textContent).toMatch(/Takes place: In the reign of King Saul \(about 1030–970 BCE\).*Written:/);
+    expect(row().textContent).not.toMatch(/If it happened/);
+    fireEvent.click(row());
+    expect(screen.queryByText(/Nothing outside the Bible mentions the fight/)).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Show modern scholarship" }));
+    expect(box("Modern scholarship").checked).toBe(true);
+    expect(screen.getByText(/Nothing outside the Bible mentions the fight/)).toBeTruthy();
+    expect(row().textContent).toMatch(/Historians say: If it happened/);
+    fireEvent.click(box("Biblical"));
+    fireEvent.click(box("Authorship"));
+    expect(row().textContent).not.toMatch(/Takes place|Written:/);
   });
 });

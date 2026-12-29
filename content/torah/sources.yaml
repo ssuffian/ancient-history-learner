@@ -298,6 +298,56 @@ about:
     about: "Wall carvings from the palace of King Sennacherib of Assyria, showing his attack on the city of Lachish in 701 BCE. They are now in the British Museum."
   "ussishkin-1982":
     about: "The archaeologist who dug at Lachish compares what he found with the Assyrian carvings of the battle."
+  "garstang-1948":
+    about: "The British archaeologist who dug at Jericho from 1930 to 1936 tells what he found. He thought that a fallen wall there was the one in the Book of Joshua."
+  "bruins-1995":
+    about: "Two scientists date burned grain from the last great fire at Jericho. They place the fire in the late 1600s or the 1500s BCE."
+  "wood-1990":
+    about: "An archaeologist argues, from the pottery, that Jericho burned about 1400 BCE and that the Bible’s story fits. Most others were not persuaded."
+  "nigro-2020":
+    about: "The head of the newest digs at Jericho reports on what his team found. He says a small town was there in the 1300s and 1200s BCE."
+  "prior-1997":
+    about: "A priest and Bible scholar shows how the story of the conquest was used to defend taking other peoples’ land."
+  "wright-2020":
+    about: "A Bible scholar asks how Israel’s war stories grew, and what the stories of Rahab, Deborah and Jael were meant to say about who belongs."
+  "braber-wesselius-2008":
+    about: "Two scholars compare the story of Jericho with the old poem about King Kirta, or Keret, and his seven-day siege."
+  "watson-1895":
+    about: "A British officer prints an old Arab historian’s report of a night when the Jordan River stopped."
+  "hammurabi-laws":
+    about: "The laws that King Hammurabi of Babylon had carved on a tall black stone, about 1750 BCE."
+  "anitta-text":
+    about: "The deeds of Anitta, a king in what is now Turkey, in the 1700s BCE. It is one of the oldest texts in the Hittite language."
+  "1-clement":
+    about: "A letter from the Christians of Rome to those of Corinth, from about 96 CE. It is one of the oldest Christian writings outside the New Testament."
+  "origen-joshua":
+    about: "Sermons on the Book of Joshua by Origen, a Christian teacher from Egypt, about 250 CE."
+  "deuteronomy-rabbah":
+    about: "A collection of the rabbis’ teachings on the Book of Deuteronomy, put together between about 400 and 900 CE."
+  "ibn-kathir":
+    about: "A famous explanation of the Qur’an, written in Damascus in the 1300s CE by the scholar Ibn Kathir."
+  "pseudo-philo":
+    about: "A Jewish book that retells the Bible from Adam to Saul with many new scenes, from about the 1st century CE. Nobody knows who wrote it. It was once thought to be by a writer named Philo."
+  "judith":
+    about: "A Jewish story from about 150–100 BCE. A widow named Judith saves her town by cutting off an enemy general’s head. It is in Catholic and Orthodox Bibles, but not in the Jewish Bible."
+  "ambrose-widows":
+    about: "A short book of advice for Christian widows by Ambrose, bishop of Milan in Italy, from about 377 CE."
+  "aeschylus-persians":
+    about: "A Greek play from 472 BCE about the defeat of Persia, set in the Persian palace. Its writer, Aeschylus, had fought against the Persians."
+  "thutmose-annals":
+    about: "The wars of King Thutmose III of Egypt, carved on the walls of a temple about 1440 BCE."
+  "ben-tor-2013":
+    about: "The archaeologist who led the digs at Hazor for many years asks who burned the city. He thinks that early Israelites burned the city in the 1200s BCE."
+  "zuckerman-2007":
+    about: "An archaeologist who dug at Hazor argues that its own people rose up against their rulers."
+  "frolov-song":
+    about: "A Bible scholar explains the reasons for an early and a late date, and prefers the late one."
+  "josh":
+    about: "How Joshua, who led Israel after Moses, brings the people into Canaan. The first book after the Torah."
+  "kenyon-1957":
+    about: "The British archaeologist Kathleen Kenyon tells how she dug at Jericho in the 1950s, and why the fallen walls are too old for Joshua."
+  "halpern-1983":
+    about: "A scholar compares the two chapters about Deborah, and argues that the writer of the prose worked it out from the poem."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -1019,3 +1069,241 @@ passages:
   "bukhari|1131":
     note: "Muhammad is reported to have said that the prayer and the fasting God loves most are David’s. David slept half the night, prayed for a third of it, and slept for a sixth. He fasted every other day."
     link: "https://sunnah.com/bukhari:1131"
+  "josephus-antiquities|5.1.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.1.2", text: "Now when he had pitched his camp, the spies came to him immediately, well acquainted with the whole state of the Canaanites; for at first, before they were at all discovered, they took a full view of the city of Jericho without disturbance, and saw which parts of the walls were strong, and which parts were otherwise, and indeed insecure, and which of the gates were so weak as might afford an entrance to their army. Now those that met them took no notice of them when they saw them, and supposed they were only strangers, who used to be very curious in observing everything in the city, and did not take them for enemies; but at even they retired to a certain inn that was near to the wall, whither they went to eat their supper; which supper when they had done, and were considering how to get away, information was given to the king as he was at supper, that there were some persons come from the Hebrews' camp to view the city as spies, and that they were in the inn kept by Rahab, and were very solicitous that they might not be discovered." }
+      - { text: "So he sent immediately some to them, and commanded to catch them, and bring them to him, that he might examine them by torture, and learn what their business was there. As soon as Rahab understood that these messengers were coming, she hid the spies under stalks of flax, which were laid to dry on the top of her house; and said to the messengers that were sent by the king, that certain unknown strangers had supped with her a little before sun-setting, and were gone away, who might easily be taken, if they were any terror to the city, or likely to bring any danger to the king." }
+      - { text: "So these messengers being thus deluded by the woman, and suspecting no imposition, went their ways, without so much as searching the inn; but they immediately pursued them along those roads which they most probably supposed them to have gone, and those particularly which led to the river, but could hear no tidings of them; so they left off the pains of any further pursuit. But when the tumult was over, Rahab brought the men down, and desired them as soon as they should have obtained possession of the land of Canaan, when it would be in their power to make her amends for her preservation of them, to remember what danger she had undergone for their sakes; for that if she had been caught concealing them, she could not have escaped a terrible destruction, she and all her family with her, and so bid them go home; and desired them to swear to her to preserve her and her family when they should take the city, and destroy all its inhabitants, as they had decreed to do; for so far she said she had been assured by those Divine miracles of which she had been informed." }
+      - { text: "So these spies acknowledged that they owed her thanks for what she had done already, and withal swore to requite her kindness, not only in words, but in deeds. But they gave her this advice, That when she should perceive that the city was about to be taken, she should put her goods, and all her family, by way of security, in her inn, and to hang out scarlet threads before her doors, [or windows,] that the commander of the Hebrews might know her house, and take care to do her no harm; for, said they, we will inform him of this matter, because of the concern thou hast had to preserve us: but if any one of thy family fall in the battle, do not thou blame us; and we beseech that God, by whom we have sworn, not then to be displeased with us, as though we had broken our oaths." }
+      - { text: "So these men, when they had made this agreement, went away, letting themselves down by a rope from the wall, and escaped, and came and told their own people whatsoever they had done in their journey to this city. Joshua also told Eleazar the high priest, and the senate, what the spies had sworn to Rahab, who continued what had been sworn." }
+  "josephus-antiquities|5.1.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.1.3", text: "Now while Joshua, the commander, was in fear about their passing over Jordan, for the river ran with a strong current, and could not be passed over with bridges, for there never had been bridges laid over it hitherto; and while he suspected, that if he should attempt to make a bridge, that their enemies would not afford him time to perfect it, and for ferry-boats they had none,-God promised so to dispose of the river, that they might pass over it, and that by taking away the main part of its waters." }
+      - { text: "So Joshua, after two days, caused the army and the whole multitude to pass over in the manner following:—The priests went first of all, having the ark with them; then went the Levites bearing the tabernacle and the vessels which belonged to the sacrifices; after which the entire multitude followed, according to their tribes, having their children and their wives in the midst of them, as being afraid for them, lest they should be borne away by the stream." }
+      - { text: "But as soon as the priests had entered the river first, it appeared fordable, the depth of the water being restrained and the sand appearing at the bottom, because the current was neither so strong nor so swift as to carry it away by its force; so they all passed over the river without fear, finding it to be in the very same state as God had foretold he would put it in; but the priests stood still in the midst of the river till the multitude should be passed over, and should get to the shore in safety; and when all were gone over, the priests came out also, and permitted the current to run freely as it used to do before." }
+      - { text: "Accordingly the river, as soon as the Hebrews were come out of it, arose again presently, and came to its own proper magnitude as before." }
+  "josephus-antiquities|5.1.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.1.4", text: "So the Hebrews went on farther fifty furlongs, and pitched their camp at the distance of ten furlongs from Jericho; but Joshua built an altar of those stones which all the heads of the tribes, at the command of the prophets, had taken out of the deep, to be afterwards a memorial of the division of the stream of this river, and upon it offered sacrifice to God; and in that place celebrated the passover, and had great plenty of all the things which they wanted hitherto; for they reaped the corn of the Canaanites, which was now ripe, and took other things as prey; for then it was that their former food, which was manna, and of which they had eaten forty years, failed them." }
+  "josephus-antiquities|5.1.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.1.5", text: "Now while the Israelites did this, and the Canaanites did not attack them, but kept themselves quiet within their own walls, Joshua resolved to besiege them; so on the first day of the feast [of the passover], the priests carried the ark round about, with some part of the armed men to be a guard to it. These priests went forward, blowing with their seven trumpets; and exhorted the army to be of good courage, and went round about the city, with the senate following them; and when the priests had only blown with the trumpets, for they did nothing more at all, they returned to the camp." }
+      - { text: "And when they had done this for six days, on the seventh Joshua gathered the armed men and all the people together, and told them these good tidings, That the city should now be taken, since God would on that day give it them, by the falling down of the walls, and this of their own accord, and without their labor. However, he charged them to kill every one they should take, and not to abstain from the slaughter of their enemies, either for weariness or for pity, and not to fall on the spoil, and be thereby diverted from pursuing their enemies as they ran away; but to destroy all the animals, and to take nothing for their own peculiar advantage." }
+      - { text: "He commanded them also to bring together all the silver and gold, that it might be set apart as first-fruits unto God out of this glorious exploit, as having gotten them from the city they first took; only that they should save Rahab and her kindred alive, because of the oath which the spies had sworn to her." }
+  "josephus-antiquities|5.1.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.1.6", text: "When he had said this, and had set his army in order, he brought it against the city: so they went round the city again, the ark going before them, and the priests encouraging the people to be zealous in the work; and when they had gone round it seven times, and had stood still a little, the wall fell down, while no instruments of war, nor any other force, was applied to it by the Hebrews." }
+  "josephus-antiquities|5.1.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.1.7", text: "So they entered into Jericho, and slew all the men that were therein, while they were affrighted at the surprising overthrow of the walls, and their courage was become useless, and they were not able to defend themselves; so they were slain, and their throats cut, some in the ways, and others as caught in their houses; nothing afforded them assistance, but they all perished, even to the women and the children; and the city was filled with dead bodies, and not one person escaped." }
+      - { text: "They also burnt the whole city, and the country about it; but they saved alive Rahab, with her family, who had fled to her inn. And when she was brought to him, Joshua owned to her that they owed her thanks for her preservation of the spies: so he said he would not appear to be behind her in his benefaction to her; whereupon he gave her certain lands immediately, and had her in great esteem ever afterwards." }
+  "josephus-antiquities|5.1.8":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.1.8", text: "And if any part of the city escaped the fire, he overthrew it from the foundation; and he denounced a curse against its inhabitants, if any should desire to rebuild it; how, upon his laying the foundation of the walls, he should be deprived of his eldest son; and upon finishing it, he should lose his youngest son. But what happened hereupon we shall speak of hereafter." }
+  "josephus-antiquities|5.5.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.5.1", text: "And now it was that the Israelites, taking no warning by their former misfortunes to amend their manners, and neither worshipping God nor submitting to the laws, were brought under slavery by Jabin, the king of the Canaanites, and that before they had a short breathing time after the slavery under the Moabites; for this Jabin out of Hazor, a city that was situate over the Semechonitis, and had in pay three hundred footmen, and ten thousand horsemen, with fewer than three thousand chariots." }
+      - { text: "Sisera was commander of all his army, and was the principal person in the king's favor. He so sorely beat the Israelites when they fought with him, that he ordered them to pay tribute." }
+  "josephus-antiquities|5.5.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.5.2", text: "So they continued to that hardship for twenty years, as not good enough of themselves to grow wise by their misfortunes. God was willing also hereby the more to subdue their obstinacy and ingratitude towards himself: so when at length they were become penitent, and were so wise as to learn that their calamities arose from their contempt of the laws, they besought Deborah, a certain prophetess among them, [which name in the Hebrew tongue signifies a Bee,] to pray to God to take pity on them, and not to overlook them, now they were ruined by the Canaanites." }
+      - { text: "So God granted them deliverance, and chose them a general, Barak, one that was of the tribe of Naphtali. Now Barak, in the Hebrew tongue, signifies Lightning." }
+  "josephus-antiquities|5.5.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.5.3", text: "So Deborah sent for Barak, and bade him choose out ten thousand young men to go against the enemy, because God had said that that number was sufficient, and promised them victory. But when Barak said that he would not be the general unless she would also go as a general with him, she had indignation at what he said \"Thou, O Barak, deliverest up meanly that authority which God hath given thee into the hand of a woman, and I do not reject it!\" So they collected ten thousand men, and pitched their camp at Mount Tabor, where, at the king's command, Sisera met them, and pitched his camp not far from the enemy; whereupon the Israelites, and Barak himself, were so affrighted at the multitude of those enemies, that they were resolved to march off, had not Deborah retained them, and commanded them to fight the enemy that very day, for that they should conquer them, and God would be their assistance." }
+  "josephus-antiquities|5.5.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "5.5.4", text: "So the battle began; and when they were come to a close fight, there came down from heaven a great storm, with a vast quantity of rain and hail, and the wind blew the rain in the face of the Canaanites, and so darkened their eyes, that their arrows and slings were of no advantage to them, nor would the coldness of the air permit the soldiers to make use of their swords; while this storm did not so much incommode the Israelites, because it came in their backs." }
+      - { text: "They also took such courage, upon the apprehension that God was assisting them, that they fell upon the very midst of their enemies, and slew a great number of them; so that some of them fell by the Israelites, some fell by their own horses, which were put into disorder, and not a few were killed by their own chariots. At last Sisera, as soon as he saw himself beaten, fled away, and came to a woman whose name was Jael, a Kenite, who received him, when he desired to be concealed; and when he asked for somewhat to drink, she gave him sour milk, of which he drank so unmeasurably that he fell asleep; but when he was asleep, Jael took an iron nail, and with a hammer drove it through his temples into the floor; and when Barak came a little afterward, she showed Sisera nailed to the ground: and thus was this victory gained by a woman, as Deborah had foretold." }
+      - { text: "Barak also fought with Jabin at Hazor; and when he met with him, he slew him: and when the general was fallen, Barak overthrew the city to the foundation, and was the commander of the Israelites for forty years." }
+  "1-clement|12:1-8":
+    edition: "Translation: J. B. Lightfoot, 1891 (public domain)."
+    link: "https://www.earlychristianwritings.com/text/1clement-lightfoot.html"
+    lines:
+      - { n: "12:1", text: "For her faith and hospitality Rahab the harlot was saved." }
+      - { n: "12:2", text: "For when the spies were sent forth unto Jericho by Joshua the son of Nun, the king of the land perceived that they were come to spy out his country, and sent forth men to seize them, that being seized they might be put to death." }
+      - { n: "12:3", text: "So the hospitable Rahab received them and hid them in the upper chamber under the flax stalks." }
+      - { n: "12:4", text: "And when the messengers of the king came near and said, The spies of our land entered in unto thee: bring them forth, for the king so ordereth: then she answered, The men truly, whom ye seek, entered in unto me, but they departed forthwith and are sojourning on the way; and she pointed out to them the opposite road." }
+      - { n: "12:5", text: "And she said unto the men, Of a surety I perceive that the Lord your God delivereth this city unto you; for the fear and the dread of you is fallen upon the inhabitants thereof. When therefore it shall come to pass that ye take it, save me and the house of my father." }
+      - { n: "12:6", text: "And they said unto her, It shall be even so as thou hast spoken unto us. Whensoever therefore thou perceivest that we are coming, thou shalt gather all thy folk beneath thy roof and they shall be saved; for as many as shall be found without the house shall perish." }
+      - { n: "12:7", text: "And moreover they gave her a sign, that she should hang out from her house a scarlet thread, thereby showing beforehand that through the blood of the Lord there shall be redemption unto all them that believe and hope on God." }
+      - { n: "12:8", text: "Ye see, dearly beloved, not only faith, but prophecy, is found in the woman." }
+  "mesha-stele|lines 14-18":
+    edition: "Translation: James King, Moab’s Patriarchal Stone, 1878 (public domain). It is old. “Jehovah” is the name YHWH. A newer translation of the same lines says that Mesha put Nebo “to the ban.”"
+    link: "https://www.livius.org/sources/content/anet/320-the-stela-of-mesha/"
+    lines:
+      - { n: "14-18", text: "And Chemosh said to me, Go take Nebo against Israel, and I went in the night and I fought against it from the break of day till noon, and I took it: and I killed in all seven thousand men...women and maidens, for I devoted them to Ashtar-Chemosh; and I took from it the vessels of Jehovah, and offered them before Chemosh." }
+  "hammurabi-laws|109":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { n: "109", text: "If a wine merchant has collected a riotous assembly in her house and has not seized those rioters and driven them to the palace, that wine merchant shall be put to death." }
+  "watson-1895|p. 257":
+    edition: "Translation from the Arabic of the historian al-Nuwayri, printed by C. M. Watson, 1895 (public domain). Three sentences from a longer account."
+    link: "https://archive.org/details/quarterlystateme27pale"
+    lines:
+      - { n: "257-258", text: "But in the night preceding the dawn of the 17th of the month Rabi the First of the year 666 (8th December, A.D. 1267), the water of the river ceased to flow, so that none remained in its bed." }
+      - { text: "The riders urged their horses and found that a lofty mound (Kabar) which overlooked the river on the west had fallen into it and dammed it up." }
+      - { text: "The messengers returned with this explanation, and the water was arrested from midnight until the fourth hour of the day. Then the water prevailed upon the dam and broke it up." }
+  "pseudo-philo|30:1-5":
+    edition: "Translation: M. R. James, 1917 (public domain). “Jesus” here is Joshua, whose name is the same in Greek."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "30:3", text: "And after these things the Lord stirred up against them Jabin king of Asor, and he began to fight against them, and he had as captain of his might Sisara, who had 8000 chariots of iron. And he came unto the mount Effrem and fought against the people, and Israel feared him greatly, and the people could not stand all the days of Sisara." }
+      - { n: "30:4", text: "Now therefore come let us fast seven days, both men and women, and from the least (sic) even to the sucking child. Who knoweth whether God will be reconciled unto his inheritance, that he destroy not the planting of his vineyard ?" }
+      - { n: "30:5", text: "And after the people had fasted 7 days, sitting in sackcloth, the Lord sent unto them on the 7th day Debbora" }
+  "pseudo-philo|31:1-2":
+    edition: "Translation: M. R. James, 1917 (public domain). “Jesus” here is Joshua, whose name is the same in Greek."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "31:1", text: "And Debbora sent and called Barach and said to him : Arise and gird up thy loins as a man, and go down and fight against Sisara. For I see the constellations greatly moved in their ranks and preparing to fight for you. I see also the lightnings unmoveable in their courses, and setting forth to stay the wheels of the chariots of them that boast in the might of Sisara, who saith : I will surely go down in the arm of my might to fight against Israel, and will divide the spoil of them among my servants, and their fair women will I take unto me for concubines. Therefore hath the Lord spoken concerning him that the arm of a weak woman shall overcome him, and maidens shall take his spoil, and he also himself shall fall into the hands of a woman." }
+      - { n: "31:2", text: "And when this was said, the stars went forth as it was commanded them and burned up their enemies. And the number of them that were gathered and slain in one hour was 90 times 97,000 men. But Sisara they destroyed not, for so it was commanded them." }
+  "pseudo-philo|31:3-7":
+    edition: "Translation: M. R. James, 1917 (public domain). “Jesus” here is Joshua, whose name is the same in Greek."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "31:3", text: "And when Sisara had fled on his horse to deliver his soul, Jahel the wife of Aber the Cinean decked herself with her ornaments and came out to meet him : now the woman was very fair : and when she saw him she said : Come in and take food, and sleep : and in the evening I will send my servants with thee, for I know that thou wilt remember me and recompense me. And Sisara came in, and when he saw roses scattered upon the bed he said : If I be delivered, O Jahel, I will go unto my mother and thou shalt be my wife." }
+      - { n: "31:4", text: "And thereafter was Sisara athirst and he said to Jahel : Give me a little water, for I am faint and my soul burneth by reason of the flame which I beheld in the stars. And Jahel said unto him : Rest a little while and then thou shalt drink." }
+      - { n: "31:5", text: "And when Sisara was fallen asleep, Jahel went to the flock and milked milk therefrom." }
+      - { text: "And this shall be the sign that thou shalt give me, O Lord, that, whereas Sisara sleepeth, when I go in, if he wake and ask me forthwith, saying : Give me water to drink, then I shall know that my prayer hath been heard." }
+      - { n: "31:6", text: "So Jahel returned and entered in, and Sisara awaked and said to her : Give me to drink, for I burn mightily and my soul is inflamed. And Jahel took wine and mingled it with the milk and gave him to drink, and he drank and fell asleep." }
+      - { n: "31:7", text: "Behold I will cast him upon the ground from off the bed whereon he sleepeth, and it shall be, if he perceive it not, that I shall know that he is delivered up." }
+      - { text: "And Jahel said : Strengthen in me, O Lord, mine arm this day for thy sake and thy people's sake, and for them that put their trust in thee. And Jahel took the stake and set it upon his temple and smote with the hammer. And as he died Sisara said to Jahel : Lo, pain hath come upon me, Jahel, and I die like a woman. And Jahel said unto him : Go boast thyself before thy father in hell, and tell him that thou hast fallen into the hands of a woman. And she made an end and slew him and laid his body there until Barach should return." }
+  "pseudo-philo|31:8-9":
+    edition: "Translation: M. R. James, 1917 (public domain). “Jesus” here is Joshua, whose name is the same in Greek."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "31:8", text: "Now the mother of Sisara was called Themech, and she sent unto her friends saying : Come, let us go forth together to meet my son, and ye shall see the daughters of the Hebrews whom my son will bring hither to be his concubines." }
+      - { n: "31:9", text: "But Barach returned from following after Sisara and was greatly vexed because he found him not, and Jahel came forth to meet him, and said : Come, enter in, thou blessed of God, and I will deliver thee thine enemy whom thou followedst after and hast not found. And Barach went in and found Sisara dead, and said : Blessed be the Lord which sent his spirit and said : Into the hands of a woman shall Sisara be delivered. And when he had so said he cut off the head of Sisara and sent it unto his mother, and gave her a message saying : Receive thy son whom thou didst look for to come with spoil." }
+  "pseudo-philo|32:1-17":
+    edition: "Translation: M. R. James, 1917 (public domain). “Jesus” here is Joshua, whose name is the same in Greek."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "32:1", text: "Behold, from on high hath the Lord shewn unto us his glory, even as he did aforetime when he sent forth his voice to confound the tongues of men. And he chose out our nation, and took Abraham our father out of the fire" }
+      - { n: "32:11", text: "And now in these days Sisara arose to make us his bondmen, and we cried unto the Lord our God, and he commanded the stars and said : Depart out of your ranks, and burn mine enemies, that they may know my might. And the stars came down and overthrew their camp and kept us safe without any labour." }
+      - { n: "32:12", text: "and therefore doth Jahel boast herself among women, because she alone hath brought this good way to success, in that with her own hands she slew Sisara." }
+  "pseudo-philo|33:1-6":
+    edition: "Translation: M. R. James, 1917 (public domain). “Jesus” here is Joshua, whose name is the same in Greek."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "33:1", text: "And Debbora went down thence, and judged Israel 40 years. And it came to pass when the day of her death drew near, that she sent and gathered all the people and said unto them: Hearken now, my people. Behold, I admonish you as a woman of God, and give you light as one of the race of women; obey me now as your mother, and give ear to my words, as men that shall yourselves die." }
+      - { n: "33:2", text: "Behold, I depart to die by the way of all flesh, whereby ye also shall go: only direct your heart unto the Lord your God in the time of your life, for after your death ye will not be able to repent of those things wherein ye live." }
+      - { n: "33:4", text: "And when Debbora spake these words, all the people lifted up their voice together and wept, saying: Behold now, mother, thou diest and forsakest thy sons; and to whom dost thou commit them? Pray thou, therefore, for us, and after thy departure thy soul shall be mindful of us for ever." }
+      - { n: "33:5", text: "And Debbora answered and said to the people: While a man yet liveth he can pray for himself and for his sons; but after his end he will not be able to entreat nor to remember any man. Therefore, hope not in your fathers, for they will not profit you unless ye be found like unto them." }
+      - { n: "33:6", text: "And Debbora died and slept with her fathers and was buried in the city of her fathers, and the people mourned for her 70 days." }
+  "judith|13:4-10":
+    edition: "World English Bible (public domain)."
+    link: "https://ebible.org/web/JDT13.htm"
+    lines:
+      - { n: "13:4", text: "All went away from her presence, and none was left in the bedchamber, small or great. Judith, standing by his bed, said in her heart, O Lord God of all power, look in this hour upon the works of my hands for the exaltation of Jerusalem." }
+      - { n: "13:5", text: "For now is the time to help your inheritance, and to do the thing that I have purposed to the destruction of the enemies which have risen up against us." }
+      - { n: "13:6", text: "She came to the rail of the bed, which was at Holofernes’ head, and took down his scimitar from there." }
+      - { n: "13:7", text: "She drew near to the bed, took hold of the hair of his head, and said, “Strengthen me, O Lord God of Israel, this day.”" }
+      - { n: "13:8", text: "She struck twice upon his neck with all her might, and took away his head from him," }
+      - { n: "13:9", text: "tumbled his body down from the bed, and took down the canopy from the pillars. After a little while she went out, and gave Holofernes’ head to her maid;" }
+      - { n: "13:10", text: "and she put it in her bag of food. They both went out together to prayer, according to their custom. They passed through the camp, circled around that valley, and went up to the mountain of Bethulia, and came to its gates." }
+  "ambrose-widows|44":
+    edition: "Translation: H. de Romestin, 1896 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf210.iv.viii.ix.html"
+    lines:
+      - { n: "44", text: "There were many judges in Israel, but no woman before was a judge, as after Joshua there were many judges but none was a prophet." }
+      - { text: "A widow, she governs the people; a widow, she leads armies; a widow, she chooses generals; a widow, she determines wars and orders triumphs. So, then, it is not nature which is answerable for the fault or which is liable to weakness. It is not sex, but valour which makes strong." }
+  "ambrose-widows|45":
+    edition: "Translation: H. de Romestin, 1896 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf210.iv.viii.ix.html"
+    lines:
+      - { n: "45", text: "she brings forth from her home her son as leader of the army, that we may acknowledge that a widow can train a warrior; whom, as a mother, she taught, and, as judge, placed in command, as, being herself brave, she trained him, and, as a prophetess, sent to certain victory." }
+  "ambrose-widows|47":
+    edition: "Translation: H. de Romestin, 1896 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf210.iv.viii.ix.html"
+    lines:
+      - { n: "47", text: "So, then, Deborah foretold the event of the battle. Barak, as he was bidden, led forth the army; Jael carried off the triumph, for the prophecy of Deborah fought for her, who in a mystery revealed to us the rising of the Church from among the Gentiles" }
+  "ambrose-widows|49":
+    edition: "Translation: H. de Romestin, 1896 (public domain)."
+    link: "https://www.ccel.org/ccel/schaff/npnf210.iv.viii.ix.html"
+    lines:
+      - { n: "49", text: "The weapons of the Church are faith, the weapons of the Church are prayer, which overcomes the enemy." }
+  "aeschylus-persians|Atossa’s dream":
+    edition: "Translation: E. D. A. Morshead, 1908 (public domain). Atossa is the queen mother."
+    link: "https://www.gutenberg.org/ebooks/8714"
+    lines:
+      - { text: "Long while by various visions of the night Am I beset, since to Ionian lands With marshalled host my son went forth to war. Yet never saw I presage so distinct As in the night now passed.—Attend my tale!— A dream I had: two women nobly clad Came to my sight, one robed in Persian dress, The other vested in the Dorian garb, And both right stately and more tall by far Than women of to-day, and beautiful Beyond disparagement, and sisters sprung Both of one race, but, by their natal lot, One born in Hellas, one in Eastern land. These, as it seemed unto my watching eyes, Roused each the other to a mutual feud: The which my son perceiving set himself To check and soothe their struggle, and anon Yoked them and set the collars on their necks; And one, the Ionian, proud in this array, Paced in high quietude, and lent her mouth, Obedient, to the guidance of the rein. But restively the other strove, and broke The fittings of the car, and plunged away With mouth un-bitted: o’er the broken yoke My son was hurled" }
+  "thutmose-annals|the battle of Megiddo":
+    edition: "Translation: J. H. Breasted, Ancient Records of Egypt, vol. 2, 1906 (public domain). Shortened."
+    link: "https://archive.org/details/ancientrecordsof02brea_0"
+    lines:
+      - { n: "§426", text: "The southern wing was in Taanach." }
+      - { n: "§430", text: "His majesty went forth in a chariot of electrum, arrayed in his weapons of war, like Horus, the Smiter, lord of power. … when they saw his majesty prevailing against them they fled headlong to Megiddo in fear, abandoning their horses and their chariots of gold and silver. The people hauled them up, pulling them by their clothing, into this city" }
+      - { n: "§431", text: "Then were captured their horses, their chariots of gold and silver were made spoil; their champions lay stretched out like fishes" }
+      - { n: "§432", text: "because it is the capture of a thousand cities, this capture of Megiddo" }
+      - { n: "§435", text: "892 chariots of his wretched army; total, 924 (chariots)" }
+  "septuagint|Judg 4:8":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/JDG04.htm"
+    lines:
+      - { n: "4:8", text: "And Barac said to her, If thou wilt go with me, I will go; and if thou wilt not go, I will not go; for I know not the day on which the Lord prospers his messenger with me." }
+  "deuteronomy-rabbah|5:14":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. Part of the section."
+    link: "https://www.sefaria.org/Devarim_Rabbah.5.14"
+    lines:
+      - { text: "Who fulfilled this passage? Joshua son of Nun. Rabbi Shmuel bar Naḥman said: What did Joshua do? He would publicize an edict in every place that he went to conquer. In it was written: ‘Anyone who wishes to leave, let him leave; whoever wishes to make peace let him do so; and whoever wishes to wage war, let him do so.’ What did the Girgashite nation do? It evacuated and went away from before them, and the Holy One blessed be He gave them a land as beautiful as their land – that is Africa. The Givonites, who made peace, Joshua made peace with them. But the thirty-one kings, who came to wage war with him, the Holy One blessed be He caused them to fall into his hands. From where is this derived? It is as it is stated: “We smote him until we left him no remnant”" }
+  "jerusalem-talmud|Shabbat 1:8":
+    edition: "English: Heinrich W. Guggenheimer, 1999–2015 (CC-BY), from Sefaria. Part of the section."
+    link: "https://www.sefaria.org/Jerusalem_Talmud_Shabbat.1.8"
+    lines:
+      - { text: "One does not lay siege to a Gentile city within three days before the Sabbath. That is in a war of choice. But in a war of obligation even on the Sabbath, for so we find that Jericho was conquered only on a Sabbath, as it is written, so you shall act for six days 6:3., and it is written, on the Seventh Day you shall circle the city seven times" }
+  "ugaritic-texts|KTU 1.14":
+    note: "King Kirta has lost his family. The god El comes to him in a dream and tells him how to win a wife: march for seven days to the city of Udum, then wait outside it for six days without fighting. At sunrise on the seventh day the king of Udum cannot stand the noise of the animals in his city, and sends messengers."
+    link: "https://en.wikipedia.org/wiki/Legend_of_Keret"
+  "ugaritic-texts|KTU 1.19":
+    note: "The end of the tale of Aqhat. His sister Pughat hides a sword under her dress and goes to the tent of Yatpan, who killed him. She pours wine for him and he boasts of the killing. There the tablet breaks off."
+    link: "https://en.wikipedia.org/wiki/Tale_of_Aqhat"
+  "amarna-letters|EA 227 and 228":
+    note: "Two clay letters to Pharaoh from rulers of Hazor, from about 1350 BCE. In the first the ruler is called a king. In the second Abdi-Tirshi of Hazor promises that he is loyal. The page linked here shows the second."
+    link: "https://www.britishmuseum.org/collection/object/W_1888-1013-65"
+  "anitta-text|the curse":
+    note: "King Anitta takes the city of Hattusa at night, by force, and sows weeds where it stood. He asks the storm god to strike any later king who settles it again."
+    link: "https://en.wikipedia.org/wiki/Anitta_text"
+  "origen-joshua|1.7":
+    note: "Origen says that the Canaanites and the other peoples are inside us: they are the vices that keep attacking the soul. The article linked here quotes the passage."
+    link: "https://theologicalstudies.net/articles/the-nonviolent-christ-at-the-apocalyptic-center-of-origens-homilies-on-joshua/"
+  "origen-joshua|14.1":
+    note: "Origen says that Christ teaches peace from this very reading about wars. The article linked here quotes the passage."
+    link: "https://theologicalstudies.net/articles/the-nonviolent-christ-at-the-apocalyptic-center-of-origens-homilies-on-joshua/"
+  "origen-joshua|6.4":
+    note: "Origen says that Jericho stands for the world, which will end at the sound of a trumpet. Rahab is the Church, and her scarlet cord is the blood of Christ. The page linked here gives the passage in English."
+    link: "https://www.crossroadsinitiative.com/media/articles/jerichos-walls-come-tumbling-down/"
+  "ibn-kathir|on Q 5:20-26":
+    note: "Ibn Kathir reports that the two men who told the people to go in were Joshua and Caleb. After forty years Joshua led the next generation in. He took the city on a Friday afternoon, after God stopped the sun for him."
+    link: "https://quran.com/5:23/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 2:58":
+    note: "Ibn Kathir discusses which town is meant. He decides that it is Jerusalem, and mentions others who said it was Jericho."
+    link: "https://quran.com/2:58/tafsirs/en-tafisr-ibn-kathir"
+  "bukhari|3403":
+    note: "Muhammad is reported to have said that the children of Israel were told to go in through the gate bowing down and asking for forgiveness. They went in sliding on their backsides instead, and said, “A grain in a hair.”"
+    link: "https://sunnah.com/bukhari:3403"
+  "bukhari|3124":
+    note: "Muhammad is reported to have told of a prophet who attacked a town. He asked God to hold back the sun until he had won. Fire would not burn the loot, because someone had stolen from it. The thief’s hand stuck to the prophet’s hand, and a lump of gold like a cow’s head was brought back."
+    link: "https://sunnah.com/bukhari:3124"

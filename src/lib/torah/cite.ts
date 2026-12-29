@@ -103,6 +103,9 @@ const SHORT: Record<string, string> = {
   "kings-chart": "Dates of the kings of Judah", "hashemite-court": "Royal Hashemite Court of Jordan", "history-files-hashemites": "The History Files, on the Hashemites",
   "akdn-2025": "Aga Khan Development Network, 2025", "iis-imamat": "Institute of Ismaili Studies", "dawn-2025": "Dawn newspaper, 2025", "babylonian-chronicle": "Babylonian Chronicle", "sennacherib-prism": "Sennacherib’s Prism",
   westcar: "Westcar Papyrus", "rekhmire-tomb": "Tomb of Rekhmire", "shasu-lists": "Shasu lists", idrimi: "Statue of Idrimi", iphigenia: "The Iphigenia stories",
+  "hammurabi-laws": "Laws of Hammurabi,", "anitta-text": "Anitta text,", "1-clement": "1 Clement", "origen-joshua": "Origen, Homilies on Joshua", "deuteronomy-rabbah": "Deuteronomy Rabbah",
+  "ibn-kathir": "Ibn Kathir", "pseudo-philo": "Pseudo-Philo, Biblical Antiquities", judith: "Judith", "ambrose-widows": "Ambrose, Concerning Widows", "aeschylus-persians": "Aeschylus, The Persians,",
+  "thutmose-annals": "Annals of Thutmose III,", "watson-1895": "Watson, The Stoppage of the River Jordan,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

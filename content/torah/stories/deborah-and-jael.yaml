@@ -1,0 +1,253 @@
+id: deborah-and-jael
+title: Deborah and Jael
+order: 82
+group: later
+status: ready
+reference: Judges 4–5
+line: "A woman who judges Israel sends an army against nine hundred iron chariots, and another woman ends the war in her tent."
+who:
+  - { name: Deborah, role: "A prophet, who speaks for God. People come to her to settle their quarrels." }
+  - { name: Barak, role: "The man whom Deborah calls to lead the army." }
+  - { name: Jael, role: "A woman who lives in a tent. Her people are at peace with the enemy." }
+  - { name: Sisera, role: "The enemy general, with nine hundred iron chariots." }
+  - { name: Jabin, role: "The king in the northern city of Hazor. Sisera works for him." }
+  - { name: Sisera’s mother, role: "She waits at a window for her son to come home." }
+  - { person: naphtali, name: Naphtali, role: "One of the twelve tribes of Israel, in the far north. It is Barak’s tribe, and is named after a son of Jacob." }
+  - { person: zebulun, name: Zebulun, role: "The tribe next to Naphtali. It is named after another of Jacob’s sons." }
+places: [deborahs-palm, hazor, tabor, kishon, kedesh, megiddo]
+torahTime:
+  label: In the days of the judges
+  basis: stated
+  text: "Joshua is dead, and Israel has no king yet. When there is trouble, leaders called judges appear for a time. Israel has suffered under King Jabin for twenty years when this story begins. After it the land has peace for forty."
+  cites: ["judg|Judg 2:16", "judg|Judg 4:1-3", "judg|Judg 5:31"]
+history:
+  status: debated
+  label: If it happened, between about 1200 and 1100 BCE
+  text: "Nothing outside the Bible mentions this battle. Many scholars think a real fight in this valley lies behind it, because the poem about it may be very old. Others think the poem was written much later."
+  cites: [cross-1973, frolov-song]
+  windows:
+    - { label: "Hazor was burned in the 1200s BCE", text: "Hazor was the biggest city in the land. Its palace was destroyed in a very hot fire, and the statues in it were smashed. Nobody is sure who did it.", cites: [ben-tor-2013, zuckerman-2007] }
+    - { label: "Israel is there, without a king", text: "About 1208 BCE a stone of King Merneptah of Egypt names Israel. The Egyptian writing marks the other names on it as cities or lands. It marks Israel as a people.", cites: [merneptah-stele] }
+written:
+  label: The poem perhaps about 1100 BCE, the book about 700–550 BCE
+  short: "The Bible has this story twice. Chapter 4 tells it in prose. Chapter 5 is a poem, the Song of Deborah, and many scholars think it is one of the oldest things in the whole Bible."
+  settings:
+    - { voice: scholars, title: "Among the tribes (about 1150–1050 BCE)", text: "The poem calls the tribes by name, praises those who came and shames those who stayed away. This would fit a time with no king, when nobody could order a tribe to fight.", cites: [cross-1973, "judg|Judg 5:14-18"] }
+    - { voice: scholars, title: "In a long history of Israel (about 700–550 BCE)", text: "Writers in Jerusalem joined old stories of local heroes into the Book of Judges. Each one follows a pattern: Israel does wrong, an enemy comes, the people cry out, and God sends someone.", cites: [finkelstein-silberman-2001, "judg|Judg 2:11-19"] }
+    - { voice: jewish, title: "Samuel wrote the book", text: "In Jewish tradition the prophet Samuel wrote the Book of Judges. He lived at the very end of that time, and chose the first king.", cites: ["talmud-bavli|Bava Batra 14b"] }
+  clues:
+    - { title: Hard, old words, text: "The Hebrew of the poem is very difficult. Translators often say that they are guessing. Its short, repeating lines are like those of much older poems from Syria.", cites: [cross-1973] }
+    - { title: The two chapters do not match, text: "Chapter 4 names two tribes, and the poem praises six. Chapter 4 has Mount Tabor and the nine hundred chariots, and the poem has neither. Only the poem names the towns of Taanach and Megiddo.", cites: ["judg|Judg 4:10-13", "judg|Judg 5:14-19", wright-2020] }
+  caution: "Not everyone agrees that the poem is so old. A few scholars think it was written many centuries later, with old-sounding words."
+timeline:
+  line: "A poem that may be more than three thousand years old, with a prose story in front of it."
+  band: { from: -700, to: -550, label: Judges is probably being put together }
+  set:
+    - { title: "The time of the judges", from: -1200, to: -1030, when: "About 1200–1030 BCE", voice: scholars, guess: true, text: "Israel is a group of tribes in the hills. The first king comes at the end of this time.", cites: [finkelstein-silberman-2001] }
+  written:
+    - { title: "The Song of Deborah", from: -1150, to: -1050, when: "Perhaps about 1100 BCE", voice: scholars, guess: true, text: "Many scholars think that the poem was sung long before anyone wrote the prose chapter.", cites: [cross-1973] }
+    - { title: "Judges, by tradition", from: -1050, to: -1010, when: "About 1030 BCE", voice: jewish, guess: true, text: "The Talmud, the great collection of the rabbis’ teaching, says that Samuel wrote the book.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The Book of Judges", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Stories of local heroes are joined into one book.", cites: [finkelstein-silberman-2001] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Egypt, Ugarit and Greece"
+    when: "About 1450–472 BCE"
+    line: "Letters, war reports, a poem and a play from other peoples. None is about Deborah, but parts of her story have close relatives here."
+    works: [thutmose-annals, amarna-letters, aqhat, persians]
+    entries:
+      - { title: "The wars of King Thutmose", from: -1457, to: -1430, when: "About 1450 BCE", guess: true, works: [thutmose-annals], text: "A king of Egypt beats an army of chariots in the same valley, and has it written on a temple wall.", cites: ["thutmose-annals|the battle of Megiddo"] }
+      - { title: "Letters from Hazor", from: -1360, to: -1335, when: "About 1350 BCE", guess: true, works: [amarna-letters], text: "Rulers of Hazor write to the king of Egypt on clay.", cites: ["amarna-letters|EA 227 and 228"] }
+      - { title: "The tale of Aqhat", from: -1400, to: -1200, when: "About 1400–1200 BCE", guess: true, works: [aqhat], text: "In a poem from Ugarit, a city on the coast of Syria, a woman goes to the tent of the man who killed her brother.", cites: ["ugaritic-texts|KTU 1.19"] }
+      - { title: "The Persians", from: -472, to: -472, when: "472 BCE", works: [persians], text: "A Greek play shows a queen who waits for her son to come back from war.", cites: ["aeschylus-persians|Atossa’s dream"] }
+  - id: early-jewish
+    voice: jewish
+    name: "Josephus and Pseudo-Philo"
+    when: "About 150 BCE–120 CE"
+    line: "Jewish writers in the Greek and Roman world. Josephus was a historian. Pseudo-Philo is our name for an unknown writer who retold the Bible and added a great deal."
+    works: [pseudo-philo, josephus, judith]
+    entries:
+      - { title: "The Book of Judith", from: -150, to: -100, when: "About 150–100 BCE", guess: true, works: [judith], text: "A Jewish story about a woman who kills an enemy general, much as Jael does.", cites: ["judith|13:4-10"] }
+      - { title: "Pseudo-Philo", from: 50, to: 120, when: "About the 1st century CE", guess: true, works: [pseudo-philo], text: "He gives Deborah four chapters, with a new song and a farewell speech.", cites: ["pseudo-philo|30:1-5"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "He tells the story to Roman readers, with a hailstorm.", cites: ["josephus-antiquities|5.5.4"] }
+  - id: christians
+    voice: christian
+    name: "Early Christians"
+    when: "About 50–380 CE"
+    line: "The New Testament hardly mentions this story. Three hundred years later a bishop named Ambrose found a great deal in it."
+    entries:
+      - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", text: "Barak is named once. Deborah and Jael are not named.", cites: ["hebrews|Heb 11:32"] }
+      - { title: "Ambrose on widows", from: 376, to: 378, when: "About 377 CE", guess: true, text: "The bishop of Milan, in Italy, holds up Deborah as an example for women.", cites: ["ambrose-widows|44"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "Jewish teachers whose discussions fill the Talmud, and Rashi, who explained the Bible in short notes. They honor Deborah, and also find fault with her."
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "It counts Deborah among seven women who were prophets.", cites: ["talmud-bavli|Megillah 14a:13"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "He lived in France. He explains why Jael gave milk and not water.", cites: ["rashi|Judges 4:19"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They compare the poem with the prose, and dig in the ruins of Hazor."
+    entries:
+      - { title: "The study of the poem and the ground", from: 1850, to: 2025, when: "From the 1800s until now", text: "The great question is how old the poem is.", cites: [cross-1973, wright-2020, frolov-song] }
+scenes:
+  - title: The palm tree
+    text: "Israel does wrong again, and God lets an enemy rule them. King Jabin has his throne in Hazor, in the north. His general Sisera has nine hundred chariots of iron, and for twenty years he treats Israel cruelly. The people cry to God. At this time a woman is the judge of Israel. Deborah is a prophet, the wife of Lappidoth. She sits under a palm tree in the hills, and people come to her with their quarrels."
+    place: deborahs-palm
+    where: "Deborah’s palm tree stood in the hills north of Jerusalem, between Ramah and Bethel."
+    cites: ["judg|Judg 4:1-5"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: "Real letters from the kings of Hazor", works: [amarna-letters], text: "Hazor truly was a city of kings. About 1350 BCE its rulers wrote to the king of Egypt, on small clay tablets. One of them was called Abdi-Tirshi. He swears that he is loyal. In another letter the ruler of Hazor calls himself a king.", cites: ["amarna-letters|EA 227 and 228"], place: hazor, matters: "The rulers of small towns did not dare to use that word to Pharaoh. It fits the Bible, which calls Hazor the head of the kingdoms around it.", more: { about: "how the letters were found", telling: ["In 1887 people digging at Amarna, in Egypt, came upon hundreds of clay tablets. Amarna had been the capital for a short time, and this was part of the king’s mail.", "Many of the letters come from rulers of towns in Canaan. They complain about each other, ask for soldiers, and say again and again how loyal they are. They were written about two hundred years before the time of Deborah."], cites: [amarna-letters, "josh|Josh 11:10"] } }
+      - { voice: jewish, teller: early-jewish, title: Seven days without food, works: [pseudo-philo], text: "We call one old Jewish writer Pseudo-Philo, because nobody knows his name. He tells how Deborah came. The enemy has eight thousand iron chariots, and the people are terrified. They decide to fast together for seven days, men and women, and even the babies. Perhaps God will not destroy the vineyard that he planted. On the seventh day God sends them Deborah.", cites: ["pseudo-philo|30:1-5"], matters: "In the Bible Deborah is simply there. Here she is God’s answer to a prayer.", more: { about: "what the names mean", telling: ["Josephus explains the names to his Roman readers. Deborah is the Hebrew word for a bee, he says, and Barak means lightning. Both are right.", "His numbers grow as well. In the Bible Jabin has nine hundred chariots. Josephus gives him almost three thousand, with ten thousand horsemen and three hundred thousand soldiers on foot."], cites: ["josephus-antiquities|5.5.1", "josephus-antiquities|5.5.2"] } }
+      - { voice: christian, teller: christians, title: "“It is not sex, but valour”", text: "Ambrose, the bishop of Milan, wrote about 377 CE to Christian women whose husbands had died. Look at Deborah, he says. He thinks that she was a widow too. She governs the people, leads armies, chooses generals and decides about war. “It is not sex, but valour which makes strong.” Valour is an old word for courage.", cites: ["ambrose-widows|44"], matters: "The Bible does not say that Deborah was a widow. Ambrose wanted his readers to see themselves in her.", more: { about: "the only woman among the judges", telling: ["Ambrose noticed that Deborah stands alone. There were many judges in Israel, he writes, but no woman before her was a judge. After Joshua there were many judges, but none was a prophet. She was both.", "In the Book of Judges the others are remembered for fighting. Deborah is the only one who is shown listening to people and deciding between them."], cites: ["ambrose-widows|44", "judg|Judg 4:4-5"] } }
+      - { voice: jewish, teller: rabbis, title: "Why sit under a tree?", text: "The rabbis ask why the Bible mentions a palm tree. One answer is about good manners. Men came to Deborah all day long, and she did not want to be alone with a man in a closed room. So she sat outside, where everyone could see. Another answer is about Israel. A palm has only one heart, and in her time the people had one heart too, turned to God.", cites: ["talmud-bavli|Megillah 14a:17"], matters: "The rabbis lived in a world where judges were men. They do not deny that she was one. They explain how she did it.", more: { about: "the woman of flames", telling: ["The Bible calls Deborah “the wife of Lappidoth,” and says nothing more about him. In Hebrew the word lappidot means flames. So the rabbis say it was not only a husband’s name. She made wicks for the lamps in God’s house, and was called a woman of flames.", "Not every rabbi liked her. Rav Nahman said that pride does not suit a woman. Deborah’s name could also be read as hornet, he said, and she was proud: she sent for Barak, and did not go to him herself."], cites: ["talmud-bavli|Megillah 14a:16", "talmud-bavli|Megillah 14b:10"] } }
+      - { voice: scholars, teller: scholars, title: A king who was already dead, text: "There is a puzzle here. In the Book of Joshua, a King Jabin of Hazor has already been killed, and his city burned to the ground. Now, a book later, Jabin is king in Hazor again. The poem in the next chapter never mentions him. One common idea is that two enemies became one: Sisera from the poem, and Jabin from another old story.", cites: ["josh|Josh 11:10-13", "judg|Judg 5:19-20"], matters: "It suggests that the prose chapter was put together from more than one source.", more: { about: "who burned Hazor", telling: ["Archaeologists have found the end of the great Canaanite city, in the 1200s BCE. The palace burned so fiercely that bricks melted. Somebody had cut the heads and hands off the statues.", "Amnon Ben-Tor, who led the digs for many years, thinks that early Israelites did it. Sharon Zuckerman, who dug there with him, thought that the people of Hazor turned against their own rulers. Before the end, the city was already in trouble.", "Either way, the great Hazor was gone before the time in which this story is usually placed."], cites: [ben-tor-2013, zuckerman-2007] } }
+  - title: "“If you will go with me”"
+    text: "Deborah sends for Barak, a man of the tribe of Naphtali. God commands you, she says: take ten thousand men up Mount Tabor. God will bring Sisera and his chariots to you at the Kishon River. Barak answers, “If you go with me, I will go. If not, I will not.” She agrees to go. But the glory will not be his, she says. God will hand Sisera over to a woman. Then Deborah gets up and goes with him."
+    place: tabor
+    where: "Mount Tabor is a round hill that stands alone at the edge of a wide valley. Chariots cannot climb it."
+    cites: ["judg|Judg 4:6-10"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Deborah is angry, works: [josephus], text: "In the Bible we cannot hear how Deborah says it. Josephus, a Jewish historian who wrote for Romans, says she is indignant. You are handing over to a woman the command that God gave to you, she tells Barak, “and I do not reject it!” They camp on Mount Tabor, and see how many the enemies are. The soldiers want to leave, and so does Barak. Deborah holds them there.", cites: ["josephus-antiquities|5.5.3"], matters: "Josephus makes her the real general. The man with the title has to be stopped from running." }
+      - { voice: christian, teller: christians, title: Which of them is named, text: "The Letter to the Hebrews, in the New Testament, has a list of heroes who trusted God. It names four of the judges: Gideon, Barak, Samson and Jephthah. Deborah is not there, and neither is Jael. Ambrose, the bishop of Milan, saw it differently. He thought that Barak was Deborah’s son, and that she had taught him to be brave.", cites: ["hebrews|Heb 11:32", "ambrose-widows|45"], matters: "Deborah told Barak that he would lose the glory. In the New Testament’s list, he got it." }
+      - { voice: jewish, teller: rabbis, title: The day her gift left her, text: "The song says that Israel was weak until Deborah arose, “a mother in Israel.” The rabbis thought that she said this about herself. Some of the rabbis did not like that line. When a prophet boasts, they said, the gift of prophecy goes away. That is why the song then calls out to her, “Awake, awake, Deborah!” She had lost the words, and had to be woken.", cites: ["talmud-bavli|Pesachim 66b:6", "judg|Judg 5:7", "judg|Judg 5:12"], matters: "The rabbis gave the same warning to their own. In the same passage the great teacher Hillel grows proud, and forgets the law.", more: { about: "another way to read the line", telling: ["Hebrew verbs usually show who is speaking. The verb in this line has a very old form, which can mean “I arose” or “you arose.”", "Some Bibles have Deborah speak about herself. Others have the singers speak to her. The Jewish translation quoted on this site says: “thou didst arise, Deborah.” If that is right, she was not boasting at all."], cites: ["judg|Judg 5:7"] } }
+      - { voice: scholars, teller: scholars, title: "Was Barak afraid?", text: "Readers have long disagreed about Barak. Is he a coward? Or is he wise, because he wants God’s prophet beside him in battle? The oldest Greek translation gives him a reason. “I know not the day on which the Lord prospers his messenger with me,” he says there. He needs her because only she can tell him when to attack.", cites: ["septuagint|Judg 4:8", "judg|Judg 4:14"], matters: "That is just what happens. On the mountain it is Deborah who says: get up, this is the day.", more: { about: "the riddle in Deborah’s answer", telling: ["Deborah says that God will hand Sisera over “to a woman.” Barak must think that she means herself. So does anyone who hears the story for the first time.", "The next lines seem to change the subject. They tell of a man named Heber, who has moved his tent far away from his clan. Nobody is told why this matters. Heber has a wife, and her name is Jael."], cites: ["judg|Judg 4:9-11"] } }
+    brief:
+      - { teller: neighbors, text: "Kings in the ancient world often asked prophets before a battle. In these texts no prophet goes along to the fight." }
+  - title: The river
+    text: "Sisera brings all his chariots to the Kishon River, in the flat valley below. “Get up!” says Deborah. “This is the day.” Barak and his ten thousand men rush down the mountain. God throws the chariots into confusion. In the poem the sky itself fights: “The stars in their courses fought against Sisera.” The river sweeps the enemy away. Sisera jumps down from his chariot and runs. Not one of his soldiers is left."
+    place: kishon
+    where: "The Kishon runs through the valley of Jezreel. It is a small stream for most of the year, and floods after heavy rain."
+    cites: ["judg|Judg 4:12-16", "judg|Judg 5:19-22"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The same valley, three hundred years before, works: [thutmose-annals], text: "This valley had seen chariots before. About 1450 BCE King Thutmose of Egypt fought the rulers of Canaan here, by the town of Megiddo. He rode in a chariot of shining metal. The enemy ran, and left behind “their chariots of gold and silver.” The city was shut, so the people inside pulled them up by their clothes. The Egyptians counted 924 chariots.", cites: ["thutmose-annals|the battle of Megiddo"], place: megiddo, matters: "Sisera has nine hundred. The poem in the Bible names the same places as the Egyptian report: Taanach and Megiddo.", more: { about: "why so many battles were fought here", telling: ["The valley of Jezreel is the widest flat land in the country, and the main road from Egypt to Syria ran through it. Whoever held the pass at Megiddo held the road. Thutmose told his soldiers that taking Megiddo was like taking a thousand cities.", "Chariots need flat, dry ground. They were the strongest weapon of the age, and very expensive. Hill people on foot could not stand against them, unless something went wrong with the ground.", "The hill of Megiddo later gave its name to Armageddon, the place of the last battle in the New Testament."], cites: ["thutmose-annals|the battle of Megiddo", "revelation|Rev 16:16"] } }
+      - { voice: jewish, teller: early-jewish, title: Hail in their faces, works: [josephus, pseudo-philo], text: "Josephus, the Jewish historian, explains the victory by the weather. A great storm breaks, with rain and hail. The wind blows it into the faces of the Canaanites. They cannot see, and their hands are too cold to hold their swords. Israel has the storm at its back. Pseudo-Philo, an unknown Jewish writer, takes the poem at its word. The stars come down and burn the enemy, ninety times ninety-seven thousand men in one hour.", cites: ["josephus-antiquities|5.5.4", "pseudo-philo|31:1-2"], matters: "One writer makes the wonder smaller, and the other makes it as large as he can. Each was helping his own readers to believe it." }
+      - { voice: jewish, teller: rabbis, title: The river pays its debt, text: "The rabbis join this river to the sea that Israel crossed when it left Egypt. The sea had to give back the drowned Egyptians, they say. God promised to repay it with more, and the Kishon River was the guarantor. Now the stars heat the iron spears of Sisera’s men. They go down to the Kishon to cool them. The river sweeps them away to the sea, and the debt is paid.", cites: ["talmud-bavli|Pesachim 118b:4", "talmud-bavli|Pesachim 118b:6-7"], matters: "In this telling nothing is an accident. A stream in the north had been waiting for its day since the time of Moses.", more: { about: "how the rabbis did the sum", telling: ["God had promised the sea one and a half times as many. The rabbis checked. Pharaoh came after Israel with six hundred chariots, and Sisera had nine hundred. Six hundred and half as many again is nine hundred.", "When it was over, they say, the fish in the sea sang a line from the Psalms: “The truth of the Lord endures forever.”"], cites: ["talmud-bavli|Pesachim 118b:5", "talmud-bavli|Pesachim 118b:7", "exod|Exod 14:7"] } }
+      - { voice: scholars, teller: scholars, title: One battle in two versions, text: "Read the two chapters side by side. In the prose, two tribes run down from Mount Tabor, and God frightens the chariots. In the poem, six tribes come, kings of Canaan fight at Taanach, and stars and water win the battle. The poem has no mountain and no number of chariots. The prose hardly explains why the chariots failed.", cites: ["judg|Judg 4:10-16", "judg|Judg 5:14-21", wright-2020], matters: "If you put them together, you get rain, mud and stuck wheels. But neither chapter says that.", more: { about: "which came first", telling: ["Baruch Halpern, an American scholar, thinks that the writer of the prose had the poem in front of him. He tried to work out from it what had really happened, much as a historian does. Where the poem was not clear, he made his best guess.", "Jacob Wright is less sure. He thinks that the poem began as an old song of praise to God for a victory. Lines about Deborah, Barak and Jael were added to it later, when people knew the story from the prose.", "So the two chapters may have shaped each other."], cites: [halpern-1983, wright-2020] } }
+    brief:
+      - { teller: christians, text: "The New Testament does not tell of the battle. Ambrose says only that Deborah foretold it.", cites: ["ambrose-widows|47"] }
+  - title: Jael’s tent
+    text: "Sisera runs until he comes to the tent of Jael. Her husband’s clan is at peace with his king. “Come in, my lord,” she says, “do not be afraid.” She covers him with a blanket. He asks for water, and she gives him milk. He tells her to stand at the door and say that nobody is there. Then he falls asleep. Jael takes a tent peg and a hammer, and kills him. When Barak arrives, she shows him the body."
+    place: kedesh
+    where: "Jael’s tent stood near a town called Kedesh. There were several towns with that name, and nobody is sure which one is meant."
+    cites: ["judg|Judg 4:17-22", "judg|Judg 5:24-27"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The sister with a hidden sword, works: [aqhat], text: "A poem from Ugarit, on the coast of Syria, has a scene much like this. A young man named Aqhat has been murdered. His sister Pughat puts a sword under her dress and goes to the killer’s tent. He does not know who she is. She pours him wine, and he boasts that the hand which killed Aqhat will kill thousands more.", cites: ["ugaritic-texts|KTU 1.19"], matters: "A woman, a tent, a drink, and a killer who feels safe. People were telling this kind of story before there was a Bible.", more: { about: "the end that nobody has", telling: ["Then the clay tablet breaks off. We do not know what Pughat did. Most readers guess that she waited until he was drunk, and killed him.", "The tablets of Ugarit were found from 1929 on, in the ruins of a city that was destroyed soon after 1200 BCE. Perhaps the rest of the story is still in the ground."], cites: ["ugaritic-texts|KTU 1.19"] } }
+      - { voice: jewish, teller: early-jewish, title: Jael prays, works: [pseudo-philo, judith], text: "An unknown Jewish writer, whom we call Pseudo-Philo, says that Jael plans it. She puts on her jewelry and goes out to meet Sisera. He sees roses on the bed, and decides to marry her. She mixes wine with the milk, and he sleeps. She is not sure what God wants, so she asks for signs. Then she prays: “Strengthen in me, O Lord, mine arm this day.”", cites: ["pseudo-philo|31:3-7"], matters: "The Bible never says why Jael did it. Here she does it for God and for Israel, and she is afraid.", more: { about: "the woman who said the same prayer", telling: ["The Book of Judith is a Jewish story from about 150–100 BCE. An enemy general is about to destroy Judith’s town. She dresses in her best, goes to his camp, and waits until he is drunk and asleep.", "“Strengthen me, O Lord God of Israel, this day,” she prays. Then she cuts off his head with his own sword. It is nearly the same prayer as Jael’s.", "Catholic and Orthodox Christians have this book in their Bibles. Jews and Protestants do not."], cites: ["judith|13:4-10", "pseudo-philo|31:3-7"] } }
+      - { voice: christian, teller: christians, title: A woman from outside, text: "Jael was not an Israelite. For Ambrose, the bishop of Milan, that is the point. Israel began the battle, he says, but it was a foreign woman who finished it. He sees her as a picture of the Church, which grew mostly from people who were not Jews. And the Church should not fight with hammers. Its weapons, he says, are faith and prayer.", cites: ["ambrose-widows|47", "ambrose-widows|49"], matters: "Christian writers often read the Bible this way, as if Christians had taken the place of the Jews. Jewish readers do not accept that.", more: { about: "the words that were said to Mary", telling: ["The poem in Judges says of Jael: “Blessed above women shall Jael be.” In the Gospel of Luke a woman named Elizabeth greets Mary, who will be the mother of Jesus: “Blessed are you among women.”", "Luke’s words are very close to the poem’s, and the same thing is said of Judith. Hundreds of millions of people still say the line in a prayer, the Hail Mary. Few of them know that it was first sung about a woman with a hammer."], cites: ["judg|Judg 5:24", "luke|Luke 1:42"] } }
+      - { voice: jewish, teller: rabbis, title: "A wrong done for a good reason", text: "Jael broke the rules of her world. She lied to a guest, and killed him in her own tent. The rabbis do not hide this. They also believed that she had given herself to Sisera to tire him. It was a wrong, they say, but she did it for God’s sake. Such a wrong can be worth as much as a good deed done for a selfish reason.", cites: ["talmud-bavli|Nazir 23b:6"], matters: "They do not call the act good. They ask what it was for. The Bible itself calls her blessed, and they had to explain why.", more: { about: "the milk, and the women in tents", telling: ["Sisera asks for water. Why does she give him milk? Rashi says that milk makes people heavy and sleepy. She was already working on her plan.", "The poem blesses Jael above “women in the tent.” Who are they? The rabbis answer: Sarah, Rebekah, Rachel and Leah, the mothers of the people of Israel. The Bible shows them in their tents too. So this stranger is set beside the greatest women they knew."], cites: ["rashi|Judges 4:19", "talmud-bavli|Nazir 23b:6", "judg|Judg 5:24"] } }
+      - { voice: scholars, teller: scholars, title: "Asleep, or on his feet?", text: "In the prose Sisera is lying down, fast asleep. In the poem it sounds as if he is standing. She hits him, and “at her feet he sunk, he fell.” Hebrew poems often say one thing twice, in different words. The poem says that she reached for a tent peg, and for a hammer. Some scholars think it meant one tool, and that the prose writer took it for two.", cites: ["judg|Judg 4:21", "judg|Judg 5:26-27", halpern-1983], matters: "If so, the sleeping man came from a careful reader. You cannot use a peg and a hammer on someone who is standing up.", more: { about: "why he thought he was safe", telling: ["The Bible says that there was peace between Sisera’s king and the clan of Jael’s husband. They were Kenites, and the Bible links them to the family of Moses’ wife. So they had ties to both sides.", "A guest in a tent was under the protection of the family. That is why Sisera sleeps, and why the scene shocked people even then. The Bible does not say what her husband thought. It does not even say where he was."], cites: ["judg|Judg 4:11", "judg|Judg 4:17"] } }
+  - title: The song
+    text: "Deborah and Barak sing. God came from the desert, and the earth shook. The roads of Israel were empty until Deborah arose, a mother in Israel. The song praises the tribes that came to fight. It asks the others where they were. Reuben stayed with the sheep and thought about it. Dan stayed with the ships. A town called Meroz is cursed, because it did not come to help."
+    place: tabor
+    where: "The tribes that came lived around the valley. Most of those that stayed away lived on the coast or across the Jordan."
+    cites: ["judg|Judg 5:1-12", "judg|Judg 5:13-18", "judg|Judg 5:23"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: A song that starts with Abraham, works: [pseudo-philo], text: "Pseudo-Philo, an unknown Jewish writer, gives Deborah a new song, and it is much longer. She does not begin with the battle. She begins with the tower of Babel and with Abraham, and goes on to Isaac, Jacob and Moses. Only near the end does she come to Sisera. God sent the stars to fight, she sings, and kept us safe “without any labour.”", cites: ["pseudo-philo|32:1-17"], matters: "The battle becomes one more proof of an old promise. What God did for Abraham, he does again now.", more: { about: "Deborah’s last words", telling: ["In the Bible Deborah disappears after her song. Pseudo-Philo tells how she dies. She calls all the people together. Listen to me as you would to your mother, she says. Do right while you are alive, because after death nobody can change.", "The people weep. Pray for us when you are gone, they ask. She says no. The living can pray for others, but the dead cannot. So do not put your hope in your ancestors."], cites: ["pseudo-philo|33:1-6"] } }
+      - { voice: jewish, teller: rabbis, title: "Who, or what, was Meroz?", text: "The song curses Meroz, and nobody knows what it was. The Bible never mentions it again. The rabbis have two answers. Some say that he was an important man who would not come to the war. Others say that Meroz was a star. The other stars fought for Israel, and this one stayed where it was. Barak cursed it with four hundred blasts on the horn.", cites: ["talmud-bavli|Moed Katan 16a:8"], matters: "The idea of a guilty star shows how seriously the rabbis took the poem. If stars can fight, a star can also fail." }
+      - { voice: scholars, teller: scholars, title: The oldest poem in the Bible?, text: "Many scholars think that this song is from about 1100 BCE. Its Hebrew is strange and old. Its tribes have no king, no capital and no temple. It does not even name the tribe of Judah, from which King David came. A later poet from Jerusalem would hardly have forgotten Judah.", cites: [cross-1973, "judg|Judg 5:14-18"], matters: "If they are right, we can hear people singing before Israel had a king. Very little else in the Bible lets us come so close.", more: { about: "the reasons to doubt it", telling: ["Serge Frolov, a Bible scholar, thinks that the song is much later, from around the time when Jerusalem was lost. Strange words do not always mean old words, he says. A late poet can use them to sound old.", "Jacob Wright takes a middle way. The core may be old, but the list of tribes had a purpose for later readers. It taught them that a people is made of those who come when they are called."], cites: [frolov-song, wright-2020] } }
+    brief:
+      - { teller: neighbors, text: "The poems of Ugarit, in Syria, are built in the same way. They say each thing twice, in short lines that balance each other.", cites: [cross-1973] }
+      - { teller: christians, text: "The New Testament does not quote the song’s story of the battle." }
+  - title: The mother at the window
+    text: "The song ends far away from the battle. Sisera’s mother looks out through her window. Why is his chariot so slow? Why can she not hear the horses? The wisest of her ladies has an answer, and she tells it to herself too. They must be dividing what they have won: a girl or two for every man, and dyed cloth for Sisera. The song stops there. “So perish all Thine enemies, O LORD.” The land has peace for forty years."
+    place: hazor
+    where: "The song does not say where her window was. The map shows Hazor, the city of Sisera’s king."
+    cites: ["judg|Judg 5:28-31"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Another mother who waits, works: [persians], text: "In 472 BCE the people of Athens, in Greece, watched a play called The Persians. Eight years before, a huge Persian army had burned their city and then been beaten. The play does not show the Greeks at all. It shows Atossa, the mother of the Persian king. Her son has gone to war, and she has bad dreams. She waits for news.", cites: ["aeschylus-persians|Atossa’s dream"], matters: "In both, the winners made a poem about the mother of the man they had beaten. It is a rare thing to do.", more: { about: "the writer who had been there", telling: ["The play was written by Aeschylus. He had fought against the Persians himself, and his brother had died fighting them.", "He could have laughed at Atossa. He gives her dignity, and lets the audience hear her fear. In her dream two women pull her son’s chariot. One wears Persian clothes and one wears Greek. One of them breaks the yoke, and he falls.", "The two mothers are not treated quite alike. Atossa’s son comes home. Sisera’s mother is left at the window, and only we know that he is dead."], cites: ["aeschylus-persians|Atossa’s dream", "judg|Judg 5:28-30"] } }
+      - { voice: jewish, teller: early-jewish, title: What Barak sent her, works: [pseudo-philo], text: "Pseudo-Philo, an unknown Jewish writer, gives her a name, Themech. She calls her friends to come and meet her son. They will see the Hebrew women whom he is bringing home as his captives, she says. But Barak cuts off Sisera’s head and sends it to her. “Receive thy son,” says his message, “whom thou didst look for to come with spoil.”", cites: ["pseudo-philo|31:8-9"], matters: "The Bible leaves her waiting. This writer wanted an ending, and he made it a cruel one." }
+      - { voice: jewish, teller: rabbis, title: Her crying in the synagogue, text: "On Rosh Hashanah, the Jewish New Year, a ram’s horn called the shofar is blown. The Torah does not say how it should sound. The rabbis found the answer in this verse. Its word for what Sisera’s mother did at the window can mean that she sobbed. So the shofar must sound like her. Was it long, broken sighs, or short, quick cries? They could not agree, so Jews blow both.", cites: ["talmud-bavli|Rosh Hashanah 33b:10", "judg|Judg 5:28"], matters: "She was the mother of a cruel enemy. Every year her tears are heard in every synagogue.", more: { about: "Sisera’s grandchildren", telling: ["The rabbis tell one more thing about this family. Some of Sisera’s descendants, they say, taught the Torah to children in Jerusalem.", "They say the same of other enemies. Children of Haman, who wanted to kill all the Jews of Persia, became students of the Torah too. For the rabbis, no family was lost for ever."], cites: ["talmud-bavli|Gittin 57b:7"] } }
+      - { voice: scholars, teller: scholars, title: "What the ladies say about the girls", text: "Many readers feel sorry for the mother. Then they hear what comforts her. Her son is late, she thinks, because the soldiers are sharing out the women they have captured. The Hebrew word for these women is harsh. It is close to the word for womb. Older translations write “a damsel, two damsels,” and hide it.", cites: ["judg|Judg 5:30", "rashi|Judges 5:30"], matters: "The poem lets us pity her, and shows what her son’s victory would have meant. It says plainly what soldiers did to women in war.", more: { about: "a poem full of women", telling: ["Three women carry the song. Deborah is called a mother in Israel. Jael is the most blessed of women. The third is a mother who has lost her son and does not know it.", "Some scholars have asked whether a woman wrote it. The Bible says that Deborah sang it, and the first verb is in the feminine form. In ancient Israel women did meet returning armies with songs. Nobody can prove more than that."], cites: ["judg|Judg 5:1", "judg|Judg 5:7", "1sam|1 Sam 18:6-7"] } }
+    brief:
+      - { teller: christians, text: "The New Testament does not mention Sisera’s mother." }
+retellings:
+  - voice: jewish
+    title: "Praise, with questions"
+    same: "Deborah leads, Barak follows, and Jael kills Sisera."
+    different: "Josephus adds a storm and Pseudo-Philo adds roses, prayers and a long farewell. The rabbis count Deborah among the prophets, but warn against her pride. They hear the sobs of Sisera’s mother in the shofar."
+    cites: ["josephus-antiquities|5.5.4", "pseudo-philo|31:3-7", "talmud-bavli|Megillah 14a:13", "talmud-bavli|Rosh Hashanah 33b:10"]
+  - voice: christian
+    title: "Barak’s name, and Jael’s blessing"
+    same: "The battle belongs to God."
+    different: "The New Testament names only Barak. Ambrose brings the women back: Deborah is a model for widows, and Jael is a picture of the Church."
+    cites: ["hebrews|Heb 11:32", "ambrose-widows|44", "ambrose-widows|47"]
+  - voice: neighbors
+    from: Egypt, Ugarit and Greece
+    title: The parts, in other places
+    same: "Chariots are lost near Megiddo, a woman enters or keeps a tent, and a mother waits."
+    different: "Each piece belongs to a different story. Egypt’s report praises the king, and hardly a woman appears in it."
+    cites: ["thutmose-annals|the battle of Megiddo", "ugaritic-texts|KTU 1.19", "aeschylus-persians|Atossa’s dream"]
+  - voice: scholars
+    title: A poem and its explanation
+    same: "They read the same two chapters."
+    different: "They do not join them into one. They ask which is older, and what each one wants to say. For many of them, the poem is one of the oldest voices in the Bible."
+    cites: [cross-1973, halpern-1983, wright-2020]
+compare:
+  texts:
+    - { voice: torah, name: "The prose (Judges 4)" }
+    - { voice: torah, name: "The poem (Judges 5)" }
+    - { voice: jewish, name: Josephus }
+    - { voice: jewish, name: "Pseudo-Philo" }
+  rows:
+    - label: Who the enemy is
+      cells:
+        - { text: "King Jabin of Hazor and his general, Sisera.", cites: ["judg|Judg 4:2-3"] }
+        - { text: "“The kings of Canaan,” and Sisera. No Jabin.", cites: ["judg|Judg 5:19-20"] }
+        - { text: "Jabin, with nearly three thousand chariots.", cites: ["josephus-antiquities|5.5.1"] }
+        - { text: "Jabin and Sisera, with eight thousand chariots.", cites: ["pseudo-philo|30:1-5"] }
+    - label: Who fights for Israel
+      cells:
+        - { text: "Ten thousand men from two tribes.", cites: ["judg|Judg 4:10"] }
+        - { text: "Six tribes. Four others are blamed for staying away.", cites: ["judg|Judg 5:14-18"] }
+        - { text: "Ten thousand men, who first want to leave.", cites: ["josephus-antiquities|5.5.3"] }
+        - { text: "The stars do it all.", cites: ["pseudo-philo|31:1-2"] }
+    - label: How the battle is won
+      cells:
+        - { text: "God throws the chariots into confusion.", cites: ["judg|Judg 4:15"] }
+        - { text: "The stars fight, and the river sweeps them away.", cites: ["judg|Judg 5:20-21"] }
+        - { text: "A storm of rain and hail blinds them.", cites: ["josephus-antiquities|5.5.4"] }
+        - { text: "The stars burn them up in one hour.", cites: ["pseudo-philo|31:1-2"] }
+    - label: How Sisera dies
+      cells:
+        - { text: "Asleep, by a tent peg and a hammer.", cites: ["judg|Judg 4:21"] }
+        - { text: "She strikes, and he sinks down at her feet.", cites: ["judg|Judg 5:26-27"] }
+        - { text: "Asleep after sour milk, by an iron nail.", cites: ["josephus-antiquities|5.5.4"] }
+        - { text: "After milk and wine. He is still able to speak.", cites: ["pseudo-philo|31:3-7"] }
+fuller:
+  teller: early-jewish
+  voice: jewish
+  title: "Pseudo-Philo’s version, start to finish"
+  intro: "An unknown Jewish writer of about the 1st century CE retold the Bible from Adam to King Saul. This is his whole story of Deborah. The Bible’s story is inside it, with much more around it."
+  parts:
+    - { title: "Seven days of fasting", text: "Jabin’s general, Sisera, has eight thousand iron chariots, and Israel cannot stand against him. The people fast for seven days, from the oldest to the babies. On the seventh day God sends them Deborah.", cites: ["pseudo-philo|30:1-5"] }
+    - { title: "The stars get ready", text: "Deborah tells Barak to go and fight. She can see the stars moving in their ranks, and the lightning waiting. Sisera has boasted that he will take Israel’s women. So a weak woman will bring him down.", cites: ["pseudo-philo|31:1-2"] }
+    - { title: "The roses", text: "The stars burn the army, but leave Sisera alive, as they were ordered. He flees on a horse. Jael comes out to meet him in her best clothes. He sees roses on the bed, and says that she will be his wife.", cites: ["pseudo-philo|31:3-7"] }
+    - { title: "The hammer", text: "She gives him wine mixed with milk, and he falls asleep. She prays for strength, and strikes. “I die like a woman,” he says. She tells him to go and tell his father who killed him.", cites: ["pseudo-philo|31:3-7"] }
+    - { title: "The message", text: "Sisera’s mother has called her friends to welcome him and his prisoners. Barak sends her his head.", cites: ["pseudo-philo|31:8-9"] }
+    - { title: "The song and the farewell", text: "Deborah sings of everything that God has done, from Abraham until now. She leads Israel for forty years. Before she dies, she tells the people to do right while they live. They mourn for her for seventy days.", cites: ["pseudo-philo|32:1-17", "pseudo-philo|33:1-6"] }
+debates:
+  - question: "How old is the Song of Deborah?"
+    short: "It may be the oldest poem in the Bible, or a late poem that sounds old."
+    sides:
+      - { voice: scholars, teller: scholars, title: "Very old, about 1100 BCE", text: "Its words and its rhythm are like those of the old poems of Canaan and Syria. It knows of no king and no Judah. This is what most scholars think.", cites: [cross-1973] }
+      - { voice: scholars, teller: scholars, title: "Late, around the 500s BCE", text: "Serge Frolov thinks that it was written for the place where it stands now. In his view the strange words prove nothing about its age.", cites: [frolov-song] }
+      - { voice: scholars, teller: scholars, title: "Both", text: "Jacob Wright thinks that an old hymn about God’s victory grew over time. The lines about Deborah, Barak and Jael came later.", cites: [wright-2020] }
+  - question: "Was Jael right to do it?"
+    short: "She ended a war, and killed a guest who trusted her."
+    sides:
+      - { voice: torah, title: "She is blessed", text: "The song calls her the most blessed of women in tents. It shows no doubt at all.", cites: ["judg|Judg 5:24"] }
+      - { voice: jewish, teller: rabbis, title: "It was a wrong, for a good end", text: "The Talmud calls it a transgression, done for the sake of Heaven. It is praised, but it is not made into a rule for others.", cites: ["talmud-bavli|Nazir 23b:6"] }
+      - { voice: christian, teller: christians, title: "It is a picture, not an example", text: "For Ambrose the hammer is a sign of faith. The Church wins by prayer, and not with the weapons of this world.", cites: ["ambrose-widows|49"] }
+remember:
+  - "Deborah is a prophet and a judge, and the army will not go without her."
+  - "The story is told twice, and the poem may be much older than the prose."
+  - "The poem ends with the mother of the enemy, who does not know that her son is dead."
+check:
+  - { q: "Who gets the glory that Barak loses?", a: "Jael does. Deborah says only that it will go to a woman, so Barak and the reader may both think that she means herself." }
+  - { q: "How do the two chapters differ about the battle?", a: "In the prose two tribes charge down Mount Tabor. In the poem six tribes come, and the stars and the river win the battle." }
+  - { q: "What does Sisera’s mother have to do with the Jewish New Year?", a: "The rabbis took the sound of the shofar, the ram’s horn, from her sobbing at the window." }
+next: "The judges come and go, and Israel still has no king. Next, a woman with no children goes to a shrine to pray, and a priest thinks that she is drunk."

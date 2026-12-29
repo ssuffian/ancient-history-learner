@@ -578,6 +578,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1kgs|1 Kgs 16:34": {
+  "lines": [
+   {
+    "n": "16:34",
+    "text": "In his days did Hiel the Bethelite build Jericho; with Abiram his first-born he laid the foundation thereof, and with his youngest son Segub he set up the gates thereof; according to the word of the LORD, which He spoke by the hand of Joshua the son of Nun.",
+    "original": "בְּיָמָ֞יו בָּנָ֥ה חִיאֵ֛ל בֵּ֥ית הָאֱלִ֖י אֶת־יְרִיחֹ֑ה בַּאֲבִירָ֨ם בְּכֹר֜וֹ יִסְּדָ֗הּ (ובשגיב) [וּבִשְׂג֤וּב] צְעִירוֹ֙ הִצִּ֣יב דְּלָתֶ֔יהָ כִּדְבַ֣ר יְהֹוָ֔ה אֲשֶׁ֣ר דִּבֶּ֔ר בְּיַ֖ד יְהוֹשֻׁ֥עַ בִּן־נֽוּן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1kgs|1 Kgs 2:10-12": {
   "lines": [
    {
@@ -1687,6 +1697,21 @@
     "n": "18:3",
     "text": "Then Jonathan made a covenant with David, because he loved him as his own soul.",
     "original": "וַיִּכְרֹ֧ת יְהוֹנָתָ֛ן וְדָוִ֖ד בְּרִ֑ית בְּאַהֲבָת֥וֹ אֹת֖וֹ כְּנַפְשֽׁוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "1sam|1 Sam 18:6-7": {
+  "lines": [
+   {
+    "n": "18:6",
+    "text": "And it came to pass as they came, when David returned from the slaughter of the Philistine, that the women came out of all the cities of Israel, singing and dancing, to meet king Saul, with timbrels, with joy, and with three-stringed instruments.",
+    "original": "וַיְהִ֣י בְּבוֹאָ֗ם בְּשׁ֤וּב דָּוִד֙ מֵהַכּ֣וֹת אֶת־הַפְּלִשְׁתִּ֔י וַתֵּצֶ֨אנָה הַנָּשִׁ֜ים מִכׇּל־עָרֵ֤י יִשְׂרָאֵל֙ (לשור) [לָשִׁ֣יר] וְהַמְּחֹל֔וֹת לִקְרַ֖את שָׁא֣וּל הַמֶּ֑לֶךְ בְּתֻפִּ֥ים בְּשִׂמְחָ֖ה וּבְשָׁלִשִֽׁים׃"
+   },
+   {
+    "n": "18:7",
+    "text": "And the women sang one to another in their play, and said: Saul hath slain his thousands, And David his ten thousands.",
+    "original": "וַֽתַּעֲנֶ֛ינָה הַנָּשִׁ֥ים הַֽמְשַׂחֲק֖וֹת וַתֹּאמַ֑רְןָ הִכָּ֤ה שָׁאוּל֙ בַּאֲלָפָ֔ו וְדָוִ֖ד בְּרִבְבֹתָֽיו׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -3536,6 +3561,56 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 20:10-18": {
+  "lines": [
+   {
+    "n": "20:10",
+    "text": "When thou drawest nigh unto a city to fight against it, then proclaim peace unto it.",
+    "original": "כִּֽי־תִקְרַ֣ב אֶל־עִ֔יר לְהִלָּחֵ֖ם עָלֶ֑יהָ וְקָרָ֥אתָ אֵלֶ֖יהָ לְשָׁלֽוֹם׃"
+   },
+   {
+    "n": "20:11",
+    "text": "And it shall be, if it make thee answer of peace, and open unto thee, then it shall be, that all the people that are found therein shall become tributary unto thee, and shall serve thee.",
+    "original": "וְהָיָה֙ אִם־שָׁל֣וֹם תַּֽעַנְךָ֔ וּפָתְחָ֖ה לָ֑ךְ וְהָיָ֞ה כׇּל־הָעָ֣ם הַנִּמְצָא־בָ֗הּ יִהְי֥וּ לְךָ֛ לָמַ֖ס וַעֲבָדֽוּךָ׃"
+   },
+   {
+    "n": "20:12",
+    "text": "And if it will make no peace with thee, but will make war against thee, then thou shalt besiege it.",
+    "original": "וְאִם־לֹ֤א תַשְׁלִים֙ עִמָּ֔ךְ וְעָשְׂתָ֥ה עִמְּךָ֖ מִלְחָמָ֑ה וְצַרְתָּ֖ עָלֶֽיהָ׃"
+   },
+   {
+    "n": "20:13",
+    "text": "And when the LORD thy God delivereth it into thy hand, thou shalt smite every male thereof with the edge of the sword;",
+    "original": "וּנְתָנָ֛הּ יְהֹוָ֥ה אֱלֹהֶ֖יךָ בְּיָדֶ֑ךָ וְהִכִּיתָ֥ אֶת־כׇּל־זְכוּרָ֖הּ לְפִי־חָֽרֶב׃"
+   },
+   {
+    "n": "20:14",
+    "text": "but the women, and the little ones, and the cattle, and all that is in the city, even all the spoil thereof, shalt thou take for a prey unto thyself; and thou shalt eat the spoil of thine enemies, which the LORD thy God hath given thee.",
+    "original": "רַ֣ק הַ֠נָּשִׁ֠ים וְהַטַּ֨ף וְהַבְּהֵמָ֜ה וְכֹל֩ אֲשֶׁ֨ר יִהְיֶ֥ה בָעִ֛יר כׇּל־שְׁלָלָ֖הּ תָּבֹ֣ז לָ֑ךְ וְאָֽכַלְתָּ֙ אֶת־שְׁלַ֣ל אֹיְבֶ֔יךָ אֲשֶׁ֥ר נָתַ֛ן יְהֹוָ֥ה אֱלֹהֶ֖יךָ לָֽךְ׃"
+   },
+   {
+    "n": "20:15",
+    "text": "Thus shalt thou do unto all the cities which are very far off from thee, which are not of the cities of these nations.",
+    "original": "כֵּ֤ן תַּעֲשֶׂה֙ לְכׇל־הֶ֣עָרִ֔ים הָרְחֹקֹ֥ת מִמְּךָ֖ מְאֹ֑ד אֲשֶׁ֛ר לֹא־מֵעָרֵ֥י הַגּֽוֹיִם־הָאֵ֖לֶּה הֵֽנָּה׃"
+   },
+   {
+    "n": "20:16",
+    "text": "Howbeit of the cities of these peoples, that the LORD thy God giveth thee for an inheritance, thou shalt save alive nothing that breatheth,",
+    "original": "רַ֗ק מֵעָרֵ֤י הָֽעַמִּים֙ הָאֵ֔לֶּה אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָ֑ה לֹ֥א תְחַיֶּ֖ה כׇּל־נְשָׁמָֽה׃"
+   },
+   {
+    "n": "20:17",
+    "text": "but thou shalt utterly destroy them: the Hittite, and the Amorite, the Canaanite, and the Perizzite, the Hivite, and the Jebusite; as the LORD thy God hath commanded thee;",
+    "original": "כִּֽי־הַחֲרֵ֣ם תַּחֲרִימֵ֗ם הַחִתִּ֤י וְהָאֱמֹרִי֙ הַכְּנַעֲנִ֣י וְהַפְּרִזִּ֔י הַחִוִּ֖י וְהַיְבוּסִ֑י כַּאֲשֶׁ֥ר צִוְּךָ֖ יְהֹוָ֥ה אֱלֹהֶֽיךָ׃"
+   },
+   {
+    "n": "20:18",
+    "text": "that they teach you not to do after all their abominations, which they have done unto their gods, and so ye sin against the LORD your God.",
+    "original": "לְמַ֗עַן אֲשֶׁ֨ר לֹֽא־יְלַמְּד֤וּ אֶתְכֶם֙ לַעֲשׂ֔וֹת כְּכֹל֙ תּֽוֹעֲבֹתָ֔ם אֲשֶׁ֥ר עָשׂ֖וּ לֵאלֹֽהֵיהֶ֑ם וַחֲטָאתֶ֖ם לַיהֹוָ֥ה אֱלֹהֵיכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 20:19-20": {
   "lines": [
    {
@@ -4391,6 +4466,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 4:39": {
+  "lines": [
+   {
+    "n": "4:39",
+    "text": "know this day, and lay it to thy heart, that the LORD, He is God in heaven above and upon the earth beneath; there is none else.",
+    "original": "וְיָדַעְתָּ֣ הַיּ֗וֹם וַהֲשֵׁבֹתָ֮ אֶל־לְבָבֶ֒ךָ֒ כִּ֤י יְהֹוָה֙ ה֣וּא הָֽאֱלֹהִ֔ים בַּשָּׁמַ֣יִם מִמַּ֔עַל וְעַל־הָאָ֖רֶץ מִתָּ֑חַת אֵ֖ין עֽוֹד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 5:12-15": {
   "lines": [
    {
@@ -4447,6 +4532,21 @@
     "n": "6:9",
     "text": "And thou shalt write them upon the door-posts of thy house, and upon thy gates.",
     "original": "וּכְתַבְתָּ֛ם עַל־מְזֻז֥וֹת בֵּיתֶ֖ךָ וּבִשְׁעָרֶֽיךָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "deut|Deut 7:1-2": {
+  "lines": [
+   {
+    "n": "7:1",
+    "text": "When the LORD thy God shall bring thee into the land whither thou goest to possess it, and shall cast out many nations before thee, the Hittite, and the Girgashite, and the Amorite, and the Canaanite, and the Perizzite, and the Hivite, and the Jebusite, seven nations greater and mightier than thou;",
+    "original": "כִּ֤י יְבִֽיאֲךָ֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ אֶל־הָאָ֕רֶץ אֲשֶׁר־אַתָּ֥ה בָא־שָׁ֖מָּה לְרִשְׁתָּ֑הּ וְנָשַׁ֣ל גּֽוֹיִם־רַבִּ֣ים׀מִפָּנֶ֡יךָ הַֽחִתִּי֩ וְהַגִּרְגָּשִׁ֨י וְהָאֱמֹרִ֜י וְהַכְּנַעֲנִ֣י וְהַפְּרִזִּ֗י וְהַֽחִוִּי֙ וְהַיְבוּסִ֔י שִׁבְעָ֣ה גוֹיִ֔ם רַבִּ֥ים וַעֲצוּמִ֖ים מִמֶּֽךָּ׃"
+   },
+   {
+    "n": "7:2",
+    "text": "and when the LORD thy God shall deliver them up before thee, and thou shalt smite them; then thou shalt utterly destroy them; thou shalt make no covenant with them, nor show mercy unto them;",
+    "original": "וּנְתָנָ֞ם יְהֹוָ֧ה אֱלֹהֶ֛יךָ לְפָנֶ֖יךָ וְהִכִּיתָ֑ם הַחֲרֵ֤ם תַּחֲרִים֙ אֹתָ֔ם לֹא־תִכְרֹ֥ת לָהֶ֛ם בְּרִ֖ית וְלֹ֥א תְחׇנֵּֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -4567,6 +4667,21 @@
     "n": "8:10",
     "text": "And thou shalt eat and be satisfied, and bless the LORD thy God for the good land which He hath given thee.",
     "original": "וְאָכַלְתָּ֖ וְשָׂבָ֑עְתָּ וּבֵֽרַכְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ עַל־הָאָ֥רֶץ הַטֹּבָ֖ה אֲשֶׁ֥ר נָֽתַן־לָֽךְ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "deut|Deut 9:4-5": {
+  "lines": [
+   {
+    "n": "9:4",
+    "text": "Speak not thou in thy heart, after that the LORD thy God hath thrust them out from before thee, saying: ‘For my righteousness the LORD hath brought me in to possess this land’; whereas for the wickedness of these nations the LORD doth drive them out from before thee.",
+    "original": "אַל־תֹּאמַ֣ר בִּלְבָבְךָ֗ בַּהֲדֹ֣ף יְהֹוָה֩ אֱלֹהֶ֨יךָ אֹתָ֥ם׀מִלְּפָנֶ֘יךָ֮ לֵאמֹר֒ בְּצִדְקָתִי֙ הֱבִיאַ֣נִי יְהֹוָ֔ה לָרֶ֖שֶׁת אֶת־הָאָ֣רֶץ הַזֹּ֑את וּבְרִשְׁעַת֙ הַגּוֹיִ֣ם הָאֵ֔לֶּה יְהֹוָ֖ה מוֹרִישָׁ֥ם מִפָּנֶֽיךָ׃"
+   },
+   {
+    "n": "9:5",
+    "text": "Not for thy righteousness, or for the uprightness of thy heart, dost thou go in to possess their land; but for the wickedness of these nations the LORD thy God doth drive them out from before thee, and that He may establish the word which the LORD swore unto thy fathers, to Abraham, to Isaac, and to Jacob.",
+    "original": "לֹ֣א בְצִדְקָתְךָ֗ וּבְיֹ֙שֶׁר֙ לְבָ֣בְךָ֔ אַתָּ֥ה בָ֖א לָרֶ֣שֶׁת אֶת־אַרְצָ֑ם כִּ֞י בְּרִשְׁעַ֣ת׀ הַגּוֹיִ֣ם הָאֵ֗לֶּה יְהֹוָ֤ה אֱלֹהֶ֙יךָ֙ מוֹרִישָׁ֣ם מִפָּנֶ֔יךָ וּלְמַ֜עַן הָקִ֣ים אֶת־הַדָּבָ֗ר אֲשֶׁ֨ר נִשְׁבַּ֤ע יְהֹוָה֙ לַאֲבֹתֶ֔יךָ לְאַבְרָהָ֥ם לְיִצְחָ֖ק וּֽלְיַעֲקֹֽב׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -6186,6 +6301,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "exod|Exod 14:7": {
+  "lines": [
+   {
+    "n": "14:7",
+    "text": "And he took six hundred chosen chariots, and all the chariots of Egypt, and captains over all of them.",
+    "original": "וַיִּקַּ֗ח שֵׁשׁ־מֵא֥וֹת רֶ֙כֶב֙ בָּח֔וּר וְכֹ֖ל רֶ֣כֶב מִצְרָ֑יִם וְשָׁלִשִׁ֖ם עַל־כֻּלּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "exod|Exod 15:1-21": {
   "lines": [
    {
@@ -7737,6 +7862,16 @@
     "n": "3:15",
     "text": "And God said moreover unto Moses: ‘Thus shalt thou say unto the children of Israel: The LORD, the God of your fathers, the God of Abraham, the God of Isaac, and the God of Jacob, hath sent me unto you; this is My name for ever, and this is My memorial unto all generations.",
     "original": "וַיֹּ֩אמֶר֩ ע֨וֹד אֱלֹהִ֜ים אֶל־מֹשֶׁ֗ה כֹּֽה־תֹאמַר֮ אֶל־בְּנֵ֣י יִשְׂרָאֵל֒ יְהֹוָ֞ה אֱלֹהֵ֣י אֲבֹתֵיכֶ֗ם אֱלֹהֵ֨י אַבְרָהָ֜ם אֱלֹהֵ֥י יִצְחָ֛ק וֵאלֹהֵ֥י יַעֲקֹ֖ב שְׁלָחַ֣נִי אֲלֵיכֶ֑ם זֶה־שְּׁמִ֣י לְעֹלָ֔ם וְזֶ֥ה זִכְרִ֖י לְדֹ֥ר דֹּֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "exod|Exod 3:5": {
+  "lines": [
+   {
+    "n": "3:5",
+    "text": "And He said: ‘Draw not nigh hither; put off thy shoes from off thy feet, for the place whereon thou standest is holy ground.’",
+    "original": "וַיֹּ֖אמֶר אַל־תִּקְרַ֣ב הֲלֹ֑ם שַׁל־נְעָלֶ֙יךָ֙ מֵעַ֣ל רַגְלֶ֔יךָ כִּ֣י הַמָּק֗וֹם אֲשֶׁ֤ר אַתָּה֙ עוֹמֵ֣ד עָלָ֔יו אַדְמַת־קֹ֖דֶשׁ הֽוּא׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -12697,6 +12832,81 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 38:13-26": {
+  "lines": [
+   {
+    "n": "38:13",
+    "text": "And it was told Tamar, saying: ‘Behold, thy father-in-law goeth up to Timnah to shear his sheep.’",
+    "original": "וַיֻּגַּ֥ד לְתָמָ֖ר לֵאמֹ֑ר הִנֵּ֥ה חָמִ֛יךְ עֹלֶ֥ה תִמְנָ֖תָה לָגֹ֥ז צֹאנֽוֹ׃"
+   },
+   {
+    "n": "38:14",
+    "text": "And she put off from her the garments of her widowhood, and covered herself with her veil, and wrapped herself, and sat in the entrance of Enaim, which is by the way to Timnah; for she saw that Shelah was grown up, and she was not given unto him to wife.",
+    "original": "וַתָּ֩סַר֩ בִּגְדֵ֨י אַלְמְנוּתָ֜הּ מֵֽעָלֶ֗יהָ וַתְּכַ֤ס בַּצָּעִיף֙ וַתִּתְעַלָּ֔ף וַתֵּ֙שֶׁב֙ בְּפֶ֣תַח עֵינַ֔יִם אֲשֶׁ֖ר עַל־דֶּ֣רֶךְ תִּמְנָ֑תָה כִּ֤י רָאֲתָה֙ כִּֽי־גָדַ֣ל שֵׁלָ֔ה וְהִ֕וא לֹֽא־נִתְּנָ֥ה ל֖וֹ לְאִשָּֽׁה׃"
+   },
+   {
+    "n": "38:15",
+    "text": "When Judah saw her, he thought her to be a harlot; for she had covered her face.",
+    "original": "וַיִּרְאֶ֣הָ יְהוּדָ֔ה וַֽיַּחְשְׁבֶ֖הָ לְזוֹנָ֑ה כִּ֥י כִסְּתָ֖ה פָּנֶֽיהָ׃"
+   },
+   {
+    "n": "38:16",
+    "text": "And he turned unto her by the way, and said: ‘Come, I pray thee, let me come in unto thee’; for he knew not that she was his daughter-in-law. And she said: ‘What wilt thou give me, that thou mayest come in unto me?’",
+    "original": "וַיֵּ֨ט אֵלֶ֜יהָ אֶל־הַדֶּ֗רֶךְ וַיֹּ֙אמֶר֙ הָֽבָה־נָּא֙ אָב֣וֹא אֵלַ֔יִךְ כִּ֚י לֹ֣א יָדַ֔ע כִּ֥י כַלָּת֖וֹ הִ֑וא וַתֹּ֙אמֶר֙ מַה־תִּתֶּן־לִ֔י כִּ֥י תָב֖וֹא אֵלָֽי׃"
+   },
+   {
+    "n": "38:17",
+    "text": "And he said: ‘I will send thee a kid of the goats from the flock.’ And she said: ‘Wilt thou give me a pledge, till thou send it?’",
+    "original": "וַיֹּ֕אמֶר אָנֹכִ֛י אֲשַׁלַּ֥ח גְּדִֽי־עִזִּ֖ים מִן־הַצֹּ֑אן וַתֹּ֕אמֶר אִם־תִּתֵּ֥ן עֵרָב֖וֹן עַ֥ד שׇׁלְחֶֽךָ׃"
+   },
+   {
+    "n": "38:18",
+    "text": "And he said: ‘What pledge shall I give thee?’ And she said: ‘Thy signet and thy cord, and thy staff that is in thy hand.’ And he gave them to her, and came in unto her, and she conceived by him.",
+    "original": "וַיֹּ֗אמֶר מָ֣ה הָעֵֽרָבוֹן֮ אֲשֶׁ֣ר אֶתֶּן־לָךְ֒ וַתֹּ֗אמֶר חֹתָֽמְךָ֙ וּפְתִילֶ֔ךָ וּמַטְּךָ֖ אֲשֶׁ֣ר בְּיָדֶ֑ךָ וַיִּתֶּן־לָ֛הּ וַיָּבֹ֥א אֵלֶ֖יהָ וַתַּ֥הַר לֽוֹ׃"
+   },
+   {
+    "n": "38:19",
+    "text": "And she arose, and went away, and put off her veil from her, and put on the garments of her widowhood.",
+    "original": "וַתָּ֣קׇם וַתֵּ֔לֶךְ וַתָּ֥סַר צְעִיפָ֖הּ מֵעָלֶ֑יהָ וַתִּלְבַּ֖שׁ בִּגְדֵ֥י אַלְמְנוּתָֽהּ׃"
+   },
+   {
+    "n": "38:20",
+    "text": "And Judah sent the kid of the goats by the hand of his friend the Adullamite, to receive the pledge from the woman’s hand; but he found her not.",
+    "original": "וַיִּשְׁלַ֨ח יְהוּדָ֜ה אֶת־גְּדִ֣י הָֽעִזִּ֗ים בְּיַד֙ רֵעֵ֣הוּ הָֽעֲדֻלָּמִ֔י לָקַ֥חַת הָעֵרָב֖וֹן מִיַּ֣ד הָאִשָּׁ֑ה וְלֹ֖א מְצָאָֽהּ׃"
+   },
+   {
+    "n": "38:21",
+    "text": "Then he asked the men of her place, saying: ‘Where is the harlot, that was at Enaim by the wayside?’ And they said: ‘There hath been no harlot here.’",
+    "original": "וַיִּשְׁאַ֞ל אֶת־אַנְשֵׁ֤י מְקֹמָהּ֙ לֵאמֹ֔ר אַיֵּ֧ה הַקְּדֵשָׁ֛ה הִ֥וא בָעֵינַ֖יִם עַל־הַדָּ֑רֶךְ וַיֹּ֣אמְר֔וּ לֹא־הָיְתָ֥ה בָזֶ֖ה קְדֵשָֽׁה׃"
+   },
+   {
+    "n": "38:22",
+    "text": "And he returned to Judah, and said: ‘I have not found her; and also the men of the place said: There hath been no harlot here.’",
+    "original": "וַיָּ֙שׇׁב֙ אֶל־יְהוּדָ֔ה וַיֹּ֖אמֶר לֹ֣א מְצָאתִ֑יהָ וְגַ֨ם אַנְשֵׁ֤י הַמָּקוֹם֙ אָֽמְר֔וּ לֹא־הָיְתָ֥ה בָזֶ֖ה קְדֵשָֽׁה׃"
+   },
+   {
+    "n": "38:23",
+    "text": "And Judah said: ‘Let her take it, lest we be put to shame; behold, I sent this kid, and thou hast not found her.’",
+    "original": "וַיֹּ֤אמֶר יְהוּדָה֙ תִּֽקַּֽח־לָ֔הּ פֶּ֖ן נִהְיֶ֣ה לָב֑וּז הִנֵּ֤ה שָׁלַ֙חְתִּי֙ הַגְּדִ֣י הַזֶּ֔ה וְאַתָּ֖ה לֹ֥א מְצָאתָֽהּ׃"
+   },
+   {
+    "n": "38:24",
+    "text": "And it came to pass about three months after, that it was told Judah, saying: ‘Tamar thy daughter-in-law hath played the harlot; and moreover, behold, she is with child by harlotry.’ And Judah said: ‘Bring her forth, and let her be burnt.’",
+    "original": "וַיְהִ֣י׀ כְּמִשְׁלֹ֣שׁ חֳדָשִׁ֗ים וַיֻּגַּ֨ד לִֽיהוּדָ֤ה לֵאמֹר֙ זָֽנְתָה֙ תָּמָ֣ר כַּלָּתֶ֔ךָ וְגַ֛ם הִנֵּ֥ה הָרָ֖ה לִזְנוּנִ֑ים וַיֹּ֣אמֶר יְהוּדָ֔ה הוֹצִיא֖וּהָ וְתִשָּׂרֵֽף׃"
+   },
+   {
+    "n": "38:25",
+    "text": "When she was brought forth, she sent to her father-in-law, saying: ‘By the man, whose these are, am I with child’; and she said: ‘Discern, I pray thee, whose are these, the signet, and the cords, and the staff.’",
+    "original": "הִ֣וא מוּצֵ֗את וְהִ֨יא שָׁלְחָ֤ה אֶל־חָמִ֙יהָ֙ לֵאמֹ֔ר לְאִישׁ֙ אֲשֶׁר־אֵ֣לֶּה לּ֔וֹ אָנֹכִ֖י הָרָ֑ה וַתֹּ֙אמֶר֙ הַכֶּר־נָ֔א לְמִ֞י הַחֹתֶ֧מֶת וְהַפְּתִילִ֛ים וְהַמַּטֶּ֖ה הָאֵֽלֶּה׃"
+   },
+   {
+    "n": "38:26",
+    "text": "And Judah acknowledged them, and said: ‘She is more righteous than I; forasmuch as I gave her not to Shelah my son.’ And he knew her again no more.",
+    "original": "וַיַּכֵּ֣ר יְהוּדָ֗ה וַיֹּ֙אמֶר֙ צָֽדְקָ֣ה מִמֶּ֔נִּי כִּֽי־עַל־כֵּ֥ן לֹא־נְתַתִּ֖יהָ לְשֵׁלָ֣ה בְנִ֑י וְלֹֽא־יָסַ֥ף ע֖וֹד לְדַעְתָּֽהּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 38:24-26": {
   "lines": [
    {
@@ -17531,6 +17741,59 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "hebrews|Heb 11:29-30": {
+  "lines": [
+   {
+    "n": "11:29",
+    "text": "By faith, they passed through the Red Sea as on dry land. When the Egyptians tried to do so, they were swallowed up."
+   },
+   {
+    "n": "11:30",
+    "text": "By faith, the walls of Jericho fell down, after they had been encircled for seven days."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "hebrews|Heb 11:30": {
+  "lines": [
+   {
+    "n": "11:30",
+    "text": "By faith, the walls of Jericho fell down, after they had been encircled for seven days."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "hebrews|Heb 11:30-31": {
+  "lines": [
+   {
+    "n": "11:30",
+    "text": "By faith, the walls of Jericho fell down, after they had been encircled for seven days."
+   },
+   {
+    "n": "11:31",
+    "text": "By faith, Rahab the prostitute, didn’t perish with those who were disobedient, having received the spies in peace."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "hebrews|Heb 11:31": {
+  "lines": [
+   {
+    "n": "11:31",
+    "text": "By faith, Rahab the prostitute, didn’t perish with those who were disobedient, having received the spies in peace."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "hebrews|Heb 11:32": {
+  "lines": [
+   {
+    "n": "11:32",
+    "text": "What more shall I say? For the time would fail me if I told of Gideon, Barak, Samson, Jephthah, David, Samuel, and the prophets;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "hebrews|Heb 11:32-34": {
   "lines": [
    {
@@ -17562,6 +17825,19 @@
    {
     "n": "12:1",
     "text": "Therefore let us also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let us run with perseverance the race that is set before us,"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "hebrews|Heb 4:8-9": {
+  "lines": [
+   {
+    "n": "4:8",
+    "text": "For if Joshua had given them rest, he would not have spoken afterward of another day."
+   },
+   {
+    "n": "4:9",
+    "text": "There remains therefore a Sabbath rest for the people of God."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -17703,6 +17979,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "james|Jas 2:25": {
+  "lines": [
+   {
+    "n": "2:25",
+    "text": "In the same way, wasn’t Rahab the prostitute also justified by works, in that she received the messengers, and sent them out another way?"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "jer|Jer 19:5": {
   "lines": [
    {
@@ -17825,6 +18110,901 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "josh|Josh 1:8": {
+  "lines": [
+   {
+    "n": "1:8",
+    "text": "This book of the law shall not depart out of thy mouth, but thou shalt meditate therein day and night, that thou mayest observe to do according to all that is written therein; for then thou shalt make thy ways prosperous, and then thou shalt have good success.",
+    "original": "לֹֽא־יָמ֡וּשׁ סֵ֩פֶר֩ הַתּוֹרָ֨ה הַזֶּ֜ה מִפִּ֗יךָ וְהָגִ֤יתָ בּוֹ֙ יוֹמָ֣ם וָלַ֔יְלָה לְמַ֙עַן֙ תִּשְׁמֹ֣ר לַעֲשׂ֔וֹת כְּכׇל־הַכָּת֖וּב בּ֑וֹ כִּי־אָ֛ז תַּצְלִ֥יחַ אֶת־דְּרָכֶ֖ךָ וְאָ֥ז תַּשְׂכִּֽיל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 10:12-13": {
+  "lines": [
+   {
+    "n": "10:12",
+    "text": "Then spoke Joshua to the LORD in the day when the LORD delivered up the Amorites before the children of Israel; and he said in the sight of Israel: ‘Sun, stand thou still upon Gibeon; And thou, Moon, in the valley of Aijalon.’",
+    "original": "אָ֣ז יְדַבֵּ֤ר יְהוֹשֻׁ֙עַ֙ לַֽיהֹוָ֔ה בְּי֗וֹם תֵּ֤ת יְהֹוָה֙ אֶת־הָ֣אֱמֹרִ֔י לִפְנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל וַיֹּ֣אמֶר׀ לְעֵינֵ֣י יִשְׂרָאֵ֗ל שֶׁ֚מֶשׁ בְּגִבְע֣וֹן דּ֔וֹם וְיָרֵ֖חַ בְּעֵ֥מֶק אַיָּלֽוֹן׃"
+   },
+   {
+    "n": "10:13",
+    "text": "And the sun stood still, and the moon stayed, Until the nation had avenged themselves of their enemies. Is not this written in the book of Jashar? And the sun stayed in the midst of heaven, and hasted not to go down about a whole day.",
+    "original": "וַיִּדֹּ֨ם הַשֶּׁ֜מֶשׁ וְיָרֵ֣חַ עָמָ֗ד עַד־יִקֹּ֥ם גּוֹי֙ אֹֽיְבָ֔יו הֲלֹא־הִ֥יא כְתוּבָ֖ה עַל־סֵ֣פֶר הַיָּשָׁ֑ר וַיַּעֲמֹ֤ד הַשֶּׁ֙מֶשׁ֙ בַּחֲצִ֣י הַשָּׁמַ֔יִם וְלֹא־אָ֥ץ לָב֖וֹא כְּי֥וֹם תָּמִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 11:10": {
+  "lines": [
+   {
+    "n": "11:10",
+    "text": "And Joshua turned back at that time, and took Hazor, and smote the king thereof with the sword: for Hazor beforetime was the head of all those kingdoms.",
+    "original": "וַיָּ֨שׇׁב יְהוֹשֻׁ֜עַ בָּעֵ֤ת הַהִיא֙ וַיִּלְכֹּ֣ד אֶת־חָצ֔וֹר וְאֶת־מַלְכָּ֖הּ הִכָּ֣ה בֶחָ֑רֶב כִּֽי־חָצ֣וֹר לְפָנִ֔ים הִ֕יא רֹ֖אשׁ כׇּל־הַמַּמְלָכ֥וֹת הָאֵֽלֶּה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 11:10-13": {
+  "lines": [
+   {
+    "n": "11:10",
+    "text": "And Joshua turned back at that time, and took Hazor, and smote the king thereof with the sword: for Hazor beforetime was the head of all those kingdoms.",
+    "original": "וַיָּ֨שׇׁב יְהוֹשֻׁ֜עַ בָּעֵ֤ת הַהִיא֙ וַיִּלְכֹּ֣ד אֶת־חָצ֔וֹר וְאֶת־מַלְכָּ֖הּ הִכָּ֣ה בֶחָ֑רֶב כִּֽי־חָצ֣וֹר לְפָנִ֔ים הִ֕יא רֹ֖אשׁ כׇּל־הַמַּמְלָכ֥וֹת הָאֵֽלֶּה׃"
+   },
+   {
+    "n": "11:11",
+    "text": "And they smote all the souls that were therein with the edge of the sword, utterly destroying them; there was none left that breathed; and he burnt Hazor with fire.",
+    "original": "וַ֠יַּכּ֠וּ אֶת־כׇּל־הַנֶּ֨פֶשׁ אֲשֶׁר־בָּ֤הּ לְפִי־חֶ֙רֶב֙ הַחֲרֵ֔ם לֹ֥א נוֹתַ֖ר כׇּל־נְשָׁמָ֑ה וְאֶת־חָצ֖וֹר שָׂרַ֥ף בָּאֵֽשׁ׃"
+   },
+   {
+    "n": "11:12",
+    "text": "And all the cities of those kings, and all the kings of them, did Joshua take, and he smote them with the edge of the sword, and utterly destroyed them; as Moses the servant of the LORD commanded.",
+    "original": "וְֽאֶת־כׇּל־עָרֵ֣י הַמְּלָֽכִים־הָ֠אֵ֠לֶּה וְֽאֶת־כׇּל־מַלְכֵיהֶ֞ם לָכַ֧ד יְהוֹשֻׁ֛עַ וַיַּכֵּ֥ם לְפִי־חֶ֖רֶב הֶחֱרִ֣ים אוֹתָ֑ם כַּאֲשֶׁ֣ר צִוָּ֔ה מֹשֶׁ֖ה עֶ֥בֶד יְהֹוָֽה׃"
+   },
+   {
+    "n": "11:13",
+    "text": "But as for the cities that stood on their mounds, Israel burned none of them, save Hazor only—that did Joshua burn.",
+    "original": "רַ֣ק כׇּל־הֶעָרִ֗ים הָעֹֽמְדוֹת֙ עַל־תִּלָּ֔ם לֹ֥א שְׂרָפָ֖ם יִשְׂרָאֵ֑ל זוּלָתִ֛י אֶת־חָצ֥וֹר לְבַדָּ֖הּ שָׂרַ֥ף יְהוֹשֻֽׁעַ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 11:19": {
+  "lines": [
+   {
+    "n": "11:19",
+    "text": "There was not a city that made peace with the children of Israel, save the Hivites the inhabitants of Gibeon; they took all in battle.",
+    "original": "לֹא־הָיְתָ֣ה עִ֗יר אֲשֶׁ֤ר הִשְׁלִ֙ימָה֙ אֶל־בְּנֵ֣י יִשְׂרָאֵ֔ל בִּלְתִּ֥י הַחִוִּ֖י יֹשְׁבֵ֣י גִבְע֑וֹן אֶת־הַכֹּ֖ל לָקְח֥וּ בַמִּלְחָמָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 2:1": {
+  "lines": [
+   {
+    "n": "2:1",
+    "text": "And Joshua the son of Nun sent out of Shittim two spies secretly, saying: ‘Go view the land, and Jericho.’ And they went, and came into the house of a harlot whose name was Rahab, and lay there.",
+    "original": "וַיִּשְׁלַ֣ח יְהוֹשֻֽׁעַ־בִּן־נ֠וּן מִֽן־הַשִּׁטִּ֞ים שְׁנַֽיִם־אֲנָשִׁ֤ים מְרַגְּלִים֙ חֶ֣רֶשׁ לֵאמֹ֔ר לְכ֛וּ רְא֥וּ אֶת־הָאָ֖רֶץ וְאֶת־יְרִיח֑וֹ וַיֵּ֨לְכ֜וּ וַ֠יָּבֹ֠אוּ בֵּית־אִשָּׁ֥ה זוֹנָ֛ה וּשְׁמָ֥הּ רָחָ֖ב וַיִּשְׁכְּבוּ־שָֽׁמָּה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 2:1-7": {
+  "lines": [
+   {
+    "n": "2:1",
+    "text": "And Joshua the son of Nun sent out of Shittim two spies secretly, saying: ‘Go view the land, and Jericho.’ And they went, and came into the house of a harlot whose name was Rahab, and lay there.",
+    "original": "וַיִּשְׁלַ֣ח יְהוֹשֻֽׁעַ־בִּן־נ֠וּן מִֽן־הַשִּׁטִּ֞ים שְׁנַֽיִם־אֲנָשִׁ֤ים מְרַגְּלִים֙ חֶ֣רֶשׁ לֵאמֹ֔ר לְכ֛וּ רְא֥וּ אֶת־הָאָ֖רֶץ וְאֶת־יְרִיח֑וֹ וַיֵּ֨לְכ֜וּ וַ֠יָּבֹ֠אוּ בֵּית־אִשָּׁ֥ה זוֹנָ֛ה וּשְׁמָ֥הּ רָחָ֖ב וַיִּשְׁכְּבוּ־שָֽׁמָּה׃"
+   },
+   {
+    "n": "2:2",
+    "text": "And it was told the king of Jericho, saying: ‘Behold, there came men in hither to-night of the children of Israel to search out the land.’",
+    "original": "וַיֵּ֣אָמַ֔ר לְמֶ֥לֶךְ יְרִיח֖וֹ לֵאמֹ֑ר הִנֵּ֣ה אֲ֠נָשִׁ֠ים בָּ֣אוּ הֵ֧נָּה הַלַּ֛יְלָה מִבְּנֵ֥י יִשְׂרָאֵ֖ל לַחְפֹּ֥ר אֶת־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "2:3",
+    "text": "And the king of Jericho sent unto Rahab, saying: ‘Bring forth the men that are come to thee, that are entered into thy house; for they are come to search out all the land.’",
+    "original": "וַיִּשְׁלַח֙ מֶ֣לֶךְ יְרִיח֔וֹ אֶל־רָחָ֖ב לֵאמֹ֑ר ה֠וֹצִ֠יאִי הָאֲנָשִׁ֨ים הַבָּאִ֤ים אֵלַ֙יִךְ֙ אֲשֶׁר־בָּ֣אוּ לְבֵיתֵ֔ךְ כִּ֛י לַחְפֹּ֥ר אֶת־כׇּל־הָאָ֖רֶץ בָּֽאוּ׃"
+   },
+   {
+    "n": "2:4",
+    "text": "And the woman took the two men, and hid them; and she said: ‘Yea, the men came unto me, but I knew not whence they were;",
+    "original": "וַתִּקַּ֧ח הָאִשָּׁ֛ה אֶת־שְׁנֵ֥י הָאֲנָשִׁ֖ים וַֽתִּצְפְּנ֑וֹ וַתֹּ֣אמֶר׀ כֵּ֗ן בָּ֤אוּ אֵלַי֙ הָאֲנָשִׁ֔ים וְלֹ֥א יָדַ֖עְתִּי מֵאַ֥יִן הֵֽמָּה׃"
+   },
+   {
+    "n": "2:5",
+    "text": "and it came to pass about the time of the shutting of the gate, when it was dark, that the men went out; whither the men went I know not; pursue after them quickly; for ye shall overtake them.’",
+    "original": "וַיְהִ֨י הַשַּׁ֜עַר לִסְגּ֗וֹר בַּחֹ֙שֶׁךְ֙ וְהָאֲנָשִׁ֣ים יָצָ֔אוּ לֹ֣א יָדַ֔עְתִּי אָ֥נָה הָלְכ֖וּ הָאֲנָשִׁ֑ים רִדְפ֥וּ מַהֵ֛ר אַחֲרֵיהֶ֖ם כִּ֥י תַשִּׂיגֽוּם׃"
+   },
+   {
+    "n": "2:6",
+    "text": "But she had brought them up to the roof, and hid them with the stalks of flax, which she had spread out upon the roof.",
+    "original": "וְהִ֖יא הֶעֱלָ֣תַם הַגָּ֑גָה וַֽתִּטְמְנֵם֙ בְּפִשְׁתֵּ֣י הָעֵ֔ץ הָעֲרֻכ֥וֹת לָ֖הּ עַל־הַגָּֽג׃"
+   },
+   {
+    "n": "2:7",
+    "text": "And the men pursued after them the way to the Jordan unto the fords; and as soon as they that pursued after them were gone out, the gate was shut.",
+    "original": "וְהָאֲנָשִׁ֗ים רָדְפ֤וּ אַֽחֲרֵיהֶם֙ דֶּ֣רֶךְ הַיַּרְדֵּ֔ן עַ֖ל הַֽמַּעְבְּר֑וֹת וְהַשַּׁ֣עַר סָגָ֔רוּ אַחֲרֵ֕י כַּאֲשֶׁ֛ר יָצְא֥וּ הָרֹדְפִ֖ים אַחֲרֵיהֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 2:15": {
+  "lines": [
+   {
+    "n": "2:15",
+    "text": "Then she let them down by a cord through the window; for her house was upon the side of the wall, and she dwelt upon the wall.",
+    "original": "וַתּוֹרִדֵ֥ם בַּחֶ֖בֶל בְּעַ֣ד הַחַלּ֑וֹן כִּ֤י בֵיתָהּ֙ בְּקִ֣יר הַחוֹמָ֔ה וּבַחוֹמָ֖ה הִ֥יא יוֹשָֽׁבֶת׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 2:8-21": {
+  "lines": [
+   {
+    "n": "2:8",
+    "text": "And before they were laid down, she came up unto them upon the roof;",
+    "original": "וְהֵ֖מָּה טֶ֣רֶם יִשְׁכָּב֑וּן וְהִ֛יא עָלְתָ֥ה עֲלֵיהֶ֖ם עַל־הַגָּֽג׃"
+   },
+   {
+    "n": "2:9",
+    "text": "and she said unto the men: ‘I know that the LORD hath given you the land, and that your terror is fallen upon us, and that all the inhabitants of the land melt away before you.",
+    "original": "וַתֹּ֙אמֶר֙ אֶל־הָ֣אֲנָשִׁ֔ים יָדַ֕עְתִּי כִּֽי־נָתַ֧ן יְהֹוָ֛ה לָכֶ֖ם אֶת־הָאָ֑רֶץ וְכִֽי־נָפְלָ֤ה אֵֽימַתְכֶם֙ עָלֵ֔ינוּ וְכִ֥י נָמֹ֛גוּ כׇּל־יֹשְׁבֵ֥י הָאָ֖רֶץ מִפְּנֵיכֶֽם׃"
+   },
+   {
+    "n": "2:10",
+    "text": "For we have heard how the LORD dried up the water of the Red Sea before you, when ye came out of Egypt; and what ye did unto the two kings of the Amorites, that were beyond the Jordan, unto Sihon and to Og, whom ye utterly destroyed.",
+    "original": "כִּ֣י שָׁמַ֗עְנוּ אֵ֠ת אֲשֶׁר־הוֹבִ֨ישׁ יְהֹוָ֜ה אֶת־מֵ֤י יַם־סוּף֙ מִפְּנֵיכֶ֔ם בְּצֵאתְכֶ֖ם מִמִּצְרָ֑יִם וַאֲשֶׁ֣ר עֲשִׂיתֶ֡ם לִשְׁנֵי֩ מַלְכֵ֨י הָאֱמֹרִ֜י אֲשֶׁ֨ר בְּעֵ֤בֶר הַיַּרְדֵּן֙ לְסִיחֹ֣ן וּלְע֔וֹג אֲשֶׁ֥ר הֶחֱרַמְתֶּ֖ם אוֹתָֽם׃"
+   },
+   {
+    "n": "2:11",
+    "text": "And as soon as we had heard it, our hearts did melt, neither did there remain any more spirit in any man, because of you; for the LORD your God, He is God in heaven above, and on earth beneath.",
+    "original": "וַנִּשְׁמַע֙ וַיִּמַּ֣ס לְבָבֵ֔נוּ וְלֹא־קָ֨מָה ע֥וֹד ר֛וּחַ בְּאִ֖ישׁ מִפְּנֵיכֶ֑ם כִּ֚י יְהֹוָ֣ה אֱלֹהֵיכֶ֔ם ה֤וּא אֱלֹהִים֙ בַּשָּׁמַ֣יִם מִמַּ֔עַל וְעַל־הָאָ֖רֶץ מִתָּֽחַת׃"
+   },
+   {
+    "n": "2:12",
+    "text": "Now therefore, I pray you, swear unto me by the LORD, since I have dealt kindly with you, that ye also will deal kindly with my father’s house—and give me a true token—",
+    "original": "וְעַתָּ֗ה הִשָּֽׁבְעוּ־נָ֥א לִי֙ בַּֽיהֹוָ֔ה כִּֽי־עָשִׂ֥יתִי עִמָּכֶ֖ם חָ֑סֶד וַעֲשִׂיתֶ֨ם גַּם־אַתֶּ֜ם עִם־בֵּ֤ית אָבִי֙ חֶ֔סֶד וּנְתַתֶּ֥ם לִ֖י א֥וֹת אֱמֶֽת׃"
+   },
+   {
+    "n": "2:13",
+    "text": "and save alive my father, and my mother, and my brethren, and my sisters, and all that they have, and deliver our lives from death.’",
+    "original": "וְהַחֲיִתֶ֞ם אֶת־אָבִ֣י וְאֶת־אִמִּ֗י וְאֶת־אַחַי֙ וְאֶת־[אַחְיוֹתַ֔י] (אחותי) וְאֵ֖ת כׇּל־אֲשֶׁ֣ר לָהֶ֑ם וְהִצַּלְתֶּ֥ם אֶת־נַפְשֹׁתֵ֖ינוּ מִמָּֽוֶת׃"
+   },
+   {
+    "n": "2:14",
+    "text": "And the men said unto her: ‘Our life for yours, if ye tell not this our business; and it shall be, when the LORD giveth us the land, that we will deal kindly and truly with thee.’",
+    "original": "וַיֹּ֧אמְרוּ לָ֣הּ הָאֲנָשִׁ֗ים נַפְשֵׁ֤נוּ תַחְתֵּיכֶם֙ לָמ֔וּת אִ֚ם לֹ֣א תַגִּ֔ידוּ אֶת־דְּבָרֵ֖נוּ זֶ֑ה וְהָיָ֗ה בְּתֵת־יְהֹוָ֥ה לָ֙נוּ֙ אֶת־הָאָ֔רֶץ וְעָשִׂ֥ינוּ עִמָּ֖ךְ חֶ֥סֶד וֶאֱמֶֽת׃"
+   },
+   {
+    "n": "2:15",
+    "text": "Then she let them down by a cord through the window; for her house was upon the side of the wall, and she dwelt upon the wall.",
+    "original": "וַתּוֹרִדֵ֥ם בַּחֶ֖בֶל בְּעַ֣ד הַחַלּ֑וֹן כִּ֤י בֵיתָהּ֙ בְּקִ֣יר הַחוֹמָ֔ה וּבַחוֹמָ֖ה הִ֥יא יוֹשָֽׁבֶת׃"
+   },
+   {
+    "n": "2:16",
+    "text": "And she said unto them: ‘Get you to the mountain, lest the pursuers light upon you; and hide yourselves there three days, until the pursuers be returned; and afterward may ye go your way.’",
+    "original": "וַתֹּ֤אמֶר לָהֶם֙ הָהָ֣רָה לֵּ֔כוּ פֶּֽן־יִפְגְּע֥וּ בָכֶ֖ם הָרֹֽדְפִ֑ים וְנַחְבֵּתֶ֨ם שָׁ֜מָּה שְׁלֹ֣שֶׁת יָמִ֗ים עַ֚ד שׁ֣וֹב הָרֹֽדְפִ֔ים וְאַחַ֖ר תֵּלְכ֥וּ לְדַרְכְּכֶֽם׃"
+   },
+   {
+    "n": "2:17",
+    "text": "And the men said unto her: ‘We will be guiltless of this thine oath which thou hast made us to swear.",
+    "original": "וַיֹּאמְר֥וּ אֵלֶ֖יהָ הָאֲנָשִׁ֑ים נְקִיִּ֣ם אֲנַ֔חְנוּ מִשְּׁבֻעָתֵ֥ךְ הַזֶּ֖ה אֲשֶׁ֥ר הִשְׁבַּעְתָּֽנוּ׃"
+   },
+   {
+    "n": "2:18",
+    "text": "Behold, when we come into the land, thou shalt bind this line of scarlet thread in the window which thou didst let us down by; and thou shalt gather unto thee into the house thy father, and thy mother, and thy brethren, and all thy father’s household.",
+    "original": "הִנֵּ֛ה אֲנַ֥חְנוּ בָאִ֖ים בָּאָ֑רֶץ אֶת־תִּקְוַ֡ת חוּט֩ הַשָּׁנִ֨י הַזֶּ֜ה תִּקְשְׁרִ֗י בַּֽחַלּוֹן֙ אֲשֶׁ֣ר הוֹרַדְתֵּ֣נוּ ב֔וֹ וְאֶת־אָבִ֨יךְ וְאֶת־אִמֵּ֜ךְ וְאֶת־אַחַ֗יִךְ וְאֵת֙ כׇּל־בֵּ֣ית אָבִ֔יךְ תַּאַסְפִ֥י אֵלַ֖יִךְ הַבָּֽיְתָה׃"
+   },
+   {
+    "n": "2:19",
+    "text": "And it shall be, that whosoever shall go out of the doors of thy house into the street, his blood shall be upon his head, and we will be guiltless; and whosoever shall be with thee in the house, his blood shall be on our head, if any hand be upon him.",
+    "original": "וְהָיָ֡ה כֹּ֣ל אֲשֶׁר־יֵצֵא֩ מִדַּלְתֵ֨י בֵיתֵ֧ךְ׀הַח֛וּצָה דָּמ֥וֹ בְרֹאשׁ֖וֹ וַאֲנַ֣חְנוּ נְקִיִּ֑ם וְ֠כֹ֠ל אֲשֶׁ֨ר יִֽהְיֶ֤ה אִתָּךְ֙ בַּבַּ֔יִת דָּמ֣וֹ בְרֹאשֵׁ֔נוּ אִם־יָ֖ד תִּֽהְיֶה־בּֽוֹ׃"
+   },
+   {
+    "n": "2:20",
+    "text": "But if thou utter this our business, then we will be guiltless of thine oath which thou hast made us to swear.’",
+    "original": "וְאִם־תַּגִּ֖ידִי אֶת־דְּבָרֵ֣נוּ זֶ֑ה וְהָיִ֣ינוּ נְקִיִּ֔ם מִשְּׁבֻעָתֵ֖ךְ אֲשֶׁ֥ר הִשְׁבַּעְתָּֽנוּ׃"
+   },
+   {
+    "n": "2:21",
+    "text": "And she said: ‘According unto your words, so be it.’ And she sent them away, and they departed; and she bound the scarlet line in the window.",
+    "original": "וַתֹּ֙אמֶר֙ כְּדִבְרֵיכֶ֣ם כֶּן־ה֔וּא וַֽתְּשַׁלְּחֵ֖ם וַיֵּלֵ֑כוּ וַתִּקְשֹׁ֛ר אֶת־תִּקְוַ֥ת הַשָּׁנִ֖י בַּחַלּֽוֹן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 2:9-11": {
+  "lines": [
+   {
+    "n": "2:9",
+    "text": "and she said unto the men: ‘I know that the LORD hath given you the land, and that your terror is fallen upon us, and that all the inhabitants of the land melt away before you.",
+    "original": "וַתֹּ֙אמֶר֙ אֶל־הָ֣אֲנָשִׁ֔ים יָדַ֕עְתִּי כִּֽי־נָתַ֧ן יְהֹוָ֛ה לָכֶ֖ם אֶת־הָאָ֑רֶץ וְכִֽי־נָפְלָ֤ה אֵֽימַתְכֶם֙ עָלֵ֔ינוּ וְכִ֥י נָמֹ֛גוּ כׇּל־יֹשְׁבֵ֥י הָאָ֖רֶץ מִפְּנֵיכֶֽם׃"
+   },
+   {
+    "n": "2:10",
+    "text": "For we have heard how the LORD dried up the water of the Red Sea before you, when ye came out of Egypt; and what ye did unto the two kings of the Amorites, that were beyond the Jordan, unto Sihon and to Og, whom ye utterly destroyed.",
+    "original": "כִּ֣י שָׁמַ֗עְנוּ אֵ֠ת אֲשֶׁר־הוֹבִ֨ישׁ יְהֹוָ֜ה אֶת־מֵ֤י יַם־סוּף֙ מִפְּנֵיכֶ֔ם בְּצֵאתְכֶ֖ם מִמִּצְרָ֑יִם וַאֲשֶׁ֣ר עֲשִׂיתֶ֡ם לִשְׁנֵי֩ מַלְכֵ֨י הָאֱמֹרִ֜י אֲשֶׁ֨ר בְּעֵ֤בֶר הַיַּרְדֵּן֙ לְסִיחֹ֣ן וּלְע֔וֹג אֲשֶׁ֥ר הֶחֱרַמְתֶּ֖ם אוֹתָֽם׃"
+   },
+   {
+    "n": "2:11",
+    "text": "And as soon as we had heard it, our hearts did melt, neither did there remain any more spirit in any man, because of you; for the LORD your God, He is God in heaven above, and on earth beneath.",
+    "original": "וַנִּשְׁמַע֙ וַיִּמַּ֣ס לְבָבֵ֔נוּ וְלֹא־קָ֨מָה ע֥וֹד ר֛וּחַ בְּאִ֖ישׁ מִפְּנֵיכֶ֑ם כִּ֚י יְהֹוָ֣ה אֱלֹהֵיכֶ֔ם ה֤וּא אֱלֹהִים֙ בַּשָּׁמַ֣יִם מִמַּ֔עַל וְעַל־הָאָ֖רֶץ מִתָּֽחַת׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 21:43-45": {
+  "lines": [
+   {
+    "n": "21:43",
+    "text": "So the LORD gave unto Israel all the land which He swore to give unto their fathers; and they possessed it, and dwelt therein.",
+    "original": "וַיִּתֵּ֤ן יְהֹוָה֙ לְיִשְׂרָאֵ֔ל אֶ֨ת־כׇּל־הָאָ֔רֶץ אֲשֶׁ֥ר נִשְׁבַּ֖ע לָתֵ֣ת לַאֲבוֹתָ֑ם וַיִּרָשׁ֖וּהָ וַיֵּ֥שְׁבוּ בָֽהּ׃"
+   },
+   {
+    "n": "21:44",
+    "text": "And the LORD gave them rest round about, according to all that He swore unto their fathers; and there stood not a man of all their enemies against them; the LORD delivered all their enemies into their hand.",
+    "original": "וַיָּ֨נַח יְהֹוָ֤ה לָהֶם֙ מִסָּבִ֔יב כְּכֹ֥ל אֲשֶׁר־נִשְׁבַּ֖ע לַאֲבוֹתָ֑ם וְלֹא־עָ֨מַד אִ֤ישׁ בִּפְנֵיהֶם֙ מִכׇּל־אֹ֣יְבֵיהֶ֔ם אֵ֚ת כׇּל־אֹ֣יְבֵיהֶ֔ם נָתַ֥ן יְהֹוָ֖ה בְּיָדָֽם׃"
+   },
+   {
+    "n": "21:45",
+    "text": "There failed not aught of any good thing which the LORD had spoken unto the house of Israel; all came to pass.",
+    "original": "לֹא־נָפַ֣ל דָּבָ֔ר מִכֹּל֙ הַדָּבָ֣ר הַטּ֔וֹב אֲשֶׁר־דִּבֶּ֥ר יְהֹוָ֖ה אֶל־בֵּ֣ית יִשְׂרָאֵ֑ל הַכֹּ֖ל בָּֽא׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 3:14-17": {
+  "lines": [
+   {
+    "n": "3:14",
+    "text": "And it came to pass, when the people removed from their tents, to pass over the Jordan, the priests that bore the ark of the covenant being before the people;",
+    "original": "וַיְהִ֗י בִּנְסֹ֤עַ הָעָם֙ מֵאׇ֣הֳלֵיהֶ֔ם לַעֲבֹ֖ר אֶת־הַיַּרְדֵּ֑ן וְהַכֹּהֲנִ֗ים נֹ֥שְׂאֵ֛י הָאָר֥וֹן הַבְּרִ֖ית לִפְנֵ֥י הָעָֽם׃"
+   },
+   {
+    "n": "3:15",
+    "text": "and when they that bore the ark were come unto the Jordan, and the feet of the priests that bore the ark were dipped in the brink of the water—for the Jordan overfloweth all its banks all the time of harvest—",
+    "original": "וּכְב֞וֹא נֹשְׂאֵ֤י הָֽאָרוֹן֙ עַד־הַיַּרְדֵּ֔ן וְרַגְלֵ֤י הַכֹּֽהֲנִים֙ נֹשְׂאֵ֣י הָאָר֔וֹן נִטְבְּל֖וּ בִּקְצֵ֣ה הַמָּ֑יִם וְהַיַּרְדֵּ֗ן מָלֵא֙ עַל־כׇּל־גְּדוֹתָ֔יו כֹּ֖ל יְמֵ֥י קָצִֽיר׃"
+   },
+   {
+    "n": "3:16",
+    "text": "that the waters which came down from above stood, and rose up in one heap, a great way off from Adam, the city that is beside Zarethan; and those that went down toward the sea of the Arabah, even the Salt Sea, were wholly cut off; and the people passed over right against Jericho.",
+    "original": "וַיַּעַמְד֡וּ הַמַּ֩יִם֩ הַיֹּרְדִ֨ים מִלְמַ֜עְלָה קָ֣מוּ נֵד־אֶחָ֗ד הַרְחֵ֨ק מְאֹ֜ד (באדם) [מֵאָדָ֤ם] הָעִיר֙ אֲשֶׁר֙ מִצַּ֣ד צָֽרְתָ֔ן וְהַיֹּרְדִ֗ים עַ֣ל יָ֧ם הָעֲרָבָ֛ה יָם־הַמֶּ֖לַח תַּ֣מּוּ נִכְרָ֑תוּ וְהָעָ֥ם עָבְר֖וּ נֶ֥גֶד יְרִיחֽוֹ׃"
+   },
+   {
+    "n": "3:17",
+    "text": "And the priests that bore the ark of the covenant of the LORD stood firm on dry ground in the midst of the Jordan, while all Israel passed over on dry ground, until all the nation were passed clean over the Jordan.",
+    "original": "וַיַּעַמְד֣וּ הַכֹּהֲנִ֡ים נֹ֠שְׂאֵ֠י הָאָר֨וֹן בְּרִית־יְהֹוָ֜ה בֶּחָרָבָ֛ה בְּת֥וֹךְ הַיַּרְדֵּ֖ן הָכֵ֑ן וְכׇל־יִשְׂרָאֵ֗ל עֹֽבְרִים֙ בֶּחָ֣רָבָ֔ה עַ֤ד אֲשֶׁר־תַּ֙מּוּ֙ כׇּל־הַגּ֔וֹי לַעֲבֹ֖ר אֶת־הַיַּרְדֵּֽן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 3:16": {
+  "lines": [
+   {
+    "n": "3:16",
+    "text": "that the waters which came down from above stood, and rose up in one heap, a great way off from Adam, the city that is beside Zarethan; and those that went down toward the sea of the Arabah, even the Salt Sea, were wholly cut off; and the people passed over right against Jericho.",
+    "original": "וַיַּעַמְד֡וּ הַמַּ֩יִם֩ הַיֹּרְדִ֨ים מִלְמַ֜עְלָה קָ֣מוּ נֵד־אֶחָ֗ד הַרְחֵ֨ק מְאֹ֜ד (באדם) [מֵאָדָ֤ם] הָעִיר֙ אֲשֶׁר֙ מִצַּ֣ד צָֽרְתָ֔ן וְהַיֹּרְדִ֗ים עַ֣ל יָ֧ם הָעֲרָבָ֛ה יָם־הַמֶּ֖לַח תַּ֣מּוּ נִכְרָ֑תוּ וְהָעָ֥ם עָבְר֖וּ נֶ֥גֶד יְרִיחֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 3:16-17": {
+  "lines": [
+   {
+    "n": "3:16",
+    "text": "that the waters which came down from above stood, and rose up in one heap, a great way off from Adam, the city that is beside Zarethan; and those that went down toward the sea of the Arabah, even the Salt Sea, were wholly cut off; and the people passed over right against Jericho.",
+    "original": "וַיַּעַמְד֡וּ הַמַּ֩יִם֩ הַיֹּרְדִ֨ים מִלְמַ֜עְלָה קָ֣מוּ נֵד־אֶחָ֗ד הַרְחֵ֨ק מְאֹ֜ד (באדם) [מֵאָדָ֤ם] הָעִיר֙ אֲשֶׁר֙ מִצַּ֣ד צָֽרְתָ֔ן וְהַיֹּרְדִ֗ים עַ֣ל יָ֧ם הָעֲרָבָ֛ה יָם־הַמֶּ֖לַח תַּ֣מּוּ נִכְרָ֑תוּ וְהָעָ֥ם עָבְר֖וּ נֶ֥גֶד יְרִיחֽוֹ׃"
+   },
+   {
+    "n": "3:17",
+    "text": "And the priests that bore the ark of the covenant of the LORD stood firm on dry ground in the midst of the Jordan, while all Israel passed over on dry ground, until all the nation were passed clean over the Jordan.",
+    "original": "וַיַּעַמְד֣וּ הַכֹּהֲנִ֡ים נֹ֠שְׂאֵ֠י הָאָר֨וֹן בְּרִית־יְהֹוָ֜ה בֶּחָרָבָ֛ה בְּת֥וֹךְ הַיַּרְדֵּ֖ן הָכֵ֑ן וְכׇל־יִשְׂרָאֵ֗ל עֹֽבְרִים֙ בֶּחָ֣רָבָ֔ה עַ֤ד אֲשֶׁר־תַּ֙מּוּ֙ כׇּל־הַגּ֔וֹי לַעֲבֹ֖ר אֶת־הַיַּרְדֵּֽן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 4:1-9": {
+  "lines": [
+   {
+    "n": "4:1",
+    "text": "And it came to pass, when all the nation were clean passed over the Jordan, that the LORD spoke unto Joshua, saying:",
+    "original": "וַֽיְהִי֙ כַּאֲשֶׁר־תַּ֣מּוּ כׇל־הַגּ֔וֹי לַעֲב֖וֹר אֶת־הַיַּרְדֵּ֑ן וַיֹּ֣אמֶר יְהֹוָ֔ה אֶל־יְהוֹשֻׁ֖עַ לֵאמֹֽר׃"
+   },
+   {
+    "n": "4:2",
+    "text": "’Take you twelve men out of the people, out of every tribe a man,",
+    "original": "קְח֤וּ לָכֶם֙ מִן־הָעָ֔ם שְׁנֵ֥ים עָשָׂ֖ר אֲנָשִׁ֑ים אִישׁ־אֶחָ֥ד אִישׁ־אֶחָ֖ד מִשָּֽׁבֶט׃"
+   },
+   {
+    "n": "4:3",
+    "text": "and command ye them, saying: Take you hence out of the midst of the Jordan, out of the place where the priests’feet stood, twelve stones made ready, and carry them over with you, and lay them down in the lodging-place, where ye shall lodge this night.’",
+    "original": "וְצַוּ֣וּ אוֹתָם֮ לֵאמֹר֒ שְׂאֽוּ־לָכֶ֨ם מִזֶּ֜ה מִתּ֣וֹךְ הַיַּרְדֵּ֗ן מִמַּצַּב֙ רַגְלֵ֣י הַכֹּהֲנִ֔ים הָכִ֖ין שְׁתֵּים־עֶשְׂרֵ֣ה אֲבָנִ֑ים וְהַעֲבַרְתֶּ֤ם אוֹתָם֙ עִמָּכֶ֔ם וְהִנַּחְתֶּ֣ם אוֹתָ֔ם בַּמָּל֕וֹן אֲשֶׁר־תָּלִ֥ינוּ ב֖וֹ הַלָּֽיְלָה׃"
+   },
+   {
+    "n": "4:4",
+    "text": "Then Joshua called the twelve men, whom he had prepared of the children of Israel, out of every tribe a man;",
+    "original": "וַיִּקְרָ֣א יְהוֹשֻׁ֗עַ אֶל־שְׁנֵ֤ים הֶעָשָׂר֙ אִ֔ישׁ אֲשֶׁ֥ר הֵכִ֖ין מִבְּנֵ֣י יִשְׂרָאֵ֑ל אִישׁ־אֶחָ֥ד אִישׁ־אֶחָ֖ד מִשָּֽׁבֶט׃"
+   },
+   {
+    "n": "4:5",
+    "text": "and Joshua said unto them: ‘Pass on before the ark of the LORD your God into the midst of the Jordan, and take you up every man of you a stone upon his shoulder, according unto the number of the tribes of the children of Israel;",
+    "original": "וַיֹּ֤אמֶר לָהֶם֙ יְהוֹשֻׁ֔עַ עִ֠בְר֠וּ לִפְנֵ֨י אֲר֧וֹן יְהֹוָ֛ה אֱלֹהֵיכֶ֖ם אֶל־תּ֣וֹךְ הַיַּרְדֵּ֑ן וְהָרִ֨ימוּ לָכֶ֜ם אִ֣ישׁ אֶ֤בֶן אַחַת֙ עַל־שִׁכְמ֔וֹ לְמִסְפַּ֖ר שִׁבְטֵ֥י בְנֵֽי־יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "4:6",
+    "text": "that this may be a sign among you, that when your children ask in time to come, saying: What mean ye by these stones?",
+    "original": "לְמַ֗עַן תִּֽהְיֶ֛ה זֹ֥את א֖וֹת בְּקִרְבְּכֶ֑ם כִּֽי־יִשְׁאָל֨וּן בְּנֵיכֶ֤ם מָחָר֙ לֵאמֹ֔ר מָ֛ה הָאֲבָנִ֥ים הָאֵ֖לֶּה לָכֶֽם׃"
+   },
+   {
+    "n": "4:7",
+    "text": "then ye shall say unto them: Because the waters of the Jordan were cut off before the ark of the covenant of the LORD; when it passed over the Jordan, the waters of the Jordan were cut off; and these stones shall be for a memorial unto the children of Israel for ever.’",
+    "original": "וַאֲמַרְתֶּ֣ם לָהֶ֗ם אֲשֶׁ֨ר נִכְרְת֜וּ מֵימֵ֤י הַיַּרְדֵּן֙ מִפְּנֵי֙ אֲר֣וֹן בְּרִית־יְהֹוָ֔ה בְּעׇבְרוֹ֙ בַּיַּרְדֵּ֔ן נִכְרְת֖וּ מֵ֣י הַיַּרְדֵּ֑ן וְ֠הָי֠וּ הָאֲבָנִ֨ים הָאֵ֧לֶּה לְזִכָּר֛וֹן לִבְנֵ֥י יִשְׂרָאֵ֖ל עַד־עוֹלָֽם׃"
+   },
+   {
+    "n": "4:8",
+    "text": "And the children of Israel did so as Joshua commanded, and took up twelve stones out of the midst of the Jordan, as the LORD spoke unto Joshua, according to the number of the tribes of the children of Israel; and they carried them over with them unto the place where they lodged, and laid them down there.",
+    "original": "וַיַּעֲשׂוּ־כֵ֣ן בְּנֵי־יִשְׂרָאֵל֮ כַּאֲשֶׁ֣ר צִוָּ֣ה יְהוֹשֻׁ֒עַ֒ וַיִּשְׂא֡וּ שְׁתֵּֽי־עֶשְׂרֵ֨ה אֲבָנִ֜ים מִתּ֣וֹךְ הַיַּרְדֵּ֗ן כַּאֲשֶׁ֨ר דִּבֶּ֤ר יְהֹוָה֙ אֶל־יְהוֹשֻׁ֔עַ לְמִסְפַּ֖ר שִׁבְטֵ֣י בְנֵֽי־יִשְׂרָאֵ֑ל וַיַּעֲבִר֤וּם עִמָּם֙ אֶל־הַמָּל֔וֹן וַיַּנִּח֖וּם שָֽׁם׃"
+   },
+   {
+    "n": "4:9",
+    "text": "Joshua also set up twelve stones in the midst of the Jordan, in the place where the feet of the priests that bore the ark of the covenant stood; and they are there unto this day.",
+    "original": "וּשְׁתֵּ֧ים עֶשְׂרֵ֣ה אֲבָנִ֗ים הֵקִ֣ים יְהוֹשֻׁ֘עַ֮ בְּת֣וֹךְ הַיַּרְדֵּן֒ תַּ֗חַת מַצַּב֙ רַגְלֵ֣י הַכֹּהֲנִ֔ים נֹשְׂאֵ֖י אֲר֣וֹן הַבְּרִ֑ית וַיִּ֣הְיוּ שָׁ֔ם עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 4:18": {
+  "lines": [
+   {
+    "n": "4:18",
+    "text": "And it came to pass, as the priests that bore the ark of the covenant of the LORD came up out of the midst of the Jordan, as soon as the soles of the priests’feet were drawn up unto the dry ground, that the waters of the Jordan returned unto their place, and went over all its banks, as aforetime.",
+    "original": "וַ֠יְהִ֠י (בעלות) [כַּעֲל֨וֹת] הַכֹּהֲנִ֜ים נֹשְׂאֵ֨י אֲר֤וֹן בְּרִית־יְהֹוָה֙ מִתּ֣וֹךְ הַיַּרְדֵּ֔ן נִתְּק֗וּ כַּפּוֹת֙ רַגְלֵ֣י הַכֹּהֲנִ֔ים אֶ֖ל הֶחָרָבָ֑ה וַיָּשֻׁ֤בוּ מֵֽי־הַיַּרְדֵּן֙ לִמְקוֹמָ֔ם וַיֵּלְכ֥וּ כִתְמוֹל־שִׁלְשׁ֖וֹם עַל־כׇּל־גְּדוֹתָֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 4:19": {
+  "lines": [
+   {
+    "n": "4:19",
+    "text": "And the people came up out of the Jordan on the tenth day of the first month, and encamped in Gilgal, on the east border of Jericho.",
+    "original": "וְהָעָ֗ם עָלוּ֙ מִן־הַיַּרְדֵּ֔ן בֶּעָשׂ֖וֹר לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַֽיַּחֲנוּ֙ בַּגִּלְגָּ֔ל בִּקְצֵ֖ה מִזְרַ֥ח יְרִיחֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 4:19-20": {
+  "lines": [
+   {
+    "n": "4:19",
+    "text": "And the people came up out of the Jordan on the tenth day of the first month, and encamped in Gilgal, on the east border of Jericho.",
+    "original": "וְהָעָ֗ם עָלוּ֙ מִן־הַיַּרְדֵּ֔ן בֶּעָשׂ֖וֹר לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן וַֽיַּחֲנוּ֙ בַּגִּלְגָּ֔ל בִּקְצֵ֖ה מִזְרַ֥ח יְרִיחֽוֹ׃"
+   },
+   {
+    "n": "4:20",
+    "text": "And those twelve stones, which they took out of the Jordan, did Joshua set up in Gilgal.",
+    "original": "וְאֵת֩ שְׁתֵּ֨ים עֶשְׂרֵ֤ה הָֽאֲבָנִים֙ הָאֵ֔לֶּה אֲשֶׁ֥ר לָקְח֖וּ מִן־הַיַּרְדֵּ֑ן הֵקִ֥ים יְהוֹשֻׁ֖עַ בַּגִּלְגָּֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 4:6-7": {
+  "lines": [
+   {
+    "n": "4:6",
+    "text": "that this may be a sign among you, that when your children ask in time to come, saying: What mean ye by these stones?",
+    "original": "לְמַ֗עַן תִּֽהְיֶ֛ה זֹ֥את א֖וֹת בְּקִרְבְּכֶ֑ם כִּֽי־יִשְׁאָל֨וּן בְּנֵיכֶ֤ם מָחָר֙ לֵאמֹ֔ר מָ֛ה הָאֲבָנִ֥ים הָאֵ֖לֶּה לָכֶֽם׃"
+   },
+   {
+    "n": "4:7",
+    "text": "then ye shall say unto them: Because the waters of the Jordan were cut off before the ark of the covenant of the LORD; when it passed over the Jordan, the waters of the Jordan were cut off; and these stones shall be for a memorial unto the children of Israel for ever.’",
+    "original": "וַאֲמַרְתֶּ֣ם לָהֶ֗ם אֲשֶׁ֨ר נִכְרְת֜וּ מֵימֵ֤י הַיַּרְדֵּן֙ מִפְּנֵי֙ אֲר֣וֹן בְּרִית־יְהֹוָ֔ה בְּעׇבְרוֹ֙ בַּיַּרְדֵּ֔ן נִכְרְת֖וּ מֵ֣י הַיַּרְדֵּ֑ן וְ֠הָי֠וּ הָאֲבָנִ֨ים הָאֵ֧לֶּה לְזִכָּר֛וֹן לִבְנֵ֥י יִשְׂרָאֵ֖ל עַד־עוֹלָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 5:1": {
+  "lines": [
+   {
+    "n": "5:1",
+    "text": "And it came to pass, when all the kings of the Amorites, that were beyond the Jordan westward, and all the kings of the Canaanites, that were by the sea, heard how that the LORD had dried up the waters of the Jordan from before the children of Israel, until they were passed over, that their heart melted, neither was there spirit in them any more, because of the children of Israel.",
+    "original": "וַיְהִ֣י כִשְׁמֹ֣עַ כׇּל־מַלְכֵ֣י הָאֱמֹרִ֡י אֲשֶׁר֩ בְּעֵ֨בֶר הַיַּרְדֵּ֜ן יָ֗מָּה וְכׇל־מַלְכֵ֤י הַֽכְּנַעֲנִי֙ אֲשֶׁ֣ר עַל־הַיָּ֔ם אֵ֠ת אֲשֶׁר־הוֹבִ֨ישׁ יְהֹוָ֜ה אֶת־מֵ֧י הַיַּרְדֵּ֛ן מִפְּנֵ֥י בְנֵי־יִשְׂרָאֵ֖ל עַד־[עׇבְרָ֑ם] (עברנו) וַיִּמַּ֣ס לְבָבָ֗ם וְלֹא־הָ֨יָה בָ֥ם עוֹד֙ ר֔וּחַ מִפְּנֵ֖י בְּנֵ֥י יִשְׂרָאֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 5:10-12": {
+  "lines": [
+   {
+    "n": "5:10",
+    "text": "And the children of Israel encamped in Gilgal; and they kept the passover on the fourteenth day of the month at even in the plains of Jericho.",
+    "original": "וַיַּחֲנ֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל בַּגִּלְגָּ֑ל וַיַּעֲשׂ֣וּ אֶת־הַפֶּ֡סַח בְּאַרְבָּעָה֩ עָשָׂ֨ר י֥וֹם לַחֹ֛דֶשׁ בָּעֶ֖רֶב בְּעַֽרְב֥וֹת יְרִיחֽוֹ׃"
+   },
+   {
+    "n": "5:11",
+    "text": "And they did eat of the produce of the land on the morrow after the passover, unleavened cakes and parched corn, in the selfsame day.",
+    "original": "וַיֹּ֨אכְל֜וּ מֵעֲב֥וּר הָאָ֛רֶץ מִמׇּחֳרַ֥ת הַפֶּ֖סַח מַצּ֣וֹת וְקָל֑וּי בְּעֶ֖צֶם הַיּ֥וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "5:12",
+    "text": "And the manna ceased on the morrow, after they had eaten of the produce of the land; neither had the children of Israel manna any more; but they did eat of the fruit of the land of Canaan that year.",
+    "original": "וַיִּשְׁבֹּ֨ת הַמָּ֜ן מִֽמׇּחֳרָ֗ת בְּאׇכְלָם֙ מֵעֲב֣וּר הָאָ֔רֶץ וְלֹא־הָ֥יָה ע֛וֹד לִבְנֵ֥י יִשְׂרָאֵ֖ל מָ֑ן וַיֹּאכְל֗וּ מִתְּבוּאַת֙ אֶ֣רֶץ כְּנַ֔עַן בַּשָּׁנָ֖ה הַהִֽיא׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 5:13-15": {
+  "lines": [
+   {
+    "n": "5:13",
+    "text": "And it came to pass, when Joshua was by Jericho, that he lifted up his eyes and looked, and, behold, there stood a man over against him with his sword drawn in his hand; and Joshua went unto him, and said unto him: ‘Art thou for us, or for our adversaries?’ .",
+    "original": "וַיְהִ֗י בִּֽהְי֣וֹת יְהוֹשֻׁ֘עַ֮ בִּֽירִיחוֹ֒ וַיִּשָּׂ֤א עֵינָיו֙ וַיַּ֔רְא וְהִנֵּה־אִישׁ֙ עֹמֵ֣ד לְנֶגְדּ֔וֹ וְחַרְבּ֥וֹ שְׁלוּפָ֖ה בְּיָד֑וֹ וַיֵּ֨לֶךְ יְהוֹשֻׁ֤עַ אֵלָיו֙ וַיֹּ֣אמֶר ל֔וֹ הֲלָ֥נוּ אַתָּ֖ה אִם־לְצָרֵֽינוּ׃"
+   },
+   {
+    "n": "5:14",
+    "text": "And he said: ‘Nay, but I am captain of the host of the LORD; I am now come.’ And Joshua fell on his face to the earth, and bowed down, and said unto him: ‘What saith my lord unto his servant?’",
+    "original": "וַיֹּ֣אמֶר׀ לֹ֗א כִּ֛י אֲנִ֥י שַׂר־צְבָֽא־יְהֹוָ֖ה עַתָּ֣ה בָ֑אתִי וַיִּפֹּל֩ יְהוֹשֻׁ֨עַ אֶל־פָּנָ֥יו אַ֙רְצָה֙ וַיִּשְׁתָּ֔חוּ וַיֹּ֣אמֶר ל֔וֹ מָ֥ה אֲדֹנִ֖י מְדַבֵּ֥ר אֶל־עַבְדּֽוֹ׃"
+   },
+   {
+    "n": "5:15",
+    "text": "And the captain of the LORD’S host said unto Joshua: ‘Put off thy shoe from off thy foot; for the place whereon thou standest is holy.’ And Joshua did so.",
+    "original": "וַיֹּ֩אמֶר֩ שַׂר־צְבָ֨א יְהֹוָ֜ה אֶל־יְהוֹשֻׁ֗עַ שַׁל־נַֽעַלְךָ֙ מֵעַ֣ל רַגְלֶ֔ךָ כִּ֣י הַמָּק֗וֹם אֲשֶׁ֥ר אַתָּ֛ה עֹמֵ֥ד עָלָ֖יו קֹ֣דֶשׁ ה֑וּא וַיַּ֥עַשׂ יְהוֹשֻׁ֖עַ כֵּֽן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 5:14": {
+  "lines": [
+   {
+    "n": "5:14",
+    "text": "And he said: ‘Nay, but I am captain of the host of the LORD; I am now come.’ And Joshua fell on his face to the earth, and bowed down, and said unto him: ‘What saith my lord unto his servant?’",
+    "original": "וַיֹּ֣אמֶר׀ לֹ֗א כִּ֛י אֲנִ֥י שַׂר־צְבָֽא־יְהֹוָ֖ה עַתָּ֣ה בָ֑אתִי וַיִּפֹּל֩ יְהוֹשֻׁ֨עַ אֶל־פָּנָ֥יו אַ֙רְצָה֙ וַיִּשְׁתָּ֔חוּ וַיֹּ֣אמֶר ל֔וֹ מָ֥ה אֲדֹנִ֖י מְדַבֵּ֥ר אֶל־עַבְדּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 5:15": {
+  "lines": [
+   {
+    "n": "5:15",
+    "text": "And the captain of the LORD’S host said unto Joshua: ‘Put off thy shoe from off thy foot; for the place whereon thou standest is holy.’ And Joshua did so.",
+    "original": "וַיֹּ֩אמֶר֩ שַׂר־צְבָ֨א יְהֹוָ֜ה אֶל־יְהוֹשֻׁ֗עַ שַׁל־נַֽעַלְךָ֙ מֵעַ֣ל רַגְלֶ֔ךָ כִּ֣י הַמָּק֗וֹם אֲשֶׁ֥ר אַתָּ֛ה עֹמֵ֥ד עָלָ֖יו קֹ֣דֶשׁ ה֑וּא וַיַּ֥עַשׂ יְהוֹשֻׁ֖עַ כֵּֽן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 5:2-12": {
+  "lines": [
+   {
+    "n": "5:2",
+    "text": "At that time the LORD said unto Joshua: ‘Make thee knives of flint, and circumcise again the children of Israel the second time.’",
+    "original": "בָּעֵ֣ת הַהִ֗יא אָמַ֤ר יְהֹוָה֙ אֶל־יְהוֹשֻׁ֔עַ עֲשֵׂ֥ה לְךָ֖ חַֽרְב֣וֹת צֻרִ֑ים וְשׁ֛וּב מֹ֥ל אֶת־בְּנֵֽי־יִשְׂרָאֵ֖ל שֵׁנִֽית׃"
+   },
+   {
+    "n": "5:3",
+    "text": "And Joshua made him knives of flint, and circumcised the children of Israel at Gibeath-ha-araloth.",
+    "original": "וַיַּעַשׂ־ל֥וֹ יְהוֹשֻׁ֖עַ חַֽרְב֣וֹת צֻרִ֑ים וַיָּ֙מׇל֙ אֶת־בְּנֵ֣י יִשְׂרָאֵ֔ל אֶל־גִּבְעַ֖ת הָעֲרָלֽוֹת׃"
+   },
+   {
+    "n": "5:4",
+    "text": "And this is the cause why Joshua did circumcise: all the people that came forth out of Egypt, that were males, even all the men of war, died in the wilderness by the way, after they came forth out of Egypt.",
+    "original": "וְזֶ֥ה הַדָּבָ֖ר אֲשֶׁר־מָ֣ל יְהוֹשֻׁ֑עַ כׇּל־הָעָ֣ם הַיֹּצֵא֩ מִמִּצְרַ֨יִם הַזְּכָרִ֜ים כֹּ֣ל׀ אַנְשֵׁ֣י הַמִּלְחָמָ֗ה מֵ֤תוּ בַמִּדְבָּר֙ בַּדֶּ֔רֶךְ בְּצֵאתָ֖ם מִמִּצְרָֽיִם׃"
+   },
+   {
+    "n": "5:5",
+    "text": "For all the people that came out were circumcised; but all the people that were born in the wilderness by the way as they came forth out of Egypt, had not been circumcised.",
+    "original": "כִּֽי־מֻלִ֣ים הָי֔וּ כׇּל־הָעָ֖ם הַיֹּצְאִ֑ים וְכׇל־הָ֠עָ֠ם הַיִּלֹּדִ֨ים בַּמִּדְבָּ֥ר בַּדֶּ֛רֶךְ בְּצֵאתָ֥ם מִמִּצְרַ֖יִם לֹא־מָֽלוּ׃"
+   },
+   {
+    "n": "5:6",
+    "text": "For the children of Israel walked forty years in the wilderness, till all the nation, even the men of war that came forth out of Egypt, were consumed, because they hearkened not unto the voice of the LORD; unto whom the LORD swore that He would not let them see the land which the LORD swore unto their fathers that He would give us, a land flowing with milk and honey.",
+    "original": "כִּ֣י׀ אַרְבָּעִ֣ים שָׁנָ֗ה הָלְכ֣וּ בְנֵֽי־יִשְׂרָאֵל֮ בַּמִּדְבָּר֒ עַד־תֹּ֨ם כׇּל־הַגּ֜וֹי אַנְשֵׁ֤י הַמִּלְחָמָה֙ הַיֹּצְאִ֣ים מִמִּצְרַ֔יִם אֲשֶׁ֥ר לֹא־שָׁמְע֖וּ בְּק֣וֹל יְהֹוָ֑ה אֲשֶׁ֨ר נִשְׁבַּ֤ע יְהֹוָה֙ לָהֶ֔ם לְבִלְתִּ֞י הַרְאוֹתָ֣ם אֶת־הָאָ֗רֶץ אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֤ה לַֽאֲבוֹתָם֙ לָ֣תֶת לָ֔נוּ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃"
+   },
+   {
+    "n": "5:7",
+    "text": "And He raised up their children in their stead; them did Joshua circumcise; for they were uncircumcised, because they had not been circumcised by the way.",
+    "original": "וְאֶת־בְּנֵיהֶם֙ הֵקִ֣ים תַּחְתָּ֔ם אֹתָ֖ם מָ֣ל יְהוֹשֻׁ֑עַ כִּֽי־עֲרֵלִ֣ים הָי֔וּ כִּ֛י לֹֽא־מָ֥לוּ אוֹתָ֖ם בַּדָּֽרֶךְ׃"
+   },
+   {
+    "n": "5:8",
+    "text": "And it came to pass, when all the nation were circumcised, every one of them, that they abode in their places in the camp, till they were whole.",
+    "original": "וַיְהִ֛י כַּאֲשֶׁר־תַּ֥מּוּ כׇל־הַגּ֖וֹי לְהִמּ֑וֹל וַיֵּשְׁב֥וּ תַחְתָּ֛ם בַּֽמַּחֲנֶ֖ה עַ֥ד חֲיוֹתָֽם׃"
+   },
+   {
+    "n": "5:9",
+    "text": "And the LORD said unto Joshua: ‘This day have I rolled away the reproach of Egypt from off you.’ Wherefore the name of that place was called Gilgal, unto this day.",
+    "original": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־יְהוֹשֻׁ֔עַ הַיּ֗וֹם גַּלּ֛וֹתִי אֶת־חֶרְפַּ֥ת מִצְרַ֖יִם מֵעֲלֵיכֶ֑ם וַיִּקְרָ֞א שֵׁ֣ם הַמָּק֤וֹם הַהוּא֙ גִּלְגָּ֔ל עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "5:10",
+    "text": "And the children of Israel encamped in Gilgal; and they kept the passover on the fourteenth day of the month at even in the plains of Jericho.",
+    "original": "וַיַּחֲנ֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל בַּגִּלְגָּ֑ל וַיַּעֲשׂ֣וּ אֶת־הַפֶּ֡סַח בְּאַרְבָּעָה֩ עָשָׂ֨ר י֥וֹם לַחֹ֛דֶשׁ בָּעֶ֖רֶב בְּעַֽרְב֥וֹת יְרִיחֽוֹ׃"
+   },
+   {
+    "n": "5:11",
+    "text": "And they did eat of the produce of the land on the morrow after the passover, unleavened cakes and parched corn, in the selfsame day.",
+    "original": "וַיֹּ֨אכְל֜וּ מֵעֲב֥וּר הָאָ֛רֶץ מִמׇּחֳרַ֥ת הַפֶּ֖סַח מַצּ֣וֹת וְקָל֑וּי בְּעֶ֖צֶם הַיּ֥וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "5:12",
+    "text": "And the manna ceased on the morrow, after they had eaten of the produce of the land; neither had the children of Israel manna any more; but they did eat of the fruit of the land of Canaan that year.",
+    "original": "וַיִּשְׁבֹּ֨ת הַמָּ֜ן מִֽמׇּחֳרָ֗ת בְּאׇכְלָם֙ מֵעֲב֣וּר הָאָ֔רֶץ וְלֹא־הָ֥יָה ע֛וֹד לִבְנֵ֥י יִשְׂרָאֵ֖ל מָ֑ן וַיֹּאכְל֗וּ מִתְּבוּאַת֙ אֶ֣רֶץ כְּנַ֔עַן בַּשָּׁנָ֖ה הַהִֽיא׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 5:6-10": {
+  "lines": [
+   {
+    "n": "5:6",
+    "text": "For the children of Israel walked forty years in the wilderness, till all the nation, even the men of war that came forth out of Egypt, were consumed, because they hearkened not unto the voice of the LORD; unto whom the LORD swore that He would not let them see the land which the LORD swore unto their fathers that He would give us, a land flowing with milk and honey.",
+    "original": "כִּ֣י׀ אַרְבָּעִ֣ים שָׁנָ֗ה הָלְכ֣וּ בְנֵֽי־יִשְׂרָאֵל֮ בַּמִּדְבָּר֒ עַד־תֹּ֨ם כׇּל־הַגּ֜וֹי אַנְשֵׁ֤י הַמִּלְחָמָה֙ הַיֹּצְאִ֣ים מִמִּצְרַ֔יִם אֲשֶׁ֥ר לֹא־שָׁמְע֖וּ בְּק֣וֹל יְהֹוָ֑ה אֲשֶׁ֨ר נִשְׁבַּ֤ע יְהֹוָה֙ לָהֶ֔ם לְבִלְתִּ֞י הַרְאוֹתָ֣ם אֶת־הָאָ֗רֶץ אֲשֶׁר֩ נִשְׁבַּ֨ע יְהֹוָ֤ה לַֽאֲבוֹתָם֙ לָ֣תֶת לָ֔נוּ אֶ֛רֶץ זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃"
+   },
+   {
+    "n": "5:7",
+    "text": "And He raised up their children in their stead; them did Joshua circumcise; for they were uncircumcised, because they had not been circumcised by the way.",
+    "original": "וְאֶת־בְּנֵיהֶם֙ הֵקִ֣ים תַּחְתָּ֔ם אֹתָ֖ם מָ֣ל יְהוֹשֻׁ֑עַ כִּֽי־עֲרֵלִ֣ים הָי֔וּ כִּ֛י לֹֽא־מָ֥לוּ אוֹתָ֖ם בַּדָּֽרֶךְ׃"
+   },
+   {
+    "n": "5:8",
+    "text": "And it came to pass, when all the nation were circumcised, every one of them, that they abode in their places in the camp, till they were whole.",
+    "original": "וַיְהִ֛י כַּאֲשֶׁר־תַּ֥מּוּ כׇל־הַגּ֖וֹי לְהִמּ֑וֹל וַיֵּשְׁב֥וּ תַחְתָּ֛ם בַּֽמַּחֲנֶ֖ה עַ֥ד חֲיוֹתָֽם׃"
+   },
+   {
+    "n": "5:9",
+    "text": "And the LORD said unto Joshua: ‘This day have I rolled away the reproach of Egypt from off you.’ Wherefore the name of that place was called Gilgal, unto this day.",
+    "original": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־יְהוֹשֻׁ֔עַ הַיּ֗וֹם גַּלּ֛וֹתִי אֶת־חֶרְפַּ֥ת מִצְרַ֖יִם מֵעֲלֵיכֶ֑ם וַיִּקְרָ֞א שֵׁ֣ם הַמָּק֤וֹם הַהוּא֙ גִּלְגָּ֔ל עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "5:10",
+    "text": "And the children of Israel encamped in Gilgal; and they kept the passover on the fourteenth day of the month at even in the plains of Jericho.",
+    "original": "וַיַּחֲנ֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל בַּגִּלְגָּ֑ל וַיַּעֲשׂ֣וּ אֶת־הַפֶּ֡סַח בְּאַרְבָּעָה֩ עָשָׂ֨ר י֥וֹם לַחֹ֛דֶשׁ בָּעֶ֖רֶב בְּעַֽרְב֥וֹת יְרִיחֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 6:1-7": {
+  "lines": [
+   {
+    "n": "6:1",
+    "text": "Now Jericho was straitly shut up because of the children of Israel: none went out, and none came in.—",
+    "original": "וִֽירִיחוֹ֙ סֹגֶ֣רֶת וּמְסֻגֶּ֔רֶת מִפְּנֵ֖י בְּנֵ֣י יִשְׂרָאֵ֑ל אֵ֥ין יוֹצֵ֖א וְאֵ֥ין בָּֽא׃"
+   },
+   {
+    "n": "6:2",
+    "text": "And the LORD said unto Joshua: ‘See, I have given into thy hand Jericho, and the king thereof, even the mighty men of valour.",
+    "original": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־יְהוֹשֻׁ֔עַ רְאֵה֙ נָתַ֣תִּי בְיָֽדְךָ֔ אֶת־יְרִיח֖וֹ וְאֶת־מַלְכָּ֑הּ גִּבּוֹרֵ֖י הֶחָֽיִל׃"
+   },
+   {
+    "n": "6:3",
+    "text": "And ye shall compass the city, all the men of war, going about the city once. Thus shalt thou do six days.",
+    "original": "וְסַבֹּתֶ֣ם אֶת־הָעִ֗יר כֹּ֚ל אַנְשֵׁ֣י הַמִּלְחָמָ֔ה הַקֵּ֥יף אֶת־הָעִ֖יר פַּ֣עַם אֶחָ֑ת כֹּ֥ה תַעֲשֶׂ֖ה שֵׁ֥שֶׁת יָמִֽים׃"
+   },
+   {
+    "n": "6:4",
+    "text": "And seven priests shall bear seven rams’horns before the ark; and the seventh day ye shall compass the city seven times, and the priests shall blow with the horns.",
+    "original": "וְשִׁבְעָ֣ה כֹהֲנִ֡ים יִשְׂאוּ֩ שִׁבְעָ֨ה שׁוֹפְר֤וֹת הַיּֽוֹבְלִים֙ לִפְנֵ֣י הָאָר֔וֹן וּבַיּוֹם֙ הַשְּׁבִיעִ֔י תָּסֹ֥בּוּ אֶת־הָעִ֖יר שֶׁ֣בַע פְּעָמִ֑ים וְהַכֹּ֣הֲנִ֔ים יִתְקְע֖וּ בַּשּׁוֹפָרֽוֹת׃"
+   },
+   {
+    "n": "6:5",
+    "text": "And it shall be, that when they make a long blast with the ram’s horn, and when ye hear the sound of the horn, all the people shall shout with a great shout; and the wall of the city shall fall down flat, and the people shall go up every man straight before him.’",
+    "original": "וְהָיָ֞ה בִּמְשֹׁ֣ךְ׀ בְּקֶ֣רֶן הַיּוֹבֵ֗ל (בשמעכם) [כְּשׇׁמְעֲכֶם֙] אֶת־ק֣וֹל הַשּׁוֹפָ֔ר יָרִ֥יעוּ כׇל־הָעָ֖ם תְּרוּעָ֣ה גְדוֹלָ֑ה וְנָ֨פְלָ֜ה חוֹמַ֤ת הָעִיר֙ תַּחְתֶּ֔יהָ וְעָל֥וּ הָעָ֖ם אִ֥ישׁ נֶגְדּֽוֹ׃"
+   },
+   {
+    "n": "6:6",
+    "text": "And Joshua the son of Nun called the priests, and said unto them: ‘Take up the ark of the covenant, and let seven priests bear seven rams’horns before the ark of the LORD.’",
+    "original": "וַיִּקְרָ֞א יְהוֹשֻׁ֤עַ בִּן־נוּן֙ אֶל־הַכֹּ֣הֲנִ֔ים וַיֹּ֣אמֶר אֲלֵהֶ֔ם שְׂא֖וּ אֶת־אֲר֣וֹן הַבְּרִ֑ית וְשִׁבְעָ֣ה כֹהֲנִ֗ים יִשְׂאוּ֙ שִׁבְעָ֤ה שֽׁוֹפְרוֹת֙ יֽוֹבְלִ֔ים לִפְנֵ֖י אֲר֥וֹן יְהֹוָֽה׃"
+   },
+   {
+    "n": "6:7",
+    "text": "And he said unto the people: ‘Pass on, and compass the city, and let the armed body pass on before the ark of the LORD.’",
+    "original": "(ויאמרו) [וַיֹּ֙אמֶר֙] אֶל־הָעָ֔ם עִבְר֖וּ וְסֹ֣בּוּ אֶת־הָעִ֑יר וְהֶ֣חָל֔וּץ יַעֲבֹ֕ר לִפְנֵ֖י אֲר֥וֹן יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 6:10-16": {
+  "lines": [
+   {
+    "n": "6:10",
+    "text": "And Joshua commanded the people, saying: ‘Ye shall not shout, nor let your voice be heard, neither shall any word proceed out of your mouth, until the day I bid you shout; then shall ye shout.’",
+    "original": "וְאֶת־הָעָם֩ צִוָּ֨ה יְהוֹשֻׁ֜עַ לֵאמֹ֗ר לֹ֤א תָרִ֙יעוּ֙ וְלֹא־תַשְׁמִ֣יעוּ אֶת־קֽוֹלְכֶ֔ם וְלֹא־יֵצֵ֥א מִפִּיכֶ֖ם דָּבָ֑ר עַ֠ד י֣וֹם אׇמְרִ֧י אֲלֵיכֶ֛ם הָרִ֖יעוּ וַהֲרִיעֹתֶֽם׃"
+   },
+   {
+    "n": "6:11",
+    "text": "So he caused the ark of the LORD to compass the city, going about it once; and they came into the camp, and lodged in the camp.",
+    "original": "וַיַּסֵּ֤ב אֲרוֹן־יְהֹוָה֙ אֶת־הָעִ֔יר הַקֵּ֖ף פַּ֣עַם אֶחָ֑ת וַיָּבֹ֙אוּ֙ הַֽמַּחֲנֶ֔ה וַיָּלִ֖ינוּ בַּֽמַּחֲנֶֽה׃"
+   },
+   {
+    "n": "6:12",
+    "text": "And Joshua rose early in the morning, and the priests took up the ark of the LORD.",
+    "original": "וַיַּשְׁכֵּ֥ם יְהוֹשֻׁ֖עַ בַּבֹּ֑קֶר וַיִּשְׂא֥וּ הַכֹּהֲנִ֖ים אֶת־אֲר֥וֹן יְהֹוָֽה׃"
+   },
+   {
+    "n": "6:13",
+    "text": "And the seven priests bearing the seven rams’horns before the ark of the LORD went on continually, and blew with the horns; and the armed men went before them; and the rearward came after the ark of the LORD, [the priests] blowing with the horns continually.",
+    "original": "וְשִׁבְעָ֣ה הַכֹּהֲנִ֡ים נֹשְׂאִים֩ שִׁבְעָ֨ה שׁוֹפְר֜וֹת הַיֹּבְלִ֗ים לִפְנֵי֙ אֲר֣וֹן יְהֹוָ֔ה הֹלְכִ֣ים הָל֔וֹךְ וְתָקְע֖וּ בַּשּׁוֹפָר֑וֹת וְהֶחָלוּץ֙ הֹלֵ֣ךְ לִפְנֵיהֶ֔ם וְהַֽמְאַסֵּ֗ף הֹלֵךְ֙ אַֽחֲרֵי֙ אֲר֣וֹן יְהֹוָ֔ה (הולך) [הָל֖וֹךְ] וְתָק֥וֹעַ בַּשּׁוֹפָרֽוֹת׃"
+   },
+   {
+    "n": "6:14",
+    "text": "And the second day they compassed the city once, and returned into the camp; so they did six days.",
+    "original": "וַיָּסֹ֨בּוּ אֶת־הָעִ֜יר בַּיּ֤וֹם הַשֵּׁנִי֙ פַּ֣עַם אַחַ֔ת וַיָּשֻׁ֖בוּ הַֽמַּחֲנֶ֑ה כֹּ֥ה עָשׂ֖וּ שֵׁ֥שֶׁת יָמִֽים׃"
+   },
+   {
+    "n": "6:15",
+    "text": "And it came to pass on the seventh day, that they rose early at the dawning of the day, and compassed the city after the same manner seven times; only on that day they compassed the city seven times.",
+    "original": "וַיְהִ֣י׀ בַּיּ֣וֹם הַשְּׁבִיעִ֗י וַיַּשְׁכִּ֙מוּ֙ כַּעֲל֣וֹת הַשַּׁ֔חַר וַיָּסֹ֧בּוּ אֶת־הָעִ֛יר כַּמִּשְׁפָּ֥ט הַזֶּ֖ה שֶׁ֣בַע פְּעָמִ֑ים רַ֚ק בַּיּ֣וֹם הַה֔וּא סָבְב֥וּ אֶת־הָעִ֖יר שֶׁ֥בַע פְּעָמִֽים׃"
+   },
+   {
+    "n": "6:16",
+    "text": "And it came to pass at the seventh time, when the priests blew with the horns, that Joshua said unto the people: ‘Shout; for the LORD hath given you the city.",
+    "original": "וַֽיְהִי֙ בַּפַּ֣עַם הַשְּׁבִיעִ֔ית תָּקְע֥וּ הַכֹּהֲנִ֖ים בַּשּׁוֹפָר֑וֹת וַיֹּ֨אמֶר יְהוֹשֻׁ֤עַ אֶל־הָעָם֙ הָרִ֔יעוּ כִּֽי־נָתַ֧ן יְהֹוָ֛ה לָכֶ֖ם אֶת־הָעִֽיר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 6:17-19": {
+  "lines": [
+   {
+    "n": "6:17",
+    "text": "And the city shall be devoted, even it and all that is therein, to the LORD; only Rahab the harlot shall live, she and all that are with her in the house, because she hid the messengers that we sent.",
+    "original": "וְהָיְתָ֨ה הָעִ֥יר חֵ֛רֶם הִ֥יא וְכׇל־אֲשֶׁר־בָּ֖הּ לַֽיהֹוָ֑ה רַק֩ רָחָ֨ב הַזּוֹנָ֜ה תִּֽחְיֶ֗ה הִ֚יא וְכׇל־אֲשֶׁ֣ר אִתָּ֣הּ בַּבַּ֔יִת כִּ֣י הֶחְבְּאַ֔תָה אֶת־הַמַּלְאָכִ֖ים אֲשֶׁ֥ר שָׁלָֽחְנוּ׃"
+   },
+   {
+    "n": "6:18",
+    "text": "And ye, in any wise keep yourselves from the devoted thing, lest ye make yourselves accursed by taking of the devoted thing, so should ye make the camp of Israel accursed, and trouble it.",
+    "original": "וְרַק־אַתֶּם֙ שִׁמְר֣וּ מִן־הַחֵ֔רֶם פֶּֽן־תַּחֲרִ֖ימוּ וּלְקַחְתֶּ֣ם מִן־הַחֵ֑רֶם וְשַׂמְתֶּ֞ם אֶת־מַחֲנֵ֤ה יִשְׂרָאֵל֙ לְחֵ֔רֶם וַעֲכַרְתֶּ֖ם אוֹתֽוֹ׃"
+   },
+   {
+    "n": "6:19",
+    "text": "But all the silver, and gold, and vessels of brass and iron, are holy unto the LORD; they shall come into the treasury of the LORD.’",
+    "original": "וְכֹ֣ל׀ כֶּ֣סֶף וְזָהָ֗ב וּכְלֵ֤י נְחֹ֙שֶׁת֙ וּבַרְזֶ֔ל קֹ֥דֶשׁ ה֖וּא לַיהֹוָ֑ה אוֹצַ֥ר יְהֹוָ֖ה יָבֽוֹא׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 6:2-5": {
+  "lines": [
+   {
+    "n": "6:2",
+    "text": "And the LORD said unto Joshua: ‘See, I have given into thy hand Jericho, and the king thereof, even the mighty men of valour.",
+    "original": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־יְהוֹשֻׁ֔עַ רְאֵה֙ נָתַ֣תִּי בְיָֽדְךָ֔ אֶת־יְרִיח֖וֹ וְאֶת־מַלְכָּ֑הּ גִּבּוֹרֵ֖י הֶחָֽיִל׃"
+   },
+   {
+    "n": "6:3",
+    "text": "And ye shall compass the city, all the men of war, going about the city once. Thus shalt thou do six days.",
+    "original": "וְסַבֹּתֶ֣ם אֶת־הָעִ֗יר כֹּ֚ל אַנְשֵׁ֣י הַמִּלְחָמָ֔ה הַקֵּ֥יף אֶת־הָעִ֖יר פַּ֣עַם אֶחָ֑ת כֹּ֥ה תַעֲשֶׂ֖ה שֵׁ֥שֶׁת יָמִֽים׃"
+   },
+   {
+    "n": "6:4",
+    "text": "And seven priests shall bear seven rams’horns before the ark; and the seventh day ye shall compass the city seven times, and the priests shall blow with the horns.",
+    "original": "וְשִׁבְעָ֣ה כֹהֲנִ֡ים יִשְׂאוּ֩ שִׁבְעָ֨ה שׁוֹפְר֤וֹת הַיּֽוֹבְלִים֙ לִפְנֵ֣י הָאָר֔וֹן וּבַיּוֹם֙ הַשְּׁבִיעִ֔י תָּסֹ֥בּוּ אֶת־הָעִ֖יר שֶׁ֣בַע פְּעָמִ֑ים וְהַכֹּ֣הֲנִ֔ים יִתְקְע֖וּ בַּשּׁוֹפָרֽוֹת׃"
+   },
+   {
+    "n": "6:5",
+    "text": "And it shall be, that when they make a long blast with the ram’s horn, and when ye hear the sound of the horn, all the people shall shout with a great shout; and the wall of the city shall fall down flat, and the people shall go up every man straight before him.’",
+    "original": "וְהָיָ֞ה בִּמְשֹׁ֣ךְ׀ בְּקֶ֣רֶן הַיּוֹבֵ֗ל (בשמעכם) [כְּשׇׁמְעֲכֶם֙] אֶת־ק֣וֹל הַשּׁוֹפָ֔ר יָרִ֥יעוּ כׇל־הָעָ֖ם תְּרוּעָ֣ה גְדוֹלָ֑ה וְנָ֨פְלָ֜ה חוֹמַ֤ת הָעִיר֙ תַּחְתֶּ֔יהָ וְעָל֥וּ הָעָ֖ם אִ֥ישׁ נֶגְדּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 6:20": {
+  "lines": [
+   {
+    "n": "6:20",
+    "text": "So the people shouted, and [the priests] blew with the horns. And it came to pass, when the people heard the sound of the horn, that the people shouted with a great shout, and the wall fell down flat, so that the people went up into the city, every man straight before him, and they took the city.",
+    "original": "וַיָּ֣רַע הָעָ֔ם וַֽיִּתְקְע֖וּ בַּשֹּׁפָר֑וֹת וַיְהִי֩ כִשְׁמֹ֨עַ הָעָ֜ם אֶת־ק֣וֹל הַשּׁוֹפָ֗ר וַיָּרִ֤יעוּ הָעָם֙ תְּרוּעָ֣ה גְדוֹלָ֔ה וַתִּפֹּ֨ל הַחוֹמָ֜ה תַּחְתֶּ֗יהָ וַיַּ֨עַל הָעָ֤ם הָעִ֙ירָה֙ אִ֣ישׁ נֶגְדּ֔וֹ וַֽיִּלְכְּד֖וּ אֶת־הָעִֽיר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 6:21-25": {
+  "lines": [
+   {
+    "n": "6:21",
+    "text": "And they utterly destroyed all that was in the city, both man and woman, both young and old, and ox, and sheep, and ass, with the edge of the sword.",
+    "original": "וַֽיַּחֲרִ֙ימוּ֙ אֶת־כׇּל־אֲשֶׁ֣ר בָּעִ֔יר מֵאִישׁ֙ וְעַד־אִשָּׁ֔ה מִנַּ֖עַר וְעַד־זָקֵ֑ן וְעַ֨ד שׁ֥וֹר וָשֶׂ֛ה וַחֲמ֖וֹר לְפִי־חָֽרֶב׃"
+   },
+   {
+    "n": "6:22",
+    "text": "And Joshua said unto the two men that had spied out the land: ‘Go into the harlot’s house, and bring out thence the woman, and all that she hath, as ye swore unto her.’",
+    "original": "וְלִשְׁנַ֨יִם הָאֲנָשִׁ֜ים הַֽמְרַגְּלִ֤ים אֶת־הָאָ֙רֶץ֙ אָמַ֣ר יְהוֹשֻׁ֔עַ בֹּ֖אוּ בֵּית־הָאִשָּׁ֣ה הַזּוֹנָ֑ה וְהוֹצִ֨יאוּ מִשָּׁ֤ם אֶת־הָֽאִשָּׁה֙ וְאֶת־כׇּל־אֲשֶׁר־לָ֔הּ כַּאֲשֶׁ֥ר נִשְׁבַּעְתֶּ֖ם לָֽהּ׃"
+   },
+   {
+    "n": "6:23",
+    "text": "And the young men the spies went in, and brought out Rahab, and her father, and her mother, and her brethren, and all that she had, all her kindred also they brought out; and they set them without the camp of Israel.",
+    "original": "וַיָּבֹ֜אוּ הַנְּעָרִ֣ים הַֽמְרַגְּלִ֗ים וַיֹּצִ֡יאוּ אֶת־רָ֠חָ֠ב וְאֶת־אָבִ֨יהָ וְאֶת־אִמָּ֤הּ וְאֶת־אַחֶ֙יהָ֙ וְאֶת־כׇּל־אֲשֶׁר־לָ֔הּ וְאֵ֥ת כׇּל־מִשְׁפְּחוֹתֶ֖יהָ הוֹצִ֑יאוּ וַיַּ֨נִּיח֔וּם מִח֖וּץ לְמַחֲנֵ֥ה יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "6:24",
+    "text": "And they burnt the city with fire, and all that was therein; only the silver, and the gold, and the vessels of brass and of iron, they put into the treasury of the house of the LORD.",
+    "original": "וְהָעִ֛יר שָׂרְפ֥וּ בָאֵ֖שׁ וְכׇל־אֲשֶׁר־בָּ֑הּ רַ֣ק׀ הַכֶּ֣סֶף וְהַזָּהָ֗ב וּכְלֵ֤י הַנְּחֹ֙שֶׁת֙ וְהַבַּרְזֶ֔ל נָתְנ֖וּ אוֹצַ֥ר בֵּית־יְהֹוָֽה׃"
+   },
+   {
+    "n": "6:25",
+    "text": "But Rahab the harlot, and her father’s household, and all that she had, did Joshua save alive; and she dwelt in the midst of Israel, unto this day; because she hid the messengers, whom Joshua sent to spy out Jericho.",
+    "original": "וְֽאֶת־רָחָ֣ב הַ֠זּוֹנָ֠ה וְאֶת־בֵּ֨ית אָבִ֤יהָ וְאֶת־כׇּל־אֲשֶׁר־לָהּ֙ הֶחֱיָ֣ה יְהוֹשֻׁ֔עַ וַתֵּ֙שֶׁב֙ בְּקֶ֣רֶב יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַזֶּ֑ה כִּ֤י הֶחְבִּ֙יאָה֙ אֶת־הַמַּלְאָכִ֔ים אֲשֶׁר־שָׁלַ֥ח יְהוֹשֻׁ֖עַ לְרַגֵּ֥ל אֶת־יְרִיחֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 6:25": {
+  "lines": [
+   {
+    "n": "6:25",
+    "text": "But Rahab the harlot, and her father’s household, and all that she had, did Joshua save alive; and she dwelt in the midst of Israel, unto this day; because she hid the messengers, whom Joshua sent to spy out Jericho.",
+    "original": "וְֽאֶת־רָחָ֣ב הַ֠זּוֹנָ֠ה וְאֶת־בֵּ֨ית אָבִ֤יהָ וְאֶת־כׇּל־אֲשֶׁר־לָהּ֙ הֶחֱיָ֣ה יְהוֹשֻׁ֔עַ וַתֵּ֙שֶׁב֙ בְּקֶ֣רֶב יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַזֶּ֑ה כִּ֤י הֶחְבִּ֙יאָה֙ אֶת־הַמַּלְאָכִ֔ים אֲשֶׁר־שָׁלַ֥ח יְהוֹשֻׁ֖עַ לְרַגֵּ֥ל אֶת־יְרִיחֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 6:25-27": {
+  "lines": [
+   {
+    "n": "6:25",
+    "text": "But Rahab the harlot, and her father’s household, and all that she had, did Joshua save alive; and she dwelt in the midst of Israel, unto this day; because she hid the messengers, whom Joshua sent to spy out Jericho.",
+    "original": "וְֽאֶת־רָחָ֣ב הַ֠זּוֹנָ֠ה וְאֶת־בֵּ֨ית אָבִ֤יהָ וְאֶת־כׇּל־אֲשֶׁר־לָהּ֙ הֶחֱיָ֣ה יְהוֹשֻׁ֔עַ וַתֵּ֙שֶׁב֙ בְּקֶ֣רֶב יִשְׂרָאֵ֔ל עַ֖ד הַיּ֣וֹם הַזֶּ֑ה כִּ֤י הֶחְבִּ֙יאָה֙ אֶת־הַמַּלְאָכִ֔ים אֲשֶׁר־שָׁלַ֥ח יְהוֹשֻׁ֖עַ לְרַגֵּ֥ל אֶת־יְרִיחֽוֹ׃"
+   },
+   {
+    "n": "6:26",
+    "text": "And Joshua charged the people with an oath at that time, saying: ‘Cursed be the man before the LORD, that riseth up and buildeth this city, even Jericho; with the loss of his first-born shall he lay the foundation thereof, and with the loss of his youngest son shall he set up the gates of it.’",
+    "original": "וַיַּשְׁבַּ֣ע יְהוֹשֻׁ֔עַ בָּעֵ֥ת הַהִ֖יא לֵאמֹ֑ר אָר֨וּר הָאִ֜ישׁ לִפְנֵ֣י יְהֹוָ֗ה אֲשֶׁ֤ר יָקוּם֙ וּבָנָ֞ה אֶת־הָעִ֤יר הַזֹּאת֙ אֶת־יְרִיח֔וֹ בִּבְכֹר֣וֹ יְיַסְּדֶ֔נָּה וּבִצְעִיר֖וֹ יַצִּ֥יב דְּלָתֶֽיהָ׃"
+   },
+   {
+    "n": "6:27",
+    "text": "So the LORD was with Joshua; and his fame was in all the land.",
+    "original": "וַיְהִ֥י יְהֹוָ֖ה אֶת־יְהוֹשֻׁ֑עַ וַיְהִ֥י שׇׁמְע֖וֹ בְּכׇל־הָאָֽרֶץ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 7:1-5": {
+  "lines": [
+   {
+    "n": "7:1",
+    "text": "But the children of Israel committed a trespass concerning the devoted thing; for Achan, the son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah, took of the devoted thing; and the anger of the LORD was kindled against the children of Israel.",
+    "original": "וַיִּמְעֲל֧וּ בְנֵי־יִשְׂרָאֵ֛ל מַ֖עַל בַּחֵ֑רֶם וַיִּקַּ֡ח עָכָ֣ן בֶּן־כַּרְמִי֩ בֶן־זַבְדִּ֨י בֶן־זֶ֜רַח לְמַטֵּ֤ה יְהוּדָה֙ מִן־הַחֵ֔רֶם וַיִּחַר־אַ֥ף יְהֹוָ֖ה בִּבְנֵ֥י יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "7:2",
+    "text": "And Joshua sent men from Jericho to Ai, which is beside Beth-aven, on the east side of Beth-el, and spoke unto them, saying: ‘Go up and spy out the land.’ And the men went up and spied out Ai.",
+    "original": "וַיִּשְׁלַח֩ יְהוֹשֻׁ֨עַ אֲנָשִׁ֜ים מִירִיח֗וֹ הָעַ֞י אֲשֶׁ֨ר עִם־בֵּ֥ית אָ֙וֶן֙ מִקֶּ֣דֶם לְבֵֽית־אֵ֔ל וַיֹּ֤אמֶר אֲלֵיהֶם֙ לֵאמֹ֔ר עֲל֖וּ וְרַגְּל֣וּ אֶת־הָאָ֑רֶץ וַֽיַּעֲלוּ֙ הָאֲנָשִׁ֔ים וַֽיְרַגְּל֖וּ אֶת־הָעָֽי׃"
+   },
+   {
+    "n": "7:3",
+    "text": "And they returned to Joshua, and said unto him: ‘Let not all the people go up; but let about two or three thousand men go up and smite Ai; make not all the people to toil thither; for they are but few.’",
+    "original": "וַיָּשֻׁ֣בוּ אֶל־יְהוֹשֻׁ֗עַ וַיֹּאמְר֣וּ אֵלָיו֮ אַל־יַ֣עַל כׇּל־הָעָם֒ כְּאַלְפַּ֣יִם אִ֗ישׁ א֚וֹ כִּשְׁלֹ֣שֶׁת אֲלָפִ֣ים אִ֔ישׁ יַעֲל֖וּ וְיַכּ֣וּ אֶת־הָעָ֑י אַל־תְּיַגַּע־שָׁ֙מָּה֙ אֶת־כׇּל־הָעָ֔ם כִּ֥י מְעַ֖ט הֵֽמָּה׃"
+   },
+   {
+    "n": "7:4",
+    "text": "So there went up thither of the people about three thousand men; and they fled before the men of Ai.",
+    "original": "וַיַּעֲל֤וּ מִן־הָעָם֙ שָׁ֔מָּה כִּשְׁלֹ֥שֶׁת אֲלָפִ֖ים אִ֑ישׁ וַיָּנֻ֕סוּ לִפְנֵ֖י אַנְשֵׁ֥י הָעָֽי׃"
+   },
+   {
+    "n": "7:5",
+    "text": "And the men of Ai smote of them about thirty and six men; and they chased them from before the gate even unto Shebarim, and smote them at the descent; and the hearts of the people melted, and became as water.",
+    "original": "וַיַּכּ֨וּ מֵהֶ֜ם אַנְשֵׁ֣י הָעַ֗י כִּשְׁלֹשִׁ֤ים וְשִׁשָּׁה֙ אִ֔ישׁ וַֽיִּרְדְּפ֞וּם לִפְנֵ֤י הַשַּׁ֙עַר֙ עַד־הַשְּׁבָרִ֔ים וַיַּכּ֖וּם בַּמּוֹרָ֑ד וַיִּמַּ֥ס לְבַב־הָעָ֖ם וַיְהִ֥י לְמָֽיִם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 7:20-21": {
+  "lines": [
+   {
+    "n": "7:20",
+    "text": "And Achan answered Joshua, and said: ‘Of a truth I have sinned against the LORD, the God of Israel, and thus and thus have I done.",
+    "original": "וַיַּ֧עַן עָכָ֛ן אֶת־יְהוֹשֻׁ֖עַ וַיֹּאמַ֑ר אׇמְנָ֗ה אָנֹכִ֤י חָטָ֙אתִי֙ לַֽיהֹוָה֙ אֱלֹהֵ֣י יִשְׂרָאֵ֔ל וְכָזֹ֥את וְכָזֹ֖את עָשִֽׂיתִי׃"
+   },
+   {
+    "n": "7:21",
+    "text": "When I saw among the spoil a goodly Shinar mantle, and two hundred shekels of silver, and a wedge of gold of fifty shekels weight, then I coveted them, and took them; and, behold, they are hid in the earth in the midst of my tent, and the silver under it.’",
+    "original": "(ואראה) [וָאֵ֣רֶא] בַשָּׁלָ֡ל אַדֶּ֣רֶת שִׁנְעָר֩ אַחַ֨ת טוֹבָ֜ה וּמָאתַ֧יִם שְׁקָלִ֣ים כֶּ֗סֶף וּלְשׁ֨וֹן זָהָ֤ב אֶחָד֙ חֲמִשִּׁ֤ים שְׁקָלִים֙ מִשְׁקָל֔וֹ וָאֶחְמְדֵ֖ם וָאֶקָּחֵ֑ם וְהִנָּ֨ם טְמוּנִ֥ים בָּאָ֛רֶץ בְּת֥וֹךְ הָאׇהֳלִ֖י וְהַכֶּ֥סֶף תַּחְתֶּֽיהָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 7:24-26": {
+  "lines": [
+   {
+    "n": "7:24",
+    "text": "And Joshua, and all Israel with him, took Achan the son of Zerah, and the silver, and the mantle, and the wedge of gold, and his sons, and his daughters, and his oxen, and his asses, and his sheep, and his tent, and all that he had; and they brought them up unto the valley of Achor.",
+    "original": "וַיִּקַּ֣ח יְהוֹשֻׁ֣עַ אֶת־עָכָ֣ן בֶּן־זֶ֡רַח וְאֶת־הַכֶּ֣סֶף וְאֶת־הָאַדֶּ֣רֶת וְֽאֶת־לְשׁ֣וֹן הַזָּהָ֡ב וְֽאֶת־בָּנָ֡יו וְֽאֶת־בְּנֹתָ֡יו וְאֶת־שׁוֹרוֹ֩ וְאֶת־חֲמֹר֨וֹ וְאֶת־צֹאנ֤וֹ וְאֶֽת־אׇהֳלוֹ֙ וְאֶת־כׇּל־אֲשֶׁר־ל֔וֹ וְכׇל־יִשְׂרָאֵ֖ל עִמּ֑וֹ וַיַּעֲל֥וּ אֹתָ֖ם עֵ֥מֶק עָכֽוֹר׃"
+   },
+   {
+    "n": "7:25",
+    "text": "And Joshua said: ‘Why hast thou troubled us? the LORD shall trouble thee this day.’ And all Israel stoned him with stones; and they burned them with fire, and stoned them with stones.",
+    "original": "וַיֹּ֤אמֶר יְהוֹשֻׁ֙עַ֙ מֶ֣ה עֲכַרְתָּ֔נוּ יַעְכׇּרְךָ֥ יְהֹוָ֖ה בַּיּ֣וֹם הַזֶּ֑ה וַיִּרְגְּמ֨וּ אֹת֤וֹ כׇל־יִשְׂרָאֵל֙ אֶ֔בֶן וַיִּשְׂרְפ֤וּ אֹתָם֙ בָּאֵ֔שׁ וַיִּסְקְל֥וּ אֹתָ֖ם בָּאֲבָנִֽים׃"
+   },
+   {
+    "n": "7:26",
+    "text": "And they raised over him a great heap of stones, unto this day; and the LORD turned from the fierceness of His anger. Wherefore the name of that place was called The valley of Achor, unto this day.",
+    "original": "וַיָּקִ֨ימוּ עָלָ֜יו גַּל־אֲבָנִ֣ים גָּד֗וֹל עַ֚ד הַיּ֣וֹם הַזֶּ֔ה וַיָּ֥שׇׁב יְהֹוָ֖ה מֵחֲר֣וֹן אַפּ֑וֹ עַל־כֵּ֠ן קָרָ֞א שֵׁ֣ם הַמָּק֤וֹם הַהוּא֙ עֵ֣מֶק עָכ֔וֹר עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 8:2": {
+  "lines": [
+   {
+    "n": "8:2",
+    "text": "And thou shalt do to Ai and her king as thou didst unto Jericho and her king; only the spoil thereof, and the cattle thereof, shall ye take for a prey unto yourselves; set thee an ambush for the city behind it.’",
+    "original": "וְעָשִׂ֨יתָ לָעַ֜י וּלְמַלְכָּ֗הּ כַּאֲשֶׁ֨ר עָשִׂ֤יתָ לִּֽירִיחוֹ֙ וּלְמַלְכָּ֔הּ רַק־שְׁלָלָ֥הּ וּבְהֶמְתָּ֖הּ תָּבֹ֣זּוּ לָכֶ֑ם שִׂים־לְךָ֥ אֹרֵ֛ב לָעִ֖יר מֵאַחֲרֶֽיהָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "josh|Josh 9:3-15": {
+  "lines": [
+   {
+    "n": "9:3",
+    "text": "But when the inhabitants of Gibeon heard what Joshua had done unto Jericho and to Ai,",
+    "original": "וְיֹשְׁבֵ֨י גִבְע֜וֹן שָׁמְע֗וּ אֵת֩ אֲשֶׁ֨ר עָשָׂ֧ה יְהוֹשֻׁ֛עַ לִירִיח֖וֹ וְלָעָֽי׃"
+   },
+   {
+    "n": "9:4",
+    "text": "they also did work wilily, and went and made as if they had been ambassadors, and took old sacks upon their asses, and wine skins, worn and rent and patched up;",
+    "original": "וַיַּעֲשׂ֤וּ גַם־הֵ֙מָּה֙ בְּעׇרְמָ֔ה וַיֵּלְכ֖וּ וַיִּצְטַיָּ֑רוּ וַיִּקְח֞וּ שַׂקִּ֤ים בָּלִים֙ לַחֲמ֣וֹרֵיהֶ֔ם וְנֹאד֥וֹת יַ֙יִן֙ בָּלִ֔ים וּמְבֻקָּעִ֖ים וּמְצֹרָרִֽים׃"
+   },
+   {
+    "n": "9:5",
+    "text": "and worn shoes and clouted upon their feet, and worn garments upon them; and all the bread of their provision was dry and was become crumbs.",
+    "original": "וּנְעָל֨וֹת בָּל֤וֹת וּמְטֻלָּאוֹת֙ בְּרַגְלֵיהֶ֔ם וּשְׂלָמ֥וֹת בָּל֖וֹת עֲלֵיהֶ֑ם וְכֹל֙ לֶ֣חֶם צֵידָ֔ם יָבֵ֖שׁ הָיָ֥ה נִקֻּדִֽים׃"
+   },
+   {
+    "n": "9:6",
+    "text": "And they went to Joshua unto the camp at Gilgal, and said unto him, and to the men of Israel: ‘We are come from a far country; now therefore make ye a covenant with us.’",
+    "original": "וַיֵּלְכ֧וּ אֶל־יְהוֹשֻׁ֛עַ אֶל־הַֽמַּחֲנֶ֖ה הַגִּלְגָּ֑ל וַיֹּאמְר֨וּ אֵלָ֜יו וְאֶל־אִ֣ישׁ יִשְׂרָאֵ֗ל מֵאֶ֤רֶץ רְחוֹקָה֙ בָּ֔אנוּ וְעַתָּ֖ה כִּרְתוּ־לָ֥נוּ בְרִֽית׃"
+   },
+   {
+    "n": "9:7",
+    "text": "And the men of Israel said unto the Hivites: ‘Peradventure ye dwell among us; and how shall we make a covenant with you?’",
+    "original": "(ויאמרו) [וַיֹּ֥אמֶר] אִֽישׁ־יִשְׂרָאֵ֖ל אֶל־הַחִוִּ֑י אוּלַ֗י בְּקִרְבִּי֙ אַתָּ֣ה יוֹשֵׁ֔ב וְאֵ֖יךְ (אכרות) [אֶֽכְרׇת־]לְךָ֥ בְרִֽית׃"
+   },
+   {
+    "n": "9:8",
+    "text": "And they said unto Joshua: ‘We are thy servants.’ And Joshua said unto them: ‘Who are ye? and from whence come ye?’",
+    "original": "וַיֹּאמְר֥וּ אֶל־יְהוֹשֻׁ֖עַ עֲבָדֶ֣יךָֽ אֲנָ֑חְנוּ וַיֹּ֨אמֶר אֲלֵיהֶ֧ם יְהוֹשֻׁ֛עַ מִ֥י אַתֶּ֖ם וּמֵאַ֥יִן תָּבֹֽאוּ׃"
+   },
+   {
+    "n": "9:9",
+    "text": "And they said unto him: ‘From a very far country thy servants are come because of the name of the LORD thy God; for we have heard the fame of Him, and all that He did in Egypt,",
+    "original": "וַיֹּאמְר֣וּ אֵלָ֗יו מֵאֶ֨רֶץ רְחוֹקָ֤ה מְאֹד֙ בָּ֣אוּ עֲבָדֶ֔יךָ לְשֵׁ֖ם יְהֹוָ֣ה אֱלֹהֶ֑יךָ כִּי־שָׁמַ֣עְנוּ שׇׁמְע֔וֹ וְאֵ֛ת כׇּל־אֲשֶׁ֥ר עָשָׂ֖ה בְּמִצְרָֽיִם׃"
+   },
+   {
+    "n": "9:10",
+    "text": "and all that He did to the two kings of the Amorites, that were beyond the Jordan, to Sihon king of Heshbon, and to Og king of Bashan, who was at Ashtaroth.",
+    "original": "וְאֵ֣ת׀ כׇּל־אֲשֶׁ֣ר עָשָׂ֗ה לִשְׁנֵי֙ מַלְכֵ֣י הָאֱמֹרִ֔י אֲשֶׁ֖ר בְּעֵ֣בֶר הַיַּרְדֵּ֑ן לְסִיחוֹן֙ מֶ֣לֶךְ חֶשְׁבּ֔וֹן וּלְע֥וֹג מֶלֶךְ־הַבָּשָׁ֖ן אֲשֶׁ֥ר בְּעַשְׁתָּרֽוֹת׃"
+   },
+   {
+    "n": "9:11",
+    "text": "And our elders and all the inhabitants of our country spoke to us, saying: Take provision in your hand for the journey, and go to meet them, and say unto them: We are your servants; and now make ye a covenant with us.",
+    "original": "וַיֹּאמְר֣וּ אֵלֵ֡ינוּ זְֽקֵינֵ֩ינוּ֩ וְכׇל־יֹשְׁבֵ֨י אַרְצֵ֜נוּ לֵאמֹ֗ר קְח֨וּ בְיֶדְכֶ֤ם צֵידָה֙ לַדֶּ֔רֶךְ וּלְכ֖וּ לִקְרָאתָ֑ם וַאֲמַרְתֶּ֤ם אֲלֵיהֶם֙ עַבְדֵיכֶ֣ם אֲנַ֔חְנוּ וְעַתָּ֖ה כִּרְתוּ־לָ֥נוּ בְרִֽית׃"
+   },
+   {
+    "n": "9:12",
+    "text": "This our bread we took hot for our provision out of our houses on the day we came forth to go unto you; but now, behold, it is dry, and is become crumbs.",
+    "original": "זֶ֣ה׀ לַחְמֵ֗נוּ חָ֞ם הִצְטַיַּ֤דְנוּ אֹתוֹ֙ מִבָּ֣תֵּ֔ינוּ בְּי֥וֹם צֵאתֵ֖נוּ לָלֶ֣כֶת אֲלֵיכֶ֑ם וְעַתָּה֙ הִנֵּ֣ה יָבֵ֔שׁ וְהָיָ֖ה נִקֻּדִֽים׃"
+   },
+   {
+    "n": "9:13",
+    "text": "And these wine-skins, which we filled, were new; and, behold, they are rent. And these our garments and our shoes are worn by reason of the very long journey.’",
+    "original": "וְאֵ֨לֶּה נֹאד֤וֹת הַיַּ֙יִן֙ אֲשֶׁ֣ר מִלֵּ֣אנוּ חֲדָשִׁ֔ים וְהִנֵּ֖ה הִתְבַּקָּ֑עוּ וְאֵ֤לֶּה שַׂלְמוֹתֵ֙ינוּ֙ וּנְעָלֵ֔ינוּ בָּל֕וּ מֵרֹ֥ב הַדֶּ֖רֶךְ מְאֹֽד׃"
+   },
+   {
+    "n": "9:14",
+    "text": "And the men took of their provision, and asked not counsel at the mouth of the LORD.",
+    "original": "וַיִּקְח֥וּ הָאֲנָשִׁ֖ים מִצֵּידָ֑ם וְאֶת־פִּ֥י יְהֹוָ֖ה לֹ֥א שָׁאָֽלוּ׃"
+   },
+   {
+    "n": "9:15",
+    "text": "And Joshua made peace with them, and made a covenant with them, to let them live; and the princes of the congregation swore unto them.",
+    "original": "וַיַּ֨עַשׂ לָהֶ֤ם יְהוֹשֻׁ֙עַ֙ שָׁל֔וֹם וַיִּכְרֹ֥ת לָהֶ֛ם בְּרִ֖ית לְחַיּוֹתָ֑ם וַיִּשָּׁבְע֣וּ לָהֶ֔ם נְשִׂיאֵ֖י הָעֵדָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "jude|Jude 1:14-15": {
   "lines": [
    {
@@ -17847,6 +19027,106 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "judg|Judg 1:27-33": {
+  "lines": [
+   {
+    "n": "1:27",
+    "text": "And Manasseh did not drive out the inhabitants of Beth-shean and its towns, nor of Taanach and its towns, nor the inhabitants of Dor and its towns, nor the inhabitants of Ibleam and its towns, nor the inhabitants of Megiddo and its towns; but the Canaanites were resolved to dwell in that land.",
+    "original": "וְלֹֽא־הוֹרִ֣ישׁ מְנַשֶּׁ֗ה אֶת־בֵּית־שְׁאָ֣ן וְאֶת־בְּנוֹתֶ֘יהָ֮ וְאֶת־תַּעְנַ֣ךְ וְאֶת־בְּנֹתֶ֒יהָ֒ וְאֶת־[יוֹשְׁבֵ֨י] (יושב) ד֜וֹר וְאֶת־בְּנוֹתֶ֗יהָ וְאֶת־יוֹשְׁבֵ֤י יִבְלְעָם֙ וְאֶת־בְּנֹתֶ֔יהָ וְאֶת־יוֹשְׁבֵ֥י מְגִדּ֖וֹ וְאֶת־בְּנוֹתֶ֑יהָ וַיּ֙וֹאֶל֙ הַֽכְּנַעֲנִ֔י לָשֶׁ֖בֶת בָּאָ֥רֶץ הַזֹּֽאת׃"
+   },
+   {
+    "n": "1:28",
+    "text": "And it came to pass, when Israel was waxen strong, that they put the Canaanites to task-work, but did in no wise drive them out.",
+    "original": "וַֽיְהִי֙ כִּֽי־חָזַ֣ק יִשְׂרָאֵ֔ל וַיָּ֥שֶׂם אֶת־הַֽכְּנַעֲנִ֖י לָמַ֑ס וְהוֹרֵ֖ישׁ לֹ֥א הוֹרִישֽׁוֹ׃"
+   },
+   {
+    "n": "1:29",
+    "text": "And Ephraim drove not out the Canaanites that dwelt in Gezer; but the Canaanites dwelt in Gezer among them.",
+    "original": "וְאֶפְרַ֙יִם֙ לֹ֣א הוֹרִ֔ישׁ אֶת־הַֽכְּנַעֲנִ֖י הַיּוֹשֵׁ֣ב בְּגָ֑זֶר וַיֵּ֧שֶׁב הַֽכְּנַעֲנִ֛י בְּקִרְבּ֖וֹ בְּגָֽזֶר׃"
+   },
+   {
+    "n": "1:30",
+    "text": "Zebulun drove not out the inhabitants of Kitron, nor the: inhabitants of Nahalol; but the Canaanites dwelt among them, and became tributary.",
+    "original": "זְבוּלֻ֗ן לֹ֤א הוֹרִישׁ֙ אֶת־יוֹשְׁבֵ֣י קִטְר֔וֹן וְאֶת־יוֹשְׁבֵ֖י נַהֲלֹ֑ל וַיֵּ֤שֶׁב הַֽכְּנַעֲנִי֙ בְּקִרְבּ֔וֹ וַיִּֽהְי֖וּ לָמַֽס׃"
+   },
+   {
+    "n": "1:31",
+    "text": "Asher drove not out the inhabitants of Acco, nor the inhabitants of Zidon, nor of Ahlab, nor of Achzib, nor of Helbah, nor of Aphik, nor of Rehob;",
+    "original": "אָשֵׁ֗ר לֹ֤א הוֹרִישׁ֙ אֶת־יֹשְׁבֵ֣י עַכּ֔וֹ וְאֶת־יוֹשְׁבֵ֖י צִיד֑וֹן וְאֶת־אַחְלָ֤ב וְאֶת־אַכְזִיב֙ וְאֶת־חֶלְבָּ֔ה וְאֶת־אֲפִ֖יק וְאֶת־רְחֹֽב׃"
+   },
+   {
+    "n": "1:32",
+    "text": "but the Asherites dwelt among the Canaanites, the inhabitants of the land; for they did not drive them out.",
+    "original": "וַיֵּ֙שֶׁב֙ הָאָ֣שֵׁרִ֔י בְּקֶ֥רֶב הַֽכְּנַעֲנִ֖י יֹשְׁבֵ֣י הָאָ֑רֶץ כִּ֖י לֹ֥א הוֹרִישֽׁוֹ׃"
+   },
+   {
+    "n": "1:33",
+    "text": "Naphtali drove not out the inhabitants of Beth-shemesh, nor the inhabitants of Beth-anath; but he dwelt among the Canaanites, the inhabitants of the land; nevertheless the inhabitants of Beth-shemesh and of Beth-anath became tributary unto them.",
+    "original": "נַפְתָּלִ֗י לֹֽא־הוֹרִ֞ישׁ אֶת־יֹשְׁבֵ֤י בֵֽית־שֶׁ֙מֶשׁ֙ וְאֶת־יֹשְׁבֵ֣י בֵית־עֲנָ֔ת וַיֵּ֕שֶׁב בְּקֶ֥רֶב הַֽכְּנַעֲנִ֖י יֹשְׁבֵ֣י הָאָ֑רֶץ וְיֹשְׁבֵ֤י בֵֽית־שֶׁ֙מֶשׁ֙ וּבֵ֣ית עֲנָ֔ת הָי֥וּ לָהֶ֖ם לָמַֽס׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 2:11-19": {
+  "lines": [
+   {
+    "n": "2:11",
+    "text": "And the children of Israel did that which was evil in the sight of the LORD, and served the Baalim.",
+    "original": "וַיַּעֲשׂ֧וּ בְנֵי־יִשְׂרָאֵ֛ל אֶת־הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וַיַּעַבְד֖וּ אֶת־הַבְּעָלִֽים׃"
+   },
+   {
+    "n": "2:12",
+    "text": "And they forsook the LORD, the God of their fathers, who brought them out of the land of Egypt, and followed other gods, of the gods of the peoples that were round about them, and worshipped them; and they provoked the LORD.",
+    "original": "וַיַּעַזְב֞וּ אֶת־יְהֹוָ֣ה׀ אֱלֹהֵ֣י אֲבוֹתָ֗ם הַמּוֹצִ֣יא אוֹתָם֮ מֵאֶ֣רֶץ מִצְרַ֒יִם֒ וַיֵּלְכ֞וּ אַחֲרֵ֣י׀ אֱלֹהִ֣ים אֲחֵרִ֗ים מֵאֱלֹהֵ֤י הָֽעַמִּים֙ אֲשֶׁר֙ סְבִיב֣וֹתֵיהֶ֔ם וַיִּֽשְׁתַּחֲו֖וּ לָהֶ֑ם וַיַּכְעִ֖סוּ אֶת־יְהֹוָֽה׃"
+   },
+   {
+    "n": "2:13",
+    "text": "And they forsook the LORD, and served Baal and the Ashtaroth.",
+    "original": "וַיַּעַזְב֖וּ אֶת־יְהֹוָ֑ה וַיַּעַבְד֥וּ לַבַּ֖עַל וְלָעַשְׁתָּרֽוֹת׃"
+   },
+   {
+    "n": "2:14",
+    "text": "And the anger of the LORD was kindled against Israel, and He delivered them into the hands of spoilers that spoiled them, and He gave them over into the hands of their enemies round about, so that they could not any longer stand before their enemies.",
+    "original": "וַיִּֽחַר־אַ֤ף יְהֹוָה֙ בְּיִשְׂרָאֵ֔ל וַֽיִּתְּנֵם֙ בְּיַד־שֹׁסִ֔ים וַיָּשֹׁ֖סּוּ אוֹתָ֑ם וַֽיִּמְכְּרֵ֞ם בְּיַ֤ד אֽוֹיְבֵיהֶם֙ מִסָּבִ֔יב וְלֹא־יָכְל֣וּ ע֔וֹד לַעֲמֹ֖ד לִפְנֵ֥י אוֹיְבֵיהֶֽם׃"
+   },
+   {
+    "n": "2:15",
+    "text": "Whithersoever they went out, the hand of the LORD was against them for evil, as the LORD had spoken, and as the LORD had sworn unto them; and they were sore distressed.",
+    "original": "בְּכֹ֣ל׀ אֲשֶׁ֣ר יָצְא֗וּ יַד־יְהֹוָה֙ הָֽיְתָה־בָּ֣ם לְרָעָ֔ה כַּֽאֲשֶׁר֙ דִּבֶּ֣ר יְהֹוָ֔ה וְכַאֲשֶׁ֛ר נִשְׁבַּ֥ע יְהֹוָ֖ה לָהֶ֑ם וַיֵּ֥צֶר לָהֶ֖ם מְאֹֽד׃"
+   },
+   {
+    "n": "2:16",
+    "text": "And the LORD raised up judges, who saved them out of the hand of those that spoiled them.",
+    "original": "וַיָּ֥קֶם יְהֹוָ֖ה שֹׁפְטִ֑ים וַיּ֣וֹשִׁיע֔וּם מִיַּ֖ד שֹׁסֵיהֶֽם׃"
+   },
+   {
+    "n": "2:17",
+    "text": "And yet they hearkened not unto their judges, for they went astray after other gods, and worshipped them; they turned aside quickly out of the way wherein their fathers walked, obeying the commandments of the LORD; they did not so.",
+    "original": "וְגַ֤ם אֶל־שֹֽׁפְטֵיהֶם֙ לֹ֣א שָׁמֵ֔עוּ כִּ֣י זָנ֗וּ אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים וַיִּֽשְׁתַּחֲו֖וּ לָהֶ֑ם סָ֣רוּ מַהֵ֗ר מִן־הַדֶּ֜רֶךְ אֲשֶׁ֨ר הָלְכ֧וּ אֲבוֹתָ֛ם לִשְׁמֹ֥עַ מִצְוֺת־יְהֹוָ֖ה לֹא־עָ֥שׂוּ כֵֽן׃"
+   },
+   {
+    "n": "2:18",
+    "text": "And when the LORD raised them up judges, then the LORD was with the judge, and saved them out of the hand of their enemies all the days of the judge; for it repented the LORD because of their groaning by reason of them that oppressed them and crushed them.",
+    "original": "וְכִי־הֵקִ֨ים יְהֹוָ֥ה׀לָהֶם֮ שֹׁפְטִים֒ וְהָיָ֤ה יְהֹוָה֙ עִם־הַשֹּׁפֵ֔ט וְהֽוֹשִׁיעָם֙ מִיַּ֣ד אֹֽיְבֵיהֶ֔ם כֹּ֖ל יְמֵ֣י הַשּׁוֹפֵ֑ט כִּֽי־יִנָּחֵ֤ם יְהֹוָה֙ מִנַּֽאֲקָתָ֔ם מִפְּנֵ֥י לֹחֲצֵיהֶ֖ם וְדֹחֲקֵיהֶֽם׃"
+   },
+   {
+    "n": "2:19",
+    "text": "But it came to pass, when the judge was dead, that they turned back, and dealt more corruptly than their fathers, in following other gods to serve them, and to worship them; they left nothing undone of their practices, nor of their stubborn way.",
+    "original": "וְהָיָ֣ה׀ בְּמ֣וֹת הַשּׁוֹפֵ֗ט יָשֻׁ֙בוּ֙ וְהִשְׁחִ֣יתוּ מֵֽאֲבוֹתָ֔ם לָלֶ֗כֶת אַֽחֲרֵי֙ אֱלֹהִ֣ים אֲחֵרִ֔ים לְעׇבְדָ֖ם וּלְהִשְׁתַּחֲוֺ֣ת לָהֶ֑ם לֹ֤א הִפִּ֙ילוּ֙ מִמַּ֣עַלְלֵיהֶ֔ם וּמִדַּרְכָּ֖ם הַקָּשָֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 2:16": {
+  "lines": [
+   {
+    "n": "2:16",
+    "text": "And the LORD raised up judges, who saved them out of the hand of those that spoiled them.",
+    "original": "וַיָּ֥קֶם יְהֹוָ֖ה שֹׁפְטִ֑ים וַיּ֣וֹשִׁיע֔וּם מִיַּ֖ד שֹׁסֵיהֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "judg|Judg 20:16": {
   "lines": [
    {
@@ -17857,12 +19137,792 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "judg|Judg 4:1-3": {
+  "lines": [
+   {
+    "n": "4:1",
+    "text": "And the children of Israel again did that which was evil in the sight of the LORD, when Ehud was dead.",
+    "original": "וַיֹּסִ֙פוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לַעֲשׂ֥וֹת הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וְאֵה֖וּד מֵֽת׃"
+   },
+   {
+    "n": "4:2",
+    "text": "And the LORD gave them over into the hand of Jabin king of Canaan, that reigned in Hazor; the captain of whose host was Sisera, who dwelt in Harosheth-goiim.",
+    "original": "וַיִּמְכְּרֵ֣ם יְהֹוָ֗ה בְּיַד֙ יָבִ֣ין מֶלֶךְ־כְּנַ֔עַן אֲשֶׁ֥ר מָלַ֖ךְ בְּחָצ֑וֹר וְשַׂר־צְבָאוֹ֙ סִֽיסְרָ֔א וְה֥וּא יוֹשֵׁ֖ב בַּחֲרֹ֥שֶׁת הַגּוֹיִֽם׃"
+   },
+   {
+    "n": "4:3",
+    "text": "And the children of Israel cried unto the LORD; for he had nine hundred chariots of iron; and twenty years he mightily oppressed the children of Israel.",
+    "original": "וַיִּצְעֲק֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶל־יְהֹוָ֑ה כִּ֠י תְּשַׁ֨ע מֵא֤וֹת רֶֽכֶב־בַּרְזֶל֙ ל֔וֹ וְ֠ה֠וּא לָחַ֞ץ אֶת־בְּנֵ֧י יִשְׂרָאֵ֛ל בְּחׇזְקָ֖ה עֶשְׂרִ֥ים שָׁנָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:1-5": {
+  "lines": [
+   {
+    "n": "4:1",
+    "text": "And the children of Israel again did that which was evil in the sight of the LORD, when Ehud was dead.",
+    "original": "וַיֹּסִ֙פוּ֙ בְּנֵ֣י יִשְׂרָאֵ֔ל לַעֲשׂ֥וֹת הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וְאֵה֖וּד מֵֽת׃"
+   },
+   {
+    "n": "4:2",
+    "text": "And the LORD gave them over into the hand of Jabin king of Canaan, that reigned in Hazor; the captain of whose host was Sisera, who dwelt in Harosheth-goiim.",
+    "original": "וַיִּמְכְּרֵ֣ם יְהֹוָ֗ה בְּיַד֙ יָבִ֣ין מֶלֶךְ־כְּנַ֔עַן אֲשֶׁ֥ר מָלַ֖ךְ בְּחָצ֑וֹר וְשַׂר־צְבָאוֹ֙ סִֽיסְרָ֔א וְה֥וּא יוֹשֵׁ֖ב בַּחֲרֹ֥שֶׁת הַגּוֹיִֽם׃"
+   },
+   {
+    "n": "4:3",
+    "text": "And the children of Israel cried unto the LORD; for he had nine hundred chariots of iron; and twenty years he mightily oppressed the children of Israel.",
+    "original": "וַיִּצְעֲק֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶל־יְהֹוָ֑ה כִּ֠י תְּשַׁ֨ע מֵא֤וֹת רֶֽכֶב־בַּרְזֶל֙ ל֔וֹ וְ֠ה֠וּא לָחַ֞ץ אֶת־בְּנֵ֧י יִשְׂרָאֵ֛ל בְּחׇזְקָ֖ה עֶשְׂרִ֥ים שָׁנָֽה׃"
+   },
+   {
+    "n": "4:4",
+    "text": "Now Deborah, a prophetess, the wife of Lappidoth, she judged Israel at that time.",
+    "original": "וּדְבוֹרָה֙ אִשָּׁ֣ה נְבִיאָ֔ה אֵ֖שֶׁת לַפִּיד֑וֹת הִ֛יא שֹׁפְטָ֥ה אֶת־יִשְׂרָאֵ֖ל בָּעֵ֥ת הַהִֽיא׃"
+   },
+   {
+    "n": "4:5",
+    "text": "And she sat under the palm-tree of Deborah between Ramah and Beth-el in the hill-country of Ephraim; and the children of Israel came up to her for judgment.",
+    "original": "וְ֠הִ֠יא יוֹשֶׁ֨בֶת תַּחַת־תֹּ֜מֶר דְּבוֹרָ֗ה בֵּ֧ין הָרָמָ֛ה וּבֵ֥ין בֵּֽית־אֵ֖ל בְּהַ֣ר אֶפְרָ֑יִם וַיַּעֲל֥וּ אֵלֶ֛יהָ בְּנֵ֥י יִשְׂרָאֵ֖ל לַמִּשְׁפָּֽט׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:10": {
+  "lines": [
+   {
+    "n": "4:10",
+    "text": "And Barak called Zebulun and Naphtali together to Kedesh; and there went up ten thousand men at his feet; and Deborah went up with him.",
+    "original": "וַיַּזְעֵ֨ק בָּרָ֜ק אֶת־זְבוּלֻ֤ן וְאֶת־נַפְתָּלִי֙ קֶ֔דְשָׁה וַיַּ֣עַל בְּרַגְלָ֔יו עֲשֶׂ֥רֶת אַלְפֵ֖י אִ֑ישׁ וַתַּ֥עַל עִמּ֖וֹ דְּבוֹרָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:10-13": {
+  "lines": [
+   {
+    "n": "4:10",
+    "text": "And Barak called Zebulun and Naphtali together to Kedesh; and there went up ten thousand men at his feet; and Deborah went up with him.",
+    "original": "וַיַּזְעֵ֨ק בָּרָ֜ק אֶת־זְבוּלֻ֤ן וְאֶת־נַפְתָּלִי֙ קֶ֔דְשָׁה וַיַּ֣עַל בְּרַגְלָ֔יו עֲשֶׂ֥רֶת אַלְפֵ֖י אִ֑ישׁ וַתַּ֥עַל עִמּ֖וֹ דְּבוֹרָֽה׃"
+   },
+   {
+    "n": "4:11",
+    "text": "Now Heber the Kenite had severed himself from the Kenites, even from the children of Hobab the father-in-law of Moses, and had pitched his tent as far as Elon-bezaanannim, which is by Kedesh.",
+    "original": "וְחֶ֤בֶר הַקֵּינִי֙ נִפְרָ֣ד מִקַּ֔יִן מִבְּנֵ֥י חֹבָ֖ב חֹתֵ֣ן מֹשֶׁ֑ה וַיֵּ֣ט אׇֽהֳל֔וֹ עַד־אֵיל֥וֹן (בצענים) [בְּצַעֲנַנִּ֖ים] אֲשֶׁ֥ר אֶת־קֶֽדֶשׁ׃"
+   },
+   {
+    "n": "4:12",
+    "text": "And they told Sisera that Barak the son of Abinoam was gone up to mount Tabor.",
+    "original": "וַיַּגִּ֖דוּ לְסִֽיסְרָ֑א כִּ֥י עָלָ֛ה בָּרָ֥ק בֶּן־אֲבִינֹ֖עַם הַר־תָּבֽוֹר׃"
+   },
+   {
+    "n": "4:13",
+    "text": "And Sisera gathered together all his chariots, even nine hundred chariots of iron, and all the people that were with him, from Harosheth-goiim, unto the brook Kishon.",
+    "original": "וַיַּזְעֵ֨ק סִֽיסְרָ֜א אֶת־כׇּל־רִכְבּ֗וֹ תְּשַׁ֤ע מֵאוֹת֙ רֶ֣כֶב בַּרְזֶ֔ל וְאֶת־כׇּל־הָעָ֖ם אֲשֶׁ֣ר אִתּ֑וֹ מֵחֲרֹ֥שֶׁת הַגּוֹיִ֖ם אֶל־נַ֥חַל קִישֽׁוֹן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:10-16": {
+  "lines": [
+   {
+    "n": "4:10",
+    "text": "And Barak called Zebulun and Naphtali together to Kedesh; and there went up ten thousand men at his feet; and Deborah went up with him.",
+    "original": "וַיַּזְעֵ֨ק בָּרָ֜ק אֶת־זְבוּלֻ֤ן וְאֶת־נַפְתָּלִי֙ קֶ֔דְשָׁה וַיַּ֣עַל בְּרַגְלָ֔יו עֲשֶׂ֥רֶת אַלְפֵ֖י אִ֑ישׁ וַתַּ֥עַל עִמּ֖וֹ דְּבוֹרָֽה׃"
+   },
+   {
+    "n": "4:11",
+    "text": "Now Heber the Kenite had severed himself from the Kenites, even from the children of Hobab the father-in-law of Moses, and had pitched his tent as far as Elon-bezaanannim, which is by Kedesh.",
+    "original": "וְחֶ֤בֶר הַקֵּינִי֙ נִפְרָ֣ד מִקַּ֔יִן מִבְּנֵ֥י חֹבָ֖ב חֹתֵ֣ן מֹשֶׁ֑ה וַיֵּ֣ט אׇֽהֳל֔וֹ עַד־אֵיל֥וֹן (בצענים) [בְּצַעֲנַנִּ֖ים] אֲשֶׁ֥ר אֶת־קֶֽדֶשׁ׃"
+   },
+   {
+    "n": "4:12",
+    "text": "And they told Sisera that Barak the son of Abinoam was gone up to mount Tabor.",
+    "original": "וַיַּגִּ֖דוּ לְסִֽיסְרָ֑א כִּ֥י עָלָ֛ה בָּרָ֥ק בֶּן־אֲבִינֹ֖עַם הַר־תָּבֽוֹר׃"
+   },
+   {
+    "n": "4:13",
+    "text": "And Sisera gathered together all his chariots, even nine hundred chariots of iron, and all the people that were with him, from Harosheth-goiim, unto the brook Kishon.",
+    "original": "וַיַּזְעֵ֨ק סִֽיסְרָ֜א אֶת־כׇּל־רִכְבּ֗וֹ תְּשַׁ֤ע מֵאוֹת֙ רֶ֣כֶב בַּרְזֶ֔ל וְאֶת־כׇּל־הָעָ֖ם אֲשֶׁ֣ר אִתּ֑וֹ מֵחֲרֹ֥שֶׁת הַגּוֹיִ֖ם אֶל־נַ֥חַל קִישֽׁוֹן׃"
+   },
+   {
+    "n": "4:14",
+    "text": "And Deborah said unto Barak: ‘Up; for this is the day in which the LORD hath delivered Sisera into thy hand; is not the LORD gone out before thee?’ So Barak went down from mount Tabor, and ten thousand men after him.",
+    "original": "וַתֹּ֩אמֶר֩ דְּבֹרָ֨ה אֶל־בָּרָ֜ק ק֗וּם כִּ֣י זֶ֤ה הַיּוֹם֙ אֲשֶׁר֩ נָתַ֨ן יְהֹוָ֤ה אֶת־סִֽיסְרָא֙ בְּיָדֶ֔ךָ הֲלֹ֥א יְהֹוָ֖ה יָצָ֣א לְפָנֶ֑יךָ וַיֵּ֤רֶד בָּרָק֙ מֵהַ֣ר תָּב֔וֹר וַעֲשֶׂ֧רֶת אֲלָפִ֛ים אִ֖ישׁ אַחֲרָֽיו׃"
+   },
+   {
+    "n": "4:15",
+    "text": "And the LORD discomfited Sisera, and all his chariots, and all his host, with the edge of the sword before Barak; and Sisera alighted from his chariot, and fled away on his feet.",
+    "original": "וַיָּ֣הׇם יְ֠הֹוָ֠ה אֶת־סִֽיסְרָ֨א וְאֶת־כׇּל־הָרֶ֧כֶב וְאֶת־כׇּל־הַֽמַּחֲנֶ֛ה לְפִי־חֶ֖רֶב לִפְנֵ֣י בָרָ֑ק וַיֵּ֧רֶד סִֽיסְרָ֛א מֵעַ֥ל הַמֶּרְכָּבָ֖ה וַיָּ֥נׇס בְּרַגְלָֽיו׃"
+   },
+   {
+    "n": "4:16",
+    "text": "But Barak pursued after the chariots, and after the host, unto Harosheth-goiim; and all the host of Sisera fell by the edge of the sword; there was not a man left.",
+    "original": "וּבָרָ֗ק רָדַ֞ף אַחֲרֵ֤י הָרֶ֙כֶב֙ וְאַחֲרֵ֣י הַֽמַּחֲנֶ֔ה עַ֖ד חֲרֹ֣שֶׁת הַגּוֹיִ֑ם וַיִּפֹּ֞ל כׇּל־מַחֲנֵ֤ה סִֽיסְרָא֙ לְפִי־חֶ֔רֶב לֹ֥א נִשְׁאַ֖ר עַד־אֶחָֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "judg|Judg 4:11": {
   "lines": [
    {
     "n": "4:11",
     "text": "Now Heber the Kenite had severed himself from the Kenites, even from the children of Hobab the father-in-law of Moses, and had pitched his tent as far as Elon-bezaanannim, which is by Kedesh.",
     "original": "וְחֶ֤בֶר הַקֵּינִי֙ נִפְרָ֣ד מִקַּ֔יִן מִבְּנֵ֥י חֹבָ֖ב חֹתֵ֣ן מֹשֶׁ֑ה וַיֵּ֣ט אׇֽהֳל֔וֹ עַד־אֵיל֥וֹן (בצענים) [בְּצַעֲנַנִּ֖ים] אֲשֶׁ֥ר אֶת־קֶֽדֶשׁ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:12-16": {
+  "lines": [
+   {
+    "n": "4:12",
+    "text": "And they told Sisera that Barak the son of Abinoam was gone up to mount Tabor.",
+    "original": "וַיַּגִּ֖דוּ לְסִֽיסְרָ֑א כִּ֥י עָלָ֛ה בָּרָ֥ק בֶּן־אֲבִינֹ֖עַם הַר־תָּבֽוֹר׃"
+   },
+   {
+    "n": "4:13",
+    "text": "And Sisera gathered together all his chariots, even nine hundred chariots of iron, and all the people that were with him, from Harosheth-goiim, unto the brook Kishon.",
+    "original": "וַיַּזְעֵ֨ק סִֽיסְרָ֜א אֶת־כׇּל־רִכְבּ֗וֹ תְּשַׁ֤ע מֵאוֹת֙ רֶ֣כֶב בַּרְזֶ֔ל וְאֶת־כׇּל־הָעָ֖ם אֲשֶׁ֣ר אִתּ֑וֹ מֵחֲרֹ֥שֶׁת הַגּוֹיִ֖ם אֶל־נַ֥חַל קִישֽׁוֹן׃"
+   },
+   {
+    "n": "4:14",
+    "text": "And Deborah said unto Barak: ‘Up; for this is the day in which the LORD hath delivered Sisera into thy hand; is not the LORD gone out before thee?’ So Barak went down from mount Tabor, and ten thousand men after him.",
+    "original": "וַתֹּ֩אמֶר֩ דְּבֹרָ֨ה אֶל־בָּרָ֜ק ק֗וּם כִּ֣י זֶ֤ה הַיּוֹם֙ אֲשֶׁר֩ נָתַ֨ן יְהֹוָ֤ה אֶת־סִֽיסְרָא֙ בְּיָדֶ֔ךָ הֲלֹ֥א יְהֹוָ֖ה יָצָ֣א לְפָנֶ֑יךָ וַיֵּ֤רֶד בָּרָק֙ מֵהַ֣ר תָּב֔וֹר וַעֲשֶׂ֧רֶת אֲלָפִ֛ים אִ֖ישׁ אַחֲרָֽיו׃"
+   },
+   {
+    "n": "4:15",
+    "text": "And the LORD discomfited Sisera, and all his chariots, and all his host, with the edge of the sword before Barak; and Sisera alighted from his chariot, and fled away on his feet.",
+    "original": "וַיָּ֣הׇם יְ֠הֹוָ֠ה אֶת־סִֽיסְרָ֨א וְאֶת־כׇּל־הָרֶ֧כֶב וְאֶת־כׇּל־הַֽמַּחֲנֶ֛ה לְפִי־חֶ֖רֶב לִפְנֵ֣י בָרָ֑ק וַיֵּ֧רֶד סִֽיסְרָ֛א מֵעַ֥ל הַמֶּרְכָּבָ֖ה וַיָּ֥נׇס בְּרַגְלָֽיו׃"
+   },
+   {
+    "n": "4:16",
+    "text": "But Barak pursued after the chariots, and after the host, unto Harosheth-goiim; and all the host of Sisera fell by the edge of the sword; there was not a man left.",
+    "original": "וּבָרָ֗ק רָדַ֞ף אַחֲרֵ֤י הָרֶ֙כֶב֙ וְאַחֲרֵ֣י הַֽמַּחֲנֶ֔ה עַ֖ד חֲרֹ֣שֶׁת הַגּוֹיִ֑ם וַיִּפֹּ֞ל כׇּל־מַחֲנֵ֤ה סִֽיסְרָא֙ לְפִי־חֶ֔רֶב לֹ֥א נִשְׁאַ֖ר עַד־אֶחָֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:14": {
+  "lines": [
+   {
+    "n": "4:14",
+    "text": "And Deborah said unto Barak: ‘Up; for this is the day in which the LORD hath delivered Sisera into thy hand; is not the LORD gone out before thee?’ So Barak went down from mount Tabor, and ten thousand men after him.",
+    "original": "וַתֹּ֩אמֶר֩ דְּבֹרָ֨ה אֶל־בָּרָ֜ק ק֗וּם כִּ֣י זֶ֤ה הַיּוֹם֙ אֲשֶׁר֩ נָתַ֨ן יְהֹוָ֤ה אֶת־סִֽיסְרָא֙ בְּיָדֶ֔ךָ הֲלֹ֥א יְהֹוָ֖ה יָצָ֣א לְפָנֶ֑יךָ וַיֵּ֤רֶד בָּרָק֙ מֵהַ֣ר תָּב֔וֹר וַעֲשֶׂ֧רֶת אֲלָפִ֛ים אִ֖ישׁ אַחֲרָֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:15": {
+  "lines": [
+   {
+    "n": "4:15",
+    "text": "And the LORD discomfited Sisera, and all his chariots, and all his host, with the edge of the sword before Barak; and Sisera alighted from his chariot, and fled away on his feet.",
+    "original": "וַיָּ֣הׇם יְ֠הֹוָ֠ה אֶת־סִֽיסְרָ֨א וְאֶת־כׇּל־הָרֶ֧כֶב וְאֶת־כׇּל־הַֽמַּחֲנֶ֛ה לְפִי־חֶ֖רֶב לִפְנֵ֣י בָרָ֑ק וַיֵּ֧רֶד סִֽיסְרָ֛א מֵעַ֥ל הַמֶּרְכָּבָ֖ה וַיָּ֥נׇס בְּרַגְלָֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:17": {
+  "lines": [
+   {
+    "n": "4:17",
+    "text": "Howbeit Sisera fled away on his feet to the tent of Jael the wife of Heber the Kenite; for there was peace between Jabin the king of Hazor and the house of Heber the Kenite.",
+    "original": "וְסִֽיסְרָא֙ נָ֣ס בְּרַגְלָ֔יו אֶל־אֹ֣הֶל יָעֵ֔ל אֵ֖שֶׁת חֶ֣בֶר הַקֵּינִ֑י כִּ֣י שָׁל֗וֹם בֵּ֚ין יָבִ֣ין מֶלֶךְ־חָצ֔וֹר וּבֵ֕ין בֵּ֖ית חֶ֥בֶר הַקֵּינִֽי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:17-22": {
+  "lines": [
+   {
+    "n": "4:17",
+    "text": "Howbeit Sisera fled away on his feet to the tent of Jael the wife of Heber the Kenite; for there was peace between Jabin the king of Hazor and the house of Heber the Kenite.",
+    "original": "וְסִֽיסְרָא֙ נָ֣ס בְּרַגְלָ֔יו אֶל־אֹ֣הֶל יָעֵ֔ל אֵ֖שֶׁת חֶ֣בֶר הַקֵּינִ֑י כִּ֣י שָׁל֗וֹם בֵּ֚ין יָבִ֣ין מֶלֶךְ־חָצ֔וֹר וּבֵ֕ין בֵּ֖ית חֶ֥בֶר הַקֵּינִֽי׃"
+   },
+   {
+    "n": "4:18",
+    "text": "And Jael went out to meet Sisera, and said unto him: ‘Turn in, my lord, turn in to me; fear not.’ And he turned in unto her into the tent, and she covered him with a rug.",
+    "original": "וַתֵּצֵ֣א יָעֵל֮ לִקְרַ֣את סִֽיסְרָא֒ וַתֹּ֣אמֶר אֵלָ֗יו סוּרָ֧ה אֲדֹנִ֛י סוּרָ֥ה אֵלַ֖י אַל־תִּירָ֑א וַיָּ֤סַר אֵלֶ֙יהָ֙ הָאֹ֔הֱלָה וַתְּכַסֵּ֖הוּ בַּשְּׂמִיכָֽה׃"
+   },
+   {
+    "n": "4:19",
+    "text": "And he said unto her: ‘Give me, I pray thee, a little water to drink; for I am thirsty.’ And she opened a bottle of milk, and gave him drink, and covered him.",
+    "original": "וַיֹּ֧אמֶר אֵלֶ֛יהָ הַשְׁקִינִי־נָ֥א מְעַט־מַ֖יִם כִּ֣י צָמֵ֑אתִי וַתִּפְתַּ֞ח אֶת־נֹ֧אוד הֶחָלָ֛ב וַתַּשְׁקֵ֖הוּ וַתְּכַסֵּֽהוּ׃"
+   },
+   {
+    "n": "4:20",
+    "text": "And he said unto her: ‘Stand in the door of the tent, and it shall be, when any man doth come and inquire of thee, and say: Is there any man here? that thou shalt say: No.’",
+    "original": "וַיֹּ֣אמֶר אֵלֶ֔יהָ עֲמֹ֖ד פֶּ֣תַח הָאֹ֑הֶל וְהָיָה֩ אִם־אִ֨ישׁ יָבֹ֜א וּשְׁאֵלֵ֗ךְ וְאָמַ֛ר הֲיֵֽשׁ־פֹּ֥ה אִ֖ישׁ וְאָמַ֥רְתְּ אָֽיִן׃"
+   },
+   {
+    "n": "4:21",
+    "text": "Then Jael Heber’s wife took a tent-pin, and took a hammer in her hand, and went softly unto him, and smote the pin into his temples, and it pierced through into the ground; for he was in a deep sleep; so he swooned and died.",
+    "original": "וַתִּקַּ֣ח יָעֵ֣ל אֵֽשֶׁת־חֶ֠בֶר אֶת־יְתַ֨ד הָאֹ֜הֶל וַתָּ֧שֶׂם אֶת־הַמַּקֶּ֣בֶת בְּיָדָ֗הּ וַתָּב֤וֹא אֵלָיו֙ בַּלָּ֔אט וַתִּתְקַ֤ע אֶת־הַיָּתֵד֙ בְּרַקָּת֔וֹ וַתִּצְנַ֖ח בָּאָ֑רֶץ וְהֽוּא־נִרְדָּ֥ם וַיָּ֖עַף וַיָּמֹֽת׃"
+   },
+   {
+    "n": "4:22",
+    "text": "And, behold, as Barak pursued Sisera, Jael came out to meet him, and said unto him: ‘Come, and I will show thee the man whom thou seekest.’ And he came unto her; and, behold, Sisera lay dead, and the tent-pin was in his temples.",
+    "original": "וְהִנֵּ֣ה בָרָק֮ רֹדֵ֣ף אֶת־סִֽיסְרָא֒ וַתֵּצֵ֤א יָעֵל֙ לִקְרָאת֔וֹ וַתֹּ֣אמֶר ל֔וֹ לֵ֣ךְ וְאַרְאֶ֔ךָּ אֶת־הָאִ֖ישׁ אֲשֶׁר־אַתָּ֣ה מְבַקֵּ֑שׁ וַיָּבֹ֣א אֵלֶ֔יהָ וְהִנֵּ֤ה סִֽיסְרָא֙ נֹפֵ֣ל מֵ֔ת וְהַיָּתֵ֖ד בְּרַקָּתֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:2": {
+  "lines": [
+   {
+    "n": "4:2",
+    "text": "And the LORD gave them over into the hand of Jabin king of Canaan, that reigned in Hazor; the captain of whose host was Sisera, who dwelt in Harosheth-goiim.",
+    "original": "וַיִּמְכְּרֵ֣ם יְהֹוָ֗ה בְּיַד֙ יָבִ֣ין מֶלֶךְ־כְּנַ֔עַן אֲשֶׁ֥ר מָלַ֖ךְ בְּחָצ֑וֹר וְשַׂר־צְבָאוֹ֙ סִֽיסְרָ֔א וְה֥וּא יוֹשֵׁ֖ב בַּחֲרֹ֥שֶׁת הַגּוֹיִֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:2-3": {
+  "lines": [
+   {
+    "n": "4:2",
+    "text": "And the LORD gave them over into the hand of Jabin king of Canaan, that reigned in Hazor; the captain of whose host was Sisera, who dwelt in Harosheth-goiim.",
+    "original": "וַיִּמְכְּרֵ֣ם יְהֹוָ֗ה בְּיַד֙ יָבִ֣ין מֶלֶךְ־כְּנַ֔עַן אֲשֶׁ֥ר מָלַ֖ךְ בְּחָצ֑וֹר וְשַׂר־צְבָאוֹ֙ סִֽיסְרָ֔א וְה֥וּא יוֹשֵׁ֖ב בַּחֲרֹ֥שֶׁת הַגּוֹיִֽם׃"
+   },
+   {
+    "n": "4:3",
+    "text": "And the children of Israel cried unto the LORD; for he had nine hundred chariots of iron; and twenty years he mightily oppressed the children of Israel.",
+    "original": "וַיִּצְעֲק֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל אֶל־יְהֹוָ֑ה כִּ֠י תְּשַׁ֨ע מֵא֤וֹת רֶֽכֶב־בַּרְזֶל֙ ל֔וֹ וְ֠ה֠וּא לָחַ֞ץ אֶת־בְּנֵ֧י יִשְׂרָאֵ֛ל בְּחׇזְקָ֖ה עֶשְׂרִ֥ים שָׁנָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:21": {
+  "lines": [
+   {
+    "n": "4:21",
+    "text": "Then Jael Heber’s wife took a tent-pin, and took a hammer in her hand, and went softly unto him, and smote the pin into his temples, and it pierced through into the ground; for he was in a deep sleep; so he swooned and died.",
+    "original": "וַתִּקַּ֣ח יָעֵ֣ל אֵֽשֶׁת־חֶ֠בֶר אֶת־יְתַ֨ד הָאֹ֜הֶל וַתָּ֧שֶׂם אֶת־הַמַּקֶּ֣בֶת בְּיָדָ֗הּ וַתָּב֤וֹא אֵלָיו֙ בַּלָּ֔אט וַתִּתְקַ֤ע אֶת־הַיָּתֵד֙ בְּרַקָּת֔וֹ וַתִּצְנַ֖ח בָּאָ֑רֶץ וְהֽוּא־נִרְדָּ֥ם וַיָּ֖עַף וַיָּמֹֽת׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:4-5": {
+  "lines": [
+   {
+    "n": "4:4",
+    "text": "Now Deborah, a prophetess, the wife of Lappidoth, she judged Israel at that time.",
+    "original": "וּדְבוֹרָה֙ אִשָּׁ֣ה נְבִיאָ֔ה אֵ֖שֶׁת לַפִּיד֑וֹת הִ֛יא שֹׁפְטָ֥ה אֶת־יִשְׂרָאֵ֖ל בָּעֵ֥ת הַהִֽיא׃"
+   },
+   {
+    "n": "4:5",
+    "text": "And she sat under the palm-tree of Deborah between Ramah and Beth-el in the hill-country of Ephraim; and the children of Israel came up to her for judgment.",
+    "original": "וְ֠הִ֠יא יוֹשֶׁ֨בֶת תַּחַת־תֹּ֜מֶר דְּבוֹרָ֗ה בֵּ֧ין הָרָמָ֛ה וּבֵ֥ין בֵּֽית־אֵ֖ל בְּהַ֣ר אֶפְרָ֑יִם וַיַּעֲל֥וּ אֵלֶ֛יהָ בְּנֵ֥י יִשְׂרָאֵ֖ל לַמִּשְׁפָּֽט׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:5": {
+  "lines": [
+   {
+    "n": "4:5",
+    "text": "And she sat under the palm-tree of Deborah between Ramah and Beth-el in the hill-country of Ephraim; and the children of Israel came up to her for judgment.",
+    "original": "וְ֠הִ֠יא יוֹשֶׁ֨בֶת תַּחַת־תֹּ֜מֶר דְּבוֹרָ֗ה בֵּ֧ין הָרָמָ֛ה וּבֵ֥ין בֵּֽית־אֵ֖ל בְּהַ֣ר אֶפְרָ֑יִם וַיַּעֲל֥וּ אֵלֶ֛יהָ בְּנֵ֥י יִשְׂרָאֵ֖ל לַמִּשְׁפָּֽט׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:6": {
+  "lines": [
+   {
+    "n": "4:6",
+    "text": "And she sent and called Barak the son of Abinoam out of Kedesh-naphtali, and said unto him: ‘Hath not the LORD, the God of Israel, commanded, saying: Go and draw toward mount Tabor, and take with thee ten thousand men of the children of Naphtali and of the children of Zebulun?",
+    "original": "וַתִּשְׁלַ֗ח וַתִּקְרָא֙ לְבָרָ֣ק בֶּן־אֲבִינֹ֔עַם מִקֶּ֖דֶשׁ נַפְתָּלִ֑י וַתֹּ֨אמֶר אֵלָ֜יו הֲלֹ֥א צִוָּ֣ה׀ יְהֹוָ֣ה אֱלֹהֵֽי־יִשְׂרָאֵ֗ל לֵ֤ךְ וּמָֽשַׁכְתָּ֙ בְּהַ֣ר תָּב֔וֹר וְלָקַחְתָּ֣ עִמְּךָ֗ עֲשֶׂ֤רֶת אֲלָפִים֙ אִ֔ישׁ מִבְּנֵ֥י נַפְתָּלִ֖י וּמִבְּנֵ֥י זְבֻלֽוּן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:6-10": {
+  "lines": [
+   {
+    "n": "4:6",
+    "text": "And she sent and called Barak the son of Abinoam out of Kedesh-naphtali, and said unto him: ‘Hath not the LORD, the God of Israel, commanded, saying: Go and draw toward mount Tabor, and take with thee ten thousand men of the children of Naphtali and of the children of Zebulun?",
+    "original": "וַתִּשְׁלַ֗ח וַתִּקְרָא֙ לְבָרָ֣ק בֶּן־אֲבִינֹ֔עַם מִקֶּ֖דֶשׁ נַפְתָּלִ֑י וַתֹּ֨אמֶר אֵלָ֜יו הֲלֹ֥א צִוָּ֣ה׀ יְהֹוָ֣ה אֱלֹהֵֽי־יִשְׂרָאֵ֗ל לֵ֤ךְ וּמָֽשַׁכְתָּ֙ בְּהַ֣ר תָּב֔וֹר וְלָקַחְתָּ֣ עִמְּךָ֗ עֲשֶׂ֤רֶת אֲלָפִים֙ אִ֔ישׁ מִבְּנֵ֥י נַפְתָּלִ֖י וּמִבְּנֵ֥י זְבֻלֽוּן׃"
+   },
+   {
+    "n": "4:7",
+    "text": "And I will draw unto thee to the brook Kishon Sisera, the captain of Jabin’s army, with his chariots and his multitude; and I will deliver him into thy hand.",
+    "original": "וּמָשַׁכְתִּ֨י אֵלֶ֜יךָ אֶל־נַ֣חַל קִישׁ֗וֹן אֶת־סִֽיסְרָא֙ שַׂר־צְבָ֣א יָבִ֔ין וְאֶת־רִכְבּ֖וֹ וְאֶת־הֲמוֹנ֑וֹ וּנְתַתִּ֖יהוּ בְּיָדֶֽךָ׃"
+   },
+   {
+    "n": "4:8",
+    "text": "And Barak said unto her: ‘If thou wilt go with me, then I will go; but if thou wilt not go with me, I will not go.’",
+    "original": "וַיֹּ֤אמֶר אֵלֶ֙יהָ֙ בָּרָ֔ק אִם־תֵּלְכִ֥י עִמִּ֖י וְהָלָ֑כְתִּי וְאִם־לֹ֥א תֵֽלְכִ֛י עִמִּ֖י לֹ֥א אֵלֵֽךְ׃"
+   },
+   {
+    "n": "4:9",
+    "text": "And she said: ‘I will surely go with thee; notwithstanding the journey that thou takest shall not be for thy honour; for the LORD will give Sisera over into the hand of a woman.’ And Deborah arose, and went with Barak to Kedesh.",
+    "original": "וַתֹּ֜אמֶר הָלֹ֧ךְ אֵלֵ֣ךְ עִמָּ֗ךְ אֶ֚פֶס כִּי֩ לֹ֨א תִֽהְיֶ֜ה תִּֽפְאַרְתְּךָ֗ עַל־הַדֶּ֙רֶךְ֙ אֲשֶׁ֣ר אַתָּ֣ה הוֹלֵ֔ךְ כִּ֣י בְֽיַד־אִשָּׁ֔ה יִמְכֹּ֥ר יְהֹוָ֖ה אֶת־סִֽיסְרָ֑א וַתָּ֧קׇם דְּבוֹרָ֛ה וַתֵּ֥לֶךְ עִם־בָּרָ֖ק קֶֽדְשָׁה׃"
+   },
+   {
+    "n": "4:10",
+    "text": "And Barak called Zebulun and Naphtali together to Kedesh; and there went up ten thousand men at his feet; and Deborah went up with him.",
+    "original": "וַיַּזְעֵ֨ק בָּרָ֜ק אֶת־זְבוּלֻ֤ן וְאֶת־נַפְתָּלִי֙ קֶ֔דְשָׁה וַיַּ֣עַל בְּרַגְלָ֔יו עֲשֶׂ֥רֶת אַלְפֵ֖י אִ֑ישׁ וַתַּ֥עַל עִמּ֖וֹ דְּבוֹרָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 4:9-11": {
+  "lines": [
+   {
+    "n": "4:9",
+    "text": "And she said: ‘I will surely go with thee; notwithstanding the journey that thou takest shall not be for thy honour; for the LORD will give Sisera over into the hand of a woman.’ And Deborah arose, and went with Barak to Kedesh.",
+    "original": "וַתֹּ֜אמֶר הָלֹ֧ךְ אֵלֵ֣ךְ עִמָּ֗ךְ אֶ֚פֶס כִּי֩ לֹ֨א תִֽהְיֶ֜ה תִּֽפְאַרְתְּךָ֗ עַל־הַדֶּ֙רֶךְ֙ אֲשֶׁ֣ר אַתָּ֣ה הוֹלֵ֔ךְ כִּ֣י בְֽיַד־אִשָּׁ֔ה יִמְכֹּ֥ר יְהֹוָ֖ה אֶת־סִֽיסְרָ֑א וַתָּ֧קׇם דְּבוֹרָ֛ה וַתֵּ֥לֶךְ עִם־בָּרָ֖ק קֶֽדְשָׁה׃"
+   },
+   {
+    "n": "4:10",
+    "text": "And Barak called Zebulun and Naphtali together to Kedesh; and there went up ten thousand men at his feet; and Deborah went up with him.",
+    "original": "וַיַּזְעֵ֨ק בָּרָ֜ק אֶת־זְבוּלֻ֤ן וְאֶת־נַפְתָּלִי֙ קֶ֔דְשָׁה וַיַּ֣עַל בְּרַגְלָ֔יו עֲשֶׂ֥רֶת אַלְפֵ֖י אִ֑ישׁ וַתַּ֥עַל עִמּ֖וֹ דְּבוֹרָֽה׃"
+   },
+   {
+    "n": "4:11",
+    "text": "Now Heber the Kenite had severed himself from the Kenites, even from the children of Hobab the father-in-law of Moses, and had pitched his tent as far as Elon-bezaanannim, which is by Kedesh.",
+    "original": "וְחֶ֤בֶר הַקֵּינִי֙ נִפְרָ֣ד מִקַּ֔יִן מִבְּנֵ֥י חֹבָ֖ב חֹתֵ֣ן מֹשֶׁ֑ה וַיֵּ֣ט אׇֽהֳל֔וֹ עַד־אֵיל֥וֹן (בצענים) [בְּצַעֲנַנִּ֖ים] אֲשֶׁ֥ר אֶת־קֶֽדֶשׁ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:1": {
+  "lines": [
+   {
+    "n": "5:1",
+    "text": "Then sang Deborah and Barak the son of Abinoam on that day, saying:",
+    "original": "וַתָּ֣שַׁר דְּבוֹרָ֔ה וּבָרָ֖ק בֶּן־אֲבִינֹ֑עַם בַּיּ֥וֹם הַה֖וּא לֵאמֹֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:1-12": {
+  "lines": [
+   {
+    "n": "5:1",
+    "text": "Then sang Deborah and Barak the son of Abinoam on that day, saying:",
+    "original": "וַתָּ֣שַׁר דְּבוֹרָ֔ה וּבָרָ֖ק בֶּן־אֲבִינֹ֑עַם בַּיּ֥וֹם הַה֖וּא לֵאמֹֽר׃"
+   },
+   {
+    "n": "5:2",
+    "text": "When men let grow their hair in Israel, When the people offer themselves willingly, Bless ye the LORD.",
+    "original": "בִּפְרֹ֤עַ פְּרָעוֹת֙ בְּיִשְׂרָאֵ֔ל בְּהִתְנַדֵּ֖ב עָ֑ם בָּֽרְכ֖וּ יְהֹוָֽה׃"
+   },
+   {
+    "n": "5:3",
+    "text": "Hear, O ye kings; give ear, O ye princes; I, unto the LORD will I sing; I will sing praise to the LORD, the God of Israel.",
+    "original": "שִׁמְע֣וּ מְלָכִ֔ים הַאֲזִ֖ינוּ רֹֽזְנִ֑ים אָנֹכִ֗י לַֽיהֹוָה֙ אָנֹכִ֣י אָשִׁ֔ירָה אֲזַמֵּ֕ר לַֽיהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "5:4",
+    "text": "LORD, when Thou didst go forth out of Seir, When Thou didst march out of the field of Edom, The earth trembled, the heavens also dropped, Yea, the clouds dropped water.",
+    "original": "יְהֹוָ֗ה בְּצֵאתְךָ֤ מִשֵּׂעִיר֙ בְּצַעְדְּךָ֙ מִשְּׂדֵ֣ה אֱד֔וֹם אֶ֣רֶץ רָעָ֔שָׁה גַּם־שָׁמַ֖יִם נָטָ֑פוּ גַּם־עָבִ֖ים נָ֥טְפוּ מָֽיִם׃"
+   },
+   {
+    "n": "5:5",
+    "text": "The mountains quaked at the presence of the LORD, Even yon Sinai at the presence of the LORD, the God of Israel.",
+    "original": "הָרִ֥ים נָזְל֖וּ מִפְּנֵ֣י יְהֹוָ֑ה זֶ֣ה סִינַ֔י מִפְּנֵ֕י יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "5:6",
+    "text": "In the days of Shamgar the son of Anath, In the days of Jael, the highways ceased, And the travellers walked through byways.",
+    "original": "בִּימֵ֞י שַׁמְגַּ֤ר בֶּן־עֲנָת֙ בִּימֵ֣י יָעֵ֔ל חָדְל֖וּ אֳרָח֑וֹת וְהֹלְכֵ֣י נְתִיב֔וֹת יֵלְכ֕וּ אֳרָח֖וֹת עֲקַלְקַלּֽוֹת׃"
+   },
+   {
+    "n": "5:7",
+    "text": "The rulers ceased in Israel, they ceased, Until that thou didst arise, Deborah, That thou didst arise a mother in Israel.",
+    "original": "חָדְל֧וּ פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל חָדֵ֑לּוּ עַ֤ד שַׁקַּ֙מְתִּי֙ דְּבוֹרָ֔ה שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "5:8",
+    "text": "They chose new gods; Then was war in the gates; Was there a shield or spear seen Among forty thousand in Israel?",
+    "original": "יִבְחַר֙ אֱלֹהִ֣ים חֲדָשִׁ֔ים אָ֖ז לָחֶ֣ם שְׁעָרִ֑ים מָגֵ֤ן אִם־יֵֽרָאֶה֙ וָרֹ֔מַח בְּאַרְבָּעִ֥ים אֶ֖לֶף בְּיִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "5:9",
+    "text": "My heart is toward the governors of Israel, That offered themselves willingly among the people. Bless ye the LORD.",
+    "original": "לִבִּי֙ לְחוֹקְקֵ֣י יִשְׂרָאֵ֔ל הַמִּֽתְנַדְּבִ֖ים בָּעָ֑ם בָּרְכ֖וּ יְהֹוָֽה׃"
+   },
+   {
+    "n": "5:10",
+    "text": "Ye that ride on white asses, Ye that sit on rich cloths, And ye that walk by the way, tell of it;",
+    "original": "רֹכְבֵי֩ אֲתֹנ֨וֹת צְחֹר֜וֹת יֹשְׁבֵ֧י עַל־מִדִּ֛ין וְהֹלְכֵ֥י עַל־דֶּ֖רֶךְ שִֽׂיחוּ׃"
+   },
+   {
+    "n": "5:11",
+    "text": "Louder than the voice of archers, by the watering-troughs! There shall they rehearse the righteous acts of the LORD, Even the righteous acts of His rulers in Israel. Then the people of the LORD went down to the gates.",
+    "original": "מִקּ֣וֹל מְחַֽצְצִ֗ים בֵּ֚ין מַשְׁאַבִּ֔ים שָׁ֤ם יְתַנּוּ֙ צִדְק֣וֹת יְהֹוָ֔ה צִדְקֹ֥ת פִּרְזוֹנ֖וֹ בְּיִשְׂרָאֵ֑ל אָ֛ז יָרְד֥וּ לַשְּׁעָרִ֖ים עַם־יְהֹוָֽה׃"
+   },
+   {
+    "n": "5:12",
+    "text": "Awake, awake, Deborah; Awake, awake, utter a song; Arise, Barak, and lead thy captivity captive, thou son of Abinoam.",
+    "original": "עוּרִ֤י עוּרִי֙ דְּבוֹרָ֔ה ע֥וּרִי ע֖וּרִי דַּבְּרִי־שִׁ֑יר ק֥וּם בָּרָ֛ק וּֽשְׁבֵ֥ה שֶׁבְיְךָ֖ בֶּן־אֲבִינֹֽעַם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:12": {
+  "lines": [
+   {
+    "n": "5:12",
+    "text": "Awake, awake, Deborah; Awake, awake, utter a song; Arise, Barak, and lead thy captivity captive, thou son of Abinoam.",
+    "original": "עוּרִ֤י עוּרִי֙ דְּבוֹרָ֔ה ע֥וּרִי ע֖וּרִי דַּבְּרִי־שִׁ֑יר ק֥וּם בָּרָ֛ק וּֽשְׁבֵ֥ה שֶׁבְיְךָ֖ בֶּן־אֲבִינֹֽעַם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:13-18": {
+  "lines": [
+   {
+    "n": "5:13",
+    "text": "Then made He a remnant to have dominion over the nobles and the people; The LORD made me have dominion over the mighty.",
+    "original": "אָ֚ז יְרַ֣ד שָׂרִ֔יד לְאַדִּירִ֖ים עָ֑ם יְהֹוָ֕ה יְרַד־לִ֖י בַּגִּבּוֹרִֽים׃"
+   },
+   {
+    "n": "5:14",
+    "text": "Out of Ephraim came they whose root is in Amalek; After thee, Benjamin, among thy peoples; Out of Machir came down governors, And out of Zebulun they that handle the marshal’s staff.",
+    "original": "מִנִּ֣י אֶפְרַ֗יִם שׇׁרְשָׁם֙ בַּעֲמָלֵ֔ק אַחֲרֶ֥יךָ בִנְיָמִ֖ין בַּעֲמָמֶ֑יךָ מִנִּ֣י מָכִ֗יר יָֽרְדוּ֙ מְחֹ֣קְקִ֔ים וּמִ֨זְּבוּלֻ֔ן מֹשְׁכִ֖ים בְּשֵׁ֥בֶט סֹפֵֽר׃"
+   },
+   {
+    "n": "5:15",
+    "text": "And the princes of Issachar were with Deborah; As was Issachar, so was Barak; Into the valley they rushed forth at his feet. Among the divisions of Reuben There were great resolves of heart.",
+    "original": "וְשָׂרַ֤י בְּיִשָּׂשכָר֙ עִם־דְּבֹרָ֔ה וְיִשָּׂשכָר֙ כֵּ֣ן בָּרָ֔ק בָּעֵ֖מֶק שֻׁלַּ֣ח בְּרַגְלָ֑יו בִּפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדֹלִ֖ים חִקְקֵי־לֵֽב׃"
+   },
+   {
+    "n": "5:16",
+    "text": "Why sattest thou among the sheep-folds, To hear the pipings for the flocks? At the divisions of Reuben There were great searchings of heart.",
+    "original": "לָ֣מָּה יָשַׁ֗בְתָּ בֵּ֚ין הַֽמִּשְׁפְּתַ֔יִם לִשְׁמֹ֖עַ שְׁרִק֣וֹת עֲדָרִ֑ים לִפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדוֹלִ֖ים חִקְרֵי־לֵֽב׃"
+   },
+   {
+    "n": "5:17",
+    "text": "Gilead abode beyond the Jordan; And Dan, why doth he sojourn by the ships? Asher dwelt at the shore of the sea, And abideth by its bays.",
+    "original": "גִּלְעָ֗ד בְּעֵ֤בֶר הַיַּרְדֵּן֙ שָׁכֵ֔ן וְדָ֕ן לָ֥מָּה יָג֖וּר אֳנִיּ֑וֹת אָשֵׁ֗ר יָשַׁב֙ לְח֣וֹף יַמִּ֔ים וְעַ֥ל מִפְרָצָ֖יו יִשְׁכּֽוֹן׃"
+   },
+   {
+    "n": "5:18",
+    "text": "Zebulun is a people that jeoparded their lives unto the death, And Naphtali, upon the high places of the field.",
+    "original": "זְבֻל֗וּן עַ֣ם חֵרֵ֥ף נַפְשׁ֛וֹ לָמ֖וּת וְנַפְתָּלִ֑י עַ֖ל מְרוֹמֵ֥י שָׂדֶֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:14-18": {
+  "lines": [
+   {
+    "n": "5:14",
+    "text": "Out of Ephraim came they whose root is in Amalek; After thee, Benjamin, among thy peoples; Out of Machir came down governors, And out of Zebulun they that handle the marshal’s staff.",
+    "original": "מִנִּ֣י אֶפְרַ֗יִם שׇׁרְשָׁם֙ בַּעֲמָלֵ֔ק אַחֲרֶ֥יךָ בִנְיָמִ֖ין בַּעֲמָמֶ֑יךָ מִנִּ֣י מָכִ֗יר יָֽרְדוּ֙ מְחֹ֣קְקִ֔ים וּמִ֨זְּבוּלֻ֔ן מֹשְׁכִ֖ים בְּשֵׁ֥בֶט סֹפֵֽר׃"
+   },
+   {
+    "n": "5:15",
+    "text": "And the princes of Issachar were with Deborah; As was Issachar, so was Barak; Into the valley they rushed forth at his feet. Among the divisions of Reuben There were great resolves of heart.",
+    "original": "וְשָׂרַ֤י בְּיִשָּׂשכָר֙ עִם־דְּבֹרָ֔ה וְיִשָּׂשכָר֙ כֵּ֣ן בָּרָ֔ק בָּעֵ֖מֶק שֻׁלַּ֣ח בְּרַגְלָ֑יו בִּפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדֹלִ֖ים חִקְקֵי־לֵֽב׃"
+   },
+   {
+    "n": "5:16",
+    "text": "Why sattest thou among the sheep-folds, To hear the pipings for the flocks? At the divisions of Reuben There were great searchings of heart.",
+    "original": "לָ֣מָּה יָשַׁ֗בְתָּ בֵּ֚ין הַֽמִּשְׁפְּתַ֔יִם לִשְׁמֹ֖עַ שְׁרִק֣וֹת עֲדָרִ֑ים לִפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדוֹלִ֖ים חִקְרֵי־לֵֽב׃"
+   },
+   {
+    "n": "5:17",
+    "text": "Gilead abode beyond the Jordan; And Dan, why doth he sojourn by the ships? Asher dwelt at the shore of the sea, And abideth by its bays.",
+    "original": "גִּלְעָ֗ד בְּעֵ֤בֶר הַיַּרְדֵּן֙ שָׁכֵ֔ן וְדָ֕ן לָ֥מָּה יָג֖וּר אֳנִיּ֑וֹת אָשֵׁ֗ר יָשַׁב֙ לְח֣וֹף יַמִּ֔ים וְעַ֥ל מִפְרָצָ֖יו יִשְׁכּֽוֹן׃"
+   },
+   {
+    "n": "5:18",
+    "text": "Zebulun is a people that jeoparded their lives unto the death, And Naphtali, upon the high places of the field.",
+    "original": "זְבֻל֗וּן עַ֣ם חֵרֵ֥ף נַפְשׁ֛וֹ לָמ֖וּת וְנַפְתָּלִ֑י עַ֖ל מְרוֹמֵ֥י שָׂדֶֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:14-19": {
+  "lines": [
+   {
+    "n": "5:14",
+    "text": "Out of Ephraim came they whose root is in Amalek; After thee, Benjamin, among thy peoples; Out of Machir came down governors, And out of Zebulun they that handle the marshal’s staff.",
+    "original": "מִנִּ֣י אֶפְרַ֗יִם שׇׁרְשָׁם֙ בַּעֲמָלֵ֔ק אַחֲרֶ֥יךָ בִנְיָמִ֖ין בַּעֲמָמֶ֑יךָ מִנִּ֣י מָכִ֗יר יָֽרְדוּ֙ מְחֹ֣קְקִ֔ים וּמִ֨זְּבוּלֻ֔ן מֹשְׁכִ֖ים בְּשֵׁ֥בֶט סֹפֵֽר׃"
+   },
+   {
+    "n": "5:15",
+    "text": "And the princes of Issachar were with Deborah; As was Issachar, so was Barak; Into the valley they rushed forth at his feet. Among the divisions of Reuben There were great resolves of heart.",
+    "original": "וְשָׂרַ֤י בְּיִשָּׂשכָר֙ עִם־דְּבֹרָ֔ה וְיִשָּׂשכָר֙ כֵּ֣ן בָּרָ֔ק בָּעֵ֖מֶק שֻׁלַּ֣ח בְּרַגְלָ֑יו בִּפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדֹלִ֖ים חִקְקֵי־לֵֽב׃"
+   },
+   {
+    "n": "5:16",
+    "text": "Why sattest thou among the sheep-folds, To hear the pipings for the flocks? At the divisions of Reuben There were great searchings of heart.",
+    "original": "לָ֣מָּה יָשַׁ֗בְתָּ בֵּ֚ין הַֽמִּשְׁפְּתַ֔יִם לִשְׁמֹ֖עַ שְׁרִק֣וֹת עֲדָרִ֑ים לִפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדוֹלִ֖ים חִקְרֵי־לֵֽב׃"
+   },
+   {
+    "n": "5:17",
+    "text": "Gilead abode beyond the Jordan; And Dan, why doth he sojourn by the ships? Asher dwelt at the shore of the sea, And abideth by its bays.",
+    "original": "גִּלְעָ֗ד בְּעֵ֤בֶר הַיַּרְדֵּן֙ שָׁכֵ֔ן וְדָ֕ן לָ֥מָּה יָג֖וּר אֳנִיּ֑וֹת אָשֵׁ֗ר יָשַׁב֙ לְח֣וֹף יַמִּ֔ים וְעַ֥ל מִפְרָצָ֖יו יִשְׁכּֽוֹן׃"
+   },
+   {
+    "n": "5:18",
+    "text": "Zebulun is a people that jeoparded their lives unto the death, And Naphtali, upon the high places of the field.",
+    "original": "זְבֻל֗וּן עַ֣ם חֵרֵ֥ף נַפְשׁ֛וֹ לָמ֖וּת וְנַפְתָּלִ֑י עַ֖ל מְרוֹמֵ֥י שָׂדֶֽה׃"
+   },
+   {
+    "n": "5:19",
+    "text": "The kings came, they fought; Then fought the kings of Canaan, In Taanach by the waters of Megiddo; They took no gain of money.",
+    "original": "בָּ֤אוּ מְלָכִים֙ נִלְחָ֔מוּ אָ֤ז נִלְחֲמוּ֙ מַלְכֵ֣י כְנַ֔עַן בְּתַעְנַ֖ךְ עַל־מֵ֣י מְגִדּ֑וֹ בֶּ֥צַע כֶּ֖סֶף לֹ֥א לָקָֽחוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:14-21": {
+  "lines": [
+   {
+    "n": "5:14",
+    "text": "Out of Ephraim came they whose root is in Amalek; After thee, Benjamin, among thy peoples; Out of Machir came down governors, And out of Zebulun they that handle the marshal’s staff.",
+    "original": "מִנִּ֣י אֶפְרַ֗יִם שׇׁרְשָׁם֙ בַּעֲמָלֵ֔ק אַחֲרֶ֥יךָ בִנְיָמִ֖ין בַּעֲמָמֶ֑יךָ מִנִּ֣י מָכִ֗יר יָֽרְדוּ֙ מְחֹ֣קְקִ֔ים וּמִ֨זְּבוּלֻ֔ן מֹשְׁכִ֖ים בְּשֵׁ֥בֶט סֹפֵֽר׃"
+   },
+   {
+    "n": "5:15",
+    "text": "And the princes of Issachar were with Deborah; As was Issachar, so was Barak; Into the valley they rushed forth at his feet. Among the divisions of Reuben There were great resolves of heart.",
+    "original": "וְשָׂרַ֤י בְּיִשָּׂשכָר֙ עִם־דְּבֹרָ֔ה וְיִשָּׂשכָר֙ כֵּ֣ן בָּרָ֔ק בָּעֵ֖מֶק שֻׁלַּ֣ח בְּרַגְלָ֑יו בִּפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדֹלִ֖ים חִקְקֵי־לֵֽב׃"
+   },
+   {
+    "n": "5:16",
+    "text": "Why sattest thou among the sheep-folds, To hear the pipings for the flocks? At the divisions of Reuben There were great searchings of heart.",
+    "original": "לָ֣מָּה יָשַׁ֗בְתָּ בֵּ֚ין הַֽמִּשְׁפְּתַ֔יִם לִשְׁמֹ֖עַ שְׁרִק֣וֹת עֲדָרִ֑ים לִפְלַגּ֣וֹת רְאוּבֵ֔ן גְּדוֹלִ֖ים חִקְרֵי־לֵֽב׃"
+   },
+   {
+    "n": "5:17",
+    "text": "Gilead abode beyond the Jordan; And Dan, why doth he sojourn by the ships? Asher dwelt at the shore of the sea, And abideth by its bays.",
+    "original": "גִּלְעָ֗ד בְּעֵ֤בֶר הַיַּרְדֵּן֙ שָׁכֵ֔ן וְדָ֕ן לָ֥מָּה יָג֖וּר אֳנִיּ֑וֹת אָשֵׁ֗ר יָשַׁב֙ לְח֣וֹף יַמִּ֔ים וְעַ֥ל מִפְרָצָ֖יו יִשְׁכּֽוֹן׃"
+   },
+   {
+    "n": "5:18",
+    "text": "Zebulun is a people that jeoparded their lives unto the death, And Naphtali, upon the high places of the field.",
+    "original": "זְבֻל֗וּן עַ֣ם חֵרֵ֥ף נַפְשׁ֛וֹ לָמ֖וּת וְנַפְתָּלִ֑י עַ֖ל מְרוֹמֵ֥י שָׂדֶֽה׃"
+   },
+   {
+    "n": "5:19",
+    "text": "The kings came, they fought; Then fought the kings of Canaan, In Taanach by the waters of Megiddo; They took no gain of money.",
+    "original": "בָּ֤אוּ מְלָכִים֙ נִלְחָ֔מוּ אָ֤ז נִלְחֲמוּ֙ מַלְכֵ֣י כְנַ֔עַן בְּתַעְנַ֖ךְ עַל־מֵ֣י מְגִדּ֑וֹ בֶּ֥צַע כֶּ֖סֶף לֹ֥א לָקָֽחוּ׃"
+   },
+   {
+    "n": "5:20",
+    "text": "They fought from heaven, The stars in their courses fought against Sisera.",
+    "original": "מִן־שָׁמַ֖יִם נִלְחָ֑מוּ הַכּֽוֹכָבִים֙ מִמְּסִלּוֹתָ֔ם נִלְחֲמ֖וּ עִם־סִֽיסְרָֽא׃"
+   },
+   {
+    "n": "5:21",
+    "text": "The brook Kishon swept them away, That ancient brook, the brook Kishon. O my soul, tread them down with strength.",
+    "original": "נַ֤חַל קִישׁוֹן֙ גְּרָפָ֔ם נַ֥חַל קְדוּמִ֖ים נַ֣חַל קִישׁ֑וֹן תִּדְרְכִ֥י נַפְשִׁ֖י עֹֽז׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:19": {
+  "lines": [
+   {
+    "n": "5:19",
+    "text": "The kings came, they fought; Then fought the kings of Canaan, In Taanach by the waters of Megiddo; They took no gain of money.",
+    "original": "בָּ֤אוּ מְלָכִים֙ נִלְחָ֔מוּ אָ֤ז נִלְחֲמוּ֙ מַלְכֵ֣י כְנַ֔עַן בְּתַעְנַ֖ךְ עַל־מֵ֣י מְגִדּ֑וֹ בֶּ֥צַע כֶּ֖סֶף לֹ֥א לָקָֽחוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:19-20": {
+  "lines": [
+   {
+    "n": "5:19",
+    "text": "The kings came, they fought; Then fought the kings of Canaan, In Taanach by the waters of Megiddo; They took no gain of money.",
+    "original": "בָּ֤אוּ מְלָכִים֙ נִלְחָ֔מוּ אָ֤ז נִלְחֲמוּ֙ מַלְכֵ֣י כְנַ֔עַן בְּתַעְנַ֖ךְ עַל־מֵ֣י מְגִדּ֑וֹ בֶּ֥צַע כֶּ֖סֶף לֹ֥א לָקָֽחוּ׃"
+   },
+   {
+    "n": "5:20",
+    "text": "They fought from heaven, The stars in their courses fought against Sisera.",
+    "original": "מִן־שָׁמַ֖יִם נִלְחָ֑מוּ הַכּֽוֹכָבִים֙ מִמְּסִלּוֹתָ֔ם נִלְחֲמ֖וּ עִם־סִֽיסְרָֽא׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:19-22": {
+  "lines": [
+   {
+    "n": "5:19",
+    "text": "The kings came, they fought; Then fought the kings of Canaan, In Taanach by the waters of Megiddo; They took no gain of money.",
+    "original": "בָּ֤אוּ מְלָכִים֙ נִלְחָ֔מוּ אָ֤ז נִלְחֲמוּ֙ מַלְכֵ֣י כְנַ֔עַן בְּתַעְנַ֖ךְ עַל־מֵ֣י מְגִדּ֑וֹ בֶּ֥צַע כֶּ֖סֶף לֹ֥א לָקָֽחוּ׃"
+   },
+   {
+    "n": "5:20",
+    "text": "They fought from heaven, The stars in their courses fought against Sisera.",
+    "original": "מִן־שָׁמַ֖יִם נִלְחָ֑מוּ הַכּֽוֹכָבִים֙ מִמְּסִלּוֹתָ֔ם נִלְחֲמ֖וּ עִם־סִֽיסְרָֽא׃"
+   },
+   {
+    "n": "5:21",
+    "text": "The brook Kishon swept them away, That ancient brook, the brook Kishon. O my soul, tread them down with strength.",
+    "original": "נַ֤חַל קִישׁוֹן֙ גְּרָפָ֔ם נַ֥חַל קְדוּמִ֖ים נַ֣חַל קִישׁ֑וֹן תִּדְרְכִ֥י נַפְשִׁ֖י עֹֽז׃"
+   },
+   {
+    "n": "5:22",
+    "text": "Then did the horsehoofs stamp By reason of the prancings, the prancings of their mighty ones.",
+    "original": "אָ֥ז הָלְמ֖וּ עִקְּבֵי־ס֑וּס מִֽדַּהֲר֖וֹת דַּהֲר֥וֹת אַבִּירָֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:20-21": {
+  "lines": [
+   {
+    "n": "5:20",
+    "text": "They fought from heaven, The stars in their courses fought against Sisera.",
+    "original": "מִן־שָׁמַ֖יִם נִלְחָ֑מוּ הַכּֽוֹכָבִים֙ מִמְּסִלּוֹתָ֔ם נִלְחֲמ֖וּ עִם־סִֽיסְרָֽא׃"
+   },
+   {
+    "n": "5:21",
+    "text": "The brook Kishon swept them away, That ancient brook, the brook Kishon. O my soul, tread them down with strength.",
+    "original": "נַ֤חַל קִישׁוֹן֙ גְּרָפָ֔ם נַ֥חַל קְדוּמִ֖ים נַ֣חַל קִישׁ֑וֹן תִּדְרְכִ֥י נַפְשִׁ֖י עֹֽז׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:21": {
+  "lines": [
+   {
+    "n": "5:21",
+    "text": "The brook Kishon swept them away, That ancient brook, the brook Kishon. O my soul, tread them down with strength.",
+    "original": "נַ֤חַל קִישׁוֹן֙ גְּרָפָ֔ם נַ֥חַל קְדוּמִ֖ים נַ֣חַל קִישׁ֑וֹן תִּדְרְכִ֥י נַפְשִׁ֖י עֹֽז׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:23": {
+  "lines": [
+   {
+    "n": "5:23",
+    "text": "’Curse ye Meroz’, said the angel of the LORD, ‘Curse ye bitterly the inhabitants thereof, Because they came not to the help of the LORD, To the help of the LORD against the mighty.’",
+    "original": "א֣וֹרוּ מֵר֗וֹז אָמַר֙ מַלְאַ֣ךְ יְהֹוָ֔ה אֹ֥רוּ אָר֖וֹר יֹשְׁבֶ֑יהָ כִּ֤י לֹֽא־בָ֙אוּ֙ לְעֶזְרַ֣ת יְהֹוָ֔ה לְעֶזְרַ֥ת יְהֹוָ֖ה בַּגִּבּוֹרִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:24": {
+  "lines": [
+   {
+    "n": "5:24",
+    "text": "Blessed above women shall Jael be, The wife of Heber the Kenite, Above women in the tent shall she be blessed.",
+    "original": "תְּבֹרַךְ֙ מִנָּשִׁ֔ים יָעֵ֕ל אֵ֖שֶׁת חֶ֣בֶר הַקֵּינִ֑י מִנָּשִׁ֥ים בָּאֹ֖הֶל תְּבֹרָֽךְ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:24-27": {
+  "lines": [
+   {
+    "n": "5:24",
+    "text": "Blessed above women shall Jael be, The wife of Heber the Kenite, Above women in the tent shall she be blessed.",
+    "original": "תְּבֹרַךְ֙ מִנָּשִׁ֔ים יָעֵ֕ל אֵ֖שֶׁת חֶ֣בֶר הַקֵּינִ֑י מִנָּשִׁ֥ים בָּאֹ֖הֶל תְּבֹרָֽךְ׃"
+   },
+   {
+    "n": "5:25",
+    "text": "Water he asked, milk she gave him; In a lordly bowl she brought him curd.",
+    "original": "מַ֥יִם שָׁאַ֖ל חָלָ֣ב נָתָ֑נָה בְּסֵ֥פֶל אַדִּירִ֖ים הִקְרִ֥יבָה חֶמְאָֽה׃"
+   },
+   {
+    "n": "5:26",
+    "text": "Her hand she put to the tent-pin, And her right hand to the workmen’s hammer; And with the hammer she smote Sisera, she smote through his head, Yea, she pierced and struck through his temples.",
+    "original": "יָדָהּ֙ לַיָּתֵ֣ד תִּשְׁלַ֔חְנָה וִימִינָ֖הּ לְהַלְמ֣וּת עֲמֵלִ֑ים וְהָלְמָ֤ה סִֽיסְרָא֙ מָחֲקָ֣ה רֹאשׁ֔וֹ וּמָחֲצָ֥ה וְחָלְפָ֖ה רַקָּתֽוֹ׃"
+   },
+   {
+    "n": "5:27",
+    "text": "At her feet he sunk, he fell, he lay; At her feet he sunk, he fell; Where he sunk, there he fell down dead.",
+    "original": "בֵּ֣ין רַגְלֶ֔יהָ כָּרַ֥ע נָפַ֖ל שָׁכָ֑ב בֵּ֤ין רַגְלֶ֙יהָ֙ כָּרַ֣ע נָפָ֔ל בַּאֲשֶׁ֣ר כָּרַ֔ע שָׁ֖ם נָפַ֥ל שָׁדֽוּד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:26-27": {
+  "lines": [
+   {
+    "n": "5:26",
+    "text": "Her hand she put to the tent-pin, And her right hand to the workmen’s hammer; And with the hammer she smote Sisera, she smote through his head, Yea, she pierced and struck through his temples.",
+    "original": "יָדָהּ֙ לַיָּתֵ֣ד תִּשְׁלַ֔חְנָה וִימִינָ֖הּ לְהַלְמ֣וּת עֲמֵלִ֑ים וְהָלְמָ֤ה סִֽיסְרָא֙ מָחֲקָ֣ה רֹאשׁ֔וֹ וּמָחֲצָ֥ה וְחָלְפָ֖ה רַקָּתֽוֹ׃"
+   },
+   {
+    "n": "5:27",
+    "text": "At her feet he sunk, he fell, he lay; At her feet he sunk, he fell; Where he sunk, there he fell down dead.",
+    "original": "בֵּ֣ין רַגְלֶ֔יהָ כָּרַ֥ע נָפַ֖ל שָׁכָ֑ב בֵּ֤ין רַגְלֶ֙יהָ֙ כָּרַ֣ע נָפָ֔ל בַּאֲשֶׁ֣ר כָּרַ֔ע שָׁ֖ם נָפַ֥ל שָׁדֽוּד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:28": {
+  "lines": [
+   {
+    "n": "5:28",
+    "text": "Through the window she looked forth, and peered, The mother of Sisera, through the lattice: ‘Why is his chariot so long in coming? Why tarry the wheels of his chariots?",
+    "original": "בְּעַד֩ הַחַלּ֨וֹן נִשְׁקְפָ֧ה וַתְּיַבֵּ֛ב אֵ֥ם סִֽיסְרָ֖א בְּעַ֣ד הָאֶשְׁנָ֑ב מַדּ֗וּעַ בֹּשֵׁ֤שׁ רִכְבּוֹ֙ לָב֔וֹא מַדּ֣וּעַ אֶֽחֱר֔וּ פַּעֲמֵ֖י מַרְכְּבוֹתָֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:28-30": {
+  "lines": [
+   {
+    "n": "5:28",
+    "text": "Through the window she looked forth, and peered, The mother of Sisera, through the lattice: ‘Why is his chariot so long in coming? Why tarry the wheels of his chariots?",
+    "original": "בְּעַד֩ הַחַלּ֨וֹן נִשְׁקְפָ֧ה וַתְּיַבֵּ֛ב אֵ֥ם סִֽיסְרָ֖א בְּעַ֣ד הָאֶשְׁנָ֑ב מַדּ֗וּעַ בֹּשֵׁ֤שׁ רִכְבּוֹ֙ לָב֔וֹא מַדּ֣וּעַ אֶֽחֱר֔וּ פַּעֲמֵ֖י מַרְכְּבוֹתָֽיו׃"
+   },
+   {
+    "n": "5:29",
+    "text": "The wisest of her princesses answer her, Yea, she returneth answer to herself:",
+    "original": "חַכְמ֥וֹת שָׂרוֹתֶ֖יהָ תַּעֲנֶ֑ינָּה אַף־הִ֕יא תָּשִׁ֥יב אֲמָרֶ֖יהָ לָֽהּ׃"
+   },
+   {
+    "n": "5:30",
+    "text": "’Are they not finding, are they not dividing the spoil? A damsel, two damsels to every man; To Sisera a spoil of dyed garments, A spoil of dyed garments of embroidery, Two dyed garments of broidery for the neck of every spoiler?’",
+    "original": "הֲלֹ֨א יִמְצְא֜וּ יְחַלְּק֣וּ שָׁלָ֗ל רַ֤חַם רַחֲמָתַ֙יִם֙ לְרֹ֣אשׁ גֶּ֔בֶר שְׁלַ֤ל צְבָעִים֙ לְסִ֣יסְרָ֔א שְׁלַ֥ל צְבָעִ֖ים רִקְמָ֑ה צֶ֥בַע רִקְמָתַ֖יִם לְצַוְּארֵ֥י שָׁלָֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:28-31": {
+  "lines": [
+   {
+    "n": "5:28",
+    "text": "Through the window she looked forth, and peered, The mother of Sisera, through the lattice: ‘Why is his chariot so long in coming? Why tarry the wheels of his chariots?",
+    "original": "בְּעַד֩ הַחַלּ֨וֹן נִשְׁקְפָ֧ה וַתְּיַבֵּ֛ב אֵ֥ם סִֽיסְרָ֖א בְּעַ֣ד הָאֶשְׁנָ֑ב מַדּ֗וּעַ בֹּשֵׁ֤שׁ רִכְבּוֹ֙ לָב֔וֹא מַדּ֣וּעַ אֶֽחֱר֔וּ פַּעֲמֵ֖י מַרְכְּבוֹתָֽיו׃"
+   },
+   {
+    "n": "5:29",
+    "text": "The wisest of her princesses answer her, Yea, she returneth answer to herself:",
+    "original": "חַכְמ֥וֹת שָׂרוֹתֶ֖יהָ תַּעֲנֶ֑ינָּה אַף־הִ֕יא תָּשִׁ֥יב אֲמָרֶ֖יהָ לָֽהּ׃"
+   },
+   {
+    "n": "5:30",
+    "text": "’Are they not finding, are they not dividing the spoil? A damsel, two damsels to every man; To Sisera a spoil of dyed garments, A spoil of dyed garments of embroidery, Two dyed garments of broidery for the neck of every spoiler?’",
+    "original": "הֲלֹ֨א יִמְצְא֜וּ יְחַלְּק֣וּ שָׁלָ֗ל רַ֤חַם רַחֲמָתַ֙יִם֙ לְרֹ֣אשׁ גֶּ֔בֶר שְׁלַ֤ל צְבָעִים֙ לְסִ֣יסְרָ֔א שְׁלַ֥ל צְבָעִ֖ים רִקְמָ֑ה צֶ֥בַע רִקְמָתַ֖יִם לְצַוְּארֵ֥י שָׁלָֽל׃"
+   },
+   {
+    "n": "5:31",
+    "text": "So perish all Thine enemies, O LORD; But they that love Him be as the sun when he goeth forth in his might. And the land had rest forty years.",
+    "original": "כֵּ֠ן יֹאבְד֤וּ כׇל־אוֹיְבֶ֙יךָ֙ יְהֹוָ֔ה וְאֹ֣הֲבָ֔יו כְּצֵ֥את הַשֶּׁ֖מֶשׁ בִּגְבֻרָת֑וֹ וַתִּשְׁקֹ֥ט הָאָ֖רֶץ אַרְבָּעִ֥ים שָׁנָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:30": {
+  "lines": [
+   {
+    "n": "5:30",
+    "text": "’Are they not finding, are they not dividing the spoil? A damsel, two damsels to every man; To Sisera a spoil of dyed garments, A spoil of dyed garments of embroidery, Two dyed garments of broidery for the neck of every spoiler?’",
+    "original": "הֲלֹ֨א יִמְצְא֜וּ יְחַלְּק֣וּ שָׁלָ֗ל רַ֤חַם רַחֲמָתַ֙יִם֙ לְרֹ֣אשׁ גֶּ֔בֶר שְׁלַ֤ל צְבָעִים֙ לְסִ֣יסְרָ֔א שְׁלַ֥ל צְבָעִ֖ים רִקְמָ֑ה צֶ֥בַע רִקְמָתַ֖יִם לְצַוְּארֵ֥י שָׁלָֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:31": {
+  "lines": [
+   {
+    "n": "5:31",
+    "text": "So perish all Thine enemies, O LORD; But they that love Him be as the sun when he goeth forth in his might. And the land had rest forty years.",
+    "original": "כֵּ֠ן יֹאבְד֤וּ כׇל־אוֹיְבֶ֙יךָ֙ יְהֹוָ֔ה וְאֹ֣הֲבָ֔יו כְּצֵ֥את הַשֶּׁ֖מֶשׁ בִּגְבֻרָת֑וֹ וַתִּשְׁקֹ֥ט הָאָ֖רֶץ אַרְבָּעִ֥ים שָׁנָֽה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -17878,6 +19938,16 @@
     "n": "5:5",
     "text": "The mountains quaked at the presence of the LORD, Even yon Sinai at the presence of the LORD, the God of Israel.",
     "original": "הָרִ֥ים נָזְל֖וּ מִפְּנֵ֣י יְהֹוָ֑ה זֶ֣ה סִינַ֔י מִפְּנֵ֕י יְהֹוָ֖ה אֱלֹהֵ֥י יִשְׂרָאֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "judg|Judg 5:7": {
+  "lines": [
+   {
+    "n": "5:7",
+    "text": "The rulers ceased in Israel, they ceased, Until that thou didst arise, Deborah, That thou didst arise a mother in Israel.",
+    "original": "חָדְל֧וּ פְרָז֛וֹן בְּיִשְׂרָאֵ֖ל חָדֵ֑לּוּ עַ֤ד שַׁקַּ֙מְתִּי֙ דְּבוֹרָ֔ה שַׁקַּ֥מְתִּי אֵ֖ם בְּיִשְׂרָאֵֽל׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -19240,6 +21310,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "luke|Luke 1:42": {
+  "lines": [
+   {
+    "n": "1:42",
+    "text": "She called out with a loud voice, and said, “Blessed are you among women, and blessed is the fruit of your womb!"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "luke|Luke 2:4": {
   "lines": [
    {
@@ -19440,11 +21519,45 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 1:3-6": {
+  "lines": [
+   {
+    "n": "1:3",
+    "text": "Judah became the father of Perez and Zerah by Tamar. Perez became the father of Hezron. Hezron became the father of Ram."
+   },
+   {
+    "n": "1:4",
+    "text": "Ram became the father of Amminadab. Amminadab became the father of Nahshon. Nahshon became the father of Salmon."
+   },
+   {
+    "n": "1:5",
+    "text": "Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse."
+   },
+   {
+    "n": "1:6",
+    "text": "Jesse became the father of King David. David became the father of Solomon by her who had been Uriah’s wife."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 1:5": {
   "lines": [
    {
     "n": "1:5",
     "text": "Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 1:5-6": {
+  "lines": [
+   {
+    "n": "1:5",
+    "text": "Salmon became the father of Boaz by Rahab. Boaz became the father of Obed by Ruth. Obed became the father of Jesse."
+   },
+   {
+    "n": "1:6",
+    "text": "Jesse became the father of King David. David became the father of Solomon by her who had been Uriah’s wife."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -20094,6 +22207,31 @@
     "n": "14:35",
     "text": "I the LORD have spoken, surely this will I do unto all this evil congregation, that are gathered together against Me; in this wilderness they shall be consumed, and there they shall die.’",
     "original": "אֲנִ֣י יְהֹוָה֮ דִּבַּ֒רְתִּי֒ אִם־לֹ֣א׀ זֹ֣את אֶֽעֱשֶׂ֗ה לְכׇל־הָעֵדָ֤ה הָֽרָעָה֙ הַזֹּ֔את הַנּוֹעָדִ֖ים עָלָ֑י בַּמִּדְבָּ֥ר הַזֶּ֛ה יִתַּ֖מּוּ וְשָׁ֥ם יָמֻֽתוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "num|Num 14:6-9": {
+  "lines": [
+   {
+    "n": "14:6",
+    "text": "And Joshua the son of Nun and Caleb the son of Jephunneh, who were of them that spied out the land, rent their clothes.",
+    "original": "וִיהוֹשֻׁ֣עַ בִּן־נ֗וּן וְכָלֵב֙ בֶּן־יְפֻנֶּ֔ה מִן־הַתָּרִ֖ים אֶת־הָאָ֑רֶץ קָרְע֖וּ בִּגְדֵיהֶֽם׃"
+   },
+   {
+    "n": "14:7",
+    "text": "And they spoke unto all the congregation of the children of Israel, saying: ‘The land, which we passed through to spy it out, is an exceeding good land.",
+    "original": "וַיֹּ֣אמְר֔וּ אֶל־כׇּל־עֲדַ֥ת בְּנֵֽי־יִשְׂרָאֵ֖ל לֵאמֹ֑ר הָאָ֗רֶץ אֲשֶׁ֨ר עָבַ֤רְנוּ בָהּ֙ לָת֣וּר אֹתָ֔הּ טוֹבָ֥ה הָאָ֖רֶץ מְאֹ֥ד מְאֹֽד׃"
+   },
+   {
+    "n": "14:8",
+    "text": "If the LORD delight in us, then He will bring us into this land, and give it unto us—a land which floweth with milk and honey.",
+    "original": "אִם־חָפֵ֥ץ בָּ֙נוּ֙ יְהֹוָ֔ה וְהֵבִ֤יא אֹתָ֙נוּ֙ אֶל־הָאָ֣רֶץ הַזֹּ֔את וּנְתָנָ֖הּ לָ֑נוּ אֶ֕רֶץ אֲשֶׁר־הִ֛וא זָבַ֥ת חָלָ֖ב וּדְבָֽשׁ׃"
+   },
+   {
+    "n": "14:9",
+    "text": "Only rebel not against the LORD, neither fear ye the people of the land; for they are bread for us; their defence is removed from over them, and the LORD is with us; fear them not.’",
+    "original": "אַ֣ךְ בַּיהֹוָה֮ אַל־תִּמְרֹ֒דוּ֒ וְאַתֶּ֗ם אַל־תִּֽירְאוּ֙ אֶת־עַ֣ם הָאָ֔רֶץ כִּ֥י לַחְמֵ֖נוּ הֵ֑ם סָ֣ר צִלָּ֧ם מֵעֲלֵיהֶ֛ם וַֽיהֹוָ֥ה אִתָּ֖נוּ אַל־תִּירָאֻֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -22232,6 +24370,31 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:58-59": {
+  "lines": [
+   {
+    "n": "2:58",
+    "text": "And when We said: Go into this township and eat freely of that which is therein, and enter the gate prostrate, and say: \"Repentance.\" We will forgive you your sins and will increase (reward) for the right-doers.",
+    "original": "وَإِذْ قُلْنَا ٱدْخُلُوا۟ هَٰذِهِ ٱلْقَرْيَةَ فَكُلُوا۟ مِنْهَا حَيْثُ شِئْتُمْ رَغَدًۭا وَٱدْخُلُوا۟ ٱلْبَابَ سُجَّدًۭا وَقُولُوا۟ حِطَّةٌۭ نَّغْفِرْ لَكُمْ خَطَٰيَٰكُمْ ۚ وَسَنَزِيدُ ٱلْمُحْسِنِينَ"
+   },
+   {
+    "n": "2:59",
+    "text": "But those who did wrong changed the word which had been told them for another saying, and We sent down upon the evil-doers wrath from heaven for their evil-doing.",
+    "original": "فَبَدَّلَ ٱلَّذِينَ ظَلَمُوا۟ قَوْلًا غَيْرَ ٱلَّذِى قِيلَ لَهُمْ فَأَنزَلْنَا عَلَى ٱلَّذِينَ ظَلَمُوا۟ رِجْزًۭا مِّنَ ٱلسَّمَآءِ بِمَا كَانُوا۟ يَفْسُقُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 20:12": {
+  "lines": [
+   {
+    "n": "20:12",
+    "text": "Lo! I, even I, am thy Lord, So take off thy shoes, for lo! thou art in the holy valley of Tuwa.",
+    "original": "إِنِّىٓ أَنَا۠ رَبُّكَ فَٱخْلَعْ نَعْلَيْكَ ۖ إِنَّكَ بِٱلْوَادِ ٱلْمُقَدَّسِ طُوًۭى"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 20:17-23": {
   "lines": [
    {
@@ -23022,6 +25185,46 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 5:20-26": {
+  "lines": [
+   {
+    "n": "5:20",
+    "text": "And (remember) when Moses said unto his people: O my people! Remember Allah's favour unto you, how He placed among you prophets, and He made you kings, and gave you that (which) He gave not to any (other) of (His) creatures.",
+    "original": "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦ يَٰقَوْمِ ٱذْكُرُوا۟ نِعْمَةَ ٱللَّهِ عَلَيْكُمْ إِذْ جَعَلَ فِيكُمْ أَنۢبِيَآءَ وَجَعَلَكُم مُّلُوكًۭا وَءَاتَىٰكُم مَّا لَمْ يُؤْتِ أَحَدًۭا مِّنَ ٱلْعَٰلَمِينَ"
+   },
+   {
+    "n": "5:21",
+    "text": "O my people! Go into the holy land which Allah hath ordained for you. Turn not in flight, for surely ye turn back as losers:",
+    "original": "يَٰقَوْمِ ٱدْخُلُوا۟ ٱلْأَرْضَ ٱلْمُقَدَّسَةَ ٱلَّتِى كَتَبَ ٱللَّهُ لَكُمْ وَلَا تَرْتَدُّوا۟ عَلَىٰٓ أَدْبَارِكُمْ فَتَنقَلِبُوا۟ خَٰسِرِينَ"
+   },
+   {
+    "n": "5:22",
+    "text": "They said: O Moses! Lo! a giant people (dwell) therein and lo! we go not in till they go forth from thence. When they go forth from thence, then we will enter (not till then).",
+    "original": "قَالُوا۟ يَٰمُوسَىٰٓ إِنَّ فِيهَا قَوْمًۭا جَبَّارِينَ وَإِنَّا لَن نَّدْخُلَهَا حَتَّىٰ يَخْرُجُوا۟ مِنْهَا فَإِن يَخْرُجُوا۟ مِنْهَا فَإِنَّا دَٰخِلُونَ"
+   },
+   {
+    "n": "5:23",
+    "text": "Then out spake two of those who feared (their Lord, men) unto whom Allah had been gracious: Enter in upon them by the gate, for if ye enter by it, lo! ye will be victorious. So put your trust (in Allah) if ye are indeed believers.",
+    "original": "قَالَ رَجُلَانِ مِنَ ٱلَّذِينَ يَخَافُونَ أَنْعَمَ ٱللَّهُ عَلَيْهِمَا ٱدْخُلُوا۟ عَلَيْهِمُ ٱلْبَابَ فَإِذَا دَخَلْتُمُوهُ فَإِنَّكُمْ غَٰلِبُونَ ۚ وَعَلَى ٱللَّهِ فَتَوَكَّلُوٓا۟ إِن كُنتُم مُّؤْمِنِينَ"
+   },
+   {
+    "n": "5:24",
+    "text": "They said: O Moses! We will never enter (the land) while they are in it. So go thou and thy Lord and fight! We will sit here.",
+    "original": "قَالُوا۟ يَٰمُوسَىٰٓ إِنَّا لَن نَّدْخُلَهَآ أَبَدًۭا مَّا دَامُوا۟ فِيهَا ۖ فَٱذْهَبْ أَنتَ وَرَبُّكَ فَقَٰتِلَآ إِنَّا هَٰهُنَا قَٰعِدُونَ"
+   },
+   {
+    "n": "5:25",
+    "text": "He said: My Lord! I have control of none but myself and my brother, so distinguish between us and the wrong-doing folk.",
+    "original": "قَالَ رَبِّ إِنِّى لَآ أَمْلِكُ إِلَّا نَفْسِى وَأَخِى ۖ فَٱفْرُقْ بَيْنَنَا وَبَيْنَ ٱلْقَوْمِ ٱلْفَٰسِقِينَ"
+   },
+   {
+    "n": "5:26",
+    "text": "(Their Lord) said: For this the land will surely be forbidden them for forty years that they will wander in the earth, bewildered. So grieve not over the wrongdoing folk.",
+    "original": "قَالَ فَإِنَّهَا مُحَرَّمَةٌ عَلَيْهِمْ ۛ أَرْبَعِينَ سَنَةًۭ ۛ يَتِيهُونَ فِى ٱلْأَرْضِ ۚ فَلَا تَأْسَ عَلَى ٱلْقَوْمِ ٱلْفَٰسِقِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 5:48": {
   "lines": [
    {
@@ -23188,6 +25391,21 @@
     "n": "7:135",
     "text": "But when We did remove from them the terror for a term which they must reach, behold! they broke their covenant.",
     "original": "فَلَمَّا كَشَفْنَا عَنْهُمُ ٱلرِّجْزَ إِلَىٰٓ أَجَلٍ هُم بَٰلِغُوهُ إِذَا هُمْ يَنكُثُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 7:161-162": {
+  "lines": [
+   {
+    "n": "7:161",
+    "text": "And when it was said unto them: Dwell in this township and eat therefrom whence ye will, and say \"Repentance,\" and enter the gate prostrate; We shall forgive you your sins; We shall increase (reward) for the right-doers.",
+    "original": "وَإِذْ قِيلَ لَهُمُ ٱسْكُنُوا۟ هَٰذِهِ ٱلْقَرْيَةَ وَكُلُوا۟ مِنْهَا حَيْثُ شِئْتُمْ وَقُولُوا۟ حِطَّةٌۭ وَٱدْخُلُوا۟ ٱلْبَابَ سُجَّدًۭا نَّغْفِرْ لَكُمْ خَطِيٓـَٰٔتِكُمْ ۚ سَنَزِيدُ ٱلْمُحْسِنِينَ"
+   },
+   {
+    "n": "7:162",
+    "text": "But those of them who did wrong changed the word which had been told them for another saying, and We sent down upon them wrath from heaven for their wrongdoing.",
+    "original": "فَبَدَّلَ ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ قَوْلًا غَيْرَ ٱلَّذِى قِيلَ لَهُمْ فَأَرْسَلْنَا عَلَيْهِمْ رِجْزًۭا مِّنَ ٱلسَّمَآءِ بِمَا كَانُوا۟ يَظْلِمُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -23620,6 +25838,58 @@
   ],
   "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
  },
+ "rashi|Joshua 2:1": {
+  "lines": [
+   {
+    "text": "And Yehoshua sent. I am forced to say that it was during the mourning for Moshe that he sent them, since at the end of three days following the conclusion of the mourning for Moshe, they crossed the Jordan, and it was from this fact that we learned that Moshe died on the seventh day of Adar, by counting back thirty three days from the day they came up from the Jordan which was the tenth day of the first month. And you must say that from the time the spies were sent they did not cross the Jordan until the fifth day, as it is said: they remained there three days until the pursuers returned. That same night they crossed [the Jordan] and came back to Yehoshua ben Nun. Yehoshua rose early that morning and they departed from Shittim. That was the fourth day. They spent the night there before crossing. Therefore they did not cross the Jordan until the fifth day.",
+    "original": "וַיִּשְׁלַח יְהוֹשֻׁעַ וְגוֹ' עַל כָּרְחִי אֲנִי צָרִיךְ לוֹמַר שֶׁבְּתוֹךְ יְמֵי אֵבֶל משֶׁה שְׁלָחָם, שֶׁהֲרֵי לְסוֹף ג' יָמִים שֶׁתַּמּוּ יְמֵי אֵבֶל משֶׁה עָבְרוּ אֶת הַיַּרְדֵּן, שֶׁמִּשָּׁם אָנוּ לְמֵדִים שֶׁמֵּת משֶׁה בְּז' אֲדָר כְּשֶׁאַתָּה מוֹנֶה ל\"ג לְמַפְרֵעַ מִיּוֹם שֶׁעָלוּ מִן הַיַּרְדֵּן בֶּעָשׂוֹר לַחֹדֶשׁ הָרִאשׁוֹן, וְעַל כָּרְחָךְ מִשֶּׁנִּשְׁתַּלְּחוּ הַמְרַגְּלִים לֹא עָבְרוּ אֶת הַיַּרְדֵּן עַד יוֹם הַחֲמִישִׁי, שֶׁנֶּאֱמַר: וַיֵּשְׁבוּ שָׁם שְׁלשֶׁת יָמִים עַד־שָׁבוּ הָרוֹדְפִים בּוֹ בַּלַּיְלָה, וַיַּעַבְרוּ וַיָּבֹאוּ אֶל יְהוֹשֻׁעַ בִּן־נוּן... וַיַּשְׁכֵּם יְהוֹשֻׁעַ בַּבֹּקֶר וַיִּסְעוּ מֵהַשִּׁטִּים הֲרֵי יוֹם ד', וַיָּלִינוּ שָׁם טֶרֶם יַעֲבֹרוּ נִמְצָא שֶׁלֹּא עָבְרוּ עַד יוֹם ה'."
+   },
+   {
+    "text": "Secret. In secret—this is the translation of Targum Yonason. He said to them: “Pretend to be deaf-mutes so they will not conceal their activities from you.” Another explanation: translate חֶרֶשׁ as חֶרֶשׂ or חֶרֶס, [חֶרֶס means pottery [in other words] “Load yourselves with pots in order to look like pottery salesmen.”",
+    "original": "חֶרֶשׁ בְּרָז, כָּךְ תִּירְגֵּם יוֹנָתָן, אָמַר לָהֶם: עֲשׂוּ עַצְמְכֶם כְּחֵרְשִׁים, כְּדֵי שֶׁלֹּא יַסְתִּירוּ דִּבְרֵיהֶם מִפְּנֵיכֶם. דָּבָר אַחֵר: חֶרֶשׁ חֶרֶס, הַטְעִינוּ עַצְמְכֶם קְדֵרוֹת כְּדֵי שֶׁתִּהְיוּ נִרְאִין כְּקַדָּרִין."
+   },
+   {
+    "text": "And view the land and Yericho. Wasn’t Yericho part of the land? Why then was it mentioned specifically? To indicate that it was as strong [fortified] as the entire land combined, because it was situated on the border. There are other such verses: Among the servants of David that were missing were nineteen men and Asaheil. Wasn’t Asaheil included among the nineteen? [Why then was he mentioned specifically?] Because he was as strong as all of them. Another example: ‘And King Solomon was enamoured of many foreign wives and of Pharaoh’s daughter.’ Wasn’t Pharaoh’s daughter included among them? Why then was she mentioned specifically? Because he loved her as much as all of them. And also because of the sin involved since she caused him to sin more than all of them. This was taught in Sifre.",
+    "original": "רְאוּ אֶת הָאָרֶץ וְאֶת יְרִיחוֹ וַהֲלֹא יְרִיחוֹ בִּכְלָל הָיְתָה וְלָמָּה יָצָאת, אֶלָּא שֶׁהָיְתָה קָשָׁה כְּנֶגֶד כּוּלָּם, לְפִי שֶׁהָיְתָה יוֹשֶׁבֶת עַל הַסְּפָר. וְכַיּוֹצֵא בּוֹ (שמואל ב ב ל): וַיִּפָּקְדוּ מֵעַבְדֵי דָּוִד תִּשְׁעָה־עָשָׂר אִישׁ וַעֲשָׂהאֵל, וַהֲלֹא עֲשָׂהאֵל בִּכְלָל הָיָה וְלָמָּה יָצָא, אֶלָּא שֶׁהָיָה קָשֶׁה כְּנֶגֶד כּוּלָּם, כַּיּוֹצֵא בּוֹ (מלכים א יא א): וְהַמֶּלֶךְ שְׁלֹמֹה אָהַב נָשִׁים נָכְרִיּוֹת רַבּוֹת וְאֶת בַּת פַּרְעֹה, וַהֲלֹא בַּת פַּרְעֹה בִּכְלָל הָיְתָה וְלָמָּה יָצָאת, אֶלָּא שֶׁהָיָה מְחַבְּבָהּ כְּנֶגֶד כּוּלָּם, וּכְלַפֵּי חֵטְא שֶׁהֶחֱטִיאָה אוֹתוֹ יוֹתֵר מִכּוּלָּן, כָּךְ שְׁנוּיָיה בְּסִפְרֵי (עקב נב)."
+   },
+   {
+    "text": "A lady innkeeper. According to Targum Yonasson, an innkeeper who sold various kinds of foodstuff.",
+    "original": "אִשָּׁה זוֹנָה תִּירְגֵּם יְהוֹנָתָן: פּוּנְדְּקִיתָא, מוֹכֶרֶת מִינֵי מְזוֹנוֹת."
+   }
+  ],
+  "edition": "English: The Book of Joshua, Metsudah Publications, 1997 (CC-BY), from Sefaria."
+ },
+ "rashi|Joshua 6:15": {
+  "lines": [
+   {
+    "text": "On the seventh day. This was on the Shabbos.",
+    "original": "בַּיּוֹם הַשְּׁבִיעִי שַׁבָּת הָיָה."
+   }
+  ],
+  "edition": "English: The Book of Joshua, Metsudah Publications, 1997 (CC-BY), from Sefaria."
+ },
+ "rashi|Judges 4:19": {
+  "lines": [
+   {
+    "text": "The milk pouch. Since milk induces drowsiness, then slumber.",
+    "original": "נֹאד הֶחָלָב. שֶׁהֶחָלָב מַכְבִּיד אֶת הַגּוּף לִהְיוֹת נִרְדָּם:"
+   }
+  ],
+  "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
+ },
+ "rashi|Judges 5:30": {
+  "lines": [
+   {
+    "text": "Are they not finding and dividing the pillage? That is the cause of the delay.",
+    "original": "הֲלֹא יִמְצְאוּ יְחַלְּקוּ שָׁלָל. וְהוּא מְעַכְּבָן:"
+   },
+   {
+    "text": "Or two [wombs] for each man. They are ravishing the attractive Yisroelite women, and each of them has, in his bed, two or three women.",
+    "original": "רַחֲמָתַיִם לְרֹאשׁ גֶּבֶר. מְעַנִּים נָשִׁים יָפוֹת בְּיִשְׂרָאֵל, וְכָל אִישׁ מֵהֶם יֵשׁ לוֹ בְּמִטָּתוֹ שְׁתַּיִם וְשָׁלֹשׁ נָשִׁים:"
+   }
+  ],
+  "edition": "English: The Metsudah Tanach series, Lakewood, N.J (CC-BY), from Sefaria."
+ },
  "rashi|Leviticus 10:2": {
   "lines": [
    {
@@ -23664,6 +25934,15 @@
    {
     "n": "15:3",
     "text": "They sang the song of Moses, the servant of God, and the song of the Lamb, saying, “Great and marvelous are your works, Lord God, the Almighty! Righteous and true are your ways, you King of the nations."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "revelation|Rev 16:16": {
+  "lines": [
+   {
+    "n": "16:16",
+    "text": "He gathered them together into the place which is called in Hebrew, Megiddo."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -23874,6 +26153,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "ruth|Ruth 4:21-22": {
+  "lines": [
+   {
+    "n": "4:21",
+    "text": "and Salmon begot Boaz, and Boaz begot Obed;",
+    "original": "וְשַׂלְמוֹן֙ הוֹלִ֣יד אֶת־בֹּ֔עַז וּבֹ֖עַז הוֹלִ֥יד אֶת־עוֹבֵֽד׃"
+   },
+   {
+    "n": "4:22",
+    "text": "and Obed begot Jesse, and Jesse begot David.",
+    "original": "וְעֹבֵד֙ הוֹלִ֣יד אֶת־יִשָׁ֔י וְיִשַׁ֖י הוֹלִ֥יד אֶת־דָּוִֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "talmud-bavli|Bava Batra 14b": {
   "lines": [
    {
@@ -23923,6 +26217,15 @@
    {
     "text": "The baraita now considers the authors of the biblical books: And who wrote the books of the Bible? Moses wrote his own book, i.e., the Torah, and the portion of Balaam in the Torah, and the book of Job. Joshua wrote his own book and eight verses in the Torah, which describe the death of Moses. Samuel wrote his own book, the book of Judges, and the book of Ruth. David wrote the book of Psalms by means of ten elders of previous generations, assembling a collection that included compositions of others along with his own. He included psalms authored by Adam the first man, by Melchizedek king of Salem, and by Abraham, and by Moses, and by Heman, and by Jeduthun, and by Asaph,",
     "original": "וּמִי כְּתָבָן? מֹשֶׁה כָּתַב סִפְרוֹ וּפָרָשַׁת בִּלְעָם וְאִיּוֹב. יְהוֹשֻׁעַ כָּתַב סִפְרוֹ וּשְׁמוֹנָה פְּסוּקִים שֶׁבַּתּוֹרָה. שְׁמוּאֵל כָּתַב סִפְרוֹ וְשׁוֹפְטִים וְרוּת. דָּוִד כָּתַב סֵפֶר תְּהִלִּים – עַל יְדֵי עֲשָׂרָה זְקֵנִים: עַל יְדֵי אָדָם הָרִאשׁוֹן, עַל יְדֵי מַלְכִּי צֶדֶק, וְעַל יְדֵי אַבְרָהָם, וְעַל יְדֵי מֹשֶׁה, וְעַל יְדֵי הֵימָן, וְעַל יְדֵי יְדוּתוּן, וְעַל יְדֵי אָסָף,"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Bava Batra 15a:7": {
+  "lines": [
+   {
+    "text": "It is stated in the baraita that Joshua wrote his own book. The Gemara asks: But isn’t it written toward the end of the book: “And Joshua, son of Nun, the servant of the Lord, died” (Joshua 24:29)? Is it possible that Joshua wrote this? The Gemara answers: Aaron’s son Eleazar completed it. The Gemara asks: But isn’t it also written: “And Eleazar, son of Aaron, died” (Joshua 24:33)? The Gemara answers: Pinehas completed it.",
+    "original": "יְהוֹשֻׁעַ כָּתַב סִפְרוֹ. וְהָכְתִיב: ״וַיָּמׇת יְהוֹשֻׁעַ בִּן נוּן עֶבֶד ה׳״! דְּאַסְּקֵיהּ אֶלְעָזָר. וְהָכְתִיב: ״וְאֶלְעָזָר בֶּן אַהֲרֹן מֵת״! דְּאַסְּקֵיהּ פִּנְחָס."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -24001,6 +26304,24 @@
    {
     "text": "MISHNA: One may not intermingle produce bought from one supplier with other produce, even if he intermingles new produce with other new produce and ostensibly the buyer suffers no loss from his doing so.",
     "original": "מַתְנִי׳ אֵין מְעָרְבִין פֵּירוֹת בְּפֵירוֹת, אֲפִילּוּ חֲדָשִׁים בַּחֲדָשִׁים."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 54a:14": {
+  "lines": [
+   {
+    "text": "The Sages taught in a baraita a list of places where one is required to recite a blessing due to miracles that were performed there: One who sees the crossings of the Red Sea, where Israel crossed; and the crossings of the Jordan; and the crossings of the streams of Arnon; the hailstones of Elgavish on the descent of Beit Ḥoron; the rock that Og, King of Bashan, sought to hurl upon Israel; and the rock upon which Moses sat when Joshua waged war against Amalek; and Lot’s wife; and the wall of Jericho that was swallowed up in its place. On all of these miracles one must give thanks and offer praise before God.",
+    "original": "תָּנוּ רַבָּנַן: הָרוֹאֶה מַעְבְּרוֹת הַיָּם, וּמַעְבְּרוֹת הַיַּרְדֵּן, מַעְבְּרוֹת נַחֲלֵי אַרְנוֹן, אַבְנֵי אֶלְגָּבִישׁ בְּמוֹרַד בֵּית חוֹרוֹן, וְאֶבֶן שֶׁבִּקֵּשׁ לִזְרוֹק עוֹג מֶלֶךְ הַבָּשָׁן עַל יִשְׂרָאֵל, וְאֶבֶן שֶׁיָּשַׁב עָלֶיהָ מֹשֶׁה בְּשָׁעָה שֶׁעָשָׂה יְהוֹשֻׁעַ מִלְחָמָה בַּעֲמָלֵק, וְאִשְׁתּוֹ שֶׁל לוֹט, וְחוֹמַת יְרִיחוֹ שֶׁנִּבְלְעָה בִּמְקוֹמָהּ — עַל כּוּלָּן צָרִיךְ שֶׁיִּתֵּן הוֹדָאָה וָשֶׁבַח לִפְנֵי הַמָּקוֹם."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 54b:11": {
+  "lines": [
+   {
+    "text": "The baraita also taught that we recite a blessing for the wall of Jericho that was swallowed up in its place. The Gemara asks: Were the walls of Jericho swallowed up into the ground? Didn’t they fall, as it is stated: “And it came to pass, when the people heard the sound of the shofar, that the people shouted with a great shout, and the wall fell down flat” (Joshua 6:20)? The Gemara explains: Since the width and height of the walls were equal to one another, therefore, they were swallowed. Had they merely fallen it would have had no effect, as their width was equal to their height.",
+    "original": "וְחוֹמַת יְרִיחוֹ שֶׁנִּבְלְעָה. וְחוֹמַת יְרִיחוֹ נִבְלְעָה? וְהָא נָפְלָה, שֶׁנֶּאֱמַר: ״וַיְהִי כִשְׁמֹעַ הָעָם אֶת קוֹל הַשּׁוֹפָר וַיָּרִיעוּ הָעָם תְּרוּעָה גְדוֹלָה וַתִּפֹּל הַחוֹמָה תַּחְתֶּיהָ״! — כֵּיוָן דְּפוּתְיַהּ וְרוּמַהּ כִּי הֲדָדֵי נִינְהוּ, מִשּׁוּם הָכִי אִבַּלְעָה בְּלוֹעֵי."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -24130,6 +26451,37 @@
    {
     "text": "Additional proof that these two chapters comprise a single portion is cited from what Rabbi Shmuel bar Naḥmani said that Rabbi Yoḥanan said:",
     "original": "דְּאָמַר רַבִּי שְׁמוּאֵל בַּר נַחְמָנִי אָמַר רַבִּי יוֹחָנָן:"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Eruvin 63b:3-4": {
+  "lines": [
+   {
+    "text": "As it is stated: “And it came to pass when Joshua was by Jericho that he lifted up his eyes and looked, and, behold, a man stood over against him with his sword drawn in his hand” (Joshua 5:13), and it is written further: “And he said: No, but I am captain of the host of the Lord, I am now come” (Joshua 5:14). The man, an angel, came to demand something of Joshua and to rebuke him.",
+    "original": "שֶׁנֶּאֱמַר: ״וַיְהִי בִּהְיוֹת יְהוֹשֻׁעַ בִּירִיחוֹ וַיִּשָּׂא עֵינָיו וַיַּרְא וְגוֹ׳״, וּכְתִיב: ״וַיֹּאמֶר (לוֹ) כִּי אֲנִי שַׂר צְבָא ה׳ עַתָּה בָאתִי וְגוֹ׳״."
+   },
+   {
+    "text": "The angel said to him: Last night, due to your preparations for war, you neglected the daily evening offering, and now, tonight, you are neglecting Torah study. Joshua asked him: For which of these sins have you come specially to reprove me? He said to him: “I am now come,” i.e., the fact that I did not come last night, but waited until now, shows that the sin of neglecting Torah study is the more severe one.",
+    "original": "אָמַר לוֹ: אֶמֶשׁ בִּיטַּלְתֶּם תָּמִיד שֶׁל בֵּין הָעַרְבַּיִם, וְעַכְשָׁיו בִּיטַּלְתֶּם תַּלְמוּד תּוֹרָה. עַל אֵיזֶה מֵהֶן בָּאתָ? אָמַר לוֹ: ״עַתָּה בָּאתִי״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Eruvin 63b:5": {
+  "lines": [
+   {
+    "text": "Joshua immediately acted to rectify the matter by deciding that he must devote more time to learning Torah, as it is stated: “And Joshua walked that night in the midst of the valley [ha’emek]” (Joshua 8:13). And Rabbi Yoḥanan said: This teaches that he walked all night in the depth [be’omeka] of halakha, thereby atoning for his previous neglect of Torah study.",
+    "original": "מִיָּד: ״וַיֵּלֶךְ יְהוֹשֻׁעַ בַּלַּיְלָה הַהוּא בְּתוֹךְ הָעֵמֶק״, וְאָמַר רַבִּי יוֹחָנָן: מְלַמֵּד שֶׁהָלַךְ בְּעוֹמְקָהּ שֶׁל הֲלָכָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Gittin 57b:7": {
+  "lines": [
+   {
+    "text": "The Gemara adds that some of Haman’s descendants studied Torah in Bnei Brak, and some of Sisera’s descendants taught children Torah in Jerusalem, and some of Sennacherib’s descendants taught Torah in public. Who are they? They are Shemaya and Avtalyon, the teachers of Hillel the Elder.",
+    "original": "מִבְּנֵי בָנָיו שֶׁל הָמָן לִמְּדוּ תּוֹרָה בִּבְנֵי בְרַק; מִבְּנֵי בָנָיו שֶׁל סִיסְרָא לִמְּדוּ תִּינוֹקוֹת בִּירוּשָׁלַיִם; מִבְּנֵי בָנָיו שֶׁל סַנְחֵרִיב לִמְּדוּ תּוֹרָה בָּרַבִּים – מַאן אִינּוּן? שְׁמַעְיָה וְאַבְטַלְיוֹן."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -24405,6 +26757,127 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Megillah 14a:13": {
+  "lines": [
+   {
+    "text": "§ The Gemara asks with regard to the prophetesses recorded in the baraita: Who were the seven prophetesses? The Gemara answers: Sarah, Miriam, Deborah, Hannah, Abigail, Huldah, and Esther. The Gemara offers textual support: Sarah, as it is written: “Haran, the father of Milcah, and the father of Iscah” (Genesis 11:29). And Rabbi Yitzḥak said: Iscah is in fact Sarah. And why was she called Iscah? For she saw [sakhta] by means of divine inspiration, as it is stated: “In all that Sarah has said to you, hearken to her voice” (Genesis 21:12). Alternatively, Sarah was also called Iscah, for all gazed [sokhin] upon her beauty.",
+    "original": "שֶׁבַע נְבִיאוֹת מַאן נִינְהוּ? שָׂרָה, מִרְיָם, דְּבוֹרָה, חַנָּה, אֲבִיגַיִל, חוּלְדָּה וְאֶסְתֵּר. שָׂרָה, דִּכְתִיב: ״אֲבִי מִלְכָּה וַאֲבִי יִסְכָּה״, וְאָמַר רַבִּי יִצְחָק: ״יִסְכָּה״ זוֹ שָׂרָה, וְלָמָּה נִקְרָא שְׁמָהּ יִסְכָּה — שֶׁסָּכְתָה בְּרוּחַ הַקֹּדֶשׁ, שֶׁנֶּאֱמַר: ״כֹּל אֲשֶׁר תֹּאמַר אֵלֶיךָ שָׂרָה שְׁמַע בְּקוֹלָהּ״. דָּבָר אַחֵר: ״יִסְכָּה״ — שֶׁהַכֹּל סוֹכִין בְּיוֹפְיָהּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Megillah 14a:16": {
+  "lines": [
+   {
+    "text": "Deborah was a prophetess, as it is written explicitly: “And Deborah, a prophetess, the wife of Lappidoth” (Judges 4:4). The Gemara asks: What is the meaning of “the wife of Lappidoth”? The Gemara answers: For she used to make wicks for the Sanctuary, and due to the flames [lappidot] on these wicks she was called the wife of Lappidoth, literally, a woman of flames.",
+    "original": "דְּבוֹרָה, דִּכְתִיב: ״וּדְבוֹרָה אִשָּׁה נְבִיאָה אֵשֶׁת לַפִּידוֹת״, מַאי ״אֵשֶׁת לַפִּידוֹת״? שֶׁהָיְתָה עוֹשָׂה פְּתִילוֹת לַמִּקְדָּשׁ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Megillah 14a:17": {
+  "lines": [
+   {
+    "text": "With regard to Deborah, it says: “And she sat under a palm tree” (Judges 4:5). The Gemara asks: What is different and unique with regard to her sitting “under a palm tree” that there is a need for it to be written? Rabbi Shimon ben Avshalom said: It is due to the prohibition against being alone together with a man. Since men would come before her for judgment, she established for herself a place out in the open and visible to all, in order to avoid a situation in which she would be secluded with a man behind closed doors. Alternatively, the verse means: Just as a palm tree has only one heart, as a palm tree does not send out separate branches, but rather has only one main trunk, so too, the Jewish people in that generation had only one heart, directed to their Father in Heaven.",
+    "original": "״וְהִיא יוֹשֶׁבֶת תַּחַת תּוֹמֶר״. מַאי שְׁנָא תַּחַת תּוֹמֶר? אָמַר רַבִּי שִׁמְעוֹן בֶּן אַבְשָׁלוֹם: מִשּׁוּם יִחוּד. דָּבָר אַחֵר: מָה תָּמָר זֶה אֵין לוֹ אֶלָּא לֵב אֶחָד — אַף יִשְׂרָאֵל שֶׁבְּאוֹתוֹ הַדּוֹר לֹא הָיָה לָהֶם אֶלָּא לֵב אֶחָד לַאֲבִיהֶן שֶׁבַּשָּׁמַיִם."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Megillah 14b:10": {
+  "lines": [
+   {
+    "text": "An additional point is mentioned with regard to the prophetesses. Rav Naḥman said: Haughtiness is not befitting a woman. And a proof to this is that there were two haughty women, whose names were identical to the names of loathsome creatures. One, Deborah, was called a hornet, as her Hebrew name, Devorah, means hornet; and one, Huldah, was called a marten, as her name is the Hebrew term for that creature. From where is it known that they were haughty? With regard to Deborah, the hornet, it is written: “And she sent and called Barak” (Judges 4:6), but she herself did not go to him. And with regard to Huldah, the marten, it is written: “Say to the man that sent you to me” (II Kings 22:15), but she did not say: Say to the king.",
+    "original": "אָמַר רַב נַחְמָן: לָא יָאָה יְהִירוּתָא לִנְשֵׁי. תַּרְתֵּי נְשֵׁי יְהִירָן הָוְיָין, וְסַנְיִין שְׁמַיְיהוּ: חֲדָא שְׁמַהּ זִיבּוּרְתָּא, וַחֲדָא שְׁמָהּ כַּרְכּוּשְׁתָּא. זִיבּוּרְתָּא כְּתִיב בַּהּ: ״וַתִּשְׁלַח וַתִּקְרָא לְבָרָק״, וְאִילּוּ אִיהִי לָא אֲזַלָה לְגַבֵּיהּ. כַּרְכּוּשְׁתָּא כְּתִיב בַּהּ: ״אִמְרוּ לָאִישׁ״, וְלָא אָמְרָה ״אִמְרוּ לַמֶּלֶךְ״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Megillah 14b:12": {
+  "lines": [
+   {
+    "text": "Rav Eina the Elder raised an objection from a baraita to Rav Naḥman’s teaching. The baraita indicates that Huldah was in fact a descendant of Rahab, and seemingly not of Joshua: Eight prophets, who were also priests, descended from Rahab the prostitute, and they are: Neriah; his son Baruch; Seraiah; Mahseiah; Jeremiah; his father, Hilkiah; Jeremiah’s cousin Hanamel; and Hanamel’s father, Shallum. Rabbi Yehuda said: So too, Huldah the prophetess was a descendant of Rahab the prostitute, as it is written here with regard to Huldah: “The son of Tikvah,” and it is written elsewhere in reference to Rahab’s escape from the destruction of Jericho: “This cord of [tikvat] scarlet thread” (Joshua 2:18).",
+    "original": "אֵיתִיבֵיהּ רַב עֵינָא סָבָא לְרַב נַחְמָן: שְׁמוֹנָה נְבִיאִים וְהֵם כֹּהֲנִים יָצְאוּ מֵרָחָב הַזּוֹנָה, וְאֵלּוּ הֵן: נֵרִיָּה, בָּרוּךְ, וּשְׂרָיָה, מַחְסֵיָה, יִרְמְיָה, חִלְקִיָּה, חֲנַמְאֵל, וְשַׁלּוּם. רַבִּי יְהוּדָה אוֹמֵר: אַף חוּלְדָּה הַנְּבִיאָה מִבְּנֵי בָנֶיהָ שֶׁל רָחָב הַזּוֹנָה הָיְתָה. כְּתִיב הָכָא: ״בֶּן תִּקְוָה״, וּכְתִיב הָתָם: ״אֶת תִּקְוַת חוּט הַשָּׁנִי״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Megillah 14b:13": {
+  "lines": [
+   {
+    "text": "Rav Naḥman responded to Eina the Elder and said to him: Eina the Elder, and some say that he said to him: Blackened pot, i.e., my colleague in Torah, who has toiled and blackened his face in Torah study, from me and from you the matter may be concluded, i.e., the explanation lies in a combination of our two statements. For Rahab converted and married Joshua, and therefore Huldah descended from both Joshua and Rahab. The Gemara raises a difficulty: But did Joshua have any descendants? But isn’t it written in the genealogical list of the tribe of Ephraim: “Nun his son, Joshua his son” (I Chronicles 7:27)? The listing does not continue any further, implying that Joshua had no sons. The Gemara answers: Indeed, he did not have sons, but he did have daughters.",
+    "original": "אֲמַר לֵיהּ: עֵינָא סָבָא, וְאָמְרִי לַהּ: פַּתְיָא אוּכָּמָא, מִינִּי וּמִינָּךְ תִּסְתַּיֵּים שְׁמַעְתָּא: דְּאִיגַּיַּירָא וְנַסְבַהּ יְהוֹשֻׁעַ. וּמִי הֲווֹ לֵיהּ זַרְעָא לִיהוֹשֻׁעַ? וְהָכְתִיב: ״נוֹן בְּנוֹ יְהוֹשֻׁעַ בְּנוֹ״! בְּנֵי לָא הֲווֹ לֵיהּ, בְּנָתָא הֲווֹ לֵיהּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Moed Katan 16a:8": {
+  "lines": [
+   {
+    "text": "And Ulla said: Barak ostracized Meroz with the blowing of four hundred shofarot due to his failure to come. As for the identification of Meroz, some say that he was a great man and that he was ostracized because he did not join in the war effort. And others say that the reference is to a star and not a human being, and that it did not aid the Jewish people in their battle, as it is stated: “The stars fought from heaven; in their courses they fought against Sisera,” (Judges 5:20). This star, which did not help the Jewish people, was cursed.",
+    "original": "וְאָמַר עוּלָּא: בְּאַרְבַּע מְאָה שִׁיפּוּרֵי שַׁמְּתֵיהּ בָּרָק לְמֵרוֹז. אִיכָּא דְּאָמְרִי גַּבְרָא רַבָּה הֲוָה, וְאִיכָּא דְּאָמְרִי כּוֹכְבָא הֲוָה, שֶׁנֶּאֱמַר: ״מִן שָׁמַיִם נִלְחָמוּ הַכּוֹכָבִים״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Nazir 23b:6": {
+  "lines": [
+   {
+    "text": "Rather, one must emend the above statement and say as follows: A transgression for the sake of Heaven is equivalent to a mitzva not for its own sake. The proof is as it is written: “Blessed above women shall Yael be, the wife of Hever the Kenite, above women in the tent she shall be blessed” (Judges 5:24), and it is taught: Who are these “women in the tent?” They are Sarah, Rebecca, Rachel, and Leah. Yael’s forbidden intercourse with Sisera for the sake of Heaven is compared to the sexual intercourse in which the Matriarchs engaged.",
+    "original": "אֶלָּא אֵימָא: כְּמִצְוָה שֶׁלֹּא לִשְׁמָהּ. דִּכְתִיב: ״תְּבֹרַךְ מִנָּשִׁים יָעֵל אֵשֶׁת חֶבֶר הַקֵּינִי מִנָּשִׁים בָּאֹהֶל תְּבֹרָךְ״. מַאן נָשִׁים שֶׁבָּאֹהֶל — שָׂרָה רִבְקָה רָחֵל וְלֵאָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Pesachim 118b:4": {
+  "lines": [
+   {
+    "text": "He said to him: Master of the Universe, can a servant issue a claim against his master for a gift promised to him? Who will be my guarantor? He said to him: The Kishon River will be a guarantor for Me. Immediately, the sea spewed them out onto the land, and the Jewish people came and saw that they were dead. As it is stated: “And Israel saw the Egyptians dead upon the seashore” (Exodus 14:30).",
+    "original": "אָמַר לוֹ: רִבּוֹנוֹ שֶׁל עוֹלָם, יֵשׁ עֶבֶד שֶׁתּוֹבֵעַ אֶת רַבּוֹ? אָמַר לוֹ: נַחַל קִישׁוֹן יְהֵא לִי עָרֵב. מִיָּד פָּלַט אוֹתָן לַיַּבָּשָׁה וּבָאוּ יִשְׂרָאֵל וְרָאוּ אוֹתָן. שֶׁנֶּאֱמַר: ״וַיַּרְא יִשְׂרָאֵל אֶת מִצְרַיִם מֵת עַל שְׂפַת הַיָּם״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Pesachim 118b:5": {
+  "lines": [
+   {
+    "text": "The Gemara asks: What is this one and a half times their number? How was God’s promise fulfilled? The Gemara answers: While, with regard to Pharaoh, it is written: “Six hundred chosen chariots” (Exodus 14:7), whereas, with regard to Sisera, it is written: “Nine hundred iron chariots” (Judges 4:13).",
+    "original": "מַאי אֶחָד וּמֶחֱצָה שֶׁבָּהֶן? דְּאִילּוּ בְּפַרְעֹה כְּתִיב: ״שֵׁשׁ מֵאוֹת רֶכֶב בָּחוּר״, וְאִילּוּ בְּסִיסְרָא כְּתִיב: ״תְּשַׁע מֵאוֹת רֶכֶב בַּרְזֶל״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Pesachim 118b:6-7": {
+  "lines": [
+   {
+    "text": "The Gemara relates: When Sisera came to fight Israel, he came upon them with iron spears, whereupon the Holy One, Blessed be He, removed the stars from their orbits to fight against Sisera’s army, as it is written: “They fought from heaven, the stars in their courses fought against Sisera” (Judges 5:20). Since the stars fell on them, these iron spears heated up and they went to cool them and wash themselves in the Kishon River.",
+    "original": "כִּי אֲתָא סִיסְרָא [אֲתָא עֲלַיְיהוּ בְּדִקְרֵי דְפַרְזְלָא, הוֹצִיא הַקָּדוֹשׁ בָּרוּךְ הוּא עֲלֵיהֶם כּוֹכָבִים מִמְּסִילּוֹתָם, דִּכְתִיב:] ״מִן שָׁמַיִם נִלְחָמוּ הַכּוֹכָבִים״. כֵּיוָן דִּנְחִיתוּ כּוֹכְבֵי שָׁמַיִם עֲלַיְיהוּ, אַקְדִּירוּ הָנֵי דִּקְרֵי דְפַרְזְלָא. נְחִיתוּ לְאַקְרוֹרֵי לְמִיסְחֵי נַפְשַׁיְיהוּ בְּנַחַל קִישׁוֹן,"
+   },
+   {
+    "text": "At this point, the Holy One, Blessed be He, said to the Kishon River: Go and pay your guarantee that you issued to the ministering angel of the sea. Immediately, the Kishon River swept them away and cast them into the sea, as it is stated: “The Kishon River swept them away, that ancient river” (Judges 5:21). What is the meaning of the expression: “ancient river”? The Gemara explains: This is referring to the river that was appointed a guarantor from ancient times. At that time, the fish of the sea began praising God and recited: “And the truth of the Lord endures forever,” in reference to God’s fulfillment of the promise He issued centuries earlier.",
+    "original": "אָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְנַחַל קִישׁוֹן: לֵךְ וְהַשְׁלֵם עֵרְבוֹנְךָ. מִיָּד גְּרָפָם נַחַל קִישׁוֹן וְהִשְׁלִיכָן לַיָּם, שֶׁנֶּאֱמַר: ״נַחַל קִישׁוֹן גְּרָפָם נַחַל קְדוּמִים״, מַאי ״נַחַל קְדוּמִים״? נַחַל שֶׁנַּעֲשָׂה עָרֵב מִקֶּדֶם. בְּאוֹתָהּ שָׁעָה פָּתְחוּ דָּגִים שֶׁל יָם וְאָמְרוּ: ״וֶאֱמֶת ה׳ לְעוֹלָם״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Pesachim 118b:7": {
+  "lines": [
+   {
+    "text": "At this point, the Holy One, Blessed be He, said to the Kishon River: Go and pay your guarantee that you issued to the ministering angel of the sea. Immediately, the Kishon River swept them away and cast them into the sea, as it is stated: “The Kishon River swept them away, that ancient river” (Judges 5:21). What is the meaning of the expression: “ancient river”? The Gemara explains: This is referring to the river that was appointed a guarantor from ancient times. At that time, the fish of the sea began praising God and recited: “And the truth of the Lord endures forever,” in reference to God’s fulfillment of the promise He issued centuries earlier.",
+    "original": "אָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְנַחַל קִישׁוֹן: לֵךְ וְהַשְׁלֵם עֵרְבוֹנְךָ. מִיָּד גְּרָפָם נַחַל קִישׁוֹן וְהִשְׁלִיכָן לַיָּם, שֶׁנֶּאֱמַר: ״נַחַל קִישׁוֹן גְּרָפָם נַחַל קְדוּמִים״, מַאי ״נַחַל קְדוּמִים״? נַחַל שֶׁנַּעֲשָׂה עָרֵב מִקֶּדֶם. בְּאוֹתָהּ שָׁעָה פָּתְחוּ דָּגִים שֶׁל יָם וְאָמְרוּ: ״וֶאֱמֶת ה׳ לְעוֹלָם״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Pesachim 66b:6": {
+  "lines": [
+   {
+    "text": "With regard to the incident with Hillel, Rav Yehuda said that Rav said: Anyone who acts haughtily, if he is a Torah scholar, his wisdom departs from him; and if he is a prophet, his prophecy departs from him. The Gemara explains: That if he is a Torah scholar, his wisdom departs from him is learned from Hillel, for the Master said in this baraita: Hillel began to rebuke them with words. Because he acted haughtily, he ended up saying to them: I once heard this halakha, but I have forgotten it, as he was punished for his haughtiness by forgetting the law. That if he is a prophet his prophecy departs from him is learned from Deborah, as it is written: “The villagers ceased, they ceased in Israel, until I, Deborah, arose, I arose a mother in Israel” (Judges 5:7). For these words of self-glorification, Deborah was punished with a loss of her prophetic spirit, as it is written later that it was necessary to say to her: “Awake, awake, Deborah; awake, awake, utter a song” (Judges 5:12), because her prophecy had left her.",
+    "original": "אָמַר רַב יְהוּדָה אָמַר רַב: כׇּל הַמִּתְיַהֵר, אִם חָכָם הוּא — חׇכְמָתוֹ מִסְתַּלֶּקֶת מִמֶּנּוּ, אִם נָבִיא הוּא — נְבוּאָתוֹ מִסְתַּלֶּקֶת מִמֶּנּוּ. אִם חָכָם הוּא חׇכְמָתוֹ מִסְתַּלֶּקֶת מִמֶּנּוּ — מֵהִלֵּל, דְּאָמַר מָר הִתְחִיל מְקַנְטְרָן בִּדְבָרִים, וְקָאָמַר לְהוּ: הֲלָכָה זוֹ שָׁמַעְתִּי וְשָׁכַחְתִּי. אִם נָבִיא הוּא נְבוּאָתוֹ מִסְתַּלֶּקֶת מִמֶּנּוּ — מִדְּבוֹרָה, דִּכְתִיב: ״חָדְלוּ פְרָזוֹן בְּיִשְׂרָאֵל חָדֵלּוּ עַד שַׁקַּמְתִּי דְּבוֹרָה שַׁקַּמְתִּי אֵם בְּיִשְׂרָאֵל וְגוֹ׳״, וּכְתִיב: ״עוּרִי עוּרִי דְּבוֹרָה עוּרִי עוּרִי דַּבְּרִי שִׁיר וְגוֹ׳״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Pesachim 66b:9": {
   "lines": [
    {
@@ -24483,6 +26956,15 @@
    {
     "text": "Rabbi Yitzḥak said: Why does one sound [tokin] a blast on Rosh HaShana? The Gemara is astonished by the question: Why do we sound a blast? The Merciful One states in the verse: “Sound [tiku] a shofar” (Psalms 81:4). Rather, the question is: Why does one sound a staccato series of shofar blasts [terua] in addition to a long continuous shofar blast [tekia]? The Gemara is still surprised by the question: Sound a terua? The Merciful One states: “In the seventh month, in the first day of the month, shall be a solemn rest unto you, a memorial proclaimed with the blast of horns [terua]” (Leviticus 23:24). Rather, Rabbi Yitzḥak asked about the common practice in Jewish communities, which is not explicitly stated in the Torah: Why does one sound a long, continuous shofar blast [tekia] and then a staccato series of shofar blasts [terua] while the congregation is still sitting before the silent prayer,",
     "original": "וְאָמַר רַבִּי יִצְחָק: לָמָּה תּוֹקְעִין בְּרֹאשׁ הַשָּׁנָה? לָמָּה תּוֹקְעִין?! רַחֲמָנָא אָמַר תִּקְעוּ! אֶלָּא: לָמָּה מְרִיעִין? מְרִיעִין?! רַחֲמָנָא אָמַר ״זִכְרוֹן תְּרוּעָה״! אֶלָּא: לָמָּה תּוֹקְעִין וּמְרִיעִין כְּשֶׁהֵן יוֹשְׁבִין,"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Rosh Hashanah 33b:10": {
+  "lines": [
+   {
+    "text": "Abaye said: In this matter, the tanna’im certainly disagree. Although the first baraita can be reconciled with the mishna, this second baraita clearly reflects a dispute. As it is written: “It is a day of sounding [terua] the shofar to you” (Numbers 29:1), and we translate this verse in Aramaic as: It is a day of yevava to you. And to define a yevava, the Gemara quotes a verse that is written about the mother of Sisera: “Through the window she looked forth and wailed [vateyabev], the mother of Sisera” (Judges 5:28). One Sage, the tanna of the baraita, holds that this means moanings, broken sighs, as in the blasts called shevarim. And one Sage, the tanna of the mishna, holds that it means whimpers, as in the short blasts called teruot.",
+    "original": "אָמַר אַבָּיֵי: בְּהָא וַדַּאי פְּלִיגִי, דִּכְתִיב: ״יוֹם תְּרוּעָה יִהְיֶה לָכֶם״, וּמְתַרְגְּמִינַן: ״יוֹם יַבָּבָא יְהֵא לְכוֹן״. וּכְתִיב בְּאִימֵּיהּ דְּסִיסְרָא: ״בְּעַד הַחַלּוֹן נִשְׁקְפָה וַתְּיַבֵּב אֵם סִיסְרָא״. מָר סָבַר גַּנּוֹחֵי גַּנַּח. וּמָר סָבַר יַלּוֹלֵי יַלֵּיל."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -24660,6 +27142,15 @@
    {
     "text": "Rava taught: What is the meaning of that which is written: “A contemptible torch [lapid] in the thought of him that is at ease, a thing ready for them whose foot slips” (Job 12:5)? This teaches that Noah the righteous would rebuke the people of his generation, and he said to them statements that are harsh as torches [kelapidim], and they would treat him with contempt. They said to him: Old man, why are you building this ark? Noah said to them: The Holy One, Blessed be He, is bringing a flood upon you. They said to him: A flood of what? If it is a flood of fire, we have another item and it is called alita, and it is fireproof. And if it is a flood of water that He brings, if He brings the water from the earth, we have iron plates with which we can plate the earth to prevent the water from rising. And if He brings the water from the heavens, we have an item and it is called ekev, and some say it is called ikkesh, which will absorb the water.",
     "original": "דָּרֵשׁ רָבָא: מַאי דִּכְתִיב ״לַפִּיד בּוּז לְעַשְׁתּוּת שַׁאֲנָן נָכוֹן לְמוֹעֲדֵי רָגֶל״? מְלַמֵּד שֶׁהָיָה נֹחַ הַצַּדִּיק מוֹכִיחַ אוֹתָם, וְאָמַר לָהֶם דְּבָרִים שֶׁהֵם קָשִׁים כְּלַפִּידִים, וְהָיוּ בּוֹזִים אוֹתוֹ. אָמְרוּ לוֹ: זָקֵן, תֵּיבָה זוֹ לָמָּה? אָמַר לָהֶם: הַקָּדוֹשׁ בָּרוּךְ הוּא מֵבִיא עֲלֵיכֶם אֶת הַמַּבּוּל. אָמְרוּ: מַבּוּל שֶׁל מָה? אִם מַבּוּל שֶׁל אֵשׁ, יֵשׁ לָנוּ דָּבָר אֶחָד וַעֲלִיתָה שְׁמָהּ. וְאִם שֶׁל מַיִם הוּא מֵבִיא, אִם מִן הָאָרֶץ הוּא מֵבִיא, יֵשׁ לָנוּ עֲשָׁשִׁיּוֹת שֶׁל בַּרְזֶל שֶׁאָנוּ מְחַפִּין בָּהֶם אֶת הָאָרֶץ. וְאִם מִן הַשָּׁמַיִם הוּא מֵבִיא, יֵשׁ לָנוּ דָּבָר וְעָקֵב שְׁמוֹ – וְאָמְרִי לַהּ: עִקֵּשׁ שְׁמוֹ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sanhedrin 44a:18": {
+  "lines": [
+   {
+    "text": "If so, what is the meaning when the verse states: “Get you up,” hinting that Joshua was in fact responsible for some transgression? The matter should be understood as follows: God said to Joshua: You caused the Jewish people to sin, as had you not dedicated all the spoils of Jericho to the Tabernacle treasury, the entire incident of Achan taking the spoils improperly would not have occurred. And this is what God said to him at Ai: “And you shall do to Ai and her king as you did to Jericho and her king; only its spoil and its cattle shall you take for a prey to yourselves” (Joshua 8:2), instructing Joshua that the Jewish people should keep the spoils.",
+    "original": "אִם כֵּן, מָה תַּלְמוּד לוֹמַר ״קוּם לָךְ״? אָמַר לוֹ: אַתָּה גָּרַמְתָּ לָהֶם. וְהַיְינוּ דְּקָאָמַר לֵיהּ בְּעַי: ״וְעָשִׂיתָ לָעַי וּלְמַלְכָּהּ כַּאֲשֶׁר עָשִׂיתָ לִירִיחוֹ וּלְמַלְכָּהּ וְגוֹ׳״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -25199,6 +27690,24 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Sotah 34a:3": {
+  "lines": [
+   {
+    "text": "Rather, this teaches that the water gathered and rose in heaps upon heaps to a height of more than three hundred mil, until all the kings of the East and West saw it, as it is stated: “And it came to pass, when all the kings of the Amorites, that were beyond the Jordan westward, and all the kings of the Canaanites, that were by the sea, heard that the Lord had dried up the waters of the Jordan from before the children of Israel, until they were passed over, that their heart melted, neither was there spirit in them anymore, because of the children of Israel” (Joshua 5:1).",
+    "original": "אֶלָּא מְלַמֵּד שֶׁהָיוּ מַיִם נִגְדָּשִׁין וְעוֹלִין כִּיפִּין עַל גַּבֵּי כִּיפִּין, יָתֵר מִשְּׁלֹשׁ מֵאוֹת מִיל, עַד שֶׁרָאוּ אוֹתָן כׇּל מַלְכֵי מִזְרָח וּמַעֲרָב, שֶׁנֶּאֱמַר: ״וַיְהִי כִשְׁמֹעַ כׇּל מַלְכֵי הָאֱמֹרִי אֲשֶׁר בְּעֵבֶר הַיַּרְדֵּן יָמָּה וְכׇל מַלְכֵי הַכְּנַעֲנִי אֲשֶׁר עַל הַיָּם אֵת אֲשֶׁר הוֹבִישׁ ה׳ אֶת מֵי הַיַּרְדֵּן מִפְּנֵי בְנֵי יִשְׂרָאֵל עַד עׇבְרָם וַיִּמַּס לְבָבָם וְלֹא הָיָה בָם עוֹד רוּחַ מִפְּנֵי בְּנֵי יִשְׂרָאֵל״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sotah 34a:8": {
+  "lines": [
+   {
+    "text": "Rabbi Yehuda says: Abba Ḥalafta, and Rabbi Eliezer ben Matya, and Ḥananya ben Ḥakhinai stood on those same stones that the Jewish people took from the Jordan, and they measured them and found that each and every one weighed about forty se’a. And it is learned as a tradition that a load that one can lift onto his shoulders is one-third of the weight of the load that he can carry when others load it onto him.",
+    "original": "אָמַר רַבִּי יְהוּדָה: אַבָּא חֲלַפְתָּא וְרַבִּי אֱלִיעֶזֶר בֶּן מַתְיָא וַחֲנַנְיָא בֶּן חֲכִינַאי עָמְדוּ עַל אוֹתָן אֲבָנִים, וְשִׁיעֲרוּם כׇּל אַחַת וְאַחַת שְׁקוּלָה כְּאַרְבָּעִים סְאָה. וּגְמִירִי דִּטְעוּנָא דְּמַדְלֵי אִינִישׁ לְכַתְפֵּיהּ — תִּילְתָּא דִּטְעוּנֵיהּ הָוֵי."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Sotah 37a": {
   "lines": [
    {
@@ -25481,6 +27990,15 @@
    {
     "text": "Immediately: “And the king said, inquire you whose son is this lad” (I Samuel 17:56). The Gemara comments: There, in the previous verse, Saul calls him youth [na’ar], and here he calls him lad [elem]. This change in the wording hints at the following discussion. Saul said to Doeg as follows: The halakha is hidden [nitalma] from you, and you are ignorant of the law. Go and inquire about the matter in the study hall. He went to the study hall and asked. They said to him: The halakha is: An Ammonite man is forbidden, but not an Ammonite woman; a Moabite man is forbidden, but not a Moabite woman.",
     "original": "מִיָּד: ״וַיֹּאמֶר הַמֶּלֶךְ שְׁאַל אַתָּה בֶּן מִי זֶה הָעָלֶם״. הָתָם קָרֵי לֵיהּ ״נַעַר״, הָכָא קָרֵי לֵיהּ ״עֶלֶם״? הָכִי קָא אֲמַר לֵיהּ: הֲלָכָה נִתְעַלְּמָה מִמְּךָ — צֵא וּשְׁאַל בְּבֵית הַמִּדְרָשׁ. שָׁאַל, אֲמַרוּ לֵיהּ: ״עַמּוֹנִי״, וְלֹא עַמּוֹנִית. ״מוֹאָבִי״, וְלֹא מוֹאָבִית."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Zevachim 116b:2": {
+  "lines": [
+   {
+    "text": "The Gemara adds that the Sages said with regard to Rahab: She was ten years old when the Jewish people left Egypt, and she engaged in prostitution all forty years that the Jewish people were in the wilderness. After that, when she was fifty years old, she converted when the two spies visited her. She said: May all of my sins of prostitution be forgiven me as a reward for having endangered myself with the rope, window, and flax, by means of which I saved Joshua’s two spies. Rahab first concealed the spies in stalks of flax, and later assisted them in exiting her home by lowering them from the window with a rope (see Joshua 2:6 and 2:15).",
+    "original": "אָמְרוּ: בַּת עֶשֶׂר שָׁנִים הָיְתָה כְּשֶׁיָּצְאוּ יִשְׂרָאֵל מִמִּצְרַיִם, וְזִנְּתָה [כׇּל] אַרְבָּעִים שָׁנָה שֶׁהָיוּ יִשְׂרָאֵל בַּמִּדְבָּר. אַחַר חֲמִישִּׁים שָׁנָה נִתְגַּיְּירָה, אָמְרָה: ״יְהֵא מָחוּל לִי בִּשְׂכַר חֶבֶל חַלּוֹן וּפִשְׁתִּים״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

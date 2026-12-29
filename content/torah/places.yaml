@@ -26,3 +26,33 @@
 - { id: jerusalem, name: Jerusalem, lat: 31.776, lng: 35.234, note: "David brings Goliath’s head here. Years later he captures the city and makes it his capital.", cites: ["1sam|1 Sam 17:54", "2sam|2 Sam 5:6-7"] }
 - { id: gibeah, name: Gibeah, lat: 31.824, lng: 35.231, note: "King Saul’s home town. It is usually placed on a hill just north of Jerusalem.", cites: ["1sam|1 Sam 10:26"] }
 - { id: qeiyafa, name: Khirbet Qeiyafa, voice: scholars, lat: 31.696, lng: 34.957, note: "Ruins of a walled town above the Valley of Elah, from about 1000 BCE.", cites: [garfinkel-2015-qeiyafa] }
+- { id: jericho, name: Jericho, lat: 31.871, lng: 35.444, note: "The city whose walls fall in the Book of Joshua. Its ruins are the mound of Tell es-Sultan, beside a spring.", cites: ["josh|Josh 6:20", kenyon-1957] }
+- id: gilgal
+  name: Gilgal
+  note: "Israel’s first camp after crossing the Jordan. Joshua sets up twelve stones here. The place has not been found for certain."
+  candidates:
+    - { name: "Khirbet el-Mafjar", lat: 31.882, lng: 35.460, note: "An area just north of Jericho, with remains from the time of the first villages of Israel." }
+    - { name: "East of Jericho", lat: 31.858, lng: 35.480, note: "The Bible says that Gilgal was on the east side of Jericho, toward the river. Later pilgrims were shown a place here." }
+  cites: ["josh|Josh 4:19-20"]
+- { id: adam-town, name: Adam, lat: 32.104, lng: 35.547, note: "The town where the water of the Jordan stood in a heap. It is probably Damieh, where a landslide stopped the river in 1267.", cites: ["josh|Josh 3:16", "watson-1895|p. 257"] }
+- { id: nebo-moab, name: Nebo, voice: neighbors, lat: 31.752, lng: 35.737, note: "A town east of the Dead Sea. King Mesha of Moab says that he took it from Israel and killed everyone in it.", cites: ["mesha-stele|lines 14-18"] }
+- id: udum
+  name: Udum
+  voice: neighbors
+  note: "The city that King Kirta waits outside for seven days, in a poem from Ugarit. Nobody is sure where it was, or whether it was real."
+  candidates:
+    - { name: "East of the Sea of Galilee", lat: 32.80, lng: 35.80, note: "Some scholars look for it in the south of today’s Syria, where old texts name a town called Udumu. The point on the map is only a rough guess." }
+  cites: ["ugaritic-texts|KTU 1.14"]
+- { id: hattusa, name: Hattusa, voice: neighbors, lat: 40.020, lng: 34.615, note: "The city in Turkey that King Anitta destroyed and cursed. Later it was the capital of the Hittites.", cites: ["anitta-text|the curse"] }
+- { id: deborahs-palm, name: Deborah’s palm tree, lat: 31.915, lng: 35.225, note: "Deborah judged Israel here, between Ramah and Bethel in the hills north of Jerusalem. The exact place is not known.", cites: ["judg|Judg 4:5"] }
+- { id: hazor, name: Hazor, lat: 33.017, lng: 35.568, note: "The largest city of Canaan, in the far north. King Jabin rules here in the Bible.", cites: ["judg|Judg 4:2", ben-tor-2013] }
+- { id: tabor, name: Mount Tabor, lat: 32.687, lng: 35.390, note: "A round hill that stands alone in the valley. Barak gathers ten thousand men on it.", cites: ["judg|Judg 4:6", "judg|Judg 4:14"] }
+- { id: kishon, name: Kishon River, lat: 32.640, lng: 35.190, note: "The stream that drains the valley of Jezreel. In the Song of Deborah it sweeps the enemy away.", cites: ["judg|Judg 5:21"] }
+- id: kedesh
+  name: Kedesh
+  note: "Jael’s tent stood near a town of this name. There was more than one Kedesh in the north."
+  candidates:
+    - { name: "Tel Kedesh", lat: 33.112, lng: 35.529, note: "A large mound in the far north. It is the best known Kedesh, but a very long run from the battle." }
+    - { name: "Khirbet Qedish", lat: 32.740, lng: 35.560, note: "Ruins above the Sea of Galilee, much closer to Mount Tabor." }
+  cites: ["judg|Judg 4:9-11", "judg|Judg 4:17"]
+- { id: megiddo, name: Megiddo, lat: 32.585, lng: 35.184, note: "A city at the edge of the valley of Jezreel. King Thutmose of Egypt won a great battle here, and the Song of Deborah names its waters.", cites: ["judg|Judg 5:19", "thutmose-annals|the battle of Megiddo"] }

@@ -16,7 +16,7 @@ export const HEBREW: Record<string, string> = {
   gen: "Genesis", exod: "Exodus", lev: "Leviticus", num: "Numbers", deut: "Deuteronomy", josh: "Joshua",
   judg: "Judges", "1kgs": "I Kings", "2chr": "II Chronicles", isa: "Isaiah", jer: "Jeremiah", ezek: "Ezekiel", jonah: "Jonah", esth: "Esther", lam: "Lamentations", ps: "Psalms",
   ruth: "Ruth", "1sam": "I Samuel", "2sam": "II Samuel", "2kgs": "II Kings", "1chr": "I Chronicles",
-  hosea: "Hosea", amos: "Amos", micah: "Micah",
+  ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
@@ -99,6 +99,9 @@ const SHORT: Record<string, string> = {
   onkelos: "Targum Onkelos,", jubilees: "Jubilees", "1-enoch": "1 Enoch", berossus: "Berossus", "sumerian-flood": "Sumerian flood story",
   "exodus-rabbah": "Exodus Rabbah", artapanus: "Artapanus,", "against-apion": "Josephus, Against Apion", "philo-byblos": "Philo of Byblos,",
   "ezekiel-tragedian": "Ezekiel the Tragedian,", "inana-shukaletuda": "Inana and Shukaletuda,", ipuwer: "Admonitions of Ipuwer", sinuhe: "Story of Sinuhe",
+  tabari: "Al-Tabari’s History,", "jewish-encyclopedia": "Jewish Encyclopedia,", "jerusalem-talmud": "Jerusalem Talmud,", "benjamin-tudela": "Benjamin of Tudela,",
+  "kings-chart": "Dates of the kings of Judah", "hashemite-court": "Royal Hashemite Court of Jordan", "history-files-hashemites": "The History Files, on the Hashemites",
+  "akdn-2025": "Aga Khan Development Network, 2025", "iis-imamat": "Institute of Ismaili Studies", "dawn-2025": "Dawn newspaper, 2025", "babylonian-chronicle": "Babylonian Chronicle", "sennacherib-prism": "Sennacherib’s Prism",
   westcar: "Westcar Papyrus", "rekhmire-tomb": "Tomb of Rekhmire", "shasu-lists": "Shasu lists", idrimi: "Statue of Idrimi", iphigenia: "The Iphigenia stories",
 };
 

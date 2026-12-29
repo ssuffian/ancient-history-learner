@@ -6,6 +6,7 @@ import { torahPageData } from "@/lib/torah/page-data";
 
 const DOORS = [
   { href: "/calendar", label: "Calendar", text: "This week’s portion and the next holidays, tied to the stories." },
+  { href: "/timeline", label: "Timeline", text: "Adam to today on one chart, with David, Jesus and Muhammad." },
   { href: "/tree", label: "Family tree", text: "Adam to Moses to King David, and how any two are related." },
   { href: "/when-where", label: "When & where", text: "Maps, who was alive, and what else was going on, up to 70 CE." },
   { href: "/names", label: "Names", text: "What they mean, and who gets a new one." },
@@ -65,7 +66,7 @@ export default async function Home() {
         </section>
       )}
 
-      <section aria-label="Other ways in" className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
+      <section aria-label="Other ways in" className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
         {DOORS.map((d) => (
           <div key={d.href} className="space-y-1 border-t-2 border-foreground/70 pt-3">
             <h2 className="font-display text-xl font-semibold"><Link href={d.href} className="text-lapis hover:underline">{d.label}</Link></h2>

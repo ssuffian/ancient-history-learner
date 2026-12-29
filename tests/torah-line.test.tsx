@@ -97,9 +97,9 @@ describe("retired pages", () => {
     .flatMap((e) => (e.isDirectory() ? files(path.join(dir, e.name)) : [path.join(dir, e.name)]));
   it("are gone, with no redirects and nothing pointing at them", () => {
     expect(nextConfig.redirects).toBeUndefined();
-    for (const p of ["web", "browse", "connections", "eras", "timeline", "map", "after"]) expect(fs.existsSync(`src/app/${p}`), p).toBe(false);
+    for (const p of ["web", "browse", "connections", "eras", "map", "after"]) expect(fs.existsSync(`src/app/${p}`), p).toBe(false);
     for (const f of [...files("src"), ...files("content")])
-      expect(fs.readFileSync(f, "utf8"), f).not.toMatch(/["'`(]\/(web|browse|connections|eras|timeline|map|after)(["'`?#)/]|$)/m);
+      expect(fs.readFileSync(f, "utf8"), f).not.toMatch(/["'`(]\/(web|browse|connections|eras|map|after)(["'`?#)/]|$)/m);
   });
   it("leave search pointing at the periods", () => {
     const docs = buildSearchIndex(data.kb, graph, data.torah);

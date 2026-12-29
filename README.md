@@ -1,6 +1,6 @@
 # Canaan Academy
 
-A site for learning the who, what and when of the Torah. It tells the Torah as fourteen stories in order, then follows what came next, from Joshua to 70 CE, with the family tree, the places, the names and the neighbors. A filter, "Who's telling it?", compares the Torah with Jewish, Christian and Islamic tradition, with the neighbors' own texts, and with scholars.
+A site for learning the who, what and when of the Torah. It tells the Torah as fourteen stories in order, then follows what came next, from Joshua to 70 CE, with a timeline from Adam to today, the family tree, the places, the names and the neighbors. A filter, "Who's telling it?", compares the Torah with Jewish, Christian and Islamic tradition, with the neighbors' own texts, and with scholars.
 
 ## Run it
 

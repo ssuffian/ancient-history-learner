@@ -22,6 +22,13 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     for (const x of p.parts) yield { owner: `reading "${p.id}" (${x.title})`, cites: x.cites };
     yield { owner: `reading "${p.id}" (question)`, cites: p.ask.cites };
   }
+  if (t.timeline) {
+    const { seam, dates, people, gaps, works } = t.timeline;
+    yield { owner: "timeline seam", cites: seam.cites };
+    for (const [kind, list] of [["dates", dates], ["person", people], ["gap", gaps]] as const)
+      for (const x of list) yield { owner: `timeline ${kind} "${x.id}"`, cites: x.cites };
+    for (const w of works) yield { owner: `timeline work "${w.title}"`, cites: w.cites };
+  }
   for (const s of t.stories) {
     if (s.status !== "ready") continue;
     const at = `story "${s.id}"`;
@@ -129,6 +136,24 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
       else if (!other.partners.includes(p.id)) err(`"${p.id}" lists partner "${id}" but not the reverse`);
     }
     if (p.born !== undefined && !p.basis) err(`person "${p.id}" has a birth year but no basis`);
+  }
+
+  if (t.timeline) {
+    const { clues, dates, main, lines, people: later, gaps, moments } = t.timeline;
+    const all = new Map<string, { gender: "m" | "f"; partners: string[] }>([...t.people, ...later].map((p) => [p.id, p]));
+    unique("person on the timeline", [...t.people, ...later].map((p) => p.id));
+    for (const id of [...clues, ...dates].map((x) => x.id)) need(people as Map<string, unknown>, id, "timeline person");
+    for (const c of clues) need(all, c.with ?? c.before ?? c.after, `timeline clue "${c.id}"`);
+    for (const id of [...main, ...[...lines, ...gaps].flatMap((x) => [x.from, x.to])]) need(all, id, "timeline person");
+    for (const m of moments) need(kb.entities, m.event, "timeline event");
+    for (const p of later) {
+      for (const side of ["father", "mother"] as const) {
+        need(all, p[side], `timeline "${p.id}" ${side}`);
+        if (p[side] && all.get(p[side])?.gender === (side === "father" ? "f" : "m")) err(`timeline "${p.id}" ${side} "${p[side]}" has the wrong gender`);
+      }
+      for (const id of p.partners) if (!all.get(id)?.partners.includes(p.id)) err(`timeline "${p.id}" lists partner "${id}" but not the reverse`);
+      if (p.from !== undefined && p.to !== undefined && p.from >= p.to) err(`timeline "${p.id}" ends before it starts`);
+    }
   }
 
   const orders = new Set<number>();

@@ -234,6 +234,41 @@ about:
     about: "A classic of literary criticism. The first chapter compares Homer with Genesis 22."
   "spiegel-1967":
     about: "A study of the Jewish legends in which Isaac was wounded, or died and came back."
+  tabari:
+    about: "A history of the world from creation to 915 CE, by a scholar in Baghdad. He often sets several accounts side by side and names who told each one."
+  jewish-encyclopedia:
+    about: "An encyclopedia in twelve volumes, by hundreds of scholars. It is over a century old, and some of its dates have been revised since."
+  jerusalem-talmud:
+    about: "The rabbis of the land of Israel discuss the Mishnah. It is older and shorter than the Babylonian Talmud."
+  benjamin-tudela:
+    about: "The travel notes of a Jew from Spain, who went as far as Baghdad in the 1160s or 1170s."
+  kings-chart:
+    about: "A table of the kings of Judah with one common set of dates. Other scholars’ dates differ by a few years, and most of all for the earliest kings."
+  hashemite-court:
+    about: "The website of Jordan’s royal family. It gives the family’s own account of where it comes from."
+  history-files-hashemites:
+    about: "A reference website that lists the Hashemite rulers of Mecca and their dates."
+  akdn-2025:
+    about: "The announcement of the new Aga Khan, from his own organization. It gives the family’s own account of where it comes from."
+  iis-imamat:
+    about: "A short history of the Ismaili leaders, by an institute that the Aga Khan founded."
+  dawn-2025:
+    about: "A report in a Pakistani newspaper on the new Aga Khan."
+  "1chr":
+    about: "A later retelling of Israel’s history in the Hebrew Bible. It opens with nine chapters of family lists."
+  "2sam":
+    about: "A book of the Hebrew Bible on the reign of King David."
+  ezra:
+    about: "A book of the Hebrew Bible on the return from Babylon and the new Temple."
+  luke:
+    about: "One of the four Gospels, on the life of Jesus. Late 1st century CE."
+  meier-1991:
+    about: "A Catholic priest and historian asks what can be known about Jesus by the ordinary rules of history. This volume works out his dates."
+  babylonian-chronicle:
+    about: "A clay tablet from Babylon that lists what its kings did, year by year. It records the capture of Jerusalem in 597 BCE."
+  sennacherib-prism:
+    about: "A clay prism on which the king of Assyria describes his wars. It names Hezekiah of Judah."
+
 passages:
   "atrahasis|Tablet I, the strike":
     edition: "Translation: adapted from B. R. Foster, at Livius.org. A short extract; [ ] and … mark broken clay."
@@ -770,3 +805,75 @@ passages:
   "ugaritic-texts|KTU 1.2":
     note: "The part of the long poem about Baal in which the Sea, Yam, asks the gods to hand Baal over. The craftsman god Kothar makes two clubs, names them, and Yam is brought down. A cry goes up that Yam is dead and that Baal will be king."
     link: "https://en.wikipedia.org/wiki/Baal_Cycle"
+  "tabari|vol. 6, p. 37":
+    edition: "Translation: W. Montgomery Watt and M. V. McDonald, 1988. A short extract. “b.” means “son of”."
+    lines:
+      - { text: "The genealogists do not differ concerning the descent of our Prophet Muhammad as far as Ma‘add b. ‘Adnan" }
+      - { text: "… Ma‘add b. ‘Adnan b. Udad; they differ concerning what comes after that." }
+  "tabari|vol. 6, pp. 38–40":
+    note: "These pages set out many lists from Adnan back to Ishmael. Some have a few names and one has about forty. Al-Tabari does not choose between them."
+  "jerusalem-talmud|Taanit 4:2":
+    edition: "Translation: Heinrich W. Guggenheimer (CC-BY), from Sefaria."
+    link: "https://www.sefaria.org/Jerusalem_Talmud_Taanit.4.2.13"
+    lines:
+      - { text: "Rebbi Levi said, they found a genealogical scroll in Jerusalem and in it was written: Hillel from David …" }
+  "benjamin-tudela|p. 61":
+    edition: "Translation: Marcus Nathan Adler, 1907 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/14981"
+    lines:
+      - { text: "He possesses a book of pedigrees going back as far as David, King of Israel." }
+  "jewish-encyclopedia|Exilarch":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). A short extract."
+    link: "https://jewishencyclopedia.com/articles/5937-exilarch"
+    lines:
+      - { text: "A chronicle of about the year 800—the Seder ‘Olam Zuta—fills up the gaps in the early history of the exilarch by constructing an account according to which the first exilarch was no less a person than Jehoiachin, the last king but one of the house of David, whom the exilarchs regarded as their ancestor." }
+      - { text: "Several families, as late as the fourteenth century, traced their descent back to Josiah, the brother of David b. Zakkai …" }
+  "jewish-encyclopedia|Hillel":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). A short extract."
+    link: "https://jewishencyclopedia.com/articles/7698-hillel"
+    lines:
+      - { text: "Hillel was a Babylonian by birth and, according to a later tradition, belonged to the family of David. Nothing definite, however, is known concerning his origin …" }
+  "jewish-encyclopedia|Gamaliel I":
+    note: "The article gives his dates and family. The whole of it is at the link."
+    link: "https://jewishencyclopedia.com/articles/6494-gamaliel-i"
+  "jewish-encyclopedia|Gamaliel II":
+    note: "The article gives his dates and family. The whole of it is at the link."
+    link: "https://jewishencyclopedia.com/articles/6495-gamaliel-ii"
+  "jewish-encyclopedia|Judah I":
+    note: "The article gives his dates and family. The whole of it is at the link."
+    link: "https://jewishencyclopedia.com/articles/8963-judah-i"
+  "jewish-encyclopedia|Gamaliel VI":
+    note: "The article gives his dates and family. The whole of it is at the link."
+    link: "https://jewishencyclopedia.com/articles/6499-gamaliel-vi"
+  "tabari|vol. 6, p. 30":
+    note: "Al-Tabari reports that some said al-Nadr himself was called Quraysh, and that others denied it. The translation is not free to copy here."
+  "tabari|vol. 6, p. 28":
+    note: "Al-Tabari reports that Fihr was called the gatherer of Quraysh, and led the people of Mecca in his time. The translation is not free to copy here."
+  "tabari|vol. 6, p. 24":
+    note: "Al-Tabari tells how Qusayy took control of the Kaaba and of Mecca, and settled his tribe there. The translation is not free to copy here."
+  "tabari|vol. 6, p. 16":
+    note: "Al-Tabari quotes a poem on how Hashim fed the people of Mecca in a drought. The translation is not free to copy here."
+  "tabari|vol. 6, p. 43":
+    note: "Al-Tabari tells how Muhammad’s grandfather died eight years after the Year of the Elephant. His uncle Abu Talib then took him in. The translation is not free to copy here."
+  "tabari|vol. 9, p. 206":
+    note: "Al-Tabari lists several reports that Muhammad was 63 when he died. The translators give the date as June 632. The translation is not free to copy here."
+  "tabari|vol. 39, p. 161":
+    note: "A report here says that Khadija died ten years after Muhammad became a prophet, at the age of 65. The translation is not free to copy here."
+  "tabari|vol. 39, p. 13":
+    note: "Al-Tabari dates Fatima’s death to six months after Muhammad’s. The translator gives the day as 22 November 632. The translation is not free to copy here."
+  "tabari|vol. 39, pp. 166–167":
+    note: "A report here says that Fatima was born while the Kaaba was being rebuilt, when Muhammad was 35. That is about 605. It says Ali was born a few years earlier. The translation is not free to copy here."
+  "tabari|vol. 17, p. 226":
+    note: "Al-Tabari gives several reports on Ali’s age when he was killed in the year 40 of the Muslim calendar, which is 661 CE. More than one says 63. The translation is not free to copy here."
+  "tabari|vol. 7, p. 142":
+    note: "Al-Tabari places Hasan’s birth in the third year of the Muslim calendar, about March 625. He says Husayn was conceived soon after. The translation is not free to copy here."
+  "tabari|vol. 39, p. 40":
+    note: "Al-Tabari gives the date of Hasan’s death. In our calendar it is 2 April 670. The translation is not free to copy here."
+  "tabari|vol. 19, p. 82":
+    note: "Al-Tabari dates Husayn’s death to the Day of Ashura in the year 61. In our calendar it is 10 October 680. The translation is not free to copy here."
+  "tabari|vol. 39, p. 211":
+    note: "Al-Tabari says that Ali, son of Husayn, was 23 at Karbala. He was ill and did not fight. The translator dates his death, a few pages later, to 712 or 713. The translation is not free to copy here."
+  "tabari|vol. 39, p. 230":
+    note: "Al-Tabari gives different dates for this death, between about 732 and 736, and ages of 63 and 73. The translation is not free to copy here."
+  "tabari|vol. 39, p. 248":
+    note: "Al-Tabari lists the children of Ja‘far, son of Muhammad al-Baqir. Isma‘il is among them. The translation is not free to copy here."

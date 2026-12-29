@@ -276,7 +276,56 @@ export const Calendar = z.object({
 });
 export type Calendar = z.infer<typeof Calendar>;
 
+const Year = z.number().int();
+/** Dates a chart bar can carry. `about` names the ends that are estimates. */
+const span = {
+  from: Year.optional(), to: Year.optional(), about: z.array(z.enum(["from", "to"])).default([]),
+  /** What the bar covers, when it is not a whole life. */
+  shows: z.enum(["life", "king", "leader"]).default("life"),
+};
+/** Someone who comes after people.yaml. Years are BCE (negative) or CE. */
+const LaterPerson = TorahPerson.omit({ born: true, span: true, basis: true, tribe: true }).extend({
+  ...span,
+  /** A year in which they were already grown up, when nothing else is known. */
+  alive: Year.optional(),
+  living: z.boolean().default(false),
+  /** The dates in words. */
+  when: z.string().optional(),
+  /** Hidden until asked for. */
+  side: z.boolean().default(false),
+  /** Raised by `father`, but not his son by birth. */
+  raised: z.boolean().default(false),
+  /** Said where a family line stops. */
+  ends: z.string().optional(),
+});
+export type LaterPerson = z.infer<typeof LaterPerson>;
+const Clue = z.object({ id: z.string(), why: z.string(), with: z.string().optional(), before: z.string().optional(), after: z.string().optional(), alive: Year.optional() })
+  .refine((c) => [c.with, c.before, c.after, c.alive].filter((x) => x !== undefined).length === 1, "needs exactly one of with, before, after, alive");
+export type Clue = z.infer<typeof Clue>;
+const Gap = z.object({
+  id: z.string(), from: z.string(), to: z.string(), claim: z.boolean().default(false),
+  label: z.string(), title: z.string(), text: z.string(), cites: Cites,
+  lists: z.array(z.object({ name: z.string(), names: z.array(z.string()).min(1) })).default([]),
+});
+export type Gap = z.infer<typeof Gap>;
+/** The chart of everyone's lives, from Adam to today. */
+export const Timeline = z.object({
+  seam: z.object({ title: z.string(), text: z.string(), cites: Cites }),
+  clues: z.array(Clue),
+  /** Dates for people who are in people.yaml. With a basis, they are on the count from Adam. */
+  dates: z.array(z.object({ id: z.string(), ...span, basis: z.enum(["stated", "tradition"]).optional(), text: z.string().optional(), cites: Cites })),
+  main: z.array(z.string()),
+  lines: z.array(z.object({ id: z.string(), title: z.string(), from: z.string(), to: z.string(), text: z.string() })),
+  people: z.array(LaterPerson),
+  gaps: z.array(Gap),
+  stretches: z.array(z.object({ title: z.string(), from: Year, to: Year.optional(), count: z.enum(["text", "history"]) })),
+  moments: z.array(z.object({ event: z.string(), title: z.string(), year: Year })),
+  works: z.array(VoicedDated),
+});
+export type Timeline = z.infer<typeof Timeline>;
+
 export interface Torah {
+  timeline?: Timeline;
   podcasts: Podcast[];
   works: Work[];
   glossary: Word[];

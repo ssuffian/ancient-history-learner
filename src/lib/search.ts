@@ -86,6 +86,9 @@ export function buildSearchIndex(kb: KnowledgeBase, graph: Graph, torah?: Torah)
     for (const p of torah.people)
       if (!known.has(p.id))
         docs.push({ id: p.id, href: `/tree/${p.id}`, name: p.name, aka: [], type: "person", tagline: p.note, importance: 1 });
+    for (const p of torah.timeline?.people ?? [])
+      if (!known.has(p.id))
+        docs.push({ id: p.id, href: `/timeline#${p.id}`, name: p.name, aka: [], type: "person", tagline: p.note, importance: 1 });
     for (const s of torah.stories)
       if (s.status === "ready" && !kb.stories.has(s.id))
         docs.push({ id: s.id, href: `/stories/${s.id}`, name: s.title, aka: [], type: "story", tagline: s.line, importance: s.who.length });

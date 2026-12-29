@@ -1,0 +1,255 @@
+# The chart at /timeline: who lived when, from Adam to today.
+# People already in people.yaml are not repeated here. This file adds dates to a few of them,
+# and adds everyone after Solomon.
+#
+# Years: BCE years are negative. A date in `about` is an estimate; its end of the bar fades out.
+# A person with no dates is placed by the rules in src/lib/torah/chart.ts, and drawn with a dashed line.
+
+seam:
+  title: "The count changes here"
+  text: "Both sides of this line are the same moment: David dies and Solomon is king. On the left, years are counted from Adam, using the numbers in the Hebrew Bible. That makes it about year 2924. On the right are historians’ dates. They put it at about 970 BCE. Historians do not accept the left side as real dates. Writing and digging can test the right side, but hardly ever the left."
+  cites: ["1kgs|1 Kgs 6:1", "1kgs|1 Kgs 2:10-12", "2sam|2 Sam 5:4"]
+
+# What the text says about people it gives no dates for. `alive` is a year on the count from Adam
+# in which the person was already grown up.
+clues:
+  - { id: eve, with: adam, why: "Genesis has God make her right after Adam." }
+  - { id: cain, before: seth, why: "Genesis has him born before his brother Seth." }
+  - { id: abel, before: seth, why: "Genesis has him die before his brother Seth is born." }
+  - { id: hagar, alive: 2034, why: "She had Ishmael in year 2034." }
+  - { id: keturah, alive: 2085, why: "Genesis has Abraham marry her after Sarah’s death, in year 2085." }
+  - { id: midian, after: isaac, why: "His mother married Abraham after Isaac was grown." }
+  - { id: nahshon, alive: 2449, why: "He leads the tribe of Judah in the second year after Egypt." }
+  - { id: samuel, before: david, why: "He is already old when he anoints the young David." }
+
+dates:
+  - id: david
+    from: 2854
+    to: 2924
+    basis: tradition
+    text: "First Kings puts the Temple’s first year 480 years after Egypt, in Solomon’s fourth year. David was 30 when he became king, and he ruled for 40 years."
+    cites: ["2sam|2 Sam 5:4", "1kgs|1 Kgs 6:1"]
+  - id: solomon
+    from: -970
+    to: -930
+    about: [from, to]
+    shows: king
+    text: "The Bible gives him 40 years as king. No record from his own time names him."
+    cites: ["1kgs|1 Kgs 11:42", kings-chart]
+  - id: rehoboam
+    from: -930
+    to: -914
+    about: [from, to]
+    shows: king
+    cites: ["1kgs|1 Kgs 14:21", kings-chart]
+
+# Shown from the start, beside the main lines.
+main: [eve, sarah, hagar, rebekah, joseph, miriam, aaron, bathsheba, mary, khadija, ali]
+
+lines:
+  - { id: adam-to-abraham, title: "Adam to Abraham", from: adam, to: abraham, text: "Genesis gives an age for every man in this line, so each has a place on its count." }
+  - { id: abraham-to-moses, title: "Isaac to Moses", from: isaac, to: moses, text: "Jews trace themselves to Abraham through Isaac. Moses comes from Jacob’s son Levi." }
+  - { id: judah-to-david, title: "Judah to David", from: judah, to: david, text: "King David comes from another of Jacob’s sons, Judah. The book of Ruth ends with this list of names. It gives no ages." }
+  - { id: kings, title: "Solomon to the exile, and after", from: solomon, to: zerubbabel, text: "Seventeen kings of Judah follow Solomon, father to son. For most kings, the bar shows the years on the throne. Birth years are not certain." }
+  - { id: jesus, title: "The family of Jesus", from: joseph-of-nazareth, to: jesus, text: "Two Gospels trace Jesus back to David. Their lists do not match." }
+  - { id: hillel, title: "The house of Hillel", from: hillel, to: gamaliel-vi, text: "This family led the Jews of the land of Israel under Rome. The Talmud says it came from David." }
+  - { id: exilarchs, title: "The heads of the exile in Babylonia", from: huna-exilarch, to: daniel-ben-hisdai, text: "“Exilarch” means head of the exile. These men led the Jews of Babylonia, now Iraq. They said they came from David, through the king taken there in 597 BCE." }
+  - { id: ishmael-to-muhammad, title: "Ishmael to Muhammad", from: ishmael, to: muhammad, text: "Muslims trace Muhammad to Abraham through Ishmael. The 21 steps from Adnan to Muhammad are widely agreed. The steps before Adnan are not." }
+  - { id: hasan, title: "From Hasan to the kings of Jordan", from: fatima, to: abdullah-ii, text: "Muhammad’s family goes on through his daughter Fatima. The kings of Jordan say they come from her elder son, Hasan." }
+  - { id: husayn, title: "From Husayn to the Aga Khan", from: husayn, to: rahim-aga-khan, text: "The leaders of the Ismailis, a branch of Shia Islam, say they come from Fatima’s younger son, Husayn." }
+
+people:
+  # Judah's kings. Dates: kings-chart. The order, father to son: 1 Chronicles 3.
+  - { id: abijah, name: Abijah, gender: m, father: rehoboam, from: -914, to: -911, about: [from, to], shows: king, note: "King of Judah for three years.", cites: ["1chr|1 Chr 3:10", "1kgs|1 Kgs 15:1-2", kings-chart] }
+  - { id: asa, name: Asa, gender: m, father: abijah, from: -911, to: -870, about: [from, to], shows: king, note: "King of Judah. Kings praises him for removing idols.", cites: ["1chr|1 Chr 3:10", "1kgs|1 Kgs 15:9-14", kings-chart] }
+  - { id: jehoshaphat, name: Jehoshaphat, gender: m, father: asa, from: -870, to: -848, about: [from, to], shows: king, note: "King of Judah, who made peace with the northern kingdom.", cites: ["1chr|1 Chr 3:10", "1kgs|1 Kgs 22:41-44", kings-chart] }
+  - { id: jehoram-of-judah, name: Jehoram, gender: m, father: jehoshaphat, partners: [athaliah], from: -848, to: -842, about: [from, to], shows: king, note: "King of Judah. He married into the family of Ahab, a king of the north.", cites: ["1chr|1 Chr 3:11", "2kgs|2 Kgs 8:16-18", kings-chart] }
+  - { id: athaliah, name: Athaliah, gender: f, partners: [jehoram-of-judah], from: -841, to: -835, about: [from, to], shows: king, note: "Jehoram’s wife. After her son died she took the throne and killed the royal family. One baby, Joash, was hidden from her.", cites: ["2kgs|2 Kgs 8:26", "2kgs|2 Kgs 11:1-3", kings-chart] }
+  - { id: ahaziah-of-judah, name: Ahaziah, gender: m, father: jehoram-of-judah, mother: athaliah, from: -842, to: -841, about: [from, to], shows: king, note: "King of Judah for one year.", cites: ["1chr|1 Chr 3:11", "2kgs|2 Kgs 8:25-26", kings-chart] }
+  - { id: joash-of-judah, name: Joash, gender: m, father: ahaziah-of-judah, from: -835, to: -796, about: [from, to], shows: king, note: "Hidden as a baby, and crowned at seven. He repaired the Temple.", cites: ["1chr|1 Chr 3:11", "2kgs|2 Kgs 11:2-3", kings-chart] }
+  - { id: amaziah-of-judah, name: Amaziah, gender: m, father: joash-of-judah, from: -796, to: -767, about: [from, to], shows: king, note: "King of Judah.", cites: ["1chr|1 Chr 3:12", "2kgs|2 Kgs 14:1-2", kings-chart] }
+  - { id: uzziah, name: Uzziah, gender: m, father: amaziah-of-judah, from: -767, to: -740, about: [from, to], shows: king, note: "King of Judah, also called Azariah. The prophet Isaiah dates his first vision to the year Uzziah died.", cites: ["1chr|1 Chr 3:12", "2kgs|2 Kgs 15:1-2", "isa|Isa 6:1", kings-chart] }
+  - { id: jotham, name: Jotham, gender: m, father: uzziah, from: -750, to: -735, about: [from, to], shows: king, note: "King of Judah. He ruled while his father was still alive, but sick.", cites: ["1chr|1 Chr 3:12", "2kgs|2 Kgs 15:5", kings-chart] }
+  - { id: ahaz, name: Ahaz, gender: m, father: jotham, from: -735, to: -715, about: [from, to], shows: king, note: "King of Judah. He paid Assyria, the great power of the day, for help.", cites: ["1chr|1 Chr 3:13", "2kgs|2 Kgs 16:1-8", kings-chart] }
+  - { id: hezekiah, name: Hezekiah, gender: m, father: ahaz, from: -715, to: -687, about: [from, to], shows: king, note: "King of Judah when Assyria attacked in 701 BCE. Assyria’s own record names him.", cites: ["1chr|1 Chr 3:13", "2kgs|2 Kgs 18:1-13", sennacherib-prism, kings-chart] }
+  - { id: manasseh-of-judah, name: "Manasseh (the king)", short: Manasseh, gender: m, father: hezekiah, from: -687, to: -642, about: [from, to], shows: king, note: "He ruled longer than any other king of Judah. Kings calls him the worst.", cites: ["1chr|1 Chr 3:13", "2kgs|2 Kgs 21:1-9", kings-chart] }
+  - { id: amon-of-judah, name: Amon, gender: m, father: manasseh-of-judah, from: -642, to: -640, about: [from, to], shows: king, note: "King of Judah for two years, killed by his own servants.", cites: ["1chr|1 Chr 3:14", "2kgs|2 Kgs 21:19-23", kings-chart] }
+  - { id: josiah, name: Josiah, gender: m, father: amon-of-judah, from: -640, to: -609, about: [from], shows: king, note: "Crowned at eight. In his time a scroll of law was found in the Temple.", cites: ["1chr|1 Chr 3:14", "2kgs|2 Kgs 22:1-8", kings-chart] }
+  - { id: jehoiakim, name: Jehoiakim, gender: m, father: josiah, from: -609, to: -598, shows: king, note: "Egypt put him on the throne of Judah. Later he served Babylon, and rebelled.", cites: ["1chr|1 Chr 3:15", "2kgs|2 Kgs 23:34-36", kings-chart] }
+  - { id: zedekiah, name: Zedekiah, gender: m, father: josiah, from: -597, to: -586, shows: king, side: true, note: "The last king of Judah. Babylon burned Jerusalem and took him away in chains.", cites: ["1chr|1 Chr 3:15", "2kgs|2 Kgs 25:1-7", babylonian-chronicle] }
+  - { id: jehoiachin, name: Jehoiachin, gender: m, father: jehoiakim, from: -598, to: -597, shows: king, note: "King for three months. Babylon took him prisoner in 597 BCE. Babylon’s own chronicle records it. He is also called Jeconiah.", cites: ["1chr|1 Chr 3:16", "2kgs|2 Kgs 24:8-15", babylonian-chronicle] }
+  - { id: shealtiel, name: Shealtiel, gender: m, father: jehoiachin, note: "Born to the captive king in Babylon.", cites: ["1chr|1 Chr 3:17"] }
+  - { id: zerubbabel, name: Zerubbabel, gender: m, father: shealtiel, alive: -520, note: "He led Jews home from Babylon and helped rebuild the Temple. Ezra calls him Shealtiel’s son. Chronicles makes him the son of Shealtiel’s brother.", cites: ["ezra|Ezra 5:1-2", "1chr|1 Chr 3:17-19"] }
+
+  - { id: joseph-of-nazareth, name: "Joseph (husband of Mary)", short: Joseph, gender: m, partners: [mary], note: "Both Gospels trace the line from David to him.", cites: ["matthew|Matt 1:16", "luke|Luke 3:23"] }
+  - { id: mary, name: Mary, gender: f, partners: [joseph-of-nazareth], note: "The mother of Jesus. The Qur’an tells her story too, and names a chapter after her.", cites: ["matthew|Matt 1:18", "quran|Q 19:16-21"] }
+  - { id: jesus, name: Jesus, gender: m, father: joseph-of-nazareth, mother: mary, from: -5, to: 30, about: [from, to], raised: true, note: "Christians hold him to be the Messiah, the king promised from David’s family, and the son of God. Matthew and Luke say Mary was a virgin. They trace David’s line through Joseph, who raised him. Muslims honor him as a prophet.", when: "Born about 5 BCE, put to death about 30 CE", cites: ["matthew|Matt 1:18-25", "matthew|Matt 2:1", "luke|Luke 3:23", "quran|Q 3:45-47", meier-1991], ends: "The Gospels name no children of Jesus, so this line stops." }
+
+  - { id: hillel, name: Hillel, gender: m, from: -30, to: 10, about: [from, to], shows: leader, note: "A teacher in Jerusalem, born in Babylonia. He founded a school that shaped rabbinic law.", when: "Taught from about 30 BCE to 10 CE", cites: ["jewish-encyclopedia|Hillel", "talmud-bavli|Shabbat 15a:10"] }
+  - { id: simeon-ben-hillel, name: "Simeon, son of Hillel", short: Simeon, gender: m, father: hillel, note: "Only his name is known.", cites: ["jewish-encyclopedia|Gamaliel I", "talmud-bavli|Shabbat 15a:10"] }
+  - { id: gamaliel-i, name: "Gamaliel", gender: m, father: simeon-ben-hillel, from: 33, to: 66, about: [from, to], shows: leader, note: "A leader of the high court in Jerusalem. In the New Testament, Paul says he was his teacher.", when: "Led in about 33–66 CE", cites: ["jewish-encyclopedia|Gamaliel I", "acts|Acts 5:34", "acts|Acts 22:3"] }
+  - { id: simeon-ben-gamaliel-i, name: "Simeon, son of Gamaliel", short: Simeon, gender: m, father: gamaliel-i, alive: 66, note: "A leader in Jerusalem during the revolt against Rome.", cites: ["jewish-encyclopedia|Hillel"] }
+  - { id: gamaliel-ii, name: Gamaliel II, gender: m, father: simeon-ben-gamaliel-i, from: 80, to: 110, about: [from, to], shows: leader, note: "He led the rabbis after Rome burned the Temple in 70 CE.", when: "Led in about 80–110 CE", cites: ["jewish-encyclopedia|Gamaliel II"] }
+  - { id: simeon-ben-gamaliel-ii, name: "Simeon, son of Gamaliel II", short: Simeon, gender: m, father: gamaliel-ii, note: "Head of the rabbis in the middle of the second century CE.", cites: ["jewish-encyclopedia|Exilarch"] }
+  - { id: judah-ha-nasi, name: "Rabbi Judah the Prince", short: Rabbi Judah, gender: m, father: simeon-ben-gamaliel-ii, from: 135, to: 220, about: [from, to], note: "He edited the Mishnah, the first written book of rabbinic law. The Talmud says his family came from Shephatiah, a son of David.", when: "Born about 135, died about 220 CE", cites: ["jewish-encyclopedia|Judah I", "talmud-bavli|Ketubot 62b:7"] }
+  - { id: gamaliel-vi, name: Gamaliel VI, gender: m, from: 400, to: 425, about: [from, to], shows: leader, note: "The last leader from this family. Rome took his rank away in 415 CE.", when: "Leader until about 425 CE", cites: ["jewish-encyclopedia|Gamaliel VI"], ends: "The office ended with him. We found no documented family line after him." }
+
+  - { id: huna-exilarch, name: "Huna, head of the exile", short: Huna, gender: m, alive: 200, note: "The first head of the exile whom the Talmud’s rabbis call by that title.", cites: ["jewish-encyclopedia|Exilarch"] }
+  - { id: bostanai, name: Bostanai, gender: m, alive: 642, note: "Head of the exile when Arab armies took the country from Persia. The heads of the exile down to the 1000s came from him.", cites: ["jewish-encyclopedia|Exilarch"] }
+  - { id: david-ben-zakkai, name: "David, son of Zakkai", short: David, gender: m, from: 921, to: 940, about: [to], shows: leader, note: "Head of the exile in Baghdad, known for his long quarrel with the scholar Saadia.", when: "Leader from 921 to about 940 CE", cites: ["jewish-encyclopedia|Exilarch"] }
+  - { id: daniel-ben-hisdai, name: "Daniel, son of Hisdai", short: Daniel, gender: m, alive: 1170, note: "Head of the exile in Baghdad. A Jewish traveler, Benjamin of Tudela, met his court. He wrote that Daniel owned “a book of pedigrees going back as far as David.”", cites: ["benjamin-tudela|p. 61", "jewish-encyclopedia|Exilarch"], ends: "Some families still claimed this line in the 1300s. We found no documented line from it to anyone today." }
+
+  # Adnan to Muhammad: al-Tabari, vol. 6, p. 37.
+  - { id: adnan, name: Adnan, gender: m, note: "The ancestor whom the northern Arabs share. Names before him are disputed.", cites: ["tabari|vol. 6, p. 37"] }
+  - { id: maadd, name: Ma‘add, gender: m, father: adnan, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: nizar, name: Nizar, gender: m, father: maadd, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: mudar, name: Mudar, gender: m, father: nizar, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: ilyas, name: Ilyas, gender: m, father: mudar, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: mudrika, name: Mudrika, gender: m, father: ilyas, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: khuzayma, name: Khuzayma, gender: m, father: mudrika, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: kinana, name: Kinana, gender: m, father: khuzayma, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: al-nadr, name: al-Nadr, gender: m, father: kinana, note: "Some say he was the first to be called Quraysh, the name of Muhammad’s tribe.", cites: ["tabari|vol. 6, p. 37", "tabari|vol. 6, p. 30"] }
+  - { id: malik-ibn-al-nadr, name: Malik, gender: m, father: al-nadr, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: fihr, name: Fihr, gender: m, father: malik-ibn-al-nadr, note: "Remembered as the one who gathered the tribe of Quraysh together.", cites: ["tabari|vol. 6, p. 37", "tabari|vol. 6, p. 28"] }
+  - { id: ghalib, name: Ghalib, gender: m, father: fihr, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: luayy, name: Lu’ayy, gender: m, father: ghalib, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: kab-ibn-luayy, name: Ka‘b, gender: m, father: luayy, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: murra, name: Murra, gender: m, father: kab-ibn-luayy, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: kilab, name: Kilab, gender: m, father: murra, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: qusayy, name: Qusayy, gender: m, father: kilab, note: "He won control of Mecca and its shrine, the Kaaba, for the tribe of Quraysh.", cites: ["tabari|vol. 6, p. 37", "tabari|vol. 6, p. 24"] }
+  - { id: abd-manaf, name: Abd Manaf, gender: m, father: qusayy, cites: ["tabari|vol. 6, p. 37"] }
+  - { id: hashim, name: Hashim, gender: m, father: abd-manaf, note: "He is said to have fed Mecca in a famine. The Hashemites, today’s royal family of Jordan, are named after him.", cites: ["tabari|vol. 6, p. 37", "tabari|vol. 6, p. 16"] }
+  - { id: abd-al-muttalib, name: Abd al-Muttalib, gender: m, father: hashim, note: "Muhammad’s grandfather. He looked after him when his father had died, until his own death when the boy was about eight.", cites: ["tabari|vol. 6, p. 37", "tabari|vol. 6, p. 43"] }
+  - { id: abdullah-father-of-muhammad, name: "Abdullah (father of Muhammad)", short: Abdullah, gender: m, father: abd-al-muttalib, note: "Muhammad’s father.", cites: ["tabari|vol. 6, p. 37"] }
+  - { id: abu-talib, name: Abu Talib, gender: m, father: abd-al-muttalib, side: true, note: "Muhammad’s uncle, who raised him after his grandfather died. He was Ali’s father.", cites: ["tabari|vol. 6, p. 43"] }
+  - { id: muhammad, name: Muhammad, gender: m, father: abdullah-father-of-muhammad, partners: [khadija], from: 570, to: 632, about: [from], note: "Muslims hold him to be the last prophet, and the Qur’an to be God’s words given to him. He was born in Mecca and died in Medina, in Arabia.", when: "Born about 570, died in 632 CE", cites: ["tabari|vol. 9, p. 206", "tabari|vol. 6, p. 37", "quran|Q 33:40"] }
+  - { id: khadija, name: Khadija, gender: f, partners: [muhammad], to: 619, from: 555, about: [from, to], note: "Muhammad’s first wife. He married other women after her death.", when: "Died about 619 CE, at 65 by one account", cites: ["tabari|vol. 39, p. 161"] }
+  - { id: fatima, name: Fatima, gender: f, father: muhammad, mother: khadija, partners: [ali], from: 605, to: 632, about: [from], note: "Muhammad’s daughter. The families who claim descent from him do so through her.", when: "Born about 605, died in 632 CE, a few months after her father", cites: ["tabari|vol. 39, p. 13", "tabari|vol. 39, pp. 166–167"] }
+  - { id: ali, name: Ali, gender: m, father: abu-talib, partners: [fatima], from: 600, to: 661, about: [from], note: "Muhammad’s cousin and son-in-law. He was the fourth caliph, the ruler of the Muslims. Shia Muslims count him as their first imam, or leader.", when: "Born about 600, killed in 661 CE", cites: ["tabari|vol. 17, p. 226", "akdn-2025"] }
+  - { id: hasan, name: Hasan, gender: m, father: ali, mother: fatima, from: 625, to: 670, note: "The elder son of Ali and Fatima.", when: "625–670 CE", cites: ["tabari|vol. 7, p. 142", "tabari|vol. 39, p. 40"] }
+  - { id: husayn, name: Husayn, gender: m, father: ali, mother: fatima, from: 626, to: 680, note: "The younger son of Ali and Fatima. He was killed at Karbala, in Iraq. Shia Muslims mourn him every year.", when: "626–680 CE", cites: ["tabari|vol. 7, p. 142", "tabari|vol. 19, p. 82"] }
+
+  - { id: ali-zayn-al-abidin, name: "Ali, son of Husayn", short: Ali, gender: m, father: husayn, from: 657, to: 712, about: [from, to], note: "Also called Zayn al-Abidin. He was ill during the killing at Karbala, and lived. All of Husayn’s descendants come from him.", when: "Born about 657, died about 712 CE", cites: ["tabari|vol. 39, p. 211"] }
+  - { id: muhammad-al-baqir, name: Muhammad al-Baqir, gender: m, father: ali-zayn-al-abidin, from: 676, to: 733, about: [from, to], note: "A scholar in Medina, and an imam to Shia Muslims.", when: "Died about 733 CE, at 63 or 73", cites: ["tabari|vol. 39, p. 230"] }
+  - { id: jafar-al-sadiq, name: Ja‘far al-Sadiq, gender: m, father: muhammad-al-baqir, from: 702, to: 765, about: [from], note: "The last imam whom the two largest branches of Shia Islam share. After him they followed different sons.", when: "Died in 765 CE. His birth year is an estimate", cites: ["tabari|vol. 39, p. 248", iis-imamat] }
+  - { id: karim-aga-khan, name: Aga Khan IV, gender: m, from: 1936, to: 2025, note: "Prince Karim, the last leader of the Ismaili Muslims before today’s.", when: "1936–2025", cites: [akdn-2025] }
+  - { id: rahim-aga-khan, name: Aga Khan V, gender: m, father: karim-aga-khan, from: 1971, living: true, note: "Prince Rahim, leader of the Ismaili Muslims since 2025. They count him as the 50th imam, starting with Ali.", when: "Born in 1971", cites: [akdn-2025, dawn-2025] }
+
+  - { id: qatada, name: Qatada, gender: m, from: 1201, to: 1220, about: [to], shows: king, note: "Ruler of Mecca. His family held the city until the 1920s. They said they came from Hasan.", when: "Ruled Mecca in 1201–1220 CE", cites: [history-files-hashemites] }
+  - { id: hussein-bin-ali, name: Sharif Hussein, gender: m, from: 1853, to: 1931, about: [from], note: "Ruler of Mecca. In 1916 he led the Arab revolt against the Ottoman Empire.", when: "Born in 1853 or 1854, died in 1931", cites: [hashemite-court, history-files-hashemites] }
+  - { id: abdullah-i, name: Abdullah I, gender: m, father: hussein-bin-ali, from: 1882, to: 1951, note: "The first king of Jordan.", when: "1882–1951", cites: [hashemite-court] }
+  - { id: talal, name: Talal, gender: m, father: abdullah-i, from: 1909, to: 1972, note: "King of Jordan in 1951 and 1952.", when: "1909–1972", cites: [hashemite-court] }
+  - { id: hussein-of-jordan, name: King Hussein, gender: m, father: talal, from: 1935, to: 1999, note: "King of Jordan for 46 years.", when: "1935–1999", cites: [hashemite-court] }
+  - { id: abdullah-ii, name: Abdullah II, gender: m, father: hussein-of-jordan, from: 1962, living: true, note: "King of Jordan since 1999. The royal court says he is the 41st generation from Muhammad.", when: "Born in 1962", cites: [hashemite-court] }
+
+# Stretches of a family line with nobody shown. `claim`: somebody says the two ends are one family.
+gaps:
+  - id: ishmael-adnan
+    from: ishmael
+    to: adnan
+    label: "No agreed names between Ishmael and Adnan"
+    title: "Between Ishmael and Adnan"
+    text: "Muslim scholars agree on the names from Adnan down to Muhammad. They do not agree on the names above Adnan. Al-Tabari, a historian of the 900s, copied out many of the lists. One has only two names between Ishmael and Adnan. Another has about forty. We show no names here, because no list is agreed."
+    cites: ["tabari|vol. 6, p. 37", "tabari|vol. 6, pp. 38–40"]
+  - id: zerubbabel-joseph
+    from: zerubbabel
+    to: joseph-of-nazareth
+    label: "Matthew and Luke name different people here"
+    title: "Between Zerubbabel and Joseph"
+    text: "Matthew and Luke both trace Jesus to David through Joseph. From David to Joseph, their lists share only two people, Shealtiel and Zerubbabel. Matthew goes through the kings, from David’s son Solomon. Luke goes through another son of David, Nathan. Christians have explained the difference in several ways. One old idea is that one list is really Mary’s family. Neither Gospel says so. Many scholars think each writer made the list to show who Jesus was."
+    lists:
+      - { name: "Matthew, 9 names", names: [Abiud, Eliakim, Azor, Zadok, Achim, Eliud, Eleazar, Matthan, Jacob] }
+      - { name: "Luke, 18 names", names: [Rhesa, Joanan, Judah, Joseph, Semein, Mattathias, Maath, Naggai, Esli, Nahum, Amos, Mattathias, Joseph, Jannai, Melchi, Levi, Matthat, Heli] }
+    cites: ["matthew|Matt 1:12-16", "luke|Luke 3:23-27", "luke|Luke 3:28-31"]
+  - id: david-hillel
+    from: david
+    to: hillel
+    claim: true
+    label: "Claimed: Hillel’s family comes from David"
+    title: "Between David and Hillel"
+    text: "The Jerusalem Talmud says a scroll of families was found in Jerusalem, and that it traced Hillel to David. It gives no names in between. Nothing definite is known about where Hillel’s family came from."
+    cites: ["jerusalem-talmud|Taanit 4:2", "jewish-encyclopedia|Hillel"]
+  - id: judah-gamaliel
+    from: judah-ha-nasi
+    to: gamaliel-vi
+    label: "Leaders of the same family, not shown"
+    title: "Between Rabbi Judah and Gamaliel VI"
+    text: "The office passed down in Hillel’s family until the 400s. We leave out the men in between to keep the chart short."
+    cites: ["jewish-encyclopedia|Hillel", "jewish-encyclopedia|Gamaliel VI"]
+  - id: jehoiachin-huna
+    from: jehoiachin
+    to: huna-exilarch
+    claim: true
+    label: "Claimed: the heads of the exile come from King Jehoiachin"
+    title: "Between King Jehoiachin and Huna"
+    text: "The heads of the exile said they came from Jehoiachin, the king taken to Babylon. A Jewish chronicle from about 800 CE fills this gap with names. Many are copied from the Bible. The office is certain only from the 100s CE."
+    cites: ["jewish-encyclopedia|Exilarch", "1chr|1 Chr 3:17-24"]
+  - id: huna-bostanai
+    from: huna-exilarch
+    to: bostanai
+    label: "Many heads of the exile are known by name, not shown"
+    title: "Between Huna and Bostanai"
+    text: "The office passed down in one family for these 400 years. Most of the names are known, but not always who was whose son. We leave them out."
+    cites: ["jewish-encyclopedia|Exilarch"]
+  - id: bostanai-david
+    from: bostanai
+    to: david-ben-zakkai
+    label: "Later heads of the exile, not shown"
+    title: "Between Bostanai and David, son of Zakkai"
+    text: "An old list names the men who held the office in this stretch. We leave them out to keep the chart short."
+    cites: ["jewish-encyclopedia|Exilarch"]
+  - id: david-daniel
+    from: david-ben-zakkai
+    to: daniel-ben-hisdai
+    claim: true
+    label: "Claimed: one family. The office lapsed for a time"
+    title: "Between David, son of Zakkai, and Daniel"
+    text: "The office faded out around 1040, and the title came back in Baghdad in the 1100s. Daniel said he came from the same house of David. The sources we used do not list the people in between."
+    cites: ["jewish-encyclopedia|Exilarch", "benjamin-tudela|p. 61"]
+  - id: hasan-qatada
+    from: hasan
+    to: qatada
+    claim: true
+    label: "Claimed: the rulers of Mecca come from Hasan"
+    title: "Between Hasan and Qatada"
+    text: "Qatada’s family said they came from Hasan. The kings of Jordan come from that family. Their royal court counts 41 generations from Muhammad to King Abdullah II. It does not list them all on its page."
+    cites: [history-files-hashemites, hashemite-court]
+  - id: qatada-hussein
+    from: qatada
+    to: hussein-bin-ali
+    claim: true
+    label: "Rulers of Mecca from Qatada’s family, not shown"
+    title: "Between Qatada and Sharif Hussein"
+    text: "One family, the Hashemites, held Mecca from 1201 until the 1920s. We leave out the rulers in between."
+    cites: [history-files-hashemites]
+  - id: jafar-aga-khan
+    from: jafar-al-sadiq
+    to: karim-aga-khan
+    claim: true
+    label: "Claimed: the Ismaili imams come from Ja‘far’s son Isma‘il"
+    title: "Between Ja‘far al-Sadiq and Aga Khan IV"
+    text: "The Ismailis follow the line of Ja‘far’s son Isma‘il. They say the office has stayed in his family ever since. They count 49 imams from Ali to Aga Khan IV. The other large branch of Shia Islam followed a different son of Ja‘far."
+    cites: [akdn-2025, iis-imamat]
+
+# Named stretches along the top. The site's own periods fill in 930 BCE to 70 CE.
+stretches:
+  - { title: "Adam to the Flood", from: 0, to: 1656, count: text }
+  - { title: "The Flood to Abraham", from: 1656, to: 1948, count: text }
+  - { title: "Abraham’s family", from: 1948, to: 2238, count: text }
+  - { title: "In Egypt", from: 2238, to: 2448, count: text }
+  - { title: "After Egypt", from: 2448, to: 2924, count: text }
+  - { title: "After the Temple", from: 70, to: 570, count: history }
+  - { title: "Muhammad", from: 570, to: 680, count: history }
+  - { title: "The Middle Ages", from: 680, to: 1500, count: history }
+  - { title: "To today", from: 1500, count: history }
+
+# Single moments to jump to, besides the Torah stories that have a year.
+moments:
+  - { event: fall-of-jerusalem-586, title: "Babylon burns the Temple", year: -586 }
+  - { event: destruction-of-the-temple-70, title: "Rome burns the Temple", year: 70 }
+
+# Writings, besides those the stories already date.
+works:
+  - { title: "The Mishnah", voice: jewish, from: 190, to: 220, when: "About 200 CE", guess: true, text: "The first written book of rabbinic law, edited by Rabbi Judah the Prince.", cites: ["jewish-encyclopedia|Judah I"] }
+  - { title: "Al-Tabari’s History", voice: islamic, from: 900, to: 923, when: "Early 900s CE; he died in 923", guess: true, text: "A huge history of the world in Arabic. It is our main source here for the line from Adnan to Fatima’s sons.", cites: ["tabari|vol. 6, p. 37"] }
+  - { title: "Benjamin of Tudela’s travels", voice: jewish, from: 1160, to: 1173, when: "About 1160–1173 CE", guess: true, text: "A Jewish traveler from Spain. He described Baghdad, and the head of the exile there.", cites: ["benjamin-tudela|p. 61"] }

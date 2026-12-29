@@ -20,7 +20,7 @@ describe("the followers of Jesus", () => {
     for (const p of people) if (p.from && p.from !== "jesus" && p.id !== "jesus") expect(card(p.id).parentElement!.parentElement!.parentElement).toBe(card(p.from).parentElement);
     expect(within(card("irenaeus")).getByText(/not in the Bible/)).toBeTruthy();
     expect(within(card("paul")).queryByText(/not in the Bible/)).toBeNull();
-    expect(screen.getByText(/It is not a family tree/)).toBeTruthy();
+    expect(screen.getByText(/These are not family trees/)).toBeTruthy();
   });
   it("opens the person the address names", async () => {
     window.location.hash = "#polycarp";

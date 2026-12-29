@@ -3,15 +3,18 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Search } from "lucide-react";
+import { TEACHER_TABS } from "@/lib/torah/teacher-tabs";
 import { cn } from "@/lib/utils";
 
-const NAV: { href: string; label: string }[] = [
+/** `also`: other pages that belong to the same menu item. */
+const NAV: { href: string; label: string; also?: string[] }[] = [
   { href: "/stories", label: "Stories" },
   { href: "/holidays", label: "Holidays" },
   { href: "/calendar", label: "Calendar" },
   { href: "/timeline", label: "Timeline" },
   { href: "/places", label: "Places" },
   { href: "/tree", label: "Family tree" },
+  { href: TEACHER_TABS[0].href, label: "Teachers and followers", also: TEACHER_TABS.map((t) => t.href) },
   { href: "/when-where", label: "When & where" },
   { href: "/names", label: "Names" },
   { href: "/neighbors", label: "Neighbors" },
@@ -41,7 +44,7 @@ export function SiteHeader() {
           <nav aria-label="Primary" className="flex flex-wrap items-baseline gap-x-5 gap-y-1 text-sm">
             {NAV.map((item) => {
               const active =
-                pathname === item.href || pathname.startsWith(`${item.href}/`);
+                [item.href, ...(item.also ?? [])].some((href) => pathname === href || pathname.startsWith(`${href}/`));
               return (
                 <Link
                   key={item.href}

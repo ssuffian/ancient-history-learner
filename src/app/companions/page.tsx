@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Cites } from "@/components/torah/Cites";
 import { Branch, Line, Person } from "@/components/torah/FollowerTree";
-import { OpenFromHash } from "@/components/torah/OpenFromHash";
-import { TorahPage } from "@/components/torah/TorahPage";
+import { TeachersPage } from "@/components/torah/TeachersPage";
 import { followerLinks } from "@/lib/torah/follower-links";
 import { torahPageData } from "@/lib/torah/page-data";
 import type { Follower } from "@/lib/torah/schema";
@@ -27,8 +26,7 @@ export default async function CompanionsPage() {
   const group = (g: Follower["group"]) => people.filter((p) => p.group === g);
   const muhammad = people[0];
   return (
-    <TorahPage title="Muhammad’s companions" intro="The people around the prophet of Islam: who they were, who led after him, and who passed on his words." filter={false}>
-      <OpenFromHash />
+    <TeachersPage on="companions" title="Muhammad’s companions" intro="The people around the prophet of Islam: who they were, who led after him, and who passed on his words.">
       <div className="max-w-2xl space-y-3 leading-relaxed">
         <p>The words above each name say what links that person to the one before. Tap a name to read more.</p>
         <p>Most of what is known about these people comes from Muslim books written 100 to 250 years after Muhammad. Historians agree on the main people and events, and debate many of the details.</p>
@@ -77,8 +75,6 @@ export default async function CompanionsPage() {
         </div>
         <Line {...shared} list={group("words")} />
       </section>
-
-      <p className="max-w-2xl leading-relaxed">For the Christian chain, see <Link href="/followers" className={LINK}>the followers of Jesus</Link>.</p>
-    </TorahPage>
+    </TeachersPage>
   );
 }

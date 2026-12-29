@@ -24,6 +24,6 @@ describe("the home page", () => {
   it("links to every page in the menu", async () => {
     await at("2026-12-29");
     const links = part("Where to start").getAllByRole("link").map((a) => a.getAttribute("href"));
-    for (const href of ["/stories", "/holidays", "/timeline", "/timeline/stories", "/timeline/tellings", "/places", "/tree", "/when-where", "/names", "/neighbors", "/questions", "/tellers", "/glossary"]) expect(links).toContain(href);
+    for (const href of ["/stories", "/holidays", "/timeline", "/timeline/stories", "/timeline/tellings", "/places", "/tree", "/rabbis", "/followers", "/companions", "/when-where", "/names", "/neighbors", "/questions", "/tellers", "/glossary"]) expect(links).toContain(href);
   });
 });

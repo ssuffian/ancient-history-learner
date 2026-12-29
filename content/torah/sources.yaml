@@ -539,6 +539,52 @@ about:
     about: "A Bible scholar asks whether the oldest son really had the right to be king in ancient Israel, and compares other royal families."
   "wikander-2014":
     about: "A Swedish study of drought and death in the poems of Ugarit and in the Bible, with a long section on Elijah at Mount Carmel."
+  "2-maccabees":
+    about: "A Greek book about the years before and during the revolt of Judah Maccabee. Its writer shortened a longer history by Jason of Cyrene. Catholic and Orthodox Bibles include it."
+  "polybius":
+    about: "A Greek historian of the 2nd century BCE, who lived for years in Rome. He wrote about how Rome came to rule the world he knew. Large parts are lost."
+  "diodorus":
+    about: "Diodorus of Sicily, a Greek writer of the 1st century BCE, who made a history of the world out of older books."
+  "tacitus-histories":
+    about: "A Roman history of the wars of 69–70 CE, written about 105 CE. Its fifth book has a long and hostile passage about the Jews."
+  "heliodorus-stele":
+    about: "A Greek inscription of 178 BCE, dug up in pieces at Maresha in Israel. King Seleucus the Fourth tells his minister Heliodorus that a man named Olympiodorus will be in charge of the temples in the region."
+  "al-hanissim":
+    about: "“For the miracles,” a paragraph that Jews add to their prayers at Hanukkah and Purim."
+  "pesikta-rabbati":
+    about: "A collection of rabbinic sermons for festivals and special Sabbaths, put together in the early Middle Ages."
+  "bickerman-1979":
+    about: "A historian’s study of why the Jewish religion was banned. It first came out in German in 1937. We cite it for the view that Jews close to Menelaus wanted the ban."
+  "hengel-1974":
+    about: "A large study of how Greek and Jewish life met. We cite it for its support of Bickerman’s view."
+  "tcherikover-1959":
+    about: "A historian’s study of the Jews in the Greek world. We cite it for the view that a revolt came first and the ban was the answer to it."
+  "honigman-2014":
+    about: "A historian’s study of the two books of Maccabees. We cite it for the view that the quarrel was about taxes and control, and was later told as a war on religion."
+  "bar-kochva-1989":
+    about: "A military historian’s study of Judah’s battles and of the places where they were fought. We cite it for the size of the armies and the knowledge of the writer."
+  "golinkin-dreidel":
+    about: "A rabbi’s article on where the dreidel comes from."
+  "kuntillet-ajrud":
+    about: "Hebrew writing and drawings on jars and plaster, from a building in the Sinai desert that was dug up in 1975–1976. It is dated to about 800 BCE. The blessings name YHWH of Samaria and YHWH of Teman, each with “his asherah.”"
+  "khirbet-el-qom":
+    about: "A Hebrew inscription from a tomb near Hebron, of the 700s BCE. It blesses a man named Uriyahu by YHWH, and says that he was saved by “his asherah.”"
+  "elephantine-papyri":
+    about: "Letters and contracts in Aramaic from Jewish soldiers who lived on an island in the Nile in the 400s BCE. They had a temple to the God of Israel there."
+  "aten-hymn":
+    about: "A long Egyptian hymn to the disk of the sun, from the time of King Akhenaten, about 1340 BCE. It was found in the tomb of one of his officials. It praises the Aten as the only god and the maker of all that lives."
+  "4qdeutj":
+    about: "Pieces of a scroll of Deuteronomy from Cave 4 at Qumran, by the Dead Sea."
+  "mishneh-torah":
+    about: "The great code of Jewish law by Maimonides, finished in Egypt about 1180. Its chapters on idolatry begin with a short history of how it started."
+  "philippians":
+    about: "A letter of Paul to Christians in Philippi, a city in northern Greece."
+  "kaufmann-1960":
+    about: "An Israeli scholar’s history of the religion of Israel, shortened and put into English by Moshe Greenberg. We cite it for the view that belief in one God began with Moses."
+  "tigay-1986":
+    about: "A study of Hebrew inscriptions. We cite it for the count of personal names that contain the name of a god."
+  "dever-2005":
+    about: "An archaeologist’s book on the religion of ordinary people in ancient Israel. We cite it for the view that many of them honored Asherah as God’s wife."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -3202,3 +3248,196 @@ passages:
     link: "https://www.gutenberg.org/ebooks/2882"
     lines:
       - { text: "Nor was that all; his prayer for rain was also granted. Scarcely had these words dropped from his lips, \"Though we have no other merits, yet remember the sign of the covenant which the Israelites bear upon their bodies,\" when the rain fell to earth." }
+  "josephus-antiquities|12.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Agatharchides of Cnidus, who wrote the acts of Alexander’s successors, reproaches us with superstition, as if we, by it, had lost our liberty; where he says thus: “There is a nation called the nation of the Jews, who inhabit a city strong and great, named Jerusalem. These men took no care, but let it come into the hands of Ptolemy, as not willing to take arms, and thereby they submitted to be under a hard master, by reason of their unseasonable superstition.”" }
+  "josephus-antiquities|12.5.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Menelaus and the sons of Tobias were distressed, and retired to Antiochus, and informed him that they were desirous to leave the laws of their country, and the Jewish way of living according to them, and to follow the king’s laws, and the Grecian way of living." }
+      - { text: "Accordingly, they left off all the customs that belonged to their own country, and imitated the practices of the other nations." }
+  "josephus-antiquities|12.5.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "And indeed many Jews there were who complied with the king’s commands, either voluntarily, or out of fear of the penalty that was denounced. But the best men, and those of the noblest souls, did not regard him, but did pay a greater respect to the customs of their country than concern as to the punishment which he threatened to the disobedient" }
+  "josephus-antiquities|12.5.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "So they sent ambassadors to Antiochus, and an epistle, whose contents are these: “To king Antiochus the god, Epiphanes, a memorial from the Sidonians, who live at Shechem." }
+      - { text: "since we are aliens from their nation, and from their customs; but let our temple, which at present hath no name at all be named the Temple of Jupiter Hellenius." }
+  "josephus-antiquities|12.6.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "At which Mattathias had great indignation, and ran upon him violently, with his sons, who had swords with them, and slew both the man himself that sacrificed, and Apelles the king’s general, who compelled them to sacrifice, with a few of his soldiers." }
+      - { text: "And this rule continues among us to this day, that if there be a necessity, we may fight on sabbath days." }
+  "josephus-antiquities|12.7.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "had left many fires in their camp, he marched all night to those enemies" }
+  "josephus-antiquities|12.7.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "they made it a law for their posterity, that they should keep a festival, on account of the restoration of their temple worship, for eight days. And from that time to this we celebrate this festival, and call it Lights. I suppose the reason was, because this liberty beyond our hopes appeared to us; and that thence was the name given to that festival." }
+  "josephus-antiquities|12.9.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "for the purposing to do a thing, but not actually doing it, is not worthy of punishment. But if Polybius could think that Antiochus thus lost his life on that account, it is much more probable that this king died on account of his sacrilegious plundering of the temple at Jerusalem." }
+  "josephus-antiquities|12.9.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "He also slew many of those that were about the elephant, and scattered the rest, and then went under the belly of the elephant, and smote him, and slew him; so the elephant fell upon Eleazar, and by his weight crushed him to death." }
+  "josephus-antiquities|12.9.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Lysias advised the king to slay Menelaus, if he would have the Jews be quiet, and cause him no further disturbance, for that this man was the origin of all the mischief the Jews had done them, by persuading his father to compel the Jews to leave the religion of their fathers." }
+  "polybius|26.1":
+    edition: "Translation: Evelyn S. Shuckburgh, 1889 (public domain). Chapters are numbered as in this edition."
+    link: "https://www.gutenberg.org/ebooks/44126"
+    lines:
+      - { text: "Antiochus Epiphanes, nicknamed from his actions Epimanes (the Madman), would sometimes steal from the court, avoiding his attendants, and appear roaming wildly about in any chance part of the city with one or two companions. His favourite place to be found was the shops of the silversmiths or goldsmiths" }
+      - { text: "In regard to public sacrifices and the honours paid to the gods, he surpassed all his predecessors on the throne" }
+  "polybius|29.27":
+    edition: "Translation: Evelyn S. Shuckburgh, 1889 (public domain). Chapters are numbered as in this edition."
+    link: "https://www.gutenberg.org/ebooks/44126"
+    lines:
+      - { text: "Happening to have a vine stick in his hand, he drew a circle round Antiochus with it, and ordered him to give his answer to the letter before he stepped out of that circumference. The king was taken aback by this haughty proceeding. After a brief interval of embarrassed silence, he replied that he would do whatever the Romans demanded." }
+  "polybius|31.3":
+    edition: "Translation: Evelyn S. Shuckburgh, 1889 (public domain). Chapters are numbered as in this edition."
+    link: "https://www.gutenberg.org/ebooks/44126"
+    lines:
+      - { text: "and then thirty-six elephants in single file with all their furniture on." }
+  "polybius|31.4":
+    edition: "Translation: Evelyn S. Shuckburgh, 1889 (public domain). Chapters are numbered as in this edition."
+    link: "https://www.gutenberg.org/ebooks/44126"
+    lines:
+      - { text: "then, at the signal given by the music, he leapt up, stripped, and began to dance with the jesters; so that all the guests were scandalised and retired." }
+  "polybius|31.11":
+    edition: "Translation: Evelyn S. Shuckburgh, 1889 (public domain). Chapters are numbered as in this edition."
+    link: "https://www.gutenberg.org/ebooks/44126"
+    lines:
+      - { text: "In Syria king Antiochus, wishing to enrich himself, determined on an armed attack upon the temple of Artemis, in Elymais. But having arrived in this country and failed in his purpose, because the native barbarians resisted his lawless attempt, he died in the course of his return at Tabae, in Persia, driven mad, as some say, by some manifestations of divine wrath in the course of his wicked attempt upon this temple" }
+  "tacitus-histories|5.8":
+    edition: "Translation: Alfred John Church and William Jackson Brodribb, 1864 (public domain)."
+    link: "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5"
+    lines:
+      - { text: "King Antiochus strove to destroy the national superstition, and to introduce Greek civilization, but was prevented by his war with the Parthians from at all improving this vilest of nations" }
+  "jubilees|15:31-32":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/15.htm"
+    lines:
+      - { text: "for there are many nations and many peoples, and all are His, and over all hath He placed spirits in authority to lead them astray from Him. But over Israel He did not appoint any angel or spirit, for He alone is their ruler" }
+  "josephus-wars|1.1.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Matthias, the son of Asamoneus, one of the priests who lived in a village called Modin, armed himself, together with his own family, which had five sons of his in it, and slew Bacchides with daggers" }
+  "josephus-wars|1.1.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "but still he ran his weapon into the belly of the beast, and brought him down upon himself, and was crushed to death, having done no more than attempted great things, and showed that he preferred glory before life. Now he that governed the elephant was but a private man" }
+  "josephus-antiquities|12.5.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "he took the city without fighting, those of his own party opening the gates to him." }
+      - { text: "at which time he spared not so much as those that admitted him into it, on account of the riches that lay in the temple; but, led by his covetous inclination" }
+  "josephus-antiquities|12.7.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "And this desolation came to pass according to the prophecy of Daniel, which was given four hundred and eight years before" }
+  "josephus-antiquities|14.4.2-3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "though our law gives us leave then to defend ourselves against those that begin to fight with us and assault us, yet does it not permit us to meddle with our enemies while they do any thing else." }
+      - { text: "Which thing when the Romans understood, on those days which we call Sabbaths they threw nothing at the Jews, nor came to any pitched battle with them; but raised up their earthen banks" }
+  "josephus-antiquities|16.7.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "As for ourselves, who come of a family nearly allied to the Asamonean kings, and on that account have an honorable place, which is the priesthood, we think it indecent to say any thing that is false about them" }
+  "jubilees|50:12-13":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/50.htm"
+    lines:
+      - { text: "whoever fasts or makes war on the Sabbaths: The man who does any of these things on the Sabbath shall die" }
+  "jubilees|12:1-7":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/12.htm"
+    lines:
+      - { text: "What help and profit have we from those idols which thou dost worship, And before which thou dost bow thyself? For there is no spirit in them" }
+      - { text: "And if I tell them the truth, they will slay me; for their soul cleaves to them to worship them and honour them. Keep silent, my son, lest they slay thee.’" }
+  "jubilees|12:16-20":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/12.htm"
+    lines:
+      - { text: "Abram sat up throughout the night on the new moon of the seventh month to observe the stars from the evening to the morning, in order to see what would be the character of the year with regard to the rains" }
+      - { text: "All the signs of the stars, and the signs of the moon and of the sun are all in the hand of the Lord. Why do I search (them) out?" }
+      - { text: "And he prayed that night and said, ‘My God, God Most High, Thou alone art my God" }
+  "septuagint|Exod 6:3":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/EXO06.htm"
+    lines:
+      - { text: "And I appeared to Abraam and Isaac and Jacob, being their God, but I did not manifest to them my name Lord." }
+  "septuagint|Deut 32:8":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/DEU32.htm"
+    lines:
+      - { text: "When the Most High divided the nations, when he separated the sons of Adam, he set the bounds of the nations according to the number of the angels of God." }
+  "septuagint|Ps 82:1":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible. The Greek Bible counts this psalm as number 81."
+    link: "https://ebible.org/eng-Brenton/PSA081.htm"
+    lines:
+      - { text: "God stands in the assembly of gods; and in the midst of them will judge gods." }
+  "mishneh-torah|Idolatry 1:1-3":
+    edition: "Translation: Simon Glazer, 1927 (public domain)."
+    link: "https://www.sefaria.org/Mishneh_Torah%2C_Foreign_Worship_and_Customs_of_the_Nations.1.1-3"
+    lines:
+      - { text: "As soon as this matter was rooted in their heart, they commenced to erect temples in honor of the stars" }
+      - { text: "After the lapse of a long time the Glorified and Awful Name was forgotten to be mentioned by the mouth of all substance and blotted out from their consciousness" }
+      - { text: "He knew that there is One God; He leads the planet; He created everything; and in all that is there is no god save He." }
+  "diodorus|34.1":
+    note: "Later advisers of a Greek king repeat a hostile story about Antiochus. In the Temple, they say, he found a statue of a bearded man on a donkey and took it for Moses. He killed a great pig at the altar, put out the lamp that always burned, and made the high priest eat pork. The story is slander. Our summary of a translation online."
+    link: "https://www.attalus.org/translate/diodorus34.html"
+  "al-hanissim|For Hanukkah":
+    note: "The Hanukkah paragraph in the daily prayers. It names Mattathias, son of Yochanan the high priest, and his sons. God gave the mighty into the hands of the weak, the many into the hands of the few, and the wicked into the hands of the righteous. His children cleaned the Temple and lit lights in its courts, and set these eight days for thanks. It does not mention a jar of oil. Our summary, from the prayer book linked here."
+    link: "https://www.sefaria.org/Siddur_Ashkenaz%2C_Weekday%2C_Shacharit%2C_Amidah%2C_Thanksgiving"
+  "pesikta-rabbati|2":
+    note: "Why are lamps lit at Hanukkah? When the Hasmoneans had beaten the Greeks, they entered the Temple. They found eight iron stakes there, fixed them in the ground, and lit lamps on them. Our summary."
+    link: "https://www.sefaria.org/Pesikta_Rabbati.2"
+  "ugaritic-texts|the names of El":
+    note: "What the tablets of Ugarit call El: “bull,” “king,” “creator of creatures,” “father of the gods” and “father of man.” He is gray-bearded and wise, and lives where two rivers begin. The lists of gods put him near the top. Two large temples were found in the city, and neither was his. Asherah is his wife. She is “creator of the gods” and “lady of the sea,” and has seventy sons. Our summary."
+    link: "https://en.wikipedia.org/wiki/El_(deity)"
+  "ugaritic-texts|the names of Baal":
+    note: "The tablets often call Baal “rider of the clouds.” He is the god of rain, wind and lightning. Our summary."
+    link: "https://en.wikipedia.org/wiki/Baal"
+  "ugaritic-texts|El’s feast":
+    note: "A short, damaged tablet, RS 24.258. El invites the gods to a feast, gets very drunk and passes out. It ends with a cure for a hangover. Our summary."
+    link: "https://en.wikipedia.org/wiki/El_(deity)"
+  "mesha-stele|the anger of Chemosh":
+    note: "In the first lines King Mesha says that Omri, king of Israel, ruled Moab for many days, because the god Chemosh was angry. Omri’s son wanted to do the same. In Mesha’s own time Chemosh had mercy on the land. Our summary."
+    link: "https://en.wikipedia.org/wiki/Mesha_Stele"
+  "ugaritic-texts|the frightened council":
+    note: "Yam, the sea, sends messengers to the council of the gods and demands that Baal be handed over. The gods lower their heads to their knees, and Baal scolds them. El answers that Baal is Yam’s slave. Baal attacks the messengers, and two goddesses hold him back. Our summary of KTU 1.2."
+    link: "https://en.wikipedia.org/wiki/Baal_Cycle"
+  "ugaritic-texts|Baal’s gifts":
+    note: "Anat threatens El, without success. So the craftsman god makes gifts for Asherah: fine furniture, a pair of sandals and a decorated table. She is at work by the seashore when she sees Baal and Anat come. At first she is afraid. Then she sees the gifts, and agrees to speak to El. Baal does not want windows in his palace, and later changes his mind. Our summary of KTU 1.3–1.4."
+    link: "https://en.wikipedia.org/wiki/Baal_Cycle"
+  "septuagint|Deut 16:21":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/DEU16.htm"
+    lines:
+      - { text: "Thou shalt not plant for thyself a grove; thou shalt not plant for thyself any tree near the altar of thy God." }

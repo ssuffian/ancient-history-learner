@@ -19,6 +19,8 @@ export const HEBREW: Record<string, string> = {
   neh: "Nehemiah",
   ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah", dan: "Daniel",
   mal: "Malachi",
+  ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah",
+  dan: "Daniel",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
@@ -26,6 +28,7 @@ export const NEW_TESTAMENT: Record<string, string> = {
   galatians: "Galatians", "2peter": "2 Peter", jude: "Jude", mark: "Mark", luke: "Luke", john: "John",
   acts: "Acts", romans: "Romans", revelation: "Revelation", "1-maccabees": "1 Maccabees",
   sirach: "Sirach",
+  "2-maccabees": "2 Maccabees", philippians: "Philippians",
 };
 const TALMUD = "talmud-bavli";
 
@@ -130,6 +133,10 @@ const SHORT: Record<string, string> = {
   "numbers-rabbah": "Numbers Rabbah", "song-rabbah": "Song of Songs Rabbah", "pirkei-de-rabbi-eliezer": "Pirkei de-Rabbi Eliezer", "yalkut-shimoni": "Yalkut Shimoni,",
   "legends-of-the-jews": "Ginzberg, The Legends of the Jews,", "dura-synagogue": "Dura-Europos synagogue", "esarhaddon-prism": "Esarhaddon’s Prism,", "naqia-treaty": "Treaty of Naqia",
   "zadok-coronation": "Zadok the Priest", "kurkh-monolith": "Kurkh Monolith",
+  polybius: "Polybius,", diodorus: "Diodorus,", "tacitus-histories": "Tacitus, Histories", "heliodorus-stele": "Letter about Heliodorus",
+  "al-hanissim": "Prayer “For the miracles,”", "pesikta-rabbati": "Pesikta Rabbati", "golinkin-dreidel": "Golinkin, The Origin of the Dreidel",
+  "kuntillet-ajrud": "Kuntillet Ajrud inscriptions", "khirbet-el-qom": "Khirbet el-Qom tomb inscription", "elephantine-papyri": "Elephantine papers",
+  "aten-hymn": "Great Hymn to the Aten", "mishneh-torah": "Maimonides, Mishneh Torah,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

@@ -450,3 +450,21 @@
     - "King Shalmaneser III of Assyria had his wars described on a tall stone. It was found in 1861 at Kurkh, in the southeast of what is now Turkey, and is in the British Museum."
     - "Its list of enemies has the oldest mention of a king of Israel outside the Bible: Ahab."
   cites: ["kurkh-monolith|§611"]
+- id: "second-maccabees"
+  name: "The Second Book of Maccabees"
+  who: "A Jew who wrote in Greek"
+  when: "Probably about 120–60 BCE"
+  about:
+    - "It is not a sequel to the First Book of Maccabees. It covers the years from about 180 to 161 BCE and tells them in its own way."
+    - "The writer says that he shortened five books by Jason of Cyrene, a city in Libya. Nothing else of Jason’s work is left."
+    - "Two letters stand at the front. They ask the Jews of Egypt to keep the new festival in the winter month of Kislev."
+    - "Catholic and Orthodox Christians count it as part of the Bible. Jews and most Protestants do not."
+  cites: ["2-maccabees|2 Macc 2:23", "2-maccabees|2 Macc 1:18-22"]
+- id: "polybius-histories"
+  name: "Polybius’ Histories"
+  who: "A Greek historian"
+  when: "About 140 BCE"
+  about:
+    - "Polybius was taken to Rome as a hostage and came to know its leaders. He wrote forty books on how Rome won its power. Five are complete, and pieces of the others are left."
+    - "He was a grown man when Antiochus the Fourth was king, and he knew people who had met him."
+  cites: ["polybius|26.1", "polybius|31.11"]

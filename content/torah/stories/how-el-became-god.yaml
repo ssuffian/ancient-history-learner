@@ -1,0 +1,308 @@
+id: how-el-became-god
+title: How El Became God
+order: 110
+group: later
+status: ready
+reference: Isaiah 40–55
+line: "In the oldest stories of the region, El is the father of many gods. In the Hebrew Bible, El is a name for the only one."
+who:
+  - { name: El, role: "The father of the gods in the stories of Ugarit, a city in Syria. In Hebrew his name is also the word for God." }
+  - { name: YHWH, role: "The name of the God of Israel, written with four letters. Jews do not say it aloud, and most Bibles print “the LORD.”" }
+  - { name: Baal, role: "The storm god, who brings the rain. The Bible fights him again and again." }
+  - { name: Asherah, role: "El’s wife at Ugarit. In the Bible her name is also used for a wooden object that stood beside altars." }
+  - { person: abraham, name: Abraham, role: "The ancestor of Israel. He knows God as El Shaddai." }
+  - { person: moses, name: Moses, role: "The prophet who led Israel out of Egypt. God tells him the name YHWH." }
+  - { name: Josiah, role: "A king in Jerusalem who clears the other gods out of the Temple." }
+places: [ugarit, hebron, nebo-moab, carmel, kuntillet-ajrud, jerusalem, babylon]
+torahTime:
+  label: From Abraham to the exile in Babylon
+  basis: stated
+  text: "The Bible never tells this as one story. The pieces lie far apart, in Genesis, in the Psalms and in the prophets. This page puts them side by side. It ends with the prophet of the exile, whose words are in the Book of Isaiah."
+  cites: ["exod|Exod 6:2-3", "isa|Isa 45:5"]
+history:
+  status: debated
+  label: About 1400–540 BCE
+  text: "Two different questions meet here. One is what people in Israel believed, and when. Historians can study that, and they disagree. The other is whether there is one God, and whether he spoke. History cannot answer that. Jews, Christians and Muslims say that God did not change. People came to know him, or forgot him."
+  cites: [smith-2002, kaufmann-1960, "mishneh-torah|Idolatry 1:1-3", "quran|Q 21:25"]
+  windows:
+    - { label: "El on clay tablets, before 1190 BCE", text: "Scribes at Ugarit wrote about El, Asherah and Baal. The city was destroyed soon after, so these tablets cannot be later.", cites: ["ugaritic-texts|KTU 1.4"] }
+    - { label: "A blessing in ink, about 800 BCE", text: "Travelers in the Sinai desert wrote the name YHWH together with the word asherah.", cites: [kuntillet-ajrud] }
+    - { label: "Cyrus takes Babylon, 539 BCE", text: "The Book of Isaiah calls this king of Persia by name, and says there and then that no other god exists.", cites: ["isa|Isa 45:1-7", cyrus-cylinder] }
+written:
+  label: Probably about 550–540 BCE
+  short: "These chapters of Isaiah speak to people from Jerusalem who were living in Babylon. They hold the clearest words in the Hebrew Bible that there is only one God. The other passages on this page come from many books and many times."
+  settings:
+    - { voice: scholars, title: "A prophet in Babylon (about 550–540 BCE)", text: "The chapters name Cyrus and wait for the fall of Babylon. Most scholars think their writer lived just then. They call this unknown prophet Second Isaiah.", cites: ["isa|Isa 45:1", albertz-2003] }
+    - { voice: jewish, title: "Isaiah of Jerusalem (about 700 BCE)", text: "In Jewish tradition the whole book comes from Isaiah, who lived long before Cyrus. God showed him what was to come. The Talmud says that King Hezekiah and his helpers wrote it down.", cites: ["talmud-bavli|Bava Batra 15a:2", "isa|Isa 1:1"] }
+  clues:
+    - { title: The king has a name, text: "Isaiah of Jerusalem lived about 150 years before Cyrus. These chapters speak of Cyrus as someone the readers have heard of.", cites: ["isa|Isa 44:28", "isa|Isa 45:1"] }
+    - { title: Babylon’s own gods, text: "The prophet laughs at Bel and Nebo, two gods of Babylon, whose statues must be carried on tired animals.", cites: ["isa|Isa 46:1-2"] }
+    - { title: Two readings of one verse, text: "A scroll from the Dead Sea and the later Hebrew text differ in Deuteronomy 32. One has “sons of God,” and the other “children of Israel.” Somebody changed it, and scholars think the change was about this very question.", cites: ["4qdeutj|Deut 32:8", "deut|Deut 32:8-9"] }
+  caution: "The date of many passages used here is uncertain. Psalm 82 and Moses’ song in Deuteronomy 32 have been placed centuries apart by different scholars. The order of the steps on this page is therefore partly a guess."
+meanwhile: []
+timeline:
+  line: "About six hundred years lie between the tablets of Ugarit and the prophet in Babylon. Most of the Hebrew Bible was written near the end of that time or after it."
+  band: { from: -550, to: -540, label: Isaiah 40–55 is probably written }
+  set:
+    - { title: "Israel and Judah under their kings", from: -1000, to: -586, when: "About 1000–586 BCE", voice: torah, text: "Elijah, Josiah and most of the prophets belong to these centuries.", cites: ["1kgs|1 Kgs 18:19-21", "2kgs|2 Kgs 23:4-7"] }
+    - { title: "The exile in Babylon", from: -586, to: -539, when: "586–539 BCE", voice: torah, text: "The Temple is gone, and many people of Judah live far from home.", cites: ["2kgs|2 Kgs 25:8-12"] }
+  written:
+    - { title: "Isaiah 40–55", from: -550, to: -540, when: "About 550–540 BCE", voice: scholars, guess: true, text: "An unknown prophet writes for the exiles.", cites: [albertz-2003] }
+    - { title: "Isaiah, by tradition", from: -740, to: -690, when: "About 700 BCE", voice: jewish, text: "The prophet Isaiah sees the future king from afar.", cites: ["isa|Isa 1:1"] }
+cast:
+  - id: ugarit
+    voice: neighbors
+    name: "Ugarit and other neighbors"
+    when: "About 1400–539 BCE"
+    line: "People who lived around Israel and wrote about their own gods. Ugarit, in Syria, left the most. Egypt, Moab and Persia are heard here too."
+    works: [ugaritic-tablets]
+    entries:
+      - { title: "The tablets of Ugarit", from: -1400, to: -1190, when: "About 1400–1190 BCE", guess: true, works: [ugaritic-tablets], text: "Long poems about El, Baal and their family.", cites: ["ugaritic-texts|KTU 1.4"] }
+      - { title: "King Mesha’s stone", from: -850, to: -830, when: "About 840 BCE", guess: true, works: [mesha-of-moab], text: "A king east of the Dead Sea thanks his own god, Chemosh.", cites: ["mesha-stele|the anger of Chemosh"] }
+      - { title: "The Cyrus Cylinder", from: -539, to: -538, when: "About 539 BCE", text: "A clay document from Babylon explains why Cyrus won.", cites: [cyrus-cylinder] }
+  - id: early-jewish
+    voice: jewish
+    name: "Jews after the exile"
+    when: "About 420–100 BCE"
+    line: "Three very different groups: Jewish soldiers in Egypt who left letters, the translators who put the Bible into Greek, and the writer of Jubilees, who told Genesis again."
+    works: [septuagint, jubilees]
+    entries:
+      - { title: "Letters from Elephantine", from: -495, to: -399, when: "About 495–399 BCE", text: "Papers of Jewish soldiers on an island in the Nile.", cites: [elephantine-papyri] }
+      - { title: "The Greek Bible", from: -250, to: -100, when: "About 250–100 BCE", guess: true, works: [septuagint], text: "Its translators had to choose words for all the names of God.", cites: ["septuagint|Exod 6:3"] }
+      - { title: "Jubilees", from: -160, to: -150, when: "About 150 BCE", guess: true, works: [jubilees], text: "A Jewish retelling of Genesis, in which spirits rule the other nations.", cites: ["jubilees|15:31-32"] }
+  - id: new-testament
+    voice: christian
+    name: "The New Testament"
+    when: "About 50–120 CE"
+    line: "The first Christians were sure that there is one God, the God of Israel. They also said something new: that Jesus belongs beside him."
+    entries:
+      - { title: "The letters of Paul", from: 50, to: 62, when: "About 50–62 CE", text: "He tells people in a Greek city what to think of their many gods.", cites: ["1corinthians|1 Cor 8:4-6"] }
+      - { title: "The Gospel of John", from: 90, to: 110, when: "About 90–110 CE", guess: true, text: "Jesus quotes a psalm that calls others “gods.”", cites: ["john|John 10:34-36"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1200 CE"
+    line: "The Jewish teachers of the Talmud, and those who followed them. For them God is one and was always one. The question is why people ever thought anything else."
+    entries:
+      - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "The rabbis ask why idols were once so hard to resist.", cites: ["talmud-bavli|Yoma 69b:9"] }
+      - { title: "Exodus Rabbah", from: 900, to: 1100, when: "About 900–1100 CE", guess: true, text: "A collection of rabbinic teaching on Exodus. God explains his own names.", cites: ["exodus-rabbah|3:6"] }
+      - { title: "Maimonides", from: 1170, to: 1180, when: "About 1180 CE", text: "A great teacher in Egypt writes a short history of how idols began.", cites: ["mishneh-torah|Idolatry 1:1-3"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an"
+    when: "About 610–632 CE"
+    line: "The holy book of Islam. It says that every prophet, from the very first, brought the same message: there is no god but God. In Arabic he is called Allah."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "It was first recited in Mecca, a city where many gods were worshipped.", cites: ["quran|Q 53:19-23"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From 1928 until now"
+    line: "They compare the Bible with older texts and with finds from the ground. Many see a long change in what Israel believed. Others think that the belief in one God was there from the start."
+    entries:
+      - { title: "Ugarit is found", from: 1928, to: 1929, when: "1928–1929", text: "A farmer’s plow hits a tomb in Syria. Soon the tablets come to light, and El speaks again.", cites: ["ugaritic-texts|KTU 1.4"] }
+      - { title: "The Religion of Israel", from: 1937, to: 1960, when: "1937–1960", text: "Yehezkel Kaufmann argues that Israel’s faith in one God goes back to Moses.", cites: [kaufmann-1960] }
+      - { title: "The Early History of God", from: 1990, to: 2002, when: "1990–2002", text: "Mark S. Smith argues that Israel’s religion grew out of the older religion of Canaan.", cites: [smith-2002] }
+scenes:
+  - title: The father of the gods
+    text: "The story starts outside the Bible. At Ugarit, a city on the coast of Syria, scribes write about their gods on clay tablets. This is before 1190 BCE, when Israel had no kings yet. At the head of the gods is El, old and wise. Asherah is his wife, and the tablets speak of her seventy sons. The young storm god, Baal, does the fighting. Hebrew is a close relative of their language. In Hebrew, el (אֵל) simply means God."
+    place: ugarit
+    where: "Ugarit, a city on the coast of Syria"
+    cites: ["ugaritic-texts|KTU 1.4", "ugaritic-texts|the names of El"]
+    accounts:
+      - { voice: neighbors, teller: ugarit, title: The god who gives permission, works: [ugaritic-tablets], text: "In a long poem from Ugarit, Baal has beaten the Sea and still has no house of his own. His sister threatens El, and that fails. So he brings gifts to Asherah, El’s wife. She travels to El and asks for him. El agrees at last, and Baal gets a palace. Even the strongest god must wait for the old father’s word.", cites: ["ugaritic-texts|KTU 1.4", "ugaritic-texts|Baal’s gifts"], matters: "Being the highest god and being the strongest one are two different things here. The Bible brings them together in one.", more: { about: "how El was pictured", telling: ["The tablets call El “bull,” “king,” “creator of creatures” and “father of man.” He is gray-bearded and wise. He lives far away, where two rivers begin.", "He is not always dignified. In one short text he gives a feast, drinks far too much and has to be helped home. It ends with a cure for a hangover.", "He can grieve as well. When he hears that Baal is dead, he comes down from his throne, sits on the ground and puts dust on his head."], cites: ["ugaritic-texts|the names of El", "ugaritic-texts|El’s feast", "ugaritic-texts|KTU 1.5"] } }
+      - { voice: christian, teller: new-testament, title: An altar to an unknown god, text: "In the Book of Acts, which tells of the first Christians, the preacher Paul walks through Athens, a Greek city full of gods. He finds an altar marked “To an unknown god.” That is the one he has come to speak about, he says. Then he quotes a Greek poem, “For we are also his offspring.” God let the times of ignorance pass.", cites: ["acts|Acts 17:22-31"], matters: "Paul thinks that people who worship many gods may already be reaching for the one God, without knowing him." }
+      - { voice: jewish, teller: rabbis, title: "First one God, then many", text: "Maimonides, a great Jewish teacher in Egypt about 1180, tells the story the other way around. At first everybody knew that there is one God. Then people thought he would like them to honor his servants, the stars. They built temples to them. False prophets came, and then statues. In the end only a few remembered God. Abraham found him again by thinking.", cites: ["mishneh-torah|Idolatry 1:1-3"], matters: "For Maimonides, gods like El and Baal are a mistake that came later. The belief in one God is the older one." }
+      - { voice: islamic, teller: quran, title: A messenger to every nation, text: "The Qur’an does not mention Ugarit. But it says that God sent a messenger to every nation, with the words “Serve Allah and shun false gods.” Some listened and some did not. It also says that all people were once a single community, and that they came to disagree later.", cites: ["quran|Q 16:36", "quran|Q 2:213"], matters: "In this view nobody had to discover the one God. Everyone had been told." }
+      - { voice: scholars, teller: scholars, title: A great god with no temple, text: "Two large temples were dug up at Ugarit, and neither of them belonged to El. Lists of gods put him near the top, and the poems call him king. Yet nobody has found his house. Perhaps he was honored in the background by then, while people prayed to Baal for rain. Others point out that in the poems El lives far away, perhaps in a tent.", cites: ["ugaritic-texts|the names of El", smith-2002], matters: "It may explain why the Bible could use his name so freely. By then there were no priests of El to compete with." }
+    brief:
+      - { teller: early-jewish, text: "These writers never mention El of Ugarit. The city had lain in ruins for about a thousand years." }
+  - title: One God, several names
+    text: "In Genesis, Abraham meets a priest of “God Most High,” in Hebrew El Elyon. Abraham says that this is the LORD. God also calls himself El Shaddai, usually translated “God Almighty.” Jacob, whose new name is Israel, builds an altar to “El, the God of Israel.” The name Israel itself ends in El. Then God tells Moses something new. To the ancestors he appeared as El Shaddai, but by the name YHWH he had not made himself known."
+    place: hebron
+    where: "Hebron, where Abraham lives in Genesis"
+    cites: ["gen|Gen 14:18-22", "gen|Gen 17:1", "gen|Gen 33:20", "exod|Exod 6:2-3"]
+    accounts:
+      - { voice: neighbors, teller: ugarit, title: A name in an Egyptian temple, works: [shasu-lists], text: "In the 1300s and 1200s BCE, two kings of Egypt had lists of foreign peoples carved in their temples. One entry is “the land of the Shasu of Yhw.” The Shasu were herders who lived in tents in the lands south and east of Canaan. Yhw looks very much like YHWH. Here it seems to be the name of a place.", cites: [shasu-lists], matters: "This may be the oldest trace of the name. It points to the desert in the south, and Ugarit is far to the north." }
+      - { voice: jewish, teller: early-jewish, title: The name that vanished in Greek, works: [septuagint], text: "Jews in Egypt translated the Torah into Greek. At this verse they did not write El Shaddai at all. God says that he appeared to Abraham, Isaac and Jacob, “being their God.” The name YHWH became “Lord.” A reader of the Greek Bible would never guess that God had once had several Hebrew names.", cites: ["septuagint|Exod 6:3"], matters: "A translation can settle a question by hiding it. Most Bibles still print “God” and “the LORD.”" }
+      - { voice: christian, teller: new-testament, title: Many times and many ways, text: "The Letter to the Hebrews, an early Christian letter, opens with a sentence about this. God spoke to the ancestors in the past through the prophets, “at many times and in various ways.” Now he has spoken through his Son. The speaker is the same each time. What people hear grows clearer.", cites: ["hebrews|Heb 1:1-2"], matters: "For Christians, new names do not mean a new God. They are steps in what God chose to show." }
+      - { voice: jewish, teller: rabbis, title: Named for what he does, text: "Exodus Rabbah, a collection of rabbinic teaching, lets God answer Moses. “You seek to know My name? I am named according to My actions.” When he judges, he is Elohim, the common Hebrew word for God. When he waits patiently for a sinner, he is El Shaddai. When he has mercy on the world, he is YHWH.", cites: ["exodus-rabbah|3:6"], matters: "Each name is something that God does. So a new name in the story means a new kind of deed.", more: { about: "Rashi’s careful reading", telling: ["Rashi, who explained the Bible in France about 1100, noticed a problem. In Genesis, God does say the name YHWH to Abraham. How can Exodus say that it was not known?", "His answer turns on one word. The verse does not say “I did not tell them.” It says “I was not known to them.” The name stands for keeping promises. The ancestors had heard the promises, and had died before they came true."], cites: ["rashi|Exodus 6:3"] } }
+      - { voice: islamic, teller: quran, title: The most beautiful names, text: "The Qur’an also gives God many names. It tells people to cry to Allah or to “the Beneficent,” the kind one. Either is right, it says, for “His are the most beautiful names.” Nearly every chapter opens with two of them: the kind one and the merciful one.", cites: ["quran|Q 17:110"], matters: "Many names do not make many gods. On this point the Qur’an and the rabbis agree." }
+      - { voice: scholars, teller: scholars, title: Two gods become one, theory: "A widely held reconstruction", text: "Many scholars see a trace of history here. El was worshipped in Canaan, and YHWH came from somewhere in the south. At some early time people decided that they were the same. Mark S. Smith thinks they were two gods at first. Frank Moore Cross thought that YHWH began as part of a title of El. No text shows it happening.", cites: [smith-2002, cross-1973], matters: "It would explain why Israel is named after El and not after YHWH.", more: { about: "the most telling silence", telling: ["The Hebrew Bible attacks Baal many times. It attacks Asherah. It names the gods of Moab and Ammon and Babylon and is scornful of them all.", "It never says a word against El. If El had been a rival, we would expect one. It seems that his name had simply become one more name for the God of Israel.", "People who believe in one God can read the same silence in another way. El was the Hebrew word for God from the start, so there was nobody to attack."], cites: ["1kgs|1 Kgs 18:19-21", "judg|Judg 11:24", "gen|Gen 33:20"] } }
+  - title: The nations are shared out
+    text: "Before he dies, Moses sings to the people. Long ago, he says, the Most High gave each nation its land, and set the borders by a number. The LORD’s own share is Israel. What number was it? The Hebrew text that is read today says: “according to the number of the children of Israel.” But one of the Dead Sea Scrolls, old Jewish books found in caves by the Dead Sea, reads differently. It says “the sons of God.”"
+    place: nebo-moab
+    where: "Moab, east of the Dead Sea, where Moses sings to Israel"
+    cites: ["deut|Deut 32:7-9", "4qdeutj|Deut 32:8"]
+    accounts:
+      - { voice: neighbors, teller: ugarit, title: The god of the people next door, works: [mesha-of-moab], text: "About 840 BCE Mesha, the king of Moab, put up a stone. Israel had ruled his land for years, he says, because Chemosh, the god of Moab, had been angry. Then Chemosh had mercy, and told him where to attack. Change the names, and it could be a chapter of the Bible’s own Book of Kings.", cites: ["mesha-stele|the anger of Chemosh", "mesha-stele|lines 14-18"], matters: "The neighbors also thought that each people has a god, and that a lost war means he is angry.", more: { about: "a Bible verse that sounds the same", telling: ["In the Book of Judges, Jephthah, a leader of Israel, argues with a foreign king about land. Will you not keep what your god Chemosh gives you? he asks. We will keep what the LORD our God gives us.", "He may only be using words that the king understands. Or this is simply how people thought: every land had its own god."], cites: ["judg|Judg 11:24"] } }
+      - { voice: jewish, teller: early-jewish, title: An angel for every nation, works: [septuagint, jubilees], text: "The Greek Bible has “according to the number of the angels of God.” The Book of Jubilees explains the idea. There are many nations, and God set spirits over all of them, to lead them astray. “But over Israel He did not appoint any angel or spirit, for He alone is their ruler.”", cites: ["septuagint|Deut 32:8", "jubilees|15:31-32"], matters: "The other gods have become angels, and rather bad ones. They still have a job, but no one should worship them.", more: { about: "the princes in the Book of Daniel", telling: ["In the Book of Daniel an angel comes late with a message. The “prince” of Persia had held him up for twenty-one days, he says. Michael, who stands for Israel, came to help.", "So here too each nation has someone in heaven. When nations fight on earth, their princes fight above."], cites: ["dan|Dan 10:13", "dan|Dan 10:20-21"] } }
+      - { voice: jewish, teller: rabbis, title: Seventy and seventy, text: "The rabbis knew only the reading “children of Israel,” and Rashi explains it. Seventy members of Jacob’s family went down to Egypt. The nations of the world were seventy too. So when God divided up the earth, he already had Israel in mind and made the numbers match.", cites: ["rashi|Deuteronomy 32:8"], matters: "There is no council of gods in this reading. God plans the whole map around a family that is not yet born." }
+      - { voice: scholars, teller: scholars, title: Was the LORD one of the sons?, theory: "Two readings of the same lines", text: "Most scholars think “sons of God” is the older reading, and that a later copyist removed it. What did it mean? Smith thinks the Most High here is El. He gives each son a nation, and YHWH, one of the sons, gets Israel. Others answer that the Most High and the LORD are the same. He gave the nations to lesser beings and kept Israel for himself.", cites: ["4qdeutj|Deut 32:8", smith-2002, "deut|Deut 32:7-9"], matters: "On the first reading, a very old belief is still visible in the Torah. On the second, the poem already has one God above all." }
+    brief:
+      - { teller: new-testament, text: "In Athens, Paul says that God himself set the times and the borders of every nation, so that they would look for him.", cites: ["acts|Acts 17:26-27"] }
+      - { teller: quran, text: "The Qur’an shares out no nations among gods. Its first chapter calls God “Lord of the Worlds.”", cites: ["quran|Q 1:2"] }
+  - title: Baal is fought, El is not
+    text: "In the 800s BCE King Ahab rules the north of the land. His wife Jezebel honors Baal, the storm god. No rain falls for years. On Mount Carmel the prophet Elijah tells the people to choose. If the LORD is God, follow him; if Baal is, follow Baal. Baal’s prophets shout from morning to noon, and nobody answers. Elijah prays once, and fire comes down on his altar. “The LORD, He is God,” the people cry. Then the rain comes."
+    place: carmel
+    where: "Mount Carmel, on the coast in the north"
+    cites: ["1kgs|1 Kgs 18:19-21", "1kgs|1 Kgs 18:26-29", "1kgs|1 Kgs 18:36-39", "1kgs|1 Kgs 18:1", "1kgs|1 Kgs 18:45"]
+    accounts:
+      - { voice: neighbors, teller: ugarit, title: The god who dies and comes back, works: [ugaritic-tablets], text: "In the poems of Ugarit, Baal is swallowed by Mot, whose name means Death. The gods mourn. His sister Anat finds Mot, cuts him up, burns him and scatters him. El dreams that Baal lives, and Baal returns. Many readers have seen the dry summer here, and the rain that comes back in autumn.", cites: ["ugaritic-texts|KTU 1.5", "ugaritic-texts|KTU 1.6"], matters: "On Carmel, Elijah mocks Baal: perhaps he is asleep and must be woken. To people who knew how Baal could be gone for a season, that was not only a joke." }
+      - { voice: jewish, teller: rabbis, title: The dog with the king’s name, text: "A philosopher asks the rabbi Rabban Gamliel why God is angry at people who worship idols, and not at the idols. He answers with a story. A king’s son has a dog, and names it after his father. When he swears an oath, he swears by the life of “the dog, my father.” Is the king angry at the son, or at the dog?", cites: ["talmud-bavli|Avodah Zarah 54b:18", "talmud-bavli|Avodah Zarah 54b:19"], matters: "Baal is nothing, so God has no quarrel with him. The insult is that people give God’s place to something else.", more: { about: "why God does not destroy the idols", telling: ["The philosopher has another question. Why does God not simply remove the idols from the world?", "Because people do not worship only useless things, the rabbis say. They worship the sun, the moon and the stars. Should God destroy his world because of fools?"], cites: ["talmud-bavli|Avodah Zarah 54b:14", "talmud-bavli|Avodah Zarah 54b:22"] } }
+      - { voice: islamic, teller: quran, title: “Will ye cry unto Baal?”, text: "The Qur’an knows Elijah as the prophet Ilyas, and it knows Baal by name. Elijah asks his people: “Will ye cry unto Baal and forsake the Best of creators?” God is their Lord, he says, and the Lord of their forefathers. They call him a liar. There is no contest and no fire.", cites: ["quran|Q 37:123-128"], matters: "Elijah brings nothing new here. He reminds people of the God whom their own fathers had." }
+      - { voice: scholars, teller: scholars, title: Baal’s titles for the LORD, text: "At Ugarit, Baal is called “rider of the clouds.” In Psalm 104 God makes the clouds his chariot. In Psalm 29 his voice is thunder over the waters. Many scholars think that Israel’s poets took such pictures from songs about Baal. The point was that the LORD does all that Baal was said to do.", cites: ["ps|Ps 104:3", "ps|Ps 29:3-4", "ugaritic-texts|the names of Baal", smith-2002], matters: "Two gods who both send rain are rivals. El did not send the rain, so there was less to fight about.", more: { about: "the prophets who disappear", telling: ["Elijah calls 450 prophets of Baal to the mountain, and 400 prophets of Asherah as well. Then the 400 are not heard of again.", "At the end only the prophets of Baal are seized and killed. Some readers think the 400 were added to the story later. Others wonder if they simply never came. The text does not explain it."], cites: ["1kgs|1 Kgs 18:19", "1kgs|1 Kgs 18:40"] } }
+    brief:
+      - { teller: early-jewish, text: "The Book of Jubilees ends with Moses, long before Elijah. The soldiers’ letters from Egypt do not mention Baal’s defeat." }
+      - { teller: new-testament, text: "Paul remembers what God told Elijah afterward. Seven thousand people in Israel had never bowed to Baal.", cites: ["romans|Rom 11:2-5"] }
+  - title: A blessing in the desert
+    text: "About 800 BCE people stop at a lonely building in the desert of Sinai, near a well. Today the place is called Kuntillet Ajrud. They write in ink on the walls and on two big storage jars. One blessing is by YHWH of Samaria, the capital of the northern kingdom, “and his asherah.” Another is by YHWH of Teman, in the south, “and his asherah.” The Torah forbids Israel to set up any asherah beside the LORD’s altar."
+    place: kuntillet-ajrud
+    where: "Kuntillet Ajrud, on a desert road in Sinai"
+    cites: [kuntillet-ajrud, "deut|Deut 16:21"]
+    accounts:
+      - { voice: neighbors, teller: ugarit, title: The mother of the gods, works: [ugaritic-tablets], text: "At Ugarit, Asherah is a great lady. She is El’s wife and is called “creator of the gods.” Her full title joins her to the sea. In the poem she is first seen working by the shore. Baal needs her help, so he brings her fine furniture and a pair of sandals. She is the one who can talk to El.", cites: ["ugaritic-texts|the names of El", "ugaritic-texts|Baal’s gifts"], matters: "If this is the Asherah of the jars, then someone in Israel thought that God had a wife. That is the question." }
+      - { voice: jewish, teller: rabbis, title: A lion made of fire, text: "In the Talmud the people who came back from Babylon cry out against the longing for idols. It burned the Temple and drove us from our land, they say, and still it dances among us. They ask God to take it away. A young lion of fire runs out of the holiest room of the Temple. They shut it in a pot of lead. After that nobody was tempted any more.", cites: ["talmud-bavli|Yoma 69b:6", "talmud-bavli|Yoma 69b:9", "talmud-bavli|Yoma 69b:10"], matters: "The rabbis did not deny that their ancestors had loved idols. They found it so strange that they needed a story to explain it." }
+      - { voice: islamic, teller: quran, title: Three goddesses of Mecca, text: "The Qur’an speaks of three goddesses who were worshipped around Mecca: al-Lat, al-Uzza and Manat. People seem to have called them daughters of God. The Qur’an rejects it. “They are but names which ye have named, ye and your fathers.” Al-Lat may simply mean “the goddess,” a female form of a word like Allah.", cites: ["quran|Q 53:19-23"], matters: "More than a thousand years after the jars, people elsewhere also put goddesses beside the one high God. The answer was the same as the prophets’." }
+      - { voice: scholars, teller: scholars, title: A wife or a wooden pole?, theory: "An open argument about one word", text: "William Dever, an archaeologist, thinks the jars name a goddess. Ordinary people in Israel believed that God had a wife, he says. Others see a holy object, a wooden pole or tree. Hebrew does not normally put “his” in front of a person’s name. Nobody writes “his Sarah.” In the Bible, too, an asherah is often something that is cut down and burned.", cites: [kuntillet-ajrud, dever-2005, "deut|Deut 16:21"], matters: "Either way, these people blessed each other in the name of the LORD and saw no problem in an asherah beside him.", more: { about: "a tomb, some names and a school", telling: ["A tomb at Khirbet el-Qom, near Hebron, has a similar blessing from the 700s BCE. A man named Uriyahu is saved from his enemies by YHWH and “his asherah.”", "Names tell another story. Jeffrey Tigay counted the names on seals and in letters from Israel. Nine in ten of those with a god’s name in them have a form of YHWH. Very few have any other god. He concludes that the worship of many gods was rarer than the Bible’s complaints suggest.", "The jars themselves may be less solemn than they look. Some scholars now think that much of the writing is practice by men who were learning to write."], cites: [khirbet-el-qom, tigay-1986, kuntillet-ajrud] } }
+    brief:
+      - { teller: early-jewish, text: "No Jewish book from this later time mentions the place. The Greek translators usually made “asherah” into a group of trees, so the goddess almost disappeared from their Bible.", cites: ["septuagint|Deut 16:21"] }
+      - { teller: new-testament, text: "The New Testament never mentions Asherah." }
+  - title: God accuses the gods
+    text: "Psalm 82 is a short poem, and nobody knows its date. God stands up in “the congregation of God” and judges among the elohim. The word can mean gods, or judges. They have failed. They helped the wicked, and did nothing for the poor and the orphan. The earth itself is shaking. “Ye are godlike beings, and all of you sons of the Most High,” he says. “Nevertheless ye shall die like men.” Then the poet asks God to rise and judge the earth, since all nations belong to him."
+    place: jerusalem
+    where: "Jerusalem, where the psalms were sung"
+    cites: ["ps|Ps 82:1-8"]
+    accounts:
+      - { voice: neighbors, teller: ugarit, title: When the gods hung their heads, works: [ugaritic-tablets], text: "Ugarit had a council of gods too, with El in the chair. In one scene Yam, the god of the sea, sends messengers and demands that Baal be handed over. The gods are afraid. They lower their heads to their knees. El gives way, and calls Baal the Sea’s slave. Only Baal is angry, and he has to be held back.", cites: ["ugaritic-texts|the frightened council"], matters: "A council of weak gods was a known scene. In the psalm it does not end with a fight. It ends with a death sentence." }
+      - { voice: christian, teller: new-testament, title: Jesus quotes the psalm, text: "In the Gospel of John, people are about to stone Jesus because, they say, he makes himself God. He answers with a line of this psalm: “I said, you are gods.” Scripture can call others gods, he says. Then why is it blasphemy when the one whom God has sent says “I am the Son of God”?", cites: ["john|John 10:33-36"], matters: "The old line about many gods now helps to argue who Jesus is." }
+      - { voice: jewish, teller: rabbis, title: "Judges, or all of Israel", text: "The rabbis read the elohim as people. Some say they are judges. God stands among them in court, and will ask them to answer for it. Others say the psalm speaks to all Israel. At Mount Sinai, when they received the Torah, they became like angels who would never die. Then they made the golden calf, and so they die like everyone else.", cites: ["talmud-bavli|Berakhot 6a:10", "talmud-bavli|Sanhedrin 6b:14", "talmud-bavli|Avodah Zarah 5a:15"], matters: "A trial in heaven becomes a warning on earth. Whoever has power over the poor will be judged.", more: { about: "the psalm for Tuesday", telling: ["In the Temple the Levites, who were its singers, sang one psalm for each day of the week. Psalm 82 was the song for the third day, our Tuesday.", "The Talmud explains the choice. On the third day of creation, dry land appeared. God had made a place where his congregation could stand."], cites: ["talmud-bavli|Rosh Hashanah 31a:4"] } }
+      - { voice: islamic, teller: quran, title: If there were other gods, text: "The Qur’an makes an argument out of it. “If there were therein gods beside Allah,” it says about heaven and earth, both would have fallen into ruin. The world holds together, so one God must be ruling it.", cites: ["quran|Q 21:22"], matters: "In the psalm many gods rule, and the earth shakes. The Qur’an looks at an earth that stands firm, and concludes that there are no others." }
+      - { voice: scholars, teller: scholars, title: The day the gods died, theory: "A reading of the psalm", text: "Many scholars take “gods” to mean gods. The poem starts in the old world, with a council and sons of the Most High. It ends in a new one. Every nation had its own god, and now all those gods are dismissed for injustice. Smith thinks that two figures can still be seen in it: El, who leads the council, and the God of Israel, who accuses the others.", cites: ["ps|Ps 82:1-8", smith-2002], matters: "The gods do not lose because they are weak. They lose because they did not protect the poor." }
+    brief:
+      - { teller: early-jewish, text: "The Greek Bible keeps the scene: “God stands in the assembly of gods.”", cites: ["septuagint|Ps 82:1"] }
+  - title: Josiah clears the Temple
+    text: "About 622 BCE an old scroll of the Law is found in the Temple in Jerusalem. King Josiah hears it read, tears his clothes and acts. He has the things made for Baal, for the Asherah and for the stars carried out and burned. The Asherah stood in the LORD’s own Temple. He burns it by the brook Kidron and beats it to dust. Women had been weaving cloth for it there. He pulls down altars all over the country."
+    place: jerusalem
+    where: "The Temple in Jerusalem, and the Kidron valley beside it"
+    cites: ["2kgs|2 Kgs 22:8-13", "2kgs|2 Kgs 23:4-8"]
+    accounts:
+      - { voice: neighbors, teller: ugarit, title: A king of Egypt with one god, text: "Egypt had seen something like it seven hundred years earlier. King Akhenaten turned away from the old gods and gave everything to one, the Aten, the disk of the sun. A long hymn calls it the only god, with no other like it. It did not last. Under Tutankhamun, a few years later, the old gods came back.", cites: [aten-hymn], matters: "A king can close temples in a few years. Changing what people believe takes longer.", more: { about: "did Moses learn it from him?", telling: ["People have asked this for more than a century. The hymn and Psalm 104 share some pictures: lions that come out at night, ships on the sea, a god who feeds every creature.", "Some experts on Egypt see a real link. Others say that both simply belong to a common kind of praise. Nobody has shown a connection between the king and Moses."], cites: [aten-hymn, "ps|Ps 104:20-27"] } }
+      - { voice: jewish, teller: early-jewish, title: "A second temple, in Egypt", text: "Two hundred years after Josiah, Jewish soldiers lived on Elephantine, an island in the Nile. They had a temple to the LORD there, with sacrifices, though Josiah’s law allowed only one place. Their papers also name Anat, an old goddess of Canaan, joined to God’s name. When the temple was wrecked, they wrote to Jerusalem for help. They did not seem to expect anyone to be shocked.", cites: [elephantine-papyri], matters: "The reform had not reached everyone, or these Jews had left before it. Belief changed at different speeds in different places." }
+      - { voice: jewish, teller: rabbis, title: A king in a dream, text: "Josiah’s grandfather was King Manasseh, who had put the Asherah in the Temple. In the Talmud he appears to Rav Ashi, a teacher in Babylonia, in a dream, and shows that he knows the Law better. “Since you were so wise,” asks Rav Ashi, “what is the reason you engaged in idol worship?” Had you been there, says the king, you would have lifted the hem of your robe and run after me.", cites: ["2kgs|2 Kgs 21:1-7", "talmud-bavli|Sanhedrin 102b:2", "talmud-bavli|Sanhedrin 102b:4"], matters: "It is easy to look down on people of the past. The rabbis tell this story against themselves." }
+      - { voice: scholars, teller: scholars, title: The women who answered back, text: "The Bible keeps one voice from the other side. After Jerusalem fell, the prophet Jeremiah said that the worship of other gods had caused it. A crowd of men and women told him he was wrong. When they made offerings to the Queen of Heaven, they said, they had plenty of food. Since they had stopped, they had known only war and hunger.", cites: ["jer|Jer 44:2-6", "jer|Jer 44:15-19"], matters: "For them the reform was the cause of the disaster. Two groups looked at the same events and drew opposite lessons.", more: { about: "who won the argument", telling: ["The Book of Kings and the Book of Jeremiah take Josiah’s side. We know the women’s answer only because their opponent wrote it down.", "Israel Finkelstein and Neil Asher Silberman, an archaeologist and a historian, think that much of the Bible’s great story was first put together at Josiah’s court. If so, a large part of the Bible looks back on earlier centuries through his eyes."], cites: ["jer|Jer 44:15-19", finkelstein-silberman-2001] } }
+    brief:
+      - { teller: new-testament, text: "Josiah is only a name here, in the list of Jesus’ ancestors at the start of Matthew’s Gospel.", cites: ["matthew|Matt 1:10-11"] }
+      - { teller: quran, text: "The Qur’an does not mention Josiah. It tells how Abraham broke the idols of his own people.", cites: ["quran|Q 21:57-58"] }
+  - title: There is no other
+    text: "In 586 BCE the army of Babylon burns the Temple and takes many people away. When a city fell, most people thought that its god had lost. A prophet among the exiles says the opposite. The LORD is not beaten. He made the heavens, and he moves kings. He has called Cyrus, the king of Persia, who does not even know him, to set the exiles free. “I am the LORD, and there is none else, beside Me there is no God.”"
+    place: babylon
+    where: "Babylon, far to the east, where the exiles live"
+    cites: ["2kgs|2 Kgs 25:8-12", "isa|Isa 44:6", "isa|Isa 45:1-7", "isa|Isa 45:13"]
+    accounts:
+      - { voice: neighbors, teller: ugarit, title: Another god chose Cyrus too, text: "Cyrus took Babylon in 539 BCE. A clay cylinder from the city tells why. Marduk, the chief god of Babylon, was angry with its last king. He searched all the lands for a just ruler, took Cyrus by the hand and called him by name. Cyrus then sent the statues of many gods back to their homes.", cites: [cyrus-cylinder], matters: "Isaiah also says that God took Cyrus by the hand and called him by name. Two peoples told almost the same story, each about its own god." }
+      - { voice: jewish, teller: early-jewish, title: Abraham under the stars, works: [jubilees], text: "In Jubilees, Abraham sits up all night to watch the stars, and hopes to learn from them how much rain will fall. Then a thought comes to him. The stars are in God’s hand, so why ask them? “Thou alone art my God,” he prays. Earlier he had told his father that idols have no spirit in them. His father agreed, and asked him to keep quiet.", cites: ["jubilees|12:1-7", "jubilees|12:16-20"], matters: "This writer puts the great discovery at the very beginning, with the first ancestor. Nothing is left to be discovered in Babylon." }
+      - { voice: christian, teller: new-testament, title: “Every knee shall bow”, text: "Paul writes to Christians in Corinth, a Greek city. Many things are called gods, he says, but for us there is one God, the Father, and one Lord, Jesus Christ. In another letter he says that every knee will bow to Jesus. Those words come from this part of Isaiah, where every knee bows to God.", cites: ["1corinthians|1 Cor 8:4-6", "philippians|Phil 2:9-11", "isa|Isa 45:22-23"], matters: "Christians took the Bible’s strongest words about one God and included Jesus in them. They did not see that as adding a second god. Jews and Muslims have disagreed ever since." }
+      - { voice: jewish, teller: rabbis, title: God goes into exile, text: "How can God be the ruler of the world when his house is in ashes? Rabbi Shimon bar Yochai gives an answer full of love. Wherever Israel was driven out, God’s presence went along: to Egypt, and to Babylon. He proves it with a line from this same part of Isaiah. When they are freed, it will come back with them.", cites: ["talmud-bavli|Megillah 29a:4"], matters: "The Temple was not where God lived. He is found where his people are." }
+      - { voice: islamic, teller: quran, title: The same words to every prophet, text: "“There is no Allah save Me, so worship Me.” According to the Qur’an, God said this to every messenger he ever sent. Abraham learned it by looking up. A star, the moon and the sun each seemed to be his Lord, until it set. Then he turned to the one who had made them all.", cites: ["quran|Q 21:25", "quran|Q 6:74-79"], matters: "In this telling the prophet in Babylon says nothing new. He says what Noah, Abraham and Moses had said before him.", more: { about: "a short chapter that Muslims know by heart", telling: ["Chapter 112 of the Qur’an has only four short verses. God is one. He is the one whom everybody needs. “He begetteth not nor was begotten.” Nothing is like him.", "It leaves no room for a father of gods, for sons or for a wife. It also answers the Christian belief that Jesus is God’s Son."], cites: ["quran|Q 112:1-4"] } }
+      - { voice: scholars, teller: scholars, title: From “no other for you” to “no other”, theory: "A common view, with real opponents", text: "The Ten Commandments say, “Thou shalt have no other gods before Me.” That asks for loyalty. It does not say whether other gods exist. The prophet in Babylon says plainly that they do not. Many scholars see a step here, and think the loss of land and Temple caused it. A god who depends on one city could not have lived through that.", cites: ["exod|Exod 20:3", "isa|Isa 45:5", smith-2002], matters: "On this view defeat did not end Israel’s faith. It made it larger.", more: { about: "the scholar who disagreed", telling: ["Yehezkel Kaufmann, an Israeli scholar, spent his life on this question. He held that faith in one God began with Moses, and that no neighbor had anything like it.", "He was struck by what the Bible leaves out. It has no stories of gods who are born, marry and die. The prophets speak of idols as wood and stone, as if they had never understood what other peoples really believed. Israel’s idol worship, he thought, was only a thin leftover.", "Finds such as the jars in the desert have made that harder to hold. But his main question stands: how did this small people come to think so differently?"], cites: [kaufmann-1960, "isa|Isa 44:14-17"] } }
+retellings:
+  - voice: jewish
+    title: Always one, sometimes forgotten
+    same: "Israel’s ancestors knew God by more than one name, and many of them ran after other gods."
+    different: "God was one from the beginning. The names show different sides of him. The “gods” of Psalm 82 are judges, or Israel itself. Idols are a mistake that people fell into, and Abraham found the way back."
+    cites: ["exodus-rabbah|3:6", "talmud-bavli|Avodah Zarah 5a:15", "mishneh-torah|Idolatry 1:1-3"]
+  - voice: christian
+    title: One God, shown step by step
+    same: "There is one God, the God of Abraham and Moses, and the idols of the nations are nothing."
+    different: "God showed himself little by little, and most fully in Jesus. Christians say that this one God is Father, Son and Holy Spirit."
+    cites: ["hebrews|Heb 1:1-2", "1corinthians|1 Cor 8:4-6", "matthew|Matt 28:19"]
+  - voice: islamic
+    title: One message from the first day
+    same: "Abraham and Moses called people to one God, and Elijah spoke against Baal."
+    different: "Every nation was given a messenger, and all of them said the same. Nothing about God had to be worked out. When people worship many gods, they have turned away from what they were told."
+    cites: ["quran|Q 21:25", "quran|Q 16:36", "quran|Q 37:123-128"]
+  - voice: neighbors
+    from: Ugarit
+    title: A family of gods
+    same: "El is wise and kind, a creator and a father, and other heavenly beings stand around him."
+    different: "He has a wife and children, and they quarrel. He leaves the fighting and the rain to Baal."
+    cites: ["ugaritic-texts|KTU 1.4", "ugaritic-texts|the names of El"]
+  - voice: scholars
+    title: A belief with a history
+    same: "They read the same verses, and add the tablets, the jars and the seals."
+    different: "Many think that Israel first honored YHWH among other gods, then above them, and then alone. They agree on much less about when and how, and some think that the belief in one God was there from the start."
+    cites: [smith-2002, cross-1973, kaufmann-1960]
+compare:
+  texts:
+    - { voice: neighbors, from: Ugarit, name: "The tablets of Ugarit" }
+    - { voice: torah, name: "The Hebrew Bible" }
+    - { voice: christian, name: "The New Testament" }
+    - { voice: islamic, name: The Qur’an }
+  rows:
+    - label: Who El is
+      cells:
+        - { text: "The father of the gods, and king.", cites: ["ugaritic-texts|the names of El"] }
+        - { text: "A name for the God of Israel.", cites: ["gen|Gen 33:20"] }
+        - { text: "In Mark, Jesus prays with the word on the cross: “Eloi,” my God.", cites: ["mark|Mark 15:34"] }
+        - { text: "It does not use the name El. God is Allah.", cites: ["quran|Q 112:1-4"] }
+    - label: Other gods
+      cells:
+        - { text: "Many, in one family.", cites: ["ugaritic-texts|KTU 1.4"] }
+        - { text: "Israel may not have any. In Isaiah there are none.", cites: ["exod|Exod 20:3", "isa|Isa 45:5"] }
+        - { text: "“So-called” gods. For us there is one.", cites: ["1corinthians|1 Cor 8:4-6"] }
+        - { text: "Only names that people made up.", cites: ["quran|Q 53:23"] }
+    - label: Sons of God
+      cells:
+        - { text: "The gods themselves, El’s children.", cites: ["ugaritic-texts|KTU 1.65"] }
+        - { text: "Beings in heaven, in a few old passages.", cites: ["ps|Ps 82:6", "4qdeutj|Deut 32:8"] }
+        - { text: "Jesus is the Son.", cites: ["john|John 10:36"] }
+        - { text: "God has no children.", cites: ["quran|Q 112:1-4"] }
+    - label: Who sends the rain
+      cells:
+        - { text: "Baal, the rider of the clouds.", cites: ["ugaritic-texts|the names of Baal"] }
+        - { text: "The LORD, and not Baal.", cites: ["1kgs|1 Kgs 18:36-39", "1kgs|1 Kgs 18:45"] }
+        - { text: "God. It is his witness to every nation.", cites: ["acts|Acts 14:17"] }
+        - { text: "God, who gives life to dead earth.", cites: ["quran|Q 16:65"] }
+fuller:
+  teller: ugarit
+  voice: neighbors
+  from: Ugarit
+  title: "The poem of Baal, from start to finish"
+  intro: "This is the longest story we have from Ugarit. It fills six clay tablets, and parts are broken off. It shows how El and the other gods lived in the imagination of Israel’s neighbors. Several of its pictures come back in the Bible, where the LORD does what Baal does here."
+  parts:
+    - { title: "The Sea wants to be king", text: "El favors Yam, whose name means Sea, and lets a palace be built for him. Yam sends messengers to the council of the gods, and demands that Baal be handed over. El agrees. Baal does not.", cites: ["ugaritic-texts|the frightened council"] }
+    - { title: "Two clubs with names", text: "Baal is losing the fight. Kothar, the craftsman of the gods, makes two clubs and gives them magic names. With them the Sea is struck down. A cry goes up that Baal will be king.", cites: ["ugaritic-texts|KTU 1.2"] }
+    - { title: "A king without a house", text: "Every god has a house except Baal. Asherah speaks for him, and El says yes. Baal does not want any windows in the new palace. Later he changes his mind. When he thunders, they open.", cites: ["ugaritic-texts|KTU 1.4", "ugaritic-texts|Baal’s gifts"] }
+    - { title: "Death swallows him", text: "Baal invites Mot, whose name is Death, to accept him as king. Mot is insulted, and says that he will eat Baal piece by piece. Baal is afraid. Soon he is found dead. El sits down in the dust and mourns.", cites: ["ugaritic-texts|KTU 1.5"] }
+    - { title: "The empty throne", text: "Another god, Athtar, tries Baal’s chair and is too small for it. Anat, Baal’s sister, goes to look for him. She seizes Death, cuts him with a sword, burns him, grinds him and throws the rest to the birds.", cites: ["ugaritic-texts|KTU 1.6"] }
+    - { title: "Baal lives", text: "El dreams that Baal is alive, and he is. But Death comes back as well. The two fight until neither can win. Then the sun goddess warns Death that El has taken Baal’s side. Death gives up, and Baal is king. Nobody says for how long.", cites: ["ugaritic-texts|KTU 1.6"] }
+debates:
+  - question: "Did Israel once worship many gods?"
+    short: "The Bible itself says that many people did. The argument is about whether that was a lapse or the way things had always been."
+    sides:
+      - { voice: torah, title: "Yes, and it was a betrayal", text: "Israel knew better, says the Book of Kings. They had promised to serve the LORD alone, and they followed the gods of the nations around them.", cites: ["2kgs|2 Kgs 17:7-12"] }
+      - { voice: scholars, teller: scholars, title: "Yes, and at first it was normal", text: "Smith and many others think the early Israelites were largely people of Canaan, with the gods of Canaan. The rule of one God came later. The Book of Kings then judged the past by a law which that past had not known.", cites: [smith-2002, kuntillet-ajrud] }
+      - { voice: scholars, teller: scholars, title: "Not very much", text: "Kaufmann held that the belief in one God is as old as Israel. Tigay’s count of names points the same way. If people had loved other gods, more of them would have named their children after those gods.", cites: [kaufmann-1960, tigay-1986] }
+  - question: "What was “his asherah”?"
+    short: "The same few words on the jars and in a tomb can mean a goddess, an object or both."
+    sides:
+      - { voice: scholars, teller: scholars, title: "God’s wife", text: "In older texts Asherah is the wife of El. If El and the LORD became one, she may have stayed beside him. Dever thinks that many families in the villages honored her, whatever the priests said.", cites: [dever-2005, "ugaritic-texts|KTU 1.4"] }
+      - { voice: scholars, teller: scholars, title: "A holy object", text: "The word “his” fits a thing better than a person. The blessing would then mean: by the LORD, and by the sacred pole in his shrine.", cites: [kuntillet-ajrud, "2kgs|2 Kgs 23:6"] }
+      - { voice: jewish, teller: rabbis, title: "A tree that people worship", text: "The Mishnah, the first great collection of rabbinic law, describes an asherah as a tree. It may have been planted for worship, or trimmed for it. There is no goddess in the definition.", cites: ["mishnah|Avodah Zarah 3:7"] }
+  - question: "What changed: God, or what people knew?"
+    short: "Historians describe beliefs. Believers speak about God himself. The two can disagree, but they do not always answer the same question."
+    sides:
+      - { voice: jewish, teller: rabbis, title: "People forgot, and remembered", text: "Maimonides puts the truth at the beginning. The history of religion is then a long loss, and Abraham starts the way back.", cites: ["mishneh-torah|Idolatry 1:1-3"] }
+      - { voice: christian, teller: new-testament, title: "God showed more over time", text: "The Letter to the Hebrews says that God spoke in many ways, and at last through his Son. A growing knowledge is what one would expect from a God who teaches.", cites: ["hebrews|Heb 1:1-2"] }
+      - { voice: islamic, teller: quran, title: "Neither one", text: "God is always the same, and so is his message. The prophets repeat it because people keep adding to it.", cites: ["quran|Q 21:25"] }
+      - { voice: scholars, teller: scholars, title: "The belief has a history", text: "Texts and finds show ideas that differ from one age to the next. That is a fact about people. It does not prove that God is one, and it does not disprove it.", cites: [smith-2002, "4qdeutj|Deut 32:8"] }
+remember:
+  - "At Ugarit, El was the father of many gods. In Hebrew the same word became a name for the one God of Israel."
+  - "The Bible fights Baal and Asherah, and never says a word against El."
+  - "The clearest “there is no other God” in the Hebrew Bible comes from the exile, when the Temple was in ruins. Jews, Christians and Muslims say it had always been true."
+check:
+  - { q: "What does God tell Moses about his names?", a: "He appeared to Abraham, Isaac and Jacob as El Shaddai. By the name YHWH he had not made himself known to them." }
+  - { q: "What is different in the Dead Sea Scroll of Deuteronomy 32?", a: "The nations are divided by the number of “the sons of God.” The later Hebrew text says “the children of Israel.”" }
+  - { q: "Why is the asherah at Kuntillet Ajrud hard to explain?", a: "The words could mean a goddess beside God, or a holy pole or tree in his shrine. Scholars still argue about it." }
+next: "Persia lets the exiles go home, and they build the Temple again. Next comes a Greek king who wants to put another god in it."

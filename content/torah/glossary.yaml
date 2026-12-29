@@ -300,3 +300,11 @@
 - { term: "Hiel", match: ["Hiel"], hebrew: "חִיאֵל", text: "In the Bible, the man who built Jericho again in the time of King Ahab, and lost his sons." }
 - { term: "Dura-Europos", match: ["Dura-Europos"], text: "A Roman border town in Syria, destroyed about 256 CE. The walls of its synagogue were covered with painted Bible scenes." }
 - { term: "Shalmaneser", match: ["Shalmaneser"], text: "Shalmaneser III, king of Assyria in the middle of the 800s BCE. He fought Ahab of Israel in 853 BCE." }
+- { term: "Judah Maccabee", match: ["Judah Maccabee"], text: "The leader of the Jewish fighters against King Antiochus the Fourth in the 160s BCE. Greek books call him Judas Maccabeus." }
+- { term: "Mattathias", match: ["Mattathias"], text: "An old priest from the village of Modin. He and his five sons began the revolt against King Antiochus the Fourth." }
+- { term: "Menelaus", match: ["Menelaus"], text: "A man who bought the office of high priest in Jerusalem from a Greek king, about 172 BCE." }
+- { term: "Polybius", match: ["Polybius"], text: "A Greek historian of the 2nd century BCE, who described how Rome came to power." }
+- { term: "Mot", match: ["Mot"], text: "The god of death in the stories of Ugarit. His name simply means death." }
+- { term: "Anat", match: ["Anat"], text: "A fierce goddess of Ugarit and Canaan, and the sister of Baal." }
+- { term: "Elohim", match: ["Elohim"], hebrew: "אֱלֹהִים", text: "The common Hebrew word for God. The same word can also mean gods." }
+- { term: "Maimonides", match: ["Maimonides"], text: "A Jewish teacher, judge and doctor who lived in Egypt and died in 1204 CE. He wrote a famous code of Jewish law." }

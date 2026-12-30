@@ -770,6 +770,11 @@
   also: [pilate, washing his hands, washed his hands of it]
   text: "The Roman governor of Judea from about 26 to 36 CE. He ordered the crucifixion of Jesus. In Matthew’s Gospel he washes his hands before the crowd to say that it is not his fault. Jewish writers of the time call him cruel. A stone with his name was found in Caesarea in 1961."
   cites: ["matthew|Matt 27:22-26", "pilate-stone", "josephus-antiquities|18.3.1"]
+- term: Miriam
+  kind: person
+  also: [miriam the prophet, song of miriam, sister of moses]
+  text: "The sister of Moses and Aaron, and the first woman whom the Bible calls a prophet. She leads the women in song after Israel crosses the sea. Later she asks whether God has spoken only through Moses, and is struck with a skin disease. Phyllis Trible, a Bible scholar who taught at Union Theological Seminary in New York, argues that the long song at the sea was first Miriam’s. The prophet Micah, she adds, remembers her as the equal of her brothers."
+  cites: ["exod|Exod 15:20-21", "num|Num 12:1-15", "micah|Mic 6:4", "jwa|Miriam: Bible"]
 - term: Mary Magdalene
   kind: person
   also: [magdalene, mary of magdala]

@@ -242,6 +242,12 @@ debates:
     sides:
       - { voice: jewish, teller: early-jewish, title: "His sister", text: "Jubilees names her Awan. Adam and Eve had daughters too, and there was no one else.", cites: ["jubilees|4:7-9", "gen|Gen 5:4"] }
       - { voice: scholars, teller: scholars, title: "A woman from another story", text: "Cain fears strangers, marries, and builds a city. That fits a tale in which the world already had many people. It was set here later.", cites: ["gen|Gen 4:14-17", "jewish-encyclopedia|Cain"] }
+  - question: "Why does the Qur’an tell of Cain and Abel without their names?"
+    short: "Probably because its first hearers knew the story already, two scholars of the Qur’an argue. The Qur’an, the holy book of Islam, speaks of “the two sons of Adam” and never names Cain and Abel, the brothers in Genesis. For Muslims it is God’s own speech, which confirms what earlier prophets were given. The scholars add that people in Arabia in the 600s CE had heard the Bible’s stories told."
+    sides:
+      - { voice: islamic, teller: quran, title: "God confirms what he sent before", text: "The Qur’an says that God sent it down “confirming whatever Scripture was before it,” and as a watcher over it. It tells the story for its lesson, and the lesson does not need the names.", cites: ["quran|Q 5:48", "quran|Q 5:27-32"] }
+      - { voice: scholars, teller: scholars, title: "The hearers knew their Bible", text: "Gabriel Said Reynolds is a scholar of Islam at the University of Notre Dame, in the United States. He writes that the Qur’an “depends heavily on its audience’s knowledge of the Bible.” About a quarter of its verses tell of prophets and other people known from Jewish and Christian tradition. He does not think that it borrows from any one book. It grew, he says, where these stories were told and discussed.", cites: ["reynolds-2018|Introduction"] }
+      - { voice: scholars, teller: scholars, title: "An answer spoken aloud", text: "Angelika Neuwirth is a scholar of the Qur’an at the Free University of Berlin. She reads it as speech that was first given aloud. Its listeners, she writes, knew the Bible’s stories and what later Jews and Christians said about them. She compares it less to the Bible than to the Talmud and the early church writers, who were explaining scripture in the same centuries.", cites: ["neuwirth-2010|pp. 142–143"] }
 retellings:
   - voice: jewish
     title: A quarrel about everything

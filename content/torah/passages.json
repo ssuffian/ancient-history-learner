@@ -32581,6 +32581,26 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 16:4-6": {
+  "lines": [
+   {
+    "n": "16:4",
+    "text": "And he went in unto Hagar, and she conceived; and when she saw that she had conceived, her mistress was despised in her eyes.",
+    "original": "וַיָּבֹ֥א אֶל־הָגָ֖ר וַתַּ֑הַר וַתֵּ֙רֶא֙ כִּ֣י הָרָ֔תָה וַתֵּקַ֥ל גְּבִרְתָּ֖הּ בְּעֵינֶֽיהָ׃"
+   },
+   {
+    "n": "16:5",
+    "text": "And Sarai said unto Abram: ‘My wrong be upon thee: I gave my handmaid into thy bosom; and when she saw that she had conceived, I was despised in her eyes: the LORD judge between me and thee.’",
+    "original": "וַתֹּ֨אמֶר שָׂרַ֣י אֶל־אַבְרָם֮ חֲמָסִ֣י עָלֶ֒יךָ֒ אָנֹכִ֗י נָתַ֤תִּי שִׁפְחָתִי֙ בְּחֵיקֶ֔ךָ וַתֵּ֙רֶא֙ כִּ֣י הָרָ֔תָה וָאֵקַ֖ל בְּעֵינֶ֑יהָ יִשְׁפֹּ֥ט יְהֹוָ֖ה בֵּינִ֥י וּבֵינֶֽיׄךָ׃"
+   },
+   {
+    "n": "16:6",
+    "text": "But Abram said unto Sarai: ‘Behold, thy maid is in thy hand; do to her that which is good in thine eyes.’ And Sarai dealt harshly with her, and she fled from her face.",
+    "original": "וַיֹּ֨אמֶר אַבְרָ֜ם אֶל־שָׂרַ֗י הִנֵּ֤ה שִׁפְחָתֵךְ֙ בְּיָדֵ֔ךְ עֲשִׂי־לָ֖הּ הַטּ֣וֹב בְּעֵינָ֑יִךְ וַתְּעַנֶּ֣הָ שָׂרַ֔י וַתִּבְרַ֖ח מִפָּנֶֽיהָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 16:6": {
   "lines": [
    {
@@ -52759,6 +52779,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "isa|Isa 7:14": {
+  "lines": [
+   {
+    "n": "7:14",
+    "text": "Therefore the Lord Himself shall give you a sign: behold, the young woman shall conceive, and bear a son, and shall call his name Immanuel.",
+    "original": "לָ֠כֵ֠ן יִתֵּ֨ן אֲדֹנָ֥י ה֛וּא לָכֶ֖ם א֑וֹת הִנֵּ֣ה הָעַלְמָ֗ה הָרָה֙ וְיֹלֶ֣דֶת בֵּ֔ן וְקָרָ֥את שְׁמ֖וֹ עִמָּ֥נוּ אֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "isa|Isa 8:19": {
   "lines": [
    {
@@ -61029,6 +61059,19 @@
    {
     "n": "1:21",
     "text": "She shall give birth to a son. You shall call his name Jesus, for it is he who shall save his people from their sins.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 1:22-23": {
+  "lines": [
+   {
+    "n": "1:22",
+    "text": "Now all this has happened, that it might be fulfilled which was spoken by the Lord through the prophet, saying,"
+   },
+   {
+    "n": "1:23",
+    "text": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel”; which is, being interpreted, “God with us.”"
    }
   ],
   "edition": "World English Bible (public domain)."

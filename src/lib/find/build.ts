@@ -99,6 +99,7 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
   for (const n of torah.neighbors) add({ kind: "People", name: n.name, text: n.line, rank: RANK.note, link: { label: "Israel’s neighbors", href: `/neighbors#${n.id}` }, weight: 14 });
   for (const t of torah.map?.territories ?? []) add({ kind: t.kind === "people" ? "People" : "Kingdom", name: t.name, text: t.text, rank: RANK.note, cites: t.cites, link: { label: "Who they were, and where", href: `/places#about=${t.id}` }, weight: 13 });
   for (const p of torah.places) add({ kind: "Place", name: p.name, text: p.note, rank: RANK.note, cites: p.cites, weight: 8 });
+  if (torah.authors) add({ kind: "Question", name: "Who wrote the Torah?", match: ["Documentary Hypothesis", "JEDP", "Wellhausen"], also: ["who wrote the bible", "authors of the Torah", "Moses wrote the Torah", "Yahwist", "Elohist", "Priestly source", "Deuteronomist"], text: "Jewish and Christian tradition says Moses. Most scholars think that several writers did, over hundreds of years. They call them J, E, D and P.", rank: RANK.card, cites: torah.authors.views[0].cites, href: "/authors", weight: 50 });
   for (const w of torah.works) add({ kind: "Ancient text", name: w.name, text: [`${w.who}. ${w.when}.`, w.about[0]].join(" "), rank: RANK.tagline, cites: w.cites, weight: 9 });
 
   // Stories, questions and readings keep their own entry, even when a name is shared.

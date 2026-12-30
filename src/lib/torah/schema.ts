@@ -276,6 +276,16 @@ export const Question = z.object({
 });
 export type Question = z.infer<typeof Question>;
 
+/** The page “Who wrote the Torah?”. */
+export const Authors = z.object({
+  writers: z.array(z.object({ id: z.string(), /** What scholars call this writer. */ letter: z.string().optional(), name: z.string(), sign: z.string(), where: z.string(), who: z.string(), when: z.string(), sure: z.string(), cites: Cites })).min(1),
+  name: z.array(Sourced).min(1),
+  clues: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).min(1),
+  examples: z.array(z.object({ title: z.string(), /** Our full story about it. */ story: z.string().optional(), writers: z.array(z.string()).min(1), text: z.string(), cites: Cites })).min(1),
+  views: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).min(1),
+});
+export type Authors = z.infer<typeof Authors>;
+
 export const Teller = z.object({
   voice: VoiceEnum,
   texts: z.string(),
@@ -452,6 +462,7 @@ export interface Torah {
   also?: Record<string, string[]>;
   timeline?: Timeline;
   writings?: Writing[];
+  authors?: Authors;
   followers?: Follower[];
   rabbis?: Follower[];
   companions?: Follower[];

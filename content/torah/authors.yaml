@@ -1,0 +1,121 @@
+# The page “Who wrote the Torah?” (/authors).
+# writers: the writers that scholars think they can find. `letter` is the scholars' name for one.
+# examples: places in the Torah where the reader can see it. clues: how scholars tell them apart. views: who disagrees.
+writers:
+  - id: lord
+    letter: J
+    name: The LORD’s writer
+    sign: "Calls God by his personal name from the start. It is spelled YHWH in Hebrew, and English Bibles print it as “the LORD.” Here God is close to people. He walks in the garden and is sorry that he made human beings."
+    where: "Adam and Eve in the garden, one half of the flood story, and many stories about Abraham and Jacob."
+    who: "Unknown. Many of the stories are set in the south, around Hebron, so scholars often guess a writer in the kingdom of Judah. The letter J comes from the German spelling of the name, Jahwe."
+    when: "Much disputed. Guesses run from about 950 to 500 BCE."
+    sure: "Debated. Most scholars agree that these stories did not come from the priests. Many doubt that one person wrote them all."
+    cites: ["gen|Gen 3:8", "gen|Gen 6:5-8", friedman-1987]
+  - id: elohim
+    letter: E
+    name: The second storyteller
+    sign: "Tells stories much like the first writer’s, but calls God “Elohim,” the ordinary Hebrew word for God. The letter E comes from that word. God often speaks through dreams and angels."
+    where: "Abraham in the city of Gerar, and much of the story in which Abraham almost sacrifices Isaac."
+    who: "Unknown. Often thought to come from the northern kingdom of Israel. The American scholar Richard Friedman suggests priests from Shiloh, an old holy place in the north."
+    when: "If this writer existed, perhaps about 850 to 720 BCE."
+    sure: "The weakest case of the four. Many scholars today doubt that there was a separate book by this writer."
+    cites: ["gen|Gen 20:3-6", "gen|Gen 22:1-12", friedman-1987, van-seters-2015]
+  - id: priests
+    letter: P
+    name: The priests
+    sign: "Likes order: dates, ages, measurements, family lists and exact rules. God is mighty and far away. He speaks, and it happens."
+    where: "The seven days of creation, the other half of the flood story, the plans for the holy tent, and most of Leviticus."
+    who: "Priests, or people close to them, probably from Jerusalem. There may have been several, over a long time."
+    when: "Usually put at about 600 to 400 BCE, around the exile in Babylon and after it. Some scholars say earlier."
+    sure: "Widely accepted. This is the writing that scholars find easiest to pick out."
+    cites: ["gen|Gen 1:1-5", "gen|Gen 6:14-16", "lev|Lev 1:1-9", schmid-2021]
+  - id: deuteronomy
+    letter: D
+    name: The writer of Deuteronomy
+    sign: "Writes long speeches in which Moses tells the people to love God, remember, and obey. Sacrifices may be offered at one place only."
+    where: "Almost all of Deuteronomy, the fifth book, and hardly anything before it."
+    who: "Unknown. Perhaps scribes or priests at the court in Jerusalem. The second book of Kings says that a lost scroll of the law was found in the Temple in 622 BCE, under King Josiah. Many scholars think it was an early form of this book. Friedman suggests that the prophet Jeremiah wrote it, or his scribe Baruch."
+    when: "The main part is usually put at about 700 to 600 BCE. More was added later."
+    sure: "Widely accepted as a separate work, though probably not by one person."
+    cites: ["deut|Deut 6:4-9", "deut|Deut 12:13-14", "2kgs|2 Kgs 22:8-13", friedman-1987]
+  - id: holiness
+    letter: H
+    name: The holiness writer
+    sign: "Asks all the people to be holy, and not only the priests. Many of the rules end with “I am the LORD.” Here is “love your neighbor as yourself.”"
+    where: "Leviticus 17–26, and perhaps a few other passages."
+    who: "Also priests. Scholars argue about whether they wrote before the other priests or after them."
+    when: "Perhaps about 700 to 500 BCE."
+    sure: "Many scholars see a separate group of laws here. Its date is debated."
+    cites: ["lev|Lev 19:1-2", "lev|Lev 19:18"]
+  - id: older
+    name: Older songs and laws
+    sign: "Some pieces seem older than the writing around them, or stand apart from it. The later writers seem to have copied them in."
+    where: "The song that Israel sings after crossing the sea, and a set of laws in Exodus 21–23 about oxen, debts and injuries."
+    who: "Unknown. Songs may have been sung for a long time before anybody wrote them down. Some of the laws are close to older laws from Babylonia, in today’s Iraq."
+    when: "Some may be older than all the writers above."
+    sure: "Many scholars agree that there are older pieces. How old they are is debated."
+    cites: ["exod|Exod 15:1-5", "exod|Exod 21:28-32"]
+  - id: editors
+    name: The editors
+    sign: "Somebody joined all of this into one work. They often kept two versions of a story and did not choose between them."
+    where: "You can see their work where two versions meet, as in the flood story."
+    who: "Unknown, and probably more than one. Friedman suggests Ezra, a priest who brought a book of the law from Babylon to Jerusalem."
+    when: "Many scholars say about 450 to 350 BCE, when Persia ruled the land."
+    sure: "Everyone who finds several writers agrees that somebody joined them. How it was done is debated."
+    cites: ["ezra|Ezra 7:6", "neh|Neh 8:1-3", friedman-1987]
+name:
+  - text: "Not by itself. In the first writer’s stories, people use the name YHWH, “the LORD,” from the earliest times. The priests’ account does not. There God tells Moses that Abraham, Isaac and Jacob did not know him by that name."
+    cites: ["gen|Gen 4:26", "exod|Exod 6:2-3"]
+  - text: "So in Genesis the name is a useful clue. After God tells Moses the name, in Exodus, the priests use it all the time. From there on, scholars need other clues."
+    cites: ["exod|Exod 6:2-8", "lev|Lev 1:1-2"]
+clues:
+  - title: Something happens twice
+    text: "Twice, Abraham tells a foreign king that his wife Sarah is his sister. The first time the king is Pharaoh, and the second time it is Abimelech. Later, his son Isaac does the same."
+    cites: ["gen|Gen 12:10-20", "gen|Gen 20:1-7", "gen|Gen 26:6-11"]
+  - title: The details do not match
+    text: "In one verse of the flood story, Noah takes two of every animal. In another he takes seven pairs of some kinds."
+    cites: ["gen|Gen 6:19-20", "gen|Gen 7:2-3"]
+  - title: The reasons do not match
+    text: "The Ten Commandments appear twice. Both say to rest on the Sabbath, the seventh day. Exodus says it is because God rested after making the world. Deuteronomy says it is because Israel had been a slave in Egypt."
+    cites: ["exod|Exod 20:8-11", "deut|Deut 5:12-15"]
+  - title: The style changes
+    text: "A lively story stops, and a list of names and ages begins. Then the story picks up where it left off."
+    cites: ["gen|Gen 4:25-26", "gen|Gen 5:1-8"]
+  - title: The text looks back
+    text: "Deuteronomy describes the death of Moses and says that nobody knows his grave “to this day.” That sounds like someone writing much later."
+    cites: ["deut|Deut 34:5-8"]
+examples:
+  - title: The making of the world
+    writers: [priests, lord]
+    text: "Genesis opens with two accounts. In the first, God makes the world in six days, in a careful order, and rests on the seventh. People come last, men and women together. In the second, God forms a man from soil, then plants a garden, then makes animals, and last a woman."
+    cites: ["gen|Gen 1:26-27", "gen|Gen 2:7-9", "gen|Gen 2:18-22"]
+  - title: The flood
+    story: the-flood
+    writers: [lord, priests]
+    text: "Two accounts are cut up and joined into one. On our flood page you can read each one alone."
+    cites: ["gen|Gen 7:1-5", "gen|Gen 6:13-22"]
+  - title: Joseph is sold
+    writers: [lord, elohim]
+    text: "Joseph’s brothers throw him into a pit. In some verses Judah has the idea to sell him, and the buyers are Ishmaelites. In others Reuben wants to save him, and traders from Midian take him. Many scholars see two versions here. Others read it as one story."
+    cites: ["gen|Gen 37:21-22", "gen|Gen 37:25-28", "gen|Gen 37:36"]
+  - title: Israel crosses the sea
+    story: out-of-egypt
+    writers: [lord, priests]
+    text: "In one version, a strong wind blows all night and drives the sea back. In the other, Moses holds out his hand and the water stands like a wall on both sides."
+    cites: ["exod|Exod 14:21-22", "exod|Exod 14:26-29"]
+views:
+  - title: "Moses wrote it"
+    text: "This is the older view, and many Jews and Christians still hold it. The Torah says that Moses wrote down some of its laws and gave them to the priests. Jewish tradition says that he wrote all five books as God told him. The rabbis of the Talmud discussed one problem: how could he describe his own death? One answer was that Joshua, who led Israel after him, wrote the last eight verses."
+    cites: ["exod|Exod 24:4", "deut|Deut 31:9", "talmud-bavli|Bava Batra 15a"]
+  - title: "God gave it to Moses, and it was later changed"
+    text: "Muslims believe that God gave Moses a holy book called the Tawrat. Many Muslim scholars have taught that the Torah we have today is not exactly that book, because people changed its words or its meaning."
+    cites: ["quran|Q 5:44", "quran|Q 2:75"]
+  - title: "Four books were joined together"
+    text: "This view became famous through Julius Wellhausen, a German scholar, in 1878. J, E, D and P were each a complete work once, and editors joined them. Some scholars still defend it, among them Richard Friedman and Joel Baden in the United States."
+    cites: [wellhausen-1885, friedman-1987, baden-2012]
+  - title: "It grew piece by piece"
+    text: "Many scholars, above all in Europe, now see only two large parts that are clear: the priests’ writing and Deuteronomy. The rest, they say, began as separate groups of stories. One was about Abraham’s family, and another was about Moses. Writers joined them and added to them over centuries."
+    cites: [schmid-2021]
+  - title: "It is more of a unity than that"
+    text: "Some scholars think that the repeats are there on purpose. Gordon Wenham argued that the flood story is one careful design, in which the second half mirrors the first."
+    cites: [wenham-1978]

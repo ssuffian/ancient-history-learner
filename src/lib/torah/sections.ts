@@ -13,8 +13,8 @@ export const SECTIONS: Section[] = [
     { label: "Rabbis", href: "/rabbis" }, { label: "Followers of Jesus", href: "/followers" }, { label: "Muhammad’s companions", href: "/companions" },
   ] },
   { label: "Questions", href: "/questions" },
-  { label: "Glossary", href: "/glossary", tabsLabel: "Words, names or voices", tabs: [
-    { label: "Words", href: "/glossary" }, { label: "Names", href: "/names" }, { label: "The six voices", href: "/tellers" },
+  { label: "Glossary", href: "/glossary", tabsLabel: "Words, names, tellers or authors", tabs: [
+    { label: "Words", href: "/glossary" }, { label: "Names", href: "/names" }, { label: "Who tells the stories", href: "/tellers" }, { label: "Who wrote the Torah", href: "/authors" },
   ] },
 ];
 

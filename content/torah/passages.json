@@ -20143,6 +20143,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 34:5-8": {
+  "lines": [
+   {
+    "n": "34:5",
+    "text": "So Moses the servant of the LORD died there in the land of Moab, according to the word of the LORD.",
+    "original": "וַיָּ֨מׇת שָׁ֜ם מֹשֶׁ֧ה עֶבֶד־יְהֹוָ֛ה בְּאֶ֥רֶץ מוֹאָ֖ב עַל־פִּ֥י יְהֹוָֽה׃"
+   },
+   {
+    "n": "34:6",
+    "text": "And he was buried in the valley in the land of Moab over against Beth-peor; and no man knoweth of his sepulchre unto this day.",
+    "original": "וַיִּקְבֹּ֨ר אֹת֤וֹ בַגַּי֙ בְּאֶ֣רֶץ מוֹאָ֔ב מ֖וּל בֵּ֣ית פְּע֑וֹר וְלֹא־יָדַ֥ע אִישׁ֙ אֶת־קְבֻ֣רָת֔וֹ עַ֖ד הַיּ֥וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "34:7",
+    "text": "And Moses was a hundred and twenty years old when he died: his eye was not dim, nor his natural force abated.",
+    "original": "וּמֹשֶׁ֗ה בֶּן־מֵאָ֧ה וְעֶשְׂרִ֛ים שָׁנָ֖ה בְּמֹת֑וֹ לֹא־כָהֲתָ֥ה עֵינ֖וֹ וְלֹא־נָ֥ס לֵחֹֽה׃"
+   },
+   {
+    "n": "34:8",
+    "text": "And the children of Israel wept for Moses in the plains of Moab thirty days; so the days of weeping in the mourning for Moses were ended.",
+    "original": "וַיִּבְכּוּ֩ בְנֵ֨י יִשְׂרָאֵ֧ל אֶת־מֹשֶׁ֛ה בְּעַֽרְבֹ֥ת מוֹאָ֖ב שְׁלֹשִׁ֣ים י֑וֹם וַֽיִּתְּמ֔וּ יְמֵ֥י בְכִ֖י אֵ֥בֶל מֹשֶֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 34:7-12": {
   "lines": [
    {
@@ -22703,6 +22728,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "exod|Exod 14:26-29": {
+  "lines": [
+   {
+    "n": "14:26",
+    "text": "And the LORD said unto Moses: ‘Stretch out thy hand over the sea, that the waters may come back upon the Egyptians, upon their chariots, and upon their horsemen.’",
+    "original": "וַיֹּ֤אמֶר יְהֹוָה֙ אֶל־מֹשֶׁ֔ה נְטֵ֥ה אֶת־יָדְךָ֖ עַל־הַיָּ֑ם וְיָשֻׁ֤בוּ הַמַּ֙יִם֙ עַל־מִצְרַ֔יִם עַל־רִכְבּ֖וֹ וְעַל־פָּרָשָֽׁיו׃"
+   },
+   {
+    "n": "14:27",
+    "text": "And Moses stretched forth his hand over the sea, and the sea returned to its strength when the morning appeared; and the Egyptians fled against it; and the LORD overthrew the Egyptians in the midst of the sea.",
+    "original": "וַיֵּט֩ מֹשֶׁ֨ה אֶת־יָד֜וֹ עַל־הַיָּ֗ם וַיָּ֨שׇׁב הַיָּ֜ם לִפְנ֥וֹת בֹּ֙קֶר֙ לְאֵ֣יתָנ֔וֹ וּמִצְרַ֖יִם נָסִ֣ים לִקְרָאת֑וֹ וַיְנַעֵ֧ר יְהֹוָ֛ה אֶת־מִצְרַ֖יִם בְּת֥וֹךְ הַיָּֽם׃"
+   },
+   {
+    "n": "14:28",
+    "text": "And the waters returned, and covered the chariots, and the horsemen, even all the host of Pharaoh that went in after them into the sea; there remained not so much as one of them.",
+    "original": "וַיָּשֻׁ֣בוּ הַמַּ֗יִם וַיְכַסּ֤וּ אֶת־הָרֶ֙כֶב֙ וְאֶת־הַפָּ֣רָשִׁ֔ים לְכֹל֙ חֵ֣יל פַּרְעֹ֔ה הַבָּאִ֥ים אַחֲרֵיהֶ֖ם בַּיָּ֑ם לֹֽא־נִשְׁאַ֥ר בָּהֶ֖ם עַד־אֶחָֽד׃"
+   },
+   {
+    "n": "14:29",
+    "text": "But the children of Israel walked upon dry land in the midst of the sea; and the waters were a wall unto them on their right hand, and on their left.",
+    "original": "וּבְנֵ֧י יִשְׂרָאֵ֛ל הָלְכ֥וּ בַיַּבָּשָׁ֖ה בְּת֣וֹךְ הַיָּ֑ם וְהַמַּ֤יִם לָהֶם֙ חֹמָ֔ה מִֽימִינָ֖ם וּמִשְּׂמֹאלָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "exod|Exod 14:27": {
   "lines": [
    {
@@ -23049,6 +23099,36 @@
     "n": "15:21",
     "text": "And Miriam sang unto them: Sing ye to the LORD, for He is highly exalted: The horse and his rider hath He thrown into the sea.",
     "original": "וַתַּ֥עַן לָהֶ֖ם מִרְיָ֑ם שִׁ֤ירוּ לַֽיהֹוָה֙ כִּֽי־גָאֹ֣ה גָּאָ֔ה ס֥וּס וְרֹכְב֖וֹ רָמָ֥ה בַיָּֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "exod|Exod 15:1-5": {
+  "lines": [
+   {
+    "n": "15:1",
+    "text": "Then sang Moses and the children of Israel this song unto the LORD, and spoke, saying: I will sing unto the LORD, for He is highly exalted; The horse and his rider hath He thrown into the sea.",
+    "original": "אָ֣ז יָשִֽׁיר־מֹשֶׁה֩ וּבְנֵ֨י יִשְׂרָאֵ֜ל אֶת־הַשִּׁירָ֤ה הַזֹּאת֙ לַֽיהֹוָ֔ה וַיֹּאמְר֖וּ לֵאמֹ֑ר אָשִׁ֤ירָה לַֽיהֹוָה֙ כִּֽי־גָאֹ֣ה גָּאָ֔ה ס֥וּס וְרֹכְב֖וֹ רָמָ֥ה בַיָּֽם׃"
+   },
+   {
+    "n": "15:2",
+    "text": "The LORD is my strength and song, And He is become my salvation; This is my God, and I will glorify Him; My father’s God, and I will exalt Him.",
+    "original": "עׇזִּ֤י וְזִמְרָת֙ יָ֔הּ וַֽיְהִי־לִ֖י לִֽישׁוּעָ֑ה זֶ֤ה אֵלִי֙ וְאַנְוֵ֔הוּ אֱלֹהֵ֥י אָבִ֖י וַאֲרֹמְמֶֽנְהוּ׃"
+   },
+   {
+    "n": "15:3",
+    "text": "The LORD is a man of war, The LORD is His name.",
+    "original": "יְהֹוָ֖ה אִ֣ישׁ מִלְחָמָ֑ה יְהֹוָ֖ה שְׁמֽוֹ׃"
+   },
+   {
+    "n": "15:4",
+    "text": "Pharaoh’s chariots and his host hath He cast into the sea, And his chosen captains are sunk in the Red Sea.",
+    "original": "מַרְכְּבֹ֥ת פַּרְעֹ֛ה וְחֵיל֖וֹ יָרָ֣ה בַיָּ֑ם וּמִבְחַ֥ר שָֽׁלִשָׁ֖יו טֻבְּע֥וּ בְיַם־סֽוּף׃"
+   },
+   {
+    "n": "15:5",
+    "text": "The deeps cover them— They went down into the depths like a stone.",
+    "original": "תְּהֹמֹ֖ת יְכַסְיֻ֑מוּ יָרְד֥וּ בִמְצוֹלֹ֖ת כְּמוֹ־אָֽבֶן׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -24383,6 +24463,36 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "exod|Exod 21:28-32": {
+  "lines": [
+   {
+    "n": "21:28",
+    "text": "And if an ox gore a man or a woman, that they die, the ox shall be surely stoned, and its flesh shall not be eaten; but the owner of the ox shall be quit.",
+    "original": "וְכִֽי־יִגַּ֨ח שׁ֥וֹר אֶת־אִ֛ישׁ א֥וֹ אֶת־אִשָּׁ֖ה וָמֵ֑ת סָק֨וֹל יִסָּקֵ֜ל הַשּׁ֗וֹר וְלֹ֤א יֵאָכֵל֙ אֶת־בְּשָׂר֔וֹ וּבַ֥עַל הַשּׁ֖וֹר נָקִֽי׃"
+   },
+   {
+    "n": "21:29",
+    "text": "But if the ox was wont to gore in time past, and warning hath been given to its owner, and he hath not kept it in, but it hath killed a man or a woman; the ox shall be stoned, and its owner also shall be put to death.",
+    "original": "וְאִ֡ם שׁוֹר֩ נַגָּ֨ח ה֜וּא מִתְּמֹ֣ל שִׁלְשֹׁ֗ם וְהוּעַ֤ד בִּבְעָלָיו֙ וְלֹ֣א יִשְׁמְרֶ֔נּוּ וְהֵמִ֥ית אִ֖ישׁ א֣וֹ אִשָּׁ֑ה הַשּׁוֹר֙ יִסָּקֵ֔ל וְגַם־בְּעָלָ֖יו יוּמָֽת׃"
+   },
+   {
+    "n": "21:30",
+    "text": "If there be laid on him a ransom, then he shall give for the redemption of his life whatsoever is laid upon him.",
+    "original": "אִם־כֹּ֖פֶר יוּשַׁ֣ת עָלָ֑יו וְנָתַן֙ פִּדְיֹ֣ן נַפְשׁ֔וֹ כְּכֹ֥ל אֲשֶׁר־יוּשַׁ֖ת עָלָֽיו׃"
+   },
+   {
+    "n": "21:31",
+    "text": "Whether it have gored a son, or have gored a daughter, according to this judgment shall it be done unto him.",
+    "original": "אוֹ־בֵ֥ן יִגָּ֖ח אוֹ־בַ֣ת יִגָּ֑ח כַּמִּשְׁפָּ֥ט הַזֶּ֖ה יֵעָ֥שֶׂה לּֽוֹ׃"
+   },
+   {
+    "n": "21:32",
+    "text": "If the ox gore a bondman or a bondwoman, he shall give unto their master thirty shekels of silver, and the ox shall be stoned.",
+    "original": "אִם־עֶ֛בֶד יִגַּ֥ח הַשּׁ֖וֹר א֣וֹ אָמָ֑ה כֶּ֣סֶף׀ שְׁלֹשִׁ֣ים שְׁקָלִ֗ים יִתֵּן֙ לַֽאדֹנָ֔יו וְהַשּׁ֖וֹר יִסָּקֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "exod|Exod 22:16-17": {
   "lines": [
    {
@@ -24534,6 +24644,16 @@
     "n": "24:8",
     "text": "And Moses took the blood, and sprinkled it on the people, and said: ‘Behold the blood of the covenant, which the LORD hath made with you in agreement with all these words.’",
     "original": "וַיִּקַּ֤ח מֹשֶׁה֙ אֶת־הַדָּ֔ם וַיִּזְרֹ֖ק עַל־הָעָ֑ם וַיֹּ֗אמֶר הִנֵּ֤ה דַֽם־הַבְּרִית֙ אֲשֶׁ֨ר כָּרַ֤ת יְהֹוָה֙ עִמָּכֶ֔ם עַ֥ל כׇּל־הַדְּבָרִ֖ים הָאֵֽלֶּה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "exod|Exod 24:4": {
+  "lines": [
+   {
+    "n": "24:4",
+    "text": "And Moses wrote all the words of the LORD, and rose up early in the morning, and builded an altar under the mount, and twelve pillars, according to the twelve tribes of Israel.",
+    "original": "וַיִּכְתֹּ֣ב מֹשֶׁ֗ה אֵ֚ת כׇּל־דִּבְרֵ֣י יְהֹוָ֔ה וַיַּשְׁכֵּ֣ם בַּבֹּ֔קֶר וַיִּ֥בֶן מִזְבֵּ֖חַ תַּ֣חַת הָהָ֑ר וּשְׁתֵּ֤ים עֶשְׂרֵה֙ מַצֵּבָ֔ה לִשְׁנֵ֥ים עָשָׂ֖ר שִׁבְטֵ֥י יִשְׂרָאֵֽל׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -27168,6 +27288,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "ezra|Ezra 7:6": {
+  "lines": [
+   {
+    "n": "7:6",
+    "text": "this Ezra went up from Babylon; and he was a ready scribe in the Law of Moses, which the LORD, the God of Israel, had given; and the king granted him all his request, according to the hand of the LORD his God upon him.",
+    "original": "ה֤וּא עֶזְרָא֙ עָלָ֣ה מִבָּבֶ֔ל וְהֽוּא־סֹפֵ֤ר מָהִיר֙ בְּתוֹרַ֣ת מֹשֶׁ֔ה אֲשֶׁר־נָתַ֥ן יְהֹוָ֖ה אֱלֹהֵ֣י יִשְׂרָאֵ֑ל וַיִּתֶּן־ל֣וֹ הַמֶּ֗לֶךְ כְּיַד־יְהֹוָ֤ה אֱלֹהָיו֙ עָלָ֔יו כֹּ֖ל בַּקָּשָׁתֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "ezra|Ezra 7:9": {
   "lines": [
    {
@@ -27369,6 +27499,21 @@
     "n": "1:5",
     "text": "And God called the light Day, and the darkness He called Night. And there was evening and there was morning, one day.",
     "original": "וַיִּקְרָ֨א אֱלֹהִ֤ים׀לָאוֹר֙ י֔וֹם וְלַחֹ֖שֶׁךְ קָ֣רָא לָ֑יְלָה וַֽיְהִי־עֶ֥רֶב וַֽיְהִי־בֹ֖קֶר י֥וֹם אֶחָֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 1:26-27": {
+  "lines": [
+   {
+    "n": "1:26",
+    "text": "And God said: ‘Let us make man in our image, after our likeness; and let them have dominion over the fish of the sea, and over the fowl of the air, and over the cattle, and over all the earth, and over every creeping thing that creepeth upon the earth.’",
+    "original": "וַיֹּ֣אמֶר אֱלֹהִ֔ים נַֽעֲשֶׂ֥ה אָדָ֛ם בְּצַלְמֵ֖נוּ כִּדְמוּתֵ֑נוּ וְיִרְדּוּ֩ בִדְגַ֨ת הַיָּ֜ם וּבְע֣וֹף הַשָּׁמַ֗יִם וּבַבְּהֵמָה֙ וּבְכׇל־הָאָ֔רֶץ וּבְכׇל־הָרֶ֖מֶשׂ הָֽרֹמֵ֥שׂ עַל־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "1:27",
+    "text": "And God created man in His own image, in the image of God created He him; male and female created He them.",
+    "original": "וַיִּבְרָ֨א אֱלֹהִ֤ים׀אֶת־הָֽאָדָם֙ בְּצַלְמ֔וֹ בְּצֶ֥לֶם אֱלֹהִ֖ים בָּרָ֣א אֹת֑וֹ זָכָ֥ר וּנְקֵבָ֖ה בָּרָ֥א אֹתָֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -28074,6 +28219,66 @@
     "n": "12:10",
     "text": "And there was a famine in the land; and Abram went down into Egypt to sojourn there; for the famine was sore in the land.",
     "original": "וַיְהִ֥י רָעָ֖ב בָּאָ֑רֶץ וַיֵּ֨רֶד אַבְרָ֤ם מִצְרַ֙יְמָה֙ לָג֣וּר שָׁ֔ם כִּֽי־כָבֵ֥ד הָרָעָ֖ב בָּאָֽרֶץ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 12:10-20": {
+  "lines": [
+   {
+    "n": "12:10",
+    "text": "And there was a famine in the land; and Abram went down into Egypt to sojourn there; for the famine was sore in the land.",
+    "original": "וַיְהִ֥י רָעָ֖ב בָּאָ֑רֶץ וַיֵּ֨רֶד אַבְרָ֤ם מִצְרַ֙יְמָה֙ לָג֣וּר שָׁ֔ם כִּֽי־כָבֵ֥ד הָרָעָ֖ב בָּאָֽרֶץ׃"
+   },
+   {
+    "n": "12:11",
+    "text": "And it came to pass, when he was come near to enter into Egypt, that he said unto Sarai his wife: ‘Behold now, I know that thou art a fair woman to look upon.",
+    "original": "וַיְהִ֕י כַּאֲשֶׁ֥ר הִקְרִ֖יב לָב֣וֹא מִצְרָ֑יְמָה וַיֹּ֙אמֶר֙ אֶל־שָׂרַ֣י אִשְׁתּ֔וֹ הִנֵּה־נָ֣א יָדַ֔עְתִּי כִּ֛י אִשָּׁ֥ה יְפַת־מַרְאֶ֖ה אָֽתְּ׃"
+   },
+   {
+    "n": "12:12",
+    "text": "And it will come to pass, when the Egyptians shall see thee, that they will say: This is his wife; and they will kill me, but thee they will keep alive.",
+    "original": "וְהָיָ֗ה כִּֽי־יִרְא֤וּ אֹתָךְ֙ הַמִּצְרִ֔ים וְאָמְר֖וּ אִשְׁתּ֣וֹ זֹ֑את וְהָרְג֥וּ אֹתִ֖י וְאֹתָ֥ךְ יְחַיּֽוּ׃"
+   },
+   {
+    "n": "12:13",
+    "text": "Say, I pray thee, thou art my sister; that it may be well with me for thy sake, and that my soul may live because of thee.’",
+    "original": "אִמְרִי־נָ֖א אֲחֹ֣תִי אָ֑תְּ לְמַ֙עַן֙ יִֽיטַב־לִ֣י בַעֲבוּרֵ֔ךְ וְחָיְתָ֥ה נַפְשִׁ֖י בִּגְלָלֵֽךְ׃"
+   },
+   {
+    "n": "12:14",
+    "text": "And it came to pass, that, when Abram was come into Egypt, the Egyptians beheld the woman that she was very fair.",
+    "original": "וַיְהִ֕י כְּב֥וֹא אַבְרָ֖ם מִצְרָ֑יְמָה וַיִּרְא֤וּ הַמִּצְרִים֙ אֶת־הָ֣אִשָּׁ֔ה כִּֽי־יָפָ֥ה הִ֖וא מְאֹֽד׃"
+   },
+   {
+    "n": "12:15",
+    "text": "And the princes of Pharaoh saw her, and praised her to Pharaoh; and the woman was taken into Pharaoh’s house.",
+    "original": "וַיִּרְא֤וּ אֹתָהּ֙ שָׂרֵ֣י פַרְעֹ֔ה וַיְהַֽלְל֥וּ אֹתָ֖הּ אֶל־פַּרְעֹ֑ה וַתֻּקַּ֥ח הָאִשָּׁ֖ה בֵּ֥ית פַּרְעֹֽה׃"
+   },
+   {
+    "n": "12:16",
+    "text": "And he dealt well with Abram for her sake; and he had sheep, and oxen, and he-asses, and men-servants, and maid-servants, and she-asses, and camels.",
+    "original": "וּלְאַבְרָ֥ם הֵיטִ֖יב בַּעֲבוּרָ֑הּ וַֽיְהִי־ל֤וֹ צֹאן־וּבָקָר֙ וַחֲמֹרִ֔ים וַעֲבָדִים֙ וּשְׁפָחֹ֔ת וַאֲתֹנֹ֖ת וּגְמַלִּֽים׃"
+   },
+   {
+    "n": "12:17",
+    "text": "And the LORD plagued Pharaoh and his house with great plagues because of Sarai Abram’s wife.",
+    "original": "וַיְנַגַּ֨ע יְהֹוָ֧ה׀אֶת־פַּרְעֹ֛ה נְגָעִ֥ים גְּדֹלִ֖ים וְאֶת־בֵּית֑וֹ עַל־דְּבַ֥ר שָׂרַ֖י אֵ֥שֶׁת אַבְרָֽם׃"
+   },
+   {
+    "n": "12:18",
+    "text": "And Pharaoh called Abram, and said: ‘What is this that thou hast done unto me? why didst thou not tell me that she was thy wife?",
+    "original": "וַיִּקְרָ֤א פַרְעֹה֙ לְאַבְרָ֔ם וַיֹּ֕אמֶר מַה־זֹּ֖את עָשִׂ֣יתָ לִּ֑י לָ֚מָּה לֹא־הִגַּ֣דְתָּ לִּ֔י כִּ֥י אִשְׁתְּךָ֖ הִֽוא׃"
+   },
+   {
+    "n": "12:19",
+    "text": "Why saidst thou: She is my sister? so that I took her to be my wife; now therefore behold thy wife, take her, and go thy way.’",
+    "original": "לָמָ֤ה אָמַ֙רְתָּ֙ אֲחֹ֣תִי הִ֔וא וָאֶקַּ֥ח אֹתָ֛הּ לִ֖י לְאִשָּׁ֑ה וְעַתָּ֕ה הִנֵּ֥ה אִשְׁתְּךָ֖ קַ֥ח וָלֵֽךְ׃"
+   },
+   {
+    "n": "12:20",
+    "text": "And Pharaoh gave men charge concerning him; and they brought him on the way, and his wife, and all that he had.",
+    "original": "וַיְצַ֥ו עָלָ֛יו פַּרְעֹ֖ה אֲנָשִׁ֑ים וַֽיְשַׁלְּח֥וּ אֹת֛וֹ וְאֶת־אִשְׁתּ֖וֹ וְאֶת־כׇּל־אֲשֶׁר־לֽוֹ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -28908,6 +29113,36 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 2:18-22": {
+  "lines": [
+   {
+    "n": "2:18",
+    "text": "And the LORD God said: ‘It is not good that the man should be alone; I will make him a help meet for him.’",
+    "original": "וַיֹּ֙אמֶר֙ יְהֹוָ֣ה אֱלֹהִ֔ים לֹא־ט֛וֹב הֱי֥וֹת הָֽאָדָ֖ם לְבַדּ֑וֹ אֶֽעֱשֶׂה־לּ֥וֹ עֵ֖זֶר כְּנֶגְדּֽוֹ׃"
+   },
+   {
+    "n": "2:19",
+    "text": "And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto the man to see what he would call them; and whatsoever the man would call every living creature, that was to be the name thereof.",
+    "original": "וַיִּ֩צֶר֩ יְהֹוָ֨ה אֱלֹהִ֜ים מִן־הָֽאֲדָמָ֗ה כׇּל־חַיַּ֤ת הַשָּׂדֶה֙ וְאֵת֙ כׇּל־ע֣וֹף הַשָּׁמַ֔יִם וַיָּבֵא֙ אֶל־הָ֣אָדָ֔ם לִרְא֖וֹת מַה־יִּקְרָא־ל֑וֹ וְכֹל֩ אֲשֶׁ֨ר יִקְרָא־ל֧וֹ הָֽאָדָ֛ם נֶ֥פֶשׁ חַיָּ֖ה ה֥וּא שְׁמֽוֹ׃"
+   },
+   {
+    "n": "2:20",
+    "text": "And the man gave names to all cattle, and to the fowl of the air, and to every beast of the field; but for Adam there was not found a help meet for him.",
+    "original": "וַיִּקְרָ֨א הָֽאָדָ֜ם שֵׁמ֗וֹת לְכׇל־הַבְּהֵמָה֙ וּלְע֣וֹף הַשָּׁמַ֔יִם וּלְכֹ֖ל חַיַּ֣ת הַשָּׂדֶ֑ה וּלְאָדָ֕ם לֹֽא־מָצָ֥א עֵ֖זֶר כְּנֶגְדּֽוֹ׃"
+   },
+   {
+    "n": "2:21",
+    "text": "And the LORD God caused a deep sleep to fall upon the man, and he slept; and He took one of his ribs, and closed up the place with flesh instead thereof.",
+    "original": "וַיַּפֵּל֩ יְהֹוָ֨ה אֱלֹהִ֧ים׀תַּרְדֵּמָ֛ה עַל־הָאָדָ֖ם וַיִּישָׁ֑ן וַיִּקַּ֗ח אַחַת֙ מִצַּלְעֹתָ֔יו וַיִּסְגֹּ֥ר בָּשָׂ֖ר תַּחְתֶּֽנָּה׃"
+   },
+   {
+    "n": "2:22",
+    "text": "And the rib, which the LORD God had taken from the man, made He a woman, and brought her unto the man.",
+    "original": "וַיִּ֩בֶן֩ יְהֹוָ֨ה אֱלֹהִ֧ים׀אֶֽת־הַצֵּלָ֛ע אֲשֶׁר־לָקַ֥ח מִן־הָֽאָדָ֖ם לְאִשָּׁ֑ה וַיְבִאֶ֖הָ אֶל־הָֽאָדָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 2:7": {
   "lines": [
    {
@@ -28918,12 +29153,97 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 2:7-9": {
+  "lines": [
+   {
+    "n": "2:7",
+    "text": "Then the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.",
+    "original": "וַיִּ֩יצֶר֩ יְהֹוָ֨ה אֱלֹהִ֜ים אֶת־הָֽאָדָ֗ם עָפָר֙ מִן־הָ֣אֲדָמָ֔ה וַיִּפַּ֥ח בְּאַפָּ֖יו נִשְׁמַ֣ת חַיִּ֑ים וַיְהִ֥י הָֽאָדָ֖ם לְנֶ֥פֶשׁ חַיָּֽה׃"
+   },
+   {
+    "n": "2:8",
+    "text": "And the LORD God planted a garden eastward, in Eden; and there He put the man whom He had formed.",
+    "original": "וַיִּטַּ֞ע יְהֹוָ֧ה אֱלֹהִ֛ים גַּן־בְּעֵ֖דֶן מִקֶּ֑דֶם וַיָּ֣שֶׂם שָׁ֔ם אֶת־הָֽאָדָ֖ם אֲשֶׁ֥ר יָצָֽר׃"
+   },
+   {
+    "n": "2:9",
+    "text": "And out of the ground made the LORD God to grow every tree that is pleasant to the sight, and good for food; the tree of life also in the midst of the garden, and the tree of the knowledge of good and evil.",
+    "original": "וַיַּצְמַ֞ח יְהֹוָ֤ה אֱלֹהִים֙ מִן־הָ֣אֲדָמָ֔ה כׇּל־עֵ֛ץ נֶחְמָ֥ד לְמַרְאֶ֖ה וְט֣וֹב לְמַאֲכָ֑ל וְעֵ֤ץ הַֽחַיִּים֙ בְּת֣וֹךְ הַגָּ֔ן וְעֵ֕ץ הַדַּ֖עַת ט֥וֹב וָרָֽע׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 20:1-7": {
+  "lines": [
+   {
+    "n": "20:1",
+    "text": "And Abraham journeyed from thence toward the land of the South, and dwelt between Kadesh and Shur; and he sojourned in Gerar.",
+    "original": "וַיִּסַּ֨ע מִשָּׁ֤ם אַבְרָהָם֙ אַ֣רְצָה הַנֶּ֔גֶב וַיֵּ֥שֶׁב בֵּין־קָדֵ֖שׁ וּבֵ֣ין שׁ֑וּר וַיָּ֖גׇר בִּגְרָֽר׃"
+   },
+   {
+    "n": "20:2",
+    "text": "And Abraham said of Sarah his wife: ‘She is my sister.’ And Abimelech king of Gerar sent, and took Sarah.",
+    "original": "וַיֹּ֧אמֶר אַבְרָהָ֛ם אֶל־שָׂרָ֥ה אִשְׁתּ֖וֹ אֲחֹ֣תִי הִ֑וא וַיִּשְׁלַ֗ח אֲבִימֶ֙לֶךְ֙ מֶ֣לֶךְ גְּרָ֔ר וַיִּקַּ֖ח אֶת־שָׂרָֽה׃"
+   },
+   {
+    "n": "20:3",
+    "text": "But God came to Abimelech in a dream of the night, and said to him: ‘Behold, thou shalt die, because of the woman whom thou hast taken; for she is a man’s wife.’",
+    "original": "וַיָּבֹ֧א אֱלֹהִ֛ים אֶל־אֲבִימֶ֖לֶךְ בַּחֲל֣וֹם הַלָּ֑יְלָה וַיֹּ֣אמֶר ל֗וֹ הִנְּךָ֥ מֵת֙ עַל־הָאִשָּׁ֣ה אֲשֶׁר־לָקַ֔חְתָּ וְהִ֖וא בְּעֻ֥לַת בָּֽעַל׃"
+   },
+   {
+    "n": "20:4",
+    "text": "Now Abimelech had not come near her; and he said: ‘Lord, wilt Thou slay even a righteous nation?",
+    "original": "וַאֲבִימֶ֕לֶךְ לֹ֥א קָרַ֖ב אֵלֶ֑יהָ וַיֹּאמַ֕ר אֲדֹנָ֕י הֲג֥וֹי גַּם־צַדִּ֖יק תַּהֲרֹֽג׃"
+   },
+   {
+    "n": "20:5",
+    "text": "Said he not himself unto me: She is my sister? and she, even she herself said: He is my brother. In the simplicity of my heart and the innocency of my hands have I done this.’",
+    "original": "הֲלֹ֨א ה֤וּא אָֽמַר־לִי֙ אֲחֹ֣תִי הִ֔וא וְהִֽיא־גַם־הִ֥וא אָֽמְרָ֖ה אָחִ֣י ה֑וּא בְּתׇם־לְבָבִ֛י וּבְנִקְיֹ֥ן כַּפַּ֖י עָשִׂ֥יתִי זֹֽאת׃"
+   },
+   {
+    "n": "20:6",
+    "text": "And God said unto him in the dream: ‘Yea, I know that in the simplicity of thy heart thou hast done this, and I also withheld thee from sinning against Me. Therefore suffered I thee not to touch her.",
+    "original": "וַיֹּ֩אמֶר֩ אֵלָ֨יו הָֽאֱלֹהִ֜ים בַּחֲלֹ֗ם גַּ֣ם אָנֹכִ֤י יָדַ֙עְתִּי֙ כִּ֤י בְתׇם־לְבָבְךָ֙ עָשִׂ֣יתָ זֹּ֔את וָאֶחְשֹׂ֧ךְ גַּם־אָנֹכִ֛י אֽוֹתְךָ֖ מֵחֲטוֹ־לִ֑י עַל־כֵּ֥ן לֹא־נְתַתִּ֖יךָ לִנְגֹּ֥עַ אֵלֶֽיהָ׃"
+   },
+   {
+    "n": "20:7",
+    "text": "Now therefore restore the man’s wife; for he is a prophet, and he shall pray for thee, and thou shalt live; and if thou restore her not, know thou that thou shalt surely die, thou, and all that are thine.’",
+    "original": "וְעַתָּ֗ה הָשֵׁ֤ב אֵֽשֶׁת־הָאִישׁ֙ כִּֽי־נָבִ֣יא ה֔וּא וְיִתְפַּלֵּ֥ל בַּֽעַדְךָ֖ וֶֽחְיֵ֑ה וְאִם־אֵֽינְךָ֣ מֵשִׁ֔יב דַּ֚ע כִּי־מ֣וֹת תָּמ֔וּת אַתָּ֖ה וְכׇל־אֲשֶׁר־לָֽךְ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 20:12": {
   "lines": [
    {
     "n": "20:12",
     "text": "And moreover she is indeed my sister, the daughter of my father, but not the daughter of my mother; and so she became my wife.",
     "original": "וְגַם־אׇמְנָ֗ה אֲחֹתִ֤י בַת־אָבִי֙ הִ֔וא אַ֖ךְ לֹ֣א בַת־אִמִּ֑י וַתְּהִי־לִ֖י לְאִשָּֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 20:3-6": {
+  "lines": [
+   {
+    "n": "20:3",
+    "text": "But God came to Abimelech in a dream of the night, and said to him: ‘Behold, thou shalt die, because of the woman whom thou hast taken; for she is a man’s wife.’",
+    "original": "וַיָּבֹ֧א אֱלֹהִ֛ים אֶל־אֲבִימֶ֖לֶךְ בַּחֲל֣וֹם הַלָּ֑יְלָה וַיֹּ֣אמֶר ל֗וֹ הִנְּךָ֥ מֵת֙ עַל־הָאִשָּׁ֣ה אֲשֶׁר־לָקַ֔חְתָּ וְהִ֖וא בְּעֻ֥לַת בָּֽעַל׃"
+   },
+   {
+    "n": "20:4",
+    "text": "Now Abimelech had not come near her; and he said: ‘Lord, wilt Thou slay even a righteous nation?",
+    "original": "וַאֲבִימֶ֕לֶךְ לֹ֥א קָרַ֖ב אֵלֶ֑יהָ וַיֹּאמַ֕ר אֲדֹנָ֕י הֲג֥וֹי גַּם־צַדִּ֖יק תַּהֲרֹֽג׃"
+   },
+   {
+    "n": "20:5",
+    "text": "Said he not himself unto me: She is my sister? and she, even she herself said: He is my brother. In the simplicity of my heart and the innocency of my hands have I done this.’",
+    "original": "הֲלֹ֨א ה֤וּא אָֽמַר־לִי֙ אֲחֹ֣תִי הִ֔וא וְהִֽיא־גַם־הִ֥וא אָֽמְרָ֖ה אָחִ֣י ה֑וּא בְּתׇם־לְבָבִ֛י וּבְנִקְיֹ֥ן כַּפַּ֖י עָשִׂ֥יתִי זֹֽאת׃"
+   },
+   {
+    "n": "20:6",
+    "text": "And God said unto him in the dream: ‘Yea, I know that in the simplicity of thy heart thou hast done this, and I also withheld thee from sinning against Me. Therefore suffered I thee not to touch her.",
+    "original": "וַיֹּ֩אמֶר֩ אֵלָ֨יו הָֽאֱלֹהִ֜ים בַּחֲלֹ֗ם גַּ֣ם אָנֹכִ֤י יָדַ֙עְתִּי֙ כִּ֤י בְתׇם־לְבָבְךָ֙ עָשִׂ֣יתָ זֹּ֔את וָאֶחְשֹׂ֧ךְ גַּם־אָנֹכִ֛י אֽוֹתְךָ֖ מֵחֲטוֹ־לִ֑י עַל־כֵּ֥ן לֹא־נְתַתִּ֖יךָ לִנְגֹּ֥עַ אֵלֶֽיהָ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -29159,6 +29479,71 @@
     "n": "21:19",
     "text": "And God opened her eyes, and she saw a well of water; and she went, and filled the bottle with water, and gave the lad drink.",
     "original": "וַיִּפְקַ֤ח אֱלֹהִים֙ אֶת־עֵינֶ֔יהָ וַתֵּ֖רֶא בְּאֵ֣ר מָ֑יִם וַתֵּ֜לֶךְ וַתְּמַלֵּ֤א אֶת־הַחֵ֙מֶת֙ מַ֔יִם וַתַּ֖שְׁקְ אֶת־הַנָּֽעַר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 22:1-12": {
+  "lines": [
+   {
+    "n": "22:1",
+    "text": "And it came to pass after these things, that God did prove Abraham, and said unto him: ‘Abraham’; and he said: ‘Here am I.’",
+    "original": "וַיְהִ֗י אַחַר֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וְהָ֣אֱלֹהִ֔ים נִסָּ֖ה אֶת־אַבְרָהָ֑ם וַיֹּ֣אמֶר אֵלָ֔יו אַבְרָהָ֖ם וַיֹּ֥אמֶר הִנֵּֽנִי׃"
+   },
+   {
+    "n": "22:2",
+    "text": "And He said: ‘Take now thy son, thine only son, whom thou lovest, even Isaac, and get thee into the land of Moriah; and offer him there for a burnt-offering upon one of the mountains which I will tell thee of.’",
+    "original": "וַיֹּ֡אמֶר קַח־נָ֠א אֶת־בִּנְךָ֨ אֶת־יְחִֽידְךָ֤ אֲשֶׁר־אָהַ֙בְתָּ֙ אֶת־יִצְחָ֔ק וְלֶ֨ךְ־לְךָ֔ אֶל־אֶ֖רֶץ הַמֹּרִיָּ֑ה וְהַעֲלֵ֤הוּ שָׁם֙ לְעֹלָ֔ה עַ֚ל אַחַ֣ד הֶֽהָרִ֔ים אֲשֶׁ֖ר אֹמַ֥ר אֵלֶֽיךָ׃"
+   },
+   {
+    "n": "22:3",
+    "text": "And Abraham rose early in the morning, and saddled his ass, and took two of his young men with him, and Isaac his son; and he cleaved the wood for the burnt-offering, and rose up, and went unto the place of which God had told him.",
+    "original": "וַיַּשְׁכֵּ֨ם אַבְרָהָ֜ם בַּבֹּ֗קֶר וַֽיַּחֲבֹשׁ֙ אֶת־חֲמֹר֔וֹ וַיִּקַּ֞ח אֶת־שְׁנֵ֤י נְעָרָיו֙ אִתּ֔וֹ וְאֵ֖ת יִצְחָ֣ק בְּנ֑וֹ וַיְבַקַּע֙ עֲצֵ֣י עֹלָ֔ה וַיָּ֣קׇם וַיֵּ֔לֶךְ אֶל־הַמָּק֖וֹם אֲשֶׁר־אָֽמַר־ל֥וֹ הָאֱלֹהִֽים׃"
+   },
+   {
+    "n": "22:4",
+    "text": "On the third day Abraham lifted up his eyes, and saw the place afar off.",
+    "original": "בַּיּ֣וֹם הַשְּׁלִישִׁ֗י וַיִּשָּׂ֨א אַבְרָהָ֧ם אֶת־עֵינָ֛יו וַיַּ֥רְא אֶת־הַמָּק֖וֹם מֵרָחֹֽק׃"
+   },
+   {
+    "n": "22:5",
+    "text": "And Abraham said unto his young men: ‘Abide ye here with the ass, and I and the lad will go yonder; and we will worship, and come back to you.’",
+    "original": "וַיֹּ֨אמֶר אַבְרָהָ֜ם אֶל־נְעָרָ֗יו שְׁבוּ־לָכֶ֥ם פֹּה֙ עִֽם־הַחֲמ֔וֹר וַאֲנִ֣י וְהַנַּ֔עַר נֵלְכָ֖ה עַד־כֹּ֑ה וְנִֽשְׁתַּחֲוֶ֖ה וְנָשׁ֥וּבָה אֲלֵיכֶֽם׃"
+   },
+   {
+    "n": "22:6",
+    "text": "And Abraham took the wood of the burnt-offering, and laid it upon Isaac his son; and he took in his hand the fire and the knife; and they went both of them together.",
+    "original": "וַיִּקַּ֨ח אַבְרָהָ֜ם אֶת־עֲצֵ֣י הָעֹלָ֗ה וַיָּ֙שֶׂם֙ עַל־יִצְחָ֣ק בְּנ֔וֹ וַיִּקַּ֣ח בְּיָד֔וֹ אֶת־הָאֵ֖שׁ וְאֶת־הַֽמַּאֲכֶ֑לֶת וַיֵּלְכ֥וּ שְׁנֵיהֶ֖ם יַחְדָּֽו׃"
+   },
+   {
+    "n": "22:7",
+    "text": "And Isaac spoke unto Abraham his father, and said: ‘My father.’ And he said: ‘Here am I, my son.’ And he said: ‘Behold the fire and the wood; but where is the lamb for a burnt-offering?’",
+    "original": "וַיֹּ֨אמֶר יִצְחָ֜ק אֶל־אַבְרָהָ֤ם אָבִיו֙ וַיֹּ֣אמֶר אָבִ֔י וַיֹּ֖אמֶר הִנֶּ֣נִּֽי בְנִ֑י וַיֹּ֗אמֶר הִנֵּ֤ה הָאֵשׁ֙ וְהָ֣עֵצִ֔ים וְאַיֵּ֥ה הַשֶּׂ֖ה לְעֹלָֽה׃"
+   },
+   {
+    "n": "22:8",
+    "text": "And Abraham said: ‘God will provide Himself the lamb for a burnt-offering, my son.’ So they went both of them together.",
+    "original": "וַיֹּ֙אמֶר֙ אַבְרָהָ֔ם אֱלֹהִ֞ים יִרְאֶה־לּ֥וֹ הַשֶּׂ֛ה לְעֹלָ֖ה בְּנִ֑י וַיֵּלְכ֥וּ שְׁנֵיהֶ֖ם יַחְדָּֽו׃"
+   },
+   {
+    "n": "22:9",
+    "text": "And they came to the place which God had told him of; and Abraham built the altar there, and laid the wood in order, and bound Isaac his son, and laid him on the altar, upon the wood.",
+    "original": "וַיָּבֹ֗אוּ אֶֽל־הַמָּקוֹם֮ אֲשֶׁ֣ר אָֽמַר־ל֣וֹ הָאֱלֹהִים֒ וַיִּ֨בֶן שָׁ֤ם אַבְרָהָם֙ אֶת־הַמִּזְבֵּ֔חַ וַֽיַּעֲרֹ֖ךְ אֶת־הָעֵצִ֑ים וַֽיַּעֲקֹד֙ אֶת־יִצְחָ֣ק בְּנ֔וֹ וַיָּ֤שֶׂם אֹתוֹ֙ עַל־הַמִּזְבֵּ֔חַ מִמַּ֖עַל לָעֵצִֽים׃"
+   },
+   {
+    "n": "22:10",
+    "text": "And Abraham stretched forth his hand, and took the knife to slay his son.",
+    "original": "וַיִּשְׁלַ֤ח אַבְרָהָם֙ אֶת־יָד֔וֹ וַיִּקַּ֖ח אֶת־הַֽמַּאֲכֶ֑לֶת לִשְׁחֹ֖ט אֶת־בְּנֽוֹ׃"
+   },
+   {
+    "n": "22:11",
+    "text": "And the angel of the LORD called unto him out of heaven, and said: ‘Abraham, Abraham.’ And he said: ‘Here am I.’",
+    "original": "וַיִּקְרָ֨א אֵלָ֜יו מַלְאַ֤ךְ יְהֹוָה֙ מִן־הַשָּׁמַ֔יִם וַיֹּ֖אמֶר אַבְרָהָ֣ם׀אַבְרָהָ֑ם וַיֹּ֖אמֶר הִנֵּֽנִי׃"
+   },
+   {
+    "n": "22:12",
+    "text": "And he said: ‘Lay not thy hand upon the lad, neither do thou any thing unto him; for now I know that thou art a God-fearing man, seeing thou hast not withheld thy son, thine only son, from Me.’",
+    "original": "וַיֹּ֗אמֶר אַל־תִּשְׁלַ֤ח יָֽדְךָ֙ אֶל־הַנַּ֔עַר וְאַל־תַּ֥עַשׂ ל֖וֹ מְא֑וּמָה כִּ֣י׀ עַתָּ֣ה יָדַ֗עְתִּי כִּֽי־יְרֵ֤א אֱלֹהִים֙ אַ֔תָּה וְלֹ֥א חָשַׂ֛כְתָּ אֶת־בִּנְךָ֥ אֶת־יְחִידְךָ֖ מִמֶּֽנִּי׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -30338,6 +30723,41 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 26:6-11": {
+  "lines": [
+   {
+    "n": "26:6",
+    "text": "And Isaac dwelt in Gerar.",
+    "original": "וַיֵּ֥שֶׁב יִצְחָ֖ק בִּגְרָֽר׃"
+   },
+   {
+    "n": "26:7",
+    "text": "And the men of the place asked him of his wife; and he said: ‘She is my sister’; for he feared to say: ‘My wife’; ‘lest the men of the place should kill me for Rebekah, because she is fair to look upon.’",
+    "original": "וַֽיִּשְׁאֲל֞וּ אַנְשֵׁ֤י הַמָּקוֹם֙ לְאִשְׁתּ֔וֹ וַיֹּ֖אמֶר אֲחֹ֣תִי הִ֑וא כִּ֤י יָרֵא֙ לֵאמֹ֣ר אִשְׁתִּ֔י פֶּן־יַֽהַרְגֻ֜נִי אַנְשֵׁ֤י הַמָּקוֹם֙ עַל־רִבְקָ֔ה כִּֽי־טוֹבַ֥ת מַרְאֶ֖ה הִֽוא׃"
+   },
+   {
+    "n": "26:8",
+    "text": "And it came to pass, when he had been there a long time, that Abimelech king of the Philistines looked out at a window, and saw, and, behold, Isaac was sporting with Rebekah his wife.",
+    "original": "וַיְהִ֗י כִּ֣י אָֽרְכוּ־ל֥וֹ שָׁם֙ הַיָּמִ֔ים וַיַּשְׁקֵ֗ף אֲבִימֶ֙לֶךְ֙ מֶ֣לֶךְ פְּלִשְׁתִּ֔ים בְּעַ֖ד הַֽחַלּ֑וֹן וַיַּ֗רְא וְהִנֵּ֤ה יִצְחָק֙ מְצַחֵ֔ק אֵ֖ת רִבְקָ֥ה אִשְׁתּֽוֹ׃"
+   },
+   {
+    "n": "26:9",
+    "text": "And Abimelech called Isaac, and said: ‘Behold, of a surety she is thy wife; and how saidst thou: She is my sister?’ And Isaac said unto him: ‘Because I said: Lest I die because of her.’",
+    "original": "וַיִּקְרָ֨א אֲבִימֶ֜לֶךְ לְיִצְחָ֗ק וַיֹּ֙אמֶר֙ אַ֣ךְ הִנֵּ֤ה אִשְׁתְּךָ֙ הִ֔וא וְאֵ֥יךְ אָמַ֖רְתָּ אֲחֹ֣תִי הִ֑וא וַיֹּ֤אמֶר אֵלָיו֙ יִצְחָ֔ק כִּ֣י אָמַ֔רְתִּי פֶּן־אָמ֖וּת עָלֶֽיהָ׃"
+   },
+   {
+    "n": "26:10",
+    "text": "And Abimelech said: ‘What is this thou hast done unto us? one of the people might easily have lain with thy wife, and thou wouldest have brought guiltiness upon us.’",
+    "original": "וַיֹּ֣אמֶר אֲבִימֶ֔לֶךְ מַה־זֹּ֖את עָשִׂ֣יתָ לָּ֑נוּ כִּ֠מְעַ֠ט שָׁכַ֞ב אַחַ֤ד הָעָם֙ אֶת־אִשְׁתֶּ֔ךָ וְהֵבֵאתָ֥ עָלֵ֖ינוּ אָשָֽׁם׃"
+   },
+   {
+    "n": "26:11",
+    "text": "And Abimelech charged all the people, saying: ‘He that toucheth this man or his wife shall surely be put to death.’",
+    "original": "וַיְצַ֣ו אֲבִימֶ֔לֶךְ אֶת־כׇּל־הָעָ֖ם לֵאמֹ֑ר הַנֹּגֵ֜עַ בָּאִ֥ישׁ הַזֶּ֛ה וּבְאִשְׁתּ֖וֹ מ֥וֹת יוּמָֽת׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 27:15-29": {
   "lines": [
    {
@@ -31258,6 +31678,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 3:8": {
+  "lines": [
+   {
+    "n": "3:8",
+    "text": "And they heard the voice of the LORD God walking in the garden toward the cool of the day; and the man and his wife hid themselves from the presence of the LORD God amongst the trees of the garden.",
+    "original": "וַֽיִּשְׁמְע֞וּ אֶת־ק֨וֹל יְהֹוָ֧ה אֱלֹהִ֛ים מִתְהַלֵּ֥ךְ בַּגָּ֖ן לְר֣וּחַ הַיּ֑וֹם וַיִּתְחַבֵּ֨א הָֽאָדָ֜ם וְאִשְׁתּ֗וֹ מִפְּנֵי֙ יְהֹוָ֣ה אֱלֹהִ֔ים בְּת֖וֹךְ עֵ֥ץ הַגָּֽן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 30:11": {
   "lines": [
    {
@@ -31808,6 +32238,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 37:21-22": {
+  "lines": [
+   {
+    "n": "37:21",
+    "text": "And Reuben heard it, and delivered him out of their hand; and said: ‘Let us not take his life.’",
+    "original": "וַיִּשְׁמַ֣ע רְאוּבֵ֔ן וַיַּצִּלֵ֖הוּ מִיָּדָ֑ם וַיֹּ֕אמֶר לֹ֥א נַכֶּ֖נּוּ נָֽפֶשׁ׃"
+   },
+   {
+    "n": "37:22",
+    "text": "And Reuben said unto them: ‘Shed no blood; cast him into this pit that is in the wilderness, but lay no hand upon him’—that he might deliver him out of their hand, to restore him to his father.",
+    "original": "וַיֹּ֨אמֶר אֲלֵהֶ֣ם׀רְאוּבֵן֮ אַל־תִּשְׁפְּכוּ־דָם֒ הַשְׁלִ֣יכוּ אֹת֗וֹ אֶל־הַבּ֤וֹר הַזֶּה֙ אֲשֶׁ֣ר בַּמִּדְבָּ֔ר וְיָ֖ד אַל־תִּשְׁלְחוּ־ב֑וֹ לְמַ֗עַן הַצִּ֤יל אֹתוֹ֙ מִיָּדָ֔ם לַהֲשִׁיב֖וֹ אֶל־אָבִֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 37:23-35": {
   "lines": [
    {
@@ -31874,6 +32319,31 @@
     "n": "37:35",
     "text": "And all his sons and all his daughters rose up to comfort him; but he refused to be comforted; and he said: ‘Nay, but I will go down to the grave to my son mourning.’ And his father wept for him.",
     "original": "וַיָּקֻ֩מוּ֩ כׇל־בָּנָ֨יו וְכׇל־בְּנֹתָ֜יו לְנַחֲמ֗וֹ וַיְמָאֵן֙ לְהִתְנַחֵ֔ם וַיֹּ֕אמֶר כִּֽי־אֵרֵ֧ד אֶל־בְּנִ֛י אָבֵ֖ל שְׁאֹ֑לָה וַיֵּ֥בְךְּ אֹת֖וֹ אָבִֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 37:25-28": {
+  "lines": [
+   {
+    "n": "37:25",
+    "text": "And they sat down to eat bread; and they lifted up their eyes and looked, and, behold, a caravan of Ishmaelites came from Gilead, with their camels bearing spicery and balm and ladanum, going to carry it down to Egypt.",
+    "original": "וַיֵּשְׁבוּ֮ לֶֽאֱכׇל־לֶ֒חֶם֒ וַיִּשְׂא֤וּ עֵֽינֵיהֶם֙ וַיִּרְא֔וּ וְהִנֵּה֙ אֹרְחַ֣ת יִשְׁמְעֵאלִ֔ים בָּאָ֖ה מִגִּלְעָ֑ד וּגְמַלֵּיהֶ֣ם נֹֽשְׂאִ֗ים נְכֹאת֙ וּצְרִ֣י וָלֹ֔ט הוֹלְכִ֖ים לְהוֹרִ֥יד מִצְרָֽיְמָה׃"
+   },
+   {
+    "n": "37:26",
+    "text": "And Judah said unto his brethren: ‘What profit is it if we slay our brother and conceal his blood?",
+    "original": "וַיֹּ֥אמֶר יְהוּדָ֖ה אֶל־אֶחָ֑יו מַה־בֶּ֗צַע כִּ֤י נַהֲרֹג֙ אֶת־אָחִ֔ינוּ וְכִסִּ֖ינוּ אֶת־דָּמֽוֹ׃"
+   },
+   {
+    "n": "37:27",
+    "text": "Come, and let us sell him to the Ishmaelites, and let not our hand be upon him; for he is our brother, our flesh.’ And his brethren hearkened unto him.",
+    "original": "לְכ֞וּ וְנִמְכְּרֶ֣נּוּ לַיִּשְׁמְעֵאלִ֗ים וְיָדֵ֙נוּ֙ אַל־תְּהִי־ב֔וֹ כִּֽי־אָחִ֥ינוּ בְשָׂרֵ֖נוּ ה֑וּא וַֽיִּשְׁמְע֖וּ אֶחָֽיו׃"
+   },
+   {
+    "n": "37:28",
+    "text": "And there passed by Midianites, merchantmen; and they drew and lifted up Joseph out of the pit, and sold Joseph to the Ishmaelites for twenty shekels of silver. And they brought Joseph into Egypt.",
+    "original": "וַיַּֽעַבְרוּ֩ אֲנָשִׁ֨ים מִדְיָנִ֜ים סֹֽחֲרִ֗ים וַֽיִּמְשְׁכוּ֙ וַיַּֽעֲל֤וּ אֶת־יוֹסֵף֙ מִן־הַבּ֔וֹר וַיִּמְכְּר֧וּ אֶת־יוֹסֵ֛ף לַיִּשְׁמְעֵאלִ֖ים בְּעֶשְׂרִ֣ים כָּ֑סֶף וַיָּבִ֥יאוּ אֶת־יוֹסֵ֖ף מִצְרָֽיְמָה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -31994,6 +32464,16 @@
     "n": "37:35",
     "text": "And all his sons and all his daughters rose up to comfort him; but he refused to be comforted; and he said: ‘Nay, but I will go down to the grave to my son mourning.’ And his father wept for him.",
     "original": "וַיָּקֻ֩מוּ֩ כׇל־בָּנָ֨יו וְכׇל־בְּנֹתָ֜יו לְנַחֲמ֗וֹ וַיְמָאֵן֙ לְהִתְנַחֵ֔ם וַיֹּ֕אמֶר כִּֽי־אֵרֵ֧ד אֶל־בְּנִ֛י אָבֵ֖ל שְׁאֹ֑לָה וַיֵּ֥בְךְּ אֹת֖וֹ אָבִֽיו׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 37:36": {
+  "lines": [
+   {
+    "n": "37:36",
+    "text": "And the Midianites sold him into Egypt unto Potiphar, an officer of Pharaoh’s, the captain of the guard.",
+    "original": "וְהַ֨מְּדָנִ֔ים מָכְר֥וּ אֹת֖וֹ אֶל־מִצְרָ֑יִם לְפֽוֹטִיפַר֙ סְרִ֣יס פַּרְעֹ֔ה שַׂ֖ר הַטַּבָּחִֽים׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -32379,6 +32859,21 @@
     "n": "4:25",
     "text": "And Adam knew his wife again; and she bore a son, and called his name Seth: ‘for God hath appointed me another seed instead of Abel; for Cain slew him.’",
     "original": "וַיֵּ֨דַע אָדָ֥ם עוֹד֙ אֶת־אִשְׁתּ֔וֹ וַתֵּ֣לֶד בֵּ֔ן וַתִּקְרָ֥א אֶת־שְׁמ֖וֹ שֵׁ֑ת כִּ֣י שָֽׁת־לִ֤י אֱלֹהִים֙ זֶ֣רַע אַחֵ֔ר תַּ֣חַת הֶ֔בֶל כִּ֥י הֲרָג֖וֹ קָֽיִן׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 4:25-26": {
+  "lines": [
+   {
+    "n": "4:25",
+    "text": "And Adam knew his wife again; and she bore a son, and called his name Seth: ‘for God hath appointed me another seed instead of Abel; for Cain slew him.’",
+    "original": "וַיֵּ֨דַע אָדָ֥ם עוֹד֙ אֶת־אִשְׁתּ֔וֹ וַתֵּ֣לֶד בֵּ֔ן וַתִּקְרָ֥א אֶת־שְׁמ֖וֹ שֵׁ֑ת כִּ֣י שָֽׁת־לִ֤י אֱלֹהִים֙ זֶ֣רַע אַחֵ֔ר תַּ֣חַת הֶ֔בֶל כִּ֥י הֲרָג֖וֹ קָֽיִן׃"
+   },
+   {
+    "n": "4:26",
+    "text": "And to Seth, to him also there was born a son; and he called his name Enosh; then began men to call upon the name of the LORD.",
+    "original": "וּלְשֵׁ֤ת גַּם־הוּא֙ יֻלַּד־בֵּ֔ן וַיִּקְרָ֥א אֶת־שְׁמ֖וֹ אֱנ֑וֹשׁ אָ֣ז הוּחַ֔ל לִקְרֹ֖א בְּשֵׁ֥ם יְהֹוָֽה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -33108,6 +33603,51 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 5:1-8": {
+  "lines": [
+   {
+    "n": "5:1",
+    "text": "This is the book of the generations of Adam. In the day that God created man, in the likeness of God made He him;",
+    "original": "זֶ֣ה סֵ֔פֶר תּוֹלְדֹ֖ת אָדָ֑ם בְּי֗וֹם בְּרֹ֤א אֱלֹהִים֙ אָדָ֔ם בִּדְמ֥וּת אֱלֹהִ֖ים עָשָׂ֥ה אֹתֽוֹ׃"
+   },
+   {
+    "n": "5:2",
+    "text": "male and female created He them, and blessed them, and called their name Adam, in the day when they were created.",
+    "original": "זָכָ֥ר וּנְקֵבָ֖ה בְּרָאָ֑ם וַיְבָ֣רֶךְ אֹתָ֗ם וַיִּקְרָ֤א אֶת־שְׁמָם֙ אָדָ֔ם בְּי֖וֹם הִבָּֽרְאָֽם׃"
+   },
+   {
+    "n": "5:3",
+    "text": "And Adam lived a hundred and thirty years, and begot a son in his own likeness, after his image; and called his name Seth.",
+    "original": "וַיְחִ֣י אָדָ֗ם שְׁלֹשִׁ֤ים וּמְאַת֙ שָׁנָ֔ה וַיּ֥וֹלֶד בִּדְמוּת֖וֹ כְּצַלְמ֑וֹ וַיִּקְרָ֥א אֶת־שְׁמ֖וֹ שֵֽׁת׃"
+   },
+   {
+    "n": "5:4",
+    "text": "And the days of Adam after he begot Seth were eight hundred years; and he begot sons and daughters.",
+    "original": "וַיִּֽהְי֣וּ יְמֵי־אָדָ֗ם אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־שֵׁ֔ת שְׁמֹנֶ֥ה מֵאֹ֖ת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃"
+   },
+   {
+    "n": "5:5",
+    "text": "And all the days that Adam lived were nine hundred and thirty years; and he died.",
+    "original": "וַיִּֽהְי֞וּ כׇּל־יְמֵ֤י אָדָם֙ אֲשֶׁר־חַ֔י תְּשַׁ֤ע מֵאוֹת֙ שָׁנָ֔ה וּשְׁלֹשִׁ֖ים שָׁנָ֑ה וַיָּמֹֽת׃"
+   },
+   {
+    "n": "5:6",
+    "text": "And Seth lived a hundred and five years, and begot Enosh.",
+    "original": "וַֽיְחִי־שֵׁ֕ת חָמֵ֥שׁ שָׁנִ֖ים וּמְאַ֣ת שָׁנָ֑ה וַיּ֖וֹלֶד אֶת־אֱנֽוֹשׁ׃"
+   },
+   {
+    "n": "5:7",
+    "text": "And Seth lived after he begot Enosh eight hundred and seven years, and begot sons and daughters.",
+    "original": "וַֽיְחִי־שֵׁ֗ת אַֽחֲרֵי֙ הוֹלִיד֣וֹ אֶת־אֱנ֔וֹשׁ שֶׁ֣בַע שָׁנִ֔ים וּשְׁמֹנֶ֥ה מֵא֖וֹת שָׁנָ֑ה וַיּ֥וֹלֶד בָּנִ֖ים וּבָנֽוֹת׃"
+   },
+   {
+    "n": "5:8",
+    "text": "And all the days of Seth were nine hundred and twelve years; and he died.",
+    "original": "וַיִּֽהְיוּ֙ כׇּל־יְמֵי־שֵׁ֔ת שְׁתֵּ֤ים עֶשְׂרֵה֙ שָׁנָ֔ה וּתְשַׁ֥ע מֵא֖וֹת שָׁנָ֑ה וַיָּמֹֽת׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 5:12-17": {
   "lines": [
    {
@@ -33758,6 +34298,61 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 6:13-22": {
+  "lines": [
+   {
+    "n": "6:13",
+    "text": "And God said unto Noah: ‘The end of all flesh is come before Me; for the earth is filled with violence through them; and, behold, I will destroy them with the earth.",
+    "original": "וַיֹּ֨אמֶר אֱלֹהִ֜ים לְנֹ֗חַ קֵ֤ץ כׇּל־בָּשָׂר֙ בָּ֣א לְפָנַ֔י כִּֽי־מָלְאָ֥ה הָאָ֛רֶץ חָמָ֖ס מִפְּנֵיהֶ֑ם וְהִנְנִ֥י מַשְׁחִיתָ֖ם אֶת־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "6:14",
+    "text": "Make thee an ark of gopher wood; with rooms shalt thou make the ark, and shalt pitch it within and without with pitch.",
+    "original": "עֲשֵׂ֤ה לְךָ֙ תֵּבַ֣ת עֲצֵי־גֹ֔פֶר קִנִּ֖ים תַּֽעֲשֶׂ֣ה אֶת־הַתֵּבָ֑ה וְכָֽפַרְתָּ֥ אֹתָ֛הּ מִבַּ֥יִת וּמִח֖וּץ בַּכֹּֽפֶר׃"
+   },
+   {
+    "n": "6:15",
+    "text": "And this is how thou shalt make it: the length of the ark three hundred cubits, the breadth of it fifty cubits, and the height of it thirty cubits.",
+    "original": "וְזֶ֕ה אֲשֶׁ֥ר תַּֽעֲשֶׂ֖ה אֹתָ֑הּ שְׁלֹ֧שׁ מֵא֣וֹת אַמָּ֗ה אֹ֚רֶךְ הַתֵּבָ֔ה חֲמִשִּׁ֤ים אַמָּה֙ רׇחְבָּ֔הּ וּשְׁלֹשִׁ֥ים אַמָּ֖ה קוֹמָתָֽהּ׃"
+   },
+   {
+    "n": "6:16",
+    "text": "A light shalt thou make to the ark, and to a cubit shalt thou finish it upward; and the door of the ark shalt thou set in the side thereof; with lower, second, and third stories shalt thou make it.",
+    "original": "צֹ֣הַר׀ תַּעֲשֶׂ֣ה לַתֵּבָ֗ה וְאֶל־אַמָּה֙ תְּכַלֶּ֣נָּה מִלְמַ֔עְלָה וּפֶ֥תַח הַתֵּבָ֖ה בְּצִדָּ֣הּ תָּשִׂ֑ים תַּחְתִּיִּ֛ם שְׁנִיִּ֥ם וּשְׁלִשִׁ֖ים תַּֽעֲשֶֽׂהָ׃"
+   },
+   {
+    "n": "6:17",
+    "text": "And I, behold, I do bring the flood of waters upon the earth, to destroy all flesh, wherein is the breath of life, from under heaven; every thing that is in the earth shall perish.",
+    "original": "וַאֲנִ֗י הִנְנִי֩ מֵבִ֨יא אֶת־הַמַּבּ֥וּל מַ֙יִם֙ עַל־הָאָ֔רֶץ לְשַׁחֵ֣ת כׇּל־בָּשָׂ֗ר אֲשֶׁר־בּוֹ֙ ר֣וּחַ חַיִּ֔ים מִתַּ֖חַת הַשָּׁמָ֑יִם כֹּ֥ל אֲשֶׁר־בָּאָ֖רֶץ יִגְוָֽע׃"
+   },
+   {
+    "n": "6:18",
+    "text": "But I will establish My covenant with thee; and thou shalt come into the ark, thou, and thy sons, and thy wife, and thy sons’ wives with thee.",
+    "original": "וַהֲקִמֹתִ֥י אֶת־בְּרִיתִ֖י אִתָּ֑ךְ וּבָאתָ֙ אֶל־הַתֵּבָ֔ה אַתָּ֕ה וּבָנֶ֛יךָ וְאִשְׁתְּךָ֥ וּנְשֵֽׁי־בָנֶ֖יךָ אִתָּֽךְ׃"
+   },
+   {
+    "n": "6:19",
+    "text": "And of every living thing of all flesh, two of every sort shalt thou bring into the ark, to keep them alive with thee; they shall be male and female.",
+    "original": "וּמִכׇּל־הָ֠חַ֠י מִֽכׇּל־בָּשָׂ֞ר שְׁנַ֧יִם מִכֹּ֛ל תָּבִ֥יא אֶל־הַתֵּבָ֖ה לְהַחֲיֹ֣ת אִתָּ֑ךְ זָכָ֥ר וּנְקֵבָ֖ה יִֽהְיֽוּ׃"
+   },
+   {
+    "n": "6:20",
+    "text": "Of the fowl after their kind, and of the cattle after their kind, of every creeping thing of the ground after its kind, two of every sort shall come unto thee, to keep them alive.",
+    "original": "מֵהָע֣וֹף לְמִינֵ֗הוּ וּמִן־הַבְּהֵמָה֙ לְמִינָ֔הּ מִכֹּ֛ל רֶ֥מֶשׂ הָֽאֲדָמָ֖ה לְמִינֵ֑הוּ שְׁנַ֧יִם מִכֹּ֛ל יָבֹ֥אוּ אֵלֶ֖יךָ לְהַֽחֲיֽוֹת׃"
+   },
+   {
+    "n": "6:21",
+    "text": "And take thou unto thee of all food that is eaten, and gather it to thee; and it shall be for food for thee, and for them.’",
+    "original": "וְאַתָּ֣ה קַח־לְךָ֗ מִכׇּל־מַֽאֲכָל֙ אֲשֶׁ֣ר יֵֽאָכֵ֔ל וְאָסַפְתָּ֖ אֵלֶ֑יךָ וְהָיָ֥ה לְךָ֛ וְלָהֶ֖ם לְאׇכְלָֽה׃"
+   },
+   {
+    "n": "6:22",
+    "text": "Thus did Noah; according to all that God commanded him, so did he.",
+    "original": "וַיַּ֖עַשׂ נֹ֑חַ כְּ֠כֹ֠ל אֲשֶׁ֨ר צִוָּ֥ה אֹת֛וֹ אֱלֹהִ֖ים כֵּ֥ן עָשָֽׂה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 6:14": {
   "lines": [
    {
@@ -34279,6 +34874,36 @@
     "n": "7:24",
     "text": "And the waters prevailed upon the earth a hundred and fifty days.",
     "original": "וַיִּגְבְּר֥וּ הַמַּ֖יִם עַל־הָאָ֑רֶץ חֲמִשִּׁ֥ים וּמְאַ֖ת יֽוֹם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 7:1-5": {
+  "lines": [
+   {
+    "n": "7:1",
+    "text": "And the LORD said unto Noah: ‘Come thou and all thy house into the ark; for thee have I seen righteous before Me in this generation.",
+    "original": "וַיֹּ֤אמֶר יְהֹוָה֙ לְנֹ֔חַ בֹּֽא־אַתָּ֥ה וְכׇל־בֵּיתְךָ֖ אֶל־הַתֵּבָ֑ה כִּֽי־אֹתְךָ֥ רָאִ֛יתִי צַדִּ֥יק לְפָנַ֖י בַּדּ֥וֹר הַזֶּֽה׃"
+   },
+   {
+    "n": "7:2",
+    "text": "Of every clean beast thou shalt take to thee seven and seven, each with his mate; and of the beasts that are not clean two [and two], each with his mate;",
+    "original": "מִכֹּ֣ל׀ הַבְּהֵמָ֣ה הַטְּהוֹרָ֗ה תִּֽקַּח־לְךָ֛ שִׁבְעָ֥ה שִׁבְעָ֖ה אִ֣ישׁ וְאִשְׁתּ֑וֹ וּמִן־הַבְּהֵמָ֡ה אֲ֠שֶׁ֠ר לֹ֣א טְהֹרָ֥ה הִ֛וא שְׁנַ֖יִם אִ֥ישׁ וְאִשְׁתּֽוֹ׃"
+   },
+   {
+    "n": "7:3",
+    "text": "of the fowl also of the air, seven and seven, male and female; to keep seed alive upon the face of all the earth.",
+    "original": "גַּ֣ם מֵע֧וֹף הַשָּׁמַ֛יִם שִׁבְעָ֥ה שִׁבְעָ֖ה זָכָ֣ר וּנְקֵבָ֑ה לְחַיּ֥וֹת זֶ֖רַע עַל־פְּנֵ֥י כׇל־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "7:4",
+    "text": "For yet seven days, and I will cause it to rain upon the earth forty days and forty nights; and every living substance that I have made will I blot out from off the face of the earth.’",
+    "original": "כִּי֩ לְיָמִ֨ים ע֜וֹד שִׁבְעָ֗ה אָֽנֹכִי֙ מַמְטִ֣יר עַל־הָאָ֔רֶץ אַרְבָּעִ֣ים י֔וֹם וְאַרְבָּעִ֖ים לָ֑יְלָה וּמָחִ֗יתִי אֶֽת־כׇּל־הַיְקוּם֙ אֲשֶׁ֣ר עָשִׂ֔יתִי מֵעַ֖ל פְּנֵ֥י הָֽאֲדָמָֽה׃"
+   },
+   {
+    "n": "7:5",
+    "text": "And Noah did according unto all that the LORD commanded him.",
+    "original": "וַיַּ֖עַשׂ נֹ֑חַ כְּכֹ֥ל אֲשֶׁר־צִוָּ֖הוּ יְהֹוָֽה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -42075,6 +42700,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "lev|Lev 1:1-2": {
+  "lines": [
+   {
+    "n": "1:1",
+    "text": "And the LORD called unto Moses, and spoke unto him out of the tent of meeting, saying:",
+    "original": "וַיִּקְרָ֖א אֶל־מֹשֶׁ֑ה וַיְדַבֵּ֤ר יְהֹוָה֙ אֵלָ֔יו מֵאֹ֥הֶל מוֹעֵ֖ד לֵאמֹֽר׃"
+   },
+   {
+    "n": "1:2",
+    "text": "Speak unto the children of Israel, and say unto them: When any man of you bringeth an offering unto the LORD, ye shall bring your offering of the cattle, even of the herd or of the flock.",
+    "original": "דַּבֵּ֞ר אֶל־בְּנֵ֤י יִשְׂרָאֵל֙ וְאָמַרְתָּ֣ אֲלֵהֶ֔ם אָדָ֗ם כִּֽי־יַקְרִ֥יב מִכֶּ֛ם קׇרְבָּ֖ן לַֽיהֹוָ֑ה מִן־הַבְּהֵמָ֗ה מִן־הַבָּקָר֙ וּמִן־הַצֹּ֔אן תַּקְרִ֖יבוּ אֶת־קׇרְבַּנְכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "lev|Lev 1:1-9": {
   "lines": [
    {
@@ -42806,6 +43446,21 @@
     "n": "18:21",
     "text": "And thou shalt not give any of thy seed to set them apart to Molech, neither shalt thou profane the name of thy God: I am the LORD.",
     "original": "וּמִֽזַּרְעֲךָ֥ לֹא־תִתֵּ֖ן לְהַעֲבִ֣יר לַמֹּ֑לֶךְ וְלֹ֧א תְחַלֵּ֛ל אֶת־שֵׁ֥ם אֱלֹהֶ֖יךָ אֲנִ֥י יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "lev|Lev 19:1-2": {
+  "lines": [
+   {
+    "n": "19:1",
+    "text": "And the LORD spoke unto Moses, saying:",
+    "original": "וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃"
+   },
+   {
+    "n": "19:2",
+    "text": "Speak unto all the congregation of the children of Israel, and say unto them: Ye shall be holy; for I the LORD your God am holy.",
+    "original": "דַּבֵּ֞ר אֶל־כׇּל־עֲדַ֧ת בְּנֵי־יִשְׂרָאֵ֛ל וְאָמַרְתָּ֥ אֲלֵהֶ֖ם קְדֹשִׁ֣ים תִּהְי֑וּ כִּ֣י קָד֔וֹשׁ אֲנִ֖י יְהֹוָ֥ה אֱלֹהֵיכֶֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -47101,6 +47756,26 @@
     "n": "8:10",
     "text": "Then he said unto them: ‘Go your way, eat the fat, and drink the sweet, and send portions unto him for whom nothing is prepared; for this day is holy unto our Lord; neither be ye grieved; for the joy of the LORD is your strength.’",
     "original": "וַיֹּ֣אמֶר לָהֶ֡ם לְכוּ֩ אִכְל֨וּ מַשְׁמַנִּ֜ים וּשְׁת֣וּ מַֽמְתַקִּ֗ים וְשִׁלְח֤וּ מָנוֹת֙ לְאֵ֣ין נָכ֣וֹן ל֔וֹ כִּֽי־קָד֥וֹשׁ הַיּ֖וֹם לַאֲדֹנֵ֑ינוּ וְאַל־תֵּ֣עָצֵ֔בוּ כִּֽי־חֶדְוַ֥ת יְהֹוָ֖ה הִ֥יא מָֽעֻזְּכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "neh|Neh 8:1-3": {
+  "lines": [
+   {
+    "n": "8:1",
+    "text": "all the people gathered themselves together as one man into the broad place that was before the water gate; and they spoke unto Ezra the scribe to bring the book of the Law of Moses, which the LORD had commanded to Israel.",
+    "original": "וַיֵּאָסְפ֤וּ כׇל־הָעָם֙ כְּאִ֣ישׁ אֶחָ֔ד אֶל־הָ֣רְח֔וֹב אֲשֶׁ֖ר לִפְנֵ֣י שַֽׁעַר־הַמָּ֑יִם וַיֹּֽאמְרוּ֙ לְעֶזְרָ֣א הַסֹּפֵ֔ר לְהָבִ֗יא אֶת־סֵ֙פֶר֙ תּוֹרַ֣ת מֹשֶׁ֔ה אֲשֶׁר־צִוָּ֥ה יְהֹוָ֖ה אֶת־יִשְׂרָאֵֽל׃"
+   },
+   {
+    "n": "8:2",
+    "text": "And Ezra the priest brought the Law before the congregation, both men and women, and all that could hear with understanding, upon the first day of the seventh month.",
+    "original": "וַיָּבִ֣יא עֶזְרָ֣א הַ֠כֹּהֵ֠ן אֶֽת־הַתּוֹרָ֞ה לִפְנֵ֤י הַקָּהָל֙ מֵאִ֣ישׁ וְעַד־אִשָּׁ֔ה וְכֹ֖ל מֵבִ֣ין לִשְׁמֹ֑עַ בְּי֥וֹם אֶחָ֖ד לַחֹ֥דֶשׁ הַשְּׁבִיעִֽי׃"
+   },
+   {
+    "n": "8:3",
+    "text": "And he read therein before the broad place that was before the water gate from early morning until midday, in the presence of the men and the women, and of those that could understand; and the ears of all the people were attentive unto the book of the Law.",
+    "original": "וַיִּקְרָא־בוֹ֩ לִפְנֵ֨י הָרְח֜וֹב אֲשֶׁ֣ר׀ לִפְנֵ֣י שַֽׁעַר־הַמַּ֗יִם מִן־הָאוֹר֙ עַד־מַחֲצִ֣ית הַיּ֔וֹם נֶ֛גֶד הָאֲנָשִׁ֥ים וְהַנָּשִׁ֖ים וְהַמְּבִינִ֑ים וְאׇזְנֵ֥י כׇל־הָעָ֖ם אֶל־סֵ֥פֶר הַתּוֹרָֽה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -51472,6 +52147,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:75": {
+  "lines": [
+   {
+    "n": "2:75",
+    "text": "Have ye any hope that they will be true to you when a party of them used to listen to the word of Allah, then used to change it, after they had understood it, knowingly?",
+    "original": "۞ أَفَتَطْمَعُونَ أَن يُؤْمِنُوا۟ لَكُمْ وَقَدْ كَانَ فَرِيقٌۭ مِّنْهُمْ يَسْمَعُونَ كَلَٰمَ ٱللَّهِ ثُمَّ يُحَرِّفُونَهُۥ مِنۢ بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 2:97-98": {
   "lines": [
    {
@@ -53078,6 +53763,16 @@
     "n": "5:32",
     "text": "For that cause We decreed for the Children of Israel that whosoever killeth a human being for other than manslaughter or corruption in the earth, it shall be as if he had killed all mankind, and whoso saveth the life of one, it shall be as if he had saved the life of all mankind. Our messengers came unto them of old with clear proofs (of Allah's Sovereignty), but afterwards lo! many of them became prodigals in the earth.",
     "original": "مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنَّهُۥ مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍۢ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًۭا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًۭا ۚ وَلَقَدْ جَآءَتْهُمْ رُسُلُنَا بِٱلْبَيِّنَٰتِ ثُمَّ إِنَّ كَثِيرًۭا مِّنْهُم بَعْدَ ذَٰلِكَ فِى ٱلْأَرْضِ لَمُسْرِفُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 5:44": {
+  "lines": [
+   {
+    "n": "5:44",
+    "text": "Lo! We did reveal the Torah, wherein is guidance and a light, by which the prophets who surrendered (unto Allah) judged the Jews, and the rabbis and the priests (judged) by such of Allah's Scripture as they were bidden to observe, and thereunto were they witnesses. So fear not mankind, but fear Me. And My revelations for a little gain. Whoso judgeth not by that which Allah hath revealed: such are disbelievers.",
+    "original": "إِنَّآ أَنزَلْنَا ٱلتَّوْرَىٰةَ فِيهَا هُدًۭى وَنُورٌۭ ۚ يَحْكُمُ بِهَا ٱلنَّبِيُّونَ ٱلَّذِينَ أَسْلَمُوا۟ لِلَّذِينَ هَادُوا۟ وَٱلرَّبَّٰنِيُّونَ وَٱلْأَحْبَارُ بِمَا ٱسْتُحْفِظُوا۟ مِن كِتَٰبِ ٱللَّهِ وَكَانُوا۟ عَلَيْهِ شُهَدَآءَ ۚ فَلَا تَخْشَوُا۟ ٱلنَّاسَ وَٱخْشَوْنِ وَلَا تَشْتَرُوا۟ بِـَٔايَٰتِى ثَمَنًۭا قَلِيلًۭا ۚ وَمَن لَّمْ يَحْكُم بِمَآ أَنزَلَ ٱللَّهُ فَأُو۟لَٰٓئِكَ هُمُ ٱلْكَٰفِرُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -55237,6 +55932,79 @@
    {
     "text": "The baraita now considers the authors of the biblical books: And who wrote the books of the Bible? Moses wrote his own book, i.e., the Torah, and the portion of Balaam in the Torah, and the book of Job. Joshua wrote his own book and eight verses in the Torah, which describe the death of Moses. Samuel wrote his own book, the book of Judges, and the book of Ruth. David wrote the book of Psalms by means of ten elders of previous generations, assembling a collection that included compositions of others along with his own. He included psalms authored by Adam the first man, by Melchizedek king of Salem, and by Abraham, and by Moses, and by Heman, and by Jeduthun, and by Asaph,",
     "original": "וּמִי כְּתָבָן? מֹשֶׁה כָּתַב סִפְרוֹ וּפָרָשַׁת בִּלְעָם וְאִיּוֹב. יְהוֹשֻׁעַ כָּתַב סִפְרוֹ וּשְׁמוֹנָה פְּסוּקִים שֶׁבַּתּוֹרָה. שְׁמוּאֵל כָּתַב סִפְרוֹ וְשׁוֹפְטִים וְרוּת. דָּוִד כָּתַב סֵפֶר תְּהִלִּים – עַל יְדֵי עֲשָׂרָה זְקֵנִים: עַל יְדֵי אָדָם הָרִאשׁוֹן, עַל יְדֵי מַלְכִּי צֶדֶק, וְעַל יְדֵי אַבְרָהָם, וְעַל יְדֵי מֹשֶׁה, וְעַל יְדֵי הֵימָן, וְעַל יְדֵי יְדוּתוּן, וְעַל יְדֵי אָסָף,"
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Bava Batra 15a": {
+  "lines": [
+   {
+    "text": "and by the three sons of Korah.",
+    "original": "וְעַל יְדֵי שְׁלֹשָׁה בְּנֵי קֹרַח."
+   },
+   {
+    "text": "Jeremiah wrote his own book, and the book of Kings, and Lamentations. Hezekiah and his colleagues wrote the following, and a mnemonic to remember which books they wrote is yod, mem, shin, kuf: Isaiah [Yeshaya], Proverbs [Mishlei], Song of Songs [Shir HaShirim], and Ecclesiastes [Kohelet]. The members of the Great Assembly wrote the following, and a mnemonic to remember these books is kuf, nun, dalet, gimmel: Ezekiel [Yeḥezkel ], and the Twelve Prophets [Sheneim Asar], Daniel [Daniel ], and the Scroll of Esther [Megillat Ester]. Ezra wrote his own book and the genealogy of the book of Chronicles until his period.",
+    "original": "יִרְמְיָה כָּתַב סִפְרוֹ וְסֵפֶר מְלָכִים וְקִינוֹת. חִזְקִיָּה וְסִיעָתוֹ כָּתְבוּ (יִמְשָׁק סִימָן:) יְשַׁעְיָה, מִשְׁלֵי, שִׁיר הַשִּׁירִים וְקֹהֶלֶת. אַנְשֵׁי כְּנֶסֶת הַגְּדוֹלָה כָּתְבוּ (קַנְדָּג סִימָן:) יְחֶזְקֵאל וּשְׁנֵים עָשָׂר, דָּנִיֵּאל וּמְגִילַת אֶסְתֵּר. עֶזְרָא כָּתַב סִפְרוֹ, וְיַחַס שֶׁל דִּבְרֵי הַיָּמִים עַד לוֹ."
+   },
+   {
+    "text": "The Gemara comments: This supports Rav, as Rav Yehuda says that Rav says: Ezra did not ascend from Babylonia to Eretz Yisrael until he established his own genealogy, and after that he ascended. This genealogy is what is written in the book of Chronicles. And who completed the book of Chronicles for the generations following Ezra? Nehemiah, son of Hacaliah.",
+    "original": "מְסַיְּיעָא לֵיהּ לְרַב, דְּאָמַר רַב יְהוּדָה אָמַר רַב: לֹא עָלָה עֶזְרָא מִבָּבֶל, עַד שֶׁיִּחֵס עַצְמוֹ וְעָלָה. וּמַאן אַסְּקֵיהּ? נְחֶמְיָה בֶּן חֲכַלְיָה."
+   },
+   {
+    "text": "The Gemara elaborates on the particulars of this baraita: The Master said above that Joshua wrote his own book and eight verses of the Torah. The Gemara comments: This baraita is taught in accordance with the one who says that it was Joshua who wrote the last eight verses in the Torah. This point is subject to a tannaitic dispute, as it is taught in another baraita: “And Moses the servant of the Lord died there” (Deuteronomy 34:5); is it possible that after Moses died, he himself wrote “And Moses died there”? Rather, Moses wrote the entire Torah until this point, and Joshua wrote from this point forward; this is the statement of Rabbi Yehuda. And some say that Rabbi Neḥemya stated this opinion.",
+    "original": "אָמַר מָר: יְהוֹשֻׁעַ כָּתַב סִפְרוֹ וּשְׁמוֹנָה פְּסוּקִים שֶׁבַּתּוֹרָה. תַּנְיָא כְּמַאן דְּאָמַר: שְׁמוֹנָה פְּסוּקִים שֶׁבַּתּוֹרָה יְהוֹשֻׁעַ כְּתָבָן. דְּתַנְיָא ״וַיָּמׇת שָׁם מֹשֶׁה עֶבֶד ה׳״ – אֶפְשָׁר מֹשֶׁה מֵת, וְכָתַב: ״וַיָּמׇת שָׁם מֹשֶׁה״?! אֶלָּא עַד כָּאן כָּתַב מֹשֶׁה, מִכָּאן וְאֵילָךְ כָּתַב יְהוֹשֻׁעַ; דִּבְרֵי רַבִּי יְהוּדָה, וְאָמְרִי לַהּ רַבִּי נְחֶמְיָה."
+   },
+   {
+    "text": "Rabbi Shimon said to him: Is it possible that the Torah scroll was missing a single letter? But it is written: “Take this Torah scroll” (Deuteronomy 31:26), indicating that the Torah was complete as is and that nothing further would be added to it. Rather, until this point the Holy One, Blessed be He, dictated and Moses repeated after Him and wrote the text. From this point forward, with respect to Moses’ death, the Holy One, Blessed be He, dictated and Moses wrote with tears. The fact that the Torah was written by way of dictation can be seen later, as it is stated concerning the writing of the Prophets: “And Baruch said to them: He dictated all these words to me, and I wrote them with ink in the scroll” (Jeremiah 36:18).",
+    "original": "אָמַר לוֹ רַבִּי שִׁמְעוֹן: אֶפְשָׁר סֵפֶר תּוֹרָה חָסֵר אוֹת אַחַת, וּכְתִיב: ״לָקֹחַ אֵת סֵפֶר הַתּוֹרָה הַזֶּה״?! אֶלָּא עַד כָּאן הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹמֵר – וּמֹשֶׁה אוֹמֵר וְכוֹתֵב; מִכָּאן וְאֵילָךְ הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹמֵר – וּמֹשֶׁה כּוֹתֵב בְּדֶמַע, כְּמוֹ שֶׁנֶּאֱמַר לְהַלָּן: ״וַיֹּאמֶר לָהֶם בָּרוּךְ: מִפִּיו יִקְרָא אֵלַי אֵת כׇּל הַדְּבָרִים הָאֵלֶּה, וַאֲנִי כּוֹתֵב עַל הַסֵּפֶר בַּדְּיוֹ״."
+   },
+   {
+    "text": "The Gemara asks: In accordance with whose opinion is that which Rabbi Yehoshua bar Abba says that Rav Giddel says that Rav says: When the Torah is read publicly in the synagogue, one person reads the last eight verses in the Torah, and that section may not be divided between two readers? Shall we say that this is in accordance with the opinion of Rabbi Yehuda and not in accordance with the opinion of Rabbi Shimon, as according to Rabbi Shimon these verses are an integral part of the Torah, written by Moses just like the rest? The Gemara answers: Even if you say that this was said in accordance with the opinion of Rabbi Shimon, since they differ from the rest of the Torah in one way, as Moses wrote them with tears, they differ from the rest of the Torah in this way as well, i.e., they may not be divided between two readers.",
+    "original": "כְּמַאן אָזְלָא הָא דְּאָמַר רַבִּי יְהוֹשֻׁעַ בַּר אַבָּא אָמַר רַב גִּידֵּל אָמַר רַב: שְׁמוֹנָה פְּסוּקִים שֶׁבַּתּוֹרָה יָחִיד קוֹרֵא אוֹתָן? לֵימָא רַבִּי יְהוּדָה הִיא – וּדְלָא כְּרַבִּי שִׁמְעוֹן? אֲפִילּוּ תֵּימָא רַבִּי שִׁמְעוֹן, הוֹאִיל וְאִשְׁתַּנּוֹ – אִשְׁתַּנּוֹ."
+   },
+   {
+    "text": "It is stated in the baraita that Joshua wrote his own book. The Gemara asks: But isn’t it written toward the end of the book: “And Joshua, son of Nun, the servant of the Lord, died” (Joshua 24:29)? Is it possible that Joshua wrote this? The Gemara answers: Aaron’s son Eleazar completed it. The Gemara asks: But isn’t it also written: “And Eleazar, son of Aaron, died” (Joshua 24:33)? The Gemara answers: Pinehas completed it.",
+    "original": "יְהוֹשֻׁעַ כָּתַב סִפְרוֹ. וְהָכְתִיב: ״וַיָּמׇת יְהוֹשֻׁעַ בִּן נוּן עֶבֶד ה׳״! דְּאַסְּקֵיהּ אֶלְעָזָר. וְהָכְתִיב: ״וְאֶלְעָזָר בֶּן אַהֲרֹן מֵת״! דְּאַסְּקֵיהּ פִּנְחָס."
+   },
+   {
+    "text": "It is also stated in the baraita that Samuel wrote his own book. The Gemara asks: But isn’t it written: “And Samuel died” (I Samuel 28:3)? The Gemara answers: Gad the seer and Nathan the prophet finished it.",
+    "original": "שְׁמוּאֵל כָּתַב סִפְרוֹ. וְהָכְתִיב: ״וּשְׁמוּאֵל מֵת״! דְּאַסְּקֵיהּ גָּד הַחוֹזֶה וְנָתָן הַנָּבִיא."
+   },
+   {
+    "text": "It is further stated that David wrote the book of Psalms by means of ten elders, whom the baraita proceeds to list. The Gemara asks: But then let it also count Ethan the Ezrahite among the contributors to the book of Psalms, as it is he who is credited with Psalms, chapter 89. Rav says: Ethan the Ezrahite is the same person as Abraham. Proof for this is the fact that it is written here: “A Maskil of Ethan the Ezrahite” (Psalms 89:1), and it is written there: “Who raised up one from the east [mizraḥ], whom righteousness met wherever he set his foot” (Isaiah 41:2). The latter verse is understood as referring to Abraham, who came from the east, and for that reason he is called Ethan the Ezrahite in the former verse.",
+    "original": "דָּוִד כָּתַב סֵפֶר תְּהִלִּים – עַל יְדֵי עֲשָׂרָה זְקֵנִים. וְלִיחְשׁוֹב נָמֵי אֵיתָן הָאֶזְרָחִי! אָמַר רַב: אֵיתָן הָאֶזְרָחִי זֶה הוּא אַבְרָהָם – כְּתִיב הָכָא: ״אֵיתָן הָאֶזְרָחִי״, וּכְתִיב הָתָם: ״מִי הֵעִיר מִמִּזְרָח צֶדֶק [וְגוֹ׳]״."
+   },
+   {
+    "text": "The Gemara asks: The baraita counts Moses among the ten elders whose works are included in the book of Psalms, and it also counts Heman. But doesn’t Rav say: The Heman mentioned in the Bible (I Kings 5:11) is the same person as Moses? This is proven by the fact that it is written here: “Heman” (Psalms 88:1), which is Aramaic for trusted, and it is written there about Moses: “For he is the trusted one in all My house” (Numbers 12:7). The Gemara answers: There were two Hemans, one of whom was Moses, and the other a Temple singer from among the descendants of Samuel.",
+    "original": "קָא חָשֵׁיב מֹשֶׁה וְקָא חָשֵׁיב הֵימָן, וְהָאָמַר רַב: הֵימָן זֶה מֹשֶׁה – כְּתִיב הָכָא: ״הֵימָן״, וּכְתִיב הָתָם: ״בְּכׇל בֵּיתִי נֶאֱמָן הוּא״! תְּרֵי הֵימָן הֲווֹ."
+   },
+   {
+    "text": "The baraita further states that Moses wrote his own book, i.e., the Torah, the portion of Balaam, and the book of Job. This supports Rabbi Levi bar Laḥma, as Rabbi Levi bar Laḥma says: Job lived in the time of Moses. It is written here with regard to Job: “Oh, that my words were written now [eifo]” (Job 19:23), and it is written there in Moses’ words to God: “For in what shall it be known here [eifo]” (Exodus 33:16). The unusual use of the word eifo in these two places indicates that Job and Moses lived in the same generation.",
+    "original": "מֹשֶׁה כָּתַב סִפְרוֹ וּפָרָשַׁת בִּלְעָם וְאִיּוֹב. מְסַיְּיעָא לֵיהּ לְרַבִּי לֵוִי בַּר לַחְמָא – דְּאָמַר רַבִּי לֵוִי בַּר לַחְמָא: אִיּוֹב בִּימֵי מֹשֶׁה הָיָה – כְּתִיב הָכָא: ״מִי יִתֵּן אֵפוֹא וְיִכָּתְבוּן מִלָּי״, וּכְתִיב הָתָם: ״וּבַמֶּה יִוָּדַע אֵפוֹא״."
+   },
+   {
+    "text": "The Gemara comments: But if that is the proof, say that Job lived in the time of Isaac, as it is written in connection with Isaac: “Who then [eifo] is he that has taken venison” (Genesis 27:33). Or say that he lived in the time of Jacob, as it is written with respect to Jacob: “If it must be so now [eifo], do this” (Genesis 43:11). Or say that he lived in the time of Joseph, as it is written with respect to Joseph: “Tell me, I pray you, where [eifo] are they feeding their flocks?” (Genesis 37:16).",
+    "original": "וְאֵימָא בִּימֵי יִצְחָק, דִּכְתִיב: ״מִי אֵפוֹא הוּא הַצָּד צַיִד״! וְאֵימָא בִּימֵי יַעֲקֹב, דִּכְתִיב: ״אִם כֵּן אֵפוֹא זֹאת עֲשׂוּ״! וְאֵימָא בִּימֵי יוֹסֵף, דִּכְתִיב: ״אֵיפֹה הֵם רוֹעִים״!"
+   },
+   {
+    "text": "The Gemara answers: It could not enter your mind to say this, as it is written in the continuation of the previously mentioned verse: “Oh, that my words were inscribed [veyuḥaku] in a book” (Job 19:23), and it is Moses who is called the inscriber, as it is written with regard to him: “And he provided the first part for himself, for there was the inscriber’s [meḥokek] portion reserved” (Deuteronomy 33:21).",
+    "original": "לָא סָלְקָא דַּעְתָּךְ, דִּכְתִיב: ״מִי יִתֵּן בַּסֵּפֶר וְיֻחָקוּ״ – וּמֹשֶׁה הוּא דְּאִיקְּרִי ״מְחוֹקֵק״, דִּכְתִיב: ״וַיַּרְא רֵאשִׁית לוֹ כִּי שָׁם חֶלְקַת מְחֹקֵק סָפוּן״."
+   },
+   {
+    "text": "Rava says: Job lived at the time of the spies whom Moses sent to scout the land of Canaan. This is proven by the fact that it is written here: “There was a man in the land of Utz, whose name was Job” (Job 1:1), and it is written there in the account of the spies: “Whether there are trees [eitz] in it” (Numbers 13:20). The Gemara asks: Is it comparable? Here the word that is used is Utz, whereas there the word is eitz. The Gemara answers: This is what Moses said to Israel, i.e., to the spies: Is that man named Job still alive, he whose years are as long as the years of a tree and who protects his generation like a tree? This is why the allusion to him here is through the word eitz, rather than Utz.",
+    "original": "רָבָא אָמַר: אִיּוֹב בִּימֵי מְרַגְּלִים הָיָה – כְּתִיב הָכָא: ״אִישׁ הָיָה בְאֶרֶץ עוּץ, אִיּוֹב שְׁמוֹ״, וּכְתִיב הָתָם: ״הֲיֵשׁ בָּהּ עֵץ״. מִי דָּמֵי?! הָכָא ״עוּץ״, הָתָם ״עֵץ״! הָכִי קָאָמַר לְהוּ מֹשֶׁה לְיִשְׂרָאֵל: יֶשְׁנוֹ לְאוֹתוֹ אָדָם שֶׁשְּׁנוֹתָיו אֲרוּכּוֹת כְּעֵץ, וּמֵגֵין עַל דּוֹרוֹ כְּעֵץ?"
+   },
+   {
+    "text": "The Gemara relates that one of the Sages sat before Rabbi Shmuel bar Naḥmani and he sat and said: Job never existed and was never created; there was never such a person as Job. Rather, his story was a parable. Rabbi Shmuel bar Naḥmani said to him: In rebuttal to you, the verse states: “There was a man in the Land of Utz whose name was Job” (Job 1:1), which indicates that such a man did indeed exist.",
+    "original": "יָתֵיב הָהוּא מֵרַבָּנַן קַמֵּיהּ דְּרַבִּי שְׁמוּאֵל בַּר נַחְמָנִי, וְיָתֵיב וְקָאָמַר: אִיּוֹב לֹא הָיָה וְלֹא נִבְרָא, אֶלָּא מָשָׁל הָיָה. אֲמַר לֵיהּ: עָלֶיךָ אָמַר קְרָא: ״אִישׁ הָיָה בְאֶרֶץ עוּץ, אִיּוֹב שְׁמוֹ״."
+   },
+   {
+    "text": "The Gemara asks: But if that is so, that the words “there was” prove that Job existed, what shall we say about the parable that Natan the prophet presented to David: “There were two men in one city; the one rich and the other poor. The rich man had very many flocks and herds, but the poor man had nothing except one little lamb, which he had bought and reared” (II Samuel 12:3)? Was there really such a person? Rather, it was merely a parable; here too it is merely a parable. The Gemara answers: If so, that it is a parable, why state his name and the name of his city? Rather, Job was clearly a real person.",
+    "original": "אֶלָּא מֵעַתָּה, ״וְלָרָשׁ אֵין כֹּל כִּי אִם כִּבְשָׂה אַחַת קְטַנָּה, אֲשֶׁר קָנָה וַיְחַיֶּהָ וְגוֹ׳״, מִי הֲוָה? אֶלָּא מָשָׁל בְּעָלְמָא, הָכָא נָמֵי מָשָׁל בְּעָלְמָא. אִם כֵּן, שְׁמוֹ וְשֵׁם עִירוֹ לָמָּה?"
+   },
+   {
+    "text": "The Gemara cites another opinion with regard to the time when Job lived. Rabbi Yoḥanan and Rabbi Elazar both say: Job was among those who ascended from the exile to Eretz Yisrael at the start of the Second Temple period, and his house of study was in Tiberias. The Gemara raises an objection from what is taught in a baraita: The days of Job’s life extended from when Israel entered Egypt until they left, indicating that this is the period during which he lived and not, as suggested, in the early days of the Second Temple.",
+    "original": "רַבִּי יוֹחָנָן וְרַבִּי אֶלְעָזָר דְאָמְרִי תַּרְוַיְיהוּ: אִיּוֹב מֵעוֹלֵי גוֹלָה הָיָה, וּבֵית מִדְרָשׁוֹ בִּטְבֶרְיָא הָיָה. מֵיתִיבִי: יְמֵי שְׁנוֹתָיו שֶׁל אִיּוֹב – מִשָּׁעָה שֶׁנִּכְנְסוּ יִשְׂרָאֵל לְמִצְרַיִם, וְעַד שֶׁיָּצְאוּ!"
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

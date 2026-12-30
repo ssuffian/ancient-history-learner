@@ -10,6 +10,12 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
   for (const p of t.people) yield { owner: `person "${p.id}"`, cites: p.cites };
   for (const p of t.places) yield { owner: `place "${p.id}"`, cites: p.cites };
   for (const v of t.tellers) yield { owner: `teller "${v.voice}"`, cites: v.cites };
+  if (t.authors) {
+    const { writers, name, clues, examples, views } = t.authors;
+    for (const w of writers) yield { owner: `writer "${w.id}"`, cites: w.cites };
+    for (const n of name) yield { owner: "authors (the name of God)", cites: n.cites };
+    for (const x of [...clues, ...examples, ...views]) yield { owner: `authors "${x.title}"`, cites: x.cites };
+  }
   for (const n of t.names) {
     yield { owner: `name "${n.id}"`, cites: n.torah.cites };
     if (n.scholars) yield { owner: `name "${n.id}" (scholars)`, cites: n.scholars.cites };

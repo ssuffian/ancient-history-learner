@@ -12,7 +12,7 @@ const at = (path: string) => SECTIONS.filter((s) => inSection(s, path)).map((s) 
 
 describe("the menu and its tabs", () => {
   it("puts every address in one menu item", () => {
-    for (const [path, label] of [["/timeline/stories", "Timeline"], ["/when-where/judges", "Timeline"], ["/tree/david", "Timeline"], ["/neighbors", "Places"], ["/holidays/purim", "Calendar"], ["/calendar/bo", "Calendar"], ["/companions/", "Teachers and followers"], ["/names", "Glossary"], ["/tellers", "Glossary"], ["/stories/the-flood", "Stories"]]) expect(at(path), path).toEqual([label]);
+    for (const [path, label] of [["/timeline/stories", "Timeline"], ["/when-where/judges", "Timeline"], ["/tree/david", "Timeline"], ["/neighbors", "Places"], ["/holidays/purim", "Calendar"], ["/calendar/bo", "Calendar"], ["/companions/", "Teachers and followers"], ["/names", "Glossary"], ["/tellers", "Glossary"], ["/authors", "Glossary"], ["/stories/the-flood", "Stories"]]) expect(at(path), path).toEqual([label]);
     expect(at("/")).toEqual([]);
   });
   it("has a real page behind every item and tab", () => {

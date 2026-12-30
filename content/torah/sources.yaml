@@ -803,12 +803,8 @@ about:
     about: "A life of Moses in Greek, by Philo, a Jewish thinker in Alexandria in Egypt who lived from about 20 BCE to 50 CE."
   sifrei-deuteronomy:
     about: "One of the oldest collections of rabbis’ comments on Deuteronomy, put together in the land of Israel about 200–300 CE."
-  ibn-ezra:
-    about: "Notes on the Bible by Abraham ibn Ezra, a Jewish scholar and poet from Spain who lived from 1089 to 1167."
   egeria:
     about: "A long letter by a Christian woman who traveled in Egypt, Sinai and the Holy Land about 381–384 CE. She wrote it for a group of women at home."
-  origen-principles:
-    about: "A book on Christian belief by Origen, a scholar from Alexandria in Egypt, written about 220–230 CE."
   clement-stromata:
     about: "Notes on faith and learning by Clement, a Christian teacher in Alexandria in Egypt, written about 200 CE."
   livy:
@@ -5856,12 +5852,6 @@ passages:
     link: "https://www.gutenberg.org/ebooks/17150"
     lines:
       - { n: "16", text: "If a man has harboured in his house a manservant or a maidservant, fugitive from the palace, or a poor man, and has not produced them at the demand of the commandant, the owner of that house shall be put to death." }
-  "josephus-antiquities|1.11.2":
-    edition: "Translation: William Whiston, 1737 (public domain)."
-    link: "https://pseudepigrapha.com/josephus/ant-1.html"
-    lines:
-      - { n: "1.11.2", text: "saw three angels; and thinking them to be strangers, he rose up, and saluted them, and desired they would accept of an entertainment, and abide with him" }
-      - { text: "Now they made a show of eating; and besides, they asked him about his wife Sarah, where she was; and when he said she was within, they said they would come again hereafter, and find her become a mother. Upon which the woman laughed, and said that it was impossible she should bear children, since she was ninety years of age, and her husband was a hundred." }
   "nachmanides|Genesis 12:10":
     edition: "Translation: Charles B. Chavel, 1971 (CC-BY), from Sefaria."
     link: "https://www.sefaria.org/Ramban_on_Genesis.12.10"
@@ -6004,7 +5994,7 @@ passages:
     lines:
       - { n: "113", text: "But you make a theological discussion as to why one ‘α’ was added to Abraham’s first name … But why do you not similarly investigate the reason why the name of Oshea the son of Nave (Nun), which his father gave him, was changed to Jesus (Joshua)?" }
       - { text: "… and as he, not Moses, led the people into the Holy Land, and as he distributed it by lot to those who entered along with him, so also Jesus the Christ will turn again the dispersion of the people, and will distribute the good land to each one, though not in the same manner. For the former gave them a temporary inheritance, seeing he was neither Christ who is God, nor the Son of God; but the latter, after the holy resurrection, shall give us the eternal possession." }
-  "origen-principles|3.2.1":
+  "origen-first-principles|3.2.1":
     edition: "Translation: Frederick Crombie, 1885 (public domain)."
     link: "https://www.newadvent.org/fathers/04123.htm"
     lines:

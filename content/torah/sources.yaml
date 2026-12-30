@@ -1028,6 +1028,8 @@ about:
     about: "A historian’s introduction to the part of al-Tabari’s history that covers Muhammad’s years in Mecca. It weighs how far each report can be trusted."
   "crone-2008":
     about: "A short article from 2008 by Patricia Crone, a historian of early Islam who doubted much of the traditional story. She sets out what can and cannot be known about Muhammad."
+  "saba-2017":
+    about: "A historian’s review of Before Orthodoxy, a book by Shahab Ahmed about the “satanic verses.” It sums up how early Muslims told that story and why later ones rejected it."
   "shoemaker-2022":
     about: "A book of 2022 by a historian of religion. He argues that the Qur’an was gathered later than Muslims hold, and that the lives of Muhammad tell us little about his own time."
   "goerke-2012":
@@ -8186,6 +8188,9 @@ passages:
   "tabari|vol. 6, pp. 80–87":
     note: "Reports on who was the first male to believe: some name Ali, some Abu Bakr, some Zayd. An early scholar is quoted as saying that there was a difference of opinion."
     link: "https://archive.org/details/tabarivolume06"
+  "tabari|vol. 6, pp. 107–112":
+    note: "Two reports, both from Muhammad ibn Ka’b al-Qurazi, one of them by way of Ibn Ishaq. Satan casts words on Muhammad’s tongue: “These are the high-flying cranes; verily their intercession is accepted with approval.” Quraysh bow down with him. Gabriel says that he did not bring those words, and God cancels them. Some believers come home from Abyssinia on a false rumor of peace. The translators note that Ibn Hisham left this out of his edition of Ibn Ishaq."
+    link: "https://archive.org/details/tabarivolume06"
   "tabari|vol. 6, p. 131":
     note: "Al-Tabari gives Ibn Ishaq’s account of the meeting at Aqaba. The translators’ note says that to face Syria in prayer means to face Jerusalem, as the Jews did, and that the change to Mecca came about February 624."
     link: "https://archive.org/details/tabarivolume06"
@@ -8200,6 +8205,9 @@ passages:
     link: "https://archive.org/details/tabarivolume06"
   "watt-1988|p. xxxiii":
     note: "“There is no way of discovering how much he knew about Judaism and Christianity before his revelations began.” Watt thinks it unlikely that the Bible had been put into Arabic, or that anyone in Mecca had a copy."
+    link: "https://archive.org/details/tabarivolume06"
+  "watt-1988|pp. xxxiv–xxxv":
+    note: "Watt says that the truth of the story “cannot be doubted,” since no Muslim would invent it. He adds that many Muslims reject it as unworthy of Muhammad. He thinks that Muhammad probably took the three goddesses for angels, and that some time passed before the verses were cancelled. The full story, he says, “will never be known.”"
     link: "https://archive.org/details/tabarivolume06"
   "watt-1988|p. xxxviii":
     note: "Asks whether the chapter that begins “Read” was really the first, and says that some scholars placed several chapters before it. Reports that Western scholars have linked the word Namus to the Greek for law, and reads Waraqa as saying that Muhammad’s Lord was the God who came to Moses."

@@ -24,7 +24,8 @@ describe("the home page", () => {
   });
   it("links to every page in the menu, and every tab", async () => {
     await at("2026-12-29");
-    const links = part("Where to start").getAllByRole("link").map((a) => a.getAttribute("href"));
+    expect(screen.getByRole("heading", { name: "Where to start?" }).closest("details")!.open).toBe(false);
+    const links = part("Where to start?").getAllByRole("link").map((a) => a.getAttribute("href"));
     for (const href of SECTIONS.flatMap((s) => [s.href, ...(s.tabs ?? []).map((t) => t.href)])) expect(links).toContain(href);
   });
 });

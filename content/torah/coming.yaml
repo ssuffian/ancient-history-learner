@@ -3,6 +3,8 @@
 - { id: cain-and-abel, title: Cain and Abel, order: 2, group: beginnings, status: coming, reference: Genesis 4, line: "The first brothers, and the first killing." }
 - { id: abrahams-call, title: "Abraham, Hagar and Ishmael", order: 5, group: family, status: coming, reference: Genesis 12–21, line: "A family is promised a land and a son, and the first son is sent away." }
 - { id: jacob-and-esau, title: Jacob and Esau, order: 8, group: family, status: coming, reference: Genesis 25–28, line: "A twin takes his brother’s blessing and runs." }
+- { id: babel, title: The Tower of Babel, order: 4, group: beginnings, status: coming, reference: Genesis 11, line: "One people with one language builds a tower, and is scattered." }
+- { id: sodom, title: Sodom and Gomorrah, order: 6, group: family, status: coming, reference: Genesis 18–19, line: "Abraham bargains for a city, and Lot escapes it." }
 - { id: jacob-leah-and-rachel, title: "Jacob, Leah and Rachel", order: 9, group: family, status: coming, reference: Genesis 29–35, line: "Four mothers, twelve sons, and a new name: Israel." }
 - { id: joseph, title: Joseph in Egypt, order: 10, group: family, status: coming, reference: Genesis 37–50, line: "The brother they sold saves them all, and the family moves to Egypt." }
 - { id: sinai-and-the-calf, title: Sinai and the Golden Calf, order: 12, group: wilderness, status: coming, reference: Exodus 19–34, line: "Israel accepts a law, and breaks it within weeks." }

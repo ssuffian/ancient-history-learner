@@ -783,6 +783,20 @@ about:
     about: "An article by Melvin Otey, an American law professor and student of theology, on how ancient readers understood the sin of Sodom. It appeared in Themelios, an evangelical journal."
   "airburst-retraction-2025":
     about: "A notice from the journal Scientific Reports. In April 2025 it withdrew a paper of 2021, which said that a blast from space had destroyed Tall el-Hammam, a ruined town in Jordan that some call Sodom."
+  "apollodorus":
+    about: "A Greek handbook of myths, called the Library, from about the 1st or 2nd century CE. It retells much older stories."
+  "papyrus-anastasi-vi":
+    about: "A collection of Egyptian letters on papyrus, from about 1200 BCE. In one of them a border officer reports on herders from Edom."
+  "nachmanides":
+    about: "Comments on the Torah by Moses ben Nachman, a rabbi in Spain who died in 1270 CE. He often argues with Rashi."
+  "ibn-ezra":
+    about: "Comments on the Torah by Abraham ibn Ezra, a scholar, poet and expert on Hebrew grammar from Spain. He died in the 1160s CE."
+  "selman-1977":
+    about: "An article by a British Bible scholar on how far tablets from the ancient Near East can explain the stories of Genesis."
+  "sapir-hen-ben-yosef-2013":
+    about: "A study of camel bones from ancient copper mines south of the Dead Sea."
+  "ben-yosef-2019":
+    about: "A study of waste from ancient copper smelting in the land of Edom. It argues that a kingdom arose there early."
 
 passages:
 
@@ -5476,3 +5490,366 @@ passages:
   "otey-2024|the ancient readings":
     note: "Argues that reading Sodom’s sin as sex between men is old: it is in Philo and Josephus. Also reports the views it argues against: that the crime was a failure of hospitality, or rape, or, in Jude, sex with angels."
     link: "https://www.thegospelcoalition.org/themelios/article/the-ancient-pedigree-of-homosexuality-as-the-sin-of-sodom/"
+  "jubilees|11:16-24":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/11.htm"
+    lines:
+      - { text: "And the child began to understand the errors of the earth that all went astray after graven images and after uncleanness, and his father taught him writing, and he was two weeks of years old, and he separated himself from his father, that he might not worship idols with him." }
+      - { text: "And a cloud of ravens came to devour the seed, and Abram ran to meet them before they settled on the ground, and cried to them before they settled on the ground to devour the seed, and said, ' Descend not: return to the place whence ye came,' and they proceeded to turn back. And he caused the clouds of ravens to turn back that day seventy times, and of all the ravens throughout all the land where Abram was there settled there not so much as one." }
+      - { text: "And in the first year of the fifth week Abram taught those who made implements for oxen, the artificers in wood, and they made a vessel above the ground, facing the frame of the plough, in order to put the seed thereon, and the seed fell down therefrom upon the share of the plough, and was hidden in the earth, and they no longer feared the ravens." }
+  "jubilees|12:12-14":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/12.htm"
+    lines:
+      - { text: "Abram arose by night, and burned the house of the idols, and he burned all that was in the house and no man knew it. And they arose in the night and sought to save their gods from the midst of the fire. And Haran hasted to save them, but the fire flamed over him, and he was burnt in the fire, and he died in Ur of the Chaldees before Terah his father, and they buried him in Ur of the Chaldees." }
+  "jubilees|12:25-27":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/12.htm"
+    lines:
+      - { text: "And the Lord God said: 'Open his mouth and his ears, that he may hear and speak with his mouth, with the language which has been revealed'; for it had ceased from the mouths of all the children of men from the day of the overthrow (of Babel). And I opened his mouth, and his ears and his lips, and I began to speak with him in Hebrew in the tongue of the creation. And he took the books of his fathers, and these were written in Hebrew, and he transcribed them, and he began from henceforth to study them, and I made known to him that which he could not (understand), and he studied them during the six rainy months." }
+  "jubilees|14:21-24":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/14.htm"
+    lines:
+      - { text: "And Abram rejoiced, and made all these things known to Sarai his wife; and he believed that he would have seed, but she did not bear. And Sarai advised her husband Abram, and said unto him: 'Go in unto Hagar, my Egyptian maid: it may be that I shall build up seed unto thee by her.' And Abram harkened unto the voice of Sarai his wife, and said unto her, 'Do (so).' And Sarai took Hagar, her maid, the Egyptian, and gave her to Abram, her husband, to be his wife. And he went in unto her, and she conceived and bare him a son, and he called his name Ishmael" }
+  "jubilees|15:25-27":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/15.htm"
+    lines:
+      - { text: "This law is for all the generations for ever, and there is no circumcision of the days, and no omission of one day out of the eight days; for it is an eternal ordinance, ordained and written on the heavenly tablets." }
+      - { text: "For all the angels of the presence and all the angels of sanctification have been so created from the day of their creation, and before the angels of the presence and the angels of sanctification He hath sanctified Israel, that they should be with Him and with His holy angels." }
+  "jubilees|15:30":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/15.htm"
+    lines:
+      - { text: "For Ishmael and his sons and his brothers and Esau, the Lord did not cause to approach Him, and he chose them not because they are the children of Abraham, because He knew them, but He chose Israel to be His people." }
+  "jubilees|16:2-4":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/16.htm"
+    lines:
+      - { text: "And Sarah laughed, for she heard that we had spoken these words with Abraham, and we admonished her, and she became afraid, and denied that she had laughed on account of the words. And we told her the name of her son, as his name is ordained and written in the heavenly tablets (i.e.) Isaac, And (that) when we returned to her at a set time, she would have conceived a son." }
+  "jubilees|16:19-21":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/16.htm"
+    lines:
+      - { text: "and they both rejoiced with exceeding great joy. And he built there an altar to the Lord who had delivered him, and who was making him rejoice in the land of his sojourning, and he celebrated a festival of joy in this month seven days, near the altar which he had built at the Well of the Oath. And he built booths for himself and for his servants on this festival, and he was the first to celebrate the feast of tabernacles on the earth." }
+  "jubilees|17:2-5":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/17.htm"
+    lines:
+      - { text: "And Ishmael, the son of Hagar, the Egyptian, was before the face of Abraham, his father, in his place, and Abraham rejoiced and blessed God because he had seen his sons and had not died childless." }
+      - { text: "And Sarah saw Ishmael playing and dancing, and Abraham rejoicing with great joy, and she became jealous of Ishmael and said to Abraham, 'Cast out this bondwoman and her son; for the son of this bondwoman will not be heir with my son, Isaac.' And the thing was grievous in Abraham's sight, because of his maidservant and because of his son, that he should drive them from him." }
+  "jubilees|17:9-14":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/17.htm"
+    lines:
+      - { text: "And she departed and wandered in the wilderness of Beersheba, and the water in the bottle was spent, and the child thirsted, and was not able to go on, and fell down. And his mother took him and cast him under an olive tree, and went and sat her down over against him, at the distance of a bow-shot; for she said, 'Let me not see the death of my child,' and as she sat she wept." }
+      - { text: "And an angel of God, one of the holy ones, said unto her, 'Why weepest thou, Hagar? Arise take the child, and hold him in thine hand; for God hath heard thy voice, and hath seen the child.' And she opened her eyes, and she saw a well of water, and she went and filled her bottle with water, and she gave her child to drink" }
+      - { text: "And she bare him a son, and he called his name Nebaioth; for she said, 'The Lord was nigh to me when I called upon him.'" }
+  "jubilees|17:17-18":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/17.htm"
+    lines:
+      - { text: "And the Lord knew that Abraham was faithful in all his afflictions; for He had tried him through his country and with famine, and had tried him with the wealth of kings, and had tried him again through his wife, when she was torn (from him), and with circumcision; and had tried him through Ishmael and Hagar, his maid-servant, when he sent them away." }
+  "jubilees|19:11-12":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/19.htm"
+    lines:
+      - { text: "And Abraham took to himself a third wife, and her name was Keturah, from among the daughters of his household servants, for Hagar had died before Sarah." }
+  "jubilees|19:13-14":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/19.htm"
+    lines:
+      - { text: "And in the sixth week, in the second year thereof, Rebecca bare to Isaac two sons, Jacob and Esau, and Jacob was a smooth and upright man, and Esau was fierce, a man of the field, and hairy, and Jacob dwelt in tents. And the youths grew, and Jacob learned to write; but Esau did not learn, for he was a man of the field and a hunter, and he learnt war, and all his deeds were fierce." }
+  "jubilees|19:15-22":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/19.htm"
+    lines:
+      - { text: "And Abraham loved Jacob, but Isaac loved Esau. And Abraham saw the deeds of Esau, and he knew that in Jacob should his name and seed be called; and he called Rebecca and gave commandment regarding Jacob, for he knew that she (too) loved Jacob much more than Esau." }
+      - { text: "My daughter, watch over my son Jacob, For he shall be in my stead on the earth, And for a blessing in the midst of the children of men" }
+      - { text: "For I have loved him far beyond all my sons. He shall be blessed for ever, And his seed shall fill the whole earth." }
+  "jubilees|24:2-7":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/24.htm"
+    lines:
+      - { text: "And in the first year of the fourth week a famine began in the land, besides the first famine, which had been in the days of Abraham. And Jacob sod lentil pottage, and Esau came from the field hungry." }
+      - { text: "And Esau said in his heart: 'I shall die; of what profit to me is this birthright? 'And he said to Jacob: 'I give it to thee.'" }
+      - { text: "And Jacob became the elder, and Esau was brought down from his dignity." }
+  "jubilees|25:14-23":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/25.htm"
+    lines:
+      - { text: "And at that hour, when the spirit of righteousness descended into her mouth, she placed both her hands on the head of Jacob" }
+      - { text: "And may He make thy sons many during thy life, And may they arise according to the number of the months of the year." }
+  "jubilees|26:13-18":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/26.htm"
+    lines:
+      - { text: "And Jacob went in to his father and said: 'I am thy son: I have done according as thou badest me: arise and sit and eat of that which I have caught, father, that thy soul may bless me.'" }
+      - { text: "And Jacob went near to Isaac, his father, and he felt him and said: 'The voice is Jacob's voice, but the hands are the hands of Esau,' and he discerned him not, because it was a dispensation from heaven to remove his power of perception and Isaac discerned not, for his hands were hairy as his brother Esau's, so that he blessed him." }
+  "jubilees|26:33-34":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/26.htm"
+    lines:
+      - { text: "Behold, far from the dew of the earth shall be thy dwelling, And far from the dew of heaven from above. And by thy sword wilt thou live, And thou wilt serve thy brother. And it shall come to pass when thou becomest great, And dost shake his yoke from off thy neck, Thou shalt sin a complete sin unto death, And thy seed shall be rooted out from under heaven.'" }
+  "jubilees|27:1-6":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/27.htm"
+    lines:
+      - { text: "And the words of Esau, her elder son, were told to Rebecca in a dream" }
+      - { text: "I am not afraid; if he wishes to kill me, I will kill him.' But she said unto him: 'Let me not be bereft of both my sons on one day.'" }
+  "jubilees|27:13-18":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/27.htm"
+    lines:
+      - { text: "the spirit of Rebecca was grieved after her son, and she wept. And Isaac said to Rebecca: 'My sister, weep not on account of Jacob, my son; for he goeth in peace, and in peace will he return." }
+      - { text: "And Isaac comforted Rebecca on account of her son Jacob, and blessed him." }
+  "jubilees|36:1-17":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/36.htm"
+    lines:
+      - { text: "And love one another, my sons, your brothers as a man who loves his own soul, and let each seek in what he may benefit his brother, and act together on the earth" }
+      - { text: "And Esau said, 'I have sold to Jacob and given my birthright to Jacob; to him let it be given, and I have not a single word to say regarding it, for it is his.'" }
+  "jubilees|37:14-17":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/37.htm"
+    lines:
+      - { text: "And notwithstanding all this, Jacob knew not that they were coming against him to battle, and he was mourning for Leah, his wife, until they approached very near to the tower with four thousand warriors and chosen men of war." }
+      - { text: "'Noble is the comfort wherewith thou hast come to comfort me for my wife who has died. Is this the oath that thou didst swear to thy father and again to thy mother before they died?" }
+  "jubilees|35:18-24":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/35.htm"
+    lines:
+      - { text: "I ask you that the day I die, thou wilt take me in and bury me near Sarah, thy father's mother, and that thou and Jacob will love each other and that neither will desire evil against the other, but mutual love only" }
+      - { text: "And Jacob, my brother, also, I shall love above all flesh; for I have not a brother in all the earth but him only: and this is no great merit for me if I love him; for he is my brother, and we were sown together in thy body, and together came we forth from thy womb, and if I do not love my brother, whom shall I love?" }
+  "jubilees|37:1-13":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/37.htm"
+    lines:
+      - { text: "And they strove with their father, saying 'Why has thy father given Jacob the portion of the elder and passed over thee, although thou art the elder and Jacob the younger?' And he said unto them 'Because I sold my birthright to Jacob for a small mess of lentils, and on the day my father sent me to hunt and catch and bring him something that he should eat and bless me, he came with guile" }
+      - { text: "And now our father has caused us to swear, me and him, that we shall not mutually devise evil, either against his brother" }
+      - { text: "And they said unto their father: Go forth with them and lead them, else we shall slay thee.' And he was filled with wrath and indignation on seeing that his sons were forcing him to go before (them) to lead them against Jacob his brother." }
+  "jubilees|37:18-23":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/37.htm"
+    lines:
+      - { text: "Hear these words which I declare unto thee, If the boar can change its skin and make its bristles as soft as wool, Or if it can cause horns to sprout forth on its head like the horns of a stag or of a sheep, Then will I observe the tie of brotherhood with thee" }
+      - { text: "And if the wolves make peace with the lambs so as not to devour or do them violence, And if their hearts are towards them for good, Then there shall be peace in my heart towards thee" }
+  "jubilees|38:1-9":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/38.htm"
+    lines:
+      - { text: "Then Jacob bent his bow and sent forth the arrow and struck Esau, his brother (on his right breast) and slew him." }
+      - { text: "And Jacob buried his brother on the hill which is in 'Aduram, and he returned to his house." }
+  "jubilees|38:10-14":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/38.htm"
+    lines:
+      - { text: "And the sons of Jacob pressed hard upon the sons of Esau in the mountains of Seir, and bowed their necks so that they became servants of the sons of Jacob." }
+      - { text: "And the sons of Edom have not got quit of the yoke of servitude which the twelve sons of Jacob had imposed on them until this day." }
+  "josephus-antiquities|1.7.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.7.1", text: "he was the first that ventured to publish this notion, That there was but one God, the Creator of the universe" }
+      - { text: "If [said he] these bodies had power of their own, they would certainly take care of their own regular motions; but since they do not preserve such regularity, they make it plain, that in so far as they co-operate to our advantage, they do it not of their own abilities, but as they are subservient to Him that commands them, to whom alone we ought justly to offer our honor and thanksgiving." }
+      - { text: "For which doctrines, when the Chaldeans, and other people of Mesopotamia, raised a tumult against him, he thought fit to leave that country; and at the command and by the assistance of God, he came and lived in the land of Canaan." }
+  "josephus-antiquities|1.8.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.8.1", text: "the fame of his wife's beauty was greatly talked of; for which reason Pharaoh, the king of Egypt, would not be satisfied with what was reported of her, but would needs see her himself, and was preparing to enjoy her; but God put a stop to his unjust inclinations, by sending upon him a distemper, and a sedition against his government." }
+      - { text: "they told him that this his miserable condition was derived from the wrath of God, upon account of his inclinations to abuse the stranger's wife." }
+  "josephus-antiquities|1.8.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.8.2", text: "He communicated to them arithmetic, and delivered to them the science of astronomy; for before Abram came into Egypt they were unacquainted with those parts of learning; for that science came from the Chaldeans into Egypt, and from thence to the Greeks also." }
+  "josephus-antiquities|1.10.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.10.4", text: "Accordingly Sarai, at God's command, brought to his bed one of her handmaidens, a woman of Egyptian descent, in order to obtain children by her; and when this handmaid was with child, she triumphed, and ventured to affront Sarai, as if the dominion were to come to a son to be born of her." }
+      - { text: "Now a Divine Angel met her, as she was going forward in the wilderness, and bid her return to her master and mistress, for if she would submit to that wise advice, she would live better hereafter; for that the reason of her being in such a miserable case was this, that she had been ungrateful and arrogant towards her mistress." }
+      - { text: "but if she would return back, she should become the mother of a son who should reign over that country. These admonitions she obeyed, and returned to her master and mistress, and obtained forgiveness. A little while afterwards, she bare Ismael; which may be interpreted Heard of God, because God had heard his mother's prayer." }
+  "josephus-antiquities|1.12.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.12.2", text: "whom he named Isaac, which signifies Laughter. And indeed they so called him, because Sarah laughed when God said that she should bear a son, she not expecting such a thing, as being past the age of child-bearing" }
+      - { text: "But as for the Arabians, they circumcise after the thirteenth year, because Ismael, the founder of their nation, who was born to Abraham of the concubine, was circumcised at that age" }
+  "josephus-antiquities|1.12.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.12.3", text: "As for Sarah, she at first loved Ismael, who was born of her own handmaid Hagar, with an affection not inferior to that of her own son, for he was brought up in order to succeed in the government; but when she herself had borne Isaac, she was not willing that Ismael should be brought up with him, as being too old for him, and able to do him injuries when their father should be dead" }
+      - { text: "Now, at the first, he did not agree to what Sarah was so zealous for, and thought it an instance of the greatest barbarity, to send away a young child and a woman unprovided of necessaries; but at length he agreed to it, because God was pleased with what Sarah had determined" }
+      - { text: "she laid the young child, who was ready to expire, under a fig-tree, and went on further, that so he might die while she was absent. But a Divine Angel came to her, and told her of a fountain hard by, and bid her take care, and bring up the child, because she should be very happy by the preservation of Ismael. She then took courage, upon the prospect of what was promised her, and, meeting with some shepherds, by their care she got clear of the distresses she had been in." }
+  "josephus-antiquities|1.12.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.12.4", text: "Of this wife were born to Ismael twelve sons" }
+      - { text: "These inhabited all the country from Euphrates to the Red Sea, and called it Nabatene. They are an Arabian nation, and name their tribes from these, both because of their own virtue, and because of the dignity of Abraham their father." }
+  "josephus-antiquities|1.18.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.18.1", text: "Isaac was very anxious, and inquired of God; who answered, that Rebeka should bear twins; and that two nations should take the names of those sons; and that he who appeared the second should excel the elder." }
+      - { text: "Now the father loved the elder, who was called Esau, a name agreeable to his roughness, for the Hebrews call such a hairy roughness [Esau, or] Seir; but Jacob the younger was best beloved by his mother." }
+  "josephus-antiquities|1.18.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.18.6", text: "Now when the supper was got ready, he took a goat's skin, and put it about his arm, that by reason of its hairy roughness, he might by his father be believed to be Esau; for they being twins, and in all things else alike, differed only in this thing. This was done out of his fear, that before his father had made his supplications, he should be caught in his evil practice, and lest he should, on the contrary, provoke his father to curse him." }
+  "josephus-antiquities|1.18.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.18.7", text: "And when Isaac perceived his mistake, he was silent: but Esau required that he might be made partaker of the like blessing from his father that his brother had partook of; but his father refused it, because all his prayers had been spent upon Jacob: so Esau lamented the mistake." }
+      - { text: "he should excel in hunting and strength of body, in arms, and all such sorts of work; and should obtain glory for ever on those accounts, he and his posterity after him; but still should serve his brother" }
+  "josephus-antiquities|1.19.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.19.1", text: "and because he hated the people of that country, he would not lodge with any of them, but took up his lodging in the open air, and laid his head on a heap of stones that he had gathered together." }
+      - { text: "he seemed to see a ladder that reached from the earth unto heaven, and persons descending upon the ladder that seemed more excellent than human; and at last God himself stood above it, and was plainly visible to him" }
+  "hammurabi-laws|146–147":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain). A votary was a woman given to the service of a god."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { n: "146", text: "If a man has espoused a votary, and she has given a maid to her husband and she has borne children, afterwards that maid has made herself equal with her mistress, because she has borne children her mistress shall not sell her for money, she shall put a mark upon her and count her among the maidservants." }
+      - { n: "147", text: "If she has not borne children her mistress may sell her for money." }
+  "hammurabi-laws|170–171":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { n: "170", text: "If a man his wife has borne him sons, and his maidservant has borne him sons, the father in his lifetime has said to the sons which the maidservant has borne him 'my sons,' has numbered them with the sons of his wife, after the father has gone to his fate, the sons of the wife and the sons of the maidservant shall share equally in the goods of the father's house" }
+      - { n: "171", text: "And if the father in his lifetime, to the sons which the maidservant bore him, has not said 'my sons,' after the father has gone to his fate the sons of the maid shall not share with the sons of the wife in the goods of the father's house, one shall assign the maidservant and her sons freedom" }
+  "philo-byblos|Hypsuranius and Ousous":
+    edition: "Translation: E. H. Gifford, 1903 (public domain). Philo’s book is lost. The bishop Eusebius copied this part."
+    link: "https://www.tertullian.org/fathers/eusebius_pe_01_book1.htm"
+    lines:
+      - { text: "Hypsuranius inhabited Tyre, and contrived huts out of reeds and rushes and papyrus: and he quarrelled with his brother Ousous, who first invented a covering for the body from skins of wild beasts which he was strong enough to capture." }
+      - { text: "[Ousous] consecrated two pillars to fire and wind, and worshipped them, and poured libations of blood upon them from the wild beasts which he took in hunting." }
+  "apollodorus|2.2.1":
+    edition: "Translation: James George Frazer, 1921 (public domain)."
+    link: "https://www.theoi.com/Text/Apollodorus2.html"
+    lines:
+      - { n: "2.2.1", text: "Abas had twin sons Acrisius and Proetus by Aglaia, daughter of Mantineus. These two quarrelled with each other while they were still in the womb, and when they were grown up they waged war for the kingdom, and in the course of the war they were the first to invent shields." }
+      - { text: "Acrisius gained the mastery and drove Proetus from Argos" }
+      - { text: "They divided the whole of the Argive territory between them and settled in it, Acrisius reigning over Argos and Proetus over Tiryns." }
+  "augustine-city-of-god|16.35":
+    edition: "Translation: Marcus Dods, 1887 (public domain)."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { n: "16.35", text: "Only that saying, The elder shall serve the younger, is understood by our writers, almost without exception, to mean that the elder people, the Jews, shall serve the younger people, the Christians." }
+  "augustine-city-of-god|16.37":
+    edition: "Translation: Marcus Dods, 1887 (public domain)."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { n: "16.37", text: "instead of the elder, who was hairy, unwittingly blessed the younger, who put himself under his father's hands, having covered himself with kid-skins, as if bearing the sins of others." }
+      - { text: "What is the guile of the simple, what the fiction of the man who does not lie, but a profound mystery of the truth?" }
+  "papyrus-anastasi-vi|§638":
+    edition: "Translation: James Henry Breasted, Ancient Records of Egypt, volume 3, 1906 (public domain)."
+    link: "https://archive.org/details/ancientrecordsof03brea"
+    lines:
+      - { n: "§638", text: "We have finished passing the tribes of the Shasu of Edom through the Fortress of Merneptah-Hotephirma, L. P. H., in Theku, to the pools of Pithom, of Merneptah-Hotephirma in Theku, in order to sustain them and their herds in the domain of Pharaoh" }
+  "assyrian-records|§239":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States). A short extract."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { n: "§239", text: "Kammusu-nadbi, the Moabite, Malik-rammu, the Edomite,—kings of Amurru, all of them, lavish gifts, as their heavy tribute, they brought before me for the fourth time, and kissed my feet." }
+  "jewish-encyclopedia|Edom":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). A short extract."
+    link: "https://www.jewishencyclopedia.com/articles/5434-edom-idumea"
+    lines:
+      - { text: "The name \"Edom\" is used by the Talmudists for the Roman empire, and they applied to Rome every passage of the Bible referring to Edom or to Esau." }
+      - { text: "the symbolic name \"Seir\" was used by the poets of the Middle Ages not only for Rome (comp. Ecclus. 1. 26, Hebr.), but also for Christianity" }
+  "pirkei-de-rabbi-eliezer|30":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain), from Sefaria."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.30"
+    lines:
+      - { text: "He took bow and arrows and began to shoot at the birds. He saw Isaac sitting by himself, and he shot an arrow at him to slay him." }
+      - { text: "More than all the misfortunes which overtook Abraham, this matter was exceedingly evil in his eyes" }
+      - { text: "Again after three years Abraham went to see his son Ishmael, having sworn to Sarah as on the first occasion that he would not descend from the camel in the place where Ishmael dwelt." }
+      - { text: "She fetched it and gave it to him. Abraham arose and prayed before the Holy One, blessed be He, for his son, and (thereupon) Ishmael's house was filled with all good things of the various blessings." }
+      - { text: "Ishmael knew that his father's love was still extended to him" }
+      - { text: "After the death of Sarah, Abraham again took (Hagar) his divorced (wife), as it is said, \"And Abraham again took a wife, and her name was Keturah" }
+  "nachmanides|Genesis 16:6":
+    edition: "Translation: Charles B. Chavel, 1971 (CC-BY), from Sefaria."
+    link: "https://www.sefaria.org/Ramban_on_Genesis.16.6"
+    lines:
+      - { text: "Our mother did transgress by this affliction, and Abraham also by his permitting her to do so." }
+  "ibn-ezra|Genesis 27:19":
+    note: "Ibn Ezra reports readers who split Jacob’s words in two: “I am who I am, and Esau is your firstborn.” He calls such readings nonsense. A prophet who is not carrying a law from God, he says, may sometimes have to say what is not so."
+    link: "https://www.sefaria.org/Ibn_Ezra_on_Genesis.27.19"
+  "tabari|vol. 2, pp. 63–64":
+    note: "A tyrant king reaches for Sarah, and his body is seized with paralysis. She prays, and he is freed. It happens three times. He gives her Hagar as a servant. The companion Abu Hurayrah adds that Hagar is the mother of the Arabs. Our summary, from the English translation of William M. Brinner, 1987."
+  "tabari|vol. 2, p. 65":
+    note: "Reports a saying of Muhammad: when you conquer Egypt, treat its people well, for they are kin. Asked what kinship was meant, a scholar answers that Hagar was one of them. Our summary, from the English translation of William M. Brinner, 1987."
+  "tabari|vol. 2, pp. 72–75":
+    note: "Several reports about Hagar. Sarah is jealous. Abraham leaves Hagar and the baby Ishmael in an empty valley. She asks whether God ordered it, and when he says yes, she trusts God. She climbs the hills of Safa and Marwa in search of help. An angel stamps his foot, and the spring Zamzam comes up. The tribe of Jurhum sees birds, finds the water, and asks her leave to stay. Our summary, from the English translation of William M. Brinner, 1987."
+  "tabari|vol. 2, pp. 75–77":
+    note: "Abraham visits Ishmael twice and does not find him at home. The first wife is rude, and Abraham leaves word that he does not like the threshold of the door. The second is kind, and he leaves word that he does. On a later visit father and son build the House. Our summary, from the English translation of William M. Brinner, 1987."
+  "tabari|vol. 2, pp. 134–137":
+    note: "Esau marries Basmah, a daughter of Ishmael. Their son al-Rum is the ancestor of the Romans, or Byzantines. Jacob fears Esau, though Esau had never done anything but good to him. Some say that Jacob won the prayer by a trick. Our summary, from the English translation of William M. Brinner, 1987."
+  "tabari|vol. 2, pp. 137–138":
+    note: "Before birth Esau threatens to block the womb and kill his mother if Jacob goes first, and Jacob gives way. Later Isaac says that the touch is Esau’s but the smell is Jacob’s. Their mother tells him that it is Esau. He prays for prophets and kings among Jacob’s children. He prays that Esau’s children will be as many as the dust, and that only their own people will rule them. Our summary, from the English translation of William M. Brinner, 1987."
+  "selman-1977|the slave woman":
+    note: "Finds only one tablet from Nuzi, a town in northern Iraq, in which a childless wife must give her husband a slave woman. The practice was rare there. It is also known from the laws of Hammurabi and from an Assyrian marriage contract of the 600s BCE, so it belongs to no one time or place."
+    link: "https://www.thegospelcoalition.org/themelios/article/comparative-methods-and-the-patriarchal-narratives/"
+  "selman-1977|the birthright":
+    note: "One tablet from Nuzi was read as the sale of a birthright for three sheep. It does not in fact say that the seller was the eldest son. The article also shows that the extra share of an eldest son differed greatly from place to place."
+    link: "https://www.thegospelcoalition.org/themelios/article/comparative-methods-and-the-patriarchal-narratives/"
+  "wikipedia|Harran":
+    note: "Says that the city was sacred to the moon god, called Nanna or Sin, and that his great temple there already stood by about 2000 BCE. The worship lasted into the Middle Ages."
+    link: "https://en.wikipedia.org/wiki/Harran"
+  "wikipedia|Ur":
+    note: "Says that the moon god Nanna was the patron god of the city, and that the great stepped tower was built in the 21st century BCE under King Ur-Nammu."
+    link: "https://en.wikipedia.org/wiki/Ur"
+  "wikipedia|Ishmaelites":
+    note: "Says that the kings of Assyria wrote of a group of desert tribes called Shumu’il, and that names such as Kedar, Dumah, Massa and Tema appear in their records as Arabian tribes."
+    link: "https://en.wikipedia.org/wiki/Ishmaelites"
+  "wikipedia|Hagar":
+    note: "Describes how modern readers have used her story. The theologian Delores Williams compared Hagar with enslaved African women in America, who bore and raised children for their owners."
+    link: "https://en.wikipedia.org/wiki/Hagar"
+  "wikipedia|Safa and Marwa":
+    note: "Says that the two hills are about 450 meters apart, and that some early Muslims did not want to walk between them, because people had worshiped idols there before Islam."
+    link: "https://en.wikipedia.org/wiki/Safa_and_Marwa"
+  "wikipedia|Edom":
+    note: "Gives the Assyrian records of three kings of Edom, two of whose names carry that of the god Qos. Says that most towns dug up so far date from the 700s to the 500s BCE, and that the Babylonian king Nabonidus ended the kingdom."
+    link: "https://en.wikipedia.org/wiki/Edom"
+  "wikipedia|Arad ostraca":
+    note: "Letters in ink on broken pots, from a fort in the south of Judah. One orders soldiers to be sent quickly, “lest Edom should come there.”"
+    link: "https://en.wikipedia.org/wiki/Arad_ostraca"
+  "wikipedia|Bethel":
+    note: "Says that most scholars place the town at the village of Beitin, northeast of Ramallah."
+    link: "https://en.wikipedia.org/wiki/Bethel"
+  "wikipedia|Ziggurat":
+    note: "Describes the stepped temple towers of Mesopotamia, with stairs up to a shrine. The tower of Babylon was called the house of the foundation of heaven and earth."
+    link: "https://en.wikipedia.org/wiki/Ziggurat"
+  "hammurabi-laws|16":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { n: "16", text: "If a man has harboured in his house a manservant or a maidservant, fugitive from the palace, or a poor man, and has not produced them at the demand of the commandant, the owner of that house shall be put to death." }
+  "josephus-antiquities|1.11.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-1.html"
+    lines:
+      - { n: "1.11.2", text: "saw three angels; and thinking them to be strangers, he rose up, and saluted them, and desired they would accept of an entertainment, and abide with him" }
+      - { text: "Now they made a show of eating; and besides, they asked him about his wife Sarah, where she was; and when he said she was within, they said they would come again hereafter, and find her become a mother. Upon which the woman laughed, and said that it was impossible she should bear children, since she was ninety years of age, and her husband was a hundred." }
+  "nachmanides|Genesis 12:10":
+    edition: "Translation: Charles B. Chavel, 1971 (CC-BY), from Sefaria."
+    link: "https://www.sefaria.org/Ramban_on_Genesis.12.10"
+    lines:
+      - { text: "Know that Abraham our father unintentionally committed a great sin by bringing his righteous wife to a stumbling-block of sin on account of his fear for his life. He should have trusted that G-d would save him and his wife and all his belongings for G-d surely has the power to help and to save." }
+  "josephus-antiquities|2.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-2.html"
+    lines:
+      - { text: "One day returning from the toil of hunting very hungry, (it was when he was a child in age,) he lighted on his brother when he was getting ready lentile-pottage for his dinner, which was of a very red color; on which account he the more earnestly longed for it, and desired him to give him some of it to eat: but he made advantage of his brother's hunger, and forced him to resign up to him his birthright; and he, being pinched with famine, resigned it up to him, under an oath. Whence it came, that, on account of the redness of this pottage, he was, in way of jest, by his contemporaries, called Adom, for the Hebrews call what is red Adom; and this was the name given to the country" }
+  "wikipedia|Jacob":
+    note: "Says that the origin of the name is uncertain. Similar names are known from about 1800 BCE on, and one suggestion is that it is short for “may El protect.” El is a word for God, and the name of a god."
+    link: "https://en.wikipedia.org/wiki/Jacob"

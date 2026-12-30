@@ -125,13 +125,13 @@ scenes:
           cites: ["gen|Gen 29:11-12", "josephus-antiquities|1.19.6"]
       - voice: christian
         teller: christian
-        title: Another meeting at Jacob’s well
+        title: "Jesus meets a woman at Jacob’s well"
         place: shechem
         text: "In the Gospel of John, Jesus is tired from walking and sits down at noon beside a well. People there call it Jacob’s well. A woman comes alone to draw water. She is a Samaritan, one of a people who also trace themselves to Jacob and who did not mix with Jews. Jesus asks her for a drink. As they talk, she asks whether he is greater than their father Jacob, who gave them the well."
         cites: ["john|John 4:5-12"]
         matters: "A man, a woman and a well: readers who knew Genesis would expect a wedding. John gives them a talk about God."
         more:
-          about: "a well that Genesis does not have"
+          about: "where Jacob’s well was"
           genesis: "Jacob’s well in Genesis is near Haran. At Shechem he buys a field and builds an altar, but no well is mentioned."
           telling:
             - "John says that the well was close to the land that Jacob gave to Joseph. That was the town of Shechem, hundreds of kilometers southwest of Haran."
@@ -139,13 +139,13 @@ scenes:
           cites: ["gen|Gen 33:18-20", "gen|Gen 48:22"]
       - voice: jewish
         teller: rabbis
-        title: Why did he weep?
+        title: "Why did Jacob weep?"
         text: "The rabbis wonder why Jacob weeps. One says that he remembered an earlier visit to a well. When the servant of his grandfather Abraham came here to find a wife for Jacob’s father Isaac, he brought ten camels loaded with gifts. And I, thinks Jacob, have not even a ring. Another says that he saw the future, in which he would not be buried beside her."
         cites: ["genesis-rabbah|70:12", "gen|Gen 24:10"]
         matters: "One answer is about being poor, the other about losing her. Both hear trouble in the happiest moment of the story."
       - voice: scholars
         teller: scholars
-        title: Where couples meet
+        title: "Three couples in the Torah meet at wells"
         theory: A pattern that storytellers used
         text: "Three couples in the Torah, the first five books of the Jewish Bible, meet this way. Abraham’s servant finds Rebekah, a wife for Isaac, at a well, and Jacob meets Rachel at one. Later Moses, on the run from Egypt, helps seven sisters at a well in Midian and marries one of them. Each time a stranger comes from far away, water is drawn, a girl runs home, and he is asked in."
         cites: ["gen|Gen 24:10-28", "exod|Exod 2:15-21"]
@@ -176,16 +176,16 @@ scenes:
           cites: ["gen|Gen 29:17"]
       - voice: christian
         teller: christian
-        title: Two wives, two peoples
+        title: "Leah as the synagogue, Rachel as the church"
         text: "Justin, a Christian teacher in Rome, says around 155 CE that the marriages are a picture of what Christ would do. Leah, with her weak eyes, stands for the synagogue, and Rachel for the church. Christ serves for them both, as Jacob did. Justin is speaking to a Jew named Trypho, and tells him that his people’s eyes are too weak to see it."
         cites: ["justin-trypho|134"]
         matters: "Many Christian readers after him made the same comparison. In Justin’s hands it is an argument against Jews, though both Leah and Rachel are mothers of the Jewish people."
       - voice: jewish
         teller: rabbis
-        title: Rachel gives away the signs
+        title: "Rachel tells Leah the secret signs"
         text: "In the Talmud, the great collection of the rabbis’ teaching, Rachel warns Jacob that her father is a cheat, so the two agree on secret signs. On the wedding night she sees Leah being led in instead. My sister will be shamed in front of everyone, she thinks, and she tells Leah the signs. That is why, says the Talmud, it was not until morning that “it was Leah.”"
         cites: ["talmud-bavli|Megillah 13b:4-5"]
-        matters: "The story answers how Jacob was fooled. More than that, it makes Rachel the one who chose, and what she chose was her sister."
+        matters: "The story answers how Jacob was fooled. It also makes Rachel the one who decides, and she decides to protect her sister."
         more:
           about: "that night, and what Leah said in the morning"
           genesis: "“And it came to pass in the morning that, behold, it was Leah.” Genesis says nothing about what either sister knew."
@@ -196,17 +196,17 @@ scenes:
           cites: ["genesis-rabbah|70:19", "gen|Gen 27:18-24", "lamentations-rabbah|Prologue 24"]
       - voice: islamic
         teller: quran
-        title: Two sisters were allowed then
+        title: "Marrying two sisters was allowed in Jacob’s time"
         text: "The Qur’an forbids a man to be married to two sisters at the same time, “except what hath already happened.” Ibn Kathir, a scholar in Damascus in the 1300s, knows that Jacob did just that. It was allowed in Jacob’s time, he says, and forbidden only later, in the Torah. For him this shows that God may change a law from one age to the next."
         cites: ["quran|Q 4:23", "ibn-kathir|on Q 3:93"]
         matters: "Jews and Muslims met the same problem: a good man did what the law forbids. Ibn Kathir’s answer is that the law was not there yet."
       - voice: scholars
         teller: scholars
-        title: The deceiver is deceived
+        title: "Jacob is tricked as he tricked his father"
         theory: Two chapters that mirror each other
         text: "Two chapters earlier Jacob pretended to be his older brother before a father who could not see. Now, in the dark, an older sister is passed off as the younger. Laban says that here the younger is not put before the “first-born,” an odd word for a daughter. Jacob asks why he has been “beguiled,” a word from the same Hebrew root that his father Isaac used about him."
         cites: ["gen|Gen 27:35-36", "gen|Gen 29:25-26"]
-        matters: "The narrator never says that Jacob deserved it, and leaves the words to say so."
+        matters: "The narrator never says that Jacob deserved it, but the repeated words suggest it."
         more:
           about: "a law that Jacob breaks"
           genesis: "Leviticus, the third book of the Torah, has a law: “thou shalt not take a woman to her sister, to be a rival to her.” Jacob does just that within a week."
@@ -238,13 +238,13 @@ scenes:
           cites: ["hammurabi-laws|170–171", "gen|Gen 33:1-2"]
       - voice: jewish
         teller: early-jewish
-        title: Not slaves, says Josephus
+        title: "Josephus says Bilhah and Zilpah were not slaves"
         works: [josephus, jubilees]
         text: "Josephus, a Jewish historian, wrote about 94 CE for Romans, whose own slaves had no standing. So he explains Bilhah and Zilpah. They were “by no means slaves,” he says, though they had to obey their mistresses. Rachel gives Bilhah to Jacob because she is afraid that he will love her less, and Leah then does the same. In Jubilees, an older Jewish retelling of Genesis, the two servants are sisters, and each child has an exact birthday."
         cites: ["josephus-antiquities|1.19.8", "jubilees|28:11-24"]
         matters: "Four of the twelve tribes came from these women. Josephus wants nobody to say that their mothers were slaves."
         more:
-          about: "the mandrakes"
+          about: "mandrakes, plants thought to help with having children"
           genesis: "Reuben finds mandrakes in the field and brings them to Leah. Rachel wants some. In exchange, Leah gets a night with Jacob."
           telling:
             - "Mandrakes are plants with a forked root that can look like a person. People believed that they helped with love and with having children. Their Hebrew name, dudaim (דּוּדָאִים), sounds like the word for love."
@@ -253,7 +253,7 @@ scenes:
           cites: ["gen|Gen 30:14-17", "gen|Gen 30:22", "wikipedia|Mandrake"]
       - voice: christian
         teller: christian
-        title: He wanted only one
+        title: "Jacob wanted only one wife"
         text: "Augustine, a bishop in North Africa, wrote around 420 CE for readers who found four women too many. He answers that Jacob went looking for one wife. Another was put in his bed by a trick, and he would not send her away in shame. The two servants were his wives’ idea. He slept with them to have children, says Augustine, not for pleasure."
         cites: ["augustine-city-of-god|16.38"]
         matters: "In Augustine’s day a good Christian had one wife or none. He saves Jacob by saying that he never wanted more."
@@ -303,26 +303,26 @@ scenes:
         matters: "Jacob complains to Laban that he himself paid for every animal torn by wild beasts. By this rule he did not have to."
       - voice: jewish
         teller: early-jewish
-        title: To bargain with
+        title: "Rachel took the gods to bargain with"
         works: [josephus, jubilees]
         text: "Why did Rachel take her father’s household gods? Josephus, a Jewish historian of about 94 CE, says that Jacob had taught her to despise such gods. She took them so that, if her father caught up with them, she could give them back and ask to be forgiven. In his telling Laban calls them the images that his forefathers worshipped. Jubilees, an older Jewish retelling, leaves them out of the flight. It mentions them only later, when Rachel hands them over and Jacob burns them."
         cites: ["josephus-antiquities|1.19.9-11", "jubilees|31:1-3"]
         matters: "Genesis gives no reason. Every later teller has to find one, and most of them want her innocent."
       - voice: christian
         teller: christian
-        title: Gods that were hidden away
+        title: "Rachel stands for people who left their gods"
         text: "Justin, a Christian teacher in Rome around 155 CE, had been brought up with the old gods himself, and he sees his own people in Rachel. She stole her father’s gods and hid them to this day, he says, and in the same way “we have lost our paternal and material gods.” For him the spotted sheep that Jacob worked for are the many kinds of people who came to Christ."
         cites: ["justin-trypho|134"]
         matters: "For Justin she is no thief, but someone leaving her parents’ religion behind."
       - voice: jewish
         teller: rabbis
-        title: To save her father, and what it cost
+        title: "Rachel took the gods to save her father"
         text: "In the midrash, the rabbis’ retelling, Rachel means well when she takes her father’s gods. I am going away, she thinks. Shall I leave this old man here to bow to idols? But Jacob does not know, and he tells Laban that whoever has the gods shall not live. The rabbis say that these words came true, for a few chapters later Rachel dies on the road."
         cites: ["genesis-rabbah|74:5", "genesis-rabbah|74:9", "gen|Gen 31:32"]
         matters: "Jacob curses the person he loves most, and never finds out. Genesis leaves the two verses far apart, and the rabbis put them together."
       - voice: scholars
         teller: scholars
-        title: What were the teraphim?
+        title: "What were the household gods Rachel stole?"
         theory: Several guesses, none proved
         text: "Teraphim is the Hebrew word for what Rachel steals. It is always plural, and nobody is sure what it means. Laban calls them his gods, and they are small enough to sit on. Yet Michal, King David’s wife, puts teraphim in a bed to look like a sleeping man, and elsewhere in the Bible people ask them about the future. Some scholars think that they were small gods of the house, others that they stood for dead ancestors."
         cites: ["1sam|1 Sam 19:13-16", "ezek|Ezek 21:21", "wikipedia|Teraphim"]
@@ -360,7 +360,7 @@ scenes:
           cites: ["gen|Gen 32:28", "smith-2002|pp. 32–35", "wikipedia|Israel (name)", "wikipedia|Merneptah Stele"]
       - voice: jewish
         teller: early-jewish
-        title: Left out, or a victory
+        title: "One book omits the fight, another praises Jacob"
         works: [jubilees, josephus]
         text: "Two early Jewish retellings deal with the fight in opposite ways. Jubilees, from about 150 BCE, says only that Jacob crossed the Jabbok, and that Esau came the same day and they were reconciled. It mentions no fight at all. Josephus, a historian writing about 94 CE, tells it, but calls the stranger an angel of God from the start. The angel says that this was no small victory, and that nobody will ever be too strong for Jacob’s children."
         cites: ["jubilees|29:13", "josephus-antiquities|1.20.2"]
@@ -374,12 +374,12 @@ scenes:
           cites: ["jubilees|32:16-26", "gen|Gen 32:32", "gen|Gen 35:9-10"]
       - voice: christian
         teller: christian
-        title: It was Christ
+        title: "The wrestler was Christ"
         text: "Justin, a Christian teacher in Rome around 155 CE, asks who the man was. Genesis calls him a man, yet Jacob says that he has seen God. For Justin only one person is both: Christ, long before his birth. The blow to the hip was a sign that Christ would suffer. Augustine, a North African bishop, agrees that the angel was a picture of Christ, because he let himself be beaten."
         cites: ["justin-trypho|125", "augustine-city-of-god|16.39"]
         matters: "Both take the oddest thing in the story seriously: God loses. For Christians that is what happened on the cross."
         more:
-          about: "blessed and lame at the same time"
+          about: "Augustine on why Jacob was made lame"
           genesis: "“I have seen God face to face, and my life is preserved,” says Jacob. He calls the place Peniel (פְּנִיאֵל), “the face of God.”"
           telling:
             - "Augustine finds it strange that one man is blessed and made lame in the same hour. He reads it as two parts of Jacob’s family: those who believed in Christ, and those who did not. It is a reading that later Christians used against Jews."
@@ -387,7 +387,7 @@ scenes:
           cites: ["gen|Gen 32:30"]
       - voice: jewish
         teller: rabbis
-        title: Esau’s angel
+        title: "The wrestler was Esau’s angel"
         text: "Every people has an angel in heaven, the rabbis say, and the wrestler was the angel of Esau, Jacob’s brother. That is why Jacob tells Esau the next day that seeing him is like seeing the face of God: he has met his angel already. Rashi, the great French commentator of the 1000s, agrees, and says what Jacob wants. The angel must admit that the blessing Jacob once took by a trick is really his."
         cites: ["genesis-rabbah|77:3", "rashi|Genesis 32:25", "rashi|Genesis 32:29", "gen|Gen 33:10"]
         matters: "Jacob fights his brother’s angel by night, and can meet his brother in peace by day. The rabbis also saw their own people in it: hurt, and still standing."
@@ -401,19 +401,19 @@ scenes:
           cites: ["talmud-bavli|Chullin 91a:22", "talmud-bavli|Chullin 91b:13", "genesis-rabbah|77:3"]
       - voice: islamic
         teller: quran
-        title: The food that Israel gave up
+        title: "Jacob gave up camel meat and milk"
         text: "The Qur’an does not tell of the fight, but it knows that Jacob, whom it also calls Israel, stopped eating something. All food was allowed to his children “save that which Israel forbade himself.” Ibn Kathir, a scholar in Damascus in the 1300s, passes on a saying of Muhammad about it. Jacob was ill for a long time, and promised that if God healed him he would give up what he loved best. That was the meat and the milk of camels."
         cites: ["quran|Q 3:93", "ibn-kathir|on Q 3:93"]
         matters: "Genesis also ends the scene with a food that the people of Israel do not eat, because of Jacob’s pain. The food and the reason differ, but the two stories have the same shape."
       - voice: scholars
         teller: scholars
-        title: A spirit that must go at dawn
+        title: "Perhaps once a story about a river spirit"
         theory: An older story under this one
         text: "Someone attacks a traveler by night at a river crossing. He must be gone by daybreak, and he will not say his name. Some scholars think that the story was first told about a spirit who guarded the crossing. Greek stories have heroes who fight river gods. On this view Israel took over the old tale, and made the stranger someone sent by God, or God himself."
         cites: ["wikipedia|Jacob wrestling with the angel"]
         matters: "This is a guess, since no older version has been found. But it would explain why Genesis is so unwilling to say who he is."
         more:
-          about: "the oldest reader we know of"
+          about: "the prophet Hosea on the fight"
           genesis: "Genesis says “a man.” The man himself says that Jacob has striven with God. Jacob says that he has seen God."
           telling:
             - "The prophet Hosea retold it in the 700s BCE. “He strove with a godlike being,” he says, and then, “he strove with an angel, and prevailed.” So people were already deciding what to call him."
@@ -428,13 +428,13 @@ scenes:
     accounts:
       - voice: christian
         teller: christian
-        title: The father who ran
+        title: "A father in Jesus’ story runs like Esau"
         text: "In the Gospel of Luke Jesus tells of a son who has wasted everything his father gave him and comes home ashamed. While he is still far away his father sees him. He “ran, and fell on his neck, and kissed him.” The words are close to the ones in Genesis, where Esau, the brother who was wronged, runs to the one who wronged him."
         cites: ["luke|Luke 15:20", "gen|Gen 33:4"]
         matters: "Luke does not mention Esau. But a listener who heard the echo would find the model for God’s forgiveness in Esau, the brother whom people usually blame."
       - voice: jewish
         teller: rabbis
-        title: Was it a kiss or a bite?
+        title: "Did Esau kiss Jacob or try to bite?"
         text: "In Torah scrolls there are dots over the word for “he kissed him,” where Esau greets Jacob, and the rabbis asked what they are for. One said that Esau’s pity won, and that he kissed his brother with his whole heart. Another said that he had come to bite him, but Jacob’s neck turned to marble and the teeth broke. So they both wept, Jacob over his neck and Esau over his teeth."
         cites: ["genesis-rabbah|78:9", "rashi|Genesis 33:4"]
         matters: "By the rabbis’ time “Esau” had become a name for Rome, which ruled over the Jews. The dots kept both answers open."
@@ -447,7 +447,7 @@ scenes:
           cites: ["gen|Gen 33:4", "rashi|Genesis 33:4"]
       - voice: scholars
         teller: scholars
-        title: He gives the blessing back
+        title: "Jacob gives the blessing back to Esau"
         theory: One word that ties the story together
         text: "Years ago Jacob took his brother Esau’s berakhah (בְּרָכָה), his blessing. Now he presses a present on him, and halfway through he changes the word: take, please, my berakhah. English translations say “gift.” He also bows seven times, and calls Esau “my lord.” The stolen blessing had said that Jacob’s brothers would bow down to him."
         cites: ["gen|Gen 33:3", "gen|Gen 33:10-11", "gen|Gen 27:29"]
@@ -464,7 +464,7 @@ scenes:
     accounts:
       - voice: neighbors
         teller: neighbors
-        title: What Babylon’s law said
+        title: "Babylon’s law on rape"
         works: [hammurabi-laws]
         text: "One of the laws of Hammurabi, king of Babylon about 1750 BCE, is about a girl who is promised to a man and still lives with her father. If another man forces her, he is put to death, and she “shall go free.” The law says clearly that she has done nothing wrong. But it speaks only of a promised girl, and the laws we have do not say what happens if she is promised to nobody."
         cites: ["hammurabi-laws|130"]
@@ -478,17 +478,17 @@ scenes:
           cites: ["deut|Deut 22:28-29", "gen|Gen 34:11-12", "gen|Gen 34:31", "talmud-bavli|Ketubot 39b:6"]
       - voice: jewish
         teller: early-jewish
-        title: Praised in heaven
+        title: "Heaven praises Dinah’s brothers for the killing"
         works: [jubilees, josephus]
         text: "Jubilees, a Jewish retelling of Genesis from about 150 BCE, says that Dinah was “a little girl, a child of twelve years.” It has no doubt about her brothers, who killed the men of Shechem. What they did was written down in heaven as a good deed, and because of it Levi’s children became the priests. Josephus, a Jewish historian of about 94 CE, is less sure. He leaves out the brothers’ trick with circumcision, and says that Jacob blamed his sons severely."
         cites: ["jubilees|30:1-6", "jubilees|30:7-17", "jubilees|30:18-23", "josephus-antiquities|1.21.1-2"]
         matters: "Jubilees was written when Jews were arguing hotly about how to live among Greeks. It makes the story into a law against marrying people of other nations."
       - voice: jewish
         teller: rabbis
-        title: Who will marry me now?
+        title: "Dinah is ashamed and will not leave"
         text: "The rabbis do not agree about anyone in this story. Some blame Dinah for going out, which is hard to read today. But one asks why Genesis says that her brothers “took” her out of Shechem’s house. Because she would not go, he answers. Where shall I carry my shame, she said, and she did not move until her brother Simeon promised to look after her as his wife."
         cites: ["genesis-rabbah|80:1", "genesis-rabbah|80:11", "gen|Gen 34:26"]
-        matters: "The midrash gives her the words that Genesis does not. They are about what comes after."
+        matters: "The midrash gives her the words that Genesis does not. They are about her shame and her future."
         more:
           about: "whether the killing was right"
           genesis: "Jacob tells his sons that they have made him hated in the land. On his deathbed he curses their anger: “it was fierce.”"
@@ -499,7 +499,7 @@ scenes:
           cites: ["mishneh-torah|Kings and Wars 9:14", "nachmanides|Genesis 34:13", "gen|Gen 49:5-7", "pirkei-de-rabbi-eliezer|38"]
       - voice: scholars
         teller: scholars
-        title: Two versions, and a silence
+        title: "The story of Dinah may join two versions"
         theory: A story that may have been rewritten
         text: "In some verses Shechem wants one girl, and two brothers take revenge. In others the two peoples are to marry and trade, and all the brothers plunder. Many scholars see an older story with a newer one laid over it. Some date the newer one to the time after the exile in Babylon, when Jews argued about marrying foreigners. Others read it as one story, told on purpose from several sides."
         cites: ["gen|Gen 34:9-10", "gen|Gen 34:25-29", "wikipedia|Dinah"]
@@ -536,7 +536,7 @@ scenes:
           cites: ["jubilees|34:13-17", "gen|Gen 49:3-4", "2sam|2 Sam 16:21-22"]
       - voice: christian
         teller: christian
-        title: Rachel weeps in Bethlehem
+        title: "Rachel weeps for the children of Bethlehem"
         text: "In Matthew’s Gospel King Herod hears that a new king of the Jews has been born, and has all the small boys of Bethlehem killed. Matthew does not describe it. He quotes the prophet Jeremiah instead: “Rachel weeping for her children; she wouldn’t be comforted, because they are no more.”"
         cites: ["matthew|Matt 2:16-18"]
         matters: "Matthew knows that Rachel’s grave is near Bethlehem. The dead mother beside the road cries for the children of the town."
@@ -549,7 +549,7 @@ scenes:
           cites: ["jer|Jer 31:15-17", "jer|Jer 40:1"]
       - voice: jewish
         teller: rabbis
-        title: Buried where she would be needed
+        title: "Rachel is buried where the exiles will pass"
         text: "Why did Jacob not carry Rachel to the family tomb? The rabbis say that he saw ahead. One day his children would be led into exile along this road, and she would be there to pray for them. In one midrash, as the rabbis’ retellings are called, Abraham, Isaac, Jacob and Moses all plead with God for the exiles, and get no answer. Then Rachel speaks."
         cites: ["genesis-rabbah|82:10", "lamentations-rabbah|Prologue 24", "rashi|Genesis 48:7"]
         matters: "She was left out of the family grave. The rabbis turn that into the reason why she can help."
@@ -562,17 +562,17 @@ scenes:
           cites: ["gen|Gen 48:7", "lamentations-rabbah|Prologue 24"]
       - voice: islamic
         teller: quran
-        title: Did she live to see Joseph?
+        title: "Did Rachel live to see Joseph’s dream fulfilled?"
         text: "The Qur’an does not tell of Rachel’s death. At the end of its story of her son Joseph, he seats “his parents” beside him, and so Muslim scholars asked who the woman was. Some said that his mother had died long ago, and that this was his aunt. Al-Tabari, the great historian who died in 923, said that nothing proves she was dead. Ibn Kathir, a scholar of the 1300s, thinks that he was right."
         cites: ["quran|Q 12:99-100", "ibn-kathir|on Q 12:99-100"]
         matters: "On this reading Rachel is there when her son’s dream comes true."
       - voice: scholars
         teller: scholars
-        title: One woman, two graves
+        title: "Two places claim Rachel’s grave"
         theory: Two towns that both had a claim
         text: "Genesis buries Rachel on the way to Ephrath, and explains that this is Bethlehem, south of Jerusalem. But the first book of Samuel puts her tomb on the border of Benjamin, in the north. The prophet Jeremiah hears her weep in Ramah, which is there too. Aaron Demsky, a historian of the Bible at Bar-Ilan University in Israel, argues that Genesis also means a place in the north. Other scholars think that two tribes each had their own tradition about her grave."
         cites: ["gen|Gen 35:16-20", "1sam|1 Sam 10:2", "jer|Jer 31:15", "thetorah|Where Was Rachel Buried?"]
-        matters: "Rachel was the mother of the northern tribes, and Bethlehem was the town of King David in the south. Both wanted her."
+        matters: "Rachel was the mother of the northern tribes, and Bethlehem was the town of King David in the south. Both claimed her grave."
         more:
           about: "the tomb that people visit"
           genesis: "“The same is the pillar of Rachel’s grave unto this day.” The writer expects that his readers can go and look."

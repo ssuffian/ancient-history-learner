@@ -100,7 +100,7 @@ describe("SearchPalette", () => {
 });
 
 describe("SiteHeader search", () => {
-  it("exposes a Search control that opens the palette via the open-search event", () => {
+  it("has a field that opens the palette via the open-search event", () => {
     render(
       <>
         <SiteHeader />
@@ -108,7 +108,7 @@ describe("SiteHeader search", () => {
       </>,
     );
     expect(screen.queryByRole("dialog")).toBeNull();
-    fireEvent.click(screen.getByRole("button", { name: /search/i }));
+    fireEvent.click(screen.getByRole("link", { name: /look it up/i }));
     expect(screen.getByRole("dialog", { name: "Search" })).toBeTruthy();
   });
 });

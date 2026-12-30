@@ -1,6 +1,5 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { SearchBox } from "@/components/find/SearchBox";
 import { HomeNow } from "@/components/torah/HomeNow";
 import { addDays, related, today } from "@/lib/torah/calendar";
 import { loadTorah } from "@/lib/torah/load";
@@ -15,15 +14,9 @@ export default async function Home() {
   const { calendar } = torah;
   return (
     <main className="mx-auto max-w-6xl space-y-14 px-4 py-10 sm:py-16">
-      <header className="max-w-3xl space-y-7">
-        <div className="space-y-3">
-          <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight text-balance sm:text-5xl">The stories of the Bible, explained</h1>
-          <p className="font-prose text-xl leading-relaxed text-foreground/85">What they say, where they come from, and how Jews, Christians and Muslims have told them. You do not need to know anything first.</p>
-        </div>
-        <div className="space-y-2">
-          <h2 className="font-display text-xl font-semibold">Heard something and not sure what it is?</h2>
-          <SearchBox />
-        </div>
+      <header className="max-w-3xl space-y-3">
+        <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight text-balance sm:text-5xl">The stories of the Bible, explained</h1>
+        <p className="font-prose text-xl leading-relaxed text-foreground/85">What they say, where they come from, and how Jews, Christians and Muslims have told them. You do not need to know anything first.</p>
       </header>
 
       <HomeNow

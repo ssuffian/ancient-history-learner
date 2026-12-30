@@ -9,9 +9,8 @@ const at = async (day: string) => { vi.useFakeTimers({ toFake: ["Date"], now: ne
 const part = (name: string) => within(screen.getByRole("region", { name }));
 
 describe("the home page", () => {
-  it("has the lookup, this week and three more, and the holidays within a month", async () => {
+  it("has this week and three more, and the holidays within a month", async () => {
     await at("2026-12-29");
-    expect(screen.getByRole("searchbox")).toBeTruthy();
     const week = part("This week’s reading");
     expect(week.getByRole("heading", { name: "Shemot" })).toBeTruthy();
     expect(week.getAllByRole("listitem").map((x) => x.querySelector("a")!.textContent)).toEqual(["Va’era", "Bo", "Beshalach"]);

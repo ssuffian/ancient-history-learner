@@ -6,24 +6,33 @@ import { Search } from "lucide-react";
 import { inSection, SECTIONS } from "@/lib/torah/sections";
 import { cn } from "@/lib/utils";
 
-/** Ask the always-mounted SearchPalette (in the root layout) to open. */
-function openSearch() {
-  window.dispatchEvent(new Event("open-search"));
-}
-
 export function SiteHeader() {
   const pathname = usePathname();
 
   return (
     <header className="border-b border-[var(--limestone-line)] bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/70">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-x-8 gap-y-2 px-4 py-3">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-2.5 px-4 py-3">
         <Link
           href="/"
           className="font-display text-xl font-semibold tracking-tight text-foreground"
         >
           Canaan Academy
         </Link>
-        <div className="flex flex-wrap items-baseline gap-x-5 gap-y-1">
+        {/* Opens the quick search. Without a script it leads to the search page. */}
+        <Link
+          href="/search"
+          onClick={(e) => {
+            if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+            e.preventDefault();
+            window.dispatchEvent(new Event("open-search"));
+          }}
+          className="flex min-h-11 w-full items-center gap-2.5 rounded-sm border border-foreground/50 bg-background px-3 text-foreground/75 transition-colors hover:border-foreground hover:text-foreground sm:w-96"
+        >
+          <Search className="size-4 shrink-0" aria-hidden />
+          <span className="flex-1">Heard something? Look it up</span>
+          <kbd aria-hidden className="hidden font-sans text-xs text-foreground/60 sm:inline">⌘K</kbd>
+        </Link>
+        <div className="w-full">
           <nav aria-label="Primary" className="flex flex-wrap items-baseline gap-x-5 gap-y-1 text-sm">
             {SECTIONS.map((item) => {
               const active = inSection(item, pathname);
@@ -43,15 +52,6 @@ export function SiteHeader() {
               );
             })}
           </nav>
-          <button
-            type="button"
-            onClick={openSearch}
-            className="inline-flex items-center gap-1.5 self-center rounded-full border border-[var(--limestone-line)] px-3 py-1 text-sm text-foreground/70 transition-colors hover:border-lapis/50 hover:text-foreground"
-          >
-            <Search className="size-3.5" aria-hidden />
-            <span>Search</span>
-            <kbd className="hidden font-sans text-[0.7rem] text-foreground/50 sm:inline">⌘K</kbd>
-          </button>
         </div>
       </div>
     </header>

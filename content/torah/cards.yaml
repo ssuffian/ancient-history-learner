@@ -612,8 +612,8 @@
 - term: Messiah
   kind: idea
   also: [mashiach, moshiach, the messiah, anointed one, christ, messianic, messiach]
-  text: "Hebrew for “anointed,” someone made king or priest with oil. After the kings were gone, many Jews hoped that God would send a new king from David’s family. Christians believe that he was Jesus. “Christ” is the same word in Greek. Most Jews say that he has not come. The Qur’an also calls Jesus the Messiah, and does not call him God’s son."
-  cites: ["1sam|1 Sam 16:13", "isa|Isa 11:1-5", "mark|Mark 8:27-29", "quran|Q 4:171"]
+  text: "Hebrew for “anointed,” someone made king or priest with oil. After the kings were gone, many Jews hoped that God would send a new king from David’s family. One group, in the Dead Sea Scrolls, waited for two: a priest and a king. Christians believe that the Messiah was Jesus. “Christ” is the same word in Greek. Most Jews say that he has not come. The Qur’an also calls Jesus the Messiah, and does not call him God’s son."
+  cites: ["1sam|1 Sam 16:13", "isa|Isa 11:1-5", "community-rule|column 9", "mark|Mark 8:27-29", "quran|Q 4:171"]
 
 - term: Monotheism
   kind: idea
@@ -633,12 +633,12 @@
   kind: idea
   also: [cabala, kabala, qabalah, jewish mysticism, tree of life kabbalah, sefirot, sephirot, ein sof, kabalah]
   text: "Jewish mysticism: a way to understand how an endless God is connected to the world. It took shape in southern France and Spain in the 1100s and 1200s. Its most famous book is the Zohar. Later its center was Safed, a town in Galilee, where Isaac Luria taught in the 1500s."
-  cites: ["wikipedia|Kabbalah", "mishnah|Chagigah 2:1"]
+  cites: ["scholem-1941|the first kabbalists and Luria", "encyclopedia-of-religion|Shekhinah", "mishnah|Chagigah 2:1"]
 - term: The Zohar
   kind: idea
   also: [zohar, sefer hazohar, moses de leon]
-  text: "The most important book of Kabbalah, Jewish mysticism. It is written mostly in Aramaic, and reads the Torah as a secret story about God. It says that its teacher was Shimon bar Yochai, a rabbi of Roman times. Most scholars think that Moses de León and others wrote it in Spain in the late 1200s."
-  cites: ["wikipedia|Zohar"]
+  text: "The most important book of Kabbalah, Jewish mysticism. It is written mostly in Aramaic, and reads the Torah as a secret story about God. It says that it holds the teaching of Shimon bar Yochai, a rabbi of Roman times, and many religious Jews believe this. Most scholars hold that Moses de León, perhaps with others, wrote it in Spain in the late 1200s. It opens with a spark that cuts into the light before the world is made."
+  cites: ["encyclopaedia-judaica|Zohar", "zohar|Bereshit 1:1-2"]
 - term: Tanakh
   kind: idea
   also: [tanach, hebrew bible, old testament, jewish bible, how many books in the bible, torah prophets writings]
@@ -707,8 +707,8 @@
 - term: Sadducees
   kind: idea
   also: [essenes, sadducee, essene, sadducees and pharisees, jewish sects]
-  text: "One of the Jewish groups in the time of Jesus. They were close to the priests, and did not believe in life after death. The Pharisees were teachers who did. The Essenes lived strict lives apart from others. Many scholars link the Essenes to the Dead Sea Scrolls, old Jewish writings found in caves near the Dead Sea."
-  cites: ["josephus-wars|2.8.14", "acts|Acts 23:6-8"]
+  text: "One of the Jewish groups in the time of Jesus. They were close to the priests, and did not believe in life after death. The Pharisees were teachers who did. The Essenes lived strict lives apart from others. Many scholars link the Essenes to the Dead Sea Scrolls, old Jewish writings found in caves near the Dead Sea. One scroll is a rule book for a group that ate, prayed and studied together and called itself the “Sons of Light.”"
+  cites: ["josephus-wars|2.8.14", "acts|Acts 23:6-8", "community-rule|Israel Museum", "community-rule|column 6", "war-scroll|Israel Museum"]
 - term: Sanhedrin
   kind: idea
   also: [the sanhedrin, great sanhedrin, jewish high court, caiaphas]
@@ -813,7 +813,7 @@
   kind: being
   also: [shekhinah, shechinah, shekinah, divine presence, divine feminine]
   text: "A Hebrew word for God’s presence close to people. It means “dwelling.” The rabbis said that it went with Israel into exile. From about the 1100s CE, in the Jewish mystical tradition called Kabbalah, the Shekhinah became the female side of the one God."
-  cites: ["talmud-bavli|Megillah 29a:4", "wikipedia|Shekhinah"]
+  cites: ["talmud-bavli|Megillah 29a:4", "encyclopedia-of-religion|Shekhinah"]
   questions: [did-god-have-a-wife]
 - term: The clay women of Judah
   kind: idea

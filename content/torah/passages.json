@@ -20698,6 +20698,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 27:4-7": {
+  "lines": [
+   {
+    "n": "27:4",
+    "text": "And it shall be when ye are passed over the Jordan, that ye shall set up these stones, which I command you this day, in mount Ebal, and thou shalt plaster them with plaster.",
+    "original": "וְהָיָה֮ בְּעׇבְרְכֶ֣ם אֶת־הַיַּרְדֵּן֒ תָּקִ֜ימוּ אֶת־הָאֲבָנִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֜י מְצַוֶּ֥ה אֶתְכֶ֛ם הַיּ֖וֹם בְּהַ֣ר עֵיבָ֑ל וְשַׂדְתָּ֥ אוֹתָ֖ם בַּשִּֽׂיד׃"
+   },
+   {
+    "n": "27:5",
+    "text": "And there shalt thou build an altar unto the LORD thy God, an altar of stones; thou shalt lift up no iron tool upon them.",
+    "original": "וּבָנִ֤יתָ שָּׁם֙ מִזְבֵּ֔חַ לַיהֹוָ֖ה אֱלֹהֶ֑יךָ מִזְבַּ֣ח אֲבָנִ֔ים לֹא־תָנִ֥יף עֲלֵיהֶ֖ם בַּרְזֶֽל׃"
+   },
+   {
+    "n": "27:6",
+    "text": "Thou shalt build the altar of the LORD thy God of unhewn stones; and thou shalt offer burnt-offerings thereon unto the LORD thy God.",
+    "original": "אֲבָנִ֤ים שְׁלֵמוֹת֙ תִּבְנֶ֔ה אֶת־מִזְבַּ֖ח יְהֹוָ֣ה אֱלֹהֶ֑יךָ וְהַעֲלִ֤יתָ עָלָיו֙ עוֹלֹ֔ת לַיהֹוָ֖ה אֱלֹהֶֽיךָ׃"
+   },
+   {
+    "n": "27:7",
+    "text": "And thou shalt sacrifice peace-offerings, and shalt eat there; and thou shalt rejoice before the LORD thy God.",
+    "original": "וְזָבַחְתָּ֥ שְׁלָמִ֖ים וְאָכַ֣לְתָּ שָּׁ֑ם וְשָׂ֣מַחְתָּ֔ לִפְנֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 28:15-20": {
   "lines": [
    {
@@ -31977,6 +32002,26 @@
     "n": "12:20",
     "text": "And Pharaoh gave men charge concerning him; and they brought him on the way, and his wife, and all that he had.",
     "original": "וַיְצַ֥ו עָלָ֛יו פַּרְעֹ֖ה אֲנָשִׁ֑ים וַֽיְשַׁלְּח֥וּ אֹת֛וֹ וְאֶת־אִשְׁתּ֖וֹ וְאֶת־כׇּל־אֲשֶׁר־לֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 12:11-13": {
+  "lines": [
+   {
+    "n": "12:11",
+    "text": "And it came to pass, when he was come near to enter into Egypt, that he said unto Sarai his wife: ‘Behold now, I know that thou art a fair woman to look upon.",
+    "original": "וַיְהִ֕י כַּאֲשֶׁ֥ר הִקְרִ֖יב לָב֣וֹא מִצְרָ֑יְמָה וַיֹּ֙אמֶר֙ אֶל־שָׂרַ֣י אִשְׁתּ֔וֹ הִנֵּה־נָ֣א יָדַ֔עְתִּי כִּ֛י אִשָּׁ֥ה יְפַת־מַרְאֶ֖ה אָֽתְּ׃"
+   },
+   {
+    "n": "12:12",
+    "text": "And it will come to pass, when the Egyptians shall see thee, that they will say: This is his wife; and they will kill me, but thee they will keep alive.",
+    "original": "וְהָיָ֗ה כִּֽי־יִרְא֤וּ אֹתָךְ֙ הַמִּצְרִ֔ים וְאָמְר֖וּ אִשְׁתּ֣וֹ זֹ֑את וְהָרְג֥וּ אֹתִ֖י וְאֹתָ֥ךְ יְחַיּֽוּ׃"
+   },
+   {
+    "n": "12:13",
+    "text": "Say, I pray thee, thou art my sister; that it may be well with me for thy sake, and that my soul may live because of thee.’",
+    "original": "אִמְרִי־נָ֖א אֲחֹ֣תִי אָ֑תְּ לְמַ֙עַן֙ יִֽיטַב־לִ֣י בַעֲבוּרֵ֔ךְ וְחָיְתָ֥ה נַפְשִׁ֖י בִּגְלָלֵֽךְ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -60178,6 +60223,23 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 1:2-4": {
+  "lines": [
+   {
+    "n": "1:2",
+    "text": "As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you:"
+   },
+   {
+    "n": "1:3",
+    "text": "the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’”"
+   },
+   {
+    "n": "1:4",
+    "text": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 1:4-9": {
   "lines": [
    {
@@ -62533,6 +62595,15 @@
    {
     "text": "The pious and the men of action would dance before the people who attended the celebration, with flaming torches that they would juggle in their hands, and they would say before them passages of song and praise to God. And the Levites would play on lyres, harps, cymbals, and trumpets, and countless other musical instruments. The musicians would stand on the fifteen stairs that descend from the Israelites’ courtyard to the Women’s Courtyard, corresponding to the fifteen Songs of the Ascents in Psalms, i.e., chapters 120–134, and upon which the Levites stand with musical instruments and recite their song. And this was the ceremony of the Water Libation: Two priests stood at the Upper Gate that descends from the Israelites’ courtyard to the Women’s Courtyard, with two trumpets in their hands. When the rooster crowed at dawn, they sounded a tekia, and sounded a terua, and sounded a tekia. When they who would draw the water reached the tenth stair the trumpeters sounded a tekia, and sounded a terua, and sounded a tekia, to indicate that the time to draw water from the Siloam pool had arrived. When they reached the Women’s Courtyard with the basins of water in their hands, the trumpeters sounded a tekia, and sounded a terua, and sounded a tekia. When they reached the ground of the Women’s Courtyard, the trumpeters sounded a tekia, and sounded a terua, and sounded a tekia. They continued sounding the trumpets until they reached the gate through which one exits to the east, from the Women’s Courtyard to the eastern slope of the Temple Mount. When they reached the gate through which one exits to the east, they turned from facing east to facing west, toward the Holy of Holies, and said: Our ancestors who were in this place during the First Temple period who did not conduct themselves appropriately, stood “with their backs toward the Sanctuary of the Lord, and their faces toward the east; and they worshipped the sun toward the east” (Ezekiel 8:16), and we, our eyes are to God. Rabbi Yehuda says that they would repeat and say: We are to God, and our eyes are to God.",
     "original": "חֲסִידִים וְאַנְשֵׁי מַעֲשֶׂה הָיוּ מְרַקְּדִים לִפְנֵיהֶם בַּאֲבוּקוֹת שֶׁל אוֹר שֶׁבִּידֵיהֶן, וְאוֹמְרִים לִפְנֵיהֶן דִּבְרֵי שִׁירוֹת וְתִשְׁבָּחוֹת. וְהַלְוִיִּם בְּכִנּוֹרוֹת וּבִנְבָלִים וּבִמְצִלְתַּיִם וּבַחֲצוֹצְרוֹת וּבִכְלֵי שִׁיר בְּלֹא מִסְפָּר, עַל חֲמֵשׁ עֶשְׂרֵה מַעֲלוֹת הַיּוֹרְדוֹת מֵעֶזְרַת יִשְׂרָאֵל לְעֶזְרַת נָשִׁים, כְּנֶגֶד חֲמִשָּׁה עָשָׂר שִׁיר הַמַּעֲלוֹת שֶׁבַּתְּהִלִּים, שֶׁעֲלֵיהֶן לְוִיִּם עוֹמְדִין בִּכְלֵי שִׁיר וְאוֹמְרִים שִׁירָה. וְעָמְדוּ שְׁנֵי כֹהֲנִים בְּשַׁעַר הָעֶלְיוֹן, שֶׁיּוֹרֵד מֵעֶזְרַת יִשְׂרָאֵל לְעֶזְרַת נָשִׁים, וּשְׁתֵּי חֲצוֹצְרוֹת בִּידֵיהֶן. קָרָא הַגֶּבֶר, תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ. הִגִּיעוּ לְמַעֲלָה עֲשִׂירִית, תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ. הִגִּיעוּ לָעֲזָרָה, תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ. הָיוּ תּוֹקְעִין וְהוֹלְכִין, עַד שֶׁמַּגִּיעִין לְשַׁעַר הַיּוֹצֵא לַמִּזְרָח. הִגִּיעוּ לְשַׁעַר הַיּוֹצֵא לַמִּזְרָח, הָפְכוּ פְּנֵיהֶן לַמַּעֲרָב, וְאָמְרוּ: אֲבוֹתֵינוּ שֶׁהָיוּ בַּמָּקוֹם הַזֶּה אֲחֹרֵיהֶם אֶל־הֵיכַל ה' וּפְנֵיהֶם קֵדְמָה, וְהֵמָּה מִשְׁתַּחֲוִים קֵדְמָה לַשָּׁמֶשׁ; וְאָנוּ לְיָהּ עֵינֵינוּ. רַבִּי יְהוּדָה אוֹמֵר: הָיוּ שׁוֹנִין וְאוֹמְרִים: אָנוּ לְיָהּ, וּלְיָהּ עֵינֵינוּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Taanit 2:9": {
+  "lines": [
+   {
+    "text": "The mishna continues: One may not decree a fast on the community starting on a Thursday, so as not to cause an increase in prices. If the first of a series of fasts is on a Thursday, then on Friday everyone will come to purchase their food for after the fast and for Shabbat, which will allow the storeowners to take advantage of the crowds and raise their prices. Rather, the first set of three fasts is on a Monday, Thursday, and the following Monday, and the second set of three is on a Thursday, Monday, and the following Thursday. Rabbi Yosei says: Just as the first three fasts do not begin on Thursday, so too, neither the second set nor the last set starts on a Thursday. Instead, all the series of fasts begin on a Monday.",
+    "original": "אֵין גּוֹזְרִין תַּעֲנִית עַל הַצִּבּוּר בַּתְּחִלָּה בַּחֲמִישִׁי, שֶׁלֹּא לְהַפְקִיעַ הַשְּׁעָרִים; אֶלָּא שָׁלֹשׁ תַּעֲנִיּוֹת הָרִאשׁוֹנוֹת — שֵׁנִי וַחֲמִישִׁי וְשֵׁנִי, וְשָׁלֹשׁ שְׁנִיּוֹת — חֲמִישִׁי שֵׁנִי וַחֲמִישִׁי. רַבִּי יוֹסֵי אוֹמֵר: כְּשֵׁם שֶׁאֵין הָרִאשׁוֹנוֹת בַּחֲמִישִׁי, כָּךְ לֹא שְׁנִיּוֹת וְלֹא אַחֲרוֹנוֹת."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

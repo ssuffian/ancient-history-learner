@@ -114,8 +114,8 @@
   basis: bible
   when: Lived in the first century CE
   line: "The follower who wanted proof, and the reason people say “doubting Thomas.”"
-  text: "In John’s Gospel, Thomas does not believe that Jesus is alive again until he can see and touch the wounds. Then Jesus stands before him, and he believes. A large Christian community in Kerala, in the south of India, says that Thomas brought their faith there. The first firm records of Christians in India come a few centuries later."
-  cites: ["john|John 20:24-29", "wikipedia|Saint Thomas Christians"]
+  text: "In John’s Gospel, Thomas does not believe that Jesus is alive again until he can see and touch the wounds. Then Jesus stands before him, and he believes. A large Christian community in Kerala, in the south of India, says that Thomas brought their faith there. The first firm records of Christians in India come a few centuries later. A book of sayings of Jesus that names Thomas as its writer was found in Egypt. It is not in the New Testament, and scholars argue about its age."
+  cites: ["john|John 20:24-29", "wikipedia|Saint Thomas Christians", "gospel-of-thomas|opening", "gospel-of-thomas|Koester"]
 - id: judas
   name: Judas
   from: jesus
@@ -148,8 +148,8 @@
   basis: bible
   when: Put to death about 62 CE
   line: "The leader of the followers in Jerusalem."
-  text: "John’s Gospel says that Jesus’ brothers did not believe in him during his life. Paul says that Jesus appeared to James after his death. James then led the group in Jerusalem. Josephus, a Jewish historian of the time, tells how a high priest had him stoned. Christians disagree about the word “brother.” Protestants mostly take it as it stands. Catholics hold that Mary had no other children, so they read it as cousin. Orthodox Christians say he was Joseph’s son from an earlier marriage."
-  cites: ["mark|Mark 6:3", "john|John 7:5", "1corinthians|1 Cor 15:3-8", "acts|Acts 15:13-20", "josephus-antiquities|20.9.1"]
+  text: "John’s Gospel says that Jesus’ brothers did not believe in him during his life. Paul says that Jesus appeared to James after his death. James then led the group in Jerusalem. Josephus, a Jewish historian of the time, tells how a high priest had him stoned. The Gospel of Thomas, a book of sayings that is not in the New Testament, has Jesus tell his followers to go to “James the righteous” when he is gone. Christians disagree about the word “brother.” Protestants mostly take it as it stands. Catholics hold that Mary had no other children, so they read it as cousin. Orthodox Christians say he was Joseph’s son from an earlier marriage."
+  cites: ["mark|Mark 6:3", "john|John 7:5", "1corinthians|1 Cor 15:3-8", "acts|Acts 15:13-20", "josephus-antiquities|20.9.1", "gospel-of-thomas|saying 12"]
 - id: paul
   name: Paul
   also: [saint paul, saul of tarsus, apostle paul, road to damascus, damascus moment, saint paul the apostle]

@@ -416,7 +416,7 @@
   parts:
     - { title: "The jealous husband", text: "A wife suspected of cheating drinks water with ink and dust in it. If nothing happens, she is cleared.", cites: ["num|Num 5:16-22"] }
     - { title: "The nazirite", text: "A man or woman can take a vow for a time: no wine, no haircut, no contact with the dead.", cites: ["num|Num 6:1-8"] }
-    - { title: "The priests’ blessing", text: "“The LORD bless thee, and keep thee.” Three short lines.", cites: ["num|Num 6:22-27"] }
+    - { title: "The priests’ blessing", text: "“The LORD bless thee, and keep thee.” Three short lines. Words very close to them were scratched on two tiny rolls of silver about 600 BCE, which were found in a tomb in Jerusalem in 1979.", cites: ["num|Num 6:22-27", "ketef-hinnom|the blessing"] }
   matters: "Two tiny silver scrolls with words very close to this blessing were found in a tomb in Jerusalem. They date from about 600 BCE and are the oldest known writing that matches words in the Bible."
   ask: { q: "Was the test for a wife accused of cheating cruel or kind?", text: "Readers see both in it. A husband who suspects his wife may bring her to a priest, who makes her drink bitter water. It shames her on suspicion alone. But the husband may not punish her himself, and the drink is only water, dust and ink. The Mishnah, the first book of the rabbis’ law, says that Rabbi Yohanan ben Zakkai ended the practice in the first century CE.", cites: ["num|Num 5:11-24", "mishnah|Sotah 9:9"] }
 - id: behaalotcha

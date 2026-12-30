@@ -857,6 +857,31 @@ about:
     about: "Short articles on the Bible by university scholars, published free by the Society of Biblical Literature. Each one is signed."
   livius:
     about: "A free website on the ancient world by Jona Lendering, a Dutch historian. It has articles, and translations of many ancient texts."
+  # Improving the texts: the Dead Sea Scrolls, the Zohar and other writings the site lacked
+  genesis-apocryphon:
+    about: "One of the Dead Sea Scrolls, the old Jewish writings found in caves near the Dead Sea from 1947. It tells Genesis again in Aramaic, in the voices of Lamech, Noah and Abram. Most scholars date this copy to within a century of 1 CE, and the work to the 100s BCE. Much of it is lost."
+  community-rule:
+    about: "The rule book of the Jewish group that kept the Dead Sea Scrolls: how to join, how to eat and study together, and what the group hoped for. This copy was made between 100 and 75 BCE and found in 1947."
+  war-scroll:
+    about: "One of the Dead Sea Scrolls. It describes a last war in which the “Sons of Light” beat the “Sons of Darkness,” with rules for trumpets, banners and prayers. It was copied about the time of Jesus’ birth and found in 1947."
+  pesher-habakkuk:
+    about: "One of the Dead Sea Scrolls, from the 1st century BCE. It copies out the book of the prophet Habakkuk a few lines at a time, and after each part says what it “means” in the writer’s own day."
+  temple-scroll:
+    about: "The longest of the Dead Sea Scrolls, over 8 meters. In it God gives laws for a huge new Temple, for the festivals and for the king. Most scholars think that it was written in the land of Israel after 120 BCE. This copy is from the early 1st century CE."
+  zohar:
+    about: "The chief book of Kabbalah, Jewish mysticism. It is written mostly in Aramaic, as talks between Rabbi Shimon bar Yochai, who lived in the 100s CE, and his friends. Most scholars hold that Moses de León and others wrote it in Spain in the late 1200s. Many religious Jews hold that it is as old as it says."
+  ketef-hinnom:
+    about: "Two tiny rolls of silver, worn as charms, found in 1979 in a tomb at Ketef Hinnom in Jerusalem. Scratched on them is a blessing like the one in the Book of Numbers. They date from about 600 BCE, and are the oldest words of the Bible ever found."
+  samaritan-torah:
+    about: "The five books of Moses as the Samaritans keep them, in an old Hebrew script. The Samaritans are a people of the central hills, related to the Jews, whose holy mountain is Gerizim. Their Torah differs from the Jewish one in thousands of small ways and a few large ones."
+  gospel-of-thomas:
+    about: "A list of more than a hundred sayings of Jesus, with no story of his life or death. It is not in the New Testament. A full copy in Coptic, the language of Christian Egypt, was found at Nag Hammadi in Egypt. It was made in the 300s CE, and scholars argue about how old the sayings are."
+  didache:
+    about: "“The Teaching”: a short handbook for an early Christian community, on how to live, baptize, fast and pray. It is not in the New Testament. A Catholic scholar wrote in 1908 that it must be from the first century CE, and its date is still argued over. It was lost until a copy was found in 1873."
+  scholem-1941:
+    about: "Lectures by Gershom Scholem, who taught at the Hebrew University of Jerusalem and began the modern study of Jewish mysticism. Two of them are about the Zohar."
+  patai-1967:
+    about: "A book by Raphael Patai, a scholar of Jewish folklore born in Hungary. It argues that a female figure stayed beside God all through Jewish history."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7199,3 +7224,113 @@ passages:
   "wikipedia|Ki Tavo":
     note: "Reports wide agreement among scholars that the treaties of the Assyrian king Esarhaddon influenced these curses."
     link: "https://en.wikipedia.org/wiki/Ki_Tavo"
+
+  # Improving the texts: the Dead Sea Scrolls, the Zohar and other writings the site lacked
+  "genesis-apocryphon|column 2":
+    edition: "Translation: John C. Reeves, University of North Carolina at Charlotte. A short extract; [ ] marks broken places."
+    link: "https://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/"
+    lines:
+      - { text: "Then I considered whether the pregnancy was due to the Watchers and Holy Ones, or (should be ascribed) to the Nephil[im], and I grew perturbed about this child." }
+      - { text: "I swear to you by the Great Holy One, by the Ruler of Hea[ven] that this seed is yours, that this pregnancy is from you …" }
+  "genesis-apocryphon|column 19":
+    edition: "Translation: John C. Reeves, University of North Carolina at Charlotte. A short extract; [ ] marks broken places."
+    link: "https://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/"
+    lines:
+      - { text: "I saw in my dream one cedar tree and one palm tree, [a very beautifu]l one, and huma[n] figures came and tried to chop down and uproot the cedar in order to leave the palm by itself. But the palm restrained (them) when she said, ‘Do not chop down the cedar, for both of us are from o[ne r]oot!’" }
+  "genesis-apocryphon|column 20":
+    edition: "Translation: John C. Reeves, University of North Carolina at Charlotte. A short extract."
+    link: "https://pages.charlotte.edu/john-reeves/course-materials/rels-2104-hebrew-scripturesold-testament/translation-of-1q-genesis-apocryphon/"
+    lines:
+      - { text: "How beautiful are her eyes, and how pleasing is her nose and all the bloom of her face … No maidens or brides who enter the bridal chamber are more beautiful than she is! … And with all this beauty she possesses much wisdom, and the work of her hands is beautiful." }
+      - { text: "I, Abram, wept an intense weeping—I and Lot, the son of my brother (who was) with me—during the night when Sarai was led away from me by force." }
+  "community-rule|column 8":
+    note: "When the group is ready, its members are to leave the places where wicked people live and go into the wilderness. The scroll gives the reason in the words of the prophet Isaiah: “Prepare in the wilderness the way.” We read it in the translation of Geza Vermes, a scholar at Oxford."
+    link: "https://ccat.sas.upenn.edu/gopher/other/courses/rels/225/Texts/1QS"
+  "community-rule|column 9":
+    note: "The members are to keep their first rules “until there come the Prophet and the Messiahs of Aaron and Israel.” Aaron was the first priest, so this is two anointed leaders, a priest and one more. The translators Michael Wise, Martin Abegg and Edward Cook take the second to be a king from David’s family."
+    link: "https://www.pbs.org/wgbh/pages/frontline/shows/religion/portrait/community.html"
+  "community-rule|column 6":
+    note: "The members eat, pray and decide together. Where ten of them meet there must be a priest, and he blesses the bread and the new wine first. Someone must be studying the Law at every hour of the day and night."
+    link: "https://www.pbs.org/wgbh/pages/frontline/shows/religion/portrait/community.html"
+  "war-scroll|column 1":
+    note: "The first attack of the Sons of Light is against the Sons of Darkness, “the army of Belial”: Edom, Moab, Ammon, Philistia and the Kittim. After six rounds with no winner, in the seventh “the great hand of God” wins. We read it in the translation of Wise, Abegg and Cook, who note that the scrolls often use Kittim for the Romans."
+    link: "https://www.pbs.org/wgbh/pages/frontline/shows/religion/portrait/scrolltranslation.html"
+  "war-scroll|Israel Museum":
+    note: "By Adolfo Roitman, the curator of the Dead Sea Scrolls at the Israel Museum. The “Sons of Light” is the group’s name for itself. They are led by the angel Michael. The war lasts 49 years and ends with the Temple’s worship set right. The scroll may show the real tension between Jews and Romans before the revolt of 66 CE."
+    link: "http://dss.collections.imj.org.il/war"
+  "pesher-habakkuk|columns 2–6":
+    note: "The prophet’s words about a fierce nation are said to mean the Kittim, who “trample the earth with their horses,” come from far away, and “sacrifice to their standards and worship their weapons of war.” We read it in the translation of Geza Vermes."
+    link: "https://ccat.sas.upenn.edu/gopher/other/courses/rels/225/Texts/Pesher%20Habakkuk"
+  "pesher-habakkuk|column 7":
+    note: "God told Habakkuk to write down what would happen to the last generation, “but He did not make known to him when time would come to an end.” The full meaning was shown only to the group’s own teacher, called the Teacher of Righteousness."
+    link: "https://ccat.sas.upenn.edu/gopher/other/courses/rels/225/Texts/Pesher%20Habakkuk"
+  "pesher-habakkuk|Israel Museum":
+    note: "By Adolfo Roitman, the curator of the Dead Sea Scrolls at the Israel Museum. The scroll is from the 1st century BCE. Its two subjects are a quarrel among the priests of Jerusalem and the coming of the Romans, whom it calls Chaldeans or Kittim. It names nobody. Who “the Teacher of Righteousness” and “the Wicked Priest” were is still not known."
+    link: "http://dss.collections.imj.org.il/habakkuk"
+  "temple-scroll|columns 19–22":
+    note: "After the feast of Weeks the scroll counts fifty more days to a feast of new wine, and fifty more to a feast of new oil. At each, every tribe brings its share to the altar, and then all the people, “from the great to the small,” begin to use the new crop. We read it in the translation of Geza Vermes."
+    link: "http://dss.collections.imj.org.il/temple"
+  "temple-scroll|column 57":
+    note: "The king must keep twelve thousand guards, and decide nothing without a council of twelve leaders, twelve priests and twelve Levites. He must marry a woman of his own people, and “shall not take another wife in addition to her” while she lives. We read it in the translation of Geza Vermes."
+    link: "http://dss.collections.imj.org.il/temple"
+  "temple-scroll|Israel Museum":
+    note: "By Adolfo Roitman, the curator of the Dead Sea Scrolls at the Israel Museum. The scroll was found in 1956 and is 8.146 meters long. Most scholars think that the work was written in the land of Israel after 120 BCE. Many think that the group at Qumran wrote it, and others that it came from priests elsewhere."
+    link: "http://dss.collections.imj.org.il/temple"
+  "community-rule|Israel Museum":
+    note: "By Adolfo Roitman, the curator of the Dead Sea Scrolls at the Israel Museum. The scroll was copied between 100 and 75 BCE. It is about joining the group, shared meals and beliefs. The members lived like priests in a temple of their own, apart from the Temple in Jerusalem, which they thought unclean. Roitman takes them to be Essenes."
+    link: "http://dss.collections.imj.org.il/community"
+  "zohar|Bereshit 1:1-2":
+    edition: "Sefaria Community Translation (free to reuse). A short extract."
+    link: "https://www.sefaria.org/Zohar%2C_Bereshit.1.1-2"
+    lines:
+      - { n: "1", text: "With the beginning of the manifestation of the King's will, that is, when the King desired to emanate and create the world, a hard spark made an engraving upon the supernal light." }
+      - { n: "2", text: "… a concealed supernal point shone. Beyond this point, nothing is knowable and, because of this, it is called by the name Beginning, which means the first of the sayings." }
+  "zohar|Introduction 14:1-2":
+    edition: "Translation at Sefaria (free to reuse). A short extract."
+    link: "https://www.sefaria.org/Zohar%2C_Introduction.14.1-2"
+    lines:
+      - { n: "1", text: "R’ Simeon was sitting and studying the Torah during the night when the bride was to be joined to her husband. For we have been taught that all the members of the bridal palace, during the night preceding her espousals, are in duty bound to keep her company and to rejoice with her in her final preparations for the great day: to study all branches of the Torah …" }
+      - { n: "2", text: "Said R. Simeon to them, ‘O my sons, happy is your portion, for on the morrow the bride will not enter the bridal canopy except in your company; for all those who help to prepare her adornments to-night will be recorded in the book of remembrance …’" }
+  "encyclopaedia-judaica|Zohar":
+    note: "By Gershom Scholem, who taught at the Hebrew University of Jerusalem. The Zohar is written as the talks of Shimon bar Yochai and his friends, in an Aramaic that nobody ever spoke. It uses books from the 1100s and 1200s, and no part of it was written before 1270. Moses de León, a Spanish Jew who died in 1305, gave it out part by part. Whether others helped him is not clear. Melila Hellner-Eshed, who brought the article up to date, adds that Yehuda Liebes, a later scholar, argued that a circle of mystics wrote it, not one man."
+    link: "https://www.jewishvirtuallibrary.org/zohar"
+  "encyclopedia-of-religion|Shekhinah":
+    note: "By Elliot R. Wolfson, a scholar of Jewish mysticism then at New York University. The rabbis of the first six centuries CE made the word for God being present in the world. For them it is mostly another way to say God. The kabbalists of the 1100s and 1200s made it the last of ten sides of God, and described it with female pictures: lady, bride, daughter, sister, mother. Wolfson adds that these writers were men and wrote from a man’s point of view."
+    link: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/shekhinah"
+  "scholem-1941|Sixth lecture":
+    note: "In the Talmud and the midrash, Scholem says, there is “no hint” that the Shekhinah is a female part of God, and no writer there calls her queen or bride. Making her so “was one of the most important and lasting innovations of Kabbalism,” and no other idea of the mystics was so loved by ordinary people."
+    link: "https://archive.org/details/major-trends-in-jewish-mysticism-gershom-scholem-1961"
+  "scholem-1941|the first kabbalists and Luria":
+    note: "Scholem writes that the earliest kabbalists wrote in Provence, in the south of France, in the 1100s, and that the teaching then grew in Spain. Isaac Luria of Safed died in 1572, aged 38, and left no writings of his own."
+    link: "https://archive.org/details/major-trends-in-jewish-mysticism-gershom-scholem-1961"
+  "patai-1967|Introduction":
+    note: "Patai argues that the goddess whom Israelites worshipped until King Josiah’s time “succeeded in surviving” in new forms: as a figure in the Temple, then as the Shekhinah, and in the 1200s, in Kabbalah, as a queen with a will of her own. He admits that for several centuries her part is “difficult to trace.”"
+    link: "https://archive.org/details/x-the-hebrew-goddess"
+  "ketef-hinnom|the blessing":
+    note: "A report of 2005 in the magazine Biblical Archaeology Review. Gabriel Barkay, an Israeli archaeologist, found the two rolls in 1979. They date from the late 600s or early 500s BCE, and each has a form of the blessing in Numbers 6:24–26. That is more than 300 years older than the oldest Dead Sea Scroll. A new study with better photographs, in 2004, agreed. Its writers say that this shows that the blessing was in use then, not when the Torah was written."
+    link: "https://cojs.org/strata-a-good-look/"
+  "samaritan-torah|the tenth commandment":
+    edition: "Translation: Benyamim Tsedaka, a Samaritan scholar, as he gives it at TheTorah.com. A short extract; the words in [ ] are his."
+    link: "https://www.thetorah.com/article/the-samaritan-shavuot-a-seven-day-celebration-of-the-feast-of-weeks"
+    lines:
+      - { text: "It shall be, when you are passed over the Yaardan [Jordan River], you shall set up these stones, which I command you today, in Aargaareezem [Mount Gerizim]. There shall you build an altar to Shehmaa your Eloowwem, an altar of stones …" }
+  "gospel-of-thomas|opening":
+    note: "The book begins: “These are the secret sayings which the living Jesus spoke and which Didymos Judas Thomas wrote down.” The first saying promises that whoever finds their meaning “will not experience death.” We read it in the translation of Thomas O. Lambdin."
+    link: "https://www.earlychristianwritings.com/text/thomas-lambdin.html"
+  "gospel-of-thomas|saying 12":
+    note: "The followers ask Jesus who will lead them when he is gone. He tells them to go to “James the righteous, for whose sake heaven and earth came into being.” We read it in the translation of Thomas O. Lambdin."
+    link: "https://www.earlychristianwritings.com/text/thomas-lambdin.html"
+  "gospel-of-thomas|Koester":
+    note: "By Helmut Koester, a historian of early Christianity at Harvard. The copy found at Nag Hammadi is from the 300s. Some of its sayings are also in Matthew, Mark and Luke, and some are not. Some may be very early, and some were added later. Koester thinks that the book very likely existed in Greek about the year 100 or earlier, but that nobody can rebuild what it then said."
+    link: "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/thomas.html"
+  "didache|8":
+    edition: "Translation: Roberts and Donaldson, 1886 (public domain)."
+    link: "https://www.earlychristianwritings.com/text/didache-roberts.html"
+    lines:
+      - { n: "8", text: "But let not your fasts be with the hypocrites, for they fast on the second and fifth day of the week. Rather, fast on the fourth day and the Preparation (Friday). Do not pray like the hypocrites, but rather as the Lord commanded in His Gospel …" }
+  "catholic-encyclopedia|Didache":
+    edition: "By John Chapman, 1908 (public domain). A short extract."
+    link: "https://www.newadvent.org/cathen/04779a.htm"
+    lines:
+      - { text: "A short treatise which was accounted by some of the Fathers as next to Holy Scripture. It was rediscovered in 1873 by Bryennios, Greek Orthodox metropolitan of Nicomedia …" }
+      - { text: "On this ground therefore the Didache must be set either in the first century or else in some backwater of church life." }

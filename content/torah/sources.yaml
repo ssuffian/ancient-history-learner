@@ -857,6 +857,23 @@ about:
     about: "Short articles on the Bible by university scholars, published free by the Society of Biblical Literature. Each one is signed."
   livius:
     about: "A free website on the ancient world by Jona Lendering, a Dutch historian. It has articles, and translations of many ancient texts."
+  # Fork A: questions, books, companions
+  council-of-nicaea:
+    about: "In 325 CE the emperor Constantine called bishops, the leaders of the churches, to Nicaea, in what is now Turkey. They agreed on a statement of belief and wrote a letter about what they had decided."
+  council-of-ephesus:
+    about: "A meeting of bishops, the leaders of the churches, at Ephesus, in what is now Turkey, in 431 CE. Its records include twelve statements by Cyril, the bishop of Alexandria in Egypt."
+  catechism:
+    about: "The Catholic Church’s own summary of what it teaches, in numbered paragraphs. Pope John Paul II published it in 1992."
+  lactantius-persecutors:
+    about: "A short book by Lactantius, a Christian teacher at the court of the Roman emperors, written about 315 CE. He copied out the emperors’ orders about Christians in Latin."
+  theodosian-code:
+    about: "The laws of the Roman emperors from 312 CE on, collected by order of the emperor Theodosius II and published in 438 CE. Book 16 holds the laws about religion."
+  magness-masada:
+    about: "A short essay by Jodi Magness, an archaeologist at the University of North Carolina, who dug in the Roman siege camps at Masada in 1995. She says that Josephus gives the only ancient account of the deaths there, that many scholars now doubt it, and that digging cannot settle the question."
+  frontline-jesus:
+    about: "A television series of 1998 on the first Christians. Its website prints what the historians said in their interviews, each under his or her own name."
+  shah-kazemi-ali:
+    about: "An encyclopedia article on Ali by Reza Shah-Kazemi, a scholar at the Institute of Ismaili Studies in London. It says that Ali was Muhammad’s cousin, grew up in his house and married his daughter Fatima, and that Shia Muslims hold that Muhammad named him to lead. He was caliph from 656 to 661, fought three battles against other Muslims, and was attacked at morning prayers in Kufa."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7199,3 +7216,114 @@ passages:
   "wikipedia|Ki Tavo":
     note: "Reports wide agreement among scholars that the treaties of the Assyrian king Esarhaddon influenced these curses."
     link: "https://en.wikipedia.org/wiki/Ki_Tavo"
+  # Fork A: questions, books, companions
+  "council-of-nicaea|creed":
+    edition: "Translation: Henry Percival, 1900 (public domain). A short extract."
+    link: "https://www.newadvent.org/fathers/3801.htm"
+    lines:
+      - { text: "We believe in one God, the Father Almighty, maker of all things visible and invisible; and in one Lord Jesus Christ, the Son of God, the only-begotten of his Father, of the substance of the Father, God of God, Light of Light, very God of very God, begotten, not made, being of one substance with the Father." }
+  "council-of-nicaea|letter on Easter":
+    edition: "Translation: Henry Percival, 1900 (public domain). From the council’s letter to the churches of Egypt."
+    link: "https://www.newadvent.org/fathers/3801.htm"
+    lines:
+      - { text: "We further proclaim to you the good news of the agreement concerning the holy Easter, that this particular also has through your prayers been rightly settled; so that all our brethren in the East who formerly followed the custom of the Jews are henceforth to celebrate the said most sacred feast of Easter at the same time with the Romans and yourselves and all those who have observed Easter from the beginning." }
+  "council-of-ephesus|Cyril’s first anathema":
+    edition: "Translation: Henry Percival, 1900 (public domain). An anathema is a formal curse on a teaching."
+    link: "https://www.newadvent.org/fathers/3810.htm"
+    lines:
+      - { text: "If anyone will not confess that the Emmanuel is very God, and that therefore the Holy Virgin is the Mother of God (Θεοτόκος), inasmuch as in the flesh she bore the Word of God made flesh [as it is written, The Word was made flesh] let him be anathema." }
+  "catechism|971":
+    note: "Says that Christians have long turned to Mary for protection “in all their dangers and needs.” It adds that this devotion is different in kind from the adoration given to God alone. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P2C.HTM"
+  "lactantius-persecutors|48":
+    edition: "Translation: University of Pennsylvania, Translations and Reprints from the Original Sources of European History, vol. 4, about 1897 (public domain). A short extract from the order known as the Edict of Milan."
+    link: "https://sourcebooks.fordham.edu/source/edict-milan.asp"
+    lines:
+      - { text: "When I, Constantine Augustus, as well as I Licinius Augustus fortunately met near Mediolanum (Milan), and were considering everything that pertained to the public welfare and security, we thought … that we might grant to the Christians and others full authority to observe that religion which each preferred …" }
+      - { text: "… any one of these who wishes to observe Christian religion may do so freely and openly, without molestation." }
+  "theodosian-code|16.1.2":
+    note: "The order of the emperor Theodosius and his fellow emperors, given at Thessalonica in 380 CE. It says that all the peoples they rule should follow the religion that the apostle Peter gave to the Romans, and believe in the Father, the Son and the Holy Spirit as one God. Those who do so are to be called Catholic Christians. It calls the rest “foolish madmen” and heretics, and says that their meeting places may not be called churches. Our summary, from Henry Bettenson’s translation of 1943."
+    link: "https://sourcebooks.fordham.edu/source/theodcodeXVI.asp"
+  "eusebius|4.6.3-4":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://www.newadvent.org/fathers/250104.htm"
+    lines:
+      - { n: "4.6.3", text: "… the whole nation was prohibited from this time on by a decree, and by the commands of Adrian, from ever going up to the country about Jerusalem. For the emperor gave orders that they should not even see from a distance the land of their fathers. Such is the account of Aristo of Pella." }
+      - { n: "4.6.4", text: "And thus, when the city had been emptied of the Jewish nation and had suffered the total destruction of its ancient inhabitants, it was colonized by a different race, and the Roman city which subsequently arose changed its name and was called Ælia, in honor of the emperor Ælius Adrian." }
+  "eusebius|5.10.2-3":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain). Pantaenus was a Christian teacher in Alexandria, in Egypt, in the late 100s CE."
+    link: "https://www.newadvent.org/fathers/250105.htm"
+    lines:
+      - { n: "5.10.3", text: "Pantænus was one of these, and is said to have gone to India. It is reported that among persons there who knew of Christ, he found the Gospel according to Matthew, which had anticipated his own arrival." }
+  "livius|Bar Kochba":
+    note: "By Jona Lendering, a Dutch historian. After the revolt, he writes, the emperor Hadrian renamed the province of Judaea Palestine and called Jerusalem Aelia Capitolina, and Jews were not allowed even to see the city. Our summary."
+    link: "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-8/"
+  "jewish-encyclopedia|Judah I, in Galilee":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). Short extracts from the article by Solomon Schechter and Wilhelm Bacher."
+    link: "https://jewishencyclopedia.com/articles/8963-judah-i"
+    lines:
+      - { text: "Patriarch; redactor of the Mishnah; born about 135; died about 220." }
+      - { text: "… Judah, on beginning his public activity, transferred the seat of the patriarchate and of the academy to another place in Galilee, namely, Bet She'arim. Here he officiated for a long time." }
+  "jewish-encyclopedia|Abba Arika":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). Short extracts from the article by Wilhelm Bacher. An amora is a teacher of the Talmud."
+    link: "https://jewishencyclopedia.com/articles/127-abba-arika"
+    lines:
+      - { text: "Celebrated Babylonian amora and founder of the Academy of Sura; flourished in third century; died at Sura in 247." }
+      - { text: "Thence he removed to Sura, on the Euphrates, where he established a school of his own, which soon became the intellectual center of the Babylonian Jews." }
+      - { text: "That he was highly respected by the Gentiles as well as by the Jews of Babylonia is proved by the friendship which existed between him and the last Parthian king, Artaban …" }
+  "josephus-antiquities|13.11.3":
+    edition: "Translation: William Whiston, 1737 (public domain). The king is Aristobulus, who ruled Judea in 104 and 103 BCE. Iturea lay north of Galilee."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "He was called a lover of the Grecians; and had conferred many benefits on his own country, and made war against Iturea, and added a great part of it to Judea, and compelled the inhabitants, if they would continue in that country, to be circumcised, and to live according to the Jewish laws." }
+  "bible-odyssey|Villages of Galilee":
+    note: "By Eric M. Meyers, an archaeologist at Duke University. After Assyria destroyed the northern kingdom in 722 BCE, he writes, the north filled up again very slowly. That changed late in the Greek period, when the Hasmoneans set up a Jewish presence there, often by force. By Roman times Jewish villages were spread through Galilee. Our summary."
+    link: "https://www.bibleodyssey.org/articles/villages-of-galilee/"
+  "bible-odyssey|Judean Pillar Figurines":
+    note: "By Lauren K. McCormick. More than 1,000 of these figures have been found, from the 700s to the 500s BCE, mostly in and around homes in Judah. They have a pillar in place of legs, and most hold their breasts. The most popular view among scholars links them with the goddess Asherah. Others see them as helps in having children, or as a lesser divine being. Nobody is sure. Our summary."
+    link: "https://www.bibleodyssey.org/articles/judean-pillar-figurines/"
+  "bible-odyssey|Authorship of Job":
+    note: "By Brennan Breed. Some scholars once dated Job to about the 900s BCE, because its Hebrew looks very old. Others have shown that it only imitates old speech. The poems echo Isaiah 40–55, Lamentations and Jeremiah, which come from the exile, so he places them in the 500s or 400s BCE, with later additions in the 300s or 200s. Our summary."
+    link: "https://www.bibleodyssey.org/articles/authorship-of-job/"
+  "bible-odyssey|Daniel":
+    note: "By Amy C. Merrill Willis. The visions claim to come from the exile in Babylon. Their dates and counts point to the years 167 to 164 BCE, when King Antiochus IV banned Jewish worship and the Maccabees fought him. Some of the stories in the first half of the book may go back to Babylonian times. Our summary."
+    link: "https://www.bibleodyssey.org/articles/daniel/"
+  "jwa|Esther: Bible":
+    note: "By Sidnie White Crawford, updated by Joshua Aaron Alfaro. They call the book a Jewish novella, written among Jews living abroad late in Persian rule or early in Greek rule, in the 300s BCE. Our summary."
+    link: "https://jwa.org/encyclopedia/article/esther-bible"
+  "jwa|Judith: Apocrypha":
+    note: "By Toni Craven. She dates the book to the 100s BCE or early in the next century, and calls it an imaginative, highly fictionalized romance. Its Nebuchadnezzar rules the Assyrians, which cannot be history, because he was king of Babylon. Our summary."
+    link: "https://jwa.org/encyclopedia/article/judith-apocrypha"
+  "jwa|Susanna: Apocrypha":
+    note: "By Jennifer A. Glancy. The story is in the Greek copies of the Book of Daniel and not in the Hebrew ones. Most Christian Bibles print it as Daniel 13. It is set in Babylon but was written in the Greek period, after 323 BCE. Our summary."
+    link: "https://jwa.org/encyclopedia/article/susanna-apocrypha"
+  "frontline-jesus|What Are the Gospels?":
+    note: "L. Michael White, a historian at the University of Texas at Austin, says that Mark is the earliest Gospel, probably written between 70 and 75 CE. He dates Matthew to about 75 to 85, Luke to about 80 to 95, and John, the latest, to about 95 or a little after. Paula Fredriksen, a historian at Boston University, says on the same page that Matthew and Luke build their story on Mark’s. Our summary."
+    link: "https://www.pbs.org/wgbh/pages/frontline/shows/religion/story/gospels.html"
+  "jewish-encyclopedia|Josephus, Flavius":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). Short extracts from the article by Richard Gottheil and Samuel Krauss."
+    link: "https://jewishencyclopedia.com/articles/8905-josephus-flavius"
+    lines:
+      - { text: "General and historian; born in 37 or 38; died after 100." }
+      - { text: "Josephus, when Vespasian gave him his freedom, according to custom adopted Vespasian's family name, \"Flavius\" …" }
+      - { text: "The date of Josephus' death is uncertain." }
+  "jewish-encyclopedia|Josephus, Flavius, the Jewish War":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). Short extracts from the article by Richard Gottheil and Samuel Krauss."
+    link: "https://jewishencyclopedia.com/articles/8905-josephus-flavius"
+    lines:
+      - { text: "Josephus wrote this history originally in Aramaic, in order that it might be read by the Jews in Parthia, Babylonia, Adiabene, Arabia, etc. At a later time he decided to publish the history of the war in Greek also, and for this he had to receive help from others in the matter of style …" }
+      - { text: "The work was presented to Vespasian, and must therefore have been completed before the year 79. The last events mentioned are of the year 73; but the account must have been written after the year 75 …" }
+  "jewish-encyclopedia|Josephus, Flavius, and the church":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). Short extracts from the article by Richard Gottheil and Samuel Krauss."
+    link: "https://jewishencyclopedia.com/articles/8905-josephus-flavius"
+    lines:
+      - { text: "The other witnesses of his deeds, the Rabbis, are silent concerning him. Josephus lost his importance for following generations, which practically ignored him, yet some references to him exist." }
+      - { text: "The works of Josephus were rescued by the Christian Church, for whom, like Philo, the author occupies the rank of a Church father. The \"Antiquities\" was of importance because it illuminates the history of the New Testament …" }
+      - { text: "It is true that he was disingenuous in his dealings with his people; but he wrote an exemplary apology for them." }
+  "jewish-encyclopedia|Joseph ben Gorion":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). Short extracts from the article by Richard Gottheil and Max Schloessinger."
+    link: "https://jewishencyclopedia.com/articles/8835-joseph-ben-gorion"
+    lines:
+      - { text: "It is generally held that the work was composed by a Jew living in southern Italy." }
+      - { text: "… the date of the composition of the \"Yosippon\" may be placed at the end of the tenth century." }
+      - { text: "By the Jews of the Middle Ages the \"Yosippon\" was much read and was highly respected as a historical source." }

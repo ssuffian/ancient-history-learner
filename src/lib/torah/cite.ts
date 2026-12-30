@@ -208,6 +208,7 @@ const SHORT: Record<string, string> = {
   "maimonides-guide": "Maimonides, Guide for the Perplexed", "baal-haturim": "Baal HaTurim on", "avot-de-rabbi-natan": "Avot de-Rabbi Natan", "netziv": "The Netziv on", "lekach-tov": "Lekach Tov on",
   "epistle-of-barnabas": "Epistle of Barnabas", "deir-alla-inscription": "Deir Alla inscription,", "kubban-stela": "Kubban Stela,",
   jwa: "Encyclopedia of Jewish Women,", "catholic-encyclopedia": "Catholic Encyclopedia,", "encyclopaedia-iranica": "Encyclopaedia Iranica,", "bible-odyssey": "Bible Odyssey,", livius: "Livius,",
+  "council-of-nicaea": "Council of Nicaea,", "council-of-ephesus": "Council of Ephesus,", catechism: "Catechism of the Catholic Church,", "lactantius-persecutors": "Lactantius, On the Deaths of the Persecutors", "theodosian-code": "Theodosian Code", "magness-masada": "Magness, on Masada", "frontline-jesus": "From Jesus to Christ,", "shah-kazemi-ali": "Shah-Kazemi, on Ali",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

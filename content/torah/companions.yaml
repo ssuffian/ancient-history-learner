@@ -59,8 +59,8 @@
   basis: bible
   when: Born about 600, killed in 661 CE
   line: "The fourth caliph, or leader after Muhammad, for Sunni Muslims. For Shia Muslims he should have been the first."
-  text: "He married Muhammad’s daughter Fatima. Muhammad is reported to have told him: “You are to me like Aaron was to Moses.” Aaron was the brother who helped Moses lead. Shia Muslims read this as a sign that Ali should have led next. Sunni Muslims read it as praise. He became caliph in 656, after rebels killed Uthman, the third caliph. Muslims fought one another through his rule, and he was killed five years later."
-  cites: ["bukhari|3706", "wikipedia|Ali", "tabari|vol. 17, p. 226"]
+  text: "He married Muhammad’s daughter Fatima. Muhammad is reported to have told him: “You are to me like Aaron was to Moses.” Aaron was the brother who helped Moses lead. Shia Muslims hold that Muhammad named Ali to lead after him. Sunni Muslims honor Ali as the fourth of the “rightly guided” caliphs. He became caliph in 656. Muslims fought one another through his rule. Five years later a man attacked him at morning prayers in Kufa, in Iraq, and he died of his wounds."
+  cites: ["bukhari|3706", "shah-kazemi-ali", "tabari|vol. 17, p. 226"]
 - id: fatima
   name: Fatima
   from: muhammad

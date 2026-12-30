@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadKnowledgeBase } from "@/lib/content";
 import { citeHref, citeLabel, parseCite } from "@/lib/torah/cite";
 import { lintTorah } from "@/lib/torah/lint";
+import { inTorah } from "@/lib/torah/book";
 import { loadTorah } from "@/lib/torah/load";
 import type { Torah } from "@/lib/torah/schema";
 
@@ -85,7 +86,7 @@ describe("the real content", () => {
     expect(await errors(await loadTorah())).toBe("");
   });
   it("has fourteen Torah stories on the path, all of them written", async () => {
-    const stories = (await loadTorah()).stories.filter((s) => s.group !== "later");
+    const stories = (await loadTorah()).stories.filter(inTorah);
     expect(stories).toHaveLength(14);
     expect(stories.filter((s) => s.status !== "ready").map((s) => s.id)).toEqual([]);
   });

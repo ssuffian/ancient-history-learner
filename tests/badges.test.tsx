@@ -42,8 +42,8 @@ describe("provenance/certainty copy completeness", () => {
     expect(Object.keys(CERTAINTY_COPY).sort()).toEqual([...Certainty.options].sort());
   });
 
-  it("says the same as the key on the Sources page", () => {
-    const page = fs.readFileSync("src/app/sources/page.tsx", "utf8");
+  it("says the same as the key on the “How sure we are” page", () => {
+    const page = fs.readFileSync("src/app/how-sure/page.tsx", "utf8");
     for (const v of Certainty.options) expect(page, v).toContain(CERTAINTY_COPY[v]);
   });
 });
@@ -63,7 +63,7 @@ describe("heldByLabel", () => {
 });
 
 describe("ClaimBadge explains itself in place", () => {
-  it("discloses each chip's definition and a link to the key to /sources", () => {
+  it("discloses each chip's definition and a link to the key to /how-sure", () => {
     const html = renderToStaticMarkup(
       <ClaimBadge provenance="biblical" certainty="textual" assertedBy="project" />,
     );

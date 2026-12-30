@@ -17,7 +17,7 @@ function VoiceInUrl() {
 }
 
 /** “Who’s telling it?” One choice, shared by every Torah page. */
-export function VoiceSwitch({ className, text = "Torah" }: { className?: string; text?: "Torah" | "Bible" }) {
+export function VoiceSwitch({ className, text = "Torah" }: { className?: string; text?: "Torah" | "Bible" | "main story" }) {
   const voice = useVoice();
   return (
     <div role="group" aria-label="Who’s telling it?" className={cn("space-y-2", className)}>
@@ -41,7 +41,7 @@ export function VoiceSwitch({ className, text = "Torah" }: { className?: string;
               )}
             >
               {Icon && <Icon className="size-3.5" aria-hidden />}
-              {id === "torah" ? `${text} alone` : label}
+              {id === "torah" ? `${text === "main story" ? "Main story" : text} alone` : label}
             </button>
           );
         })}

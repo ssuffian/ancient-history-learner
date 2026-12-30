@@ -2,8 +2,10 @@ import { NEW_TESTAMENT, type Cite } from "./cite";
 import type { Voice } from "./schema";
 
 /** The book a story is told in: "Exodus 1–15" is in Exodus. */
-/** What a story’s own text is called: the Torah, or for later stories the Bible. */
-export const textOf = (story: { group: string }) => (story.group === "later" ? "Bible" : "Torah");
+/** Is the story one of the Torah’s own? `later` is Joshua to 70 CE, and `after` is what came after the Bible. */
+export const inTorah = (story: { group: string }) => story.group !== "later" && story.group !== "after";
+/** What a story’s own text is called. */
+export const textOf = (story: { group: string }) => (story.group === "later" ? "Bible" : story.group === "after" ? "main story" : "Torah");
 
 export const bookOf = (story: { reference: string }) => story.reference.replace(/ [\d–:-]+$/, "");
 
@@ -13,6 +15,9 @@ const OTHER_TEXTS: Record<string, { voice: Voice; from: string }> = {
   "josephus-antiquities": { voice: "jewish", from: "Josephus, a Jewish historian" },
   "josephus-wars": { voice: "jewish", from: "Josephus, a Jewish historian" },
   "talmud-bavli": { voice: "jewish", from: "The Talmud" },
+  quran: { voice: "islamic", from: "The Qur’an" },
+  "ibn-ishaq": { voice: "islamic", from: "Ibn Ishaq, who wrote the oldest full life of Muhammad" },
+  bukhari: { voice: "islamic", from: "Al-Bukhari’s collection of reports about Muhammad" },
   "ugaritic-texts": { voice: "neighbors", from: "Clay tablets from Ugarit" },
   "kuntillet-ajrud": { voice: "scholars", from: "Writing found in the desert" },
 };

@@ -83,5 +83,7 @@ export function storyTimes(torah: Torah, kb: KnowledgeBase): StoryTimeGroup[] {
     stories: [...g.stories.flatMap((x) => { const s = full.get(x.id); return s ? [told(s)] : []; }), ...cards.filter((c) => c.when!.group === g.id).map(carded)]
       .sort((a, b) => (start(a) === start(b) ? 0 : start(a) - start(b))),
   }));
-  return [...groups, { id: "after", label: "After the Bible", note: "Later stories that many people know", stories: cards.filter((c) => c.when!.group === "after").map(carded) }].filter((g) => g.stories.length > 0);
+  const after = { id: "after", label: "After the Bible", stories: cards.filter((c) => c.when!.group === "after").map(carded) };
+  return [...groups, ...(groups.some((g) => g.id === "after") ? [] : [after])]
+    .map((g) => (g.id === "after" ? { ...g, note: "Later stories that many people know" } : g)).filter((g) => g.stories.length > 0);
 }

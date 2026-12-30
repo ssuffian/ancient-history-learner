@@ -38,7 +38,7 @@ const HATCH: CSSProperties = {
 /**
  * A badge that explains itself in place. The visible chip is a keyboard-
  * focusable `<summary>`; opening it discloses a one-sentence plain-English
- * definition and a "Full key →" link to /sources.
+ * definition and a "Full key →" link to /how-sure.
  *
  * Uses a native `<details>` disclosure on purpose: it is server-renderable (no
  * client JS, RSC-safe), keyboard-reachable and toggled with Enter/Space out of

@@ -87,7 +87,7 @@ export function PeriodView({ period: p, essay }: { period: Period; essay?: React
               </li>
             ))}
           </ol>
-          <p className="text-sm text-foreground/75">The last word on each line says how sure we are. <Link href="/sources" className={link}>What the words mean</Link></p>
+          <p className="text-sm text-foreground/75">The last word on each line says how sure we are. <Link href="/how-sure" className={link}>What the words mean</Link></p>
           {p.disputes.length > 0 && (
             <dl className="max-w-2xl space-y-3 text-sm leading-relaxed">
               {p.disputes.map((d) => <div key={d.id}><dt className="font-semibold">{d.label}</dt><dd className="text-foreground/80">{d.description}</dd></div>)}

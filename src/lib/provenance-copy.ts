@@ -3,7 +3,7 @@ import { Certainty, Provenance } from "@/lib/schema";
 /**
  * Single source of the plain-English explanations behind every provenance,
  * certainty, and attribution badge on the site. The wording here is deliberately
- * kept IDENTICAL to the canonical /sources key (see `src/app/sources/page.tsx`)
+ * kept IDENTICAL to the canonical /how-sure key (see `src/app/how-sure/page.tsx`)
  * so a badge that explains itself in place and the full key never drift apart.
  *
  * The `Record<…, string>` types are keyed by the schema enums, so a future
@@ -15,7 +15,7 @@ type ProvenanceValue = (typeof Provenance.options)[number];
 type CertaintyValue = (typeof Certainty.options)[number];
 
 /** Where a badge sends the reader for the whole picture. */
-export const SOURCES_HREF = "/sources";
+export const SOURCES_HREF = "/how-sure";
 /** The link label used in every badge popover. */
 export const FULL_KEY_LABEL = "What the labels mean →";
 
@@ -36,7 +36,7 @@ export const PROVENANCE_COPY: Record<ProvenanceValue, string> = {
 };
 
 /**
- * How firmly a reading stands — lifted VERBATIM from the /sources certainty
+ * How firmly a reading stands — lifted VERBATIM from the /how-sure certainty
  * scale so the two never disagree. Strongest → weakest.
  */
 export const CERTAINTY_COPY: Record<CertaintyValue, string> = {
@@ -57,7 +57,7 @@ export const ASSERTED_BY_DEFINITION =
 
 /**
  * Turn a raw `assertedBy` token into the readable holder phrase used across the
- * site — matching the /sources "held by {holder}" idiom. A resolved display
+ * site — matching the /how-sure "held by {holder}" idiom. A resolved display
  * name (e.g. a scholar's full name) always wins when supplied.
  */
 export function heldByHolder(assertedBy: string, resolvedName?: string): string {

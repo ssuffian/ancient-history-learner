@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Fraunces, Spectral } from "next/font/google";
 import "./globals.css";
+import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SearchPalette } from "@/components/SearchPalette";
 import { GlossaryProvider } from "@/components/torah/Words";
@@ -63,6 +64,7 @@ export default async function RootLayout({
         <SiteHeader />
         <SearchPalette />
         <GlossaryProvider words={words}><div className="flex-1">{children}</div></GlossaryProvider>
+        <SiteFooter />
       </body>
     </html>
   );

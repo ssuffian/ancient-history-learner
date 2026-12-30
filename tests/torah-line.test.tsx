@@ -10,6 +10,7 @@ import { StoryPath } from "@/components/torah/StoryPath";
 import { getGraph } from "@/lib/kb";
 import { buildMap, buildTimeline } from "@/lib/projections/build";
 import { buildEntries } from "@/lib/find/build";
+import { inTorah } from "@/lib/torah/book";
 import { citeHref } from "@/lib/torah/cite";
 import { lineTo, relationship } from "@/lib/torah/kin";
 import { lintTorah } from "@/lib/torah/lint";
@@ -29,8 +30,8 @@ describe("one line of stories, Creation to 70 CE", () => {
     const ids = stops.map((s) => s.id);
     expect(new Set(ids).size).toBe(ids.length);
     for (const id of data.kb.stories.keys()) expect(ids).toContain(id);
-    expect(ids.indexOf("the-walls-of-jericho")).toBe(data.torah.stories.filter((s) => s.group !== "later").length);
-    expect(ids.at(-1)).toBe("the-temple-falls");
+    expect(ids.indexOf("the-walls-of-jericho")).toBe(data.torah.stories.filter(inTorah).length);
+    expect(ids.filter((id) => data.torah.stories.find((s) => s.id === id)?.group !== "after").at(-1)).toBe("the-temple-falls");
   });
 
   it("reports a story missing from the line, and one that does not exist", () => {

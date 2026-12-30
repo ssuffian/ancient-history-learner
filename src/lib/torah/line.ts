@@ -1,6 +1,7 @@
 import type { KnowledgeBase } from "../content";
 import type { Graph } from "../graph";
 import { formatYear } from "../format";
+import { inTorah } from "./book";
 import { buildProjections } from "../projections/build";
 import type { EntityRef } from "../projections/types";
 import type { Torah, TorahPlace, TorahStory } from "./schema";
@@ -8,15 +9,15 @@ import type { Torah, TorahPlace, TorahStory } from "./schema";
 export interface LineStop { id: string; order: number; title: string; line: string; reference?: string; ready: boolean }
 export interface LineGroup { id: string; label: string; note?: string; /** Who was in charge. */ led?: string; stories: LineStop[] }
 
-/** `later` stories are listed under their period, in later.yaml. */
-const TORAH_GROUPS: Record<Exclude<TorahStory["group"], "later">, string> = {
+/** `later` stories are listed under their period, in later.yaml. `after` stories come last, by their `order`. */
+const TORAH_GROUPS: Record<Exclude<TorahStory["group"], "later" | "after">, string> = {
   beginnings: "Beginnings", family: "The family", egypt: "Out of Egypt", wilderness: "The wilderness",
 };
 
 export const years = (from: number, to: number) =>
   from === to ? formatYear(from) : from < 0 && to < 0 ? `${-from}–${-to} BCE` : `${formatYear(from)} – ${formatYear(to)}`;
 
-/** Every story in reading order: the Torah's own, then Joshua to 70 CE. */
+/** Every story in reading order: the Torah's own, then Joshua to 70 CE, then what came after the Bible. */
 export function storyLine(torah: Torah, kb: KnowledgeBase): LineGroup[] {
   const own = (Object.keys(TORAH_GROUPS) as (keyof typeof TORAH_GROUPS)[]).map((g) => ({
     id: g,
@@ -25,7 +26,7 @@ export function storyLine(torah: Torah, kb: KnowledgeBase): LineGroup[] {
       id: s.id, order: s.order, title: s.title, line: s.line, reference: s.reference, ready: s.status === "ready",
     })),
   }));
-  let order = torah.stories.filter((s) => s.group !== "later").length;
+  let order = torah.stories.filter(inTorah).length;
   const later = torah.later.map(({ period, led, stories }) => {
     const { era } = kb.eras.get(period)!;
     return {
@@ -41,7 +42,10 @@ export function storyLine(torah: Torah, kb: KnowledgeBase): LineGroup[] {
       }),
     };
   });
-  return [...own, ...later];
+  const after = torah.stories.filter((s) => s.group === "after").map((s) => ({
+    id: s.id, order: ++order, title: s.title, line: s.line, reference: s.reference, ready: s.status === "ready",
+  }));
+  return [...own, ...later, ...(after.length > 0 ? [{ id: "after", label: "After the Bible", stories: after }] : [])];
 }
 
 export interface PeriodEvent {

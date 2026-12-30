@@ -50,7 +50,7 @@ export function storyTimes(torah: Torah, kb: KnowledgeBase): StoryTimeGroup[] {
     // Many books name a king and give no year. Then the bar needs the historians' years for that king.
     const set: Span[] = counted.length > 0 ? counted : spans.map((x) => ({ ...x, title: undefined, text: undefined }));
     const apart = set.every((x, i) => i === 0 || x.from > set[i - 1].to || x.to < set[i - 1].from);
-    const inYears = counted.length === 0 ? reach(set) : apart ? counted.map((x) => x.when.replace(/^About/, "about")).join(", or ") : undefined;
+    const inYears = counted.length === 0 ? reach(set) : apart ? counted.map((x) => x.when.replace(/^(About|Before|Between|After)/, (w) => w.toLowerCase())).join(", or ") : undefined;
     return {
       id: s.id, title: s.title, line: s.line, href: `/stories/${s.id}`, cites: [],
       setLabel: inYears ? `${s.torahTime.label} (${inYears})` : s.torahTime.label, setCites: s.torahTime.cites,

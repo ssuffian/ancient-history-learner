@@ -25,31 +25,31 @@ history:
   status: setting
   label: No Egyptian record of Joseph
   text: "No Egyptian text or tomb names Joseph. People from Canaan did live in Egypt, as slaves and as officials, and for about a century some of them ruled the north. So the setting is real. Some scholars see old memories in the story, while others think that a gifted Jewish writer made it up much later."
-  cites: [kitchen-2003, hoffmeier-1996, finkelstein-silberman-2001, "wikipedia|Joseph (Genesis)"]
+  cites: [kitchen-2003, hoffmeier-1996, finkelstein-silberman-2001, "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"]
 written:
   label: Probably between about 900 and 400 BCE
   short: "It is the longest single story in Genesis, and reads almost like a short novel. Scholars argue about whether one person wrote it, or whether two older versions were joined."
   settings:
     - { voice: scholars, title: "Two kingdoms, two brothers (about 900–720 BCE)", text: "Israel was once two kingdoms. The chief tribes of the northern one were called after Joseph’s sons, and the southern one was called Judah. A story in which Joseph rules and Judah speaks for the brothers would interest both.", cites: ["1kgs|1 Kgs 12:25-29", friedman-1987] }
-    - { voice: scholars, title: "Jews living abroad (after about 539 BCE)", text: "Joseph does well at a foreign court without giving up his God. So do Daniel and Esther, in books from the time when many Jews lived abroad. Some scholars date his story to the same centuries.", cites: ["wikipedia|Joseph (Genesis)", "dan|Dan 2:46-49"] }
+    - { voice: scholars, title: "Jews living abroad (after about 539 BCE)", text: "Joseph does well at a foreign court without giving up his God. So do Daniel and Esther, in books from the time when many Jews lived abroad. Some scholars date his story to the same centuries.", cites: ["thetorah|Was the Joseph Story Written in Egypt During the Persian Period?", "dan|Dan 2:46-49"] }
     - { voice: jewish, title: "With Moses (about 1300 BCE)", text: "In Jewish tradition Moses wrote it, a few generations after Joseph’s death.", cites: ["talmud-bavli|Bava Batra 14b"] }
   clues:
     - { title: Who sold him is told two ways, text: "Genesis 37 says that the buyers were Ishmaelites, and also that they were Midianites. Reuben tries to save Joseph, and so does Judah, and neither seems to know about the other.", cites: ["gen|Gen 37:21-28", "gen|Gen 37:36", "gen|Gen 39:1"] }
-    - { title: Names from a later Egypt, text: "Some scholars think that the type of Egyptian name given to Joseph and his father-in-law was not common before about 1000 BCE. If so, whoever wrote the names down lived after that.", cites: ["wikipedia|Zaphnath-Paaneah"] }
+    - { title: Names from a later Egypt, text: "Donald Redford, a Canadian scholar of ancient Egypt, found that some Egyptian details of the story fit Egypt best after 1000 BCE. One is the type of name that Joseph’s father-in-law has. If so, whoever wrote them down lived after that.", cites: ["thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"] }
     - { title: A chapter that does not belong, text: "Joseph is sold, and then the story leaves him for a whole chapter about Judah and Tamar. The end of chapter 37 is repeated when the story comes back to him.", cites: ["gen|Gen 37:36", "gen|Gen 38:1", "gen|Gen 39:1"] }
   caution: "A late writer can know old stories, and an old story can be given new names. None of these clues dates the whole of it."
 meanwhile:
-  - { who: Egypt, text: "Papyri list people with names like those in the Bible who worked in Egyptian houses in the 1700s BCE. From about 1650 BCE kings from the east, the Hyksos, ruled the north from a city called Avaris.", cites: ["wikipedia|Papyrus Brooklyn 35.1446", "wikipedia|Hyksos"] }
+  - { who: Egypt, text: "Papyri list people with names like those in the Bible who worked in Egyptian houses in the 1700s BCE. From about 1650 BCE kings from the east, the Hyksos, ruled the north from a city called Avaris.", cites: ["wikipedia|Papyrus Brooklyn 35.1446", "thetorah|We Were Slaves to the Hyksos in Egypt"] }
   - { who: Babylon, text: "In the laws of King Hammurabi, from about 1750 BCE, a slave’s death is paid for with a third of a mina of silver. That is twenty shekels.", cites: ["hammurabi-laws|252"] }
 timeline:
   line: "The story of Joseph is set in an Egypt of long ago, whose kings are not named. As we read it, it took shape centuries later, and Jews, Christians and Muslims went on telling it."
   band: { from: -900, to: -400, label: Genesis 37–50 is probably being written }
   set:
     - { title: "The Bible’s own count", from: -1545, to: -1523, when: "About 1545–1523 BCE", voice: torah, text: "Years 2216 to 2238 on the traditional count, from the sale to the move.", cites: ["gen|Gen 41:46", "gen|Gen 47:9"] }
-    - { title: "When Canaanites ruled the north of Egypt", from: -1650, to: -1550, when: "About 1650–1550 BCE", voice: scholars, guess: true, text: "Some readers have put Joseph here, under kings from his own part of the world. It is a guess.", cites: ["wikipedia|Hyksos"] }
+    - { title: "When Canaanites ruled the north of Egypt", from: -1650, to: -1550, when: "About 1650–1550 BCE", voice: scholars, guess: true, text: "Some readers have put Joseph here, under kings from his own part of the world. It is a guess.", cites: ["thetorah|We Were Slaves to the Hyksos in Egypt"] }
   written:
     - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition it is one of the parts of the Torah that Moses wrote down.", cites: ["talmud-bavli|Bava Batra 14b"] }
-    - { title: "Two versions, or one story", from: -900, to: -400, when: "Between about 900 and 400 BCE", voice: scholars, guess: true, text: "Some see an older southern and an older northern version. Others see a single author, as late as the time of the Persian kings.", cites: [friedman-1987, "wikipedia|Joseph (Genesis)"] }
+    - { title: "Two versions, or one story", from: -900, to: -400, when: "Between about 900 and 400 BCE", voice: scholars, guess: true, text: "Some see an older southern and an older northern version. Others see a single author, as late as the time of the Persian kings.", cites: [friedman-1987, "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"] }
 cast:
   - id: neighbors
     voice: neighbors
@@ -70,7 +70,7 @@ cast:
     entries:
       - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: [jubilees], text: "The day when Jacob is shown Joseph’s bloody coat becomes a yearly fast.", cites: ["jubilees|34:18-19"] }
       - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "He gives the brothers long speeches, and makes Joseph a model governor.", cites: ["josephus-antiquities|2.6.8"] }
-      - { title: "Joseph and Aseneth", from: -100, to: 200, when: "Between about 200 BCE and 200 CE", guess: true, works: [joseph-aseneth], text: "A love story in Greek about his Egyptian bride.", cites: ["wikipedia|Joseph and Aseneth"] }
+      - { title: "Joseph and Aseneth", from: -100, to: 100, when: "Between about 100 BCE and 100 CE", guess: true, works: [joseph-aseneth], text: "A love story in Greek about his Egyptian bride.", cites: ["thetorah|Joseph and Asenath"] }
   - id: christian
     voice: christian
     name: "The New Testament and later Christians"
@@ -79,7 +79,7 @@ cast:
     entries:
       - { title: "Acts and Matthew", from: 80, to: 100, when: "About 80–100 CE", text: "Stephen, the first Christian to be killed for his faith, retells the story just before he dies. Matthew puts Tamar among the ancestors of Jesus.", cites: ["acts|Acts 7:9-16", "matthew|Matt 1:3"] }
       - { title: "Tertullian", from: 195, to: 210, when: "About 200 CE", text: "A Christian writer in Carthage, in North Africa, calls Joseph a figure of Christ.", cites: ["tertullian-jews|10"] }
-      - { title: "John Calvin", from: 1554, to: 1554, when: "1554 CE", text: "The Protestant reformer sees in Joseph “a lively image of Christ.”", cites: ["wikipedia|Joseph (Genesis)"] }
+      - { title: "John Calvin", from: 1554, to: 1554, when: "1554 CE", text: "The Protestant reformer sees in Joseph “a lively image of Christ.”", cites: ["calvin-genesis|on Genesis 37"] }
   - id: rabbis
     voice: jewish
     name: "The rabbis"
@@ -147,7 +147,7 @@ scenes:
         title: What was the coat?
         theory: A word nobody can translate for certain
         text: "The Hebrew for Joseph’s coat is ketonet passim (כְּתֹנֶת פַּסִּים). The first word means a long shirt, and the second is a puzzle. The old Greek translation took it as “many-colored,” and so do many English Bibles. Others think that it means a robe that reached the hands and feet. Only one other person in the Bible wears one: Tamar, a daughter of King David."
-        cites: ["gen|Gen 37:3", "2sam|2 Sam 13:18-19", "wikipedia|Coat of many colors"]
+        cites: ["gen|Gen 37:3", "2sam|2 Sam 13:18-19", "bible-odyssey|Joseph and His Clothing", "septuagint|Gen 37:3"]
         matters: "Her verse says that kings’ daughters dressed like that. So it was a prince’s robe, whatever its color, and no use for work."
         more:
           about: "the other torn robe"
@@ -330,9 +330,9 @@ scenes:
           genesis: "“And he gave him to wife Asenath the daughter of Poti-phera priest of On.” She has two sons, Manasseh and Ephraim."
           telling:
             - "In the second half Pharaoh’s son plots to have Joseph killed. Two of the brothers, Dan and Gad, join him. Benjamin and Levi stop them."
-            - "Nobody knows who wrote it. Many scholars think that it was a Jew in Egypt, and others that it was a Christian. It may be from any time between about 200 BCE and 200 CE."
+            - "Nobody knows who wrote it. It was written in Greek, and most scholars date it between about 100 BCE and 100 CE."
             - "A rabbinic tale has another answer. She was not Egyptian at all, but the daughter of Joseph’s sister Dinah. An angel had carried her to Egypt as a baby."
-          cites: ["gen|Gen 41:45", "gen|Gen 41:50-52", "wikipedia|Joseph and Aseneth", "pirkei-de-rabbi-eliezer|38"]
+          cites: ["gen|Gen 41:45", "gen|Gen 41:50-52", "thetorah|Joseph and Asenath", "pirkei-de-rabbi-eliezer|38"]
       - voice: jewish
         teller: rabbis
         title: Seventy languages
@@ -349,8 +349,8 @@ scenes:
         teller: scholars
         title: How Egyptian is it?
         theory: What the details can and cannot show
-        text: "The writer knows things about Egypt. Joseph shaves before he meets the king. The names are Egyptian: Potiphera, the name of Joseph’s father-in-law, means something like “he whom the sun god Ra has given.” But no Pharaoh is named, and some scholars date names of this kind, above all the one that Pharaoh gives Joseph, to about 1000 BCE or later."
-        cites: ["gen|Gen 41:14", "gen|Gen 41:45", "wikipedia|Potipherah", "wikipedia|Zaphnath-Paaneah"]
+        text: "The writer knows things about Egypt. Joseph shaves before he meets the king. The names are Egyptian: Potiphera, the name of Joseph’s father-in-law, means something like “he whom the sun god Ra has given.” But no Pharaoh is named, and some scholars find that names of this kind fit Egypt best after about 1000 BCE."
+        cites: ["gen|Gen 41:14", "gen|Gen 41:45", "wikipedia|Potipherah", "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"]
         matters: "Egypt and Israel were neighbors for a thousand years. Knowing Egypt well does not tell us in which of those centuries the writer lived."
         more:
           about: "the name that Pharaoh gave him"
@@ -407,7 +407,7 @@ scenes:
         teller: christian
         title: A living image of Christ
         text: "John Calvin, a leader of the Protestant churches in the 1500s, wrote a long commentary on Genesis. In Joseph, he said, we see a lively image of Christ. Many Christians had said so before him. The brothers betray Joseph and think that he is dead, and then find him alive and in power. They are at his mercy, and he forgives them and feeds them."
-        cites: ["wikipedia|Joseph (Genesis)", "gen|Gen 45:3-8"]
+        cites: ["calvin-genesis|on Genesis 37", "gen|Gen 45:3-8"]
         matters: "No New Testament writer says this outright. But for many Christians this scene, more than the pit, is where the two stories meet."
       - voice: jewish
         teller: rabbis
@@ -456,7 +456,7 @@ scenes:
         title: The city of the foreigners
         place: avaris
         text: "In the east of the Nile Delta archaeologists have dug up an ancient city, Avaris. People from Canaan began to settle there before 1800 BCE, and kept their own kind of houses and burials. From about 1650 to 1550 BCE their kings ruled the north of Egypt. The Egyptians called them “rulers of foreign lands,” or Hyksos. Then kings from the south drove them out."
-        cites: ["wikipedia|Avaris", "wikipedia|Hyksos"]
+        cites: ["wikipedia|Avaris", "thetorah|We Were Slaves to the Hyksos in Egypt"]
         matters: "Avaris shows that people like Jacob’s family did move to Egypt, and that one of them could rise high. It does not show that Joseph was one of them."
         more:
           about: "an old argument about them"
@@ -552,7 +552,7 @@ scenes:
             - "Ephraim was also the name of the strongest tribe in the north. The first king of the northern kingdom came from it. So the scene explains why the smaller brother’s tribe was the greater one."
           cites: ["gen|Gen 48:13-20", "1kgs|1 Kgs 11:26"]
     brief:
-      - { teller: neighbors, text: "Jacob and Joseph are embalmed, their bodies treated so that they will not decay. That was an Egyptian custom, and took up to seventy days. Genesis counts forty days for it, and seventy days of weeping.", cites: ["gen|Gen 50:2-3", "wikipedia|Mummy"] }
+      - { teller: neighbors, text: "Jacob and Joseph are embalmed, their bodies treated so that they will not decay. That was an Egyptian custom, and took up to seventy days. Genesis counts forty days for it, and seventy days of weeping.", cites: ["gen|Gen 50:2-3", "thetorah|Our Mummified Patriarchs: Jacob and Joseph"] }
 compare:
   texts:
     - { voice: torah, name: Genesis }
@@ -613,7 +613,7 @@ debates:
     short: "Nobody has found any sign of him outside the Bible and later books. No Egyptian text names a Hebrew called Joseph who ruled under a pharaoh. Some experts on Egypt say that the details of the story are true to life there. Others think that it was made up many centuries later. For Muslims, the Qur’an says that it truly happened."
     sides:
       - { voice: scholars, teller: scholars, title: "There may well have been", text: "The price, the slaves with foreign names and the life at court fit the earlier centuries, say Kenneth Kitchen and James Hoffmeier, who study ancient Egypt.", cites: [kitchen-2003, hoffmeier-1996] }
-      - { voice: scholars, teller: scholars, title: "It is a story, and a late one", text: "The names look later than 1000 BCE. The plot is like other tales of a clever Jew at a foreign court.", cites: [finkelstein-silberman-2001, "wikipedia|Joseph (Genesis)"] }
+      - { voice: scholars, teller: scholars, title: "It is a story, and a late one", text: "The names look later than 1000 BCE. The plot is like other tales of a clever Jew at a foreign court.", cites: [finkelstein-silberman-2001, "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"] }
       - { voice: islamic, teller: quran, title: "It happened as God told it", text: "“It is no invented story,” says the Qur’an, but a confirmation of what came before it.", cites: ["quran|Q 12:111"] }
   - question: "Was Joseph right to test his brothers?"
     short: "Jewish teachers have mostly defended him, though his family suffered for it. Joseph’s brothers had sold him as a slave. Years later they come to Egypt for food, and he hides who he is and accuses them of crimes. Many say that he needed to see if they had changed. The rabbi Nachmanides said that he was bringing about his early dreams, in which his family bowed down to him, because he believed that they came from God."

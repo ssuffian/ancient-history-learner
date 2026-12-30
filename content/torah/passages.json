@@ -2484,6 +2484,15 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1corinthians|1 Cor 1:23": {
+  "lines": [
+   {
+    "n": "1:23",
+    "text": "but we preach Christ crucified; a stumbling block to Jews, and foolishness to Greeks,"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1corinthians|1 Cor 10:1-10": {
   "lines": [
    {
@@ -2643,6 +2652,27 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1corinthians|1 Cor 11:23-26": {
+  "lines": [
+   {
+    "n": "11:23",
+    "text": "For I received from the Lord that which also I delivered to you, that the Lord Jesus on the night in which he was betrayed took bread."
+   },
+   {
+    "n": "11:24",
+    "text": "When he had given thanks, he broke it, and said, “Take, eat. This is my body, which is broken for you. Do this in memory of me.”"
+   },
+   {
+    "n": "11:25",
+    "text": "In the same way he also took the cup, after supper, saying, “This cup is the new covenant in my blood. Do this, as often as you drink, in memory of me.”"
+   },
+   {
+    "n": "11:26",
+    "text": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1corinthians|1 Cor 15:21-22": {
   "lines": [
    {
@@ -2723,6 +2753,15 @@
    {
     "n": "15:49",
     "text": "As we have borne the image of those made of dust, let’s also bear the image of the heavenly."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1corinthians|1 Cor 2:8": {
+  "lines": [
+   {
+    "n": "2:8",
+    "text": "which none of the rulers of this world has known. For had they known it, they wouldn’t have crucified the Lord of glory."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -11659,6 +11698,19 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1thessalonians|1 Thess 2:14-15": {
+  "lines": [
+   {
+    "n": "2:14",
+    "text": "For you, brothers, became imitators of the assemblies of God which are in Judea in Christ Jesus; for you also suffered the same things from your own countrymen, even as they did from the Jews;"
+   },
+   {
+    "n": "2:15",
+    "text": "who killed both the Lord Jesus and their own prophets, and drove us out, and didn’t please God, and are contrary to all men;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1timothy|1 Tim 2:11-15": {
   "lines": [
    {
@@ -17656,6 +17708,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "acts|Acts 1:18": {
+  "lines": [
+   {
+    "n": "1:18",
+    "text": "Now this man obtained a field with the reward for his wickedness, and falling headlong, his body burst open, and all his intestines gushed out."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "acts|Acts 1:24-26": {
   "lines": [
    {
@@ -20374,6 +20435,21 @@
     "n": "21:21",
     "text": "And all the men of his city shall stone him with stones, that he die; so shalt thou put away the evil from the midst of thee; and all Israel shall hear, and fear.",
     "original": "וּ֠רְגָמֻ֠הוּ כׇּל־אַנְשֵׁ֨י עִיר֤וֹ בָֽאֲבָנִים֙ וָמֵ֔ת וּבִֽעַרְתָּ֥ הָרָ֖ע מִקִּרְבֶּ֑ךָ וְכׇל־יִשְׂרָאֵ֖ל יִשְׁמְע֥וּ וְיִרָֽאוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "deut|Deut 21:22-23": {
+  "lines": [
+   {
+    "n": "21:22",
+    "text": "And if a man have committed a sin worthy of death, and he be put to death, and thou hang him on a tree;",
+    "original": "וְכִֽי־יִהְיֶ֣ה בְאִ֗ישׁ חֵ֛טְא מִשְׁפַּט־מָ֖וֶת וְהוּמָ֑ת וְתָלִ֥יתָ אֹת֖וֹ עַל־עֵֽץ׃"
+   },
+   {
+    "n": "21:23",
+    "text": "his body shall not remain all night upon the tree, but thou shalt surely bury him the same day; for he that is hanged is a reproach unto God; that thou defile not thy land which the LORD thy God giveth thee for an inheritance.",
+    "original": "לֹא־תָלִ֨ין נִבְלָת֜וֹ עַל־הָעֵ֗ץ כִּֽי־קָב֤וֹר תִּקְבְּרֶ֙נּוּ֙ בַּיּ֣וֹם הַה֔וּא כִּֽי־קִלְלַ֥ת אֱלֹהִ֖ים תָּל֑וּי וְלֹ֤א תְטַמֵּא֙ אֶת־אַדְמָ֣תְךָ֔ אֲשֶׁר֙ יְהֹוָ֣ה אֱלֹהֶ֔יךָ נֹתֵ֥ן לְךָ֖ נַחֲלָֽה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -30148,6 +30224,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "galatians|Gal 1:18-19": {
+  "lines": [
+   {
+    "n": "1:18",
+    "text": "Then after three years I went up to Jerusalem to visit Peter, and stayed with him fifteen days."
+   },
+   {
+    "n": "1:19",
+    "text": "But of the other apostles I saw no one, except James, the Lord’s brother."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "galatians|Gal 2:7-9": {
   "lines": [
    {
@@ -30170,6 +30259,15 @@
    {
     "n": "2:9",
     "text": "and when they perceived the grace that was given to me, James and Cephas and John, they who were reputed to be pillars, gave to me and Barnabas the right hand of fellowship, that we should go to the Gentiles, and they to the circumcision."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "galatians|Gal 3:13": {
+  "lines": [
+   {
+    "n": "3:13",
+    "text": "Christ redeemed us from the curse of the law, having become a curse for us. For it is written, “Cursed is everyone who hangs on a tree,”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -54075,6 +54173,39 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "john|John 11:47-53": {
+  "lines": [
+   {
+    "n": "11:47",
+    "text": "The chief priests therefore and the Pharisees gathered a council, and said, “What are we doing? For this man does many signs."
+   },
+   {
+    "n": "11:48",
+    "text": "If we leave him alone like this, everyone will believe in him, and the Romans will come and take away both our place and our nation.”"
+   },
+   {
+    "n": "11:49",
+    "text": "But a certain one of them, Caiaphas, being high priest that year, said to them, “You know nothing at all,"
+   },
+   {
+    "n": "11:50",
+    "text": "nor do you consider that it is advantageous for us that one man should die for the people, and that the whole nation not perish.”"
+   },
+   {
+    "n": "11:51",
+    "text": "Now he didn’t say this of himself, but being high priest that year, he prophesied that Jesus would die for the nation,"
+   },
+   {
+    "n": "11:52",
+    "text": "and not for the nation only, but that he might also gather together into one the children of God who are scattered abroad."
+   },
+   {
+    "n": "11:53",
+    "text": "So from that day forward they took counsel that they might put him to death."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "john|John 12:12-13": {
   "lines": [
    {
@@ -54084,6 +54215,179 @@
    {
     "n": "12:13",
     "text": "they took the branches of the palm trees, and went out to meet him, and cried out, “Hosanna! Blessed is he who comes in the name of the Lord, the King of Israel!”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 12:12-16": {
+  "lines": [
+   {
+    "n": "12:12",
+    "text": "On the next day a great multitude had come to the feast. When they heard that Jesus was coming to Jerusalem,"
+   },
+   {
+    "n": "12:13",
+    "text": "they took the branches of the palm trees, and went out to meet him, and cried out, “Hosanna! Blessed is he who comes in the name of the Lord, the King of Israel!”"
+   },
+   {
+    "n": "12:14",
+    "text": "Jesus, having found a young donkey, sat on it. As it is written,"
+   },
+   {
+    "n": "12:15",
+    "text": "“Don’t be afraid, daughter of Zion. Behold, your King comes, sitting on a donkey’s colt.”"
+   },
+   {
+    "n": "12:16",
+    "text": "His disciples didn’t understand these things at first, but when Jesus was glorified, then they remembered that these things were written about him, and that they had done these things to him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 13:1-5": {
+  "lines": [
+   {
+    "n": "13:1",
+    "text": "Now before the feast of the Passover, Jesus, knowing that his time had come that he would depart from this world to the Father, having loved his own who were in the world, he loved them to the end."
+   },
+   {
+    "n": "13:2",
+    "text": "During supper, the devil having already put into the heart of Judas Iscariot, Simon’s son, to betray him,"
+   },
+   {
+    "n": "13:3",
+    "text": "Jesus, knowing that the Father had given all things into his hands, and that he came from God, and was going to God,"
+   },
+   {
+    "n": "13:4",
+    "text": "arose from supper, and laid aside his outer garments. He took a towel, and wrapped a towel around his waist."
+   },
+   {
+    "n": "13:5",
+    "text": "Then he poured water into the basin, and began to wash the disciples’ feet, and to wipe them with the towel that was wrapped around him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 18:12-13": {
+  "lines": [
+   {
+    "n": "18:12",
+    "text": "So the detachment, the commanding officer, and the officers of the Jews, seized Jesus and bound him,"
+   },
+   {
+    "n": "18:13",
+    "text": "and led him to Annas first, for he was father-in-law to Caiaphas, who was high priest that year."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 18:19-24": {
+  "lines": [
+   {
+    "n": "18:19",
+    "text": "The high priest therefore asked Jesus about his disciples, and about his teaching."
+   },
+   {
+    "n": "18:20",
+    "text": "Jesus answered him, “I spoke openly to the world. I always taught in synagogues, and in the temple, where the Jews always meet. I said nothing in secret."
+   },
+   {
+    "n": "18:21",
+    "text": "Why do you ask me? Ask those who have heard me what I said to them. Behold, these know the things which I said.”"
+   },
+   {
+    "n": "18:22",
+    "text": "When he had said this, one of the officers standing by slapped Jesus with his hand, saying, “Do you answer the high priest like that?”"
+   },
+   {
+    "n": "18:23",
+    "text": "Jesus answered him, “If I have spoken evil, testify of the evil; but if well, why do you beat me?”"
+   },
+   {
+    "n": "18:24",
+    "text": "Annas sent him bound to Caiaphas, the high priest."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 18:28": {
+  "lines": [
+   {
+    "n": "18:28",
+    "text": "They led Jesus therefore from Caiaphas into the Praetorium. It was early, and they themselves didn’t enter into the Praetorium, that they might not be defiled, but might eat the Passover."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 18:3": {
+  "lines": [
+   {
+    "n": "18:3",
+    "text": "Judas then, having taken a detachment of soldiers and officers from the chief priests and the Pharisees, came there with lanterns, torches, and weapons."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 19:12-16": {
+  "lines": [
+   {
+    "n": "19:12",
+    "text": "At this, Pilate was seeking to release him, but the Jews cried out, saying, “If you release this man, you aren’t Caesar’s friend! Everyone who makes himself a king speaks against Caesar!”"
+   },
+   {
+    "n": "19:13",
+    "text": "When Pilate therefore heard these words, he brought Jesus out, and sat down on the judgment seat at a place called “The Pavement”, but in Hebrew, “Gabbatha.”"
+   },
+   {
+    "n": "19:14",
+    "text": "Now it was the Preparation Day of the Passover, at about the sixth hour. He said to the Jews, “Behold, your King!”"
+   },
+   {
+    "n": "19:15",
+    "text": "They cried out, “Away with him! Away with him! Crucify him!” Pilate said to them, “Shall I crucify your King?” The chief priests answered, “We have no king but Caesar!”"
+   },
+   {
+    "n": "19:16",
+    "text": "So then he delivered him to them to be crucified. So they took Jesus and led him away."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 19:14": {
+  "lines": [
+   {
+    "n": "19:14",
+    "text": "Now it was the Preparation Day of the Passover, at about the sixth hour. He said to the Jews, “Behold, your King!”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 19:25-30": {
+  "lines": [
+   {
+    "n": "19:25",
+    "text": "But there were standing by the cross of Jesus his mother, and his mother’s sister, Mary the wife of Clopas, and Mary Magdalene."
+   },
+   {
+    "n": "19:26",
+    "text": "Therefore when Jesus saw his mother, and the disciple whom he loved standing there, he said to his mother, “Woman, behold, your son!”"
+   },
+   {
+    "n": "19:27",
+    "text": "Then he said to the disciple, “Behold, your mother!” From that hour, the disciple took her to his own home."
+   },
+   {
+    "n": "19:28",
+    "text": "After this, Jesus, seeing that all things were now finished, that the Scripture might be fulfilled, said, “I am thirsty.”"
+   },
+   {
+    "n": "19:29",
+    "text": "Now a vessel full of vinegar was set there; so they put a sponge full of the vinegar on hyssop, and held it at his mouth."
+   },
+   {
+    "n": "19:30",
+    "text": "When Jesus therefore had received the vinegar, he said, “It is finished.” He bowed his head, and gave up his spirit."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -54105,6 +54409,27 @@
    {
     "n": "19:36",
     "text": "For these things happened, that the Scripture might be fulfilled, “A bone of him will not be broken.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 2:13-16": {
+  "lines": [
+   {
+    "n": "2:13",
+    "text": "The Passover of the Jews was at hand, and Jesus went up to Jerusalem."
+   },
+   {
+    "n": "2:14",
+    "text": "He found in the temple those who sold oxen, sheep, and doves, and the changers of money sitting."
+   },
+   {
+    "n": "2:15",
+    "text": "He made a whip of cords, and threw all out of the temple, both the sheep and the oxen; and he poured out the changers’ money, and overthrew their tables."
+   },
+   {
+    "n": "2:16",
+    "text": "To those who sold the doves, he said, “Take these things out of here! Don’t make my Father’s house a marketplace!”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -54131,6 +54456,19 @@
    {
     "n": "2:5",
     "text": "His mother said to the servants, “Whatever he says to you, do it.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 20:1-2": {
+  "lines": [
+   {
+    "n": "20:1",
+    "text": "Now on the first day of the week, Mary Magdalene went early, while it was still dark, to the tomb, and saw the stone taken away from the tomb."
+   },
+   {
+    "n": "20:2",
+    "text": "Therefore she ran and came to Simon Peter, and to the other disciple whom Jesus loved, and said to them, “They have taken away the Lord out of the tomb, and we don’t know where they have laid him!”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -59768,11 +60106,114 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "luke|Luke 22:15-20": {
+  "lines": [
+   {
+    "n": "22:15",
+    "text": "He said to them, “I have earnestly desired to eat this Passover with you before I suffer,"
+   },
+   {
+    "n": "22:16",
+    "text": "for I tell you, I will no longer by any means eat of it until it is fulfilled in God’s Kingdom.”"
+   },
+   {
+    "n": "22:17",
+    "text": "He received a cup, and when he had given thanks, he said, “Take this, and share it among yourselves,"
+   },
+   {
+    "n": "22:18",
+    "text": "for I tell you, I will not drink at all again from the fruit of the vine, until God’s Kingdom comes.”"
+   },
+   {
+    "n": "22:19",
+    "text": "He took bread, and when he had given thanks, he broke, and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.”"
+   },
+   {
+    "n": "22:20",
+    "text": "Likewise, he took the cup after supper, saying, “This cup is the new covenant in my blood, which is poured out for you."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "luke|Luke 22:20": {
   "lines": [
    {
     "n": "22:20",
     "text": "Likewise, he took the cup after supper, saying, “This cup is the new covenant in my blood, which is poured out for you."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "luke|Luke 22:66-71": {
+  "lines": [
+   {
+    "n": "22:66",
+    "text": "As soon as it was day, the assembly of the elders of the people were gathered together, both chief priests and scribes, and they led him away into their council, saying,"
+   },
+   {
+    "n": "22:67",
+    "text": "“If you are the Christ, tell us.” But he said to them, “If I tell you, you won’t believe,"
+   },
+   {
+    "n": "22:68",
+    "text": "and if I ask, you will in no way answer me or let me go."
+   },
+   {
+    "n": "22:69",
+    "text": "From now on, the Son of Man will be seated at the right hand of the power of God.”"
+   },
+   {
+    "n": "22:70",
+    "text": "They all said, “Are you then the Son of God?” He said to them, “You say it, because I am.”"
+   },
+   {
+    "n": "22:71",
+    "text": "They said, “Why do we need any more witness? For we ourselves have heard from his own mouth!”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "luke|Luke 23:13-22": {
+  "lines": [
+   {
+    "n": "23:13",
+    "text": "Pilate called together the chief priests, the rulers, and the people,"
+   },
+   {
+    "n": "23:14",
+    "text": "and said to them, “You brought this man to me as one that perverts the people, and behold, having examined him before you, I found no basis for a charge against this man concerning those things of which you accuse him."
+   },
+   {
+    "n": "23:15",
+    "text": "Neither has Herod, for I sent you to him, and see, nothing worthy of death has been done by him."
+   },
+   {
+    "n": "23:16",
+    "text": "I will therefore chastise him and release him.”"
+   },
+   {
+    "n": "23:17",
+    "text": "Now he had to release one prisoner to them at the feast."
+   },
+   {
+    "n": "23:18",
+    "text": "But they all cried out together, saying, “Away with this man! Release to us Barabbas!”—"
+   },
+   {
+    "n": "23:19",
+    "text": "one who was thrown into prison for a certain revolt in the city, and for murder."
+   },
+   {
+    "n": "23:20",
+    "text": "Then Pilate spoke to them again, wanting to release Jesus,"
+   },
+   {
+    "n": "23:21",
+    "text": "but they shouted, saying, “Crucify! Crucify him!”"
+   },
+   {
+    "n": "23:22",
+    "text": "He said to them the third time, “Why? What evil has this man done? I have found no capital crime in him. I will therefore chastise him and release him.”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -59790,6 +60231,24 @@
    {
     "n": "23:25",
     "text": "He released him who had been thrown into prison for insurrection and murder, for whom they asked, but he delivered Jesus up to their will."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "luke|Luke 23:34": {
+  "lines": [
+   {
+    "n": "23:34",
+    "text": "Jesus said, “Father, forgive them, for they don’t know what they are doing.” Dividing his garments among them, they cast lots."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "luke|Luke 23:46": {
+  "lines": [
+   {
+    "n": "23:46",
+    "text": "Jesus, crying with a loud voice, said, “Father, into your hands I commit my spirit!” Having said this, he breathed his last."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -59835,6 +60294,55 @@
    {
     "n": "24:10",
     "text": "Now they were Mary Magdalene, Joanna, and Mary the mother of James. The other women with them told these things to the apostles."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "luke|Luke 24:1-11": {
+  "lines": [
+   {
+    "n": "24:1",
+    "text": "But on the first day of the week, at early dawn, they and some others came to the tomb, bringing the spices which they had prepared."
+   },
+   {
+    "n": "24:2",
+    "text": "They found the stone rolled away from the tomb."
+   },
+   {
+    "n": "24:3",
+    "text": "They entered in, and didn’t find the Lord Jesus’ body."
+   },
+   {
+    "n": "24:4",
+    "text": "While they were greatly perplexed about this, behold, two men stood by them in dazzling clothing."
+   },
+   {
+    "n": "24:5",
+    "text": "Becoming terrified, they bowed their faces down to the earth. They said to them, “Why do you seek the living among the dead?"
+   },
+   {
+    "n": "24:6",
+    "text": "He isn’t here, but is risen. Remember what he told you when he was still in Galilee,"
+   },
+   {
+    "n": "24:7",
+    "text": "saying that the Son of Man must be delivered up into the hands of sinful men, and be crucified, and the third day rise again?”"
+   },
+   {
+    "n": "24:8",
+    "text": "They remembered his words,"
+   },
+   {
+    "n": "24:9",
+    "text": "returned from the tomb, and told all these things to the eleven, and to all the rest."
+   },
+   {
+    "n": "24:10",
+    "text": "Now they were Mary Magdalene, Joanna, and Mary the mother of James. The other women with them told these things to the apostles."
+   },
+   {
+    "n": "24:11",
+    "text": "These words seemed to them to be nonsense, and they didn’t believe them."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -60207,6 +60715,55 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 11:1-11": {
+  "lines": [
+   {
+    "n": "11:1",
+    "text": "When they came near to Jerusalem, to Bethsphage and Bethany, at the Mount of Olives, he sent two of his disciples,"
+   },
+   {
+    "n": "11:2",
+    "text": "and said to them, “Go your way into the village that is opposite you. Immediately as you enter into it, you will find a young donkey tied, on which no one has sat. Untie him, and bring him."
+   },
+   {
+    "n": "11:3",
+    "text": "If anyone asks you, ‘Why are you doing this?’ say, ‘The Lord needs him;’ and immediately he will send him back here.”"
+   },
+   {
+    "n": "11:4",
+    "text": "They went away, and found a young donkey tied at the door outside in the open street, and they untied him."
+   },
+   {
+    "n": "11:5",
+    "text": "Some of those who stood there asked them, “What are you doing, untying the young donkey?”"
+   },
+   {
+    "n": "11:6",
+    "text": "They said to them just as Jesus had said, and they let them go."
+   },
+   {
+    "n": "11:7",
+    "text": "They brought the young donkey to Jesus, and threw their garments on it, and Jesus sat on it."
+   },
+   {
+    "n": "11:8",
+    "text": "Many spread their garments on the way, and others were cutting down branches from the trees, and spreading them on the road."
+   },
+   {
+    "n": "11:9",
+    "text": "Those who went in front, and those who followed, cried out, “Hosanna! Blessed is he who comes in the name of the Lord!"
+   },
+   {
+    "n": "11:10",
+    "text": "Blessed is the kingdom of our father David that is coming in the name of the Lord! Hosanna in the highest!”"
+   },
+   {
+    "n": "11:11",
+    "text": "Jesus entered into the temple in Jerusalem. When he had looked around at everything, it being now evening, he went out to Bethany with the twelve."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 11:15-18": {
   "lines": [
    {
@@ -60301,6 +60858,32 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 14:1-2": {
+  "lines": [
+   {
+    "n": "14:1",
+    "text": "It was now two days before the feast of the Passover and the unleavened bread, and the chief priests and the scribes sought how they might seize him by deception, and kill him."
+   },
+   {
+    "n": "14:2",
+    "text": "For they said, “Not during the feast, because there might be a riot among the people.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 14:10-11": {
+  "lines": [
+   {
+    "n": "14:10",
+    "text": "Judas Iscariot, who was one of the twelve, went away to the chief priests, that he might deliver him to them."
+   },
+   {
+    "n": "14:11",
+    "text": "They, when they heard it, were glad, and promised to give him money. He sought how he might conveniently deliver him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 14:12-16": {
   "lines": [
    {
@@ -60326,6 +60909,76 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 14:12-17": {
+  "lines": [
+   {
+    "n": "14:12",
+    "text": "On the first day of unleavened bread, when they sacrificed the Passover, his disciples asked him, “Where do you want us to go and prepare that you may eat the Passover?”"
+   },
+   {
+    "n": "14:13",
+    "text": "He sent two of his disciples, and said to them, “Go into the city, and there you will meet a man carrying a pitcher of water. Follow him,"
+   },
+   {
+    "n": "14:14",
+    "text": "and wherever he enters in, tell the master of the house, ‘The Teacher says, “Where is the guest room, where I may eat the Passover with my disciples?”’"
+   },
+   {
+    "n": "14:15",
+    "text": "He will himself show you a large upper room furnished and ready. Get ready for us there.”"
+   },
+   {
+    "n": "14:16",
+    "text": "His disciples went out, and came into the city, and found things as he had said to them, and they prepared the Passover."
+   },
+   {
+    "n": "14:17",
+    "text": "When it was evening he came with the twelve."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 14:18-26": {
+  "lines": [
+   {
+    "n": "14:18",
+    "text": "As they sat and were eating, Jesus said, “Most certainly I tell you, one of you will betray me—he who eats with me.”"
+   },
+   {
+    "n": "14:19",
+    "text": "They began to be sorrowful, and to ask him one by one, “Surely not I?” And another said, “Surely not I?”"
+   },
+   {
+    "n": "14:20",
+    "text": "He answered them, “It is one of the twelve, he who dips with me in the dish."
+   },
+   {
+    "n": "14:21",
+    "text": "For the Son of Man goes, even as it is written about him, but woe to that man by whom the Son of Man is betrayed! It would be better for that man if he had not been born.”"
+   },
+   {
+    "n": "14:22",
+    "text": "As they were eating, Jesus took bread, and when he had blessed, he broke it, and gave to them, and said, “Take, eat. This is my body.”"
+   },
+   {
+    "n": "14:23",
+    "text": "He took the cup, and when he had given thanks, he gave to them. They all drank of it."
+   },
+   {
+    "n": "14:24",
+    "text": "He said to them, “This is my blood of the new covenant, which is poured out for many."
+   },
+   {
+    "n": "14:25",
+    "text": "Most certainly I tell you, I will no more drink of the fruit of the vine, until that day when I drink it anew in God’s Kingdom.”"
+   },
+   {
+    "n": "14:26",
+    "text": "When they had sung a hymn, they went out to the Mount of Olives."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 14:22-25": {
   "lines": [
    {
@@ -60343,6 +60996,92 @@
    {
     "n": "14:25",
     "text": "Most certainly I tell you, I will no more drink of the fruit of the vine, until that day when I drink it anew in God’s Kingdom.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 14:32-42": {
+  "lines": [
+   {
+    "n": "14:32",
+    "text": "They came to a place which was named Gethsemane. He said to his disciples, “Sit here, while I pray.”"
+   },
+   {
+    "n": "14:33",
+    "text": "He took with him Peter, James, and John, and began to be greatly troubled and distressed."
+   },
+   {
+    "n": "14:34",
+    "text": "He said to them, “My soul is exceedingly sorrowful, even to death. Stay here, and watch.”"
+   },
+   {
+    "n": "14:35",
+    "text": "He went forward a little, and fell on the ground, and prayed that, if it were possible, the hour might pass away from him."
+   },
+   {
+    "n": "14:36",
+    "text": "He said, “Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire.”"
+   },
+   {
+    "n": "14:37",
+    "text": "He came and found them sleeping, and said to Peter, “Simon, are you sleeping? Couldn’t you watch one hour?"
+   },
+   {
+    "n": "14:38",
+    "text": "Watch and pray, that you may not enter into temptation. The spirit indeed is willing, but the flesh is weak.”"
+   },
+   {
+    "n": "14:39",
+    "text": "Again he went away, and prayed, saying the same words."
+   },
+   {
+    "n": "14:40",
+    "text": "Again he returned, and found them sleeping, for their eyes were very heavy, and they didn’t know what to answer him."
+   },
+   {
+    "n": "14:41",
+    "text": "He came the third time, and said to them, “Sleep on now, and take your rest. It is enough. The hour has come. Behold, the Son of Man is betrayed into the hands of sinners."
+   },
+   {
+    "n": "14:42",
+    "text": "Arise, let us be going. Behold, he who betrays me is at hand.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 14:43-50": {
+  "lines": [
+   {
+    "n": "14:43",
+    "text": "Immediately, while he was still speaking, Judas, one of the twelve, came—and with him a multitude with swords and clubs, from the chief priests, the scribes, and the elders."
+   },
+   {
+    "n": "14:44",
+    "text": "Now he who betrayed him had given them a sign, saying, “Whomever I will kiss, that is he. Seize him, and lead him away safely.”"
+   },
+   {
+    "n": "14:45",
+    "text": "When he had come, immediately he came to him, and said, “Rabbi! Rabbi!” and kissed him."
+   },
+   {
+    "n": "14:46",
+    "text": "They laid their hands on him, and seized him."
+   },
+   {
+    "n": "14:47",
+    "text": "But a certain one of those who stood by drew his sword, and struck the servant of the high priest, and cut off his ear."
+   },
+   {
+    "n": "14:48",
+    "text": "Jesus answered them, “Have you come out, as against a robber, with swords and clubs to seize me?"
+   },
+   {
+    "n": "14:49",
+    "text": "I was daily with you in the temple teaching, and you didn’t arrest me. But this is so that the Scriptures might be fulfilled.”"
+   },
+   {
+    "n": "14:50",
+    "text": "They all left him, and fled."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -60400,6 +61139,63 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 14:53-65": {
+  "lines": [
+   {
+    "n": "14:53",
+    "text": "They led Jesus away to the high priest. All the chief priests, the elders, and the scribes came together with him."
+   },
+   {
+    "n": "14:54",
+    "text": "Peter had followed him from a distance, until he came into the court of the high priest. He was sitting with the officers, and warming himself in the light of the fire."
+   },
+   {
+    "n": "14:55",
+    "text": "Now the chief priests and the whole council sought witnesses against Jesus to put him to death, and found none."
+   },
+   {
+    "n": "14:56",
+    "text": "For many gave false testimony against him, and their testimony didn’t agree with each other."
+   },
+   {
+    "n": "14:57",
+    "text": "Some stood up, and gave false testimony against him, saying,"
+   },
+   {
+    "n": "14:58",
+    "text": "“We heard him say, ‘I will destroy this temple that is made with hands, and in three days I will build another made without hands.’”"
+   },
+   {
+    "n": "14:59",
+    "text": "Even so, their testimony did not agree."
+   },
+   {
+    "n": "14:60",
+    "text": "The high priest stood up in the middle, and asked Jesus, “Have you no answer? What is it which these testify against you?”"
+   },
+   {
+    "n": "14:61",
+    "text": "But he stayed quiet, and answered nothing. Again the high priest asked him, “Are you the Christ, the Son of the Blessed?”"
+   },
+   {
+    "n": "14:62",
+    "text": "Jesus said, “I am. You will see the Son of Man sitting at the right hand of Power, and coming with the clouds of the sky.”"
+   },
+   {
+    "n": "14:63",
+    "text": "The high priest tore his clothes, and said, “What further need have we of witnesses?"
+   },
+   {
+    "n": "14:64",
+    "text": "You have heard the blasphemy! What do you think?” They all condemned him to be worthy of death."
+   },
+   {
+    "n": "14:65",
+    "text": "Some began to spit on him, and to cover his face, and to beat him with fists, and to tell him, “Prophesy!” The officers struck him with the palms of their hands."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 14:66-72": {
   "lines": [
    {
@@ -60429,6 +61225,80 @@
    {
     "n": "14:72",
     "text": "The rooster crowed the second time. Peter remembered the word, how that Jesus said to him, “Before the rooster crows twice, you will deny me three times.” When he thought about that, he wept."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 15:1": {
+  "lines": [
+   {
+    "n": "15:1",
+    "text": "Immediately in the morning the chief priests, with the elders and scribes, and the whole council, held a consultation, and bound Jesus, and carried him away, and delivered him up to Pilate."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 15:1-15": {
+  "lines": [
+   {
+    "n": "15:1",
+    "text": "Immediately in the morning the chief priests, with the elders and scribes, and the whole council, held a consultation, and bound Jesus, and carried him away, and delivered him up to Pilate."
+   },
+   {
+    "n": "15:2",
+    "text": "Pilate asked him, “Are you the King of the Jews?” He answered, “So you say.”"
+   },
+   {
+    "n": "15:3",
+    "text": "The chief priests accused him of many things."
+   },
+   {
+    "n": "15:4",
+    "text": "Pilate again asked him, “Have you no answer? See how many things they testify against you!”"
+   },
+   {
+    "n": "15:5",
+    "text": "But Jesus made no further answer, so that Pilate marveled."
+   },
+   {
+    "n": "15:6",
+    "text": "Now at the feast he used to release to them one prisoner, whom they asked of him."
+   },
+   {
+    "n": "15:7",
+    "text": "There was one called Barabbas, bound with his fellow insurgents, men who in the insurrection had committed murder."
+   },
+   {
+    "n": "15:8",
+    "text": "The multitude, crying aloud, began to ask him to do as he always did for them."
+   },
+   {
+    "n": "15:9",
+    "text": "Pilate answered them, saying, “Do you want me to release to you the King of the Jews?”"
+   },
+   {
+    "n": "15:10",
+    "text": "For he perceived that for envy the chief priests had delivered him up."
+   },
+   {
+    "n": "15:11",
+    "text": "But the chief priests stirred up the multitude, that he should release Barabbas to them instead."
+   },
+   {
+    "n": "15:12",
+    "text": "Pilate again asked them, “What then should I do to him whom you call the King of the Jews?”"
+   },
+   {
+    "n": "15:13",
+    "text": "They cried out again, “Crucify him!”"
+   },
+   {
+    "n": "15:14",
+    "text": "Pilate said to them, “Why, what evil has he done?” But they cried out exceedingly, “Crucify him!”"
+   },
+   {
+    "n": "15:15",
+    "text": "Pilate, wishing to please the multitude, released Barabbas to them, and handed over Jesus, when he had flogged him, to be crucified."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -60491,6 +61361,102 @@
    {
     "n": "15:26",
     "text": "The superscription of his accusation was written over him, “THE KING OF THE JEWS.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 15:16-20": {
+  "lines": [
+   {
+    "n": "15:16",
+    "text": "The soldiers led him away within the court, which is the Praetorium; and they called together the whole cohort."
+   },
+   {
+    "n": "15:17",
+    "text": "They clothed him with purple, and weaving a crown of thorns, they put it on him."
+   },
+   {
+    "n": "15:18",
+    "text": "They began to salute him, “Hail, King of the Jews!”"
+   },
+   {
+    "n": "15:19",
+    "text": "They struck his head with a reed, and spat on him, and bowing their knees, did homage to him."
+   },
+   {
+    "n": "15:20",
+    "text": "When they had mocked him, they took the purple off him, and put his own garments on him. They led him out to crucify him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 15:21": {
+  "lines": [
+   {
+    "n": "15:21",
+    "text": "They compelled one passing by, coming from the country, Simon of Cyrene, the father of Alexander and Rufus, to go with them, that he might bear his cross."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 15:21-32": {
+  "lines": [
+   {
+    "n": "15:21",
+    "text": "They compelled one passing by, coming from the country, Simon of Cyrene, the father of Alexander and Rufus, to go with them, that he might bear his cross."
+   },
+   {
+    "n": "15:22",
+    "text": "They brought him to the place called Golgotha, which is, being interpreted, “The place of a skull.”"
+   },
+   {
+    "n": "15:23",
+    "text": "They offered him wine mixed with myrrh to drink, but he didn’t take it."
+   },
+   {
+    "n": "15:24",
+    "text": "Crucifying him, they parted his garments among them, casting lots on them, what each should take."
+   },
+   {
+    "n": "15:25",
+    "text": "It was the third hour, and they crucified him."
+   },
+   {
+    "n": "15:26",
+    "text": "The superscription of his accusation was written over him, “THE KING OF THE JEWS.”"
+   },
+   {
+    "n": "15:27",
+    "text": "With him they crucified two robbers; one on his right hand, and one on his left."
+   },
+   {
+    "n": "15:28",
+    "text": "The Scripture was fulfilled, which says, “He was counted with transgressors.”"
+   },
+   {
+    "n": "15:29",
+    "text": "Those who passed by blasphemed him, wagging their heads, and saying, “Ha! You who destroy the temple, and build it in three days,"
+   },
+   {
+    "n": "15:30",
+    "text": "save yourself, and come down from the cross!”"
+   },
+   {
+    "n": "15:31",
+    "text": "Likewise, also the chief priests mocking among themselves with the scribes said, “He saved others. He can’t save himself."
+   },
+   {
+    "n": "15:32",
+    "text": "Let the Christ, the King of Israel, now come down from the cross, that we may see and believe him.” Those who were crucified with him also insulted him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 15:22": {
+  "lines": [
+   {
+    "n": "15:22",
+    "text": "They brought him to the place called Golgotha, which is, being interpreted, “The place of a skull.”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -60565,6 +61531,47 @@
    {
     "n": "15:39",
     "text": "When the centurion, who stood by opposite him, saw that he cried out like this and breathed his last, he said, “Truly this man was the Son of God!”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 15:33-41": {
+  "lines": [
+   {
+    "n": "15:33",
+    "text": "When the sixth hour had come, there was darkness over the whole land until the ninth hour."
+   },
+   {
+    "n": "15:34",
+    "text": "At the ninth hour Jesus cried with a loud voice, saying, “Eloi, Eloi, lama sabachthani?” which is, being interpreted, “My God, my God, why have you forsaken me?”"
+   },
+   {
+    "n": "15:35",
+    "text": "Some of those who stood by, when they heard it, said, “Behold, he is calling Elijah.”"
+   },
+   {
+    "n": "15:36",
+    "text": "One ran, and filling a sponge full of vinegar, put it on a reed, and gave it to him to drink, saying, “Let him be. Let’s see whether Elijah comes to take him down.”"
+   },
+   {
+    "n": "15:37",
+    "text": "Jesus cried out with a loud voice, and gave up the spirit."
+   },
+   {
+    "n": "15:38",
+    "text": "The veil of the temple was torn in two from the top to the bottom."
+   },
+   {
+    "n": "15:39",
+    "text": "When the centurion, who stood by opposite him, saw that he cried out like this and breathed his last, he said, “Truly this man was the Son of God!”"
+   },
+   {
+    "n": "15:40",
+    "text": "There were also women watching from afar, among whom were both Mary Magdalene, and Mary the mother of James the less and of Joses, and Salome;"
+   },
+   {
+    "n": "15:41",
+    "text": "who, when he was in Galilee, followed him, and served him; and many other women who came up with him to Jerusalem."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -61626,6 +62633,47 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 21:1-9": {
+  "lines": [
+   {
+    "n": "21:1",
+    "text": "When they came near to Jerusalem, and came to Bethsphage, to the Mount of Olives, then Jesus sent two disciples,"
+   },
+   {
+    "n": "21:2",
+    "text": "saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them, and bring them to me."
+   },
+   {
+    "n": "21:3",
+    "text": "If anyone says anything to you, you shall say, ‘The Lord needs them,’ and immediately he will send them.”"
+   },
+   {
+    "n": "21:4",
+    "text": "All this was done, that it might be fulfilled which was spoken through the prophet, saying,"
+   },
+   {
+    "n": "21:5",
+    "text": "“Tell the daughter of Zion, behold, your King comes to you, humble, and riding on a donkey, on a colt, the foal of a donkey.”"
+   },
+   {
+    "n": "21:6",
+    "text": "The disciples went, and did just as Jesus commanded them,"
+   },
+   {
+    "n": "21:7",
+    "text": "and brought the donkey and the colt, and laid their clothes on them; and he sat on them."
+   },
+   {
+    "n": "21:8",
+    "text": "A very great multitude spread their clothes on the road. Others cut branches from the trees, and spread them on the road."
+   },
+   {
+    "n": "21:9",
+    "text": "The multitudes who went in front of him, and those who followed, kept shouting, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 21:4-9": {
   "lines": [
    {
@@ -61711,6 +62759,44 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 26:17-19": {
+  "lines": [
+   {
+    "n": "26:17",
+    "text": "Now on the first day of unleavened bread, the disciples came to Jesus, saying to him, “Where do you want us to prepare for you to eat the Passover?”"
+   },
+   {
+    "n": "26:18",
+    "text": "He said, “Go into the city to a certain person, and tell him, ‘The Teacher says, “My time is at hand. I will keep the Passover at your house with my disciples.”’”"
+   },
+   {
+    "n": "26:19",
+    "text": "The disciples did as Jesus commanded them, and they prepared the Passover."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 26:26-29": {
+  "lines": [
+   {
+    "n": "26:26",
+    "text": "As they were eating, Jesus took bread, gave thanks for it, and broke it. He gave to the disciples, and said, “Take, eat; this is my body.”"
+   },
+   {
+    "n": "26:27",
+    "text": "He took the cup, gave thanks, and gave to them, saying, “All of you drink it,"
+   },
+   {
+    "n": "26:28",
+    "text": "for this is my blood of the new covenant, which is poured out for many for the remission of sins."
+   },
+   {
+    "n": "26:29",
+    "text": "But I tell you that I will not drink of this fruit of the vine from now on, until that day when I drink it anew with you in my Father’s Kingdom.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 26:28": {
   "lines": [
    {
@@ -61741,6 +62827,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 26:57": {
+  "lines": [
+   {
+    "n": "26:57",
+    "text": "Those who had taken Jesus led him away to Caiaphas the high priest, where the scribes and the elders were gathered together."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 27:22-26": {
   "lines": [
    {
@@ -61762,6 +62857,19 @@
    {
     "n": "27:26",
     "text": "Then he released to them Barabbas, but Jesus he flogged and delivered to be crucified."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 27:24-25": {
+  "lines": [
+   {
+    "n": "27:24",
+    "text": "So when Pilate saw that nothing was being gained, but rather that a disturbance was starting, he took water, and washed his hands before the multitude, saying, “I am innocent of the blood of this righteous person. You see to it.”"
+   },
+   {
+    "n": "27:25",
+    "text": "All the people answered, “May his blood be on us, and on our children!”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -61809,6 +62917,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 27:46": {
+  "lines": [
+   {
+    "n": "27:46",
+    "text": "About the ninth hour Jesus cried with a loud voice, saying, “Eli, Eli, lima sabachthani?” That is, “My God, my God, why have you forsaken me?”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 27:46-49": {
   "lines": [
    {
@@ -61826,6 +62943,76 @@
    {
     "n": "27:49",
     "text": "The rest said, “Let him be. Let’s see whether Elijah comes to save him.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 28:1-10": {
+  "lines": [
+   {
+    "n": "28:1",
+    "text": "Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb."
+   },
+   {
+    "n": "28:2",
+    "text": "Behold, there was a great earthquake, for an angel of the Lord descended from the sky, and came and rolled away the stone from the door, and sat on it."
+   },
+   {
+    "n": "28:3",
+    "text": "His appearance was like lightning, and his clothing white as snow."
+   },
+   {
+    "n": "28:4",
+    "text": "For fear of him, the guards shook, and became like dead men."
+   },
+   {
+    "n": "28:5",
+    "text": "The angel answered the women, “Don’t be afraid, for I know that you seek Jesus, who has been crucified."
+   },
+   {
+    "n": "28:6",
+    "text": "He is not here, for he has risen, just like he said. Come, see the place where the Lord was lying."
+   },
+   {
+    "n": "28:7",
+    "text": "Go quickly and tell his disciples, ‘He has risen from the dead, and behold, he goes before you into Galilee; there you will see him.’ Behold, I have told you.”"
+   },
+   {
+    "n": "28:8",
+    "text": "They departed quickly from the tomb with fear and great joy, and ran to bring his disciples word."
+   },
+   {
+    "n": "28:9",
+    "text": "As they went to tell his disciples, behold, Jesus met them, saying, “Rejoice!” They came and took hold of his feet, and worshiped him."
+   },
+   {
+    "n": "28:10",
+    "text": "Then Jesus said to them, “Don’t be afraid. Go tell my brothers that they should go into Galilee, and there they will see me.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 28:11-15": {
+  "lines": [
+   {
+    "n": "28:11",
+    "text": "Now while they were going, behold, some of the guards came into the city, and told the chief priests all the things that had happened."
+   },
+   {
+    "n": "28:12",
+    "text": "When they were assembled with the elders, and had taken counsel, they gave a large amount of silver to the soldiers,"
+   },
+   {
+    "n": "28:13",
+    "text": "saying, “Say that his disciples came by night, and stole him away while we slept."
+   },
+   {
+    "n": "28:14",
+    "text": "If this comes to the governor’s ears, we will persuade him and make you free of worry.”"
+   },
+   {
+    "n": "28:15",
+    "text": "So they took the money and did as they were told. This saying was spread abroad among the Jews, and continues until today."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -62444,11 +63631,29 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "mishnah|Sanhedrin 4:1": {
+  "lines": [
+   {
+    "text": "Both cases of monetary law and cases of capital law are equal with regard to the requirement for inquiry and interrogation of the witnesses, as it is stated: “You shall have one manner of law” (Leviticus 24:22), meaning that all legal procedures must be uniform. Having stated the essential similarity between the two, the mishna enumerates the differences between them. What are the differences between cases of monetary law and cases of capital law? Cases of monetary law are judged by a court of three judges, and cases of capital law are judged by a court of twenty-three judges. In cases of monetary law, the court opens the deliberations either with a claim to exempt the accused, or with a claim to find him liable. And in cases of capital law, the court opens the deliberations with a claim to acquit the accused, but it does not open the deliberations with a claim to find him liable. In cases of monetary law, the court directs, i.e., issues, the ruling based on a majority of one judge, either to exempt, or to find liable. But in cases of capital law, the court directs the judgment based on a majority of one judge to acquit and based on a majority of two judges to find liable. In cases of monetary law, the court brings the accused back to be judged again if new evidence arises, either with a claim to exempt the accused, or with a claim to find him liable. In cases of capital law, the court brings the accused back to be judged again with a claim to acquit him, but the court does not bring him back to be judged with a claim to find him liable. In cases of monetary law, all those present at the trial may teach a reason to exempt a litigant or to find him liable. In cases of capital law, all those present at the trial may teach a reason to acquit the accused, but not all present may teach a reason to find him liable. Only the judges can teach a reason to find him liable. In cases of monetary law, one who initially teaches a reason to find the accused liable may then teach a reason to exempt him, and one who initially teaches a reason to exempt him may then teach a reason to find him liable. In cases of capital law, one who initially teaches a reason to find him liable may then teach a reason to acquit, but one who initially teaches a reason to acquit may not return and teach a reason to find him liable. In cases of monetary law, the court judges during the daytime, and may conclude the deliberations and issue the ruling even at night. In cases of capital law, the court judges during the daytime, and concludes the deliberations and issues the ruling only in the daytime. In cases of monetary law, the court may conclude the deliberations and issue the ruling even on that same day, whether to exempt the accused or to find him liable. In cases of capital law, the court may conclude the deliberations and issue the ruling even on that same day to acquit the accused, but must wait until the following day to find him liable. Therefore, since capital cases might continue for two days, the court does not judge cases of capital law on certain days, neither on the eve of Shabbat nor the eve of a Festival.",
+    "original": "אֶחָד דִּינֵי מָמוֹנוֹת וְאֶחָד דִּינֵי נְפָשׁוֹת בִּדְרִישָׁה וּבַחֲקִירָה, שֶׁנֶּאֱמַר (ויקרא כד, כב): \"מִשְׁפַּט אֶחָד יִהְיֶה לָכֶם\". מַה בֵּין דִּינֵי מָמוֹנוֹת לְדִינֵי נְפָשׁוֹת? דִּינֵי מָמוֹנוֹת בִּשְׁלֹשָׁה; וְדִינֵי נְפָשׁוֹת בְּעֶשְׂרִים וּשְׁלֹשָׁה. דִּינֵי מָמוֹנוֹת פּוֹתְחִין בֵּין לִזְכוּת בֵּין לְחוֹבָה; וְדִינֵי נְפָשׁוֹת פּוֹתְחִין לִזְכוּת, וְאֵין פּוֹתְחִין לְחוֹבָה. דִּינֵי מָמוֹנוֹת מַטִּין עַל פִּי אֶחָד, בֵּין לִזְכוּת בֵּין לְחוֹבָה; וְדִינֵי נְפָשׁוֹת מַטִּין עַל פִּי אֶחָד לִזְכוּת, וְעַל פִּי שְׁנַיִם לְחוֹבָה. דִּינֵי מָמוֹנוֹת מַחֲזִירִין בֵּין לִזְכוּת בֵּין לְחוֹבָה; דִּינֵי נְפָשׁוֹת מַחֲזִירִין לִזְכוּת, וְאֵין מַחֲזִירִין לְחוֹבָה. דִּינֵי מָמוֹנוֹת, הַכֹּל מְלַמְּדִין זְכוּת וְחוֹבָה; דִּינֵי נְפָשׁוֹת, הַכֹּל מְלַמְּדִין זְכוּת, וְאֵין הַכֹּל מְלַמְּדִין חוֹבָה. דִּינֵי מָמוֹנוֹת, הַמְלַמֵּד חוֹבָה מְלַמֵּד זְכוּת, וְהַמְלַמֵּד זְכוּת מְלַמֵּד חוֹבָה; דִּינֵי נְפָשׁוֹת, הַמְלַמֵּד חוֹבָה מְלַמֵּד זְכוּת, אֲבָל הַמְלַמֵּד זְכוּת אֵינוֹ יָכוֹל לַחֲזוֹר וּלְלַמֵּד חוֹבָה. דִּינֵי מָמוֹנוֹת דָּנִין בַּיּוֹם וְגוֹמְרִין בַּלַּיְלָה; דִּינֵי נְפָשׁוֹת דָּנִין בַּיּוֹם וְגוֹמְרִין בַּיּוֹם. דִּינֵי מָמוֹנוֹת גּוֹמְרִין בּוֹ בַיּוֹם, בֵּין לִזְכוּת בֵּין לְחוֹבָה; דִּינֵי נְפָשׁוֹת גּוֹמְרִין בּוֹ בַיּוֹם לִזְכוּת, וּבְיוֹם שֶׁלְּאַחֲרָיו לְחוֹבָה; לְפִיכָךְ, אֵין דָּנִין לֹא בְּעֶרֶב שַׁבָּת וְלֹא בְּעֶרֶב יוֹם טוֹב."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "mishnah|Sanhedrin 4:5": {
   "lines": [
    {
     "text": "How does the court intimidate the witnesses in giving testimony for cases of capital law? They would bring the witnesses in and intimidate them by saying to them: Perhaps what you say in your testimony is based on conjecture, or perhaps it is based on a rumor, perhaps it is testimony based on hearsay, e.g., you heard a witness testify to this in a different court, or perhaps it is based on the statement of a trusted person. Perhaps you do not know that ultimately we examine you with inquiry and interrogation, and if you are lying, your lie will be discovered. The court tells them: You should know that cases of capital law are not like cases of monetary law. In cases of monetary law, a person who testifies falsely, causing money to be given to the wrong party, can give the money to the proper owner and his sin is atoned for. In cases of capital law, if one testifies falsely, the blood of the accused and the blood of his offspring that he did not merit to produce are ascribed to the witness’s testimony until eternity. The proof for this is as we found with Cain, who killed his brother, as it is stated concerning him: “The voice of your brother’s blood [demei] cries out to Me from the ground” (Genesis 4:10). The verse does not state: Your brother’s blood [dam], in the singular, but rather: “Your brother’s blood [demei],” in the plural. This serves to teach that the loss of both his brother’s blood and the blood of his brother’s offspring are ascribed to Cain. The mishna notes: Alternatively, the phrase “your brother’s blood [demei],” written in the plural, teaches that that his blood was not gathered in one place but was splattered on the trees and on the stones. The court tells the witnesses: Therefore, Adam the first man was created alone, to teach you that with regard to anyone who destroys one soul from the Jewish people, i.e., kills one Jew, the verse ascribes him blame as if he destroyed an entire world, as Adam was one person, from whom the population of an entire world came forth. And conversely, anyone who sustains one soul from the Jewish people, the verse ascribes him credit as if he sustained an entire world. The mishna cites another reason Adam the first man was created alone: And this was done due to the importance of maintaining peace among people, so that one person will not say to another: My father, i.e., progenitor, is greater than your father. And it was also so that the heretics who believe in multiple gods will not say: There are many authorities in Heaven, and each created a different person. And this serves to tell of the greatness of the Holy One, Blessed be He, as when a person stamps several coins with one seal, they are all similar to each other. But the supreme King of kings, the Holy One, Blessed be He, stamped all people with the seal of Adam the first man, as all of them are his offspring, and not one of them is similar to another. Therefore, since all humanity descends from one person, each and every person is obligated to say: The world was created for me, as one person can be the source of all humanity, and recognize the significance of his actions. The court says to the witnesses: And perhaps you will say: Why would we want this trouble? Perhaps it would be better not to testify at all. But be aware, as is it not already stated: “And he being a witness, whether he has seen or known, if he does not utter it, then he shall bear his iniquity” (Leviticus 5:1)? It is a transgression not to testify when one can do so. And perhaps you will say: Why would we want to be responsible for the blood of this person? But be aware, as is it not already stated: “When the wicked perish, there is song” (Proverbs 11:10)?",
     "original": "כֵּיצַד מְאַיְּמִין אֶת הָעֵדִים עַל עֵדֵי נְפָשׁוֹת? הָיוּ מַכְנִיסִין אוֹתָן וּמְאַיְּמִין עֲלֵיהֶן: שֶׁמָּא תֹּאמְרוּ מֵאֹמֶד, וּמִשְּׁמוּעָה, עֵד מִפִּי עֵד, וּמִפִּי אָדָם נֶאֱמָן שָׁמַעְנוּ; אוֹ: שֶׁמָּא אִי אַתֶּם יוֹדְעִין שֶׁסּוֹפֵנוּ לִבְדּוֹק אֶתְכֶם בִּדְרִישָׁה וּבַחֲקִירָה; הֱווּ יוֹדְעִין שֶׁלֹּא כְּדִינֵי מָמוֹנוֹת דִּינֵי נְפָשׁוֹת: דִּינֵי מָמוֹנוֹת — אָדָם נוֹתֵן מָמוֹן וּמִתְכַּפֵּר לוֹ; דִּינֵי נְפָשׁוֹת — דָּמוֹ וְדַם זַרְעִיּוֹתָיו תְּלוּיִן בּוֹ עַד סוֹף הָעוֹלָם, שֶׁכֵּן מָצִינוּ בְּקַיִן שֶׁהָרַג אֶת אָחִיו, שֶׁנֶּאֱמַר (בראשית ד, י): \"דְּמֵי אָחִיךָ צֹעֲקִים\"; אֵינוֹ אוֹמֵר: דַּם אָחִיךָ, אֶלָּא \"דְּמֵי אָחִיךָ\" — דָּמוֹ וְדַם זַרְעִיּוֹתָיו. דָּבָר אַחֵר: \"דְּמֵי אָחִיךָ\", שֶׁהָיָה דָּמוֹ מֻשְׁלָךְ עַל הָעֵצִים וְעַל הָאֲבָנִים. לְפִיכָךְ נִבְרָא אָדָם יְחִידִי, לְלַמְּדָךְ, שֶׁכָּל הַמְאַבֵּד נֶפֶשׁ אַחַת מִיִּשְׂרָאֵל, מַעֲלֶה עָלָיו הַכָּתוּב, כְּאִלּוּ אִבֵּד עוֹלָם מָלֵא; וְכָל הַמְקַיֵּם נֶפֶשׁ אַחַת מִיִּשְׂרָאֵל, מַעֲלֶה עָלָיו הַכָּתוּב, כְּאִלּוּ קִיֵּם עוֹלָם מָלֵא. וּמִפְּנֵי שְׁלוֹם הַבְּרִיּוֹת, שֶׁלֹּא יֹאמַר אָדָם לַחֲבֵרוֹ: אַבָּא גָּדוֹל מֵאָבִיךָ. וְשֶׁלֹּא יְהוּ מִינִין אוֹמְרִים: הַרְבֵּה רְשׁוּיוֹת בַּשָּׁמַיִם. וּלְהַגִּיד גְּדֻלָּתוֹ שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא: שֶׁאָדָם טוֹבֵעַ כַּמָּה מַטְבְּעוֹת בְּחוֹתָם אֶחָד, וְכֻלָּן דּוֹמִין זֶה לָזֶה; וּמֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא טָבַע כָּל אָדָם בְּחוֹתָמוֹ שֶׁל אָדָם הָרִאשׁוֹן, וְאֵין אֶחָד מֵהֶן דּוֹמֶה לַחֲבֵרוֹ. לְפִיכָךְ כָּל אֶחָד וְאֶחָד חַיָּב לוֹמַר: בִּשְׁבִילִי נִבְרָא הָעוֹלָם. וְשֶׁמָּא תֹּאמְרוּ: מַה לָּנוּ וְלַצָּרָה הַזֹּאת? וַהֲלֹא כְּבָר נֶאֱמַר (ויקרא ה, א): \"וְהוּא עֵד אוֹ רָאָה אוֹ יָדָע, אִם־לוֹא יַגִּיד\" וְגוֹמֵר. וְשֶׁמָּא תֹּאמְרוּ: מַה לָּנוּ לָחוּב בְּדָמוֹ שֶׁל זֶה? וַהֲלֹא כְּבָר נֶאֱמַר (משלי יא, י): \"וּבַאֲבֹד רְשָׁעִים רִנָּה\"."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Sanhedrin 7:5": {
+  "lines": [
+   {
+    "text": "One who blasphemes, i.e., one who curses God, is not liable unless he utters the name of God and curses it. Rabbi Yehoshua ben Korḥa said: On every day of a blasphemer’s trial, when the judges judge the witnesses, i.e., interrogate the witnesses, they ask the witnesses to use an appellation for the name of God, so that they do not utter a curse of God’s name. Specifically, the witnesses would say: Let Yosei smite Yosei, as the name Yosei has four letters in Hebrew, as does the Tetragrammaton. When the judgment is over, and the court votes to deem the defendant guilty, they do not sentence him to death based on the testimony of the witnesses in which they used an appellation for the name of God, without having ever heard the exact wording of the curse. Rather, they remove all the people who are not required to be there from the court, so that the curse is not heard publicly, and the judges interrogate the eldest of the witnesses, and say to him: Say what you heard explicitly. And he says exactly what he heard. And the judges stand on their feet and make a tear in their garments, as an act of mourning for the desecration of the honor of God. And they do not ever fully stitch it back together again. And the second witness says: I too heard as he did, but he does not repeat the curse explicitly. And the third witness, in the event that there is one, says: I too heard as he did. In this manner, the repetition of the invective sentence is limited to what is absolutely necessary.",
+    "original": "הַמְגַדֵּף — אֵינוֹ חַיָּב עַד שֶׁיְּפָרֵשׁ אֶת הַשֵּׁם. אָמַר רַבִּי יְהוֹשֻׁעַ בֶּן קָרְחָה: בְּכָל יוֹם דָּנִין אֶת הָעֵדִים בְּכִנּוּי: יַכֶּה יוֹסֵי אֶת יוֹסֵי. נִגְמַר הַדִּין — לֹא הוֹרְגִים בְּכִנּוּי, אֶלָּא מוֹצִיאִים אֶת כָּל הָאָדָם לַחוּץ, וְשׁוֹאֲלִים אֶת הַגָּדוֹל שֶׁבָּהֶן, וְאוֹמְרִים לוֹ: אֱמֹר, מַה שֶּׁשָּׁמַעְתָּ בְּפֵרוּשׁ! וְהוּא אוֹמֵר; וְהַדַּיָּנִים עוֹמְדִין עַל רַגְלֵיהֶן, וְקוֹרְעִין וְלֹא מְאַחִין. וְהַשֵּׁנִי אוֹמֵר: אַף אֲנִי כָּמוֹהוּ; וְהַשְּׁלִישִׁי אוֹמֵר: אַף אֲנִי כָּמוֹהוּ."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -67491,6 +68696,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "philippians|Phil 3:5": {
+  "lines": [
+   {
+    "n": "3:5",
+    "text": "circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; concerning the law, a Pharisee;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "prov|Prov 13:24": {
   "lines": [
    {
@@ -67947,6 +69161,16 @@
     "n": "17:8",
     "text": "Keep me as the apple of the eye, Hide me in the shadow of Thy wings,",
     "original": "שׇׁ֭מְרֵנִי כְּאִישׁ֣וֹן בַּת־עָ֑יִן בְּצֵ֥ל כְּ֝נָפֶ֗יךָ תַּסְתִּירֵֽנִי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "ps|Ps 22:2": {
+  "lines": [
+   {
+    "n": "22:2",
+    "text": "My God, my God, why hast Thou forsaken me, and art far from my help at the words of my cry?",
+    "original": "אֵלִ֣י אֵ֭לִי לָמָ֣ה עֲזַבְתָּ֑נִי רָח֥וֹק מִֽ֝ישׁוּעָתִ֗י דִּבְרֵ֥י שַׁאֲגָתִֽי׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -72751,6 +73975,26 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 3:54": {
+  "lines": [
+   {
+    "n": "3:54",
+    "text": "And they (the disbelievers) schemed, and Allah schemed (against them): and Allah is the best of schemers.",
+    "original": "وَمَكَرُوا۟ وَمَكَرَ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَٰكِرِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 3:55": {
+  "lines": [
+   {
+    "n": "3:55",
+    "text": "(And remember) when Allah said: O Jesus! Lo! I am gathering thee and causing thee to ascend unto Me, and am cleansing thee of those who disbelieve and am setting those who follow thee above those who disbelieve until the Day of Resurrection. Then unto Me ye will (all) return, and I shall judge between you as to that wherein ye used to differ.",
+    "original": "إِذْ قَالَ ٱللَّهُ يَٰعِيسَىٰٓ إِنِّى مُتَوَفِّيكَ وَرَافِعُكَ إِلَىَّ وَمُطَهِّرُكَ مِنَ ٱلَّذِينَ كَفَرُوا۟ وَجَاعِلُ ٱلَّذِينَ ٱتَّبَعُوكَ فَوْقَ ٱلَّذِينَ كَفَرُوٓا۟ إِلَىٰ يَوْمِ ٱلْقِيَٰمَةِ ۖ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأَحْكُمُ بَيْنَكُمْ فِيمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 3:65-67": {
   "lines": [
    {
@@ -73511,6 +74755,21 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 4:157-158": {
+  "lines": [
+   {
+    "n": "4:157",
+    "text": "And because of their saying: We slew the Messiah, Jesus son of Mary, Allah's messenger - they slew him not nor crucified him, but it appeared so unto them; and lo! those who disagree concerning it are in doubt thereof; they have no knowledge thereof save pursuit of a conjecture; they slew him not for certain.",
+    "original": "وَقَوْلِهِمْ إِنَّا قَتَلْنَا ٱلْمَسِيحَ عِيسَى ٱبْنَ مَرْيَمَ رَسُولَ ٱللَّهِ وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ وَلَٰكِن شُبِّهَ لَهُمْ ۚ وَإِنَّ ٱلَّذِينَ ٱخْتَلَفُوا۟ فِيهِ لَفِى شَكٍّۢ مِّنْهُ ۚ مَا لَهُم بِهِۦ مِنْ عِلْمٍ إِلَّا ٱتِّبَاعَ ٱلظَّنِّ ۚ وَمَا قَتَلُوهُ يَقِينًۢا"
+   },
+   {
+    "n": "4:158",
+    "text": "But Allah took him up unto Himself. Allah was ever Mighty, Wise.",
+    "original": "بَل رَّفَعَهُ ٱللَّهُ إِلَيْهِ ۚ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًۭا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 4:163": {
   "lines": [
    {
@@ -73597,6 +74856,31 @@
     "n": "49:13",
     "text": "O mankind! Lo! We have created you male and female, and have made you nations and tribes that ye may know one another. Lo! the noblest of you, in the sight of Allah, is the best in conduct. Lo! Allah is Knower, Aware.",
     "original": "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍۢ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًۭا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ ۚ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ ۚ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌۭ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 5:112-115": {
+  "lines": [
+   {
+    "n": "5:112",
+    "text": "When the disciples said: O Jesus, son of Mary! Is thy Lord able to send down for us a table spread with food from heaven? He said: Observe your duty to Allah, if ye are true believers.",
+    "original": "إِذْ قَالَ ٱلْحَوَارِيُّونَ يَٰعِيسَى ٱبْنَ مَرْيَمَ هَلْ يَسْتَطِيعُ رَبُّكَ أَن يُنَزِّلَ عَلَيْنَا مَآئِدَةًۭ مِّنَ ٱلسَّمَآءِ ۖ قَالَ ٱتَّقُوا۟ ٱللَّهَ إِن كُنتُم مُّؤْمِنِينَ"
+   },
+   {
+    "n": "5:113",
+    "text": "(They said:) We wish to eat thereof, that we may satisfy our hearts and know that thou hast spoken truth to us, and that thereof we may be witnesses.",
+    "original": "قَالُوا۟ نُرِيدُ أَن نَّأْكُلَ مِنْهَا وَتَطْمَئِنَّ قُلُوبُنَا وَنَعْلَمَ أَن قَدْ صَدَقْتَنَا وَنَكُونَ عَلَيْهَا مِنَ ٱلشَّٰهِدِينَ"
+   },
+   {
+    "n": "5:114",
+    "text": "Jesus, son of Mary, said: O Allah, Lord of us! Send down for us a table spread with food from heaven, that it may be a feast for us, for the first of us and for the last of us, and a sign from Thee. Give us sustenance, for Thou art the Best of Sustainers.",
+    "original": "قَالَ عِيسَى ٱبْنُ مَرْيَمَ ٱللَّهُمَّ رَبَّنَآ أَنزِلْ عَلَيْنَا مَآئِدَةًۭ مِّنَ ٱلسَّمَآءِ تَكُونُ لَنَا عِيدًۭا لِّأَوَّلِنَا وَءَاخِرِنَا وَءَايَةًۭ مِّنكَ ۖ وَٱرْزُقْنَا وَأَنتَ خَيْرُ ٱلرَّٰزِقِينَ"
+   },
+   {
+    "n": "5:115",
+    "text": "Allah said: Lo! I send it down for you. And whoso disbelieveth of you afterward, him surely will I punish with a punishment wherewith I have not punished any of (My) creatures.",
+    "original": "قَالَ ٱللَّهُ إِنِّى مُنَزِّلُهَا عَلَيْكُمْ ۖ فَمَن يَكْفُرْ بَعْدُ مِنكُمْ فَإِنِّىٓ أُعَذِّبُهُۥ عَذَابًۭا لَّآ أُعَذِّبُهُۥٓ أَحَدًۭا مِّنَ ٱلْعَٰلَمِينَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -77015,6 +78299,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "romans|Rom 1:3": {
+  "lines": [
+   {
+    "n": "1:3",
+    "text": "concerning his Son, who was born of the offspring of David according to the flesh,"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "romans|Rom 11:1": {
   "lines": [
    {
@@ -80275,6 +81568,15 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Pesachim 57a:8": {
+  "lines": [
+   {
+    "text": "With regard to the prominent priests and those like them, Abba Shaul ben Batnit said in the name of Abba Yosef ben Ḥanin: Woe is me due to the High Priests of the house of Baitos, woe is me due to their clubs. Woe is me due to the High Priests of the house of Ḥanin; woe is me due to their whispers and the rumors they spread. Woe is me due to the High Priests of the house of Katros; woe is me due to their pens that they use to write lies. Woe is me due to the servants of the High Priests of the house of Yishmael ben Piakhi; woe is me due to their fists. The power of these households stemmed from the fact that the fathers were High Priests, and their sons were the Temple treasurers, and their sons-in-law were Temple overseers [amarkalin]. And their servants strike the people with clubs, and otherwise act inappropriately.",
+    "original": "עֲלֵיהֶם וְעַל כַּיּוֹצֵא בָּהֶם אָמַר אַבָּא שָׁאוּל בֶּן בָּטְנִית מִשּׁוּם אַבָּא יוֹסֵף בֶּן חָנִין: אוֹי לִי מִבֵּית בַּיְיתּוֹס — אוֹי לִי מֵאָלָתָן, אוֹי לִי מִבֵּית חָנִין — אוֹי לִי מִלְּחִישָׁתָן, אוֹי לִי מִבֵּית קַתְרוֹס — אוֹי לִי מִקּוּלְמוֹסָן, אוֹי לִי מִבֵּית יִשְׁמָעֵאל בֶּן פִּיאָכִי — אוֹי לִי מֵאֶגְרוֹפָן. שֶׁהֵם כֹּהֲנִים גְּדוֹלִים, וּבְנֵיהֶן גִּיזְבָּרִין, וְחַתְנֵיהֶם אֲמַרְכָּלִין, וְעַבְדֵיהֶן חוֹבְטִין אֶת הָעָם בְּמַקְלוֹת."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Pesachim 66a:2": {
   "lines": [
    {
@@ -81261,6 +82563,28 @@
    {
     "text": "Rabbi Yitzḥak says: The Holy One, Blessed be He, said: Let Obadiah come, who dwells among two wicked ones, Ahab and Jezebel, but did not learn from their actions; and he will prophesy concerning Esau the wicked, the progenitor of Edom, who dwelled among two righteous ones, Isaac and Rebekkah, but did not learn from their actions. Efrayim Miksha’a, a student of Rabbi Meir, said in the name of Rabbi Meir: Obadiah was an Edomite convert. Consequently, he prophesied with regard to Edom. And this is as people say: From and within the forest comes the ax to it, as the handle for the ax that chops the tree is from the forest itself.",
     "original": "אָמַר רַבִּי יִצְחָק: אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא, יָבֹא עוֹבַדְיָהוּ הַדָּר בֵּין שְׁנֵי רְשָׁעִים וְלֹא לָמַד מִמַּעֲשֵׂיהֶם, וְיִנָּבֵא עַל עֵשָׂו הָרָשָׁע שֶׁדָּר בֵּין שְׁנֵי צַדִּיקִים וְלֹא לָמַד מִמַּעֲשֵׂיהֶם. אָמַר אֶפְרַיִם מִקְשָׁאָה תַּלְמִידוֹ שֶׁל רַבִּי מֵאִיר מִשּׁוּם רַבִּי מֵאִיר: עוֹבַדְיָה גֵּר אֲדוֹמִי הָיָה. וְהַיְינוּ דְּאָמְרִי אִינָשֵׁי: מִנֵּיהּ וּבֵיהּ אִבָּא נֵיזִיל בֵּיהּ נַרְגָּא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sanhedrin 43a:20": {
+  "lines": [
+   {
+    "text": "The mishna teaches that a crier goes out before the condemned man. This indicates that it is only before him, i.e., while he is being led to his execution, that yes, the crier goes out, but from the outset, before the accused is convicted, he does not go out. The Gemara raises a difficulty: But isn’t it taught in a baraita: On Passover Eve they hung the corpse of Jesus the Nazarene after they killed him by way of stoning. And a crier went out before him for forty days, publicly proclaiming: Jesus the Nazarene is going out to be stoned because he practiced sorcery, incited people to idol worship, and led the Jewish people astray. Anyone who knows of a reason to acquit him should come forward and teach it on his behalf. And the court did not find a reason to acquit him, and so they stoned him and hung his corpse on Passover eve.",
+    "original": "וְכָרוֹז יוֹצֵא לְפָנָיו. לְפָנָיו – אִין, מֵעִיקָּרָא – לָא. וְהָתַנְיָא: בְּעֶרֶב הַפֶּסַח תְּלָאוּהוּ לְיֵשׁוּ הַנּוֹצְרִי, וְהַכָּרוֹז יוֹצֵא לְפָנָיו אַרְבָּעִים יוֹם: ״יֵשׁוּ הַנּוֹצְרִי יוֹצֵא לִיסָּקֵל עַל שֶׁכִּישֵּׁף וְהֵסִית וְהִדִּיחַ אֶת יִשְׂרָאֵל. כׇּל מִי שֶׁיּוֹדֵעַ לוֹ זְכוּת יָבוֹא וִילַמֵּד עָלָיו״. וְלֹא מָצְאוּ לוֹ זְכוּת, וּתְלָאוּהוּ בְּעֶרֶב הַפֶּסַח."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Sanhedrin 43a:20-21": {
+  "lines": [
+   {
+    "text": "The mishna teaches that a crier goes out before the condemned man. This indicates that it is only before him, i.e., while he is being led to his execution, that yes, the crier goes out, but from the outset, before the accused is convicted, he does not go out. The Gemara raises a difficulty: But isn’t it taught in a baraita: On Passover Eve they hung the corpse of Jesus the Nazarene after they killed him by way of stoning. And a crier went out before him for forty days, publicly proclaiming: Jesus the Nazarene is going out to be stoned because he practiced sorcery, incited people to idol worship, and led the Jewish people astray. Anyone who knows of a reason to acquit him should come forward and teach it on his behalf. And the court did not find a reason to acquit him, and so they stoned him and hung his corpse on Passover eve.",
+    "original": "וְכָרוֹז יוֹצֵא לְפָנָיו. לְפָנָיו – אִין, מֵעִיקָּרָא – לָא. וְהָתַנְיָא: בְּעֶרֶב הַפֶּסַח תְּלָאוּהוּ לְיֵשׁוּ הַנּוֹצְרִי, וְהַכָּרוֹז יוֹצֵא לְפָנָיו אַרְבָּעִים יוֹם: ״יֵשׁוּ הַנּוֹצְרִי יוֹצֵא לִיסָּקֵל עַל שֶׁכִּישֵּׁף וְהֵסִית וְהִדִּיחַ אֶת יִשְׂרָאֵל. כׇּל מִי שֶׁיּוֹדֵעַ לוֹ זְכוּת יָבוֹא וִילַמֵּד עָלָיו״. וְלֹא מָצְאוּ לוֹ זְכוּת, וּתְלָאוּהוּ בְּעֶרֶב הַפֶּסַח."
+   },
+   {
+    "text": "Ulla said: And how can you understand this proof? Was Jesus the Nazarene worthy of conducting a search for a reason to acquit him? He was an inciter to idol worship, and the Merciful One states with regard to an inciter to idol worship: “Neither shall you spare, neither shall you conceal him” (Deuteronomy 13:9). Rather, Jesus was different, as he had close ties with the government, and the gentile authorities were interested in his acquittal. Consequently, the court gave him every opportunity to clear himself, so that it could not be claimed that he was falsely convicted.",
+    "original": "אָמַר עוּלָּא: וְתִסְבְּרָא? יֵשׁוּ הַנּוֹצְרִי בַּר הַפּוֹכֵי זְכוּת הוּא? מֵסִית הוּא, וְרַחֲמָנָא אָמַר: ״לֹא תַחְמֹל וְלֹא תְכַסֶּה עָלָיו!״ אֶלָּא שָׁאנֵי יֵשׁוּ, דְּקָרוֹב לְמַלְכוּת הֲוָה."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -83742,6 +85066,16 @@
     "n": "8:19",
     "text": "’Thus saith the LORD of hosts: The fast of the fourth month, and the fast of the fifth, and the fast of the seventh, and the fast of the tenth, shall be to the house of Judah joy and gladness, and cheerful seasons; therefore love ye truth and peace.",
     "original": "כֹּֽה־אָמַ֞ר יְהֹוָ֣ה צְבָא֗וֹת צ֣וֹם הָרְבִיעִ֡י וְצ֣וֹם הַחֲמִישִׁי֩ וְצ֨וֹם הַשְּׁבִיעִ֜י וְצ֣וֹם הָעֲשִׂירִ֗י יִהְיֶ֤ה לְבֵית־יְהוּדָה֙ לְשָׂשׂ֣וֹן וּלְשִׂמְחָ֔ה וּֽלְמֹעֲדִ֖ים טוֹבִ֑ים וְהָאֱמֶ֥ת וְהַשָּׁל֖וֹם אֱהָֽבוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "zech|Zech 9:9": {
+  "lines": [
+   {
+    "n": "9:9",
+    "text": "Rejoice greatly, O daughter of Zion, Shout, O daughter of Jerusalem; Behold, thy king cometh unto thee, He is triumphant, and victorious, Lowly, and riding upon an ass, Even upon a colt the foal of an ass.",
+    "original": "גִּילִ֨י מְאֹ֜ד בַּת־צִיּ֗וֹן הָרִ֙יעִי֙ בַּ֣ת יְרוּשָׁלַ֔͏ִם הִנֵּ֤ה מַלְכֵּךְ֙ יָ֣בוֹא לָ֔ךְ צַדִּ֥יק וְנוֹשָׁ֖ע ה֑וּא עָנִי֙ וְרֹכֵ֣ב עַל־חֲמ֔וֹר וְעַל־עַ֖יִר בֶּן־אֲתֹנֽוֹת׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."

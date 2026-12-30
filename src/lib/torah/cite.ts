@@ -28,6 +28,7 @@ export const NEW_TESTAMENT: Record<string, string> = {
   sirach: "Sirach",
   "2-maccabees": "2 Maccabees", philippians: "Philippians", colossians: "Colossians",
   "2corinthians": "2 Corinthians", "1timothy": "1 Timothy", "1john": "1 John", wisdom: "Wisdom",
+  "1thessalonians": "1 Thessalonians",
 };
 const TALMUD = "talmud-bavli";
 
@@ -207,6 +208,10 @@ const SHORT: Record<string, string> = {
   "two-brothers": "The Tale of Two Brothers", "famine-stela": "Famine Stela", "tertullian-jews": "Tertullian, Against the Jews", "rashbam": "Rashbam",
   "maimonides-guide": "Maimonides, Guide for the Perplexed", "baal-haturim": "Baal HaTurim on", "avot-de-rabbi-natan": "Avot de-Rabbi Natan", "netziv": "The Netziv on", "lekach-tov": "Lekach Tov on",
   "epistle-of-barnabas": "Epistle of Barnabas", "deir-alla-inscription": "Deir Alla inscription,", "kubban-stela": "Kubban Stela,",
+  // The Last Week of Jesus
+  "tacitus-annals": "Tacitus, Annals", "philo-embassy": "Philo, Embassy to Gaius", "vatican-notes-1985": "Vatican, Notes on Jews and Judaism, 1985,",
+  "klawans-2001": "Klawans, Was Jesus’ Last Supper a Seder?", "frontline-jesus": "Frontline, From Jesus to Christ: scholars on the arrest and execution", "fatoohi-2023": "Fatoohi, The Non-Crucifixion Verse,",
+  "caiaphas-ossuary": "Bone box of Joseph son of Caiaphas", "yehohanan-heel": "Heel bone of the crucified man Yehohanan",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

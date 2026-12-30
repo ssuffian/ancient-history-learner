@@ -1,0 +1,352 @@
+id: jesus-last-week
+title: The Last Week of Jesus
+order: 1129
+group: later
+status: ready
+reference: Mark 11–16
+line: "Jesus, a Jewish teacher, comes to Jerusalem for Passover. Days later the Roman governor has him crucified, and his followers say that he lives."
+who:
+  - { name: Jesus of Nazareth, role: "A Jewish teacher and healer from Galilee, in the north of the land of Israel. His followers are Jews too." }
+  - { name: Peter, role: "A fisherman from Galilee, and the first of the twelve closest followers of Jesus." }
+  - { name: Judas Iscariot, role: "One of the twelve. He leads the men who arrest Jesus to him." }
+  - { name: Mary Magdalene, role: "A woman from Galilee who follows Jesus. She watches him die, and comes to his tomb." }
+  - { name: The chief priests, role: "The leading priests of the Temple in Jerusalem. Rome expects them to keep the city quiet." }
+  - { name: Caiaphas, role: "The high priest, the head of the Temple. A Roman governor gave him the post, and a Roman governor can take it away." }
+  - { name: Pontius Pilate, role: "The Roman governor of Judea. Only he can order a man crucified." }
+  - { name: The Passover crowds, role: "Jews from many lands who fill Jerusalem for the feast." }
+  - { name: Joseph of Arimathea, role: "A member of the council in Jerusalem. He buries Jesus." }
+  - { person: david, name: King David, role: "A king of Israel in the Jewish Bible, long before. The crowd on the road shouts for his kingdom to come back." }
+  - { name: Paul, role: "A Jewish teacher who joins the followers of Jesus a few years later. His letters are the oldest writings about these days." }
+places: [jerusalem, mount-of-olives, golgotha, caesarea]
+torahTime:
+  label: "At Passover, under the governor Pontius Pilate"
+  basis: stated
+  text: "This story is not in the Jewish Bible. It is told in the four Gospels, which are books of the New Testament, the Christian scriptures. They give no year. They say that it was Passover, that Pilate was the Roman governor, and that Caiaphas was high priest."
+  cites: ["mark|Mark 14:1-2", "mark|Mark 15:1", "matthew|Matt 26:57"]
+history:
+  status: setting
+  label: "About 30 CE"
+  text: "Historians who study this period agree, with very few exceptions, that Jesus lived and that Pilate had him crucified. A Roman historian and a Jewish historian both mention the execution. Nothing written during that week has survived. The oldest report is a letter that Paul wrote about twenty-five years later."
+  cites: ["tacitus-annals|15.44", "josephus-antiquities|18.3.3", "1corinthians|1 Cor 15:3-8", "wikipedia|Historicity of Jesus"]
+written:
+  label: About 50 to 100 CE
+  short: "Paul’s letters, from the 50s CE, already speak of the meal, the cross and the appearances. The four Gospels were written later, between about 70 and 100 CE, and Mark is thought to be the first."
+  settings:
+    - { voice: scholars, title: "A generation later (about 70 CE)", text: "Most scholars think that Mark was written first, and that Matthew and Luke used it. None of the four Gospels names its writer. All four were written in Greek, for people who already believed in Jesus.", cites: ["wikipedia|Gospel"] }
+    - { voice: christian, title: "Mark wrote down what Peter told", text: "An early Christian tradition says that Mark was the interpreter of Peter, and wrote down what Peter remembered of the words and acts of Jesus.", cites: ["eusebius|3.39.15"] }
+  clues:
+    - { title: Words that need translating, text: "Mark gives the last cry of Jesus in Aramaic, the daily language of Jews in the land, and then explains it. He does the same for the name Golgotha. His first readers did not know Aramaic.", cites: ["mark|Mark 15:22", "mark|Mark 15:34"] }
+    - { title: Two names the readers knew, text: "Mark says that the man who carried the cross was “the father of Alexander and Rufus.” He does not explain who they are. His readers seem to have known them.", cites: ["mark|Mark 15:21"] }
+    - { title: Something handed on, text: "Paul says that he “received” his short list of the death, burial and appearances, and passed it on. So the list is older than his letter.", cites: ["1corinthians|1 Cor 15:3-8"] }
+  caution: "Nobody knows who wrote Mark, or where. Nobody knows what written or spoken reports the writer had."
+timeline:
+  line: "The week is set at a Passover in about 30 CE. The oldest report is from the 50s, and the Gospels were written between about 70 and 100 CE."
+  band: { from: 65, to: 75, label: Mark is written }
+  set:
+    - { title: "A Passover under Pilate", from: 30, to: 33, when: "About 30 CE", voice: scholars, guess: true, text: "Pilate governed Judea for ten years, until about 36 CE. Scholars put the death of Jesus between 30 and 33, and 30 is the year most often chosen.", cites: ["josephus-antiquities|18.4.2", "wikipedia|Crucifixion of Jesus"] }
+  written:
+    - { title: "Paul’s first letter to Corinth", from: 53, to: 55, when: "About 54 CE", voice: christian, guess: true, text: "The oldest writing that mentions the last meal, the death and the appearances.", cites: ["1corinthians|1 Cor 11:23-26", "1corinthians|1 Cor 15:3-8"] }
+    - { title: "The Gospel of Mark", from: 65, to: 75, when: "About 70 CE", voice: scholars, guess: true, text: "Probably the oldest of the four Gospels.", cites: ["wikipedia|Gospel"] }
+    - { title: "Matthew, Luke and John", from: 80, to: 100, when: "Between about 80 and 100 CE", voice: scholars, guess: true, text: "Three more Gospels, each with its own account of the week.", cites: ["wikipedia|Gospel"] }
+cast:
+  - id: paul
+    voice: christian
+    name: "Paul"
+    when: "About 50–55 CE"
+    line: "A Jewish teacher who came to believe in Jesus, and carried the new faith to people who were not Jews. He was not in Jerusalem that week. His letters are older than any Gospel."
+    entries:
+      - { title: "Letter to the Galatians", from: 50, to: 55, when: "About 50 to 55 CE", guess: true, text: "Paul says that he went to Jerusalem and stayed with Peter, and also met James, the brother of Jesus.", cites: ["galatians|Gal 1:18-19"] }
+      - { title: "First letter to the Corinthians", from: 53, to: 55, when: "About 54 CE", guess: true, text: "A letter to believers in Corinth, a city in Greece. It tells of the last meal and lists the people who saw Jesus afterward.", cites: ["1corinthians|1 Cor 11:23-26", "1corinthians|1 Cor 15:3-8"] }
+  - id: christians
+    voice: christian
+    name: "The other Gospels and later Christians"
+    when: "About 75 CE to today"
+    line: "Matthew, Luke and John tell the same week as Mark, and each tells it differently. Later Christians built their greatest feast on it. Some also used it against Jews, and many churches have since said that this was wrong."
+    entries:
+      - { title: "Matthew and Luke", from: 80, to: 90, when: "About 80 to 90 CE", guess: true, text: "Two Gospels that follow Mark closely and add to it.", cites: ["wikipedia|Gospel"] }
+      - { title: "John", from: 90, to: 100, when: "About 90 to 100 CE", guess: true, text: "The Gospel that differs most from the other three.", cites: ["wikipedia|Gospel"] }
+      - { title: "Nostra Aetate", from: 1965, to: 1965, when: "1965", text: "The Catholic bishops of the world declare that the death of Jesus cannot be charged against all Jews.", cites: ["nostra-aetate|4"] }
+      - { title: "Notes for Catholic teachers", from: 1985, to: 1985, when: "1985", text: "A Vatican office explains how to teach about Jews, and how to read the hard passages of the Gospels.", cites: ["vatican-notes-1985|IV"] }
+  - id: jewish-writers
+    voice: jewish
+    name: "Josephus and Philo"
+    when: "About 40–94 CE"
+    line: "Two Jewish writers of the same century. Philo was a philosopher in Alexandria, in Egypt, and was alive when Pilate governed. Josephus was a priest from Jerusalem, born a few years after these events, who wrote history in Rome."
+    entries:
+      - { title: "Philo, The Embassy to Gaius", from: 40, to: 45, when: "After 40 CE", guess: true, text: "Philo led a group of Jews to the emperor in 40 CE. His report quotes a letter that describes Pilate.", cites: ["philo-embassy|299-305", "wikipedia|Philo"] }
+      - { title: "Josephus, The Jewish War", from: 75, to: 79, when: "About 75 CE", text: "A history of the revolt against Rome. It tells of Pilate, and of Passover in Jerusalem.", cites: ["josephus-wars|2.9.2", "josephus-wars|2.12.1"] }
+      - { title: "Josephus, Jewish Antiquities", from: 93, to: 94, when: "About 93 CE", text: "A history of the Jews. Its copies hold a short passage about Jesus.", cites: ["josephus-antiquities|18.3.3", "wikipedia|Josephus on Jesus"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–500 CE"
+    line: "Jewish teachers of the centuries after the Temple. Their law books describe Passover and the courts as they believed these should be. They say very little about Jesus."
+    entries:
+      - { title: "The Mishnah", from: 190, to: 220, when: "About 200 CE", guess: true, text: "The first law book of the rabbis. It has rules for the Passover meal, and for trials where a life is at stake.", cites: ["mishnah|Pesachim 10:1", "mishnah|Sanhedrin 4:1"] }
+      - { title: "The Babylonian Talmud", from: 450, to: 550, when: "About 500 CE", guess: true, text: "The great record of the rabbis’ debates. One short passage tells of the death of a man called Yeshu.", cites: ["talmud-bavli|Sanhedrin 43a:20"] }
+  - id: romans
+    voice: neighbors
+    name: "Tacitus, a Roman historian"
+    when: "About 116 CE"
+    line: "A Roman senator who wrote the history of the emperors. He had no liking for Christians or for Jews. He mentions the execution in one sentence."
+    entries:
+      - { title: "The Annals", from: 115, to: 117, when: "About 116 CE", guess: true, text: "In his account of the great fire of Rome in 64 CE, Tacitus explains where the name “Christians” comes from.", cites: ["tacitus-annals|15.44", "wikipedia|Tacitus on Jesus"] }
+  - id: muslims
+    voice: islamic
+    name: "The Qur’an and Muslim writers"
+    when: "About 610–1370 CE"
+    line: "In the Qur’an, the holy book of Islam, Jesus is a prophet and the Messiah, born to Mary. It says that his enemies did not kill him. Muslim teachers have explained those words in more than one way."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "Two verses speak of the cross.", cites: ["quran|Q 4:157-158"] }
+      - { title: "Ismaili writers", from: 900, to: 990, when: "The 900s CE", guess: true, text: "A few teachers of the Ismailis, a branch of Islam, wrote that Jesus was crucified.", cites: ["fatoohi-2023|pp. 44–50"] }
+      - { title: "Ibn Kathir", from: 1340, to: 1373, when: "About 1360 CE", guess: true, text: "A teacher in Damascus explains the Qur’an verse by verse.", cites: ["ibn-kathir|Q 4:157"] }
+  - id: scholars
+    voice: scholars
+    name: "Historians and archaeologists"
+    when: "1961 to today"
+    line: "They compare the Gospels with each other and with Jewish and Roman writers. Three finds from the ground name or show people of this story."
+    entries:
+      - { title: "Three finds", from: 1961, to: 1990, when: "1961, 1968 and 1990", text: "A stone with Pilate’s name, the heel bone of a crucified man, and a bone box with the name Caiaphas.", cites: [pilate-stone, yehohanan-heel, caiaphas-ossuary] }
+      - { title: "Historians of the period", from: 1998, to: 2001, when: "About 2000", guess: true, text: "Scholars at American universities explain the arrest, the trial and the last meal for a wide public.", cites: [frontline-jesus, klawans-2001] }
+scenes:
+  - title: Riding in
+    text: "Mark’s Gospel tells it like this. Passover is near, the feast of Israel’s escape from Egypt, and Jews from many lands are walking up to Jerusalem. Jesus, a Jewish teacher from Galilee, comes with his followers. Near the Mount of Olives he sends two of them for a young donkey, and rides it toward the city. People spread their cloaks and branches on the road. “Hosanna!” they shout. “Blessed is the kingdom of our father David that is coming!”"
+    place: mount-of-olives
+    where: "The road down the Mount of Olives, the hill that faces Jerusalem from the east."
+    cites: ["mark|Mark 11:1-11"]
+    accounts:
+      - { voice: christian, teller: christians, title: A king on a donkey, text: "Matthew’s Gospel explains the ride with a line from Zechariah, a prophet of the Jewish Bible: your king comes to you, humble, riding on a donkey. In John’s Gospel the crowd waves palm branches and calls Jesus “the King of Israel.” John adds that his followers did not understand it at the time.", cites: ["matthew|Matt 21:1-9", "zech|Zech 9:9", "john|John 12:12-16"], matters: "Both writers show the ride as a claim to be king. That was a dangerous claim in a city under Roman rule." }
+      - { voice: jewish, teller: jewish-writers, title: Soldiers on the roof, text: "Josephus, a Jewish historian born in Jerusalem a few years later, says that huge crowds came for Passover. Roman soldiers always stood guard above the Temple courts at the feasts, in case of trouble. One Passover a soldier made a rude gesture at the crowd. Stones flew, more troops came, and people were crushed to death as they ran. He counts ten thousand dead.", cites: ["josephus-wars|2.12.1"], matters: "This happened under a later governor. It shows how quickly a Passover in Jerusalem could turn to bloodshed." }
+      - { voice: scholars, teller: scholars, title: The two men in charge, text: "Rome ruled Judea through a governor. From about 26 to 36 CE he was Pontius Pilate. The high priest led the Temple, and the governor chose him. Josephus, a Jewish historian, says that a governor named Gratus removed four high priests, one after another. Then he appointed Joseph Caiaphas. Caiaphas kept the post through all of Pilate’s time, until Pilate’s superior removed them both.", cites: ["josephus-antiquities|18.2.2", "josephus-antiquities|18.4.2", "josephus-antiquities|18.4.3", caiaphas-ossuary, "wikipedia|Crucifixion of Jesus"], matters: "A high priest stayed in office only while Rome was content with him. Caiaphas stayed longer than most.", more: { about: "the stone with Pilate’s name", telling: ["In 1961 Italian archaeologists dug in the old theater of Caesarea, the city on the coast where the governor lived. They found a block of limestone that had been used again as a step.", "Part of its Latin writing is lost. What is left names “Pontius Pilate, prefect of Judea.” It is the only writing from his own lifetime that names him."], cites: [pilate-stone, "wikipedia|Pilate stone"] } }
+    brief:
+      - { teller: paul, text: "Paul does not tell of the ride. He does say that Jesus came from the family of King David.", cites: ["romans|Rom 1:3"] }
+      - { teller: rabbis, text: "The Mishnah, the rabbis’ first law book, remembers the Passover crowds. The lambs were offered in three groups, and the gates were shut each time the court was full.", cites: ["mishnah|Pesachim 5:5-7"] }
+      - { teller: romans, text: "Tacitus, a Roman historian, tells nothing about this week except the execution." }
+      - { teller: muslims, text: "The Qur’an calls Jesus the Messiah and a messenger of God. It does not tell of this ride.", cites: ["quran|Q 4:171"] }
+  - title: The tables in the Temple
+    text: "In Mark, Jesus goes into the Temple the next day. He drives out people who are buying and selling there. He turns over the tables of the money changers. My house shall be called a house of prayer for all the nations, he says, quoting the prophets, but you have made it a den of robbers. The chief priests hear of it and look for a way to destroy him. But the crowd is amazed by his teaching. Not during the feast, they say, or the people may riot."
+    place: jerusalem
+    where: "The great outer court of the Temple in Jerusalem."
+    cites: ["mark|Mark 11:15-18", "mark|Mark 14:1-2"]
+    accounts:
+      - { voice: christian, teller: christians, title: What the high priest feared, text: "John’s Gospel puts the scene with the tables years earlier. It gives the leaders another reason to act. Crowds are following Jesus, and the council meets. If we leave him alone, they say, the Romans will come and take away our holy place and our nation. Caiaphas, the high priest, answers that it is better for one man to die than for the whole people to perish.", cites: ["john|John 2:13-16", "john|John 11:47-53"], matters: "In John the high priest’s reason is fear of Rome. He is thinking of the Temple and the people in his care." }
+      - { voice: jewish, teller: jewish-writers, title: Another Jesus is handed over, text: "Josephus, a Jewish historian, tells of a farmer named Jesus son of Ananias, about thirty years later. At a feast he began to shout against Jerusalem and the Temple. Leading men of the city had him beaten. He would not stop, so they brought him to the Roman governor, who had him whipped to the bone. The governor decided that he was mad, and let him go.", cites: ["josephus-wars|6.5.3", "josephus-wars|6.5.3, the governor"], matters: "Here are the same steps: words against the Temple, an arrest by the city’s leaders, and a Roman governor who decides." }
+      - { voice: jewish, teller: rabbis, title: The rabbis and the high priests, text: "The rabbis had hard words of their own for the great priestly families of those years. The Talmud keeps an old complaint. Woe is me because of the house of Hanin, it says, because of their whispers. Their sons are the Temple treasurers, and their servants beat the people with clubs. The name is close to Annas, who in John’s Gospel is the father-in-law of Caiaphas. The Talmud does not say whether it means his family.", cites: ["talmud-bavli|Pesachim 57a:8", "john|John 18:12-13"], matters: "Jesus was one of many Jews who criticized the men who ran the Temple." }
+      - { voice: scholars, teller: scholars, title: "What did he mean by it?", text: "Historians do not agree. The money changers were needed, since people had to buy animals for the offerings. Shaye Cohen, a professor of Jewish studies, thinks that Jesus wanted to make the Temple pure for the time when God would set the world right. John Dominic Crossan, a professor of religious studies, thinks that Jesus acted out its destruction. Paula Fredriksen, a professor at Boston University, calls Passover a politically and religiously electric holiday, with Roman soldiers looking down on the courts.", cites: [frontline-jesus], matters: "Whatever he meant, he did it in the most crowded place in the country, in the most tense week of the year." }
+    brief:
+      - { teller: paul, text: "Paul’s letters do not mention the tables." }
+      - { teller: romans, text: "Tacitus does not mention it." }
+      - { teller: muslims, text: "The Qur’an does not tell of the tables." }
+  - title: The last meal
+    text: "Judas Iscariot, one of the twelve closest followers, goes to the chief priests and offers to hand Jesus over. In Mark it is the day when the Passover lambs are killed. That evening Jesus eats with the twelve in an upstairs room. One of you will betray me, he says. He breaks bread and gives it to them: take it, this is my body. He passes a cup of wine: this is my blood, poured out for many. They sing a hymn and go out to the Mount of Olives."
+    place: jerusalem
+    where: "A large upstairs room in Jerusalem, on the first night of Passover."
+    cites: ["mark|Mark 14:10-11", "mark|Mark 14:12-17", "mark|Mark 14:18-26"]
+    accounts:
+      - { voice: christian, teller: paul, title: The oldest report, text: "Paul wrote to believers in Corinth, in Greece, about twenty-five years after the meal. That is earlier than any Gospel. He says that he was taught this: on the night when he was betrayed, the Lord Jesus took bread, gave thanks and broke it. Paul adds words that Mark does not have: “Do this in memory of me.” He does not call the meal a Passover meal, and he names no Judas.", cites: ["1corinthians|1 Cor 11:23-26"], matters: "By the 50s the followers of Jesus were already repeating this meal. Christians still do, and call it communion, the Eucharist or the Mass." }
+      - { voice: christian, teller: christians, title: The night before Passover, text: "In John’s Gospel the meal is eaten before the feast. Jesus says nothing over bread and wine. He ties a towel around his waist and washes his followers’ feet, which was a servant’s work. The next morning the priests will not enter the governor’s house, because they still have the Passover to eat. So in John, Jesus dies on the afternoon when the lambs are killed.", cites: ["john|John 13:1-5", "john|John 18:28", "john|John 19:14"], matters: "Mark and John differ by one day. In Mark Jesus eats the Passover. In John he dies as it is being prepared.", more: { about: "what Luke adds", telling: ["In Luke’s Gospel Jesus says how much he has wanted to eat this Passover with his followers before he suffers.", "Luke has the words “Do this in memory of me,” as Paul does. Mark and Matthew do not have them."], cites: ["luke|Luke 22:15-20"] } }
+      - { voice: jewish, teller: rabbis, title: The Passover meal in the Mishnah, text: "The Mishnah, the rabbis’ first law book, describes the Passover night. Even the poorest person leans on one side like a free man and drinks four cups of wine. A child asks why this night is different. The lamb, the flat bread and the bitter herbs are each explained. Jews still do most of this at the meal called the seder. But the Mishnah speaks of the Temple as already gone.", cites: ["mishnah|Pesachim 10:1", "mishnah|Pesachim 10:4-5"], matters: "It was written about 170 years after Jesus. Nobody knows how much of it people already did in his day." }
+      - { voice: islamic, teller: muslims, title: A table from heaven, text: "The Qur’an, the holy book of Islam, tells of one meal of Jesus and his disciples. They ask whether his Lord can send down a table of food from heaven, so that their hearts may be at rest. Jesus prays for it, as a feast for the first and the last of them and a sign from God. God answers that he will send it.", cites: ["quran|Q 5:112-115"], matters: "The Qur’an does not set this meal on a last night, and does not link it to his death." }
+      - { voice: scholars, teller: scholars, theory: "A scholar’s argument from the texts", title: "Was it a seder?", text: "Jonathan Klawans, a scholar of ancient Judaism at Boston University, thinks that it most likely was not. Mark names bread and wine, but no lamb. Matthew and Luke agree with Mark, but they drew on Mark, so the three count as one witness. And the seder that Jews know took shape after the Temple fell in 70 CE. An older scholar, Joachim Jeremias, had listed fourteen likenesses between the two meals. Klawans answers that most of them fit any Jewish meal.", cites: [klawans-2001], matters: "Jeremias followed Mark and said yes. Klawans answers that it most likely was not." }
+    brief:
+      - { teller: jewish-writers, text: "Josephus and Philo do not mention the meal." }
+      - { teller: romans, text: "Tacitus does not mention it." }
+  - title: The arrest
+    text: "In Mark, Jesus goes to a place called Gethsemane, on the Mount of Olives, and prays alone. Father, he says, take this cup away from me. But let it be as you want, not as I want. His friends fall asleep. Then Judas arrives with a crowd carrying swords and clubs, sent by the chief priests. He has given them a sign: the one I kiss is the man. He kisses Jesus, and they seize him. All his followers run away."
+    place: mount-of-olives
+    where: "Gethsemane, a garden on the Mount of Olives, at night."
+    cites: ["mark|Mark 14:32-42", "mark|Mark 14:43-50"]
+    accounts:
+      - { voice: christian, teller: christians, title: What became of Judas, text: "Matthew’s Gospel names the price: thirty pieces of silver. In Matthew, Judas is sorry when he sees Jesus condemned. He brings the money back to the priests, and hangs himself. The Book of Acts, which continues Luke’s Gospel, tells it another way. Judas buys a field with the money, falls there, and his body bursts open. In John, soldiers come with the officers of the chief priests to make the arrest.", cites: ["matthew|Matt 26:14-16", "matthew|Matt 27:3-5", "acts|Acts 1:18", "john|John 18:3"], matters: "The New Testament has two different deaths for Judas. No Gospel explains clearly why he did it." }
+      - { voice: islamic, teller: muslims, title: The house is surrounded, text: "Ibn Kathir, a Muslim teacher in Damascus in the 1300s, passes on this account. Jesus is in a house with his companions when his enemies surround it. Who will take my likeness, he asks, and be my companion in Paradise? A young man offers three times. God makes the young man look like Jesus, and lifts Jesus to heaven through the roof. The men outside seize the young man.", cites: ["ibn-kathir|Q 4:157"], matters: "From this night on, this account and the Gospels go different ways. Here the man who is arrested is not Jesus.", more: { about: "other Muslim accounts of that night", telling: ["Al-Tabari, a Muslim historian who died in 923, passes on an older report that stays close to the Gospels. It has the last meal, the thirty coins of Judas, and Peter’s denial.", "Only at the wood of the cross does God raise Jesus, and another man is crucified. Louay Fatoohi, a modern scholar of the Qur’an, collected these reports. In another old account the man who is made to look like Jesus is the one who led the enemies to him."], cites: ["fatoohi-2023|pp. 41–45"] } }
+    brief:
+      - { teller: paul, text: "Paul says only that Jesus was betrayed at night. He names nobody.", cites: ["1corinthians|1 Cor 11:23-26"] }
+      - { teller: jewish-writers, text: "Josephus and Philo do not tell of the arrest." }
+      - { teller: rabbis, text: "The rabbis’ books do not tell of it." }
+      - { teller: romans, text: "Tacitus does not tell of it." }
+      - { teller: scholars, text: "Paula Fredriksen, a professor at Boston University, points out that only Jesus was arrested and killed. His followers were left alone. She concludes that nobody saw the group as a real band of rebels.", cites: [frontline-jesus] }
+  - title: Before the high priest
+    text: "In Mark, Jesus is taken that night to the high priest, and the council gathers. Witnesses speak against him, but they do not agree. Then the high priest asks: are you the Messiah? That is the king whom many Jews hope God will send. I am, says Jesus. The high priest tears his robe and calls it blasphemy, an insult to God. They all say that he deserves death. Outside, Peter is asked three times if he knows Jesus. Three times he says no. A rooster crows, and Peter weeps."
+    place: jerusalem
+    where: "The house of the high priest in Jerusalem, at night."
+    cites: ["mark|Mark 14:53-65", "mark|Mark 14:66-72"]
+    accounts:
+      - { voice: christian, teller: christians, title: Three other hearings, text: "Mark does not give the high priest’s name. Matthew does: Caiaphas. In Luke the council does not meet at night. It questions Jesus when day comes, and Luke reports no sentence. John has no meeting of the council at all. Jesus is questioned by Annas, the father-in-law of Caiaphas, and is then sent on to Caiaphas and to the governor.", cites: ["matthew|Matt 26:57", "luke|Luke 22:66-71", "john|John 18:12-13", "john|John 18:19-24"], matters: "The Gospels do not agree on what kind of hearing this was. None of the writers was in the room." }
+      - { voice: jewish, teller: jewish-writers, title: Not without the governor, text: "Josephus, a Jewish historian, tells what happened about thirty years later. A new high priest, the son of Annas, used a gap between two governors. He called a council of judges and had James, “the brother of Jesus, who was called Christ,” stoned to death. Fair-minded people in Jerusalem protested. They said that he had no right to call such a council without the governor’s consent. He lost his post after three months.", cites: ["josephus-antiquities|20.9.1", "josephus-antiquities|20.9.1, the protest"], matters: "Under Rome a high priest could not put a man to death by himself. That decision belonged to the governor." }
+      - { voice: jewish, teller: rabbis, title: The rabbis’ rules for a trial, text: "The Mishnah, the rabbis’ first law book, sets rules for trials where a life is at stake. The court sits by day. It may free a man the same day, but it must wait until the next day to condemn him. So it never sits on the eve of a Sabbath or a feast. Blasphemy means cursing God by his own name. The hearing in Mark is at night, on a feast, and ends at once.", cites: ["mishnah|Sanhedrin 4:1", "mishnah|Sanhedrin 7:5"], matters: "The rabbis wrote these rules about 170 years later, and they were not the priests who ran the council. So the rules cannot settle what happened that night." }
+      - { voice: scholars, teller: scholars, title: A bone box with his name, text: "In 1990 builders in southern Jerusalem broke into a burial cave from this period. It held twelve stone boxes for bones. The finest is carved with circles and flowers, and the name “Joseph son of Caiaphas” is scratched on it twice. Inside were the bones of six people, one of them a man of about sixty. The Israel Museum says that it may be the box of the high priest. Some scholars doubt it.", cites: [caiaphas-ossuary, "wikipedia|Caiaphas ossuary"], matters: "If the box is his, Caiaphas is one of very few people in this story whose remains were found. It says nothing of what he did." }
+    brief:
+      - { teller: paul, text: "Paul’s letters tell of no hearing before the high priest." }
+      - { teller: romans, text: "Tacitus names no priest and no council." }
+      - { teller: muslims, text: "The Qur’an tells of no trial. It says that people plotted against Jesus, and that God is the best of planners.", cites: ["quran|Q 3:54"] }
+  - title: Before Pilate
+    text: "In the morning the council hands Jesus to Pilate, the Roman governor. Are you the King of the Jews? Pilate asks. You say so, Jesus answers, and then says no more. Mark says that Pilate used to free one prisoner at the feast. A crowd, stirred up by the chief priests, asks for Barabbas, a rebel who is held for murder. And the one you call King of the Jews? Crucify him, they shout. To please the crowd, Pilate has Jesus whipped. Soldiers put a crown of thorns on him."
+    place: jerusalem
+    where: "The governor’s headquarters in Jerusalem, early in the morning."
+    cites: ["mark|Mark 15:1-15", "mark|Mark 15:16-20"]
+    accounts:
+      - { voice: christian, teller: christians, title: Pilate washes his hands, text: "In Mark, Pilate asks a few questions and gives way. The later Gospels show him more unwilling. In Luke he says three times that he finds no guilt. In John the crowd warns him: free this man, and you are no friend of the emperor. In Matthew he washes his hands and says that he is innocent of this blood. “All the people” answer: “May his blood be on us, and on our children!”", cites: ["luke|Luke 23:13-22", "john|John 19:12-16", "matthew|Matt 27:24-25"], matters: "Only Matthew has that cry. No other sentence in the Gospels has done so much harm to Jews.", more: { about: "how these words were used against Jews, and what churches say now", telling: ["Jesus, his followers and the crowds who welcomed him were all Jews. But in later centuries most Christians were not, and many read these words as the guilt of all Jews forever. John’s Gospel, which often calls the opponents of Jesus simply “the Jews,” was read aloud every year on Good Friday, the day of the cross. In the Middle Ages mobs often stoned Jewish homes on that day, and priests sometimes led them.", "In 1965 the Catholic bishops of the world issued a text called Nostra Aetate. It says that what happened cannot be charged against all the Jews then alive, or against the Jews of today. It says that Jews must not be presented as rejected or cursed by God, and it condemns hatred of Jews.", "In 1985 the Vatican added that “the Jews” in such passages sometimes means the leaders, or the opponents of Jesus. It said that some hostile lines in the Gospels reflect quarrels between the young Church and Jewish communities, long after Jesus. Many Protestant churches have changed their services for that week as well."], cites: ["joslyn-siemiatkoski-2019|Good Friday in the Middle Ages", "nostra-aetate|4", "vatican-notes-1985|IV"] } }
+      - { voice: jewish, teller: jewish-writers, title: The Pilate that Jews remembered, text: "Josephus, a Jewish historian, says that Pilate brought army flags with the emperor’s image into Jerusalem by night, against Jewish law. Crowds protested for five days and bared their necks to his soldiers’ swords, and he gave in. Later he spent Temple money on a water channel, and had protesters clubbed to death. Philo, a Jewish philosopher of the time, quotes a letter that calls him stubborn and merciless, and speaks of people killed without trial.", cites: ["josephus-wars|2.9.2", "josephus-wars|2.9.4", "philo-embassy|299-305", "josephus-antiquities|18.4.2"], matters: "This Pilate is not the worried judge of the Gospels. In the end he was sent to Rome to answer for a massacre." }
+      - { voice: neighbors, teller: romans, title: One Roman sentence, text: "Tacitus, a Roman historian, wrote about 116 CE. The emperor Nero, he says, blamed a great fire in Rome on people called Christians. Then he explains the name: “Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus.” Tacitus calls the faith a “mischievous superstition” that began in Judea.", cites: ["tacitus-annals|15.44"], matters: "Tacitus disliked Christians and had no wish to help them. He names Pilate alone, with no priest and no crowd. He does not say where he learned it." }
+      - { voice: scholars, teller: scholars, title: "Who decided?", text: "L. Michael White, a professor at the University of Texas, says that the decision fell “to Pilate and Pilate alone.” The sign on the cross, “King of the Jews,” points to a charge of rebellion. He doubts that a full trial before the council took place, and he says that the story of the crowd comes from later tradition. Two other scholars, Paula Fredriksen and John Dominic Crossan, think that the chief priests and Pilate worked together, as their posts required.", cites: [frontline-jesus], matters: "These historians differ about the priests. None of them places the decision with the Jewish people." }
+    brief:
+      - { teller: paul, text: "Paul writes that “the rulers of this world” crucified Jesus. In one other letter he says that Jews in Judea killed him. Paul was a Jew himself.", cites: ["1corinthians|1 Cor 2:8", "1thessalonians|1 Thess 2:14-15", "philippians|Phil 3:5"] }
+      - { teller: rabbis, text: "The Talmud’s short passage about a man called Yeshu names no Roman governor.", cites: ["talmud-bavli|Sanhedrin 43a:20"] }
+      - { teller: muslims, text: "The Qur’an names no governor. Ibn Kathir, a Muslim teacher of the 1300s, tells of a king whose deputy in Jerusalem is ordered to arrest Jesus.", cites: ["ibn-kathir|Q 4:157"] }
+  - title: The cross
+    text: "The soldiers lead Jesus out to Golgotha, “the place of a skull,” and crucify him there at nine in the morning. They fix him to a wooden cross and leave him to die. A sign gives the charge: “The King of the Jews.” Two robbers hang beside him, and people mock him. At noon the sky goes dark. At three Jesus cries out in Aramaic, “My God, my God, why have you forsaken me?” and dies. Women who followed him from Galilee watch from far off. One is Mary Magdalene."
+    place: golgotha
+    where: "Golgotha, a place of execution just outside the city wall."
+    cites: ["mark|Mark 15:21-32", "mark|Mark 15:33-41"]
+    accounts:
+      - { voice: christian, teller: paul, title: A stumbling block, text: "Paul does not describe the cross, but his letters turn on it. We preach a crucified Messiah, he writes. That is a stumbling block to Jews and foolishness to Greeks. He quotes the Torah, the law of Moses: a man who is hanged on a tree is under God’s curse. Yet he says that this death was “for our sins,” and that the scriptures had spoken of it.", cites: ["1corinthians|1 Cor 1:23", "galatians|Gal 3:13", "deut|Deut 21:22-23", "1corinthians|1 Cor 15:3-8"], matters: "Nobody expected a Messiah who would be executed. Paul does not hide how shameful it looked. He puts it at the center of his message." }
+      - { voice: christian, teller: christians, title: Three sets of last words, text: "In Mark and Matthew, Jesus dies with a cry: “My God, my God, why have you forsaken me?” It is the first line of a psalm, a prayer in the Jewish Bible. In Luke he says, “Father, forgive them, for they don’t know what they are doing,” and at the end, “Father, into your hands I commit my spirit.” In John his mother stands by the cross, and his last words are “It is finished.”", cites: ["mark|Mark 15:34", "ps|Ps 22:2", "luke|Luke 23:34", "luke|Luke 23:46", "john|John 19:25-30"], matters: "In Mark he dies in anguish. In Luke he forgives, and in John he is calm to the end." }
+      - { voice: jewish, teller: jewish-writers, title: What Josephus wrote, text: "The copies of Josephus, a Jewish historian, were written about 93 CE. They say that Jesus was a wise man, and that Pilate condemned him to the cross “at the suggestion of the principal men amongst us.” They also say “He was the Christ,” and that he appeared alive on the third day. Josephus was not a Christian, and an early Christian reader says so. So most scholars think that he wrote a plainer notice, and that Christian copyists added to it.", cites: ["josephus-antiquities|18.3.3", "origen-celsus|1.47", "wikipedia|Josephus on Jesus"], matters: "If the plain core is his, a Jewish writer confirms the governor and the cross. A few scholars think that the whole passage was added.", more: { about: "the other copies", telling: ["Every copy of Josephus that we have was made by Christian monks, and the oldest is from the 1000s.", "In 1971 the scholar Shlomo Pines drew attention to a version in Arabic, quoted by a Christian writer of the 900s. It says only that Pilate condemned Jesus, and does not mention the leading men. Another old version says that “he was believed to be the Christ.” Scholars still argue about whether these are closer to what Josephus wrote."], cites: ["wikipedia|Josephus on Jesus"] } }
+      - { voice: jewish, teller: rabbis, title: The Talmud’s Yeshu, text: "The Talmud, the record of the rabbis’ debates, has a few lines about a man called Yeshu the Nazarene. A Jewish court condemned him for sorcery and for leading Israel astray. For forty days a crier asked for anyone who could speak for him. Then he was stoned and hanged on the eve of Passover. There are no Romans and no cross. The passage was written down in Babylonia, centuries later.", cites: ["talmud-bavli|Sanhedrin 43a:20-21"], matters: "Historians do not use this as a record of the year 30. Many see in it a later Jewish answer to the Christian story.", more: { about: "the argument over this passage", telling: ["In the Middle Ages Christian officials accused the Talmud of insulting Jesus, and such lines were cut from printed copies. In Paris in 1240 Rabbi Yehiel argued that this Yeshu was another man. Some rabbis still read it so.", "Modern scholars differ. Johann Maier held that the name Jesus was added to the passage late. Peter Schäfer thinks that rabbis in Babylonia knew the Gospels, and told the story their own way in reply. Neither treats it as an independent memory of the event."], cites: ["wikipedia|Jesus in the Talmud"] } }
+      - { voice: islamic, teller: muslims, title: It was made to seem so, text: "The Qur’an, the holy book of Islam, answers people who boasted, “We slew the Messiah, Jesus son of Mary.” It says: “They slew him not nor crucified him, but it appeared so unto them.” God raised him to himself. Most Muslim teachers have understood that another man was made to look like Jesus, and was crucified in his place.", cites: ["quran|Q 4:157-158", "ibn-kathir|Q 4:157"], matters: "In Islam Jesus is a great prophet, and God does not leave him to his enemies. The verse rejects the boast that he was killed.", more: { about: "other Muslim readings of the verse", telling: ["Louay Fatoohi, a modern scholar of the Qur’an, describes the other readings, though he holds to the usual one. In the 900s a few Ismaili teachers wrote that Jesus was crucified. One reported a reading of the verse in which his enemies did not truly kill him, since he lives with God, as the Qur’an says of those who die for God.", "The Egyptian reformer Muhammad Abduh taught that Jesus was not crucified, but later died a natural death. The Ahmadi movement, founded by Mirza Ghulam Ahmad, holds that he was put on the cross and survived. Mahmoud Ayoub, a modern Muslim scholar, held that the verse belongs to theology and not to history.", "Fatoohi says that the great majority of Muslim scholars still hold that Jesus was not crucified."], cites: ["fatoohi-2023|pp. 44–50"] } }
+      - { voice: scholars, teller: scholars, title: A nail through a heel, text: "In 1968 builders in northern Jerusalem opened a tomb from this period. One stone bone box bore the name Yehohanan. Inside was a right heel bone with an iron nail still through it, and bits of wood on the nail. The Israel Museum calls it the only remains of a Roman crucifixion ever found. A second study, in 1985, concluded that his arms had probably been tied to the crossbar.", cites: [yehohanan-heel, "wikipedia|Jehohanan"], matters: "The cross was a common Roman punishment. Josephus, a Jewish historian, says that Rome crucified two thousand Jews after one revolt.", more: { about: "what else the find shows", telling: ["Yehohanan was buried in a tomb, and his bones were later put in a box with his name on it. So a crucified man could be given a proper burial.", "Josephus says that Jews took down the bodies of the crucified and buried them before sunset. During the siege of Jerusalem in 70 CE, he writes, the Romans crucified so many people that there was no room left for the crosses."], cites: [yehohanan-heel, "josephus-wars|4.5.2", "josephus-wars|5.11.1", "josephus-antiquities|17.10.10"] } }
+    brief:
+      - { teller: romans, text: "Tacitus says only that Christus “suffered the extreme penalty.”", cites: ["tacitus-annals|15.44"] }
+  - title: The tomb
+    text: "It is Friday evening, just before the Sabbath, the day of rest. Joseph of Arimathea, a member of the council, asks Pilate for the body. He wraps it in linen, lays it in a tomb cut in the rock, and rolls a stone across the door. Early on Sunday three women come with spices, and Mary Magdalene is one of them. The stone is rolled back. A young man in white says: he has risen, he is not here. They run away and tell nobody, because they are afraid."
+    place: golgotha
+    where: "A tomb cut in the rock, near the place of execution."
+    cites: ["mark|Mark 15:42-47", "mark|Mark 16:1-8"]
+    accounts:
+      - { voice: christian, teller: paul, title: The oldest list, text: "Paul wrote this about twenty-five years later, and says that he was taught it. Christ died, was buried, and was raised on the third day. He appeared to Peter, then to the twelve, then to more than five hundred at once, most of them still alive. Then he appeared to James, to all the apostles, and last to Paul himself. Paul names no women and describes no tomb.", cites: ["1corinthians|1 Cor 15:3-8"], matters: "Paul had met Peter and James in Jerusalem. So this list goes back to people who were there in those days." }
+      - { voice: christian, teller: christians, title: "Who came to the tomb?", text: "In Matthew two women come, the earth shakes, and an angel rolls the stone away in front of the guards. In Luke there are several women and two men in shining clothes, and the apostles think that the women’s report is nonsense. In John, Mary Magdalene comes alone, in the dark. Later she sees Jesus and takes him for the gardener, until he says her name.", cites: ["matthew|Matt 28:1-10", "luke|Luke 24:1-11", "john|John 20:1-2", "john|John 20:11-18"], matters: "All four name Mary Magdalene, the empty tomb and the first day of the week. They differ on nearly everything else.", more: { about: "how Mark ends", telling: ["The two oldest copies of Mark, from the 300s CE, end with the women running away afraid. Nobody in them sees Jesus.", "Later copies add twelve more verses, in which he appears to Mary Magdalene and others. Modern printings of the New Testament usually mark those verses as a later addition."], cites: ["wikipedia|Mark 16"] } }
+      - { voice: islamic, teller: muslims, title: Raised without dying, text: "The Qur’an tells of no tomb. God says to Jesus, in one common translation: “I am gathering thee and causing thee to ascend unto Me.” Ibn Kathir, a Muslim teacher of the 1300s, explains that God took Jesus up while he slept. He passes on sayings of Muhammad that Jesus will come back before the end of the world, live for forty years and then die, and Muslims will pray at his burial.", cites: ["quran|Q 3:55", "ibn-kathir|Q 3:55", "ibn-kathir|Q 4:157"], matters: "Christians and most Muslims both say that God took Jesus up alive. They differ on whether he died first." }
+      - { voice: scholars, teller: scholars, title: What history can say, text: "Historians can show that his followers believed very early that Jesus had been raised. Paul’s list is proof of that. They cannot test a miracle, and most leave that question to faith. They also disagree about the burial. Some doubt that a crucified man would get a tomb. Others point to the Jewish custom of burying the dead before sunset, and to the crucified man found in his family’s tomb in Jerusalem.", cites: ["wikipedia|Resurrection of Jesus", "wikipedia|Historicity of Jesus", yehohanan-heel], matters: "Something made a frightened group go back and speak in public. History can describe what they said, and cannot decide what they saw." }
+    brief:
+      - { teller: jewish-writers, text: "Josephus says in another place that Jews took down the bodies of crucified men and buried them before sunset.", cites: ["josephus-wars|4.5.2"] }
+      - { teller: rabbis, text: "The Talmud’s short passage ends with the death and tells of no tomb.", cites: ["talmud-bavli|Sanhedrin 43a:20"] }
+      - { teller: romans, text: "Tacitus says that the movement was “checked for the moment,” and then broke out again in Judea and in Rome.", cites: ["tacitus-annals|15.44"] }
+retellings:
+  - voice: christian
+    title: Died and raised
+    same: "A meal, an arrest at night, a Roman cross, and a tomb found empty on Sunday."
+    different: "Paul gives a short list with no story. John moves the meal and the death by one day. Matthew alone has the cry about blood. Each Gospel has its own last words and its own morning at the tomb."
+    cites: ["1corinthians|1 Cor 15:3-8", "john|John 19:14", "matthew|Matt 27:24-25", "luke|Luke 23:46"]
+  - voice: jewish
+    title: A governor, a high priest, and a later reply
+    same: "Josephus knows Pilate, Caiaphas and the crowded Passover. His copies say that Pilate crucified Jesus."
+    different: "Josephus and Philo show a cruel Pilate. The Talmud, centuries later, tells of a Jewish court and a stoning, with no Romans at all."
+    cites: ["josephus-antiquities|18.3.3", "philo-embassy|299-305", "talmud-bavli|Sanhedrin 43a:20-21"]
+  - voice: neighbors
+    from: Rome
+    title: An execution under Pilate
+    same: "Pilate put him to death, in the time of the emperor Tiberius."
+    different: "Tacitus gives it one sentence. He names no priests, no crowd and no tomb, and he calls the new faith a superstition."
+    cites: ["tacitus-annals|15.44"]
+  - voice: islamic
+    title: They did not kill him
+    same: "Jesus is the Messiah, and his enemies try to kill him."
+    different: "The Qur’an says that they did not kill or crucify him, and that God raised him. Most Muslim teachers say that another man died in his place. A few have read the verse in other ways."
+    cites: ["quran|Q 4:157-158", "fatoohi-2023|pp. 44–50"]
+  - voice: scholars
+    title: A Roman execution
+    same: "Jesus was crucified in Jerusalem at Passover, by order of Pilate."
+    different: "They doubt parts of the trial scenes, and argue over the role of the priests and the day of the meal. They leave the question of the rising to faith."
+    cites: [frontline-jesus, klawans-2001, "wikipedia|Historicity of Jesus"]
+compare:
+  texts:
+    - { voice: christian, name: "Mark" }
+    - { voice: christian, name: "Matthew" }
+    - { voice: christian, name: "Luke" }
+    - { voice: christian, name: "John" }
+  rows:
+    - label: The last meal
+      cells:
+        - { text: "A Passover meal, with bread and wine.", cites: ["mark|Mark 14:12-17", "mark|Mark 14:18-26"] }
+        - { text: "A Passover meal, with bread and wine.", cites: ["matthew|Matt 26:17-19", "matthew|Matt 26:26-29"] }
+        - { text: "A Passover meal. Jesus adds: “Do this in memory of me.”", cites: ["luke|Luke 22:15-20"] }
+        - { text: "A meal before the feast. Jesus washes his followers’ feet.", cites: ["john|John 13:1-5"] }
+    - label: The hearing
+      cells:
+        - { text: "At night, before the high priest and the council. They say that he deserves death.", cites: ["mark|Mark 14:53-65"] }
+        - { text: "The same, and the high priest is named: Caiaphas.", cites: ["matthew|Matt 26:57"] }
+        - { text: "In the morning, before the council. No sentence is reported.", cites: ["luke|Luke 22:66-71"] }
+        - { text: "Annas questions him. No council meets.", cites: ["john|John 18:19-24"] }
+    - label: The last words
+      cells:
+        - { text: "“My God, my God, why have you forsaken me?”", cites: ["mark|Mark 15:34"] }
+        - { text: "The same cry.", cites: ["matthew|Matt 27:46"] }
+        - { text: "“Father, into your hands I commit my spirit.”", cites: ["luke|Luke 23:46"] }
+        - { text: "“It is finished.”", cites: ["john|John 19:25-30"] }
+    - label: Who comes to the tomb
+      cells:
+        - { text: "Mary Magdalene, another Mary, and Salome.", cites: ["mark|Mark 16:1-8"] }
+        - { text: "Mary Magdalene and another Mary.", cites: ["matthew|Matt 28:1-10"] }
+        - { text: "Mary Magdalene, Joanna, another Mary, and other women.", cites: ["luke|Luke 24:1-11"] }
+        - { text: "Mary Magdalene alone.", cites: ["john|John 20:1-2"] }
+    - label: What they find
+      cells:
+        - { text: "A young man in white. They run and tell nobody.", cites: ["mark|Mark 16:1-8"] }
+        - { text: "An angel, and guards who fall down like dead men. Then Jesus meets them.", cites: ["matthew|Matt 28:1-10"] }
+        - { text: "Two men in shining clothes. The apostles do not believe the women.", cites: ["luke|Luke 24:1-11"] }
+        - { text: "An empty tomb. Later Jesus speaks to Mary by name.", cites: ["john|John 20:11-18"] }
+fuller:
+  teller: muslims
+  voice: islamic
+  title: "A Muslim account, start to finish"
+  intro: "The Qur’an gives the event two verses. Later teachers filled in the rest from older reports. This is the account that Ibn Kathir, a teacher in Damascus in the 1300s, passes on. Most Muslims know some form of it."
+  parts:
+    - { title: "The plot", text: "The enemies of Jesus go to a king and accuse him. The king writes to his deputy in Jerusalem and orders him to arrest Jesus and crucify him. The Qur’an says that they plotted, and that God plotted too.", cites: ["ibn-kathir|Q 4:157", "quran|Q 3:54"] }
+    - { title: "The house", text: "Jesus is in a house with his companions when the men surround it. He asks who will be made to look like him, be killed in his place, and be his companion in Paradise.", cites: ["ibn-kathir|Q 4:157"] }
+    - { title: "The young man", text: "A young man offers. Jesus tells him to sit down, and asks again. The same young man offers three times. God makes him look like Jesus. Then God raises Jesus to heaven through an opening in the roof.", cites: ["ibn-kathir|Q 4:157", "quran|Q 4:157-158"] }
+    - { title: "The cross", text: "The men take the young man and crucify him, and they believe that he is Jesus. The Qur’an says of them: “They slew him not nor crucified him, but it appeared so unto them.”", cites: ["ibn-kathir|Q 4:157", "quran|Q 4:157-158"] }
+    - { title: "The return", text: "Jesus is alive with God. Before the last day he will come down again. He will stay for forty years and then die, and Muslims will pray at his funeral.", cites: ["ibn-kathir|Q 4:157", "ibn-kathir|Q 3:55"] }
+  versions:
+    - { when: "Before 923 CE", name: "The report in al-Tabari", text: "An older report follows the Gospels through the last meal, the thirty coins and Peter’s denial. Only at the wood of the cross does God raise Jesus, and another man is crucified.", cites: ["fatoohi-2023|pp. 41–45"] }
+    - { when: "The 900s CE", name: "Ismaili writers", text: "A few teachers of the Ismailis, a branch of Islam, treated the crucifixion as a fact. One reading held that his enemies did not truly kill him, because he lives with God.", cites: ["fatoohi-2023|pp. 44–50"] }
+debates:
+  - question: "Did Jesus really live, and was he really crucified?"
+    short: "Yes, say almost all historians. Jesus was a Jewish teacher from Galilee, and Pontius Pilate was the Roman governor who had him put to death on a cross about 30 CE. Paul, who knew the brother of Jesus, wrote about the death within twenty-five years. A Roman historian and a Jewish historian mention it too. A very few writers argue that Jesus never lived, and scholars of the period reject that view."
+    sides:
+      - { voice: christian, title: "Paul knew his family", text: "Paul writes that he stayed with Peter in Jerusalem and met “James, the Lord’s brother.” He wrote within about twenty-five years of the death.", cites: ["galatians|Gal 1:18-19", "1corinthians|1 Cor 15:3-8"] }
+      - { voice: neighbors, from: Rome, title: "Tacitus takes it for granted", text: "The Roman historian disliked Christians. He still states as a plain fact that Pilate executed the man they were named after.", cites: ["tacitus-annals|15.44", "wikipedia|Tacitus on Jesus"] }
+      - { voice: jewish, title: "Josephus mentions him twice", text: "Besides the disputed passage about the cross, Josephus names James as “the brother of Jesus, who was called Christ.” Scholars widely accept that second passage as his own.", cites: ["josephus-antiquities|20.9.1", "wikipedia|Josephus on Jesus"] }
+      - { voice: scholars, title: "The two surest facts", text: "Scholars treat the baptism of Jesus and his crucifixion as the two surest facts about his life. Paul himself says how hard it was for people to accept a crucified Messiah.", cites: ["wikipedia|Historicity of Jesus", "1corinthians|1 Cor 1:23"] }
+  - question: "Did the Jewish historian Josephus really write about Jesus?"
+    short: "Probably yes, but not all of what we now read. Josephus was a Jewish historian who wrote in Rome about 93 CE. His book has a short passage on Jesus that says “He was the Christ.” Josephus was not a Christian. Most scholars think that he wrote a plain notice about a teacher whom Pilate crucified, and that Christian copyists added words of faith. A few think that the whole passage was added."
+    sides:
+      - { voice: jewish, title: "What the copies say", text: "Jesus was a wise man and a teacher. Pilate condemned him to the cross at the suggestion of leading men. He was the Christ, and he appeared alive on the third day.", cites: ["josephus-antiquities|18.3.3"] }
+      - { voice: christian, title: "An early reader’s doubt", text: "Origen, a Christian teacher in about 248 CE, had read Josephus. He says that Josephus did not believe in Jesus as the Christ.", cites: ["origen-celsus|1.47"] }
+      - { voice: scholars, title: "A plain core with additions", text: "Since the late 1900s most scholars have held that part of the passage is by Josephus. They cannot agree on exactly which words. Versions in Arabic and Syriac are plainer, but some scholars think that these also come from Christian books.", cites: ["wikipedia|Josephus on Jesus"] }
+  - question: "Why was Jesus killed, and who decided it?"
+    short: "The Roman governor, Pontius Pilate, decided it. Crucifixion was a Roman punishment, and the sign on the cross gave a political charge: “King of the Jews.” The Gospels say that the chief priests of the Temple arrested Jesus and handed him over. Many historians think that the priests feared a riot at Passover and worked with Pilate. Others think that the priests’ part was small. No historian places the decision with the Jewish people."
+    sides:
+      - { voice: christian, title: "The Gospels: the priests, then Pilate", text: "The chief priests arrest Jesus and bring him to the governor. Pilate gives the order. In John the high priest fears that Rome will destroy the Temple and the nation.", cites: ["mark|Mark 15:1-15", "john|John 11:47-53"] }
+      - { voice: jewish, title: "Josephus: the governor held that power", text: "When a later high priest had a man stoned without the governor’s consent, people protested and he lost his post. And Josephus shows Pilate killing protesters without any trial.", cites: ["josephus-antiquities|20.9.1, the protest", "josephus-wars|2.9.4"] }
+      - { voice: neighbors, from: Rome, title: "Tacitus: Pilate", text: "The Roman historian names only the governor.", cites: ["tacitus-annals|15.44"] }
+      - { voice: scholars, title: "A Roman execution for a political charge", text: "L. Michael White says that it fell to Pilate alone. Paula Fredriksen and John Dominic Crossan think that Caiaphas and Pilate cooperated to keep the peace at Passover.", cites: [frontline-jesus] }
+  - question: "Are the Jews to blame for the death of Jesus?"
+    short: "No. A Roman governor ordered the execution, and Roman soldiers carried it out. The Gospels say that some priests of the Temple wanted Jesus dead, and that a crowd shouted for it. Jesus, his followers and most people in Jerusalem that week were Jews too. For many centuries Christians blamed all Jews, and Jews were attacked for it. The Catholic Church rejected that teaching in 1965, and many other churches have done the same."
+    sides:
+      - { voice: christian, title: "How the Gospels’ words were used", text: "Matthew has a crowd say, “May his blood be on us, and on our children.” John calls the opponents of Jesus “the Jews.” Later Christians, who were no longer Jews, read these as a charge against a whole people. On Good Friday mobs attacked Jewish homes.", cites: ["matthew|Matt 27:24-25", "john|John 19:12-16", "joslyn-siemiatkoski-2019|Good Friday in the Middle Ages"] }
+      - { voice: christian, title: "What the Catholic Church says now", text: "The bishops declared in 1965 that the death of Jesus cannot be charged against all Jews then living, or against Jews today. An older Catholic teaching, repeated in 1985, says that Christian sinners are more to blame than the few who brought it about.", cites: ["nostra-aetate|4", "vatican-notes-1985|IV"] }
+      - { voice: scholars, title: "A Roman act", text: "Historians point out that only the governor could crucify. L. Michael White says that the picture of the Jewish masses calling for the death is later tradition and not history.", cites: [frontline-jesus] }
+      - { voice: islamic, title: "A boast that was false", text: "The Qur’an quotes people who boasted that they had killed the Messiah. It answers that they did not kill him.", cites: ["quran|Q 4:157-158"] }
+  - question: "Was the Last Supper a Passover seder?"
+    short: "The Gospels give two answers. The Last Supper is the meal that Jesus ate with his followers the night before he died. In Mark, Matthew and Luke it is a Passover meal. In John it is eaten the evening before, and Jesus dies while the lambs are being killed. Some scholars follow Mark. Others follow John, and add that the seder Jews keep today took shape after the Temple fell in 70 CE."
+    sides:
+      - { voice: christian, title: "Mark: yes", text: "The disciples prepare the Passover, and Jesus eats it with them that evening.", cites: ["mark|Mark 14:12-17"] }
+      - { voice: christian, title: "John: the night before", text: "The meal is before the feast. On the morning of the trial the priests have not yet eaten the Passover.", cites: ["john|John 13:1-5", "john|John 18:28"] }
+      - { voice: jewish, title: "The seder is described later", text: "The Mishnah’s account of the four cups and the questions was written about 200 CE. It looks back to the time when the Temple stood.", cites: ["mishnah|Pesachim 10:1", "mishnah|Pesachim 10:4-5"] }
+      - { voice: scholars, title: "Most likely not", text: "Jonathan Klawans, a scholar at Boston University, points out that Mark names no lamb, and that the likenesses to a seder fit any Jewish meal. He adds that the seder itself took shape after 70 CE.", cites: [klawans-2001] }
+  - question: "What happened after Jesus died?"
+    short: "Believers and historians answer differently. Christians believe that God raised Jesus from the dead on the third day, and that he appeared to his followers. Most Muslims believe that he did not die on the cross, and that God took him up alive. Matthew’s Gospel reports another story told in its day, that his followers took the body. Historians agree that his followers believed very early that he had risen. They cannot test a miracle."
+    sides:
+      - { voice: christian, title: "He was raised", text: "Paul lists the people who saw him: Peter, the twelve, more than five hundred others, James, and Paul himself.", cites: ["1corinthians|1 Cor 15:3-8"] }
+      - { voice: christian, title: "Another story, in Matthew", text: "Matthew says that the guards were paid to say that the disciples stole the body at night. This story, he writes, was still told among Jews in his own day.", cites: ["matthew|Matt 28:11-15"] }
+      - { voice: islamic, title: "God took him up", text: "The Qur’an says that God raised Jesus to himself. Ibn Kathir explains that Jesus did not die, and will return before the end of the world.", cites: ["quran|Q 4:157-158", "ibn-kathir|Q 3:55"] }
+      - { voice: scholars, title: "A belief that began at once", text: "Paul’s list shows that the belief is as old as anything we know about the movement. Whether it is true is a question of faith, and most historians leave it there.", cites: ["wikipedia|Resurrection of Jesus", "wikipedia|Historicity of Jesus"] }
+remember:
+  - "Jesus and his first followers were Jews, in a Jewish city under Roman rule. A Roman governor ordered his death."
+  - "The four Gospels tell the same week differently. They disagree on the day of the meal, the last words, and who came to the tomb."
+  - "For centuries the story was used to blame all Jews. The Catholic Church and many other churches now say that this was wrong."
+check:
+  - { q: "Who had the power to order a crucifixion in Jerusalem?", a: "Only the Roman governor, who was Pontius Pilate at that time. The cross was a Roman punishment." }
+  - { q: "How do Mark and John differ about the last meal?", a: "In Mark it is the Passover meal. In John it is eaten the evening before, and Jesus dies on the afternoon when the lambs are killed." }
+  - { q: "What does the Qur’an say about the cross?", a: "It says that his enemies did not kill or crucify Jesus, but that it was made to seem so to them, and that God raised him to himself." }
+next: "About forty years later a Roman army burns the Temple where part of this story is set. That is the next story."

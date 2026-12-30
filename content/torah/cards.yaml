@@ -366,7 +366,7 @@
   also: [crucifixion, good friday, easter, easter story, resurrection of jesus, last supper, empty tomb, crown of thorns, stations of the cross]
   text: "Jesus goes to Jerusalem for Passover and eats a last meal with his followers. The Roman governor Pontius Pilate has him nailed to a cross. On the third day women find his tomb empty, and his followers say that he is alive. For Christians this is the center of everything, and Easter celebrates it."
   cites: ["mark|Mark 14:22-25", "mark|Mark 15:15-26", "mark|Mark 16:1-6"]
-  when: { group: roman, set: { from: 27, to: 34, guess: true, label: "About 30 CE, at Passover" }, wrote: gospels }
+  stories: [jesus-last-week]
 - term: The Good Samaritan
   kind: story
   also: [good samaritan, samaritan]

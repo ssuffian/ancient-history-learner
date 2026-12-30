@@ -846,6 +846,25 @@ about:
     about: "Notes on the Torah by Naftali Zvi Yehuda Berlin, called the Netziv, who led a famous Jewish school in what is now Belarus in the 1800s."
   "lekach-tov":
     about: "A Jewish commentary on the Torah from about 1100, by Tobiah ben Eliezer, who lived in the Balkans."
+  # --- The Last Week of Jesus ---
+  "tacitus-annals":
+    about: "A history of the Roman emperors from 14 to 68 CE, by the Roman senator Tacitus, written about 116 CE. One sentence mentions the execution of “Christus” under Pontius Pilate."
+  "1thessalonians":
+    about: "A letter of Paul, in the New Testament, to believers in Thessalonica, a city in Greece."
+  "philo-embassy":
+    about: "A report by Philo, a Jewish philosopher of Alexandria in Egypt, on his journey to the Roman emperor in 40 CE. It quotes a letter that describes Pontius Pilate."
+  "vatican-notes-1985":
+    about: "Guidance from the Vatican office for relations with Jews, on how Catholic priests and teachers should speak about Jews and Judaism."
+  "klawans-2001":
+    about: "An article by Jonathan Klawans, a professor of religion at Boston University, on whether the last meal of Jesus was a Passover seder."
+  "frontline-jesus":
+    about: "Five American university scholars explain the arrest and death of Jesus, in interviews for a television history of early Christianity."
+  "fatoohi-2023":
+    about: "An article by Louay Fatoohi, a scholar of the Qur’an, on the verse that says Jesus was not crucified. He describes how Muslims have read it, and defends the usual reading."
+  "caiaphas-ossuary":
+    about: "A carved stone box for bones, found in a burial cave in Jerusalem in 1990. The name “Joseph son of Caiaphas” is scratched on it twice. It is in the Israel Museum."
+  "yehohanan-heel":
+    about: "The heel bone of a man named Yehohanan, with an iron nail still through it, found in a tomb in Jerusalem in 1968. It is in the Israel Museum."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7188,3 +7207,135 @@ passages:
   "wikipedia|Ki Tavo":
     note: "Reports wide agreement among scholars that the treaties of the Assyrian king Esarhaddon influenced these curses."
     link: "https://en.wikipedia.org/wiki/Ki_Tavo"
+  # --- The Last Week of Jesus ---
+  "tacitus-annals|15.44":
+    edition: "Translation: A. J. Church and W. J. Brodribb, 1876 (public domain)."
+    link: "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15"
+    lines:
+      - { text: "But all human efforts, all the lavish gifts of the emperor, and the propitiations of the gods, did not banish the sinister belief that the conflagration was the result of an order. Consequently, to get rid of the report, Nero fastened the guilt and inflicted the most exquisite tortures on a class hated for their abominations, called Christians by the populace." }
+      - { text: "Christus, from whom the name had its origin, suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus, and a most mischievous superstition, thus checked for the moment, again broke out not only in Judaea, the first source of the evil, but even in Rome, where all things hideous and shameful from every part of the world find their centre and become popular." }
+  "philo-embassy|299-305":
+    edition: "Translation: C. D. Yonge, 1855 (public domain)."
+    link: "http://www.earlychristianwritings.com/yonge/book40.html"
+    lines:
+      - { text: "Pilate was one of the emperor's lieutenants, having been appointed governor of Judaea. He, not more with the object of doing honour to Tiberius than with that of vexing the multitude, dedicated some gilt shields in the palace of Herod, in the holy city;" }
+      - { text: "But when he steadfastly refused this petition (for he was a man of a very inflexible disposition, and very merciless as well as very obstinate), they cried out: 'Do not cause a sedition; do not make war upon us; do not destroy the peace which exists." }
+      - { text: "… in respect of his corruption, and his acts of insolence, and his rapine, and his habit of insulting people, and his cruelty, and his continual murders of people untried and uncondemned, and his never ending, and gratuitous, and most grievous inhumanity." }
+  "josephus-antiquities|18.2.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-18.html"
+    lines:
+      - { text: "he sent Valerius Gratus to be procurator of Judea, and to succeed Annius Rufus. This man deprived Ananus of the high priesthood, and appointed Ismael, the son of Phabi, to be high priest. He also deprived him in a little time, and ordained Eleazar, the son of Ananus, who had been high priest before, to be high priest; which office, when he had held for a year, Gratus deprived him of it, and gave the high priesthood to Simon, the son of Camithus; and when he had possessed that dignity no longer than a year, Joseph Caiaphas was made his successor." }
+      - { text: "When Gratus had done those things, he went back to Rome, after he had tarried in Judea eleven years, when Pontius Pilate came as his successor." }
+  "josephus-antiquities|18.4.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-18.html"
+    lines:
+      - { text: "the Samaritan senate sent an embassy to Vitellius, a man that had been consul, and who was now president of Syria, and accused Pilate of the murder of those that were killed;" }
+      - { text: "So Vitellius sent Marcellus, a friend of his, to take care of the affairs of Judea, and ordered Pilate to go to Rome, to answer before the emperor to the accusations of the Jews. So Pilate, when he had tarried ten years in Judea, made haste to Rome, and this in obedience to the orders of Vitellius, which he durst not contradict; but before he could get to Rome Tiberius was dead." }
+  "josephus-antiquities|18.4.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-18.html"
+    lines:
+      - { text: "But Vitellius came into Judea, and went up to Jerusalem; it was at the time of that festival which is called the Passover." }
+      - { text: "Besides which, he also deprived Joseph, who was also called Caiaphas, of the high priesthood, and appointed Jonathan the son of Ananus, the former high priest, to succeed him." }
+  "josephus-antiquities|17.10.10":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-17.html"
+    lines:
+      - { text: "Upon this, Varus sent a part of his army into the country, to seek out those that had been the authors of the revolt; and when they were discovered, he punished some of them that were most guilty, and some he dismissed: now the number of those that were crucified on this account were two thousand." }
+  "josephus-antiquities|20.9.1, the protest":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-20.html"
+    lines:
+      - { text: "but as for those who seemed the most equitable of the citizens, and such as were the most uneasy at the breach of the laws, they disliked what was done; they also sent to the king [Agrippa], desiring him to send to Ananus that he should act so no more," }
+      - { text: "nay, some of them went also to meet Albinus, as he was upon his journey from Alexandria, and informed him that it was not lawful for Ananus to assemble a sanhedrim without his consent." }
+      - { text: "on which king Agrippa took the high priesthood from him, when he had ruled but three months," }
+  "josephus-wars|2.9.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-2.html"
+    lines:
+      - { text: "Now Pilate, who was sent as procurator into Judea by Tiberius, sent by night those images of Caesar that are called ensigns into Jerusalem." }
+      - { text: "These came zealously to Pilate to Cesarea, and besought him to carry those ensigns out of Jerusalem, and to preserve them their ancient laws inviolable; but upon Pilate's denial of their request, they fell down prostrate upon the ground, and continued immovable in that posture for five days and as many nights." }
+      - { text: "Hereupon the Jews, as it were at one signal, fell down in vast numbers together, and exposed their necks bare, and cried out that they were sooner ready to be slain, than that their law should be transgressed. Hereupon Pilate was greatly surprised at their prodigious superstition, and gave order that the ensigns should be presently carried out of Jerusalem." }
+  "josephus-wars|2.9.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-2.html"
+    lines:
+      - { text: "After this he raised another disturbance, by expending that sacred treasure which is called Corban upon aqueducts, whereby he brought water from the distance of four hundred furlongs." }
+      - { text: "he mixed his own soldiers in their armor with the multitude, and ordered them to conceal themselves under the habits of private men, and not indeed to use their swords, but with their staves to beat those that made the clamor." }
+      - { text: "Now the Jews were so sadly beaten, that many of them perished by the stripes they received," }
+  "josephus-wars|2.12.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-2.html"
+    lines:
+      - { text: "for when the multitude were come together to Jerusalem, to the feast of unleavened bread, and a Roman cohort stood over the cloisters of the temple, (for they always were armed, and kept guard at the festivals, to prevent any innovation which the multitude thus gathered together might make,) one of the soldiers pulled back his garment, and cowering down after an indecent manner, turned his breech to the Jews," }
+      - { text: "and the violence with which they crowded to get out was so great, that they trod upon each other, and squeezed one another, till ten thousand of them were killed, insomuch that this feast became the cause of mourning to the whole nation," }
+  "josephus-wars|4.5.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-4.html"
+    lines:
+      - { text: "Nay, they proceeded to that degree of impiety, as to cast away their dead bodies without burial, although the Jews used to take so much care of the burial of men, that they took down those that were condemned and crucified, and buried them before the going down of the sun." }
+  "josephus-wars|5.11.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-5.html"
+    lines:
+      - { text: "So the soldiers, out of the wrath and hatred they bore the Jews, nailed those they caught, one after one way, and another after another, to the crosses, by way of jest, when their multitude was so great, that room was wanting for the crosses, and crosses wanting for the bodies." }
+  "josephus-wars|6.5.3, the governor":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-6.html"
+    lines:
+      - { text: "However, certain of the most eminent among the populace had great indignation at this dire cry of his, and took up the man, and gave him a great number of severe stripes;" }
+      - { text: "Hereupon our rulers, supposing, as the case proved to be, that this was a sort of divine fury in the man, brought him to the Roman procurator, where he was whipped till his bones were laid bare;" }
+      - { text: "till Albinus took him to be a madman, and dismissed him." }
+  "ibn-kathir|Q 4:157":
+    note: "Ibn Kathir tells that the enemies of Jesus went to a king, who ordered his deputy in Jerusalem to arrest and crucify him. Jesus was in a house with his companions. He asked who would be made to look like him and be his companion in Paradise. A young man offered three times. God made him look like Jesus, and raised Jesus to heaven through an opening in the roof. The young man was taken and crucified. Ibn Kathir also passes on sayings of Muhammad that Jesus will come down again before the last day, stay forty years and then die, and that Muslims will pray at his funeral. The same pages speak very harshly of Jews. Our summary of the shortened English edition."
+    link: "https://quran.com/4:157/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|Q 3:55":
+    note: "Ibn Kathir explains the words “I will take you and raise you to Myself” as taking in sleep: God raised Jesus while he was asleep. He adds that Jesus will return to this world before the Day of Resurrection. Our summary of the shortened English edition."
+    link: "https://quran.com/3:55/tafsirs/en-tafisr-ibn-kathir"
+  "fatoohi-2023|pp. 41–45":
+    note: "Fatoohi reports that al-Tabari (died 923) quotes an older account by Wahb ibn Munabbih, which follows the Gospels through the last meal, Peter’s denial and the thirty coins of Judas. It ends differently: at the wood of the cross God raised Jesus, and another man was crucified. He also reports the common account that the man who led the enemies to Jesus was made to look like him."
+    link: "https://doi.org/10.35632/ajis.v40i1-2.3143"
+  "fatoohi-2023|pp. 44–50":
+    note: "Fatoohi describes the readings that differ from the usual one. A few Ismaili writers of the 900s treated the crucifixion as a fact, and one reported a reading in which Jesus was not truly killed because he is alive with God, like those who die for God. The Brethren of Purity wrote that his body was crucified and his soul lived on. Sayyid Ahmad Khan and the Ahmadi movement held that he survived the cross. Muhammad Abduh held that he was not crucified and died a natural death. Mahmoud Ayoub held that the verse “belongs not to history but to theology.” Fatoohi says that the overwhelming majority of Muslim scholars still hold that Jesus was not crucified, and he agrees with them."
+    link: "https://doi.org/10.35632/ajis.v40i1-2.3143"
+  "vatican-notes-1985|IV":
+    note: "Section IV, “The Jews in the New Testament.” It says that “the Jews” in the Gospels sometimes means the leaders, or the opponents of Jesus. It says that some lines hostile to Jews may come from conflicts between the young Church and the Jewish community, long after the time of Jesus. It repeats that the death of Jesus cannot be blamed on all Jews then living or on Jews today, and recalls the old Catholic teaching that Christian sinners are more to blame than the few Jews who brought it about."
+    link: "https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/commissione-per-i-rapporti-religiosi-con-l-ebraismo-crre/documenti-della-commissione/en2.html"
+  "wikipedia|Historicity of Jesus":
+    note: "Says that scholars of the period agree that Jesus lived, and treat the opposite view as a fringe theory. The two events that nearly all accept are his baptism by John the Baptist and his crucifixion by order of Pontius Pilate. Says that the resurrection is treated as a matter of faith, outside what history can test."
+    link: "https://en.wikipedia.org/wiki/Historicity_of_Jesus"
+  "wikipedia|Gospel":
+    note: "Says that the four Gospels of the New Testament were written between about 70 and 100 CE and do not name their writers. Mark probably dates from about 70 CE, Matthew and Luke from about 80 to 90, and John from about 90 to 100."
+    link: "https://en.wikipedia.org/wiki/Gospel"
+  "wikipedia|Crucifixion of Jesus":
+    note: "Says that Pilate governed from 26 to 36 CE, that there is no agreement on the exact date, and that scholars put the crucifixion between 30 and 33 CE. It quotes a scholar who calls 30 CE the choice of the majority."
+    link: "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus"
+  "wikipedia|Philo":
+    note: "Gives Philo’s dates as about 20 BCE to about 50 CE, and says that he led a group of Jews from Alexandria to the emperor Caligula in 40 CE."
+    link: "https://en.wikipedia.org/wiki/Philo"
+  "wikipedia|Tacitus on Jesus":
+    note: "Dates the Annals to about 116 CE. Says that scholars accept the sentence about Christus and Pilate as written by Tacitus, and that he does not say where he learned it."
+    link: "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
+  "wikipedia|Pilate stone":
+    note: "Describes the limestone block found in June 1961 by Italian archaeologists in the theater of Caesarea, where it had been used again in a staircase. It is the only writing from Pilate’s lifetime that names him, and calls him prefect of Judea."
+    link: "https://en.wikipedia.org/wiki/Pilate_stone"
+  "wikipedia|Caiaphas ossuary":
+    note: "Describes the cave found in 1990 in southern Jerusalem with twelve bone boxes, and the decorated box with the name “Yehosef bar Qayafa.” It held the bones of six people, among them a man of about sixty. Says that some scholars doubt that this is the high priest, because of the spelling and because the box gives him no title."
+    link: "https://en.wikipedia.org/wiki/Caiaphas_ossuary"
+  "wikipedia|Jehohanan":
+    note: "Describes the find of 1968 and the two studies of the bones. The second, by Joseph Zias and Eliezer Sekeles in 1985, found one right heel bone pierced by an iron nail 11.5 cm long, with traces of wood, and no sign of nails in the arms. They concluded that the arms were probably tied."
+    link: "https://en.wikipedia.org/wiki/Jehohanan"
+  "wikipedia|Jesus in the Talmud":
+    note: "Describes the passages about a man called Yeshu, how they were cut from many copies after Christian attacks on the Talmud, and the defense of Rabbi Yehiel of Paris in 1240 that the passage meant another man. Reports the views of Johann Maier, who held that the name was added late, and of Peter Schäfer, who thinks that the rabbis in Babylonia were answering the Gospels."
+    link: "https://en.wikipedia.org/wiki/Jesus_in_the_Talmud"
+  "wikipedia|Mark 16":
+    note: "Says that the two oldest copies of Mark, from the 300s CE, end at verse 8, with the women running away afraid. Modern translations mark the longer ending, verses 9 to 20, as not part of the first text."
+    link: "https://en.wikipedia.org/wiki/Mark_16"
+  "wikipedia|Resurrection of Jesus":
+    note: "Says that scholars differ about the burial and the empty tomb, and that many leave the resurrection to faith. Those who think a burial likely point to the Jewish custom of burying the dead before sunset and to the crucified man Yehohanan, who was buried in a tomb. Others, such as Bart Ehrman, doubt that Jesus was given a proper burial."
+    link: "https://en.wikipedia.org/wiki/Resurrection_of_Jesus"
+  "wikipedia|Calvary":
+    note: "Says that Golgotha, also called Calvary, was just outside the walls of Roman Jerusalem. The traditional place is inside the Church of the Holy Sepulchre. In the 1800s Protestant scholars proposed another place, now called Skull Hill, about 500 meters to the north."
+    link: "https://en.wikipedia.org/wiki/Calvary"

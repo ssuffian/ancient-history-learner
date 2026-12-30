@@ -319,3 +319,14 @@
 - { term: "Strabo", match: ["Strabo"], text: "A Greek writer at about the time of Jesus, who described the lands of the world." }
 - { term: "Cicero", match: ["Cicero"], text: "A famous Roman lawyer and politician, who died in 43 BCE." }
 - { term: "Antipater", match: ["Antipater"], text: "A rich man from Idumea, south of Judea. He helped Hyrcanus and the Romans, and was the father of King Herod." }
+- { term: "Korah", match: ["Korah"], text: "A Levite and a cousin of Moses, who led a revolt against him in the desert." }
+- { term: "Qarun", match: ["Qarun"], text: "The Qur’an’s name for Korah. There he is a very rich man, and is swallowed by the earth for his pride." }
+- { term: "Al-Samiri", match: ["al-Samiri", "Al-Samiri"], text: "The man who makes the golden calf in the Qur’an. The Bible does not mention him." }
+- { term: "Caleb", match: ["Caleb"], text: "One of the twelve spies, from the tribe of Judah. He and Joshua trusted that Israel could enter the land." }
+- { term: "Hur", match: ["Hur"], text: "A helper of Moses, left in charge of the camp with Aaron. The Torah does not say what became of him." }
+- { term: "Kadesh", match: ["Kadesh"], text: "A desert oasis south of the land of Israel, where the people camp for much of the forty years." }
+- { term: "Nehushtan", match: ["Nehushtan"], text: "The name of the bronze snake that stood in Jerusalem until King Hezekiah broke it." }
+- { term: "Baal of Peor", match: ["Baal of Peor", "Baal Peor"], text: "A god worshipped in Moab, east of the Jordan River. Peor is the name of a mountain there." }
+- { term: "Nachmanides", match: ["Nachmanides"], text: "A rabbi in Spain who wrote a famous set of notes on the Torah. He died in 1270 CE. He is also called Ramban." }
+- { term: "Jerome", match: ["Jerome"], text: "The Christian scholar who translated the Hebrew Bible into Latin, around 400 CE." }
+- { term: "Egeria", match: ["Egeria"], text: "A Christian woman who visited the holy places in the 380s CE and wrote about them." }

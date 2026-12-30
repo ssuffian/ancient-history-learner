@@ -735,7 +735,23 @@ about:
     about: "A letter from the Christians of Smyrna, now Izmir in Turkey, on how their bishop Polycarp was killed. From the 100s CE."
   colossians:
     about: "An early Christian letter in Paul’s name, to a church in what is now Turkey. Scholars do not agree on whether Paul wrote it."
+  "2corinthians":
+    about: "An early Christian letter by Paul to the church in Corinth, in Greece. Written in the 50s CE."
+  "epistle-of-barnabas":
+    about: "A Christian letter from between about 70 and 135 CE. It carries the name of Paul’s friend Barnabas, but nobody knows who wrote it. It is not in the Bible."
+  "egeria":
+    about: "A letter by a Christian woman about her journey to the holy places, in the 380s CE. The beginning and the end are lost."
+  "deir-alla-inscription":
+    about: "Writing in ink on a plastered wall, from about 800 BCE, found in Jordan in 1967. It tells of a vision of Balaam, son of Beor."
+  "ramban":
+    about: "Notes on the Torah by Moses ben Nahman, a rabbi in Spain who died in 1270 CE. He is also called Nachmanides, or Ramban."
+  "egyptian-hittite-treaty":
+    about: "A peace treaty from about 1259 BCE between Ramesses II of Egypt and the king of the Hittites, in today’s Turkey. Copies survive from both sides."
 
+  "kubban-stela":
+    about: "Words cut in stone for King Ramesses II of Egypt, in the 1200s BCE, about a well he had dug in the desert."
+  "wisdom-of-solomon":
+    about: "A Jewish book in Greek, probably written in Egypt between about 50 BCE and 50 CE. It is in Catholic and Orthodox Bibles."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -4755,3 +4771,367 @@ passages:
   "wikipedia|Isnad":
     note: "Explains the chain of names in front of a report. Says that most modern scholars doubt how much can be traced back to Muhammad himself, and that one scholar, Josef Horovitz, linked the custom to the chains of the rabbis."
     link: "https://en.wikipedia.org/wiki/Isnad"
+  "josephus-antiquities|3.5.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.5.2", text: "So they passed two days in this way of feasting; but on the third day, before the sun was up, a cloud spread itself over the whole camp of the Hebrews, such a one as none had before seen, and encompassed the place where they had pitched their tents; and while all the rest of the air was clear, there came strong winds, that raised up large showers of rain, which became a mighty tempest. There was also such lightning, as was terrible to those that saw it; and thunder, with its thunderbolts, were sent down, and declared God to be there present in a gracious way to such as Moses desired he should be gracious." }
+      - { text: "Now, as to these matters, every one of my readers may think as he pleases; but I am under a necessity of relating this history as it is described in the sacred books. This sight, and the amazing sound that came to their ears, disturbed the Hebrews to a prodigious degree, for they were not such as they were accustomed to; and then the rumor that was spread abroad, how God frequented that mountain, greatly astonished their minds, so they sorrowfully contained themselves within their tents, as both supposing Moses to be destroyed by the Divine wrath, and expecting the like destruction for themselves." }
+  "josephus-antiquities|3.5.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.5.4", text: "When he had said this, he brought the people, with their wives and children, so near the mountain, that they might hear God himself speaking to them about the precepts which they were to practice; that the energy of what should be spoken might not be hurt by its utterance by that tongue of a man, which could but imperfectly deliver it to their understanding. And they all heard a voice that came to all of them from above, insomuch that no one of these words escaped them, which Moses wrote on two tables; which it is not lawful for us to set down directly, but their import we will declare." }
+  "josephus-antiquities|3.5.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.5.7", text: "When matters were brought to this state, Moses went up again to Mount Sinai, of which he had told them beforehand. He made his ascent in their sight; and while he staid there so long a time, [for he was absent from them forty days,] fear seized upon the Hebrews, lest Moses should have come to any harm; nor was there any thing else so sad, and that so much troubled them, as this supposal that Moses was perished. Now there was a variety in their sentiments about it; some saying that he was fallen among wild beasts; and those that were of this opinion were chiefly such as were ill-disposed to him; but others said that he was departed, and gone to God; but the wiser sort were led by their reason to embrace neither of those opinions with any satisfaction, thinking, that as it was a thing that sometimes happens to men to fall among wild beasts and perish that way, so it was probable enough that he might depart and go to God, on account of his virtue; they therefore were quiet, and expected the event: yet were they exceeding sorry upon the supposal that they were deprived of a governor and a protector, such a one indeed as they could never recover again; nor would this suspicion give them leave to expect any comfortable event about this man, nor could they prevent their trouble and melancholy upon this occasion." }
+      - { text: "However, the camp durst not remove all this while, because Moses had bidden them afore to stay there." }
+  "josephus-antiquities|3.5.8":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.5.8", text: "But when the forty days, and as many nights, were over, Moses came down, having tasted nothing of food usually appointed for the nourishment of men. His appearance filled the army with gladness, and he declared to them what care God had of them, and by what manner of conduct of their lives they might live happily; telling them, that during these days of his absence he had suggested to him also that he would have a tabernacle built for him, into which he would descend when he came to them, and how we should carry it about with us when we remove from this place; and that there would be no longer any occasion for going up to Mount Sinai, but that he would himself come and pitch his tabernacle amongst us, and be present at our prayers; as also, that the tabernacle should be of such measures and construction as he had shown him, and that you are to fall to the work, and prosecute it diligently." }
+      - { text: "When he had said this, he showed them the two tables, with the ten commandments engraven upon them, five upon each table; and the writing was by the hand of God." }
+  "josephus-antiquities|3.14.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.14.3", text: "So they supposed, from what they had heard, that it was impossible to get the possession of the country. And when the congregation was dissolved, they, their wives and children, continued their lamentation, as if God would not indeed assist them, but only promised them fair. They also again blamed Moses, and made a clamor against him and his brother Aaron, the high priest. Accordingly they passed that night very ill, and with contumelious language against them; but in the morning they ran to a congregation, intending to stone Moses and Aaron, and so to return back into Egypt." }
+  "josephus-antiquities|4.2.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.2.2", text: "Corah, a Hebrew of principal account, both by his family and by his wealth, one that was also able to speak well, and one that could easily persuade the people by his speeches, saw that Moses was in an exceeding great dignity, and was at it, and envied him on that account, [he of the same tribe with Moses, and of kin to him,] was particularly grieved, because he thought he better deserved that honorable post on account of great riches, and not inferior to him in his birth." }
+      - { text: "So he raised a clamor against him among the Levites, who were of the same tribe, and among his kindred, saying, \"That it was a very sad thing that they should overlook Moses, while he hunted after and paved the way to glory for himself, and by ill arts should obtain it, under the pretense of God's command, while, contrary to laws, he had given the priesthood to Aaron, the common suffrage of the multitude, but by his own vote, as bestowing dignities in a way on whom he pleased.\" He added, \"That this concealed way of imposing on them was harder to be borne than if it had been done by an open force upon them, because he did now not only usurp their power without their consent, but even they were unapprised of his contrivances against them; for whosoever is conscious to himself that he deserves any dignity, aims to get it by persuasion, and not by an arrogant method of violence; those that believe it impossible to obtain honors justly, make a show of goodness, and do not introduce force, but by cunning tricks grow wickedly powerful." }
+      - { text: "That it was proper for the multitude to punish such men, even while they think themselves concealed in their designs, and not suffer them to gain strength till they have them for their open enemies. For what account,\" added he, \"is Moses able to give, why he has bestowed the priesthood on Aaron and his sons? for if God had determined to bestow that honor on one of the tribe of Levi, I am more worthy of it than he is; I myself being equal to Moses by my family, and superior to him both in riches and in age: but if God had determined to bestow it on the eldest be, that of Reuben might have it most justly; and then Dathan, and Abiram, and [On, the son of] Peleth, would have it; for these are the oldest men of that tribe, and potent on account of their great wealth also.\"" }
+  "josephus-antiquities|4.3.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.3.3", text: "When Moses had said this, with tears in his eyes, the ground was moved on a sudden; and the agitation that set it in motion was like that which the wind produces in waves of the sea. The people were all affrighted; and the ground that was about their tents sunk down at the great noise, with a terrible sound, and carried whatsoever was dear to the seditious into itself, who so entirely perished, that there was not the least appearance that any man had ever been seen there, the earth that had opened itself about them, closing again, and becoming entire as it was before, insomuch that such as saw it afterward did not perceive that any such accident had happened to it." }
+      - { text: "Thus did these men perish, and become a demonstration of the power of God. And truly, any one would lament them, not only on account of this calamity that befell them, which yet deserves our commiseration, but also because their kindred were pleased with their sufferings; for they forgot the relation they bare to them, and at the sight of this sad accident approved of the judgment given against them; and because they looked upon the people about Dathan as pestilent men, they thought they perished as such, and did not grieve for them." }
+  "josephus-antiquities|4.3.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.3.4", text: "And now Moses called for those that contended about the priesthood, that trial might be made who should be priest, and that he whose sacrifice God was best pleased with might be ordained to that function. There attended two hundred and fifty men, who indeed were honored by the people, not only on account of the power of their ancestors, but also on account of their own, in which they excelled the others: Aaron also and Corah came forth, and they all offered incense, in those censers of theirs which they brought with them, before the tabernacle." }
+      - { text: "Hereupon so great a fire shone out as no one ever saw in any that is made by the hand of man, neither in those eruptions out of the earth that are caused by subterraneous burn-rags, nor in such fires as arise of their own accord in the woods, when the agitation is caused by the trees rubbing one against another: but this fire was very bright, and had a terrible flame, such as is kindled at the command of God; by whose irruption on them, all the company, and Corah himself, were destroyed, and this so entirely, that their very bodies left no remains behind them." }
+      - { text: "Aaron alone was preserved, and not at all hurt by the fire, because it was God that sent the fire to burn those only who ought to be burned. Hereupon Moses, after these men were destroyed, was desirous that the memory of this judgment might be delivered down to posterity, and that future ages might be acquainted with it; and so he commanded Eleazar, the son of Aaron, to put their censers near the brazen altar, that they might be a memorial to posterity of what these men suffered, for supposing that the power of God might be eluded." }
+      - { text: "And thus Aaron was now no longer esteemed to have the priesthood by the favor of Moses, but by the public judgment of God; and thus he and his children peaceably enjoyed that honor afterward." }
+  "josephus-antiquities|4.6.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.6.3", text: "Now the Midianites, at the earnest request and fervent entreaties of Balak, sent other ambassadors to Balaam, who, desiring to gratify the men, inquired again of God; but he was displeased at [second] trial and bid him by no means to contradict the ambassadors. Now Balaam did not imagine that God gave this injunction in order to deceive him, so he went along with the ambassadors; but when the divine angel met him in the way, when he was in a narrow passage, and hedged in with a wall on both sides, the ass on which Balaam rode understood that it was a divine spirit that met him, and thrust Balaam to one of the walls, without regard to the stripes which Balaam, when he was hurt by the wall, gave her; but when the ass, upon the angel's continuing to distress her, and upon the stripes which were given her, fell down, by the will of God, she made use of the voice of a man, and complained of Balaam as acting unjustly to her; that whereas he had no fault to find with her in her former service to him, he now inflicted stripes upon her, as not understanding that she was hindered from serving him in what he was now going about, by the providence of God." }
+      - { text: "And when he was disturbed by reason of the voice of the ass, which was that of a man, the angel plainly appeared to him, and blamed him for the stripes he had given his ass; and informed him that the brute creature was not in fault, but that he was himself come to obstruct his journey, as being contrary to the will of God. Upon which Balaam was afraid, and was preparing to return back again: yet did God excite him to go on his intended journey, but added this injunction, that he should declare nothing but what he himself should suggest to his mind." }
+  "josephus-antiquities|4.6.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.6.6", text: "But Balak being very angry that the Israelites were not cursed, sent away Balaam without thinking him worthy of any honor. Whereupon, when he was just upon his journey, in order to pass the Euphrates, he sent for Balak, and for the princes of the Midianites, and spake thus to them:—\"O Balak, and you Midianites that are here present, [for I am obliged even without the will of God to gratify you,] it is true no entire destruction can seize upon the nation of the Hebrews, neither by war, nor by plague, nor by scarcity of the fruits of the earth, nor can any other unexpected accident be their entire ruin; for the providence of God is concerned to preserve them from such a misfortune; nor will it permit any such calamity to come upon them whereby they may all perish; but some small misfortunes, and those for a short time, whereby they may appear to be brought low, may still befall them; but after that they will flourish again, to the terror of those that brought those mischiefs upon them." }
+      - { text: "So that if you have a mind to gain a victory over them for a short space of time, you will obtain it by following my directions:—Do you therefore set out the handsomest of such of your daughters as are most eminent for beauty, and proper to force and conquer the modesty of those that behold them, and these decked and trimmed to the highest degree able. Then do you send them to be near camp, and give them in charge, that the young men of the Hebrews desire their allow it them; and when they see they are enamored of them, let them take leaves; and if they entreat them to stay, let give their consent till they have persuaded leave off their obedience to their own laws, the worship of that God who established them to worship the gods of the Midianites and for by this means God will be angry at them.\" Accordingly, when Balaam had suggested counsel to them, he went his way." }
+  "josephus-antiquities|4.6.13":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.6.13", text: "This was the cause why Moses was provoked to send an army to destroy the Midianites, concerning which expedition we shall speak presently, when we have first related what we have omitted; for it is but just not to pass over our legislator's due encomium, on account of his conduct here, because, although this Balaam, who was sent for by the Midianites to curse the Hebrews, and when he was hindered from doing it by Divine Providence, did still suggest that advice to them, by making use of which our enemies had well nigh corrupted the whole multitude of the Hebrews with their wiles, till some of them were deeply infected with their opinions; yet did he do him great honor, by setting down his prophecies in writing." }
+      - { text: "And while it was in his power to claim this glory to himself, and make men believe they were his own predictions, there being no one that could be a witness against him, and accuse him for so doing, he still gave his attestation to him, and did him the honor to make mention of him on this account. But let every one think of these matters as he pleases." }
+  "pseudo-philo|12:1":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "12:1", text: "And Moses came down: and whereas he was covered with invisible light — for he had gone down into the place where is the light of the sun and moon, — the light of his face overcame the brightness of the sun and moon, and he knew it not. And it was so, when he came down to the children of Israel, they saw him and knew him not. But when he spake, then they knew him." }
+  "pseudo-philo|12:2-3":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "12:2", text: "But while he was in the mount, the heart of the people was corrupted, and they came together to Aaron saying: Make us gods that we may serve them, as the other nations also have. For this Moses by whom the wonders were done before us, is taken from us. And Aaron said unto them: Have patience, for Moses will come and bring judgement near to us, and light up a law for us." }
+      - { n: "12:3", text: "But Aaron feared, because the people was greatly strengthened, and said to them: Bring us the earrings of your wives. And the men sought every one his wife, and they gave them straightway, and they put them in the fire and they were made into a figure, and there came out a molten calf." }
+  "pseudo-philo|12:5-7":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "12:5", text: "And Moses hasted and came down and saw the calf, and he looked upon the tables and saw that they were not written: and he hasted and brake them; and his hands were opened and he became like a woman travailing of her firstborn, which when she is taken in her pangs her hands are upon her bosom, and she shall have no strength to help her to bring forth." }
+      - { n: "12:6", text: "And it came to pass after an hour he said within himself: Bitterness prevaileth not for ever, neither hath evil the dominion alway." }
+      - { n: "12:7", text: "And he arose and brake the calf and cast it into the water, and made the people drink. And it was so, if any man's will in his mind were that the calf should be made, his tongue was cut off, but if any had been constrained thereto by fear, his face shone." }
+  "pseudo-philo|12:8-10":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "12:8", text: "And then Moses went up into the mount and prayed the Lord, saying: Behold now, thou art God which hast planted this vineyard and set the roots thereof in the deep, and stretched out the shoots of it unto thy most high seat." }
+      - { n: "12:9", text: "If therefore thou have not pity upon thy vineyard, all these things are done in vain, Lord, and thou wilt have none to glorify thee. For even if thou plant another vineyard, neither will that one trust in thee, because thou didst destroy the former." }
+      - { n: "12:10", text: "And God said to him: Behold I am become merciful according to thy words." }
+  "pseudo-philo|15:1-2":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "15:1", text: "And when they had gone up and seen the land, they returned to him bringing of the fruits of the land, and troubled the heart of the people, saying: Ye will not be able to inherit the land, for it is shut up with iron bars by their mighty men." }
+      - { n: "15:2", text: "But two men out of the 12 spake not so, but said: Like as hard iron can overcome the stars, or as weapons can conquer the lightnings, or the fowls of the air put out the thunder, so can these men resist the Lord." }
+  "pseudo-philo|16:3-6":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract. Choreb is Korah."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "16:3", text: "Lo, I will command the earth, and it shall swallow up body and soul together, and their dwelling shall be in darkness and in destruction, and they shall not die but shall pine away until I remember the world and renew the earth." }
+      - { n: "16:4", text: "And Choreb sent to call his seven sons which were not of counsel with him." }
+      - { n: "16:5", text: "But they sent to him in answer saying: As the painter showeth not forth an image made by his art unless he be first instructed, so we also when we received the law of the Most Mighty which teacheth us his ways, did not enter therein save that we might walk therein." }
+      - { text: "And now if we walk in his ways we shall be his children. But if thou believe not, go thine own way. And they came not up unto him." }
+  "pseudo-philo|18:3-6":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "18:3", text: "And Balaam said: Lo, this is good in the sight of Balac, but he knoweth not that the counsel of God is not as man's counsel. And he knoweth not that the spirit which is given unto us is given for a time, and our ways are not guided except God will." }
+      - { n: "18:4", text: "And in the night God said unto him: Who are the men that are come unto thee? And Balaam said: Wherefore, Lord, dost thou tempt the race of man?" }
+      - { n: "18:6", text: "And now, behold, thou thinkest to go with these, and curse them whom I have chosen. But if thou curse them, who is he that shall bless thee?" }
+  "pseudo-philo|18:7-9":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "18:7", text: "And Balaam arose in the morning and said: Go your way, for God will not have me to come with you." }
+      - { n: "18:8", text: "And God said to him: Go with them, and thy journey shall be an offence, and Balac himself shall go unto destruction. And he arose and went with them." }
+      - { n: "18:9", text: "And his she-ass came by the way of the desert and saw the angel, and he opened the eyes of Balaam and he saw the angel and worshipped him on the earth. And the angel said to him: Haste and go on, for what thou sayest shall come to pass with him." }
+  "pseudo-philo|18:10-12":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "18:10", text: "And when he had seen a part of the people, the spirit of God abode not in him, and he took up his parable and said:" }
+      - { text: "It is easier to take away the foundations and all the topmost part of them, and to quench the light of the sun and darken the shining of the moon, than for him who will to root up the planting of the Most Mighty or spoil his vineyard." }
+      - { n: "18:11", text: "I am restrained in the speech of my voice and I cannot express that which I see with mine eyes, for but a little is left to me of the holy spirit which abideth in me, since I know that in that I was persuaded of Balac I have lost the days of my life:" }
+      - { n: "18:12", text: "But I shall gnash my teeth because I was deceived and did transgress that which was said to me in the night. Yet my prophecy shall remain manifest, and my words shall live, and the wise and prudent shall remember my words, for when I cursed I perished, and though I blessed I was not blessed." }
+  "pseudo-philo|18:13-14":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "18:13", text: "Then Balaam said unto him: Come and let us advise what thou shalt do to them. Choose out the most comely women that are among you and that are in Midian and set them before them naked, and adorned with gold and jewels." }
+      - { n: "18:14", text: "And so saying Balaam turned away and returned to his place. And thereafter the people were led astray after the daughters of Moab, for Balac did all that Balaam had showed him." }
+  "hammurabi-laws|250-252":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { n: "250", text: "If a wild bull in his charge has gored a man and caused him to die, that case has no remedy." }
+      - { n: "251", text: "If the ox has pushed a man, by pushing has made known his vice, and he has not blunted his horn, has not shut up his ox, and that ox has gored a man of gentle birth and caused him to die, he shall pay half a mina of silver." }
+      - { n: "252", text: "If a gentleman's servant, he shall pay one-third of a mina of silver." }
+  "hammurabi-laws|37":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { n: "37", text: "If a man has bought the field, garden, or house of a ganger, a constable, or a tributary, his tablet shall be broken and he shall be deprived of his money. The field, garden, or house he shall return to its owner." }
+  "epistle-of-barnabas|4":
+    edition: "Translation: Ante-Nicene Fathers, vol. 1, 1885 (public domain). A short extract."
+    link: "https://www.ccel.org/ccel/schaff/anf01.vi.ii.iv.html"
+    lines:
+      - { n: "4", text: "… not to be like some, adding largely to your sins, and saying, “The covenant is both theirs and ours.” But they thus finally lost it, after Moses had already received it." }
+      - { text: "And Moses understood, and cast the two tables out of his hands; and their covenant was broken, in order that the covenant of the beloved Jesus might be sealed upon our heart, in the hope which flows from believing in Him." }
+  "epistle-of-barnabas|12":
+    edition: "Translation: Ante-Nicene Fathers, vol. 1, 1885 (public domain). A short extract."
+    link: "https://www.ccel.org/ccel/schaff/anf01.vi.ii.xii.html"
+    lines:
+      - { n: "12", text: "For since transgression was committed by Eve through means of the serpent, [the Lord] brought it to pass that every [kind of] serpents bit them, and they died." }
+      - { text: "Moreover Moses, when he commanded, “Ye shall not have any graven or molten [image] for your God,” did so that he might reveal a type of Jesus. Moses then makes a brazen serpent, and places it upon a beam, and by proclamation assembles the people." }
+      - { text: "And Moses spake unto them, saying, “When any one of you is bitten, let him come to the serpent placed on the pole; and let him hope and believe, that even though dead, it is able to give him life, and immediately he shall be restored.”" }
+  "egeria|the valley below Sinai":
+    edition: "Translation: M. L. McClure and C. L. Feltoe, 1919 (public domain). A short extract."
+    link: "https://www.ccel.org/m/mcclure/etheria/etheria.htm"
+    lines:
+      - { text: "Now this is the great and flat valley wherein the children of Israel waited during those days when holy Moses went up into the mount of the Lord and remained there forty days and forty nights." }
+      - { text: "This moreover is the valley in which that calf was made, and the spot is shown to this day, for a great stone stands fixed there on the very site." }
+      - { text: "This also is the same valley at the head of which is the place where, while holy Moses was feeding his father-in-law's flocks, God spake to him twice out of the burning bush." }
+  "numbers-rabbah|18:3":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Bamidbar_Rabbah.18.3"
+    lines:
+      - { n: "18:3", text: "Koraḥ interrupted and said to Moses: ‘A garment that is crafted completely of sky blue wool, would it be exempt from tzitzit?’ He said to him: ‘It is obligated in tzitzit.’ Koraḥ said to him: ‘A garment that is crafted completely of sky blue wool does not exempt itself, but four threads exempt it? A house that is filled with Torah scrolls, would it be exempt from mezuza?’ He said to him: ‘It is obligated in mezuza.’" }
+      - { text: "He said to him: ‘The whole Torah in its entirety, which consists of two hundred and seventy-five paragraphs, does not exempt the house, but one paragraph that is in the mezuza exempts the house?’ He said to him: ‘You were not commanded these matters, but rather, you are fabricating them from your heart.’" }
+  "numbers-rabbah|19:9":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Bamidbar_Rabbah.19.9"
+    lines:
+      - { n: "19:9", text: "They began to say, ‘Moses knows the nature of the rock; if he seeks to [perform a miracle] let him cause water to flow from this one.’" }
+      - { text: "He screamed at them: “Listen now, hamorim” (Numbers 20:10). Hamorim has several interpretations: Hamorim – defiant ones; hamorim – fools, as in the cities of the sea, they call fools morim; hamorim – who teach their teachers." }
+      - { text: "“Moses raised his hand, and he struck the rock” – he struck it once, the rock began dripping scant water. They said to him: Son of Amram, this is water for nursing babies or those just weaned. He immediately grew impatient with them and struck it twice." }
+      - { text: "So too said Moses our teacher: ‘I became impatient; what sin did Aaron commit?’" }
+  "numbers-rabbah|19:12":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Bamidbar_Rabbah.19.12"
+    lines:
+      - { n: "19:12", text: "So too, Moses our teacher said: ‘You decreed upon me that I will die in the wilderness with this generation that angered You. Now they will say throughout the generations that I am like them. Let it be written in my regard for what I was punished.’ That is why He wrote: “Because you did not have faith.”" }
+  "numbers-rabbah|20:14":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Bamidbar_Rabbah.20.14"
+    lines:
+      - { n: "20:14", text: "“Had there been a sword in my hand” – this is analogous to a doctor who comes to cure one bitten by a snake with his tongue. On the way, he saw a certain gecko and began seeking a rod to kill it. They said to him: ‘This one you are unable to overcome, how did you come to cure one bitten by a snake with your tongue?’" }
+      - { text: "So, the donkey said to Bilam: ‘You are unable to kill me unless you have a sword in your hand. How do you seek to uproot an entire nation?’ He was silent and did not find an answer." }
+  "jerusalem-talmud|Sanhedrin 9:7":
+    edition: "Translation: Heinrich W. Guggenheimer (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.9.7.4"
+    lines:
+      - { text: "It was stated: not with the agreement of the Sages. Would Phineas act against the Sages? Rebbi Jehudah bar Pazi said, they wanted to excommunicate him had not the Holy Spirit jumped on him and declared that an eternal covenant of priesthood shall be for him and his descendants after him." }
+  "ramban|Exodus 32:1":
+    edition: "Translation: Charles B. Chavel, 1971–1976 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Ramban_on_Exodus.32.1"
+    lines:
+      - { n: "32:1", text: "Instead, they wanted another Moses, saying: “Moses, the man who showed us the way from Egypt until now, … he is now lost to us; let us make ourselves another Moses who will show us the way at the commandment of the Eternal by his hand.”" }
+      - { text: "For as soon as the people saw Moses, they immediately left the calf and rejected it, and they allowed him to burn it and scatter its powder upon the water, and no one quarrelled with him at all." }
+  "ramban|Numbers 20:8":
+    edition: "Translation: Charles B. Chavel, 1971–1976 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Ramban_on_Numbers.20.8"
+    lines:
+      - { text: "Now Rabbeinu Rabbi Moshe [ben Maimon] … explained “that the sin of Moses our teacher, of blessed memory, consisted of tending towards anger, when he said, Hear now ye rebels.”" }
+      - { text: "He has added vanity upon vanities! For Scripture says ye trespassed against Me, meaning that they transgressed His command." }
+      - { text: "The most likely explanation amongst all those that have been said about this matter … is that of Rabbeinu Chananel, who wrote that the sin consisted of their saying, are ‘we’ to bring you forth water out of this rock? They should [not have said “are we”, but] “shall the Eternal bring you forth water?”" }
+  "deir-alla-inscription|the vision":
+    edition: "Translation: Baruch A. Levine, 2003, at Livius.org. A short extract; [ ] marks broken plaster."
+    link: "https://www.livius.org/sources/content/deir-alla-inscription/"
+    lines:
+      - { n: "1", text: "The misfortunes of the Book of Balaam, son of Beor. A divine seer was he." }
+      - { n: "2", text: "The gods came to him at night. And he beheld a vision in accordance with El's utterance." }
+      - { n: "5", text: "Balaam arose on the morrow; … And for two days he fasted, and wept bitterly." }
+      - { n: "8", text: "“The Shaddai gods have established a council, And they have said to [the goddess] Shagar: ‘Sew up, close up the heavens with dense cloud, That darkness exist there, not brilliance.’”" }
+  "ibn-kathir|on Q 20:95-98":
+    note: "Reports what earlier teachers said about al-Samiri: that he came from a people who worshipped cows, and that the handful was dust from the hoofprint of the angel Gabriel’s horse. “Touch me not” is explained as his punishment: he will touch nobody, and nobody will touch him."
+    link: "https://quran.com/20:95/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 28:76":
+    note: "Reports that many early teachers called Qarun a cousin of Moses, and that the keys to his treasure were made of leather and carried on sixty mules."
+    link: "https://quran.com/28:76/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 7:175":
+    note: "Reports that many early teachers took the man in this verse to be Bal‘am son of Ba‘ura. Others named different men. Also tells how his donkey sat down on the way and he beat it, and how his tongue hung out like a dog’s."
+    link: "https://quran.com/7:175/tafsirs/en-tafisr-ibn-kathir"
+  "thetorah|Korah, Datan and Abiram":
+    note: "Prints Numbers 16 with the two stories marked: Datan and Abiram in one, and Korah, the Levites and the 250 men in the other. Explains that a later editor joined them."
+    link: "https://www.thetorah.com/article/korah-and-the-documentary-hypothesis"
+  "thetorah|The Ritual Violation that Bars Moses and Aaron":
+    note: "Marvin Sweeney lists the usual answers to what Moses did wrong. Explains Jacob Milgrom’s view that by speaking before he struck, Moses made the miracle look like his own magic."
+    link: "https://www.thetorah.com/article/the-ritual-violation-that-bars-moses-and-aaron-from-entering-the-land"
+  "thetorah|Moses’ Shining or Horned Face?":
+    note: "Explains the rare Hebrew verb qaran, from the word for “horn,” and how the ancient translators read it. Says that gods in the ancient Near East were often shown with horns, and that horned pictures of Moses are first known from England in the 11th century."
+    link: "https://www.thetorah.com/article/moses-shining-or-horned-face"
+  "cojs|Silver Calf":
+    note: "Describes the small calf found at Ashkelon in 1990, in a shrine-shaped pot. It dates from about 1600 to 1550 BCE, and is linked with the worship of El or Baal."
+    link: "https://cojs.org/?p=7646"
+  "jewish-virtual-library|Timna":
+    note: "Says that people from Midian turned an Egyptian temple at the Timna copper mines into a shrine with a tent, and that a copper snake with a gilded head was found in it."
+    link: "https://www.jewishvirtuallibrary.org/timna"
+  "wikipedia|Mount Sinai (Bible)":
+    note: "Says that the mountain of the Bible has never been located with certainty, and lists about ten suggestions, in the Sinai peninsula, the Negev, Jordan and Arabia."
+    link: "https://en.wikipedia.org/wiki/Mount_Sinai_(Bible)"
+  "wikipedia|Ten Commandments":
+    note: "Sets out how Jews, Catholics, Lutherans, Orthodox Christians and other Protestants number the commandments."
+    link: "https://en.wikipedia.org/wiki/Ten_Commandments"
+  "wikipedia|Suzerainty treaty":
+    note: "Describes the usual form of a treaty between a great king and a smaller one: who the king is, what he has done, what is demanded, where the text is kept, who the witnesses are, and blessings and curses. Names George Mendenhall as a scholar who compared it with the covenant."
+    link: "https://en.wikipedia.org/wiki/Suzerainty"
+  "wikipedia|Bull Site":
+    note: "Describes an open-air shrine in the hills of the north, from the 12th century BCE. A bronze bull, 17.5 centimeters long, was found there in 1977. Scholars do not agree on which god it stood for, or on who worshipped there."
+    link: "https://en.wikipedia.org/wiki/Bull_Site"
+  "wikipedia|Golden calf":
+    note: "Sets out the views of modern scholars: that the calf may have been meant as the seat of Israel’s God, and that the story is linked with King Jeroboam’s two calves."
+    link: "https://en.wikipedia.org/wiki/Golden_calf"
+  "wikipedia|Moses (Michelangelo)":
+    note: "Says that Michelangelo made the statue in about 1513 to 1515 for the tomb of Pope Julius II, and that the horns come from the Latin Bible."
+    link: "https://en.wikipedia.org/wiki/Moses_(Michelangelo)"
+  "wikipedia|Horns of Moses":
+    note: "Follows the horns from the Latin Bible into art, and says that some pictures of them helped to spread hatred of Jews."
+    link: "https://en.wikipedia.org/wiki/Horns_of_Moses"
+  "wikipedia|Kadesh (biblical)":
+    note: "Describes the digs at Ain el-Qudeirat, the spring that most scholars take to be Kadesh. The forts there were built from the 10th century BCE on. A few pieces of pottery go back to the early 12th century. None were known from the 13th."
+    link: "https://en.wikipedia.org/wiki/Kadesh_(biblical)"
+  "wikipedia|Nehushtan":
+    note: "Says that bronze snakes have been found in several Canaanite cities, among them Megiddo, Gezer and Hazor."
+    link: "https://en.wikipedia.org/wiki/Nehushtan"
+  "josephus-antiquities|3.5.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.5.5", text: "The first commandment teaches us that there is but one God, and that we ought to worship him only. The second commands us not to make the image of any living creature to worship it. The third, that we must not swear by God in a false matter. The fourth, that we must keep the seventh day, by resting from all sorts of work. The fifth, that we must honor our parents. The sixth that we must abstain from murder. The seventh that we must not commit adultery. The eighth, that we must not be guilty of theft. The ninth, that we must not bear false witness. The tenth, that we must not admit of the desire of any thing that is another's." }
+  "josephus-antiquities|3.5.6":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.5.6", text: "Now when the multitude had heard God himself giving those precepts which Moses had discoursed of, they rejoiced at what was said; and the congregation was dissolved: but on the following days they came to his tent, and desired him to bring them, besides, other laws from God. Accordingly he appointed such laws, and afterwards informed them in what manner they should act in all cases; which laws I shall make mention of in their proper time; but I shall reserve most of those laws for another work, and make there a distinct explication of them." }
+  "josephus-antiquities|1.0.3":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "1.0.3", text: "I shall accurately describe what is contained in our records, in the order of time that belongs to them; for I have already promised so to do throughout this undertaking; and this without adding any thing to what is therein contained, or taking away any thing therefrom." }
+  "against-apion|2.80":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2849"
+    lines:
+      - { n: "2.80", text: "Apion hath the impudence to pretend that, \"the Jews placed an ass's head in their holy place;\" and he affirms that this was discovered when Antiochus Epiphanes spoiled our temple, and found that ass's head there made of gold, and worth a great deal of money." }
+  "justin-trypho|19":
+    edition: "Translation: Ante-Nicene Fathers, vol. 1, 1885 (public domain). A short extract."
+    link: "https://www.ccel.org/ccel/schaff/anf01.viii.iv.xix.html"
+    lines:
+      - { n: "19", text: "… until Moses, under whom your nation appeared unrighteous and ungrateful to God, making a calf in the wilderness: wherefore God, accommodating Himself to that nation, enjoined them also to offer sacrifices, as if to His name, in order that you might not serve idols." }
+      - { text: "And you were commanded to keep Sabbaths, that you might retain the memorial of God." }
+  "wikipedia|Ecclesia and Synagoga":
+    note: "Describes the pair of women in medieval Christian art: the Church with a crown, and the Synagogue blindfolded and drooping. Says that the blindfold stood for the refusal of Jews to see the Christian message."
+    link: "https://en.wikipedia.org/wiki/Ecclesia_and_Synagoga"
+  "wikipedia|Saint Catherine’s Monastery":
+    note: "Says that the emperor Justinian had the monastery built around what was believed to be the burning bush, and that a bush there is still shown."
+    link: "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+  "josephus-antiquities|3.14.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.14.1", text: "When Moses had led the Hebrews away from thence to a place called Paran, which was near to the borders of the Canaanites, and a place difficult to be continued in, he gathered the multitude together to a congregation; and standing in the midst of them, he said, \"Of the two things that God determined to bestow upon us, liberty, and the possession of a Happy Country, the one of them ye already are partakers of, by the gift of God, and the other you will quickly obtain; for we now have our abode near the borders of the Canaanites, and nothing can hinder the acquisition of it, when we now at last are fallen upon it: I say, not only no king nor city, but neither the whole race of mankind, if they were all gathered together, could do it. Let us therefore prepare ourselves for the work, for the Canaanites will not resign up their land to us without fighting, but it must be wrested from them by great struggles in war. Let us then send spies, who may take a view of the goodness of the land, and what strength it is of; but, above all things, let us be of one mind, and let us honor God, who above all is our helper and assister.\"" }
+  "josephus-antiquities|3.15.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "3.15.1", text: "Moses came now boldly to the multitude, and informed them that God was moved at their abuse of him, and would inflict punishment upon them, not indeed such as they deserved for their sins, but such as parents inflict on their children, in order to their correction. For, he said, that when he was in the tabernacle, and was bewailing with ears that destruction which was coming upon them God put him in mind what things he had done for them, and what benefits they had received from him, and yet how ungrateful they had been to him that just now they had been induced, through the timorousness of the spies, to think that their words were truer than his own promise to them; and that on this account, though he would not indeed destroy them all, nor utterly exterminate their nation, which he had honored more than any other part of mankind, yet he would not permit them to take possession of the land of Canaan, nor enjoy its happiness; but would make them wander in the wilderness, and live without a fixed habitation, and without a city, for forty years together, as a punishment for this their transgression; but that he had promised to give that land to our children, and that he would make them the possessors of those good things which, by your ungoverned passions, you have deprived yourselves of." }
+  "josephus-antiquities|4.6.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.6.2", text: "When Balak, the king of the Moabites, who had from his ancestors a friendship and league with the Midianites, saw how great the Israelites were grown, he was much affrighted on account of his own and his kingdom's danger; for he was not acquainted with this, that the Hebrews would not meddle with any other country, but were to be contented with the possession of the land of Canaan, God having forbidden them to go any farther So he, with more haste than wisdom, resolved to make an attempt upon them by words; but he did not judge it prudent to fight against them, after they had such prosperous successes, and even became out of ill successes more happy than before, but he thought to hinder them, if he could, from growing greater, and so he resolved to send ambassadors to the Midianites about them. Now these Midianites knowing there was one Balaam, who lived by Euphrates, and was the greatest of the prophets at that time, and one that was in friendship with them, sent some of their honorable princes along with the ambassadors of Balak, to entreat the prophet to come to them, that he might imprecate curses to the destruction of the Israelites. So Balaam received the ambassadors, and treated them very kindly; and when he had supped, he inquired what was God's will, and what this matter was for which the Midianites entreated him to come to them. But when God opposed his going, he came to the ambassadors, and told them that he was himself very willing and desirous to comply with their request, but informed them that God was opposite to his intentions, even that God who had raised him to great reputation on account of the truth of his predictions; for that this army, which they entreated him to come and curse, was in the favor of God; on which account he advised them to go home again, and not to persist in their enmity against the Israelites; and when he had given them that answer, he dismissed the ambassadors." }
+  "josephus-antiquities|4.6.11":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.6.11", text: "But Zimri arose up after him, and said, \"Yes, indeed, Moses, thou art at liberty to make use of such laws as thou art so fond of, and hast, by accustoming thyself to them, made them firm; otherwise, if things had not been thus, thou hadst often been punished before now, and hadst known that the Hebrews are not easily put upon; but thou shalt not have me one of thy followers in thy tyrannical commands, for thou dost nothing else hitherto, but, under pretense of laws, and of God, wickedly impose on us slavery, and gain dominion to thyself, while thou deprivest us of the sweetness of life, which consists in acting according to our own wills, and is the right of free-men, and of those that have no lord over them. Nay, indeed, this man is harder upon the Hebrews then were the Egyptians themselves, as pretending to punish, according to his laws, every one's acting what is most agreeable to himself; but thou thyself better deservest to suffer punishment, who presumest to abolish what every one acknowledges to be what is good for him, and aimest to make thy single opinion to have more force than that of all the rest; and what I now do, and think to be right, I shall not hereafter deny to be according to my own sentiments. I have married, as thou sayest rightly, a strange woman, and thou hearest what I do from myself as from one that is free, for truly I did not intend to conceal myself. I also own that I sacrificed to those gods to whom you do not think it fit to sacrifice; and I think it right to come at truth by inquiring of many people, and not like one that lives under tyranny, to suffer the whole hope of my life to depend upon one man; nor shall any one find cause to rejoice who declares himself to have more authority over my actions than myself.\"" }
+  "josephus-antiquities|4.6.12":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.6.12", text: "Now when Zimri had said these things, about what he and some others had wickedly done, the people held their peace, both out of fear of what might come upon them, and because they saw that their legislator was not willing to bring his insolence before the public any further, or openly to contend with him; for he avoided that, lest many should imitate the impudence of his language, and thereby disturb the multitude. Upon this the assembly was dissolved. However, the mischievous attempt had proceeded further, if Zimri had not been first slain, which came to pass on the following occasion:—Phineas, a man in other respects better than the rest of the young men, and also one that surpassed his contemporaries in the dignity of his father, [for he was the son of Eleazar the high priest, and the grandson of [Aaron] Moses's brother,] who was greatly troubled at what was done by Zimri, he resolved in earnest to inflict punishment on him, before his unworthy behavior should grow stronger by impunity, and in order to prevent this transgression from proceeding further, which would happen if the ringleaders were not punished. He was of so great magnanimity, both in strength of mind and body, that when he undertook any very dangerous attempt, he did not leave it off till he overcame it, and got an entire victory. So he came into Zimri's tent, and slew him with his javelin, and with it he slew Cozbi also, Upon which all those young men that had a regard to virtue, and aimed to do a glorious action, imitated Phineas's boldness, and slew those that were found to be guilty of the same crime with Zimri. Accordingly many of those that had transgressed perished by the magnanimous valor of these young men; and the rest all perished by a plague, which distemper God himself inflicted upon them; so that all those their kindred, who, instead of hindering them from such wicked actions, as they ought to have done, had persuaded them to go on, were esteemed by God as partners in their wickedness, and died. Accordingly there perished out of the army no fewer than fourteen [twenty-four] thousand at this time." }
+  "pseudo-philo|10:7":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "10:7", text: "But as for his own people, he led them forth into the wilderness: forty years did he rain bread from heaven for them, and he brought them quails from the sea, and a well of water following them." }
+  "pseudo-philo|20:8":
+    edition: "Translation: M. R. James, 1917 (public domain). A short extract. Maria is Miriam."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "20:8", text: "And these are the three things which God gave his people for the sake of three persons, that is, the well of the water of Mara for Maria's sake, and the pillar of cloud for Aaron's sake, and the manna for the sake of Moses. And when these three came to an end, those three gifts were taken away from them." }
+  "sinuhe|a goodly land":
+    edition: "Translation: W. M. Flinders Petrie, Egyptian Tales, 1895 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/7386"
+    lines:
+      - { text: "It is a goodly land, Iaa is its name. There are figs and grapes; there is wine commoner than water; abundant is the honey, many are its olives; and all fruits are upon its trees; there is barley and wheat, and cattle of kinds without end." }
+  "mesha-stele|forty years":
+    edition: "Translation as printed on Wikipedia. A short extract."
+    link: "https://en.wikipedia.org/wiki/Mesha_Stele"
+    lines:
+      - { text: "Now Omri took the land of Madeba, and occupied it in his day, and in the days of his son, forty years. And Chemosh had mercy on it in my time." }
+  "kubban-stela|§§286–292":
+    edition: "Translation: James Henry Breasted, Ancient Records of Egypt, volume 3, 1906 (public domain). A short extract."
+    link: "https://archive.org/details/ancient-records-of-egypt-vol-3-breasted"
+    lines:
+      - { n: "286", text: "If a few of the caravaneers of the gold-washing went thither, it was only half of them that arrived there, (for) they died of thirst on the road, together with the asses which they drove before them." }
+      - { n: "288", text: "If thou sayest to the water: ‘Come upon the mountain,’ the flood comes forth quickly after thy word." }
+      - { n: "292", text: "That which thy majesty spake with his own mouth has come to pass; the water has come forth from it at 12 cubits." }
+  "wikipedia|Ma Tovu":
+    note: "Describes the prayer that religious Jews say on entering a synagogue. It begins with Balaam’s words in Numbers 24:5, and is the only common Jewish prayer written by someone who was not a Jew. The rest comes from the Psalms."
+    link: "https://en.wikipedia.org/wiki/Ma_Tovu"
+  "wikipedia|Sistine Chapel ceiling":
+    note: "Describes the four corner scenes that Michelangelo painted, each about Israel being saved. One is the bronze snake, crowded with people who struggle with the snakes or turn to the one that will heal them."
+    link: "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"
+  "wikipedia|Lake Moeris":
+    note: "Says that what is left of an ancient lake southwest of Cairo is now a very salty lake called Lake Qarun, in Arabic Birket Qarun."
+    link: "https://en.wikipedia.org/wiki/Lake_Moeris"
+  "wikipedia|Korahites":
+    note: "Says that a piece of pottery with writing from the 700s BCE was found at Tel Arad in the 1960s. It lists several families, and one is “the sons of Korah.”"
+    link: "https://en.wikipedia.org/wiki/Korahites"

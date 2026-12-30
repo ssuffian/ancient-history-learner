@@ -27,6 +27,7 @@ export const NEW_TESTAMENT: Record<string, string> = {
   acts: "Acts", romans: "Romans", revelation: "Revelation", "1-maccabees": "1 Maccabees",
   sirach: "Sirach",
   "2-maccabees": "2 Maccabees", philippians: "Philippians", colossians: "Colossians",
+  "2corinthians": "2 Corinthians", "wisdom-of-solomon": "Wisdom of Solomon",
 };
 const TALMUD = "talmud-bavli";
 
@@ -40,15 +41,18 @@ const verses = (locus: string) => /(\d+):(\d+)(?:-(\d+))?$/.exec(locus);
  */
 const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   gen: [[31, 55, 55, 32, -54], [32, 1, 32, 32, 1]],
-  exod: [[8, 1, 4, 7, 25], [8, 5, 32, 8, -4], [22, 1, 1, 21, 36], [22, 2, 31, 22, -1]],
+  exod: [[8, 1, 4, 7, 25], [8, 5, 32, 8, -4], [22, 1, 1, 21, 36], [22, 2, 31, 22, -1],
+    // The Hebrew has the commandments on murder, adultery, theft and false witness in one verse.
+    [20, 14, 14, 20, -1], [20, 15, 15, 20, -2], [20, 16, 26, 20, -3]],
   lev: [[6, 1, 7, 5, 19], [6, 8, 30, 6, -7]],
   num: [[16, 36, 50, 17, -35], [17, 1, 13, 17, 15], [29, 40, 40, 30, -39], [30, 1, 16, 30, 1]],
   hosea: [[1, 10, 11, 2, -9], [2, 1, 23, 2, 2], [11, 12, 12, 12, -11], [12, 1, 14, 12, 1], [13, 16, 16, 14, -15], [14, 1, 9, 14, 1]],
-  deut: [[12, 32, 32, 13, -31], [13, 1, 18, 13, 1], [22, 30, 30, 23, -29], [23, 1, 25, 23, 1], [29, 1, 1, 28, 68], [29, 2, 29, 29, -1]],
+  deut: [[12, 32, 32, 13, -31], [13, 1, 18, 13, 1], [22, 30, 30, 23, -29], [23, 1, 25, 23, 1], [29, 1, 1, 28, 68], [29, 2, 29, 29, -1],
+    [5, 18, 18, 5, -1], [5, 19, 19, 5, -2], [5, 20, 33, 5, -3]],
   "1sam": [[21, 1, 15, 21, 1], [23, 29, 29, 24, -28], [24, 1, 22, 24, 1]],
   "2sam": [[18, 33, 33, 19, -32], [19, 1, 43, 19, 1]],
   // Verse 0 is the heading, which the Hebrew counts as a verse.
-  ps: [[34, 0, 22, 34, 1], [52, 0, 9, 52, 2], [59, 0, 17, 59, 1]],
+  ps: [[34, 0, 22, 34, 1], [42, 0, 11, 42, 1], [52, 0, 9, 52, 2], [59, 0, 17, 59, 1]],
   isa: [[9, 1, 1, 8, 22], [9, 2, 21, 9, -1]],
   jer: [[9, 1, 1, 8, 22], [9, 2, 26, 9, -1]],
   dan: [[4, 1, 3, 3, 30], [4, 4, 37, 4, -3], [5, 31, 31, 6, -30], [6, 1, 28, 6, 1]],
@@ -191,6 +195,7 @@ const SHORT: Record<string, string> = {
   "judaea-capta": "“Judea captured” coins", "ameling-2018": "Ameling, review of Zollschan’s Rome and Judaea", "lendering-siege": "Lendering, on the destruction of Jerusalem", "iaa-2011": "Israel Antiquities Authority, 2011",
   "wikipedia": "Wikipedia:", "pilate-stone": "Pilate Stone",
   "cassius-dio": "Cassius Dio, Roman History", "arch-of-titus": "Arch of Titus",
+  "epistle-of-barnabas": "Epistle of Barnabas", egeria: "Egeria’s journey,", "deir-alla-inscription": "Deir Alla inscription,", ramban: "Nachmanides on", "kubban-stela": "Kubban Stela,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

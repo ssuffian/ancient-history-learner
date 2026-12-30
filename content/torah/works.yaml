@@ -500,3 +500,27 @@
     - "A history of Rome in eighty books, written in Greek. It begins with the city’s legends and ends in Dio’s own lifetime."
     - "Many of the books are lost. For the siege of Jerusalem we have only a shorter version, made about eight hundred years later."
   cites: ["cassius-dio|65.7"]
+- id: "deir-alla-balaam"
+  name: "The Balaam text from Deir Alla"
+  who: "An unknown writer east of the Jordan River"
+  when: "About 800 BCE"
+  about:
+    - "Words written in black and red ink on a plastered wall, in today’s Jordan. The building fell down, and the plaster broke into more than a hundred pieces. They were found in 1967."
+    - "It tells of a man who sees the gods at night. His name is Balaam, son of Beor, the same as in the Torah. Israel is not mentioned in the parts that can be read."
+  cites: ["deir-alla-inscription|the vision"]
+- id: "barnabas-letter"
+  name: "The Epistle of Barnabas"
+  who: "An unknown Christian writer"
+  when: "Between about 70 and 135 CE"
+  about:
+    - "A Christian letter that reads the Hebrew Bible as a set of hidden signs about Jesus. It is not in the Bible, though some early Christians read it with respect."
+    - "It argues that the Jews lost God’s covenant at Mount Sinai. Paul had said the opposite. Many churches today reject the idea."
+  cites: ["epistle-of-barnabas|4", "romans|Rom 11:28-29", "nostra-aetate|4"]
+- id: "egeria-journey"
+  name: "The journey of Egeria"
+  who: "Egeria, a Christian woman from western Europe"
+  when: "In the 380s CE"
+  about:
+    - "Egeria traveled for years to see the places in the Bible, and wrote home to the women of her community. Only the middle of her letter is left."
+    - "She climbed Mount Sinai with monks as guides. She is one of the first people to describe the mountain that is still shown to visitors."
+  cites: ["egeria|the valley below Sinai"]

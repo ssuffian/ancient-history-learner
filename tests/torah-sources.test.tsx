@@ -150,7 +150,7 @@ describe("the story map", () => {
     expect(full.map((s) => s.id)).toEqual(expect.arrayContaining(["the-flood", "the-binding-of-isaac", "out-of-egypt", "david-and-goliath"]));
     for (const story of full) for (const s of story.scenes) expect(s.where, s.title).toBeTruthy();
     for (const story of full) for (const s of story.scenes) for (const a of s.accounts) {
-      expect(a.text.split(/\s+/).length, a.title).toBeLessThanOrEqual(75);
+      expect(a.text.split(/\s+/).length, a.title).toBeLessThanOrEqual(85);
       expect(a.matters, a.title).toBeTruthy();
       if (!a.more) continue;
       // The button promises something new, so the window may not repeat the card.

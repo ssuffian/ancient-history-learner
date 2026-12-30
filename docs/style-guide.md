@@ -46,7 +46,7 @@ Say who or what something is in the same sentence where it first appears.
 |---|---|---|
 | `line` | The whole story in one sentence | up to 25 words |
 | scene `text` | What the Bible says happens. No opinions, no scholars | 40–85 words |
-| account `text` | What one teller says at this step | 30–75 words |
+| account `text` | What one teller says at this step, and who that teller is | 30–85 words |
 | `matters` | What that telling changes, and why someone wanted it | 1–4 sentences |
 | `more` | Something **new**: a detail, a quotation, a discovery | 1–3 short paragraphs |
 | `brief` | One line for a teller with little to say here | 1–2 sentences |

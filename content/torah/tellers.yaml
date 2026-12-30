@@ -1,36 +1,36 @@
 - voice: torah
   texts: "Genesis, Exodus, Leviticus, Numbers and Deuteronomy, in Hebrew."
-  when: "By tradition, written by Moses. Most scholars think it was put together from older sources between about the 9th and 5th centuries BCE."
+  when: "By tradition, written by Moses. Most scholars think it was put together from older sources between about 900 and 400 BCE."
   cares: "How one family became a people, what God promised them, and what they promised back."
-  watch: "It is the base of this site. The stories are told here as the text tells them, without deciding whether they happened."
+  watch: "The other tellers all start from it. The stories are told here as the text tells them, without deciding whether they happened."
   cites: ["deut|Deut 31:9", friedman-1987]
 - voice: jewish
   texts: "The Mishnah, the Talmud, collections of midrash such as Genesis Rabbah, and commentators such as Rashi."
-  when: "Mishnah about 200 CE; Talmud about 500 to 600 CE; Rashi in the 11th century."
+  when: "Mishnah about 200 CE; Talmud about 500 to 600 CE; Rashi in the 1000s CE."
   cares: "The gaps. Rabbis ask why a word is there, what was left out, and what it asks of a reader today."
   watch: "Rabbis disagree often and on purpose. “The Jewish view” on this site is usually one well-known view among several."
   cites: ["talmud-bavli|Sanhedrin 108a", "talmud-bavli|Bava Batra 14b"]
 - voice: christian
   texts: "The New Testament. Christians also keep the Torah, as the start of the Old Testament."
-  when: "About 50 to 110 CE."
+  when: "About 50 to 120 CE."
   cares: "How the old stories point toward Jesus, and what they say about faith."
   watch: "The Torah is Christian scripture too. This voice covers what Christian readers add to it."
   cites: ["hebrews|Heb 11:7", "1corinthians|1 Cor 10:1-4"]
 - voice: islamic
   texts: "The Qur’an, reports of the Prophet’s sayings, and commentators such as al-Tabari and Ibn Kathir."
-  when: "Qur’an in the 7th century CE; al-Tabari died in 923, Ibn Kathir in 1373."
+  when: "Qur’an in the 600s CE; al-Tabari died in 923, Ibn Kathir in 1373."
   cares: "Prophets who call their people back to one God. Stories are often told in parts, for their lesson."
   watch: "For Muslims the Qur’an is not a retelling of the Bible. It is God’s own speech, confirming and correcting what came before."
   cites: ["quran|Q 5:48", "quran|Q 12:3"]
 - voice: neighbors
   texts: "Clay tablets and stone monuments from Mesopotamia, Canaan, Egypt and Moab."
-  when: "From about the 17th century BCE to the 7th. Many are older than any surviving copy of the Torah."
+  when: "From about the 1600s BCE to the 600s BCE. Many are older than any surviving copy of the Torah."
   cares: "Their own gods and kings. Israel is rarely mentioned."
   watch: "A similar story does not prove copying, and a royal monument is not neutral."
   cites: ["atrahasis|Tablet III", merneptah-stele, mesha-stele]
 - voice: scholars
   texts: "Archaeology, the study of ancient languages, and close comparison of texts."
-  when: "Mostly since the 19th century, and still changing."
+  when: "Mostly since the 1800s, and still changing."
   cares: "What can be shown: who wrote a text, when, and what the ground confirms."
   watch: "Finding no evidence is not the same as proving something did not happen. Scholars disagree, and the site says where."
   cites: [friedman-1987, finkelstein-silberman-2001, kitchen-2003]

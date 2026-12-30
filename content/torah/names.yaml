@@ -21,7 +21,7 @@
   torah: { text: "His father hopes he will bring comfort from hard work. The sound of the name fits a different word, “rest.”", cites: ["gen|Gen 5:29"] }
   forms:
     - { voice: islamic, form: Nuh, text: "A prophet with a chapter of the Qur’an named after him.", cites: ["quran|Q 71:1-7"] }
-    - { voice: neighbors, from: Babylonia, form: "Utnapishtim, Atrahasis", text: "Not the same person, but the man with the same part in the Mesopotamian flood stories.", cites: ["gilgamesh|Tablet XI", "atrahasis|Tablet III"] }
+    - { voice: neighbors, from: Babylonia, form: "Utnapishtim, Atrahasis", text: "Not the same person. These are the men who build the boat in the flood stories of Mesopotamia, now Iraq.", cites: ["gilgamesh|Tablet XI", "atrahasis|Tablet III"] }
 - id: ishmael
   name: Ishmael
   person: ishmael
@@ -70,7 +70,7 @@
   group: explained
   hebrew: גֵּרְשֹׁם
   say: ger-SHOM
-  torah: { text: "“I have been a stranger in a strange land.” Ger is the Hebrew for a stranger or resident foreigner.", cites: ["exod|Exod 2:22"] }
+  torah: { text: "“I have been a stranger in a strange land.” Ger is the Hebrew for a foreigner who lives in the land.", cites: ["exod|Exod 2:22"] }
 - id: yhwh
   name: The LORD (YHWH)
   group: explained
@@ -105,7 +105,7 @@
   hebrew: יַעֲקֹב · יִשְׂרָאֵל
   say: yah-ah-KOV, yis-rah-EL
   torah: { text: "He is born holding his twin’s heel, and Jacob sounds like “heel.” Esau hears “cheat” in it. After a night of wrestling he is renamed Israel, “for you have striven with God.”", cites: ["gen|Gen 25:26", "gen|Gen 27:36", "gen|Gen 32:28"] }
-  scholars: { text: "Jacob fits a common ancient name type meaning “may God protect.” The “el” in Israel is a word for God, and also the name of the chief god of Canaan.", cites: [kitchen-2003, smith-2002] }
+  scholars: { text: "Jacob looks like a short form of a common ancient name that means “may God protect.” The “el” in Israel is a word for God, and also the name of the chief god of Canaan.", cites: [kitchen-2003, smith-2002] }
   forms:
     - { voice: islamic, form: Yaqub, text: "A prophet, who asks his sons on his deathbed whom they will worship.", cites: ["quran|Q 2:133"] }
 - id: joshua
@@ -143,7 +143,7 @@
   group: places
   hebrew: יהוה יִרְאֶה
   say: Adonai yir-EH
-  torah: { text: "Abraham’s name for the place of the Binding. It answers Isaac’s question, because he had said God would “see to” the lamb.", cites: ["gen|Gen 22:8", "gen|Gen 22:14"] }
+  torah: { text: "Abraham’s name for the place where he almost sacrifices his son Isaac. On the way, Isaac asks where the lamb is, and Abraham says that God will “see to” it.", cites: ["gen|Gen 22:8", "gen|Gen 22:14"] }
 - id: bethel
   name: Bethel
   group: places
@@ -164,7 +164,7 @@
   hebrew: שְׁמוּאֵל
   say: shmoo-EL
   torah: { text: "Hannah names him because “I asked the LORD for him.”", cites: ["1sam|1 Sam 1:20"] }
-  scholars: { text: "The word “asked” fits a different name better: Saul, which means “asked for.” Some think the birth story was once about him.", cites: [mccarter-1980] }
+  scholars: { text: "The word “asked” fits a different name better: Saul, which means “asked for.” Some scholars think that the birth story was once about Saul, Israel’s first king.", cites: [mccarter-1980] }
 - id: solomon
   name: Solomon
   person: solomon

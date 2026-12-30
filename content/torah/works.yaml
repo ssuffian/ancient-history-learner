@@ -13,7 +13,7 @@
 - id: "gilgamesh"
   name: "The Epic of Gilgamesh"
   who: "Babylonia, in what is now southern Iraq"
-  when: "Poems from about 2100 BCE; the long version took shape by about 1100 BCE; best copies from the 7th century BCE"
+  when: "Poems from about 2100 BCE; the long version took shape by about 1100 BCE; best copies from the 600s BCE"
   neighbor: "mesopotamians"
   about:
     - "The most famous poem of ancient Iraq. Gilgamesh, king of Uruk, is two-thirds god and treats his people badly. The gods make Enkidu, a wild man, to stand up to him. They become friends. Then Enkidu dies, and Gilgamesh sets out to find a way never to die."
@@ -49,7 +49,7 @@
     - "A collection of Jewish writings in the name of Enoch, Noah’s great-grandfather. Genesis says of him only that he walked with God, and “God took him.” The writers imagined what he saw in heaven."
     - "The first part, the Book of the Watchers, grows out of the four verses about the sons of God. It tells how two hundred angels came down, what their giant children did, and how God cleaned the earth."
     - "Pieces in Aramaic were found among the Dead Sea Scrolls, so it was read in the time of Jesus. The Letter of Jude in the New Testament quotes it. Later, rabbis and most churches left it out. The Ethiopian Orthodox Church kept it as scripture, and the whole book survives only in Ethiopia’s old church language, Ge’ez."
-    - "One part, the Parables, is later than the rest, from around the 1st century BCE or CE. The angels who build the ark are in that part."
+    - "One part, the Parables, is later than the rest, from about the time of Jesus, or a little earlier. The angels who build the ark are in that part."
   cites: ["1-enoch|6:1-6", "1-enoch|67:1-3", "jude|Jude 1:14-15"]
 - id: "jubilees"
   name: "The Book of Jubilees"
@@ -114,7 +114,7 @@
 - id: "ipuwer"
   name: "The Admonitions of Ipuwer"
   who: "Egypt"
-  when: "Probably composed about 2000–1700 BCE; the one copy is from about the 13th century BCE"
+  when: "Probably composed about 2000–1700 BCE; the one copy is from about the 1200s BCE"
   neighbor: "egyptians"
   about:
     - "A long poem of complaint. A wise man called Ipuwer tells a king that the country has fallen apart: the river is blood, the poor wear fine linen, nobody plants, and strangers have come in."
@@ -153,7 +153,7 @@
 - id: "sargon-legend"
   name: "The Birth Legend of Sargon"
   who: "Assyria and Babylonia, in what is now Iraq"
-  when: "Copies from the 7th century BCE; the king himself lived about 2300 BCE"
+  when: "Copies from the 600s BCE; the king himself lived about 2300 BCE"
   neighbor: "mesopotamians"
   about:
     - "A short text in which Sargon of Akkad, the first great conqueror of Iraq, tells of his own childhood. His mother puts him in a reed basket on the Euphrates, and a man who draws water brings him up."
@@ -186,7 +186,7 @@
   about:
     - "A cheerful retelling of the Bible in which the Jews taught Egypt everything it knows. Abraham teaches the king the stars, Joseph teaches farming, and Moses does the rest."
     - "His Moses even sets up the worship of Egypt’s animal gods, which later Jews would hardly have liked. He was answering Egyptians who said that Moses had been a leper and an enemy of the gods."
-    - "Only pieces survive, copied by the Christian bishop Eusebius in the 4th century CE from an earlier collector."
+    - "Only pieces survive, copied by the Christian bishop Eusebius in the 300s CE from an earlier collector."
   cites: ["artapanus|the general", "against-apion|1.26"]
 - id: "josephus"
   name: "Josephus’ Jewish Antiquities"
@@ -194,7 +194,7 @@
   when: "About 94 CE"
   about:
     - "A history of the Jews in twenty books, from creation to his own time, written in Greek. Josephus had fought against Rome, surrendered, and lived on in Rome under the emperor’s protection."
-    - "He says that he has added nothing to the Bible and left nothing out. He does both all the time. His heroes are calm and noble, like the great men that Romans admired, and embarrassing stories are missing."
+    - "He says that he has added nothing to the Bible and left nothing out. In fact he often does both. His heroes are calm and noble, like the great men that Romans admired, and embarrassing stories are missing."
     - "He also knew many Jewish stories that are not in the Bible, and sometimes he is the oldest writer to tell them."
   cites: ["josephus-antiquities|2.9.7", "josephus-antiquities|2.16.5"]
 - id: "philo-byblos"
@@ -307,7 +307,7 @@
 - id: "pseudo-philo"
   name: "Pseudo-Philo’s Biblical Antiquities"
   who: "An unknown Jewish writer"
-  when: "About the 1st century CE"
+  when: "Between about 1 and 150 CE"
   about:
     - "A book that tells the Bible again, from Adam to the death of King Saul. It leaves out much, and adds speeches, songs and whole new scenes."
     - "It was written in Hebrew, but only a Latin translation is left. People once thought that Philo, a famous Jewish thinker, had written it. “Pseudo” means that he had not."
@@ -323,7 +323,7 @@
 - id: "biblical-antiquities"
   name: "The Biblical Antiquities"
   who: "An unknown Jewish writer"
-  when: "About the 1st century CE"
+  when: "Between about 1 and 150 CE"
   about:
     - "A retelling of the Bible from Adam to King Saul. It skips some famous stories and adds many scenes and speeches that are found nowhere else."
     - "It was once thought to be by the philosopher Philo of Alexandria. It survives only in Latin."
@@ -343,7 +343,7 @@
   about:
     - "Egyptian kings covered temple walls with pictures and texts about their victories. They were made to honor the king and his gods, so they boast."
     - "Some of them also keep lists: how many were taken alive, and how many were killed. To count the dead, soldiers brought back a part of each body, and scribes wrote down the totals."
-    - "Two of these records matter for the story of Michal’s bride price. One is at the temple of Karnak. The other is at Medinet Habu, the temple of Ramesses III. That temple also shows a war with the Philistines."
+    - "Two of these records help to explain a story in the Bible. King Saul asks David to prove that he has killed a hundred Philistines before he may marry Saul’s daughter Michal. One is at the temple of Karnak. The other is at Medinet Habu, the temple of Ramesses III. That temple also shows a war with the Philistines."
   cites: ["merneptah-karnak|the triumph", "medinet-habu|the counting"]
 - id: "al-tabari-history"
   name: "Al-Tabari’s History"
@@ -473,7 +473,7 @@
   who: "Josephus, a Jewish priest and commander"
   when: "About 75–79 CE"
   about:
-    - "The history of the Jewish revolt against Rome, which ended with the fall of Jerusalem in 70 CE. Josephus fought in it, was captured, and watched the siege from the Roman side."
+    - "The history of the Jewish revolt against Rome, in which Jerusalem fell in 70 CE. Josephus fought in it, was captured, and watched the siege from the Roman side."
     - "He wrote it in Rome, with help from the emperor’s family. It is the best report we have. It also makes that family look good."
   cites: ["josephus-wars|6.4.5"]
 - id: "psalms-of-solomon"

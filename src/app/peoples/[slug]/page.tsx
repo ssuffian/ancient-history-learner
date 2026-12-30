@@ -1,7 +1,9 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Prose } from "@/components/torah/Prose";
 import { loadKnowledgeBase } from "@/lib/content";
 import { buildGraph } from "@/lib/graph";
+import { profileMetadata } from "@/lib/profile-metadata";
 import { buildProfile } from "@/lib/projections/build";
 import { RelationshipList } from "@/components/RelationshipList";
 import { ProfileHeader } from "@/components/ProfileHeader";
@@ -16,6 +18,8 @@ export async function generateStaticParams() {
   const g = buildGraph(await loadKnowledgeBase(process.cwd()));
   return g.byType("people").map((p) => ({ slug: p.entity.id }));
 }
+
+export const generateMetadata = ({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> => profileMetadata(params);
 
 export default async function PeoplePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -54,7 +58,7 @@ export default async function PeoplePage({ params }: { params: Promise<{ slug: s
           )}
           {profile.body && (
             <div className="prose-editorial">
-              <Prose source={profile.body} />
+              <Prose source={profile.body} top />
             </div>
           )}
           <ProfileStories stories={profile.stories} />

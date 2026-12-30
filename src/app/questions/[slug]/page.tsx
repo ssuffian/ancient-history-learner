@@ -29,7 +29,10 @@ export default async function QuestionPage({ params }: Props) {
   return (
     <TorahPage title={q.question} intro={q.short}>
       <p><span className="eyebrow block">How settled</span><span className="inline-block text-lg font-semibold first-letter:uppercase">{q.settled}</span></p>
-      <Positions items={q.positions} sources={sources} />
+      <section aria-labelledby="answers" className="space-y-6">
+        <h2 id="answers" className="font-display text-2xl font-semibold tracking-tight">What different people say</h2>
+        <Positions items={q.positions} sources={sources} />
+      </section>
       {background.length > 0 && (
         <section aria-labelledby="background" className="max-w-3xl space-y-3">
           <h2 id="background" className="font-display text-xl font-semibold">Good to know first</h2>

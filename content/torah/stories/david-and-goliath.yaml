@@ -17,7 +17,7 @@ places: [bethlehem, elah, gath, jerusalem, gibeah, qeiyafa]
 torahTime:
   label: In the reign of King Saul
   basis: stated
-  text: "The Bible gives no year for the fight. It places it near the end of Saul’s reign. David is still young. He becomes king himself when he is thirty, after Saul dies."
+  text: "The Bible gives no year for the fight. It happens while Saul is king. David is still young. He becomes king himself when he is thirty, after Saul dies."
   cites: ["1sam|1 Sam 17:12-14", "2sam|2 Sam 5:4"]
 history:
   status: debated

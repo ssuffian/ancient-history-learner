@@ -48,7 +48,7 @@ written:
   clues:
     - { title: "Friends or enemies?", text: "In chapter 18 the king calls Elijah a troublemaker. At the end of the same chapter Elijah tells him to eat and drink, and runs ahead of his chariot. The scholar Ola Wikander sees here a trace of an older story about a man who brings rain.", cites: ["1kgs|1 Kgs 18:17-20", "1kgs|1 Kgs 18:44-46", wikander-2014] }
     - { title: The prophets who disappear, text: "Elijah sends for four hundred prophets of the goddess Asherah. The Hebrew never mentions them again. They may be a later addition.", cites: ["1kgs|1 Kgs 18:17-20", "1kgs|1 Kgs 18:21-25"] }
-    - { title: An altar in the wrong place, text: "The books of Kings condemn altars outside Jerusalem. Here a prophet repairs one, and God accepts it. A late writer would hardly invent that.", cites: ["1kgs|1 Kgs 18:30-35", "deut|Deut 12:13-14", "2kgs|2 Kgs 23:8"] }
+    - { title: An altar in the wrong place, text: "The books of Kings condemn altars outside Jerusalem. Here a prophet repairs one, and God accepts it. Some scholars say that a late writer would hardly invent that.", cites: ["1kgs|1 Kgs 18:30-35", "deut|Deut 12:13-14", "2kgs|2 Kgs 23:8"] }
   caution: "All of this is worked out from the text. No separate copy of the Elijah stories has ever been found."
 cast:
   - id: neighbors
@@ -281,7 +281,7 @@ debates:
       - { voice: christian, title: "Not a model to follow", text: "When his followers want to call down fire as Elijah had done, Jesus tells them no.", cites: ["luke|Luke 9:52-56"] }
 remember:
   - "Baal was the god of rain. The drought and the fire are aimed at the very things that he was supposed to control."
-  - "Ahab is one of the first people in this history whose name is also found in records outside the Bible."
+  - "Ahab is one of the first people in the Bible whose name is also found in records outside the Bible."
   - "After the fire comes a quiet voice, and it does not praise Elijah. It gives him work to do."
 check:
   - { q: "Why does Elijah pour water on his own altar?", a: "To make the test harder. Josephus says it openly: the people should be sure that there is no trick." }

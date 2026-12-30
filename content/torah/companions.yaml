@@ -59,7 +59,7 @@
   basis: bible
   when: Born about 600, killed in 661 CE
   line: "The fourth caliph, or leader after Muhammad, for Sunni Muslims. For Shia Muslims he should have been the first."
-  text: "He married Muhammad’s daughter Fatima. Muhammad is reported to have told him: “You are to me like Aaron was to Moses.” Aaron was the brother who helped Moses lead. Shia Muslims read this as a sign that Ali should have led next. Sunni Muslims read it as praise. He became caliph in 656, in the middle of a war among Muslims, and was killed five years later."
+  text: "He married Muhammad’s daughter Fatima. Muhammad is reported to have told him: “You are to me like Aaron was to Moses.” Aaron was the brother who helped Moses lead. Shia Muslims read this as a sign that Ali should have led next. Sunni Muslims read it as praise. He became caliph in 656, after rebels killed Uthman, the third caliph. Muslims fought one another through his rule, and he was killed five years later."
   cites: ["bukhari|3706", "wikipedia|Ali", "tabari|vol. 17, p. 226"]
 - id: fatima
   name: Fatima
@@ -111,7 +111,7 @@
   group: near
   tie: Wrote down the Qur’an for him
   basis: bible
-  when: Seventh century CE
+  when: The 600s CE
   line: "The young man from Medina who gathered the Qur’an into one book."
   text: "When Muhammad died, the Qur’an was mostly kept in memory, with parts written on palm stalks and stones. Then many who knew it by heart died in battle. Abu Bakr asked Zayd to collect it. Zayd said that moving a mountain would have been easier. Later he led the group that made Uthman’s standard copy."
   cites: ["bukhari|4986", "bukhari|4987"]
@@ -192,7 +192,7 @@
   tie: Ibn Umar’s slave, then his student
   basis: bible
   when: Died about 735 CE
-  line: "A man captured in Persia, who became a leading scholar in Medina."
+  line: "A man taken captive as a boy, perhaps in Persia, who became a leading scholar in Medina."
   text: "Ibn Umar set him free and taught him. Nafi then taught others, and Malik, the next person in this chain, was one of them."
   cites: ["bukhari|2111", "wikipedia|Nafi Mawla Ibn Umar"]
 - id: malik

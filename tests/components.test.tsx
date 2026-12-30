@@ -81,10 +81,11 @@ describe("components", () => {
       citations: [],
       relatedClaims: [{ relation: "contradicts", claim: "claim-united-monarchy" }],
     };
-    const html = renderToStaticMarkup(<ClaimList claims={[claim]} />);
+    const other: ProfileClaim = { id: "claim-united-monarchy", statement: "One kingdom", provenance: "biblical", certainty: "textual", citations: [], relatedClaims: [] };
+    const html = renderToStaticMarkup(<ClaimList claims={[claim, other]} />);
     expect(html).toContain("minimalist");
-    expect(html).toContain("contradicts");
-    expect(html).toContain("claim-united-monarchy");
+    expect(html).toContain("Disagrees with another statement here");
+    expect(html).toContain('href="#claim-united-monarchy"');
   });
 
   it("ClaimList renders a citation with locus, linking its url", () => {

@@ -17,24 +17,22 @@ type CertaintyValue = (typeof Certainty.options)[number];
 /** Where a badge sends the reader for the whole picture. */
 export const SOURCES_HREF = "/sources";
 /** The link label used in every badge popover. */
-export const FULL_KEY_LABEL = "Full key →";
+export const FULL_KEY_LABEL = "What the labels mean →";
 
 /**
- * What KIND of source a reading rests on. One sentence, house voice.
- * (No per-value gloss exists on /sources, so these are written to match its
- * vocabulary — "rests on", "the reading", "weigh it accordingly".)
+ * What KIND of source a reading rests on. Plain words.
  */
 export const PROVENANCE_COPY: Record<ProvenanceValue, string> = {
   biblical:
-    "Rests on the Hebrew Bible — the reading comes from the biblical text itself.",
+    "The Bible says so. The statement comes from the text itself.",
   "extra-biblical":
-    "Rests on an ancient text outside the Bible — another written source speaks to it.",
+    "An old text outside the Bible says so.",
   archaeology:
-    "Rests on the material record — a dig, an object, or an inscription you can point to.",
+    "Something dug up or still standing shows it: a building, an object or an inscription.",
   scholarly:
-    "Rests on modern scholarship — a reconstruction argued by historians, not stated by any ancient source.",
+    "Modern historians argue this. No ancient source says it in so many words.",
   "ai-synthesis":
-    "Assembled by the project where no source could be found — weigh it accordingly.",
+    "Written by AI for this site, because we found no source that says it. Treat it with caution.",
 };
 
 /**
@@ -43,19 +41,19 @@ export const PROVENANCE_COPY: Record<ProvenanceValue, string> = {
  */
 export const CERTAINTY_COPY: Record<CertaintyValue, string> = {
   attested:
-    "Materially attested — an inscription, a dig, an object you can point to.",
-  textual: "Stated by a primary text — the reading rests on a written source.",
+    "There is physical evidence: an inscription, an object or an excavated site that people can examine.",
+  textual: "An ancient text says so. The statement rests on that written source.",
   traditional:
-    "Held within a religious tradition — carried by a community of faith, not independently verified.",
+    "A religious tradition teaches this. Its community hands it down, and nobody has confirmed it from outside.",
   debated:
-    "Actively contested — scholars disagree, and we keep the disagreement in view rather than picking a winner.",
+    "Scholars disagree. We show the different views and do not pick a winner.",
   unattested:
-    "No supporting evidence — recorded for completeness, but resting on nothing we can cite.",
+    "No evidence supports this. We record it only so that the picture is complete.",
 };
 
 /** What the attribution ("held by …") chip means. */
 export const ASSERTED_BY_DEFINITION =
-  "Who stands behind this reading — the source, scholar, tradition, or project that holds it.";
+  "Who says this: a text, a scholar, a religious tradition, or this site.";
 
 /**
  * Turn a raw `assertedBy` token into the readable holder phrase used across the
@@ -82,7 +80,7 @@ export function heldByLabel(assertedBy: string, resolvedName?: string): string {
 
 /** Definition for a provenance value, with a plain fallback for the unexpected. */
 export function provenanceDefinition(value: string): string {
-  return PROVENANCE_COPY[value as ProvenanceValue] ?? "Where this reading comes from.";
+  return PROVENANCE_COPY[value as ProvenanceValue] ?? "Where this statement comes from.";
 }
 
 /** Definition for a certainty value, with a plain fallback for the unexpected. */

@@ -27,7 +27,7 @@
 - { term: "Megiddo", text: "An ancient city in what is now northern Israel." }
 - { term: "Shuruppak", match: ["Shuruppak", "Shurippak"], text: "A very old city in southern Iraq. In the Babylonian stories it is the flood hero’s home." }
 - { term: "Urartu", hebrew: "אֲרָרָט", text: "A kingdom around Lake Van, in what is now eastern Turkey, strong from about 850 to 600 BCE. In Hebrew it is Ararat." }
-- { term: "Genesis Rabbah", hebrew: "בראשית רבה", text: "A rabbinic collection that comments on Genesis line by line, put together around the 5th century CE." }
+- { term: "Genesis Rabbah", hebrew: "בראשית רבה", text: "A collection in which rabbis comment on Genesis line by line. It was put together in about the 400s CE." }
 - { term: "Midrash", hebrew: "מִדְרָשׁ", match: ["midrash"], text: "The rabbis’ way of reading the Bible closely: they ask questions of the text and answer with stories. Also a book of such readings." }
 - { term: "Talmud", hebrew: "תַּלְמוּד", text: "The great record of rabbinic debate about law and stories. The main one was put together in Babylonia by about 500 to 600 CE." }
 - { term: "Rashi", hebrew: "רש״י", text: "Rabbi Shlomo Yitzchaki of Troyes, France (1040–1105). His short notes are printed beside the Torah in most Jewish editions." }
@@ -35,10 +35,10 @@
 - { term: "Aramaic", text: "A close relative of Hebrew. For many centuries it was the everyday language of the Near East, and of many Jews." }
 - { term: "Syriac", text: "A form of Aramaic used by many Christians of the Near East." }
 - { term: "Enoch", hebrew: "חֲנוֹךְ", text: "In Genesis, Noah’s great-grandfather, who “walked with God” and was taken. Later Jewish books were written in his name." }
-- { term: "Book of Jubilees", match: ["Book of Jubilees", "Jubilees"], text: "A Jewish retelling of Genesis from the 2nd century BCE, full of exact dates. It is not in the Jewish Bible." }
+- { term: "Book of Jubilees", match: ["Book of Jubilees", "Jubilees"], text: "A Jewish retelling of Genesis from the 100s BCE, full of exact dates. It is not in the Jewish Bible." }
 - { term: "Dead Sea Scrolls", text: "Hundreds of Jewish scrolls from about 250 BCE to 70 CE, found in caves near the Dead Sea from 1947 on. They include the oldest copies of most books of the Hebrew Bible." }
 - { term: "Book of Giants", text: "A Jewish story about the giants before the flood. Pieces of it were found among the Dead Sea Scrolls." }
-- { term: "Josephus", text: "A Jewish historian who wrote in Rome in the late 1st century CE. He retold the Bible for Greek and Roman readers." }
+- { term: "Josephus", text: "A Jewish historian who wrote in Rome from about 75 to 95 CE. He retold the Bible for Greek and Roman readers." }
 - { term: "Covenant", hebrew: "בְּרִית", match: ["covenant"], text: "A solemn agreement or promise that binds both sides. God makes one with Noah, with Abraham, and with Israel at Sinai." }
 - { term: "Clean animals", match: ["clean animals", "clean birds"], text: "Animals fit for sacrifice, and later for eating. It has nothing to do with dirt." }
 - { term: "Exile", hebrew: "גָּלוּת", match: ["exile", "exiles"], text: "The years after 586 BCE, when Babylon destroyed Jerusalem and took many of its people away. Persia let them go home from 539 BCE." }
@@ -55,7 +55,7 @@
 - { term: "Passover", hebrew: "פֶּסַח", text: "The spring holiday that remembers the escape from Egypt." }
 - { term: "Shavuot", hebrew: "שָׁבוּעוֹת", match: ["Shavuot", "Feast of Weeks"], text: "A holiday seven weeks after Passover. Jewish tradition says the Torah was given on that day." }
 - { term: "Stele", match: ["stele", "Stele"], text: "A standing stone with writing or pictures cut into it." }
-- { term: "Adad", text: "The storm god of Babylonia and Assyria. In the flood stories he brings the thunder and dark clouds. Baal is his cousin in Syria and Canaan." }
+- { term: "Adad", text: "The storm god of Babylonia and Assyria. In the flood stories he brings the thunder and dark clouds. Baal is a similar storm god in Syria and Canaan." }
 - { term: "Anu", text: "The sky god of ancient Iraq, and father of the gods. He is the highest in rank but does little himself." }
 - { term: "Nintu", match: ["Nintu", "Aruru"], text: "The birth goddess of ancient Iraq, who shapes humans out of clay. She has several names, among them Aruru." }
 - { term: "Ninurta", match: ["Ninurta", "En-urta", "En-Urta"], text: "A god of war and farming in ancient Iraq." }
@@ -64,7 +64,7 @@
 - { term: "Igigi", match: ["Igigi", "Igigi-gods"], text: "The lesser gods in the old stories of Iraq. They did the hard work until humans were made to do it." }
 - { term: "Asherah", hebrew: "אֲשֵׁרָה", text: "A great goddess of Ugarit and Canaan, and the wife of El. The Bible condemns her worship." }
 - { term: "Chemosh", hebrew: "כְּמוֹשׁ", text: "The chief god of Moab, Israel’s neighbor east of the Dead Sea." }
-- { term: "Cronus", match: ["Cronus", "Cronos"], text: "In Greek stories, the father of Zeus. Berossus uses the name for the Babylonian god Ea, so that Greeks would follow." }
+- { term: "Cronus", match: ["Cronus", "Cronos"], text: "In Greek stories, the father of Zeus. Berossus uses the name for the Babylonian god Ea, so that Greek readers would understand." }
 - { term: "Harut and Marut", match: ["Harut", "Harut and Marut"], text: "Two angels in Babylon, named once in the Qur’an, who taught people magic but warned them first." }
 - { term: "Nuh’s people’s idols", match: ["Wadd"], text: "Wadd, Suwa, Yaghuth, Yauq and Nasr are five gods named in the Qur’an, worshipped by Nuh’s people. Muslim writers say that some Arab tribes worshipped them too." }
 - { term: "Azazel", hebrew: "עֲזָאזֵל", text: "In the Book of Enoch, a leader of the rebel angels. He teaches people to make weapons and makeup. In Leviticus the name appears in the ritual of the goat sent into the desert." }
@@ -75,7 +75,7 @@
 - { term: "Nergal", match: ["Nergal", "Irragal", "Urra"], text: "The god of plague and the underworld in ancient Iraq. Irragal and Urra are used in the flood tablet for him or for a god much like him." }
 - { term: "Euphrates", hebrew: "פְּרָת", match: ["Euphrates", "Puratti"], text: "One of the two great rivers of Iraq. The other is the Tigris." }
 - { term: "Mount Nimush", match: ["Mount Nimush", "Nimush", "Nisir"], text: "The mountain where the boat lands in the Epic of Gilgamesh, probably in Iraqi Kurdistan. Old translations spell it Nisir." }
-- { term: "Rameses", hebrew: "רַעְמְסֵס", match: ["Rameses", "Raamses", "Pi-Ramesses"], text: "A city in the eastern Nile Delta. King Ramesses II made it his capital in the 13th century BCE." }
+- { term: "Rameses", hebrew: "רַעְמְסֵס", match: ["Rameses", "Raamses", "Pi-Ramesses"], text: "A city in the eastern Nile Delta. King Ramesses II made it his capital in the 1200s BCE." }
 - { term: "Hebrew midwives", match: ["Shiphrah", "Puah"], text: "Shiphrah and Puah are the two midwives in Exodus 1 who refuse to kill the baby boys." }
 - { term: "Midian", hebrew: "מִדְיָן", match: ["Midian", "Midianite", "Midianites"], text: "A desert people and their land, probably in northwest Arabia. Moses marries the daughter of its priest." }
 - { term: "Hyksos", match: ["Hyksos"], text: "Rulers from Canaan who held northern Egypt from about 1650 to 1550 BCE. The name is Egyptian for “rulers of foreign lands.”" }
@@ -237,7 +237,7 @@
 - { term: "Abiathar", match: ["Abiathar"], text: "A priest of King David, from the family of Eli. King Solomon sent him away." }
 - { term: "Ish-bosheth", match: ["Ish-bosheth"], text: "A son of Saul who was king of the northern tribes for a short time after his father’s death." }
 - { term: "Elijah", match: ["Elijah"], text: "A prophet in the northern kingdom in the 800s BCE, and the great opponent of King Ahab and Queen Jezebel." }
-- { term: "Ahab", match: ["Ahab"], text: "King of the northern kingdom of Israel, about 870–850 BCE. He was powerful, and the Bible judges him harshly." }
+- { term: "Ahab", match: ["Ahab"], text: "King of the northern kingdom of Israel, about 874–853 BCE. He was powerful, and the Bible judges him harshly." }
 - { term: "Jezebel", match: ["Jezebel"], text: "A princess from Phoenicia who married King Ahab of Israel and promoted the worship of Baal." }
 - { term: "Omri", match: ["Omri"], text: "King of the northern kingdom of Israel in the early 800s BCE, and the father of Ahab. He founded Samaria." }
 - { term: "Jehu", match: ["Jehu"], text: "An army officer who killed the family of Ahab and became king of Israel, about 841 BCE." }
@@ -253,7 +253,7 @@
 - { term: "Ptolemies", match: ["Ptolemies", "Ptolemaic"], text: "The Greek kings who ruled Egypt after Alexander the Great, down to Cleopatra." }
 - { term: "Hasmoneans", match: ["Hasmonean", "Hasmoneans"], text: "The family of the Maccabees, who ruled Judea as high priests and kings until Rome took over." }
 - { term: "Hellenistic", match: ["Hellenistic", "Hellenization"], text: "To do with the spread of Greek language and customs after Alexander the Great." }
-- { term: "Idumeans", match: ["Idumean", "Idumeans"], text: "A people south of Judea, descended from the Edomites. The Hasmoneans made them become Jews." }
+- { term: "Idumeans", match: ["Idumean", "Idumeans"], text: "A people south of Judea, descended from the Edomites. Josephus, a Jewish historian, says that the Hasmonean rulers of Judea made them become Jews." }
 - { term: "Mariamne", match: ["Mariamne"], text: "A Hasmonean princess and a wife of King Herod, who had her killed." }
 - { term: "Pompey", match: ["Pompey"], text: "The Roman general who took Jerusalem in 63 BCE." }
 - { term: "Antony", match: ["Mark Antony", "Antony"], text: "A Roman general who ruled the eastern half of the Roman world until 31 BCE." }
@@ -272,7 +272,7 @@
 - { term: "Sisera", match: ["Sisera"], text: "The general with nine hundred iron chariots, in the Book of Judges." }
 - { term: "Origen", match: ["Origen"], text: "A Christian teacher from Egypt, who died about 254 CE. He looked for hidden meanings in every part of the Bible." }
 - { term: "Ambrose", match: ["Ambrose"], text: "The bishop of Milan, in Italy, in the late 300s CE. He was one of the most important teachers of the western Church." }
-- { term: "Pseudo-Philo", match: ["Pseudo-Philo"], text: "The name given to an unknown Jewish writer of about the 1st century CE, who retold the Bible from Adam to King Saul." }
+- { term: "Pseudo-Philo", match: ["Pseudo-Philo"], text: "The name given to an unknown Jewish writer who retold the Bible from Adam to King Saul. He probably wrote between about 1 and 150 CE." }
 - { term: "Mesha", match: ["Mesha"], text: "A king of Moab, east of the Dead Sea, about 840 BCE. He fought against Israel and left an inscription about it." }
 - { term: "Michal", match: ["Michal"], text: "The younger daughter of King Saul, and David’s first wife. She helped him escape from her father." }
 - { term: "Doeg", match: ["Doeg"], text: "An official of King Saul from Edom, southeast of Israel. He told Saul that the priest Ahimelech had helped David." }
@@ -303,7 +303,7 @@
 - { term: "Judah Maccabee", match: ["Judah Maccabee"], text: "The leader of the Jewish fighters against King Antiochus the Fourth in the 160s BCE. Greek books call him Judas Maccabeus." }
 - { term: "Mattathias", match: ["Mattathias"], text: "An old priest from the village of Modin. He and his five sons began the revolt against King Antiochus the Fourth." }
 - { term: "Menelaus", match: ["Menelaus"], text: "A man who bought the office of high priest in Jerusalem from a Greek king, about 172 BCE." }
-- { term: "Polybius", match: ["Polybius"], text: "A Greek historian of the 2nd century BCE, who described how Rome came to power." }
+- { term: "Polybius", match: ["Polybius"], text: "A Greek historian of the 100s BCE, who described how Rome came to power." }
 - { term: "Mot", match: ["Mot"], text: "The god of death in the stories of Ugarit. His name simply means death." }
 - { term: "Anat", match: ["Anat"], text: "A fierce goddess of Ugarit and Canaan, and the sister of Baal." }
 - { term: "Elohim", match: ["Elohim"], hebrew: "אֱלֹהִים", text: "The common Hebrew word for God. The same word can also mean gods." }
@@ -314,7 +314,7 @@
 - { term: "Yavneh", match: ["Yavneh"], text: "A town near the coast, south of today’s Tel Aviv. The rabbis gathered there after Jerusalem was destroyed in 70 CE." }
 - { term: "Menorah", match: ["menorah"], text: "The golden lampstand with seven branches that stood in the Temple." }
 - { term: "Yohanan ben Zakkai", match: ["Yohanan ben Zakkai"], text: "The teacher who led the rabbis after Jerusalem was destroyed in 70 CE." }
-- { term: "Umar", match: ["Umar"], text: "The second leader of the Muslims after Muhammad. He ruled from 634 to 644 CE, when Muslims took Jerusalem." }
+- { term: "Umar", match: ["Umar"], text: "The second leader of the Muslims after Muhammad. He ruled from 634 to 644 CE. Muslim armies took Jerusalem during his rule." }
 - { term: "Cassius Dio", match: ["Cassius Dio"], text: "A Roman senator who wrote a history of Rome in Greek, about 220 CE." }
 - { term: "Strabo", match: ["Strabo"], text: "A Greek writer at about the time of Jesus, who described the lands of the world." }
 - { term: "Cicero", match: ["Cicero"], text: "A famous Roman lawyer and politician, who died in 43 BCE." }

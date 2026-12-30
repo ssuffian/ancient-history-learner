@@ -30,7 +30,7 @@ written:
   label: Parts may be from before 700 BCE; the book is later
   short: "Many scholars think the ark’s journey was once a separate story. Someone later placed it inside the books of Samuel. How old it is, is argued."
   settings:
-    - { voice: scholars, title: "Soon after the battle (before about 1000 BCE)", text: "Patrick Miller and J. J. M. Roberts think the story is very old. Israel had lost, and people asked if their God was weak. The story answers no. It must come from before King David beat the Philistines, because after that nobody needed to ask.", cites: [miller-roberts-1977] }
+    - { voice: scholars, title: "Soon after the battle (before about 1000 BCE)", text: "Patrick Miller and J. J. M. Roberts think the story is very old. Israel had lost, and people asked if their God was weak. The story answers no. They say it must come from before King David beat the Philistines, because after that nobody needed to ask.", cites: [miller-roberts-1977] }
     - { voice: scholars, title: "In the northern kingdom (about 780–750 BCE)", text: "Israel Finkelstein and Thomas Römer dug at Kiriath-jearim. They think the story was written when Jeroboam II, a king of northern Israel, built a holy place there. It explained why the ark was no longer at Shiloh.", cites: [finkelstein-romer-2020] }
     - { voice: jewish, title: "Samuel wrote it himself (about 1000 BCE)", text: "In Jewish tradition the prophet Samuel wrote the book that has his name, and other prophets finished it.", cites: ["talmud-bavli|Bava Batra 14b", "talmud-bavli|Bava Batra 15a:8"] }
   clues:
@@ -253,7 +253,7 @@ debates:
       - { voice: jewish, teller: rabbis, title: "They were rude to it", text: "Some rabbis say that they bowed with their tools still in their hands. Others say that they made fun of the ark for being captured.", cites: ["talmud-bavli|Sotah 35a:23", "talmud-bavli|Sotah 35b:1"] }
       - { voice: scholars, teller: scholars, title: "The sentence is damaged", text: "The Greek has a different beginning, about a family that did not join in the joy. The number in the Hebrew does not work as a sentence. Something was lost or added in copying.", cites: ["septuagint|1 Sam 6:19", mccarter-1980] }
 remember:
-  - "Israel uses the ark to win a battle, and loses the ark instead."
+  - "Israel brings the ark to win a battle, and loses the ark instead."
   - "The Philistines’ god falls in front of it, a sickness follows it, and two cows bring it home."
   - "Other peoples also told how a captured god had chosen to leave, and came back again."
 check:

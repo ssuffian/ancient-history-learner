@@ -9,18 +9,18 @@ import { CertaintyChip } from "@/components/ClaimBadge";
 import { ROUTE } from "@/components/EntityLink";
 
 export const metadata: Metadata = {
-  title: "Sources & provenance",
+  title: "Sources and how sure we are",
   description:
-    "How to trust what you read here: every statement is a cited, attributed claim with a stated certainty — and beneath the prose, a formally validated knowledge graph.",
+    "How to judge what you read on this site. Each statement says where it comes from, who holds that view, and how sure anyone can be.",
 };
 
-// One-line, house-voice gloss for each certainty level, strong → weak.
+// A one-line explanation of each level of certainty, from strongest to weakest.
 const CERTAINTY_GLOSS: Record<string, string> = {
-  attested: "Materially attested — an inscription, a dig, an object you can point to.",
-  textual: "Stated by a primary text — the reading rests on a written source.",
-  traditional: "Held within a religious tradition — carried by a community of faith, not independently verified.",
-  debated: "Actively contested — scholars disagree, and we keep the disagreement in view rather than picking a winner.",
-  unattested: "No supporting evidence — recorded for completeness, but resting on nothing we can cite.",
+  attested: "There is physical evidence: an inscription, an object or an excavated site that people can examine.",
+  textual: "An ancient text says so. The statement rests on that written source.",
+  traditional: "A religious tradition teaches this. Its community hands it down, and nobody has confirmed it from outside.",
+  debated: "Scholars disagree. We show the different views and do not pick a winner.",
+  unattested: "No evidence supports this. We record it only so that the picture is complete.",
 };
 
 /** A section masthead: eyebrow + display heading, spaced from what follows. */
@@ -99,38 +99,39 @@ export default async function SourcesPage() {
     <main className="mx-auto max-w-3xl space-y-16 px-4 py-10 sm:py-14">
       <PageHeader
         eyebrow="How we know this"
-        title="Sources & provenance"
-        tagline="Nothing here asks to be taken on trust. Every statement is a claim with its receipts attached — who says so, what it rests on, and how sure anyone can be. This page is the key to reading them."
+        title="Sources and how sure we are"
+        tagline="You do not have to take anything on this site on trust. Each statement says where it comes from, who holds that view, and how sure anyone can be. This page explains how to read those labels."
       />
 
       {/* 1 — the claim is the unit */}
-      <Section eyebrow="The unit of knowledge" title="A claim, not a fact">
+      <Section eyebrow="The basic unit" title="Statements with their sources">
         <div className="space-y-4 font-prose text-lg leading-relaxed text-foreground/80">
           <p>
-            The atom of this site is the <em>claim</em>: a single statement paired with
-            its provenance. Each one records where it comes from, who holds the reading,
-            which tradition it sits in, and how firmly it stands. We never flatten those
-            into a bare “fact,” because most of what we can say about the Iron Age is a
-            reading of evidence, not a settled certainty.
+            Our pages about people, places, nations and events are built from single statements. We call
+            each one a <em>claim</em>. Each claim records where it comes from, who holds that view,
+            which tradition it belongs to, and how sure anyone can be. We do not present
+            these statements as plain facts. Most of what can be said about ancient Israel
+            is a judgment made from limited evidence.
           </p>
           <p>
-            Across the whole knowledge base there are{" "}
+            The site holds{" "}
             <strong className="text-foreground">{p.totalClaims.toLocaleString()}</strong>{" "}
-            such claims. Here is one, shown the way every claim is shown — statement
-            first, receipts underneath:
+            claims. Here is one of them. Every claim is shown this way, with the statement
+            first and the details about its source below it:
           </p>
         </div>
         {featured ? <ExampleClaim ex={featured} /> : null}
       </Section>
 
       {/* 2 — certainty scale */}
-      <Section eyebrow="How sure is sure" title="The certainty scale">
+      <Section eyebrow="How sure anyone can be" title="The five levels of certainty">
         <p className="font-prose text-lg leading-relaxed text-foreground/80">
-          Every claim is pinned to one of five levels of certainty. They run strongest to
-          weakest, and they are drawn as <em>ink density</em> — not a traffic-light of
-          colours — so a stronger claim literally reads as heavier ink. Note that{" "}
-          <em>debated</em> marks live scholarly contention, which is its own kind of
-          honesty rather than a point on a strength axis.
+          Every claim has one of five labels that say how sure anyone can be. The list
+          below runs from the strongest to the weakest. The labels do not use different
+          colors. A stronger label is drawn darker and more solid, and a weaker one is
+          drawn lighter. The label <em>debated</em> is different from the others. It does
+          not measure strength. It means that scholars disagree. The number beside each
+          label is how many claims carry it.
         </p>
         <dl className="divide-y divide-[var(--limestone-line)]">
           {p.certainty.map((c) => (
@@ -153,13 +154,13 @@ export default async function SourcesPage() {
       </Section>
 
       {/* 3 — attribution */}
-      <Section eyebrow="Who holds the reading" title="Attribution">
+      <Section eyebrow="Who holds this view" title="Who says so">
         <p className="font-prose text-lg leading-relaxed text-foreground/80">
-          A claim doesn’t float free — where it names who holds it, that attribution is
-          part of the record. A reading can rest on the biblical text directly, be credited
-          to a named scholar, belong to a religious tradition, be the project’s own
-          synthesis, or — where a statement can’t be sourced — be flagged as AI synthesis
-          so you know to weigh it accordingly.
+          Many claims name who holds the view. A claim may come straight from the text of
+          the Bible. It may be the view of a named scholar, or the teaching of a religious
+          tradition. It may be a summary written for this site, which is listed as “The project.” Where
+          we could find no source for a statement, we mark it as “AI synthesis,” so that you
+          know to treat it with more caution. The numbers below show how many claims are of each kind.
         </p>
         {p.attribution.length > 0 ? (
           <dl className="grid gap-3 sm:grid-cols-2">
@@ -179,17 +180,19 @@ export default async function SourcesPage() {
       </Section>
 
       {/* 4 — traditions & disputes */}
-      <Section eyebrow="Four readings, kept apart" title="Traditions & disputes">
+      <Section eyebrow="Four points of view" title="Traditions and disagreements">
         <div className="space-y-4 font-prose text-lg leading-relaxed text-foreground/80">
           <p>
-            The same event is often read four ways — Jewish, Christian, Islamic, and
-            academic — and those readings don’t always agree. Rather than dissolve the
-            disagreement into a single answer, we keep the rival readings as separate
-            claims and link them: one claim can{" "}
-            <span className="text-bronze">contradict</span>,{" "}
-            <span className="text-bronze">support</span>, or{" "}
-            <span className="text-bronze">refine</span> another. The dispute stays on the
-            page, legible, instead of being decided for you.
+            People often understand the same event in four ways: the Jewish, the
+            Christian, the Islamic, and that of modern historians, which is listed as
+            “Academic.” These views do not
+            always agree. We do not blend them into one answer. We keep each view as its
+            own claim and link the claims to each other. One claim can{" "}
+            <span className="text-bronze">contradict</span> another,{" "}
+            <span className="text-bronze">support</span> it, or{" "}
+            <span className="text-bronze">refine</span> it, which means that it adds detail
+            or a limit. You can see the disagreement and judge it yourself. The numbers
+            below show how many claims belong to each tradition.
           </p>
         </div>
         {p.traditions.length > 0 ? (
@@ -209,11 +212,11 @@ export default async function SourcesPage() {
 
       {/* 5 — chronology frameworks */}
       {p.frameworks.length > 0 ? (
-        <Section eyebrow="Whose dates" title="Chronology frameworks">
+        <Section eyebrow="Whose dates" title="Different ways of dating">
           <p className="font-prose text-lg leading-relaxed text-foreground/80">
-            Iron Age dates are not fixed points but competing reconstructions. A claim — or
-            an event’s dating — can be scoped to one of these frameworks, so a reading that
-            only holds under a particular chronology says so out loud.
+            Many early dates in this history are not certain. Scholars have worked out
+            different systems of dates, and the systems disagree. When a claim or the date
+            of an event is true only in one of these systems, we say which one.
           </p>
           <dl className="space-y-4">
             {p.frameworks.map((f) => (
@@ -229,13 +232,14 @@ export default async function SourcesPage() {
       ) : null}
 
       {/* 6 — the sources themselves */}
-      <Section eyebrow="The bibliography" title="The sources themselves">
+      <Section eyebrow="The full list" title="The sources">
         <p className="font-prose text-lg leading-relaxed text-foreground/80">
-          Behind those claims stand{" "}
+          The claims rest on{" "}
           <strong className="text-foreground">{p.sources.total.toLocaleString()}</strong>{" "}
-          registered sources — biblical books, inscriptions, excavation reports, modern
-          scholarship, and the classical traditions. Every citation on the site resolves to
-          one of these, and here they all are.
+          sources. They include books of the Bible, ancient inscriptions, reports from
+          archaeological digs, the work of modern scholars, and ancient Jewish, Christian,
+          Islamic, Greek and Roman writings. Every source that the site cites is in the
+          list below.
         </p>
         <div className="space-y-8">
           {p.sources.groups.map((group) => (
@@ -260,53 +264,54 @@ export default async function SourcesPage() {
       </Section>
 
       {/* 7 — the formal core */}
-      <Section eyebrow="Under the prose" title="The formal core">
+      <Section eyebrow="For technical readers" title="How the information is stored">
         <div className="space-y-4 font-prose text-lg leading-relaxed text-foreground/80">
           <p>
-            The readable page is only the surface. Underneath, the same content is a
-            formally validated knowledge graph. Every claim compiles to a{" "}
-            <Lnk href="https://nanopub.net/">nanopublication</Lnk> — a tiny, self-contained
-            unit carrying three linked graphs: the assertion itself, its provenance (who
-            derived it, from what), and its publication info. Nothing is asserted without
-            that scaffolding.
+            This section is for readers who work with data. You can skip it. The pages you
+            read are made from a structured set of data. Each claim is also stored as a{" "}
+            <Lnk href="https://nanopub.net/">nanopublication</Lnk>. That is a small record
+            with three parts: the statement, where the statement comes from, and when and
+            how the record was made. No claim is stored without all three.
           </p>
           <p>
-            The vocabulary reuses established standards wherever one fits —{" "}
-            <Lnk href="https://cidoc-crm.org/">CIDOC-CRM</Lnk> for people, places, and
-            events; <Lnk href="https://www.w3.org/TR/prov-o/">PROV-O</Lnk> for attribution
-            and derivation; <Lnk href="https://www.ics.forth.gr/isl/CRMinf/">CRMinf</Lnk>{" "}
-            for the model of belief and certainty; Dublin Core and SKOS for description and
-            labels. Only where nothing standard fits the domain do we mint stable
-            project-local terms, and those are documented as such.
+            Where a public standard exists, the data uses it. People, places and events
+            follow <Lnk href="https://cidoc-crm.org/">CIDOC-CRM</Lnk>. Details about who
+            says what follow <Lnk href="https://www.w3.org/TR/prov-o/">PROV-O</Lnk>. Levels
+            of belief and certainty follow{" "}
+            <Lnk href="https://www.ics.forth.gr/isl/CRMinf/">CRMinf</Lnk>. Descriptions and
+            labels follow Dublin Core and SKOS. Where no standard fits, the site defines its
+            own terms and documents them.
           </p>
           <p>
-            Before any of it ships, it must pass a strict{" "}
-            <Lnk href="https://www.w3.org/TR/shacl/">SHACL</Lnk> validation gate: the
-            structural shape of every nanopublication is checked against a schema, and the
-            build fails if anything is malformed. And entities carry{" "}
-            <code className="text-[0.9em] text-foreground/70">owl:sameAs</code> links out to
-            external authorities — <Lnk href="https://pleiades.stoa.org/">Pleiades</Lnk> for
-            places, <Lnk href="https://www.wikidata.org/">Wikidata</Lnk>,{" "}
+            Before the site is published, a program checks every record against a set of
+            rules written in <Lnk href="https://www.w3.org/TR/shacl/">SHACL</Lnk>. If any
+            record breaks a rule, the site is not published. Each person, place and other
+            entry also carries{" "}
+            <code className="text-[0.9em] text-foreground/70">owl:sameAs</code> links to the
+            same subject in outside reference collections:{" "}
+            <Lnk href="https://pleiades.stoa.org/">Pleiades</Lnk> for ancient places,{" "}
+            <Lnk href="https://www.wikidata.org/">Wikidata</Lnk>,{" "}
             <Lnk href="http://oracc.org/">Oracc</Lnk>,{" "}
             <Lnk href="https://cdli.mpiwg-berlin.mpg.de/">CDLI</Lnk>, and{" "}
-            <Lnk href="https://snapdrgn.net/">SNAP:DRGN</Lnk> — so a reader can follow any
-            entity back to the wider scholarly record.
+            <Lnk href="https://snapdrgn.net/">SNAP:DRGN</Lnk>. You can follow these links to
+            see what other scholars have recorded.
           </p>
         </div>
       </Section>
 
       {/* 8 — guarantees */}
-      <Section eyebrow="What we promise" title="The guarantees">
+      <Section eyebrow="What we promise" title="Our promises">
         <ul className="space-y-3 font-prose text-lg leading-relaxed text-foreground/80">
           <li className="border-l-2 border-bronze/40 pl-4">
-            <strong className="text-foreground">No invented citations.</strong> A source is
-            never fabricated to prop up a statement. If a claim can’t be sourced, it is
-            marked as synthesis or <em>unattested</em>, or it isn’t made at all.
+            <strong className="text-foreground">No invented sources.</strong> We never make
+            up a source to support a statement. If we cannot find a source for a claim, we
+            mark it as written by AI or as <em>unattested</em>, or we leave it out.
           </li>
           <li className="border-l-2 border-bronze/40 pl-4">
-            <strong className="text-foreground">A stated scope.</strong> The history here
-            runs to 70 CE, the boundary of the era model. We would rather draw that line
-            clearly than let coverage blur past what the sources support.
+            <strong className="text-foreground">A clear end point.</strong> Our history of
+            ancient Israel ends in 70 CE, the year when the Romans destroyed the Temple in
+            Jerusalem. After that we follow only how people passed on the stories and kept
+            the holidays.
           </li>
         </ul>
       </Section>

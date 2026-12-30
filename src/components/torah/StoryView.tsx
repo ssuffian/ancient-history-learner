@@ -73,6 +73,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
         <H2 id="what">What happens</H2>
         <StoryTimeline story={story} works={works} sources={sources} />
         <Scenes story={story} places={places} sources={sources} works={works} />
+        <p><Link href={`/when-where/${story.id}`} className="text-lapis underline underline-offset-2">Where and when it happened</Link>: a map, who was alive, and what else was going on nearby.</p>
       </section>
 
       {/* Below the story: why it was written, then how the tellings compare, then what is still argued. */}

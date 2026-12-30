@@ -4,9 +4,9 @@ import { cn } from "@/lib/utils";
 import { Words } from "@/components/torah/Words";
 
 const REL_LABEL: Record<string, string> = {
-  contradicts: "contradicts",
-  supports: "supports",
-  refines: "refines",
+  contradicts: "Disagrees with another statement here",
+  supports: "Supports another statement here",
+  refines: "Adds to another statement here",
 };
 
 /**
@@ -17,10 +17,8 @@ const REL_LABEL: Record<string, string> = {
  *
  * `knownIds` is the set of claim ids present on the CURRENT page (typically
  * supplied by {@link ClaimList} from its own claims array). A related claim
- * whose id is in that set resolves to an in-page `#id` anchor; one that
- * isn't (the common case — the target lives on another entity's page, which
- * this component has no route for) renders as plain text instead of a dead
- * link.
+ * whose id is in that set links to it. One on another entity's page is left
+ * out: this component has no route for it, and its id means nothing to a reader.
  */
 export function ClaimCard({
   claim,
@@ -32,6 +30,7 @@ export function ClaimCard({
   knownIds?: Set<string>;
 }) {
   const c = claim;
+  const related = c.relatedClaims.filter((r) => knownIds?.has(r.claim));
   return (
     <article
       className={cn(
@@ -75,28 +74,13 @@ export function ClaimCard({
         </ul>
       )}
 
-      {c.relatedClaims.length > 0 && (
+      {related.length > 0 && (
         <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs">
-          {c.relatedClaims.map((r) => {
-            const label = REL_LABEL[r.relation] ?? r.relation;
-            const isOnPage = knownIds?.has(r.claim) ?? false;
-            return (
-              <li key={`${r.relation}-${r.claim}`}>
-                {isOnPage ? (
-                  <a
-                    href={`#${r.claim}`}
-                    className="text-bronze underline underline-offset-2"
-                  >
-                    {label} {r.claim} →
-                  </a>
-                ) : (
-                  <span className="text-foreground/55">
-                    {label} {r.claim}
-                  </span>
-                )}
-              </li>
-            );
-          })}
+          {related.map((r) => (
+            <li key={`${r.relation}-${r.claim}`}>
+              <a href={`#${r.claim}`} className="text-bronze underline underline-offset-2">{REL_LABEL[r.relation] ?? r.relation} →</a>
+            </li>
+          ))}
         </ul>
       )}
     </article>

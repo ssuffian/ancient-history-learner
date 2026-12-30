@@ -34,14 +34,14 @@ writers:
     name: The writer of Deuteronomy
     sign: "Writes long speeches in which Moses tells the people to love God, remember, and obey. Sacrifices may be offered at one place only."
     where: "Almost all of Deuteronomy, the fifth book, and hardly anything before it."
-    who: "Unknown. Perhaps scribes or priests at the court in Jerusalem. The second book of Kings says that a lost scroll of the law was found in the Temple in 622 BCE, under King Josiah. Many scholars think it was an early form of this book. Friedman suggests that the prophet Jeremiah wrote it, or his scribe Baruch."
+    who: "Unknown. Perhaps scribes or priests at the court in Jerusalem. The second book of Kings says that a lost scroll of the law was found in the Temple in 622 BCE, under King Josiah. Many scholars think it was an early form of this book. Friedman suggests that the prophet Jeremiah, or his scribe Baruch, gave the book its final form."
     when: "The main part is usually put at about 700 to 600 BCE. More was added later."
     sure: "Widely accepted as a separate work, though probably not by one person."
     cites: ["deut|Deut 6:4-9", "deut|Deut 12:13-14", "2kgs|2 Kgs 22:8-13", friedman-1987]
   - id: holiness
     letter: H
     name: The holiness writer
-    sign: "Asks all the people to be holy, and not only the priests. Many of the rules end with “I am the LORD.” Here is “love your neighbor as yourself.”"
+    sign: "Asks all the people to be holy, and not only the priests. Many of the rules end with “I am the LORD.” This is where the rule “love your neighbor as yourself” comes from."
     where: "Leviticus 17–26, and perhaps a few other passages."
     who: "Also priests. Scholars argue about whether they wrote before the other priests or after them."
     when: "Perhaps about 700 to 500 BCE."
@@ -111,11 +111,11 @@ views:
     text: "Muslims believe that God gave Moses a holy book called the Tawrat. Many Muslim scholars have taught that the Torah we have today is not exactly that book, because people changed its words or its meaning."
     cites: ["quran|Q 5:44", "quran|Q 2:75"]
   - title: "Four books were joined together"
-    text: "This view became famous through Julius Wellhausen, a German scholar, in 1878. J, E, D and P were each a complete work once, and editors joined them. Some scholars still defend it, among them Richard Friedman and Joel Baden in the United States."
+    text: "This view became famous through Julius Wellhausen, a German scholar, in 1878. It says that J, E, D and P were each a complete work once, and that editors joined them. Some scholars still defend it, among them Richard Friedman and Joel Baden in the United States."
     cites: [wellhausen-1885, friedman-1987, baden-2012]
   - title: "It grew piece by piece"
     text: "Many scholars, above all in Europe, now see only two large parts that are clear: the priests’ writing and Deuteronomy. The rest, they say, began as separate groups of stories. One was about Abraham’s family, and another was about Moses. Writers joined them and added to them over centuries."
     cites: [schmid-2021]
   - title: "It is more of a unity than that"
-    text: "Some scholars think that the repeats are there on purpose. Gordon Wenham argued that the flood story is one careful design, in which the second half mirrors the first."
+    text: "Some scholars think that the repeats are there on purpose. The British scholar Gordon Wenham argued that the flood story is one careful design, in which the second half mirrors the first."
     cites: [wenham-1978]

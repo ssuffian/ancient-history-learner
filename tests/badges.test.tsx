@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import fs from "node:fs";
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render } from "@testing-library/react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -41,12 +42,9 @@ describe("provenance/certainty copy completeness", () => {
     expect(Object.keys(CERTAINTY_COPY).sort()).toEqual([...Certainty.options].sort());
   });
 
-  it("uses the canonical /sources vocabulary for certainty (no drift)", () => {
-    // These phrases are lifted verbatim from the /sources certainty key so the
-    // in-place badge and the full key never disagree.
-    expect(CERTAINTY_COPY.attested).toContain("Materially attested");
-    expect(CERTAINTY_COPY.textual).toContain("primary text");
-    expect(CERTAINTY_COPY.debated).toContain("scholars disagree");
+  it("says the same as the key on the Sources page", () => {
+    const page = fs.readFileSync("src/app/sources/page.tsx", "utf8");
+    for (const v of Certainty.options) expect(page, v).toContain(CERTAINTY_COPY[v]);
   });
 });
 
@@ -65,7 +63,7 @@ describe("heldByLabel", () => {
 });
 
 describe("ClaimBadge explains itself in place", () => {
-  it("discloses each chip's definition and a 'Full key' link to /sources", () => {
+  it("discloses each chip's definition and a link to the key to /sources", () => {
     const html = renderToStaticMarkup(
       <ClaimBadge provenance="biblical" certainty="textual" assertedBy="project" />,
     );

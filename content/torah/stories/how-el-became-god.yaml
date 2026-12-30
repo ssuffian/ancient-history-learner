@@ -244,7 +244,7 @@ compare:
       cells:
         - { text: "The father of the gods, and king.", cites: ["ugaritic-texts|the names of El"] }
         - { text: "A name for the God of Israel.", cites: ["gen|Gen 33:20"] }
-        - { text: "In Mark, Jesus prays with the word on the cross: “Eloi,” my God.", cites: ["mark|Mark 15:34"] }
+        - { text: "In Mark, Jesus cries out on the cross with a related word: “Eloi,” my God.", cites: ["mark|Mark 15:34"] }
         - { text: "It does not use the name El. God is Allah.", cites: ["quran|Q 112:1-4"] }
     - label: Other gods
       cells:

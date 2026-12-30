@@ -93,7 +93,7 @@ cast:
       - { title: "The study of the story", from: 1850, to: 2025, when: "From the 1800s until now", text: "Newer studies look at Michal herself, and not only at the two kings.", cites: [mccarter-1980, exum-michal] }
 scenes:
   - title: The first daughter
-    text: "King Saul is afraid of David. God is with David, and everyone loves him. Saul makes him an officer and sends him out to fight. Then he offers him his elder daughter, Merab. Only be brave for me, he says. But he is thinking: I will not touch him myself, let the Philistines do it. They are Israel’s enemies from the coast. David asks who he is to marry a king’s daughter. When the time comes, Merab is given to another man."
+    text: "King Saul is afraid of David. God is with David, and everyone loves him. Saul makes him an officer and sends him out to fight. Then he offers him his elder daughter, Merab. Only be brave for me, he says. But he is thinking: I will not touch him myself. Let the Philistines, Israel’s enemies from the coast, kill him. David asks who he is to marry a king’s daughter. When the time comes, Merab is given to another man."
     place: gibeah
     where: "Gibeah, Saul’s home town, a little north of Jerusalem."
     cites: ["1sam|1 Sam 18:12-19"]

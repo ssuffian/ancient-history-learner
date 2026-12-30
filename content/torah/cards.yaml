@@ -33,7 +33,7 @@
   when: { group: beginnings, set: { from: -2004, to: -1765, guess: true, label: "In the days of Peleg, years 1757 to 1996 from Adam" }, wrote: torah }
 - term: Nimrod
   kind: person
-  text: "A mighty hunter and king in Genesis, who rules Babel and other cities of Iraq. In later Jewish and Muslim stories he is the cruel king who throws young Abraham into a furnace. Genesis does not tell that."
+  text: "A mighty hunter and king in Genesis, who rules Babel and other cities in what is now Iraq. In later Jewish and Muslim stories he is the cruel king who throws young Abraham into a furnace. Genesis does not tell that."
   cites: ["gen|Gen 10:8-12", "genesis-rabbah|38:13"]
 - term: The curse of Ham
   kind: story
@@ -46,7 +46,7 @@
 - term: Abraham leaves home
   kind: story
   also: [lech lecha, lekh lekha, abrahams call, promised land, father abraham, abraham smashes the idols, broken idols]
-  text: "God tells Abraham, a man from Iraq, to leave his land and his father’s house and go to a country God will show him. God promises to make him a great nation. The well-known story that he first smashed his father’s idols is not in the Torah. The rabbis tell it, and so does the Qur’an."
+  text: "God tells Abraham, a man from what is now Iraq, to leave his land and his father’s house and go to a country God will show him. God promises to make him a great nation. The well-known story that he first smashed his father’s idols is not in the Torah. The rabbis tell it, and so does the Qur’an."
   cites: ["gen|Gen 12:1-7", "genesis-rabbah|38:13", "quran|Q 21:57-68"]
   tells: abrahams-call
   when: { group: family, set: { from: -1738, to: -1738, label: "Year 2023 from Adam" }, wrote: torah }
@@ -105,7 +105,7 @@
 - term: Judah and Tamar
   kind: story
   also: [tamar and judah, onan, onanism, levirate marriage]
-  text: "Judah, one of Jacob’s sons, keeps his widowed daughter-in-law Tamar from the marriage she is owed. She dresses as a prostitute, and he sleeps with her without knowing her. When she is accused, she shows his own staff and seal. “She is more right than I,” he says. King David comes from their son."
+  text: "Judah, one of Jacob’s sons, keeps his widowed daughter-in-law Tamar from the marriage she is owed. She dresses as a prostitute, and he sleeps with her without knowing who she is. When she is accused, she shows his own staff and seal. “She is more right than I,” he says. King David comes from their son."
   cites: ["gen|Gen 38:12-26", "ruth|Ruth 4:18-22"]
 - term: Joseph and his coat
   kind: story
@@ -125,7 +125,7 @@
   questions: [was-there-an-exodus]
   kind: story
   also: [baby moses, moses basket, bulrushes, moses in the bulrushes, pharaohs daughter, prince of egypt]
-  text: "Pharaoh orders that every Hebrew baby boy be thrown into the Nile. One mother puts her son in a basket among the reeds. Pharaoh’s daughter finds him, and raises him as her own. An older story from Iraq tells the same of King Sargon."
+  text: "Pharaoh orders that every Hebrew baby boy be thrown into the Nile. One mother puts her son in a basket among the reeds. Pharaoh’s daughter finds him, and raises him as her own. A story from ancient Iraq tells much the same about King Sargon, who is set adrift in a basket as a baby."
   cites: ["exod|Exod 1:22", "exod|Exod 2:1-10", "sargon-birth-legend"]
   stories: [out-of-egypt]
 - term: Manna
@@ -138,7 +138,7 @@
   questions: [was-there-an-exodus]
   kind: story
   also: [giving of the torah, mount sinai, moses gets the ten commandments, tablets of the law, two tablets, thou shalt not]
-  text: "Three months after leaving Egypt, Israel camps at a mountain in the desert. There is thunder, fire and the sound of a horn. God speaks the Ten Commandments, and Moses climbs up for the stone tablets. Nobody knows today which mountain it was."
+  text: "In the third month after leaving Egypt, Israel camps at a mountain in the desert. There is thunder, fire and the sound of a horn. God speaks the Ten Commandments, and Moses climbs up for the stone tablets. Nobody knows today which mountain it was."
   cites: ["exod|Exod 19:16-20", "exod|Exod 20:1-17"]
   tells: sinai-and-the-calf
   when: { group: wilderness, set: { from: -1313, to: -1313, label: "Year 2448 from Adam, fifty days after leaving Egypt" }, wrote: torah }
@@ -246,7 +246,7 @@
 - term: The kingdom splits
   kind: story
   also: [divided kingdom, israel and judah, rehoboam and jeroboam, scorpions, my little finger]
-  text: "After King Solomon dies, the northern tribes ask his son Rehoboam to lower their taxes. “My father beat you with whips,” he answers. “I will use scorpions.” They leave him. Now there are two small kingdoms: Israel in the north, and Judah in the south, with Jerusalem."
+  text: "After King Solomon dies, the northern tribes ask his son Rehoboam to make their heavy work lighter. “My father beat you with whips,” he answers. “I will use scorpions.” They leave him. Now there are two small kingdoms: Israel in the north, and Judah in the south, with Jerusalem."
   cites: ["1kgs|1 Kgs 12:12-20"]
   when: { group: divided-kingdom, set: { from: -930, to: -930, label: "About 930 BCE" }, wrote: kings }
 - term: Naboth’s vineyard
@@ -257,7 +257,6 @@
   stories: [fire-on-carmel]
   when: { group: divided-kingdom, set: { from: -874, to: -853, label: "In King Ahab’s reign, about 874–853 BCE" }, wrote: kings }
 - term: Elijah’s chariot of fire
-  questions: [how-did-el-become-god]
   kind: story
   also: [chariots of fire, chariot of fire, elijah goes to heaven, swing low sweet chariot, elijahs mantle, pass the mantle, still small voice]
   text: "The prophet Elijah never dies in the Bible. A chariot of fire comes, and a storm takes him up to heaven. His student Elisha picks up his cloak. That is why people wait for him to come back. Jews set out a cup for him at Passover."
@@ -273,7 +272,7 @@
 - term: Jonah and the whale
   kind: story
   also: [jonah, yonah, book of jonah, swallowed by a whale, big fish, nineveh repents, yunus, jonah and the big fish]
-  text: "God sends the prophet Jonah to warn Nineveh, the capital of the enemy. He takes a ship the other way. In a storm he is thrown into the sea, and a big fish swallows him. After three days it spits him out, and he goes. The city is sorry, and God spares it. Jonah is angry about that. Jews read the book on Yom Kippur, the day of asking forgiveness."
+  text: "God sends the prophet Jonah to warn Nineveh, a great city of Assyria, Israel’s enemy. He takes a ship the other way. In a storm he is thrown into the sea, and a big fish swallows him. After three days it spits him out, and he goes. The city is sorry, and God spares it. Jonah is angry about that. Jews read the book on Yom Kippur, the day of asking forgiveness."
   cites: ["jonah|Jonah 1:1-4", "jonah|Jonah 1:15-17", "jonah|Jonah 3:4-10", "jonah|Jonah 4:1-4", "quran|Q 37:139-148"]
   when: { group: divided-kingdom, set: { from: -786, to: -746, label: "In the reign of Jeroboam the Second, about 786–746 BCE", guess: true }, wrote: jonah }
 - term: The ten lost tribes
@@ -419,7 +418,7 @@
 - term: Shimon bar Yochai in the cave
   kind: story
   also: [shimon bar yochai, simeon bar yochai, rashbi, bar yochai, twelve years in a cave]
-  text: "Rabbi Shimon says that Rome builds only for itself, and is condemned to death. He and his son hide in a cave for twelve years, and live on a carob tree and a spring. When they come out, they are so angry to see people farming that their eyes burn up what they look at. God sends them back in for a year. Many Jews visit his grave in Meron on Lag BaOmer."
+  text: "Rabbi Shimon bar Yochai, a teacher in Roman times, says that Rome builds only for itself. He is condemned to death. He and his son hide in a cave for twelve years, and live on a carob tree and a spring. When they come out, they are so angry to see people farming that their eyes burn up what they look at. God sends them back in for a year. Many Jews visit his grave in Meron on Lag BaOmer."
   cites: ["talmud-bavli|Shabbat 33b:5-8", "wikipedia|Lag BaOmer"]
   when: { group: roman, set: { from: 135, to: 160, guess: true, label: "About 140–160 CE" }, wrote: talmud }
 - term: Bar Kokhba
@@ -450,7 +449,7 @@
 - term: An eye for an eye
   kind: saying
   also: [eye for an eye, tooth for a tooth, lex talionis, eye for eye]
-  text: "The Torah says that a person who hurts someone must pay “eye for eye, tooth for tooth.” It set a limit: no more than was done to you. An older law of King Hammurabi of Babylon says much the same. The rabbis ruled that it means paying money, and never a real eye."
+  text: "The Torah says that a person who hurts someone must pay “eye for eye, tooth for tooth.” Many readers see a limit in it: no more than was done to you. An older law of King Hammurabi of Babylon says much the same. The rabbis ruled that it means paying money, and never a real eye."
   cites: ["exod|Exod 21:23-25", "hammurabi-laws|196", "talmud-bavli|Bava Kamma 83b:8"]
 - term: Love your neighbor as yourself
   kind: saying
@@ -477,7 +476,7 @@
 - term: Swords into plowshares
   kind: saying
   also: [swords into ploughshares, beat swords into plowshares, nation shall not lift up sword, study war no more, plowshares]
-  text: "The prophet Isaiah describes a time of peace, when nations will beat their swords into plows and stop learning war. The same words are in the Book of Micah. A statue of it stands at the United Nations in New York."
+  text: "The prophet Isaiah describes a time of peace, when nations will beat their swords into plows and stop learning war. The same words are in the Book of Micah. A statue of a man beating a sword into a plow stands at the United Nations in New York."
   cites: ["isa|Isa 2:2-4", "micah|Mic 4:1-4"]
 - term: The wolf and the lamb
   kind: saying
@@ -577,7 +576,7 @@
   questions: [how-did-el-become-god]
   kind: being
   also: [livyatan, sea monster, leviathon, hobbes leviathan]
-  text: "A giant sea monster in the Bible. Tablets from Ugarit, an old city in Syria, tell of a twisting sea snake with almost the same name, which the storm god Baal kills. In the Bible God crushes it, or made it to play in the sea. The rabbis say that good people will eat it at a great feast at the end of time."
+  text: "A giant sea monster in the Bible. Tablets from Ugarit, an old city in Syria, tell of a twisting sea snake with almost the same name, which the storm god Baal kills. One psalm says that God crushed its heads. Another says that God made it to play in the sea. The rabbis say that good people will eat it at a great feast at the end of time."
   cites: ["ps|Ps 74:13-14", "ps|Ps 104:25-26", "job|Job 41:1-8", "talmud-bavli|Bava Batra 75a:1"]
 - term: Behemoth
   kind: being
@@ -597,7 +596,7 @@
 - term: Beelzebub
   kind: being
   also: [baal zebub, baal-zebub, lord of the flies]
-  text: "“Baal-zebub,” or “lord of the flies,” is the god of the Philistine city of Ekron in the Book of Kings. The name may be a joke on “Baal the prince.” In the New Testament he is the chief of the demons."
+  text: "“Baal-zebub,” or “lord of the flies,” is the god of the Philistine city of Ekron in the Book of Kings. The name may be a mocking change of “Baal the prince.” In the New Testament he is the chief of the demons."
   cites: ["2kgs|2 Kgs 1:2-4", "matthew|Matt 12:24"]
 - term: Gabriel and Michael
   kind: being
@@ -709,7 +708,7 @@
 - term: Sadducees
   kind: idea
   also: [essenes, sadducee, essene, sadducees and pharisees, jewish sects]
-  text: "One of the Jewish groups in the time of Jesus. They were close to the priests, and did not believe in life after death. The Pharisees were teachers who did. The Essenes lived strict lives apart from others. Many scholars link them to the Dead Sea Scrolls."
+  text: "One of the Jewish groups in the time of Jesus. They were close to the priests, and did not believe in life after death. The Pharisees were teachers who did. The Essenes lived strict lives apart from others. Many scholars link the Essenes to the Dead Sea Scrolls, old Jewish writings found in caves near the Dead Sea."
   cites: ["josephus-wars|2.8.14", "acts|Acts 23:6-8"]
 - term: Sanhedrin
   kind: idea
@@ -735,7 +734,7 @@
 - term: Amen
   kind: idea
   also: [hallelujah, alleluia, hosanna, selah, what does amen mean]
-  text: "Hebrew for “so be it,” or “it is sure.” In the Torah the people answer it to each curse and promise. “Hallelujah” means “praise the LORD,” and “hosanna” comes from “please save.” Nobody is sure what “selah” means. It stands in many psalms, and may be a note for the music."
+  text: "Hebrew for “so be it,” or “it is sure.” In the Torah the people answer it to each curse that is read out to them. “Hallelujah” means “praise the LORD,” and “hosanna” comes from “please save.” Nobody is sure what “selah” means. It stands in many psalms, and may be a note for the music."
   cites: ["deut|Deut 27:15", "ps|Ps 118:25", "ps|Ps 150:1-6"]
 - term: Diaspora
   kind: idea
@@ -765,7 +764,7 @@
 - term: Melchizedek
   kind: person
   also: [melchisedek, malkitzedek, king of salem]
-  text: "A king and priest of Salem who brings Abraham bread and wine and blesses him. Salem is usually taken to be Jerusalem. He comes from nowhere and is gone again. The New Testament uses that to call Jesus a priest forever, like him."
+  text: "A king and priest of Salem who brings Abraham bread and wine and blesses him. Salem is usually taken to be Jerusalem. Genesis does not say where he comes from or what becomes of him. The New Testament uses that to call Jesus a priest forever, like him."
   cites: ["gen|Gen 14:18-20", "hebrews|Heb 7:1-3"]
 - term: Pontius Pilate
   kind: person
@@ -790,11 +789,11 @@
 - term: Lazarus
   kind: person
   also: [raised from the dead, lazarus rises, martha and mary]
-  text: "A friend of Jesus, in John’s Gospel. He has been dead for four days when Jesus calls him, and he walks out of his tomb. Science uses his name for things that come back after they seemed gone."
+  text: "A friend of Jesus, in John’s Gospel. He has been dead for four days when Jesus calls him, and he walks out of his tomb. Scientists use his name for kinds of animals that are found alive after they seemed to have died out."
   cites: ["john|John 11:38-44"]
 - term: Gedaliah
   kind: person
   also: [gedalia, fast of gedaliah, tzom gedaliah, gedalya]
-  text: "The Jewish governor whom Babylon left in charge after it burned Jerusalem. A man from the royal family murdered him, and many of the last people fled to Egypt. Jews still fast for him on the day after Rosh Hashanah, the new year."
+  text: "The Jewish governor whom Babylon left in charge after it burned Jerusalem. A man from the royal family murdered him, and many of the people still in Judah fled to Egypt. Jews still fast for him on the day after Rosh Hashanah, the new year."
   cites: ["2kgs|2 Kgs 25:22-26", "wikipedia|Fast of Gedalia"]
   stories: [by-the-rivers-of-babylon]

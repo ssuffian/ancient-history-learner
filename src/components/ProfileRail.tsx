@@ -33,7 +33,7 @@ export function ProfileRail({
     <aside className="space-y-8 lg:sticky lg:top-8 lg:self-start">
       {profile.claims.length > 0 && (
         <section className="rounded-sm border border-[var(--limestone-line)] bg-background/40 p-5">
-          <h2 className="eyebrow mb-4">Claims</h2>
+          <h2 className="eyebrow mb-4">What we can say, and how sure we are</h2>
           <ClaimList claims={profile.claims} />
         </section>
       )}

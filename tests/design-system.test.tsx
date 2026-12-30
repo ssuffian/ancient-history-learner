@@ -100,22 +100,14 @@ describe("ClaimCard", () => {
     expect(screen.getByText(/2 Sam 5:3/)).toBeTruthy();
   });
 
-  it("renders relatedClaims as a relation link", () => {
-    render(<ClaimCard claim={claim} />);
-    expect(screen.getByText(/contradicts/)).toBeTruthy();
-    expect(screen.getByText(/claim-united-monarchy/)).toBeTruthy();
-  });
-
-  it("renders a relatedClaims target NOT in knownIds as plain text with no anchor", () => {
+  it("leaves out a related claim that is not on the page, and never shows its internal id", () => {
     render(<ClaimCard claim={claim} knownIds={new Set(["some-other-claim"])} />);
-    const relation = screen.getByText(/contradicts claim-united-monarchy/);
-    expect(relation.tagName).not.toBe("A");
-    expect(screen.queryByRole("link", { name: /claim-united-monarchy/ })).toBeNull();
+    expect(document.body.textContent).not.toMatch(/claim-united-monarchy|another statement/);
   });
 
   it("renders a relatedClaims target that IS in knownIds as an in-page anchor", () => {
     render(<ClaimCard claim={claim} knownIds={new Set(["claim-united-monarchy"])} />);
-    const link = screen.getByRole("link", { name: /claim-united-monarchy/ });
+    const link = screen.getByRole("link", { name: /Disagrees with another statement/ });
     expect(link.getAttribute("href")).toBe("#claim-united-monarchy");
   });
 });

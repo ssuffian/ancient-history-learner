@@ -1,0 +1,285 @@
+id: jacob-and-esau
+title: Jacob and Esau
+order: 8
+group: family
+status: ready
+reference: Genesis 25–28
+line: A twin takes his brother’s blessing and runs.
+who:
+  - { person: isaac, name: Isaac, role: "The son of Abraham and Sarah. He is old and blind when he gives his blessing." }
+  - { person: rebekah, name: Rebekah, role: "Isaac’s wife and the mother of the twins. She loves Jacob, and the plan is hers." }
+  - { person: esau, name: Esau, role: "The first twin, red and hairy. He is a hunter, and his father’s favorite." }
+  - { person: jacob, name: Jacob, role: "The second twin. He stays near the tents. Later he is given the name Israel." }
+  - { person: laban, name: Laban, role: "Rebekah’s brother, who lives in Haran. Jacob runs to him." }
+places: [beersheba, bethel, haran-city, edom-land, tyre, rome]
+torahTime:
+  label: Years 2108 to 2171 from Adam
+  year: 2108
+  basis: tradition
+  text: "Isaac is sixty when the twins are born, which makes it year 2108. Genesis does not say how old they are at the blessing. The rabbis worked it out from other ages, and reached sixty-three."
+  cites: ["gen|Gen 25:26", "talmud-bavli|Megillah 17a:2", "genesis-rabbah|65:19"]
+history:
+  status: setting
+  label: "Edom is real, the twins cannot be traced"
+  text: "No text outside the Bible mentions Jacob, Esau or their parents. Edom, the people who are said to come from Esau, is well known. Egyptian and Assyrian records name it, and its mines and towns have been dug up. Most scholars think that the story was written when Israel and Edom were neighbors."
+  cites: ["papyrus-anastasi-vi|§638", "assyrian-records|§239", ben-yosef-2019, finkelstein-silberman-2001]
+written:
+  label: Probably between about 850 and 400 BCE
+  short: "The twins stand for two peoples who lived side by side. The story knows that Edom served Judah, and it seems to know that Edom broke free. That fits the time of the kings."
+  settings:
+    - { voice: scholars, title: "While Judah and Edom had kings (about 850–600 BCE)", text: "The Book of Kings says that Edom threw off Judah’s rule in the 800s BCE. In the story, Isaac tells Esau that he will serve his brother, and one day shake off his yoke. Many scholars think that the writer already knew this.", cites: ["gen|Gen 27:39-40", "2kgs|2 Kgs 8:20-22"] }
+    - { voice: scholars, title: "After Jerusalem was lost (after 586 BCE)", text: "Priests seem to have added a second reason for Jacob’s journey: he must not marry a woman of Canaan. Marriage outside the people was a burning question for Judeans after the exile.", cites: ["gen|Gen 27:46", "gen|Gen 28:1-9", friedman-1987] }
+    - { voice: jewish, title: "With Moses (about 1300 BCE)", text: "In Jewish tradition Moses wrote the whole Torah. The words about Edom’s future are then a true prophecy.", cites: ["talmud-bavli|Bava Batra 14b"] }
+  clues:
+    - { title: Two reasons to leave, text: "Jacob runs because Esau wants to kill him. A few verses later he is calmly sent to find a wife, and Isaac blesses him again without a word about the trick.", cites: ["gen|Gen 27:41-45", "gen|Gen 28:1-5"] }
+    - { title: Two names at Bethel, text: "In the dream the LORD stands and speaks. In other verses of the same scene Jacob speaks only of “God.” Many scholars see two tellings woven together.", cites: ["gen|Gen 28:12-17", friedman-1987] }
+    - { title: "Esau’s wives", text: "Genesis lists the wives of Esau twice. The names in the two lists do not match.", cites: ["gen|Gen 26:34", "gen|Gen 28:9", "gen|Gen 36:2-3"] }
+  caution: "A story can be older than the words in which we have it. Scholars do not agree on where one writer stops and another begins, least of all in the scene at Bethel."
+meanwhile:
+  - { who: Egypt, text: "About 1200 BCE an officer on Egypt’s border reports that he has let herders from Edom through, so that their animals can drink. It is one of the oldest mentions of the name Edom.", cites: ["papyrus-anastasi-vi|§638"] }
+  - { who: Copper miners, text: "South of the Dead Sea people dug and melted copper on a large scale. By the late 900s BCE they had greatly improved their methods.", cites: [ben-yosef-2019] }
+timeline:
+  line: "The twins belong to a time before any kingdom. The people of Edom appear in records from about 1200 BCE. Long after Edom was gone, Jews and Christians went on arguing about Esau."
+  band: { from: -850, to: -400, label: The story is probably being written }
+  set:
+    - { title: "The traditional count", from: -1653, to: -1590, when: "About 1653 to 1590 BCE", voice: torah, text: "This turns years 2108 to 2171 into our calendar, using the traditional Jewish count.", cites: ["gen|Gen 25:26", "talmud-bavli|Megillah 17a:2"] }
+    - { title: "The kingdom of Edom", from: -1000, to: -550, when: "From about 1000 to 550 BCE", voice: scholars, guess: true, cites: [ben-yosef-2019, "wikipedia|Edom"] }
+  written:
+    - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote all five books of the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The main story", from: -850, to: -600, when: "Between about 850 and 600 BCE", voice: scholars, guess: true, text: "The stew, the trick and the cry are usually given to the storyteller who says “the LORD.” Some scholars date that writer later, after the fall of Jerusalem.", cites: [friedman-1987, van-seters-2015] }
+    - { title: "The priests’ verses", from: -600, to: -400, when: "Between about 600 and 400 BCE", voice: scholars, guess: true, text: "Priests are usually given the verses about ages and about marriage.", cites: [friedman-1987, "gen|Gen 28:1-9"] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Phoenicia, Greece, Egypt and Assyria"
+    when: "About 1200 BCE–120 CE"
+    line: "Phoenicians, on the coast of today’s Lebanon, and Greeks told of brothers at war. Egypt and Assyria wrote about the real Edom."
+    works: [philo-byblos, sennacherib-records]
+    entries:
+      - { title: "A letter from Egypt’s border", from: -1210, to: -1190, when: "About 1200 BCE", text: "Herders from Edom are let in to water their animals.", cites: ["papyrus-anastasi-vi|§638"] }
+      - { title: "King Sennacherib of Assyria", from: -701, to: -690, when: "701 BCE", works: [sennacherib-records], text: "A king of Edom brings gifts and kisses his feet.", cites: ["assyrian-records|§239"] }
+      - { title: "Philo of Byblos", from: 90, to: 130, when: "About 100 CE", works: [philo-byblos], text: "He writes in Greek about the old Phoenician stories. In one, a hunter in animal skins quarrels with his brother.", cites: ["philo-byblos|Hypsuranius and Ousous"] }
+      - { title: "Apollodorus", from: 100, to: 200, when: "About 100–200 CE", guess: true, text: "A Greek handbook of myths. It has twins who fight before they are born.", cites: ["apollodorus|2.2.1"] }
+  - id: early-jewish
+    voice: jewish
+    name: "Jubilees and Josephus"
+    when: "About 150 BCE–94 CE"
+    line: "Jewish writers from before the rabbis. In their time the Idumeans, the later people of Edom, were neighbors, enemies, and at last part of the Jewish people."
+    works: [jubilees, josephus]
+    entries:
+      - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: [jubilees], text: "Esau is violent from the start, and the brothers end in open war.", cites: ["jubilees|19:13-14", "jubilees|38:1-9"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "He tells the story to Greek and Roman readers, and is gentler with Esau.", cites: ["josephus-antiquities|1.18.7"] }
+  - id: new-testament
+    voice: christian
+    name: "The New Testament and Augustine"
+    when: "About 57–426 CE"
+    line: "Paul and other early Christians read the twins as a story about God’s choice. Augustine, a bishop in North Africa, wrote about them in a book that shaped the churches of the West."
+    entries:
+      - { title: "Paul to the Romans", from: 56, to: 58, when: "About 57 CE", text: "God chose Jacob before the twins had done anything.", cites: ["romans|Rom 9:10-13"] }
+      - { title: "The Letter to the Hebrews", from: 60, to: 95, when: "About 60–95 CE", text: "Esau is a warning: he sold what was holy for one meal.", cites: ["hebrews|Heb 12:16-17"] }
+      - { title: "Augustine, The City of God", from: 413, to: 426, when: "413–426 CE", text: "The older brother stands for the Jews, he says, and the younger for the Christians.", cites: ["augustine-city-of-god|16.35"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1167 CE"
+    line: "Jewish teachers under Roman, and later Christian and Muslim, rule. For them Esau was Rome, and still they could pity him."
+    entries:
+      - { title: "Genesis Rabbah", from: 400, to: 500, when: "About 400–500 CE", text: "Comments on Genesis. One rabbi says that nobody honored his father as Esau did.", cites: ["genesis-rabbah|65:16"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "He defends Jacob, almost word by word.", cites: ["rashi|Genesis 27:19"] }
+      - { title: "Ibn Ezra", from: 1089, to: 1167, when: "About 1089–1167 CE", text: "A scholar from Spain who will not explain the lie away.", cites: ["ibn-ezra|Genesis 27:19"] }
+  - id: islam
+    voice: islamic
+    name: "The Qur’an and al-Tabari"
+    when: "About 610–923 CE"
+    line: "In the Qur’an Jacob is the prophet Yaqub. It never mentions Esau, the stew or the trick. The historian al-Tabari collected stories about the twins from earlier tellers."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "Jacob is a gift to Abraham, and one of the prophets.", cites: ["quran|Q 21:72", "quran|Q 19:49"] }
+      - { title: "Al-Tabari", from: 839, to: 923, when: "839–923 CE", works: [al-tabari-history], text: "In his history the twins talk to each other in the womb.", cites: ["tabari|vol. 2, pp. 137–138"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They ask how the story was put together, and what copper mines and broken pots can tell us about Edom."
+scenes:
+  - title: Two nations in one womb
+    text: "Isaac and Rebekah have no children for twenty years. He prays, and she becomes pregnant with twins. They struggle so hard inside her that she asks God what is happening. Two nations are in your womb, he says, “and the elder shall serve the younger.” The first to come out is red and hairy, and is called Esau. The second is holding his brother’s heel. He is called Jacob."
+    place: beersheba
+    where: "In the dry south of Canaan, where Isaac camps with his herds."
+    cites: ["gen|Gen 25:20-26"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Twins of Argos, text: "The Greeks had such twins too. Acrisius and Proetus were sons of the king of Argos, a city in the south of Greece. They “quarrelled with each other while they were still in the womb.” Grown up, they fought for the kingdom. One drove the other out. In the end they divided the land, and each ruled half of it.", cites: ["apollodorus|2.2.1"], matters: "Nobody can show that one story comes from the other. In both, a quarrel between two states is traced back to before birth." }
+      - { voice: jewish, teller: early-jewish, title: The one who could write, works: [jubilees], text: "Jubilees, a Jewish book of about 150 BCE, leaves out Rebekah’s question and God’s answer. It tells at once which twin is better. Jacob is upright and learns to write. Esau is fierce, does not learn, and trains for war. Their grandfather Abraham is still alive. He sees how things are, and tells Rebekah to watch over Jacob.", cites: ["jubilees|19:13-14", "jubilees|19:15-22"], matters: "In Genesis the choice comes before the boys have done anything. Jubilees gives a reason for it that anyone can see.", more: { about: "Esau’s name", genesis: "“And the first came forth ruddy, all over like a hairy mantle.” The Hebrew words play on two names for his people’s land, Edom, “red,” and Seir, “hairy.”", telling: ["Josephus, the Jewish historian in Rome, explains to his Greek and Roman readers that the name Esau means hairy roughness. He keeps God’s answer, but he has Isaac ask the question instead of Rebekah.", "So in both of these books the mother loses her talk with God. In Genesis she goes and asks for herself, and she alone hears the answer. It never says that she told her husband."], cites: ["gen|Gen 25:22-25", "josephus-antiquities|1.18.1"] } }
+      - { voice: christian, teller: new-testament, title: Chosen before they were born, text: "Paul, writing to the Christians of Rome about 57 CE, asks why many Jews do not follow Jesus. Has God’s promise failed? No, he says. God has always chosen freely. The twins were not yet born, and had done nothing good or bad, when God said that the elder would serve the younger. He adds a line from the prophet Malachi: “Jacob I loved, but Esau I hated.”", cites: ["romans|Rom 9:6-9", "romans|Rom 9:10-13"], matters: "These verses started one of the longest arguments among Christians. Does God decide before birth who will be saved?", more: { about: "what Malachi was talking about", genesis: "Genesis never says that God hated Esau. It says that one people will be stronger than the other.", telling: ["Malachi wrote in the 400s BCE, when Judah was poor and Edom lay in ruins. His people doubted that God loved them. Look at Edom, he answers. He is speaking of two countries, and not of two babies.", "Paul uses the line for his own question. A little later he says that God has not cast off his people. Christians have argued ever since over whether he meant single persons or whole peoples."], cites: ["gen|Gen 25:23", "mal|Mal 1:2-4", "romans|Rom 11:1"] } }
+      - { voice: jewish, teller: rabbis, title: The house of study and the house of idols, text: "The rabbis explain the struggle. When Rebekah passed a house of study, Jacob pushed to get out. When she passed a temple of idols, Esau did. But they also say that the boys could not be told apart until they were thirteen. They compare them with a myrtle and a thorn bush. While they are small, both look the same.", cites: ["genesis-rabbah|63:6", "genesis-rabbah|63:10"], matters: "The rabbis hold both views. In one the twins are different from the beginning. In the other they become different.", more: { about: "two peoples on a scale", genesis: "“And the one people shall be stronger than the other people.” The rabbis read it as a rule for all of history.", telling: ["The two peoples are Israel and Rome, they said. Rashi, the great commentator of the 11th century, says that they will never be great at the same time. When one rises, the other falls.", "Genesis Rabbah also turns the line about serving into a condition. If Jacob is worthy of it, Esau will serve him. If he is not, Jacob will serve. The promise does not work by itself."], cites: ["gen|Gen 25:23", "genesis-rabbah|63:7", "rashi|Genesis 25:23"] } }
+      - { voice: islamic, teller: islam, title: The twin who gave way, works: [al-tabari-history], text: "The Qur’an does not mention the birth of the twins. Al-Tabari, a historian in Baghdad who died in 923 CE, reports a story. When the time comes, Jacob is about to go first. Esau says that he will block the way and kill their mother if he does. So Jacob holds back, and Esau is born before him.", cites: ["tabari|vol. 2, pp. 137–138"], matters: "It settles who should have been first. Jacob gave up his place to save his mother’s life." }
+      - { voice: scholars, teller: scholars, title: A family story about two countries, theory: Ancestors who stand for nations, text: "Edom means “red.” Seir, another name for its land, sounds like the word for hairy. Jacob will later be called Israel. Most scholars read the story as a tale about two peoples who knew that they were related. Genesis says that Edom had kings first, and yet Israel grew stronger.", cites: ["gen|Gen 25:25-30", "gen|Gen 36:8-9", "gen|Gen 36:31", finkelstein-silberman-2001], matters: "It is a remarkable way to speak of a rival. The Torah makes him a twin brother, from the same father and mother.", more: { about: "the younger son who wins", genesis: "“And after that came forth his brother, and his hand had hold on Esau’s heel; and his name was called Jacob.”", telling: ["Jacob’s name, Yaakov (יַעֲקֹב), sounds like the Hebrew for heel. Later Esau will hear another word in it: to cheat. Scholars think that the name first meant something like “may God protect.” Such names are known from other peoples of the region.", "Genesis is full of younger sons who pass their elders: Abel, Isaac, Jacob, Joseph, Ephraim. In the Book of Deuteronomy a father may not do this. He must give the double share to his firstborn, even if he loves another son more."], cites: ["gen|Gen 25:26", "gen|Gen 27:36", "deut|Deut 21:15-17", "wikipedia|Jacob"] } }
+  - title: The red stew
+    text: "Esau becomes a hunter, and Isaac loves him, because he likes the meat. Jacob stays by the tents, and Rebekah loves him. One day Esau comes in from the field, worn out. Jacob is cooking lentils. Let me swallow some of that red stuff, says Esau. Sell me your birthright first, says Jacob. That is the firstborn’s place in the family. I am about to die, says Esau, so what use is it to me? He swears, eats, and leaves."
+    place: beersheba
+    where: "At the family’s camp in the south of Canaan."
+    cites: ["gen|Gen 25:27-34"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The hunter in skins, works: [philo-byblos], place: tyre, text: "Philo of Byblos, who wrote about 100 CE, retells an old story from Tyre, a city on the coast of Lebanon. Two brothers quarrel. One is the first to build huts out of reeds. The other, Ousous, hunts wild animals and is the first to make clothes from their skins. The names Ousous and Esau even sound a little alike.", cites: ["philo-byblos|Hypsuranius and Ousous"], matters: "Some scholars think that the two stories share a root. Others see only a common pattern: the brother of the wild and the brother of the house. It cannot be settled." }
+      - { voice: jewish, teller: early-jewish, title: In a year of hunger, works: [jubilees, josephus], text: "In Jubilees, the Jewish retelling from the 2nd century BCE, there is a famine in the land when Esau comes home hungry. He sells, “and Jacob became the elder.” Josephus, writing for Romans, says that Jacob took advantage of his brother’s hunger and forced him to give up the birthright. People then called Esau “Edom,” “red,” as a joke, because the food was red.", cites: ["jubilees|24:2-7", "josephus-antiquities|2.1.1"], matters: "In both books Esau is truly hungry. That makes the sale look less foolish, and Jacob harder." }
+      - { voice: christian, teller: new-testament, title: One meal, text: "The Letter to the Hebrews, an early Christian text, warns its readers not to be like Esau, “who sold his birthright for one meal.” Afterward he wanted the blessing and was turned away. He found no way to change it, though he looked for it with tears.", cites: ["hebrews|Heb 12:16-17"], matters: "The letter is written to tired people who may give up their faith. Esau shows them what cannot be bought back." }
+      - { voice: jewish, teller: rabbis, title: Food for mourners, text: "Why lentils? Abraham had died that very day, the rabbis say, and Jacob was cooking for his father, who was in mourning. Lentils are round, as mourning is a wheel that comes round to everyone. They also have no opening, no mouth. So a mourner has no words.", cites: ["genesis-rabbah|63:14", "talmud-bavli|Bava Batra 16b:11"], matters: "It puts a grief behind the quarrel that Genesis does not mention. By the Torah’s own ages Abraham is indeed still alive when the twins are born, and dies when they are fifteen.", more: { about: "was it a fair sale?", genesis: "“So Esau despised his birthright.” The last word of the scene blames Esau. It says nothing about what Jacob did.", telling: ["Rashi asks what the birthright was. In the days before there were priests, he explains, the firstborn served God at the altar. Jacob did not think that Esau was fit for that. And Esau was afraid of it, because mistakes in that service were punished.", "So on this reading Jacob does not want money or land. He wants a duty that his brother does not care about."], cites: ["gen|Gen 25:34", "rashi|Genesis 25:31", "rashi|Genesis 25:32"] } }
+      - { voice: scholars, teller: scholars, title: What was he selling?, theory: Comparing Genesis with old contracts, text: "The firstborn usually inherited more than his brothers. How much more was different from place to place. A tablet from Nuzi, a town in northern Iraq, was once read as a sale of a birthright for three sheep. Looked at again, it does not say that the seller was the eldest son. Other tablets do show men selling part of what they would inherit.", cites: ["selman-1977|the birthright", "deut|Deut 21:17"], matters: "It is one of several proofs from the tablets that did not last. The story does not need them. Its point is how quickly Esau lets go." }
+    brief:
+      - { teller: islam, text: "The Qur’an does not mention the stew or the birthright. Jacob is named there among the prophets, with Abraham and Isaac.", cites: ["quran|Q 2:136"] }
+  - title: The goatskins
+    text: "Isaac is old and blind. He asks Esau to hunt, and to cook for him, so that he can bless him before he dies. Rebekah hears it. She tells Jacob to bring two young goats, dresses him in Esau’s clothes, and ties the skins on his smooth arms. I am Esau, he tells his father. “The voice is the voice of Jacob,” says Isaac, “but the hands are the hands of Esau.” He smells the clothes, and he blesses him."
+    place: beersheba
+    where: "In Isaac’s tent."
+    cites: ["gen|Gen 27:1-29"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Heaven clouds his mind, works: [jubilees], text: "The writer of Jubilees, a Jewish book of the 2nd century BCE, does not want Jacob to lie. Here he says only, “I am thy son.” And why does Isaac not notice? “It was a dispensation from heaven to remove his power of perception.” God himself, in other words, kept him from seeing it.", cites: ["jubilees|26:13-18"], matters: "It is an early try at the hardest question in the story. If God wanted Jacob to be blessed, why did it take a lie?", more: { about: "Rebekah’s own blessing", genesis: "In Genesis Rebekah gives orders and makes the plan, but blesses nobody. “Upon me be thy curse, my son,” she says when Jacob is afraid.", telling: ["Jubilees gives her a scene of her own before this one. The spirit of righteousness comes down into her mouth. She lays her hands on Jacob’s head and blesses him at length, as a father would.", "Josephus, writing for Romans, goes the other way about Jacob. He says that Jacob was afraid that his father would catch him in his evil practice. He does not excuse it."], cites: ["gen|Gen 27:13", "jubilees|25:14-23", "josephus-antiquities|1.18.6"] } }
+      - { voice: christian, teller: new-testament, title: Not a lie but a mystery, text: "Augustine, a bishop in North Africa, wrote about this about 420 CE. He calls Jacob a man without guile, and asks what his guile could be. His answer is that it is a deep mystery and a sign of Christ. Jacob in the goatskins is like Christ, who carried sins that were not his own.", cites: ["augustine-city-of-god|16.37"], matters: "Augustine thought that lying is always wrong. So he had to find something in the scene that is more than a trick." }
+      - { voice: jewish, teller: rabbis, title: The best son a father had, text: "Rabban Shimon ben Gamliel led the rabbis in the 2nd century. All his life he served his father, he says, and he did not do a hundredth part of what Esau did. He wore dirty clothes for it, and clean ones to go out. Esau put on his finest clothes to serve his father. Those are the clothes that Jacob is wearing.", cites: ["genesis-rabbah|65:16"], matters: "The rabbis called Esau wicked, and Rome was their Esau. They still said that in this he was better than they were.", more: { about: "did Jacob lie?", genesis: "“I am Esau thy first-born; I have done according as thou badest me.” The words are as plain as they can be.", telling: ["Rashi divides the sentence. “I am he that brings food to you, and Esau is your first-born.” Read that way, every word is true.", "Abraham ibn Ezra, a scholar from Spain in the 12th century, calls such explanations nonsense. Sometimes even a prophet has to say what is not so, he says.", "The rabbis also show what it cost. In Genesis Rabbah Jacob goes for the goats because he is forced to, and weeping."], cites: ["gen|Gen 27:19", "rashi|Genesis 27:19", "ibn-ezra|Genesis 27:19", "genesis-rabbah|65:15"] } }
+      - { voice: islamic, teller: islam, title: The touch and the smell, works: [al-tabari-history], text: "Al-Tabari, the historian in Baghdad, has a version from earlier tellers. It is the mother’s plan here too. Isaac says that the touch is Esau’s, but the smell is Jacob’s. It is Esau, their mother tells him. So he prays that prophets and kings will come from this son.", cites: ["tabari|vol. 2, pp. 137–138"], matters: "The Qur’an is silent about all this. Muslims honor Jacob as a prophet, and al-Tabari passes the story on as something that people told." }
+      - { voice: scholars, teller: scholars, title: Rebekah knows something, theory: Reading the story as a whole, text: "Isaac plans to bless one son, alone and in private. Only Rebekah has heard God say that the elder will serve the younger. Genesis does not say that she ever told Isaac. Some readers see a mother who carries out what God said. Others see a wife who tricks a blind man and tears her family apart.", cites: ["gen|Gen 25:22-23", "gen|Gen 27:5-10"], matters: "The narrator does not judge. He shows what it costs. Rebekah sends Jacob away for “a few days,” and Genesis never says that she saw him again.", more: { about: "what goes around", genesis: "“And he discerned him not, because his hands were hairy, as his brother Esau’s hands.” A son deceives his father with a goat and a piece of clothing.", telling: ["The same things come back. In the dark Jacob is given Leah in place of Rachel. He complains, and Laban answers that in his country the younger is not put before the firstborn.", "Years later Jacob’s own sons bring him Joseph’s coat, dipped in the blood of a goat, and he believes that his son is dead. Many readers, old and new, have seen a plan in this. The narrator leaves it to them."], cites: ["gen|Gen 27:23", "gen|Gen 27:44", "gen|Gen 29:25-26", "gen|Gen 37:31-33"] } }
+    brief:
+      - { teller: neighbors, text: "Old laws and contracts say much about what a father leaves to his sons. No neighbor that we know of has a story about a blessing stolen in this way.", cites: ["selman-1977|the birthright"] }
+  - title: Esau’s cry
+    text: "Jacob has hardly left when Esau comes in with his food. Who are you? asks Isaac, and begins to tremble. He has blessed another, and the blessing will stand. Esau gives “an exceeding great and bitter cry.” “Hast thou but one blessing, my father?” he asks, and weeps. Isaac has only this for him: he will live by his sword and serve his brother, until one day he shakes off his yoke. Esau plans to kill Jacob once their father is dead."
+    place: beersheba
+    where: "In the same tent, a few minutes later."
+    cites: ["gen|Gen 27:30-41"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Two books and two Esaus, works: [jubilees, josephus], text: "In Jubilees, the Jewish book of the 2nd century BCE, Isaac’s last words to Esau are almost a curse. If he ever throws off the yoke, he will sin, and his family will be rooted out. Josephus, two centuries later, is kinder. His Isaac prays that Esau will be famous for hunting and for strength, he and his children after him.", cites: ["jubilees|26:33-34", "josephus-antiquities|1.18.7"], matters: "When Jubilees was written, Judea and Idumea, the later Edom, were at war. By the time of Josephus the Idumeans had lived as Jews for about two hundred years.", more: { about: "what Rebekah was afraid of", genesis: "“Why should I be bereaved of you both in one day?” If one twin kills the other, she will lose the killer as well.", telling: ["In Jubilees Jacob is not afraid of his brother. If he tries to kill me, he says, I will kill him. His mother begs him to go all the same. After he has left she weeps, and Isaac comforts her: he goes in peace, and he will come back in peace.", "John Hyrcanus, a Jewish ruler, conquered the Idumeans in the late 100s BCE. Josephus says that they could stay if they were circumcised and lived by the Jewish laws. From then on they counted as Jews. King Herod came from such a family."], cites: ["gen|Gen 27:45", "jubilees|27:1-6", "jubilees|27:13-18", "josephus-antiquities|13.9.1", "josephus-antiquities|14.15.2"] } }
+      - { voice: jewish, teller: rabbis, title: The cry that came back, text: "One cry that Jacob drew from Esau was paid for, says Rabbi Hanina in Genesis Rabbah. When? In Shushan, the capital of Persia. There Mordecai the Jew cried “a loud and a bitter cry,” because Haman wanted to kill all his people. The Bible uses nearly the same words for the two cries.", cites: ["genesis-rabbah|67:4", "esth|Esth 4:1", "esth|Esth 3:1", "gen|Gen 36:12"], matters: "The rabbis were on Jacob’s side, and they counted Haman among Esau’s descendants. Still they said that Esau’s tears had to be answered for.", more: { about: "why Isaac trembled", genesis: "“And Isaac trembled very exceedingly.” It is one of the strongest phrases in the whole story.", telling: ["The rabbis say that he trembled more here than when he lay bound on the altar as a boy. He was asking himself who had come between him and God, so that he blessed the wrong son.", "Then he says, “yea, and he shall be blessed.” Rashi notices this. Nobody can say that Jacob has the blessing only by a trick, because Isaac, who now knows, confirms it.", "He also has Isaac find out about the sale of the birthright. Then I have blessed the real firstborn, he says."], cites: ["gen|Gen 27:33", "genesis-rabbah|67:2", "rashi|Genesis 27:33", "rashi|Genesis 27:36"] } }
+      - { voice: islamic, teller: islam, title: As many as the dust, works: [al-tabari-history], text: "In al-Tabari’s history Esau comes in from the hunt and finds that his brother has been before him. He is angry and swears to kill him. Isaac has one prayer left for him. May his children be as many as the dust, and may nobody rule them but their own people.", cites: ["tabari|vol. 2, pp. 137–138"], matters: "In Genesis Esau is told that he will serve. Here he is promised that his people will be free. Al-Tabari’s sources made him the ancestor of the Romans, a great power of their time." }
+      - { voice: scholars, teller: scholars, title: A prophecy from a later time, theory: How the ending fits history, text: "The Bible says that King David put soldiers all over Edom. In the 800s BCE Edom rebelled against King Joram of Judah and chose its own king. Isaac’s words follow the same course: first the yoke, then freedom. Many scholars conclude that the last line was written, or added, after the revolt.", cites: ["gen|Gen 27:39-40", "2sam|2 Sam 8:14", "2kgs|2 Kgs 8:20-22"], matters: "It is one of the few places where a line in Genesis can be set beside a dated event. Readers who take it as prophecy see the same match.", more: { about: "a blessing that sounds like a curse", genesis: "Jacob gets “of the dew of heaven, and of the fat places of the earth.” Esau is given nearly the same words, but the Hebrew can be read in two ways.", telling: ["The small Hebrew word min can mean “of” or “away from.” Some translations give Esau a share in the rich land and the dew. Others say that he will live far from both. Jubilees reads it the second way.", "The land of Edom suits either reading. It is dry on most sides, but the high ground gets enough rain for fields."], cites: ["gen|Gen 27:28", "gen|Gen 27:39", "jubilees|26:33-34"] } }
+    brief:
+      - { teller: neighbors, text: "The Greek twins of Argos ended their war by dividing the land. No neighbor’s story has a cry like Esau’s.", cites: ["apollodorus|2.2.1"] }
+      - { teller: new-testament, text: "The Letter to the Hebrews says that Isaac blessed both sons by faith. It also says that Esau’s tears came too late.", cites: ["hebrews|Heb 11:20", "hebrews|Heb 12:16-17"] }
+  - title: The ladder
+    text: "Rebekah sends Jacob to her brother Laban in Haran, far to the north. On the way the sun goes down, and he sleeps in the open with a stone at his head. He dreams of a ladder that reaches heaven, with angels going up and down. The LORD promises him the land, many children, and his company wherever he goes. Jacob wakes up afraid. “This is none other than the house of God,” he says, and he calls the place Bethel."
+    place: bethel
+    where: "On the hills north of Jerusalem, on the road from Beersheba to Haran."
+    cites: ["gen|Gen 27:42-45", "gen|Gen 28:10-19"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Stairs for the gods, place: babylon, text: "The cities of Mesopotamia, in today’s Iraq, had high stepped towers with a shrine for a god. Long stairs led up to it. The tower of Babylon was called “the house of the foundation of heaven and earth.” Jacob calls his place the house of God and the gate of heaven. The Hebrew word for his “ladder” can also mean a stairway.", cites: ["wikipedia|Ziggurat", "gen|Gen 28:17"], matters: "Many scholars think that such a tower stands behind the dream. It is a likeness, and not a proof. Jacob has no tower and no temple, only a stone." }
+      - { voice: jewish, teller: early-jewish, title: Out in the open, works: [josephus], text: "Josephus, the Jewish historian in Rome, says that Jacob would not stay with the people of the country, because he hated them. So he slept outside on a heap of stones. Those who came down the ladder looked more excellent than human beings, and at last God stood above it, plain to see.", cites: ["josephus-antiquities|1.19.1"], matters: "In Genesis nobody is mentioned near the place, and we do not learn why he sleeps outside. Josephus fills the gap, and not kindly." }
+      - { voice: christian, teller: new-testament, title: The ladder is a person, text: "In the Gospel of John, a life of Jesus, he meets a man called Nathanael. Here is an Israelite in whom there is no deceit, he says. Then he promises that they will see heaven opened, “and the angels of God ascending and descending on the Son of Man.” By the Son of Man he means himself.", cites: ["john|John 1:47-51"], matters: "Israel is Jacob’s other name, and Jacob was the one with the deceit. Now it is Jesus, and not a place, who joins heaven and earth." }
+      - { voice: jewish, teller: rabbis, title: The stones that quarreled, text: "Genesis speaks first of stones at Jacob’s head, and in the morning of one stone. The rabbis explain it. The stones argued over which of them the good man should rest his head on, and God made them into one. They also say that Jacob brought in the evening prayer here, as Abraham had the morning prayer and Isaac the afternoon prayer.", cites: ["rashi|Genesis 28:11", "talmud-bavli|Chullin 91b:8", "talmud-bavli|Berakhot 26b:5-7"], matters: "Jews pray three times a day. In this telling they are praying with their three ancestors, and the prayer for the dark comes from a man alone on the road.", more: { about: "what the ladder is", genesis: "“And behold the angels of God ascending and descending on it.” Why up first? Angels should start in heaven.", telling: ["Rashi answers that the angels who had walked with Jacob in the land were not allowed to leave it. They went up, and others came down to go with him abroad.", "Genesis Rabbah has several more readings. The ladder is the ramp of the altar in the Temple, and the angels are the priests. Or it is Mount Sinai, because the Hebrew letters of both words add up to 130, and the angels are Moses and Aaron.", "Jacob had just cheated his brother, and God does not say a word about it. The rabbis noticed other silences more than that one."], cites: ["gen|Gen 28:12", "rashi|Genesis 28:12", "genesis-rabbah|68:12"] } }
+      - { voice: scholars, teller: scholars, title: How a holy place got its story, theory: A story that explains a name, text: "Bethel means “house of God.” It was a great holy place of the northern kingdom of Israel, with an altar set up by King Jeroboam. Many scholars think that people there told how their ancestor had found it. The scene seems to join two tellings. In one God speaks from above, and in the other Jacob sees the angels.", cites: ["gen|Gen 28:16-19", "1kgs|1 Kgs 12:28-29", friedman-1987], matters: "Later the Book of Kings condemns Bethel, because the only right place is Jerusalem. The story of Jacob’s dream was kept all the same.", more: { about: "a promise with an if", genesis: "“Surely the LORD is in this place; and I knew it not.” Then Jacob makes a vow, and it has conditions.", telling: ["If God goes with me, he says, and gives me bread and clothes, and I come home in peace, then the LORD will be my God. God has just promised all of that for nothing.", "Some readers think that Jacob is still making deals. Others say that he only repeats the promise in his own words. The Hebrew can also be read “when,” some add, and not “if.”"], cites: ["gen|Gen 28:15-16", "gen|Gen 28:20-22"] } }
+    brief:
+      - { teller: islam, text: "The Qur’an does not mention the ladder. It says that God gave Jacob to Abraham, and made him and his father Isaac leaders who guide others.", cites: ["quran|Q 21:72-73"] }
+  - title: Esau becomes a nation
+    text: "Jacob is away for twenty years. When he comes home, Esau marches toward him with four hundred men. Jacob is terrified, sends gifts ahead, and bows seven times. But Esau runs to meet him and hugs him, and both of them weep. Later they bury their father together. Then Esau moves to the hills of Seir, south of the Dead Sea, and his family becomes the people of Edom."
+    place: edom-land
+    where: "The land of Edom, in the south of today’s Jordan."
+    cites: ["gen|Gen 31:41", "gen|Gen 33:1-11", "gen|Gen 35:29", "gen|Gen 36:6-9"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Edom in the records, works: [sennacherib-records], text: "About 1200 BCE an officer on Egypt’s border writes that he has let in herders from Edom with their animals. In 701 BCE King Sennacherib of Assyria lists the kings who came to him with gifts and kissed his feet. One of them is Malik-rammu of Edom. By then Edom was a small kingdom like Judah, and it paid the same master.", cites: ["papyrus-anastasi-vi|§638", "assyrian-records|§239"], matters: "Edom is not only a name in a story. It appears in the records of the two greatest powers of the time." }
+      - { voice: jewish, teller: early-jewish, title: No peace in the end, works: [jubilees], text: "Jubilees, the Jewish book of the 2nd century BCE, does not end with the hug. The brothers swear to love each other. After Isaac’s death Esau’s sons force their father into a war, and Jacob kills him with an arrow. Edom serves Israel “until this day,” says the book.", cites: ["jubilees|35:18-24", "jubilees|37:1-13", "jubilees|38:1-9", "jubilees|38:10-14"], matters: "The writer turns the wars of his own time into a family story. The last section on this page tells it in full." }
+      - { voice: christian, teller: new-testament, title: Who is Jacob now?, text: "Augustine, the bishop in North Africa, says that nearly all Christian writers read the twins in one way. The elder people are the Jews, and they will serve the younger people, the Christians. By then the Roman empire was Christian, and this reading helped to excuse treating Jews as lower than others.", cites: ["augustine-city-of-god|16.35"], matters: "Each side called itself Jacob and the other Esau. Only one side had an empire behind it.", more: { about: "Paul and the later church", genesis: "“And the elder shall serve the younger.” The sentence was about Israel and Edom. Nobody in Genesis is a Jew or a Christian.", telling: ["Paul does not call the Jews Esau. In his letter to the Romans he hopes that all Israel will be saved, and he warns others not to look down on them.", "The step from Paul to Augustine’s reading was taken by later Christians, when church and synagogue had become two separate bodies. Many churches have since turned away from it."], cites: ["gen|Gen 25:23", "romans|Rom 11:18", "romans|Rom 11:26"] } }
+      - { voice: jewish, teller: rabbis, title: Esau is Rome, place: rome, text: "The rabbis lived under Rome, which had destroyed the Temple. When they said Esau or Edom, they often meant Rome. They compared the empire with a pig, which stretches out its split hooves as if to say that it is clean. When Rome became Christian, the name passed to the Christian world.", cites: ["genesis-rabbah|65:1", "talmud-bavli|Megillah 6a:15-18", "jewish-encyclopedia|Edom"], matters: "A people with no army could speak in this way about its rulers. It also made a brother’s name into a name for an enemy.", more: { about: "Esau’s kiss", genesis: "“And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him; and they wept.” In Torah scrolls there are dots over the word for “kissed him.”", telling: ["What do the dots mean? Rabbi Shimon ben Elazar said that at that moment Esau felt pity, and kissed him with his whole heart. Rabbi Yannai said no. He wanted to bite him, and Jacob’s neck turned to marble. One wept for his neck, and the other for his teeth.", "Both answers stand side by side in Genesis Rabbah. The Torah itself says, “Thou shalt not abhor an Edomite, for he is thy brother.”"], cites: ["gen|Gen 33:4", "genesis-rabbah|78:9", "deut|Deut 23:7"] } }
+      - { voice: islamic, teller: islam, title: The father of the Romans, works: [al-tabari-history], text: "Al-Tabari’s sources also join Esau to Rome, but without anger. Esau marries a daughter of his uncle Ishmael. Their son is called al-Rum, and the Romans come from him. When Jacob comes home he is afraid, al-Tabari says, though Esau had never done anything but good to him.", cites: ["tabari|vol. 2, pp. 134–137"], matters: "By Romans he means the Byzantines, the Christian empire to the north. They are rivals of the Muslims in his time, and also cousins." }
+      - { voice: scholars, teller: scholars, title: Copper and kings, theory: What the ground shows, text: "Most of the towns of Edom that have been dug up are from the 700s to the 500s BCE. So many scholars held that it had no king before then. Then copper mines in the valley south of the Dead Sea were dated to the centuries around 1000 BCE. One team argues that only a kingdom could have run them. Others are not convinced, and keep the later date.", cites: ["wikipedia|Edom", ben-yosef-2019], matters: "Genesis says that Edom had kings before Israel did. If the mines belonged to a kingdom, that line may keep a real memory.", more: { about: "how a brother became an enemy", genesis: "“And these are the kings that reigned in the land of Edom, before there reigned any king over the children of Israel.”", telling: ["A fort in the south of Judah has kept letters in ink on broken pots, from about 600 BCE. One orders soldiers to be sent to another town in a hurry, “lest Edom should come there.”", "When Babylon destroyed Jerusalem in 586 BCE, a psalm accuses the Edomites of cheering. Prophets speak of Edom with rage. The king of Babylon put an end to Edom a few decades later.", "None of that anger is in the scene where the brothers meet. The Torah keeps a different memory beside it, in which Esau is the one who forgives."], cites: ["gen|Gen 36:31", "wikipedia|Arad ostraca", "ps|Ps 137:7", "wikipedia|Edom", "gen|Gen 33:4"] } }
+compare:
+  texts:
+    - { voice: torah, name: Genesis }
+    - { voice: jewish, name: Jubilees }
+    - { voice: jewish, name: Genesis Rabbah and Rashi }
+    - { voice: islamic, name: Al-Tabari }
+  rows:
+    - label: The birth
+      cells:
+        - { text: "They struggle. Jacob comes second, holding Esau’s heel.", cites: ["gen|Gen 25:22-26"] }
+        - { text: "No struggle is told. Jacob is upright and Esau is fierce.", cites: ["jubilees|19:13-14"] }
+        - { text: "Jacob pulls toward the house of study, and Esau toward the idols.", cites: ["genesis-rabbah|63:6"] }
+        - { text: "Jacob lets Esau go first, to save their mother.", cites: ["tabari|vol. 2, pp. 137–138"] }
+    - label: The stew
+      cells:
+        - { text: "Esau is worn out from hunting.", cites: ["gen|Gen 25:29-34"] }
+        - { text: "There is a famine.", cites: ["jubilees|24:2-7"] }
+        - { text: "The lentils are for Isaac, who mourns Abraham.", cites: ["genesis-rabbah|63:14"] }
+        - { text: "It is not in the pages we follow here.", cites: ["tabari|vol. 2, pp. 137–138"] }
+    - label: What Jacob says to his father
+      cells:
+        - { text: "“I am Esau thy first-born.”", cites: ["gen|Gen 27:19"] }
+        - { text: "“I am thy son.”", cites: ["jubilees|26:13-18"] }
+        - { text: "Words that can be read as the truth, says Rashi.", cites: ["rashi|Genesis 27:19"] }
+        - { text: "His mother speaks for him, and says that it is Esau.", cites: ["tabari|vol. 2, pp. 137–138"] }
+    - label: What is left for Esau
+      cells:
+        - { text: "To live by the sword, and one day to be free.", cites: ["gen|Gen 27:39-40"] }
+        - { text: "To serve. If he breaks free, his family will be destroyed.", cites: ["jubilees|26:33-34"] }
+        - { text: "To be free if Israel breaks the Torah, says Rashi.", cites: ["rashi|Genesis 27:40"] }
+        - { text: "Children like the dust, ruled only by their own people.", cites: ["tabari|vol. 2, pp. 137–138"] }
+    - label: How it ends between them
+      cells:
+        - { text: "With a hug and tears.", cites: ["gen|Gen 33:1-11"] }
+        - { text: "With a war. Jacob kills Esau.", cites: ["jubilees|38:1-9"] }
+        - { text: "With a kiss, or a bite. The rabbis disagree.", cites: ["genesis-rabbah|78:9"] }
+        - { text: "Jacob is afraid, but Esau never does him harm.", cites: ["tabari|vol. 2, pp. 134–137"] }
+fuller:
+  teller: early-jewish
+  voice: jewish
+  title: The last war of the twins
+  intro: "In Genesis the brothers make peace. Jubilees, a Jewish book of about 150 BCE, goes on. When it was written, Judea was fighting the Idumeans, who lived to its south and were seen as Esau’s people. The book tells their war as a family story."
+  parts:
+    - { title: A mother’s last wish, text: "Rebekah knows that she will die within the year. She asks Isaac to make Esau swear that he will not harm Jacob. Isaac thinks that Esau will break any oath. She calls Esau herself, and asks him to love his brother. We were sown together in your body, he answers, and “if I do not love my brother, whom shall I love?”", cites: ["jubilees|35:18-24"] }
+    - { title: A father’s last wish, text: "Isaac calls both sons. “And love one another, my sons,” he says. He makes them swear it by the name of God, and warns that whoever plans evil against his brother will be destroyed. He wants to leave the larger share to Esau. Esau refuses. He has sold his birthright, he says, and it belongs to Jacob. Isaac dies happy.", cites: ["jubilees|36:1-17"] }
+    - { title: The sons, text: "Esau’s sons are furious that Jacob has the larger share. They hire fighters from the peoples all around. Esau tells them not to go. They say that they will kill him if he does not lead them. At first he is angry with them. Then he remembers the old hatred in his heart, and forgets his oath.", cites: ["jubilees|37:1-13"] }
+    - { title: At the tower, text: "Jacob is in mourning for his wife Leah when four thousand men come to his tower near Hebron. “Noble is the comfort wherewith thou hast come to comfort me,” he calls down to his brother. Esau answers that there is no brotherhood between them. When wolves make peace with lambs, he says, there will be peace in his heart.", cites: ["jubilees|37:14-17", "jubilees|37:18-23"] }
+    - { title: The arrow, text: "Judah, one of Jacob’s sons, tells his father to shoot. Jacob bends his bow and kills his brother. His sons drive the army off. Jacob buries Esau on a hill at Aduram and goes home. His sons follow the others into the hills and make them pay tribute, “until this day.”", cites: ["jubilees|38:1-9", "jubilees|38:10-14"] }
+  versions:
+    - { when: "Between about 850 and 400 BCE", name: "Genesis", text: "The brothers weep in each other’s arms, and later bury their father together.", cites: ["gen|Gen 33:1-11", "gen|Gen 35:29"] }
+    - { when: "About 150 BCE", name: "Jubilees", text: "Two oaths, a broken promise, and a brother killed.", cites: ["jubilees|37:1-13", "jubilees|38:1-9"] }
+debates:
+  - question: "Did Isaac know who was in front of him?"
+    short: "He doubts it aloud, touches, smells, and asks again. Then he blesses him all the same."
+    sides:
+      - { voice: jewish, title: "He was deceived", text: "Genesis says that he did not recognize him, and that he trembled when he found out. The rabbis have two angels hold Jacob up, because he was so afraid of being caught.", cites: ["gen|Gen 27:23", "gen|Gen 27:33", "genesis-rabbah|65:19"] }
+      - { voice: jewish, title: "Heaven kept him from knowing", text: "Jubilees says that God took away his power to notice. The rabbis say that he became blind so that Jacob could take the blessings.", cites: ["jubilees|26:13-18", "rashi|Genesis 27:1"] }
+      - { voice: scholars, title: "Part of him knew", text: "He names Jacob’s voice himself, and still goes on. Some modern readers think that he let it happen, because he could not bring himself to choose. The text does not say so.", cites: ["gen|Gen 27:21-23"] }
+  - question: "Were Rebekah and Jacob right?"
+    short: "God had told her how it would end. Nobody told her to do it this way."
+    sides:
+      - { voice: jewish, title: "They did what God wanted", text: "Rashi explains Jacob’s words so that they are not a lie, and says that the birthright was already his. Isaac himself lets the blessing stand.", cites: ["rashi|Genesis 27:19", "rashi|Genesis 27:36", "gen|Gen 27:33"] }
+      - { voice: jewish, title: "They did wrong, and paid for it", text: "The prophet Hosea brings up Jacob’s heel-holding when he accuses the people. The rabbis hear Esau’s cry come back in the days of Esther.", cites: ["hosea|Hosea 12:2-3", "genesis-rabbah|67:4"] }
+      - { voice: christian, title: "It was a sign of something greater", text: "Augustine will not call it a lie. For him the scene points to Christ and to the peoples who will be blessed in him.", cites: ["augustine-city-of-god|16.37"] }
+  - question: "What does “Esau I hated” mean?"
+    short: "The words are from the prophet Malachi, and Paul repeats them. Readers disagree about whom they are about."
+    sides:
+      - { voice: scholars, title: "It is about two countries", text: "Malachi is looking at the ruins of Edom after its fall. He says that God has kept Judah alive and has not rebuilt Edom.", cites: ["mal|Mal 1:2-4"] }
+      - { voice: christian, title: "It is about God’s free choice", text: "For Paul it shows that God’s choice does not depend on what people have done. Some Christians, from Augustine on, concluded that God chooses each person who will be saved. Others say that Paul means peoples and their tasks.", cites: ["romans|Rom 9:10-13"] }
+      - { voice: jewish, title: "It is not the last word on Edom", text: "The Torah forbids Israel to abhor an Edomite, because he is a brother. His grandchildren may join God’s people.", cites: ["deut|Deut 23:7-8"] }
+retellings:
+  - voice: jewish
+    title: Our brother, our enemy
+    same: "Jacob gets the birthright and the blessing, and becomes the father of Israel."
+    different: "The rabbis make Jacob a student of Torah and Esau a man of violence, and they use Esau as a name for Rome. They also praise him as a son, and make Israel answer for his cry. Jubilees has Jacob kill him in a war."
+    cites: ["genesis-rabbah|63:6", "genesis-rabbah|65:16", "genesis-rabbah|67:4", "jubilees|38:1-9"]
+  - voice: christian
+    title: God’s free choice
+    same: "The younger is chosen before birth, and Esau sells his birthright for a meal."
+    different: "Paul uses the twins to show that God’s call does not depend on what people have done. Later Christians called the Jews the elder brother who must serve. In the Gospel of John, Jesus takes the place of the ladder."
+    cites: ["romans|Rom 9:10-13", "augustine-city-of-god|16.35", "john|John 1:47-51"]
+  - voice: islamic
+    title: The prophet Yaqub
+    same: "Jacob is the son of Isaac and the grandson of Abraham, and prophets come from him."
+    different: "The Qur’an has no Esau, no stew, no trick and no ladder. It remembers Jacob as a prophet, and as the father who weeps for Joseph. Al-Tabari tells the story of the twins from other tellers, and says that Esau did his brother no harm."
+    cites: ["quran|Q 19:49", "quran|Q 12:84", "tabari|vol. 2, pp. 134–137"]
+  - voice: neighbors
+    from: "Phoenicia and Greece"
+    title: Brothers who cannot share
+    same: "Twins fight in the womb and later for a kingdom. A hunter in skins quarrels with his brother."
+    different: "These stories explain who first made shields, huts or clothes. No god speaks to the mother, and no father gives a blessing that cannot be taken back."
+    cites: ["apollodorus|2.2.1", "philo-byblos|Hypsuranius and Ousous"]
+  - voice: scholars
+    title: Two peoples as two brothers
+    same: "Scholars read the same chapters, and ask whom the twins stand for."
+    different: "Most see Israel and Edom behind Jacob and Esau. The words about the yoke fit the 800s BCE, when Edom broke free from Judah. How old the kingdom of Edom was is still argued over."
+    cites: ["gen|Gen 27:39-40", "2kgs|2 Kgs 8:20-22", ben-yosef-2019]
+remember:
+  - "Jacob gets the birthright for a bowl of stew, and the blessing by a trick that his mother plans. Genesis tells it openly, and does not praise it."
+  - "The twins stand for two real peoples, Israel and Edom. The Torah calls the Edomite a brother."
+  - "Later Jews called Rome “Esau,” and later Christians called the Jews “Esau.” In Genesis the brothers end by weeping in each other’s arms."
+check:
+  - { q: "What did God tell Rebekah before the twins were born?", a: "That two nations were in her womb, and that the elder would serve the younger." }
+  - { q: "Which people is said to come from Esau, and how do we know that it was real?", a: "Edom, south of the Dead Sea. Egyptian and Assyrian records name it, and its towns and mines have been dug up." }
+  - { q: "What does the Qur’an say about Esau?", a: "Nothing. It speaks of Jacob as a prophet. Stories about the twins are told by later writers such as al-Tabari." }
+next: "Next: Jacob comes to Haran, falls in love with Rachel, and is deceived in his turn."

@@ -319,3 +319,11 @@
 - { term: "Strabo", match: ["Strabo"], text: "A Greek writer at about the time of Jesus, who described the lands of the world." }
 - { term: "Cicero", match: ["Cicero"], text: "A famous Roman lawyer and politician, who died in 43 BCE." }
 - { term: "Antipater", match: ["Antipater"], text: "A rich man from Idumea, south of Judea. He helped Hyrcanus and the Romans, and was the father of King Herod." }
+- { term: "Zamzam", match: ["Zamzam"], text: "A spring beside the Kaaba in Mecca. Muslims say that it came up for Hagar and her son Ishmael." }
+- { term: "Rebekah", match: ["Rebekah"], hebrew: "רִבְקָה", text: "Isaac’s wife, and the mother of the twins Jacob and Esau." }
+- { term: "Hajj", match: ["Hajj"], text: "The pilgrimage to Mecca. Every Muslim who is able should make it once." }
+- { term: "Qos", match: ["Qos"], text: "The chief god of Edom, the land south of the Dead Sea." }
+- { term: "Augustine", match: ["Augustine"], text: "A Christian bishop in North Africa, who died in 430 CE. No writer had more influence on the church in western Europe." }
+- { term: "Nachmanides", match: ["Nachmanides"], text: "A rabbi in Spain who wrote comments on the Torah, and died in 1270 CE. He is also called Ramban." }
+- { term: "Nuzi", match: ["Nuzi"], text: "An ancient town in northern Iraq. Thousands of clay tablets about family life and property were found there, from about 1400 BCE." }
+- { term: "Apollodorus", match: ["Apollodorus"], text: "The name given to the writer of a Greek handbook of myths, from about the 1st or 2nd century CE." }

@@ -26,7 +26,7 @@ written:
   short: "Genesis opens with two accounts, one after the other. Most scholars think that different people wrote them, at different times. The first is usually put around the exile in Babylon, while the date of the second is much disputed."
   settings:
     - { voice: scholars, title: "In exile in Babylon, or soon after (about 600–400 BCE)", text: "This is the usual setting for the first account, with its seven days. Babylon had destroyed Jerusalem and carried many of its people away. They now lived in a city whose own god was said to have made the world by winning a war. Genesis 1 has one God, no war, and a day of rest.", cites: [schmid-2021, "enuma-elish|The whole poem"] }
-    - { voice: scholars, title: "While there were kings in Jerusalem (about 950–586 BCE)", text: "Many put the second account here, the one with the garden. It is about soil, rain, sweat and childbirth, the life of a farming village. Other scholars think that it too was written in the exile.", cites: [friedman-1987, van-seters-2015] }
+    - { voice: scholars, title: "While there were kings in Jerusalem (about 950–586 BCE)", text: "Many put the second account here, the one with the garden. It is about soil, rain, sweat and childbirth, the life of a farming village. Other scholars think that it too was written in the exile.", cites: ["friedman-1987|pp. 85–88", van-seters-2015] }
     - { voice: jewish, title: "With Moses (about 1300 BCE)", text: "In Jewish tradition Moses wrote it, as he wrote the rest of the Torah. The rabbis pictured him stopping over a hard word and asking God about it.", cites: ["talmud-bavli|Bava Batra 14b", "genesis-rabbah|8:8"] }
   clues:
     - { title: "Two names for God", text: "The first account says “God,” in Hebrew Elohim (אֱלֹהִים). In the middle of chapter 2 this changes to “the LORD God.” The word “LORD” stands for God’s personal name, spelled YHWH (יהוה).", cites: ["gen|Gen 1:1", "gen|Gen 2:4", "thetorah|Genesis’ Two Creation Accounts"] }
@@ -44,7 +44,7 @@ timeline:
     - { title: "Archbishop Ussher’s date", from: -4004, to: -4003, when: "4004 BCE", voice: christian, text: "James Ussher, an Irish archbishop, added up the Bible’s numbers in 1650. For a long time his dates were printed in English Bibles.", cites: [ussher-1650] }
   written:
     - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
-    - { title: "The garden", from: -950, to: -540, when: "Between about 950 and 540 BCE", voice: scholars, guess: true, text: "The second account, often given to a writer who calls God by his personal name, YHWH. Scholars disagree widely about the date.", cites: [friedman-1987, van-seters-2015] }
+    - { title: "The garden", from: -950, to: -540, when: "Between about 950 and 540 BCE", voice: scholars, guess: true, text: "The second account, often given to a writer who calls God by his personal name, YHWH. Scholars disagree widely about the date.", cites: ["friedman-1987|pp. 50–53", van-seters-2015] }
     - { title: "The seven days", from: -600, to: -400, when: "About 600–400 BCE", voice: scholars, guess: true, text: "The first account, usually given to priests in or after the exile in Babylon. Some say earlier.", cites: [schmid-2021] }
 cast:
   - id: neighbors

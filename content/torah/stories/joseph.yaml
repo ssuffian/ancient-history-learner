@@ -30,7 +30,7 @@ written:
   label: Probably between about 900 and 400 BCE
   short: "It is the longest single story in Genesis, and reads almost like a short novel. Scholars argue about whether one person wrote it, or whether two older versions were joined."
   settings:
-    - { voice: scholars, title: "Two kingdoms, two brothers (about 900–720 BCE)", text: "Israel was once two kingdoms. The chief tribes of the northern one were called after Joseph’s sons, and the southern one was called Judah. A story in which Joseph rules and Judah speaks for the brothers would interest both.", cites: ["1kgs|1 Kgs 12:25-29", friedman-1987] }
+    - { voice: scholars, title: "Two kingdoms, two brothers (about 900–720 BCE)", text: "Israel was once two kingdoms. The chief tribes of the northern one were called after Joseph’s sons, and the southern one was called Judah. A story in which Joseph rules and Judah speaks for the brothers would interest both.", cites: ["1kgs|1 Kgs 12:25-29", "friedman-1987|pp. 61–67"] }
     - { voice: scholars, title: "Jews living abroad (after about 539 BCE)", text: "Joseph does well at a foreign court without giving up his God. So do Daniel and Esther, in books from the time when many Jews lived abroad. Some scholars date his story to the same centuries.", cites: ["thetorah|Was the Joseph Story Written in Egypt During the Persian Period?", "dan|Dan 2:46-49"] }
     - { voice: jewish, title: "With Moses (about 1300 BCE)", text: "In Jewish tradition Moses wrote it, a few generations after Joseph’s death.", cites: ["talmud-bavli|Bava Batra 14b"] }
   clues:
@@ -49,7 +49,7 @@ timeline:
     - { title: "When Canaanites ruled the north of Egypt", from: -1650, to: -1550, when: "About 1650–1550 BCE", voice: scholars, guess: true, text: "Some readers have put Joseph here, under kings from his own part of the world. It is a guess.", cites: ["thetorah|We Were Slaves to the Hyksos in Egypt"] }
   written:
     - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition it is one of the parts of the Torah that Moses wrote down.", cites: ["talmud-bavli|Bava Batra 14b"] }
-    - { title: "Two versions, or one story", from: -900, to: -400, when: "Between about 900 and 400 BCE", voice: scholars, guess: true, text: "Some see an older southern and an older northern version. Others see a single author, as late as the time of the Persian kings.", cites: [friedman-1987, "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"] }
+    - { title: "Two versions, or one story", from: -900, to: -400, when: "Between about 900 and 400 BCE", voice: scholars, guess: true, text: "Some see an older southern and an older northern version. Others see a single author, as late as the time of the Persian kings.", cites: ["friedman-1987|pp. 61–67", "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"] }
 cast:
   - id: neighbors
     voice: neighbors
@@ -214,8 +214,8 @@ scenes:
         teller: scholars
         title: Who sold Joseph?
         theory: Two versions sewn together
-        text: "Verse 28 of Genesis 37 names two groups of traders. Midianites pass, “they” pull Joseph out, and he is sold to Ishmaelites. At the end of the chapter the Midianites sell him in Egypt, but two chapters on it is the Ishmaelites who do. Many scholars see two versions here. In one, Judah has him sold to Ishmaelites. In the other, Reuben puts him in the pit, and Midianites steal him while nobody is looking."
-        cites: ["gen|Gen 37:21-36", "gen|Gen 39:1", friedman-1987]
+        text: "Verse 28 of Genesis 37 names two groups of traders. Midianites pass, “they” pull Joseph out, and he is sold to Ishmaelites. At the end of the chapter the Midianites sell him in Egypt, but two chapters on it is the Ishmaelites who do. Many scholars see two versions here. In one, Judah has him sold to Ishmaelites. In the other, Reuben has him put in a pit, and Midianites steal him while nobody is looking."
+        cites: ["gen|Gen 37:21-36", "gen|Gen 39:1", "friedman-1987|pp. 246–249"]
         matters: "It would explain why Reuben is so shocked to find the pit empty. In his version, no one had sold anybody."
         more:
           about: "other ways to read it"
@@ -392,7 +392,7 @@ scenes:
         title: Reuben offers, and Judah offers
         theory: The two versions again
         text: "Twice a brother promises Jacob to bring Benjamin back from Egypt. Reuben says that Jacob may kill Reuben’s own two sons if he fails, and Jacob says no. Then Judah says that he will answer for the boy himself, and Jacob agrees. Scholars who find two versions in the story give one offer to each. Others see one careful writer, who shows that Judah has become the leader."
-        cites: ["gen|Gen 42:37-38", "gen|Gen 43:8-10", friedman-1987]
+        cites: ["gen|Gen 42:37-38", "gen|Gen 43:8-10", "friedman-1987|pp. 246–249"]
         matters: "Reuben offers his children, and Judah offers himself. By then Judah has lost two sons of his own."
     brief:
       - { teller: neighbors, text: "Drinking cups were used to tell the future in the ancient Near East, by watching oil or water in them. Joseph’s servant says that his master uses his cup this way.", cites: ["gen|Gen 44:5", "wikipedia|Lecanomancy"] }
@@ -606,7 +606,7 @@ debates:
   - question: "Who sold Joseph?"
     short: "Genesis is not clear. Joseph’s brothers throw him into a pit, and one of them, Judah, says that they should sell him as a slave. But the text names two groups of traders, the Ishmaelites and the Midianites, and does not make plain who sold him to whom. Many scholars think that two versions of the story were joined. The rabbis said that Joseph was sold several times, from one group to the next."
     sides:
-      - { voice: scholars, teller: scholars, title: "Two versions were joined", text: "One version had Judah and the Ishmaelites, the other Reuben and the Midianites. Whoever joined them kept both.", cites: [friedman-1987, "gen|Gen 37:21-36"] }
+      - { voice: scholars, teller: scholars, title: "Two versions were joined", text: "One version had Judah and the Ishmaelites, the other Reuben and the Midianites. Whoever joined them kept both.", cites: ["friedman-1987|pp. 61–67", "friedman-1987|pp. 246–249", "gen|Gen 37:21-36"] }
       - { voice: jewish, teller: rabbis, title: "One story, with several sales", text: "Joseph passed from hand to hand, says the midrash, the rabbis’ retelling. There were four bills of sale, or five.", cites: ["genesis-rabbah|84:22"] }
       - { voice: jewish, teller: rabbis, title: "The Midianites, says Rashbam", text: "Rashbam, a rabbi in France in the 1100s, says that the brothers were eating and did not see it. They caused it, and so Joseph could say that they had sold him.", cites: ["rashbam|on Genesis 37:28"] }
   - question: "Was there a Joseph?"
@@ -646,7 +646,7 @@ retellings:
     title: A masterpiece that may be two stories
     same: "Scholars admire it as much as anyone."
     different: "They ask if chapter 37 is two versions in one, and why Egypt’s kings have no names. Some hear the two kingdoms in it, Joseph for the north and Judah for the south. Others hear Jews making a life in a foreign land."
-    cites: [friedman-1987, finkelstein-silberman-2001, "gen|Gen 37:21-36"]
+    cites: ["friedman-1987|pp. 61–67", finkelstein-silberman-2001, "gen|Gen 37:21-36"]
 remember:
   - "Joseph’s brothers sell him, and years later he saves them from famine and forgives them."
   - "The Qur’an tells his story whole, in one chapter, and calls it the best of narratives."

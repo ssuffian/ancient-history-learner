@@ -69,6 +69,8 @@ const Strands = z.object({
   caution: Sourced,
   /** Which chapters to read, as citations. */
   text: z.array(z.string().transform(parseCite)).min(1),
+  /** What the window with the full text says: its title, which verses it shows, and whose division it is. */
+  reader: z.object({ title: z.string(), words: z.string(), follows: z.string() }),
   /** `from` and `to` cut a verse that is shared: they are its first or last words. */
   parts: z.array(z.object({ in: z.string(), verses: z.string(), from: z.string().optional(), to: z.string().optional() })).min(2),
 });

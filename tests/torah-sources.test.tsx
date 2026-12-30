@@ -102,7 +102,7 @@ describe("the two accounts", () => {
   });
 
   it("reads one account at a time", async () => {
-    render(<StrandReader runs={(await storyRuns(flood))!} accounts={flood.strands!.accounts} />);
+    render(<StrandReader runs={(await storyRuns(flood))!} accounts={flood.strands!.accounts} about={flood.strands!.reader} />);
     fireEvent.click(screen.getByRole("button", { name: "The LORD’s account" }));
     const box = screen.getByRole("dialog");
     expect(box.textContent).toMatch(/seven and seven/);

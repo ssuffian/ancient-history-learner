@@ -46,7 +46,7 @@ export function TwoAccounts({ book, strands, runs, sources }: { book: string; st
             </div>
           ))}
         </dl>
-        <StrandReader runs={runs} accounts={strands.accounts} />
+        <StrandReader runs={runs} accounts={strands.accounts} about={strands.reader} />
         <div className="max-w-2xl space-y-1.5 text-sm leading-relaxed text-foreground/80">
           <p>{strands.caution.text}</p>
           <p><Link href="/authors" className="text-lapis underline underline-offset-2">Were there other writers? See who wrote the Torah</Link></p>

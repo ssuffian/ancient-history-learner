@@ -64,7 +64,7 @@ about:
     link: "https://en.wikipedia.org/wiki/Ugaritic_texts"
     linkText: "Read about the tablets"
   friedman-1987:
-    about: "A readable introduction to the idea that the Torah joins four older sources. It prints the two flood accounts side by side."
+    about: "A readable introduction to the idea that the Torah joins four older sources, by an American Bible scholar. It prints the flood story with the two accounts in different type, and ends with a table that gives each passage to a writer. Some of its proposals are Friedman’s own and are disputed. The page numbers are those of the paperback of 1997, in which he changed a few of his views."
   baden-2012:
     about: "A recent defense of the idea that the Torah was made from four complete documents."
     link: "https://yalebooks.yale.edu/book/9780300152647/the-composition-of-the-pentateuch/"
@@ -1040,6 +1040,11 @@ about:
     about: "A history written in Armenia in the 660s by a Christian, known by the name Sebeos. It is the oldest telling by an outsider of what Muhammad taught."
   "maimonides-yemen":
     about: "A letter by Maimonides, a rabbi and doctor in Egypt in the late 1100s, to the Jews of Yemen. Their ruler was forcing them to become Muslims, and he wrote to give them courage."
+  # Checking Friedman’s Who Wrote the Bible?
+  skinner-1910:
+    about: "A detailed commentary on Genesis by John Skinner, who taught the Hebrew Bible at a Presbyterian college in Cambridge, England. It was first printed in 1910. It explains each verse and which writer he thought it came from."
+    link: "https://archive.org/details/criticalexegetic00skinuoft"
+    linkText: "Read the book at the Internet Archive"
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -8274,3 +8279,60 @@ passages:
   "bukhari|3941":
     note: "Muhammad is reported to have said that if ten of the Jews had believed him, all the Jews would have."
     link: "https://sunnah.com/bukhari:3941"
+  # Checking Friedman’s Who Wrote the Bible? Page numbers of the paperback of 1997. Our summaries.
+  "skinner-1910|on Gen 16:9":
+    note: "Skinner says that the two stories of Hagar, in chapters 16 and 21, are versions of one tradition. In the first, as he reads it, she never went back: she stayed in the desert and had her son by the well. He takes verse 9, the order to return, as an editor’s addition that looks ahead to chapter 21, where she is sent away. Our summary, from pp. 284–287."
+    link: "https://archive.org/details/criticalexegetic00skinuoft"
+  "skinner-1910|on Gen 21:14-16":
+    note: "Skinner notes that Hagar must be carrying the boy, since she “cast” him under a bush. He says that the ages given elsewhere come from the priests’ account, and that older commentators strained the wording to save them. Our summary, from p. 323."
+    link: "https://archive.org/details/criticalexegetic00skinuoft"
+  "friedman-1987|p. 11":
+    note: "From the preface that Friedman added in 1996. He grants that scholars no longer agree as they once did. Some, above all in Germany, now date the Bible’s writers much later. He answers that they have not dealt with the evidence for the older view. He also says that he opposes the majority himself on parts of the Torah, in the last chapters of this book."
+  "friedman-1987|pp. 22–28":
+    note: "Friedman lists stories that the Torah tells twice: creation, the covenant with Abraham, Abraham calling his wife his sister, Jacob at Bethel, Jacob’s new name, water from the rock. One version usually says “God” and the other uses God’s name. From this came the idea of four older writings, called J, E, P and D, which Julius Wellhausen set in order. Friedman says that hardly any scholar who works on the question now holds that Moses, or any one person, wrote the five books. They still argue about how many writers there were and when they wrote."
+  "friedman-1987|pp. 50–53":
+    note: "Three men found two sources in Genesis, each without knowing of the others: a German minister, Henning Bernhard Witter, in 1711, a French doctor, Jean Astruc, in 1753, and a German professor, Johann Gottfried Eichhorn, in 1780. They started from stories told twice and from the two names for God, as in the two accounts of creation. Later scholars found a third source, the priests’, inside one of these, and a fourth in Deuteronomy."
+  "friedman-1987|pp. 54–60":
+    note: "Friedman prints his own translation of Genesis 6:5–8:22 with the two accounts in different type, so that each can be read alone. He then lists how they differ. One says “God” and one uses God’s name. One has a pair of every animal, the other seven pairs of the clean ones. One flood lasts a year, the other forty days. One sends a raven, the other a dove. In one, God is sorry, shuts the ark himself and smells the sacrifice. The dates, ages and measurements all belong to the priests’ account. He calls the two stories “separable and complete.”"
+  "friedman-1987|pp. 61–67":
+    note: "Friedman argues that the writer called J came from Judah, in the south, and the writer called E from the northern kingdom of Israel. In J Abraham lives at Hebron, Judah’s chief town. E tells of Peniel and Shechem, towns that the northern king Jeroboam built, and both tell of Bethel, on the border. J’s birth stories lead to Judah, and E’s favor Joseph’s son Ephraim, the tribe of the northern kings. In E Reuben saves Joseph, and in J Judah does. In J the spies see only the south, as far as Hebron, and the one faithful spy is Caleb, whose family held Hebron."
+  "friedman-1987|pp. 67–69":
+    note: "Friedman reads the stories of Jacob and Esau, which he gives to J, as stories about two peoples. Esau stands for Edom, Judah’s neighbor. The older brother serves the younger because King David conquered Edom. Isaac’s promise that Esau will one day break the yoke fits the years when Edom won its freedom, which Friedman dates to 848–842 BCE."
+  "friedman-1987|pp. 70–76":
+    note: "Friedman gives the story of the golden calf to E. He proposes that its writer was a priest of the tribe of Levi, probably from Shiloh, an old holy place in the north. King Solomon had driven that family from Jerusalem, where Aaron’s family held the Temple. King Jeroboam then passed them over for his new shrines with golden calves. So the story blames Aaron and the calf together, and praises the Levites. The people’s cry, “These are your gods,” repeats words that the Book of Kings gives to Jeroboam. Friedman adds that the calves were probably meant as a seat for Israel’s God, not as gods."
+  "friedman-1987|pp. 81–83":
+    note: "In J, Friedman says, the narrator uses God’s name from the beginning. In E the narrator says “God” until Moses asks for the name at the burning bush. From then on E uses the name too. He calls the reason for this “controversial.” One idea that he reports, with caution, is that only the Levites had been in Egypt and brought the name with them."
+  "friedman-1987|pp. 85–88":
+    note: "Friedman thinks that J and E each had one author. He is almost sure that E’s was a man. For J he leaves open that the writer was a woman, because J’s stories pay much more attention to women. He adds that this “does not make the author a woman.” He dates J between 848 and 722 BCE and E between 922 and 722. He thinks that refugees brought E south after Assyria destroyed the northern kingdom in 722, and that the two were then joined, because each was too well known to drop."
+  "friedman-1987|pp. 101–102":
+    note: "Friedman holds that the book found in the Temple in 622 BCE, under King Josiah, was Deuteronomy. He notes that early church writers already said so. In 1805 the German scholar W. M. L. De Wette argued that it had been written shortly before it was found, to support Josiah’s closing of the other places of worship. Friedman asks whether it might instead be older, and only made known then."
+  "friedman-1987|pp. 117–123":
+    note: "The laws in Deuteronomy 12–26 begin with the rule of one place of sacrifice. They also limit the king, who may not gather many horses, wives or much silver and gold. Friedman argues that no king’s court would have written that. He gives the laws to someone close to the priests of Shiloh, who had reasons to distrust kings, and dates them any time after the kingdom split in two. He builds here on the work of the scholar Baruch Halpern. So in his view they need not have been written just before they were found."
+  "friedman-1987|pp. 145–147":
+    note: "Friedman argues that one person wrote the frame of Deuteronomy and the history from Joshua to Kings, first under Josiah and again after Jerusalem fell. He notes that scholars generally speak of a “school” of writers instead. In 1987 he named the prophet Jeremiah. In this edition he says that this was wrong, and names Baruch son of Neriah, Jeremiah’s scribe, with Jeremiah as the one whose ideas he wrote down."
+  "friedman-1987|pp. 161–173":
+    note: "Friedman sets out the common view that the priests’ writing is the latest source, from after the exile, and says that most scholars still hold it at least in part. He calls it a mistake. His reasons: the prophets Jeremiah and Ezekiel seem to quote it, its Hebrew looks older than Ezekiel’s, and it demands one place of worship instead of taking one for granted."
+  "friedman-1987|pp. 174–187":
+    note: "Friedman argues against the view that the holy tent of Exodus is a picture of the later Temple. He works out the tent’s size from its frames and cloth, and finds that it would fit under the wings of the two great figures in the inner room of Solomon’s Temple. With verses from Kings, Chronicles and the Psalms he argues that the tent was real and was kept in that Temple until Babylon burned it. He concludes that the priests’ writing is older than that fire."
+  "friedman-1987|pp. 188–192":
+    note: "Friedman argues that the priests wrote their account to stand in place of the older stories, which made their ancestor Aaron look bad. In it nobody sacrifices before Aaron is made priest. That is why Noah needs only two of each animal there, while the older account gives him extra clean animals to offer. The priests’ account has no angels, no dreams and no talking animals. Where the older plague stories have Moses’ staff, it has Aaron’s."
+  "friedman-1987|pp. 192–196":
+    note: "Friedman prints Numbers 16 with two stories in different type. In the older one Dathan and Abiram, of the tribe of Reuben, defy Moses, and the earth swallows them. In the priests’ story Korah, a Levite, and 250 leaders say that all the people are holy. They offer incense, and fire burns them. Friedman reads the second as a defense of the rule that only Aaron’s family may be priests."
+  "friedman-1987|pp. 197–206":
+    note: "Friedman shows how, in his view, the priests retold older stories. Striking the rock is an order obeyed in Exodus 17. In Numbers 20 it is the sin that keeps Moses out of the land. Numbers 25 joins an older story about women of Moab to a priests’ story in which Aaron’s grandson Phinehas kills a man and a woman of Midian, in front of Moses, and wins the priesthood forever. Moses’ own wife was from Midian. The priests cut the Joseph story to a few lines, left out the angels at Sodom and the binding of Isaac, and added Joshua to Caleb as a second faithful spy."
+  "friedman-1987|pp. 210–214":
+    note: "Friedman dates the priests’ writing between 722 and 609 BCE, and most likely to the reign of King Hezekiah of Judah, which he puts at about 715 to 687. Hezekiah closed the places of worship outside Jerusalem and set the priests above the other Levites. He also smashed the bronze snake that Moses was said to have made, which Friedman ties to the rival priests. Friedman says that this is not “absolute proof,” only the time that fits best."
+  "friedman-1987|pp. 218–220":
+    note: "Friedman argues that the editor who joined the sources was a priest of Aaron’s family, because he used the priests’ writings as the frame. He cut up a list of generations and spread it through Genesis. He repeated the priests’ line about Pharaoh’s heart growing strong after the older plague stories too. Friedman disagrees here with his teacher Frank Moore Cross, who held that the priests’ writing was never a separate account."
+  "friedman-1987|pp. 223–225":
+    note: "Friedman’s case that Ezra was the editor. Ezra was a priest of Aaron’s family and a scribe, and the Persian king gave him power to enforce the law. The first full Torah that the Bible mentions is in his hand, and the people hear in it a law about living in huts that was new to them. Friedman says that this does not prove it, and that it may have been someone close to Ezra. He also recalls the old story, in 2 Esdras, that Ezra wrote the burned books again."
+  "friedman-1987|pp. 225–231":
+    note: "Why and how the sources were joined, as Friedman sees it. Each had supporters and was too well known to leave out, and by then all were held to be by Moses, so they could not stand side by side. The editor wove the two flood stories into one. He scattered the priests’ short lines about Jacob and Esau and about Joseph through the longer stories. He kept other doubles apart, as two events. He moved the accounts of Moses’ death to the end of Deuteronomy, so its last chapter joins three of them."
+  "friedman-1987|pp. 246–249":
+    note: "The part of Friedman’s table for Genesis. To J it gives the garden, Cain and Abel, the tower of Babel, Abraham’s call, Hagar’s flight, Sodom except 19:29, the stew and the stolen blessing, and most of the Joseph story. To E it gives Abraham in Gerar, the sending away of Hagar, the binding of Isaac, and the wrestling at Peniel. To the priests it gives the seven days of creation, the ages, Genesis 17 and 19:29, Jacob sent away to find a wife, and his new name at Bethel. The flood, Jacob’s dream and the sale of Joseph are divided verse by verse. The ages in 7:6 and chapter 5 go to the editor."
+  "friedman-1987|pp. 250–252":
+    note: "The part of Friedman’s table for Exodus and Leviticus. Exodus 14 is divided by half-verses among J, a few lines of E, and the priests, who have Moses’ raised hand and the walls of water. Most of the plague stories go to E, and those with Aaron’s staff and the magicians to the priests. The laws of Exodus 21–23 and the golden calf go to E, the plans for the holy tent and nearly all of Leviticus to the priests. Exodus 6:2–12 is the priests’. A note on p. 262 says that E calls Moses’ father-in-law Jethro, and J calls him Reuel."
+  "friedman-1987|pp. 252–255":
+    note: "The part of Friedman’s table for Numbers and Deuteronomy. In Numbers 13–14 and 16 an older story and a priests’ story are divided verse by verse. The bronze snake and all of Balaam, Numbers 22:2–24:25, go to E. Numbers 25:1–5 goes to J, and 25:6–19, with Aaron’s staff in chapter 17 and the war on Midian in chapter 31, to the priests. Deuteronomy is divided between two editions of one writer’s work and older laws and poems. Its last chapter joins three accounts of Moses’ death."
+  "friedman-1987|pp. 256–257":
+    note: "Friedman’s note on Genesis 22. The story says “God” until the knife is raised. Then “the angel of the LORD” stops Abraham, and the verses that spare Isaac use God’s name. At the end Abraham goes back to his servants, and Isaac is not named. Friedman reports the suggestion that in an older form Isaac was killed, and that verses 11–14 were added later. He adds that Isaac never appears again in E, and that the words can also be read more simply."

@@ -222,7 +222,7 @@ fuller:
     - { title: "King again", text: "At Gilgal Samuel pours oil on Saul’s head in front of everyone. From that day, Josephus says, the Hebrews are ruled by kings.", cites: ["josephus-antiquities|6.5.4"] }
 debates:
   - question: "Was it wrong to ask for a king?"
-    short: "The Bible itself sounds divided. The people ask the prophet Samuel for a king, like other nations have. God says that they have rejected him, and then tells Samuel to give them one. Some rabbis said that the Torah had told Israel to have a king. Others said that God only allowed it, because he knew that the people would ask."
+    short: "The Bible itself sounds divided. The people ask the prophet Samuel for a king, as other nations have. God says that they have rejected him, and then tells Samuel to give them one. Some rabbis said that the Torah had told Israel to have a king. Others said that God only allowed it, because he knew that the people would ask."
     sides:
       - { voice: jewish, teller: rabbis, title: "No, a king was commanded", text: "Rabbi Yehuda says that Israel was told to have a king once it had its land. Rabbi Eliezer adds that the elders asked in the right way. Only the crowd spoiled it, by wanting to be like everyone else.", cites: ["talmud-bavli|Sanhedrin 20b:8", "talmud-bavli|Sanhedrin 20b:10"] }
       - { voice: jewish, teller: rabbis, title: "Yes, the law only allows for a weakness", text: "Rabbi Nehorai says that the Torah speaks of a king only because God knew that people would complain and ask for one.", cites: ["talmud-bavli|Sanhedrin 20b:9"] }

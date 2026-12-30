@@ -262,7 +262,7 @@ debates:
       - { voice: christian, title: "Yes, says Sulpicius Severus", text: "Titus himself argued at the council that the Temple had to go. Only then would both religions die.", cites: ["sulpicius-severus|2.30"] }
       - { voice: scholars, title: "Probably yes", text: "The Dutch historian Jona Lendering thinks that Josephus made up the lone soldier, to protect his friend. The Roman historian Cassius Dio also has Titus drive his men into the Temple.", cites: [lendering-siege, "cassius-dio|65.6"] }
   - question: "Why did the Temple fall?"
-    short: "Roman soldiers burned it in 70 CE, after the Jews had rebelled. Historians point to a greedy Roman governor, the revolt, and Jews fighting each other inside the city. Religious writers looked for a deeper reason. The rabbis said that people had hated each other without cause. In the Gospel of Luke, Jesus says that the city did not see that God had come to it."
+    short: "Roman soldiers burned it in 70 CE, after the Jews had rebelled. Historians point to a greedy Roman governor, the revolt, and Jews fighting each other inside the city. Religious writers looked for a deeper reason. The rabbis said that people had hated each other without cause. In the Gospel of Luke, Jesus says that the city did not see that God had come to it. The Qur’an says that people who do evil harm their own souls."
     sides:
       - { voice: jewish, title: "Hatred without a reason", text: "The rabbis look at how people treated each other. It is a lesson that they teach to themselves.", cites: ["talmud-bavli|Yoma 9b:8-11"] }
       - { voice: christian, title: "The city did not know its moment", text: "In Luke’s Gospel Jesus says that Jerusalem did not see that God had come to it.", cites: ["luke|Luke 19:41-44"] }

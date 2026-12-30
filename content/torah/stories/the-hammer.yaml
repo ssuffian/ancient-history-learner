@@ -251,7 +251,7 @@ fuller:
     - { title: "Another day to remember", text: "The wars go on. At the end Judah defeats Nicanor once more, and Nicanor is killed. That day becomes a festival too. The writer stops there and hopes that he has told it well. Judah is still alive.", cites: ["2-maccabees|2 Macc 15:25-39"] }
 debates:
   - question: "Why did Antiochus forbid the Jewish way of life?"
-    short: "Nobody is sure, because Greek kings almost never banned a religion. Antiochus IV, a Greek king who ruled from Syria, did it in Judea in 167 BCE. One old book says that he wanted all his peoples to be alike. The Jewish historian Josephus blames a Jewish high priest, Menelaus, who gave him the idea. Some historians think that he was punishing a revolt."
+    short: "Nobody is sure, because Greek kings almost never banned a religion. Antiochus IV, a Greek king who ruled from Syria, did it in Judea in 167 BCE. The First Book of Maccabees, an old Jewish history, says that he wanted all his peoples to be alike. The Jewish historian Josephus says that a Jewish high priest, Menelaus, gave him the idea. Some historians think that he was punishing a revolt."
     sides:
       - { voice: torah, title: "He wanted one people", text: "The First Book of Maccabees says that the king ordered every nation in his kingdom to give up its own laws. But no such order is known from any other land that he ruled.", cites: ["1-maccabees|1 Macc 1:41-42"] }
       - { voice: jewish, teller: josephus, title: "Menelaus gave him the idea", text: "Josephus says that the high priest Menelaus was the cause of all the trouble. He had persuaded the king to make the Jews leave their religion. The next king had him killed for it.", cites: ["josephus-antiquities|12.9.7", "2-maccabees|2 Macc 13:3-8"] }

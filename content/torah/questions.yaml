@@ -1,6 +1,6 @@
 - id: which-son
   question: Which son was on the altar?
-  short: "Genesis says that it was Isaac, Abraham’s son with his wife Sarah. God tells Abraham to sacrifice his son, and stops him at the last moment. The Qur’an tells the story too, but does not name the son. Most Muslims today say that it was Ishmael, Abraham’s firstborn, whose mother was Hagar."
+  short: "Genesis says that it was Isaac, and most Muslims today say that it was Ishmael. In the story God tells Abraham to sacrifice his son, and stops him at the last moment. Genesis names Isaac, Abraham’s son with his wife Sarah, and Jews and Christians follow it. The Qur’an tells the story without naming the son. Early Muslim scholars were divided, but most now say Ishmael, Abraham’s firstborn, whose mother was Hagar."
   settled: a matter of faith
   stories: [the-binding-of-isaac, abrahams-call]
   positions:
@@ -11,7 +11,7 @@
     - { voice: scholars, title: What the debate shows, text: "The texts cannot settle it, because each community is telling the story of its own ancestor. A study of early Muslim writers shows that opinion moved toward Ishmael over time.", cites: [firestone-1990] }
 - id: was-there-an-exodus
   question: Was there an Exodus?
-  short: "Probably not as the Bible tells it, most historians say. In the Bible, Moses leads the people of Israel, millions of them, out of slavery in Egypt. Nothing outside the Bible records this, and so many people should have left traces in the desert. Scholars still argue about whether a smaller group escaped, and whether the story grew from that."
+  short: "Probably not as the Bible tells it, most historians say. In the Bible, Moses leads the people of Israel, 600,000 men and their families, out of slavery in Egypt. No Egyptian text records this, and archaeologists have found no trace of so large a camp in the Sinai desert. Some scholars think that a smaller group did escape, because details of the story fit Egypt well. Others think that the whole story took shape much later."
   settled: debated
   stories: [out-of-egypt]
   positions:
@@ -22,7 +22,7 @@
     - { voice: scholars, title: Perhaps a smaller escape, text: "Several details fit Egypt well: the city of Rameses, foreign workers in the Nile Delta, in northern Egypt, and Egyptian names such as Moses. And nations do not usually invent a past as slaves.", cites: [hoffmeier-1996, "exod|Exod 1:11"] }
 - id: is-the-flood-older
   question: Is the flood story older than Genesis?
-  short: "Yes. People in Mesopotamia, now mostly Iraq, wrote down a very similar story hundreds of years before Genesis was written. In it a god warns one man, who builds a boat and saves his family and the animals. Nobody knows for certain how the story reached Israel."
+  short: "Yes. People in Mesopotamia, now mostly Iraq, wrote down a very similar story hundreds of years before Genesis was written. In it a god warns one man, who builds a boat and saves his family and the animals. Scholars say that the two stories are too alike to be chance. What Genesis changes is the reason for the flood: its one God is grieved by human violence, where the older gods were annoyed by noise."
   settled: widely agreed
   stories: [the-flood]
   positions:
@@ -32,7 +32,7 @@
     - { voice: islamic, title: "One true event, retold", text: "The Qur’an says that God revealed this story to Muhammad, and that he and his people had not known it before.", cites: ["quran|Q 11:49"] }
 - id: how-did-el-become-god
   question: How did El become God?
-  short: "Many scholars think that two gods came to be seen as one. El was the chief god of Canaan, the land that became Israel. The people of Israel worshipped a God whom the Bible calls the LORD. In time they used El’s name for him too. In Hebrew, El (אֵל) is still a word for God. The Bible itself treats both as names of the one God."
+  short: "Many scholars think that two gods came to be seen as one. El was the chief god of Canaan, the land that became Israel, while the people of Israel worshipped a God whom the Bible calls the LORD. In time they used El’s name for him too, and El (אֵל) is still a Hebrew word for God. The Bible tells it differently: for it, El and the LORD were always names of the one God."
   settled: debated
   stories: [abrahams-call, out-of-egypt]
   related: [did-god-have-a-wife, one-god]

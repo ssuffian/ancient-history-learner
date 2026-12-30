@@ -213,7 +213,7 @@ fuller:
     - { when: About 405 BCE, name: "Euripides, Iphigenia at Aulis", text: "The fullest telling of the sacrifice itself.", cites: [iphigenia] }
 debates:
   - question: "Which son was it?"
-    short: "Genesis says that it was Isaac, Abraham’s son with his wife Sarah. The Qur’an tells the story without naming the son. Most Muslims today say that it was Ismail (Ishmael in English), Abraham’s firstborn, whose mother was Hagar. The earliest Muslim scholars were divided about it."
+    short: "Genesis says that the son whom God told Abraham to sacrifice was Isaac, his son with his wife Sarah. The Qur’an tells the story without naming the son. Most Muslims today say that it was Ismail (Ishmael in English), Abraham’s firstborn, whose mother was Hagar. The earliest Muslim scholars were divided about it."
     sides:
       - { voice: jewish, teller: rabbis, title: Isaac, text: "Genesis names him four words after “thine only son.” The rabbis noticed that this is hard on Ishmael, and had Abraham say so.", cites: ["gen|Gen 22:1-2", "rashi|Genesis 22:2"] }
       - { voice: islamic, teller: quran, title: "Ismail, say most", text: "The birth of Isaac is announced after the story, as a reward. And only the firstborn was ever an “only son.”", cites: ["quran|Q 37:112-113"] }

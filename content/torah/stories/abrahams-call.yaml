@@ -257,7 +257,7 @@ fuller:
     - { when: "Before 923 CE", name: "Al-Tabari", text: "Several reports side by side. In one the child scrapes the ground with his foot, and the water comes up there.", cites: ["tabari|vol. 2, pp. 72–75"] }
 debates:
   - question: "Did Abraham really live?"
-    short: "Nobody can prove it either way. No writing or object from his time names him. Some scholars think that his stories were made up many centuries later, because they mention camel caravans and peoples of a later age. Others think that the way of life in them is truly old. Many Jews, Christians and Muslims believe that he lived because their scriptures say so."
+    short: "Nobody can prove it either way. In Genesis, Abraham is the man whom God tells to leave home for a new land. Nothing written in his time names him. Some scholars think that his stories were written many centuries later, because they mention camel caravans and peoples of a later age. Others think that the way of life in them is truly old. Many Jews, Christians and Muslims believe that he lived because their scriptures say so."
     sides:
       - { voice: scholars, title: "The stories are late", text: "Israel Finkelstein and Neil Asher Silberman point to camel caravans, Philistines and Chaldeans. All of these belong to the time after 1200 BCE, and mostly after 1000. In their view the stories mirror the world of the kings of Judah.", cites: [finkelstein-silberman-2001] }
       - { voice: scholars, title: "The background is old", text: "The Egyptologist Kenneth Kitchen argues that the way of life and some of the names suit the years 2000 to 1500 BCE. Later scribes, he says, brought a few words up to date.", cites: [kitchen-2003] }

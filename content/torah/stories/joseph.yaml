@@ -604,7 +604,7 @@ fuller:
     - { when: "1483 CE", name: "Jami, “Yusuf and Zulaikha”", text: "A long Persian love poem, in which the soul’s love for God is told as a woman’s love for Joseph.", cites: ["wikipedia|Yusuf and Zulaikha"] }
 debates:
   - question: "Who sold Joseph?"
-    short: "His brothers wanted to be rid of him, but Genesis is unclear about who made the sale. It names two groups of traders, the Ishmaelites and the Midianites. Many scholars think that two versions of the story were joined. The rabbis said that Joseph was sold several times, from one group to the next."
+    short: "Genesis is not clear. Joseph’s brothers throw him into a pit, and one of them, Judah, says that they should sell him as a slave. But the text names two groups of traders, the Ishmaelites and the Midianites, and does not make plain who sold him to whom. Many scholars think that two versions of the story were joined. The rabbis said that Joseph was sold several times, from one group to the next."
     sides:
       - { voice: scholars, teller: scholars, title: "Two versions were joined", text: "One version had Judah and the Ishmaelites, the other Reuben and the Midianites. Whoever joined them kept both.", cites: [friedman-1987, "gen|Gen 37:21-36"] }
       - { voice: jewish, teller: rabbis, title: "One story, with several sales", text: "Joseph passed from hand to hand, says the midrash, the rabbis’ retelling. There were four bills of sale, or five.", cites: ["genesis-rabbah|84:22"] }
@@ -616,7 +616,7 @@ debates:
       - { voice: scholars, teller: scholars, title: "It is a story, and a late one", text: "The names look later than 1000 BCE. The plot is like other tales of a clever Jew at a foreign court.", cites: [finkelstein-silberman-2001, "wikipedia|Joseph (Genesis)"] }
       - { voice: islamic, teller: quran, title: "It happened as God told it", text: "“It is no invented story,” says the Qur’an, but a confirmation of what came before it.", cites: ["quran|Q 12:111"] }
   - question: "Was Joseph right to test his brothers?"
-    short: "Jewish teachers have mostly defended him, though his family suffered for it. Joseph’s brothers had sold him as a slave. Years later they come to Egypt for food and do not know him. He hides who he is and accuses them of crimes. Many say that he needed to see if they had changed. The rabbi Nachmanides said that he was making his childhood dreams come true."
+    short: "Jewish teachers have mostly defended him, though his family suffered for it. Joseph’s brothers had sold him as a slave. Years later they come to Egypt for food, and he hides who he is and accuses them of crimes. Many say that he needed to see if they had changed. The rabbi Nachmanides said that he was bringing about his early dreams, in which his family bowed down to him, because he believed that they came from God."
     sides:
       - { voice: jewish, teller: early-jewish, title: "He had to know", text: "He could not trust them with Benjamin until he had seen them choose.", cites: ["josephus-antiquities|2.6.10", "jubilees|42:13-25"] }
       - { voice: jewish, teller: rabbis, title: "The dreams had to come true", text: "Nachmanides says that everything he did was to bring about what God had shown him, each thing at its time.", cites: ["nachmanides|Genesis 42:9"] }

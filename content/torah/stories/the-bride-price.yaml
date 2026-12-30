@@ -242,7 +242,7 @@ fuller:
     - { title: "Forgiven", text: "Saul finds out. Michal says that David threatened to kill her, and that she acted out of fear. Her father forgives her. David reaches the prophet Samuel, and tells him everything.", cites: ["josephus-antiquities|6.11.4"] }
 debates:
   - question: "Did David pay one hundred or two hundred?"
-    short: "The old copies of the Bible disagree. King Saul says that David may marry his daughter Michal if he brings the foreskins of one hundred dead Philistines, Israel’s enemies. In the Hebrew, David brings two hundred. In the oldest Greek copies he brings one hundred, and later he himself says one hundred. Many scholars think that the number grew as the story was told."
+    short: "The old copies of the Bible disagree. King Saul says that David may marry his daughter Michal if he brings the foreskins of one hundred dead Philistines, Israel’s enemies. In the Hebrew David brings two hundred, and in the oldest Greek copies one hundred. Later he himself says one hundred. Many scholars think that the number grew in the telling. Others say that the Hebrew is right: the price was one hundred, and David brought double."
     sides:
       - { voice: scholars, title: "One hundred", text: "The Greek has this number, and so does the Hebrew in a later book, where David himself says what he paid. Stories about heroes tend to grow.", cites: ["septuagint|1 Sam 18:25-29", "2sam|2 Sam 3:14", mccarter-1980] }
       - { voice: torah, title: "Two hundred", text: "The Hebrew text can make sense as it stands. The price was one hundred, and David brought double. When he asks for Michal later, he names the price and not the extra.", cites: ["1sam|1 Sam 18:25-27", "2sam|2 Sam 3:14"] }

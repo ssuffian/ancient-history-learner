@@ -85,5 +85,5 @@ export function storyTimes(torah: Torah, kb: KnowledgeBase): StoryTimeGroup[] {
   }));
   const after = { id: "after", label: "After 70 CE", stories: cards.filter((c) => c.when!.group === "after").map(carded) };
   return [...groups, ...(groups.some((g) => g.id === "after") ? [] : [after])]
-    .map((g) => (g.id === "after" ? { ...g, note: "Later stories that many people know" } : g)).filter((g) => g.stories.length > 0);
+    .map((g) => (g.id === "after" ? { ...g, note: "Stories set after the Second Temple fell" } : g)).filter((g) => g.stories.length > 0);
 }

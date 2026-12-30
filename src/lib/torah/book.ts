@@ -10,6 +10,7 @@ export const textOf = (story: { group: string; scenes?: { cites: Cite[] }[] }) =
 /** The heading over the date that a story’s own texts give. */
 export const ownCount = (story: Parameters<typeof textOf>[0]) => (textOf(story) === "main story" ? "By its first tellers’ count" : `By the ${textOf(story)}’s own count`);
 
+
 export const bookOf = (story: { reference: string }) => story.reference.replace(/ [\d–:-]+$/, "");
 
 /** Texts outside the Hebrew Bible that carry the main line of some later scenes. */

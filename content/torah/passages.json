@@ -21534,6 +21534,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 27:4-7": {
+  "lines": [
+   {
+    "n": "27:4",
+    "text": "And it shall be when ye are passed over the Jordan, that ye shall set up these stones, which I command you this day, in mount Ebal, and thou shalt plaster them with plaster.",
+    "original": "וְהָיָה֮ בְּעׇבְרְכֶ֣ם אֶת־הַיַּרְדֵּן֒ תָּקִ֜ימוּ אֶת־הָאֲבָנִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֜י מְצַוֶּ֥ה אֶתְכֶ֛ם הַיּ֖וֹם בְּהַ֣ר עֵיבָ֑ל וְשַׂדְתָּ֥ אוֹתָ֖ם בַּשִּֽׂיד׃"
+   },
+   {
+    "n": "27:5",
+    "text": "And there shalt thou build an altar unto the LORD thy God, an altar of stones; thou shalt lift up no iron tool upon them.",
+    "original": "וּבָנִ֤יתָ שָּׁם֙ מִזְבֵּ֔חַ לַיהֹוָ֖ה אֱלֹהֶ֑יךָ מִזְבַּ֣ח אֲבָנִ֔ים לֹא־תָנִ֥יף עֲלֵיהֶ֖ם בַּרְזֶֽל׃"
+   },
+   {
+    "n": "27:6",
+    "text": "Thou shalt build the altar of the LORD thy God of unhewn stones; and thou shalt offer burnt-offerings thereon unto the LORD thy God.",
+    "original": "אֲבָנִ֤ים שְׁלֵמוֹת֙ תִּבְנֶ֔ה אֶת־מִזְבַּ֖ח יְהֹוָ֣ה אֱלֹהֶ֑יךָ וְהַעֲלִ֤יתָ עָלָיו֙ עוֹלֹ֔ת לַיהֹוָ֖ה אֱלֹהֶֽיךָ׃"
+   },
+   {
+    "n": "27:7",
+    "text": "And thou shalt sacrifice peace-offerings, and shalt eat there; and thou shalt rejoice before the LORD thy God.",
+    "original": "וְזָבַחְתָּ֥ שְׁלָמִ֖ים וְאָכַ֣לְתָּ שָּׁ֑ם וְשָׂ֣מַחְתָּ֔ לִפְנֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 28:15-20": {
   "lines": [
    {
@@ -33494,6 +33519,26 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 12:11-13": {
+  "lines": [
+   {
+    "n": "12:11",
+    "text": "And it came to pass, when he was come near to enter into Egypt, that he said unto Sarai his wife: ‘Behold now, I know that thou art a fair woman to look upon.",
+    "original": "וַיְהִ֕י כַּאֲשֶׁ֥ר הִקְרִ֖יב לָב֣וֹא מִצְרָ֑יְמָה וַיֹּ֙אמֶר֙ אֶל־שָׂרַ֣י אִשְׁתּ֔וֹ הִנֵּה־נָ֣א יָדַ֔עְתִּי כִּ֛י אִשָּׁ֥ה יְפַת־מַרְאֶ֖ה אָֽתְּ׃"
+   },
+   {
+    "n": "12:12",
+    "text": "And it will come to pass, when the Egyptians shall see thee, that they will say: This is his wife; and they will kill me, but thee they will keep alive.",
+    "original": "וְהָיָ֗ה כִּֽי־יִרְא֤וּ אֹתָךְ֙ הַמִּצְרִ֔ים וְאָמְר֖וּ אִשְׁתּ֣וֹ זֹ֑את וְהָרְג֥וּ אֹתִ֖י וְאֹתָ֥ךְ יְחַיּֽוּ׃"
+   },
+   {
+    "n": "12:13",
+    "text": "Say, I pray thee, thou art my sister; that it may be well with me for thy sake, and that my soul may live because of thee.’",
+    "original": "אִמְרִי־נָ֖א אֲחֹ֣תִי אָ֑תְּ לְמַ֙עַן֙ יִֽיטַב־לִ֣י בַעֲבוּרֵ֔ךְ וְחָיְתָ֥ה נַפְשִׁ֖י בִּגְלָלֵֽךְ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 12:16": {
   "lines": [
    {
@@ -34090,6 +34135,26 @@
     "n": "16:3",
     "text": "And Sarai Abram’s wife took Hagar the Egyptian, her handmaid, after Abram had dwelt ten years in the land of Canaan, and gave her to Abram her husband to be his wife.",
     "original": "וַתִּקַּ֞ח שָׂרַ֣י אֵֽשֶׁת־אַבְרָ֗ם אֶת־הָגָ֤ר הַמִּצְרִית֙ שִׁפְחָתָ֔הּ מִקֵּץ֙ עֶ֣שֶׂר שָׁנִ֔ים לְשֶׁ֥בֶת אַבְרָ֖ם בְּאֶ֣רֶץ כְּנָ֑עַן וַתִּתֵּ֥ן אֹתָ֛הּ לְאַבְרָ֥ם אִישָׁ֖הּ ל֥וֹ לְאִשָּֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 16:4-6": {
+  "lines": [
+   {
+    "n": "16:4",
+    "text": "And he went in unto Hagar, and she conceived; and when she saw that she had conceived, her mistress was despised in her eyes.",
+    "original": "וַיָּבֹ֥א אֶל־הָגָ֖ר וַתַּ֑הַר וַתֵּ֙רֶא֙ כִּ֣י הָרָ֔תָה וַתֵּקַ֥ל גְּבִרְתָּ֖הּ בְּעֵינֶֽיהָ׃"
+   },
+   {
+    "n": "16:5",
+    "text": "And Sarai said unto Abram: ‘My wrong be upon thee: I gave my handmaid into thy bosom; and when she saw that she had conceived, I was despised in her eyes: the LORD judge between me and thee.’",
+    "original": "וַתֹּ֨אמֶר שָׂרַ֣י אֶל־אַבְרָם֮ חֲמָסִ֣י עָלֶ֒יךָ֒ אָנֹכִ֗י נָתַ֤תִּי שִׁפְחָתִי֙ בְּחֵיקֶ֔ךָ וַתֵּ֙רֶא֙ כִּ֣י הָרָ֔תָה וָאֵקַ֖ל בְּעֵינֶ֑יהָ יִשְׁפֹּ֥ט יְהֹוָ֖ה בֵּינִ֥י וּבֵינֶֽיׄךָ׃"
+   },
+   {
+    "n": "16:6",
+    "text": "But Abram said unto Sarai: ‘Behold, thy maid is in thy hand; do to her that which is good in thine eyes.’ And Sarai dealt harshly with her, and she fled from her face.",
+    "original": "וַיֹּ֨אמֶר אַבְרָ֜ם אֶל־שָׂרַ֗י הִנֵּ֤ה שִׁפְחָתֵךְ֙ בְּיָדֵ֔ךְ עֲשִׂי־לָ֖הּ הַטּ֣וֹב בְּעֵינָ֑יִךְ וַתְּעַנֶּ֣הָ שָׂרַ֔י וַתִּבְרַ֖ח מִפָּנֶֽיהָ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -37960,6 +38025,31 @@
     "n": "25:18",
     "text": "And they dwelt from Havilah unto Shur that is before Egypt, as thou goest toward Asshur: over against all his brethren he did settle.",
     "original": "וַיִּשְׁכְּנ֨וּ מֵֽחֲוִילָ֜ה עַד־שׁ֗וּר אֲשֶׁר֙ עַל־פְּנֵ֣י מִצְרַ֔יִם בֹּאֲכָ֖ה אַשּׁ֑וּרָה עַל־פְּנֵ֥י כׇל־אֶחָ֖יו נָפָֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 25:13-16": {
+  "lines": [
+   {
+    "n": "25:13",
+    "text": "And these are the names of the sons of Ishmael, by their names, according to their generations: the first-born of Ishmael, Nebaioth; and Kedar, and Adbeel, and Mibsam,",
+    "original": "וְאֵ֗לֶּה שְׁמוֹת֙ בְּנֵ֣י יִשְׁמָעֵ֔אל בִּשְׁמֹתָ֖ם לְתוֹלְדֹתָ֑ם בְּכֹ֤ר יִשְׁמָעֵאל֙ נְבָיֹ֔ת וְקֵדָ֥ר וְאַדְבְּאֵ֖ל וּמִבְשָֽׂם׃"
+   },
+   {
+    "n": "25:14",
+    "text": "and Mishma, and Dumah, and Massa;",
+    "original": "וּמִשְׁמָ֥ע וְדוּמָ֖ה וּמַשָּֽׂא׃"
+   },
+   {
+    "n": "25:15",
+    "text": "Hadad, and Tema, Jetur, Naphish, and Kedem;",
+    "original": "חֲדַ֣ד וְתֵימָ֔א יְט֥וּר נָפִ֖ישׁ וָקֵֽדְמָה׃"
+   },
+   {
+    "n": "25:16",
+    "text": "these are the sons of Ishmael, and these are their names, by their villages, and by their encampments; twelve princes according to their nations.",
+    "original": "אֵ֣לֶּה הֵ֞ם בְּנֵ֤י יִשְׁמָעֵאל֙ וְאֵ֣לֶּה שְׁמֹתָ֔ם בְּחַצְרֵיהֶ֖ם וּבְטִֽירֹתָ֑ם שְׁנֵים־עָשָׂ֥ר נְשִׂיאִ֖ם לְאֻמֹּתָֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -54411,6 +54501,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "isa|Isa 7:14": {
+  "lines": [
+   {
+    "n": "7:14",
+    "text": "Therefore the Lord Himself shall give you a sign: behold, the young woman shall conceive, and bear a son, and shall call his name Immanuel.",
+    "original": "לָ֠כֵ֠ן יִתֵּ֨ן אֲדֹנָ֥י ה֛וּא לָכֶ֖ם א֑וֹת הִנֵּ֣ה הָעַלְמָ֗ה הָרָה֙ וְיֹלֶ֣דֶת בֵּ֔ן וְקָרָ֥את שְׁמ֖וֹ עִמָּ֥נוּ אֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "isa|Isa 8:19": {
   "lines": [
    {
@@ -62356,6 +62456,23 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 1:2-4": {
+  "lines": [
+   {
+    "n": "1:2",
+    "text": "As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you:"
+   },
+   {
+    "n": "1:3",
+    "text": "the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’”"
+   },
+   {
+    "n": "1:4",
+    "text": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 1:4-9": {
   "lines": [
    {
@@ -63723,6 +63840,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 1:22-23": {
+  "lines": [
+   {
+    "n": "1:22",
+    "text": "Now all this has happened, that it might be fulfilled which was spoken by the Lord through the prophet, saying,"
+   },
+   {
+    "n": "1:23",
+    "text": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel”; which is, being interpreted, “God with us.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 1:3": {
   "lines": [
    {
@@ -64270,6 +64400,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 2:22-23": {
+  "lines": [
+   {
+    "n": "2:22",
+    "text": "But when he heard that Archelaus was reigning over Judea in the place of his father, Herod, he was afraid to go there. Being warned in a dream, he withdrew into the region of Galilee,"
+   },
+   {
+    "n": "2:23",
+    "text": "and came and lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets: “He will be called a Nazarene.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 2:4-6": {
   "lines": [
    {
@@ -64570,6 +64713,47 @@
    {
     "n": "27:26",
     "text": "Then he released to them Barabbas, but Jesus he flogged and delivered to be crucified."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 27:27-35": {
+  "lines": [
+   {
+    "n": "27:27",
+    "text": "Then the governor’s soldiers took Jesus into the Praetorium, and gathered the whole garrison together against him."
+   },
+   {
+    "n": "27:28",
+    "text": "They stripped him, and put a scarlet robe on him."
+   },
+   {
+    "n": "27:29",
+    "text": "They braided a crown of thorns and put it on his head, and a reed in his right hand; and they kneeled down before him, and mocked him, saying, “Hail, King of the Jews!”"
+   },
+   {
+    "n": "27:30",
+    "text": "They spat on him, and took the reed and struck him on the head."
+   },
+   {
+    "n": "27:31",
+    "text": "When they had mocked him, they took the robe off him, and put his clothes on him, and led him away to crucify him."
+   },
+   {
+    "n": "27:32",
+    "text": "As they came out, they found a man of Cyrene, Simon by name, and they compelled him to go with them, that he might carry his cross."
+   },
+   {
+    "n": "27:33",
+    "text": "When they came to a place called “Golgotha”, that is to say, “The place of a skull,”"
+   },
+   {
+    "n": "27:34",
+    "text": "they gave him sour wine to drink mixed with gall. When he had tasted it, he would not drink."
+   },
+   {
+    "n": "27:35",
+    "text": "When they had crucified him, they divided his clothing among them, casting lots,"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -65421,6 +65605,15 @@
    {
     "text": "The pious and the men of action would dance before the people who attended the celebration, with flaming torches that they would juggle in their hands, and they would say before them passages of song and praise to God. And the Levites would play on lyres, harps, cymbals, and trumpets, and countless other musical instruments. The musicians would stand on the fifteen stairs that descend from the Israelites’ courtyard to the Women’s Courtyard, corresponding to the fifteen Songs of the Ascents in Psalms, i.e., chapters 120–134, and upon which the Levites stand with musical instruments and recite their song. And this was the ceremony of the Water Libation: Two priests stood at the Upper Gate that descends from the Israelites’ courtyard to the Women’s Courtyard, with two trumpets in their hands. When the rooster crowed at dawn, they sounded a tekia, and sounded a terua, and sounded a tekia. When they who would draw the water reached the tenth stair the trumpeters sounded a tekia, and sounded a terua, and sounded a tekia, to indicate that the time to draw water from the Siloam pool had arrived. When they reached the Women’s Courtyard with the basins of water in their hands, the trumpeters sounded a tekia, and sounded a terua, and sounded a tekia. When they reached the ground of the Women’s Courtyard, the trumpeters sounded a tekia, and sounded a terua, and sounded a tekia. They continued sounding the trumpets until they reached the gate through which one exits to the east, from the Women’s Courtyard to the eastern slope of the Temple Mount. When they reached the gate through which one exits to the east, they turned from facing east to facing west, toward the Holy of Holies, and said: Our ancestors who were in this place during the First Temple period who did not conduct themselves appropriately, stood “with their backs toward the Sanctuary of the Lord, and their faces toward the east; and they worshipped the sun toward the east” (Ezekiel 8:16), and we, our eyes are to God. Rabbi Yehuda says that they would repeat and say: We are to God, and our eyes are to God.",
     "original": "חֲסִידִים וְאַנְשֵׁי מַעֲשֶׂה הָיוּ מְרַקְּדִים לִפְנֵיהֶם בַּאֲבוּקוֹת שֶׁל אוֹר שֶׁבִּידֵיהֶן, וְאוֹמְרִים לִפְנֵיהֶן דִּבְרֵי שִׁירוֹת וְתִשְׁבָּחוֹת. וְהַלְוִיִּם בְּכִנּוֹרוֹת וּבִנְבָלִים וּבִמְצִלְתַּיִם וּבַחֲצוֹצְרוֹת וּבִכְלֵי שִׁיר בְּלֹא מִסְפָּר, עַל חֲמֵשׁ עֶשְׂרֵה מַעֲלוֹת הַיּוֹרְדוֹת מֵעֶזְרַת יִשְׂרָאֵל לְעֶזְרַת נָשִׁים, כְּנֶגֶד חֲמִשָּׁה עָשָׂר שִׁיר הַמַּעֲלוֹת שֶׁבַּתְּהִלִּים, שֶׁעֲלֵיהֶן לְוִיִּם עוֹמְדִין בִּכְלֵי שִׁיר וְאוֹמְרִים שִׁירָה. וְעָמְדוּ שְׁנֵי כֹהֲנִים בְּשַׁעַר הָעֶלְיוֹן, שֶׁיּוֹרֵד מֵעֶזְרַת יִשְׂרָאֵל לְעֶזְרַת נָשִׁים, וּשְׁתֵּי חֲצוֹצְרוֹת בִּידֵיהֶן. קָרָא הַגֶּבֶר, תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ. הִגִּיעוּ לְמַעֲלָה עֲשִׂירִית, תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ. הִגִּיעוּ לָעֲזָרָה, תָּקְעוּ וְהֵרִיעוּ וְתָקְעוּ. הָיוּ תּוֹקְעִין וְהוֹלְכִין, עַד שֶׁמַּגִּיעִין לְשַׁעַר הַיּוֹצֵא לַמִּזְרָח. הִגִּיעוּ לְשַׁעַר הַיּוֹצֵא לַמִּזְרָח, הָפְכוּ פְּנֵיהֶן לַמַּעֲרָב, וְאָמְרוּ: אֲבוֹתֵינוּ שֶׁהָיוּ בַּמָּקוֹם הַזֶּה אֲחֹרֵיהֶם אֶל־הֵיכַל ה' וּפְנֵיהֶם קֵדְמָה, וְהֵמָּה מִשְׁתַּחֲוִים קֵדְמָה לַשָּׁמֶשׁ; וְאָנוּ לְיָהּ עֵינֵינוּ. רַבִּי יְהוּדָה אוֹמֵר: הָיוּ שׁוֹנִין וְאוֹמְרִים: אָנוּ לְיָהּ, וּלְיָהּ עֵינֵינוּ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Taanit 2:9": {
+  "lines": [
+   {
+    "text": "The mishna continues: One may not decree a fast on the community starting on a Thursday, so as not to cause an increase in prices. If the first of a series of fasts is on a Thursday, then on Friday everyone will come to purchase their food for after the fast and for Shabbat, which will allow the storeowners to take advantage of the crowds and raise their prices. Rather, the first set of three fasts is on a Monday, Thursday, and the following Monday, and the second set of three is on a Thursday, Monday, and the following Thursday. Rabbi Yosei says: Just as the first three fasts do not begin on Thursday, so too, neither the second set nor the last set starts on a Thursday. Instead, all the series of fasts begin on a Monday.",
+    "original": "אֵין גּוֹזְרִין תַּעֲנִית עַל הַצִּבּוּר בַּתְּחִלָּה בַּחֲמִישִׁי, שֶׁלֹּא לְהַפְקִיעַ הַשְּׁעָרִים; אֶלָּא שָׁלֹשׁ תַּעֲנִיּוֹת הָרִאשׁוֹנוֹת — שֵׁנִי וַחֲמִישִׁי וְשֵׁנִי, וְשָׁלֹשׁ שְׁנִיּוֹת — חֲמִישִׁי שֵׁנִי וַחֲמִישִׁי. רַבִּי יוֹסֵי אוֹמֵר: כְּשֵׁם שֶׁאֵין הָרִאשׁוֹנוֹת בַּחֲמִישִׁי, כָּךְ לֹא שְׁנִיּוֹת וְלֹא אַחֲרוֹנוֹת."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -73252,6 +73445,26 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 15:94": {
+  "lines": [
+   {
+    "n": "15:94",
+    "text": "So proclaim that which thou art commanded, and withdraw from the idolaters.",
+    "original": "فَٱصْدَعْ بِمَا تُؤْمَرُ وَأَعْرِضْ عَنِ ٱلْمُشْرِكِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 16:103": {
+  "lines": [
+   {
+    "n": "16:103",
+    "text": "And We know well that they say: Only a man teacheth him. The speech of him at whom they falsely hint is outlandish, and this is clear Arabic speech.",
+    "original": "وَلَقَدْ نَعْلَمُ أَنَّهُمْ يَقُولُونَ إِنَّمَا يُعَلِّمُهُۥ بَشَرٌۭ ۗ لِّسَانُ ٱلَّذِى يُلْحِدُونَ إِلَيْهِ أَعْجَمِىٌّۭ وَهَٰذَا لِسَانٌ عَرَبِىٌّۭ مُّبِينٌ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 16:26": {
   "lines": [
    {
@@ -73298,6 +73511,16 @@
     "n": "17:101",
     "text": "And verily We gave unto Moses nine tokens, clear proofs (of Allah's Sovereignty). Do but ask the Children of Israel how he came unto them, then Pharaoh said unto him: Lo! I deem thee one bewitched, O Moses.",
     "original": "وَلَقَدْ ءَاتَيْنَا مُوسَىٰ تِسْعَ ءَايَٰتٍۭ بَيِّنَٰتٍۢ ۖ فَسْـَٔلْ بَنِىٓ إِسْرَٰٓءِيلَ إِذْ جَآءَهُمْ فَقَالَ لَهُۥ فِرْعَوْنُ إِنِّى لَأَظُنُّكَ يَٰمُوسَىٰ مَسْحُورًۭا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 17:106": {
+  "lines": [
+   {
+    "n": "17:106",
+    "text": "And (it is) a Qur'an that We have divided, that thou mayst recite it unto mankind at intervals, and We have revealed it by (successive) revelation.",
+    "original": "وَقُرْءَانًۭا فَرَقْنَٰهُ لِتَقْرَأَهُۥ عَلَى ٱلنَّاسِ عَلَىٰ مُكْثٍۢ وَنَزَّلْنَٰهُ تَنزِيلًۭا"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -73747,6 +73970,26 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:142-144": {
+  "lines": [
+   {
+    "n": "2:142",
+    "text": "The foolish of the people will say: What hath turned them from the qiblah which they formerly observed? Say: Unto Allah belong the East and the West. He guideth whom He will unto a straight path.",
+    "original": "۞ سَيَقُولُ ٱلسُّفَهَآءُ مِنَ ٱلنَّاسِ مَا وَلَّىٰهُمْ عَن قِبْلَتِهِمُ ٱلَّتِى كَانُوا۟ عَلَيْهَا ۚ قُل لِّلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ ۚ يَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ"
+   },
+   {
+    "n": "2:143",
+    "text": "Thus We have appointed you a middle nation, that ye may be witnesses against mankind, and that the messenger may be a witness against you. And We appointed the qiblah which ye formerly observed only that We might know him who followeth the messenger, from him who turneth on his heels. In truth it was a hard (test) save for those whom Allah guided. But it was not Allah's purpose that your faith should be in vain, for Allah is Full of Pity, Merciful toward mankind.",
+    "original": "وَكَذَٰلِكَ جَعَلْنَٰكُمْ أُمَّةًۭ وَسَطًۭا لِّتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ وَيَكُونَ ٱلرَّسُولُ عَلَيْكُمْ شَهِيدًۭا ۗ وَمَا جَعَلْنَا ٱلْقِبْلَةَ ٱلَّتِى كُنتَ عَلَيْهَآ إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ ۚ وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى ٱلَّذِينَ هَدَى ٱللَّهُ ۗ وَمَا كَانَ ٱللَّهُ لِيُضِيعَ إِيمَٰنَكُمْ ۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٌۭ رَّحِيمٌۭ"
+   },
+   {
+    "n": "2:144",
+    "text": "We have seen the turning of thy face to heaven (for guidance, O Muhammad). And now verily We shall make thee turn (in prayer) toward a qiblah which is dear to thee. So turn thy face toward the Inviolable Place of Worship, and ye (O Muslims), wheresoever ye may be, turn your faces (when ye pray) toward it. Lo! Those who have received the Scripture know that (this revelation) is the Truth from their Lord. And Allah is not unaware of what they do.",
+    "original": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِى ٱلسَّمَآءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةًۭ تَرْضَىٰهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ ٱلْمَسْجِدِ ٱلْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا۟ وُجُوهَكُمْ شَطْرَهُۥ ۗ وَإِنَّ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ لَيَعْلَمُونَ أَنَّهُ ٱلْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا يَعْمَلُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 2:158": {
   "lines": [
    {
@@ -73818,6 +74061,16 @@
     "n": "2:187",
     "text": "It is made lawful for you to go in unto your wives on the night of the fast. They are raiment for you and ye are raiment for them. Allah is Aware that ye were deceiving yourselves in this respect and He hath turned in mercy toward you and relieved you. So hold intercourse with them and seek that which Allah hath ordained for you, and eat and drink until the white thread becometh distinct to you from the black thread of the dawn. Then strictly observe the fast till nightfall and touch them not, but be at your devotions in the mosques. These are the limits imposed by Allah, so approach them not. Thus Allah expoundeth His revelation to mankind that they may ward off (evil).",
     "original": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:207": {
+  "lines": [
+   {
+    "n": "2:207",
+    "text": "And of mankind is he who would sell himself, seeking the pleasure of Allah; and Allah hath compassion on (His) bondmen.",
+    "original": "وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -75042,6 +75295,21 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 25:4-5": {
+  "lines": [
+   {
+    "n": "25:4",
+    "text": "Those who disbelieve say: This is naught but a lie that he hath invented, and other folk have helped him with it, so that they have produced a slander and a lie.",
+    "original": "وَقَالَ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ هَٰذَآ إِلَّآ إِفْكٌ ٱفْتَرَىٰهُ وَأَعَانَهُۥ عَلَيْهِ قَوْمٌ ءَاخَرُونَ ۖ فَقَدْ جَآءُو ظُلْمًۭا وَزُورًۭا"
+   },
+   {
+    "n": "25:5",
+    "text": "And they say: Fables of the men of old which he hath had written down so that they are dictated to him morn and evening.",
+    "original": "وَقَالُوٓا۟ أَسَٰطِيرُ ٱلْأَوَّلِينَ ٱكْتَتَبَهَا فَهِىَ تُمْلَىٰ عَلَيْهِ بُكْرَةًۭ وَأَصِيلًۭا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 26:160-163": {
   "lines": [
    {
@@ -75253,6 +75521,16 @@
     "n": "26:175",
     "text": "And lo! thy Lord, He is indeed the Mighty, the Merciful.",
     "original": "وَإِنَّ رَبَّكَ لَهُوَ ٱلْعَزِيزُ ٱلرَّحِيمُ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 26:214": {
+  "lines": [
+   {
+    "n": "26:214",
+    "text": "And warn thy tribe of near kindred,",
+    "original": "وَأَنذِرْ عَشِيرَتَكَ ٱلْأَقْرَبِينَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -75872,12 +76150,32 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 29:48": {
+  "lines": [
+   {
+    "n": "29:48",
+    "text": "And thou (O Muhammad) wast not a reader of any scripture before it, nor didst thou write it with thy right hand, for then might those have doubted, who follow falsehood.",
+    "original": "وَمَا كُنتَ تَتْلُوا۟ مِن قَبْلِهِۦ مِن كِتَٰبٍۢ وَلَا تَخُطُّهُۥ بِيَمِينِكَ ۖ إِذًۭا لَّٱرْتَابَ ٱلْمُبْطِلُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 3:123": {
   "lines": [
    {
     "n": "3:123",
     "text": "Allah had already given you the victory at Badr, when ye were contemptible. So observe your duty to Allah in order that ye may be thankful.",
     "original": "وَلَقَدْ نَصَرَكُمُ ٱللَّهُ بِبَدْرٍۢ وَأَنتُمْ أَذِلَّةٌۭ ۖ فَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تَشْكُرُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 3:3": {
+  "lines": [
+   {
+    "n": "3:3",
+    "text": "He hath revealed unto thee (Muhammad) the Scripture with truth, confirming that which was (revealed) before it, even as He revealed the Torah and the Gospel.",
+    "original": "نَزَّلَ عَلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَأَنزَلَ ٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -76827,6 +77125,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 42:13": {
+  "lines": [
+   {
+    "n": "42:13",
+    "text": "He hath ordained for you that religion which He commended unto Noah, and that which We inspire in thee (Muhammad), and that which We commended unto Abraham and Moses and Jesus, saying: Establish the religion, and be not divided therein. Dreadful for the idolaters is that unto which thou callest them. Allah chooseth for Himself whom He will, and guideth unto Himself him who turneth (toward Him).",
+    "original": "۞ شَرَعَ لَكُم مِّنَ ٱلدِّينِ مَا وَصَّىٰ بِهِۦ نُوحًۭا وَٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ وَمَا وَصَّيْنَا بِهِۦٓ إِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَىٰٓ ۖ أَنْ أَقِيمُوا۟ ٱلدِّينَ وَلَا تَتَفَرَّقُوا۟ فِيهِ ۚ كَبُرَ عَلَى ٱلْمُشْرِكِينَ مَا تَدْعُوهُمْ إِلَيْهِ ۚ ٱللَّهُ يَجْتَبِىٓ إِلَيْهِ مَن يَشَآءُ وَيَهْدِىٓ إِلَيْهِ مَن يُنِيبُ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 49:13": {
   "lines": [
    {
@@ -77308,6 +77616,16 @@
     "n": "54:37",
     "text": "They even asked of him his guests for an ill purpose. Then We blinded their eyes (and said): Taste now My punishment after My warnings!",
     "original": "وَلَقَدْ رَٰوَدُوهُ عَن ضَيْفِهِۦ فَطَمَسْنَآ أَعْيُنَهُمْ فَذُوقُوا۟ عَذَابِى وَنُذُرِ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 59:2": {
+  "lines": [
+   {
+    "n": "59:2",
+    "text": "He it is Who hath caused those of the People of the Scripture who disbelieved to go forth from their homes unto the first exile. Ye deemed not that they would go forth, while they deemed that their strongholds would protect them from Allah. But Allah reached them from a place whereof they recked not, and cast terror in their hearts so that they ruined their houses with their own hands and the hands of the believers. So learn a lesson, O ye who have eyes!",
+    "original": "هُوَ ٱلَّذِىٓ أَخْرَجَ ٱلَّذِينَ كَفَرُوا۟ مِنْ أَهْلِ ٱلْكِتَٰبِ مِن دِيَٰرِهِمْ لِأَوَّلِ ٱلْحَشْرِ ۚ مَا ظَنَنتُمْ أَن يَخْرُجُوا۟ ۖ وَظَنُّوٓا۟ أَنَّهُم مَّانِعَتُهُمْ حُصُونُهُم مِّنَ ٱللَّهِ فَأَتَىٰهُمُ ٱللَّهُ مِنْ حَيْثُ لَمْ يَحْتَسِبُوا۟ ۖ وَقَذَفَ فِى قُلُوبِهِمُ ٱلرُّعْبَ ۚ يُخْرِبُونَ بُيُوتَهُم بِأَيْدِيهِمْ وَأَيْدِى ٱلْمُؤْمِنِينَ فَٱعْتَبِرُوا۟ يَٰٓأُو۟لِى ٱلْأَبْصَٰرِ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -78267,6 +78585,46 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 74:1-5": {
+  "lines": [
+   {
+    "n": "74:1",
+    "text": "O thou enveloped in thy cloak,",
+    "original": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ يَٰٓأَيُّهَا ٱلْمُدَّثِّرُ"
+   },
+   {
+    "n": "74:2",
+    "text": "Arise and warn!",
+    "original": "قُمْ فَأَنذِرْ"
+   },
+   {
+    "n": "74:3",
+    "text": "Thy Lord magnify,",
+    "original": "وَرَبَّكَ فَكَبِّرْ"
+   },
+   {
+    "n": "74:4",
+    "text": "Thy raiment purify,",
+    "original": "وَثِيَابَكَ فَطَهِّرْ"
+   },
+   {
+    "n": "74:5",
+    "text": "Pollution shun!",
+    "original": "وَٱلرُّجْزَ فَٱهْجُرْ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 8:30": {
+  "lines": [
+   {
+    "n": "8:30",
+    "text": "And when those who disbelieve plot against thee (O Muhammad) to wound thee fatally, or to kill thee or to drive thee forth; they plot, but Allah (also) plotteth; and Allah is the best of plotters.",
+    "original": "وَإِذْ يَمْكُرُ بِكَ ٱلَّذِينَ كَفَرُوا۟ لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ ۚ وَيَمْكُرُونَ وَيَمْكُرُ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَٰكِرِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 9:100": {
   "lines": [
    {
@@ -78308,6 +78666,61 @@
     "n": "9:37",
     "text": "Postponement (of a sacred month) is only an excess of disbelief whereby those who disbelieve are misled; they allow it one year and forbid it (another) year, that they may make up the number of the months which Allah hath hallowed, so that they allow that which Allah hath forbidden. The evil of their deeds is made fairseeming unto them. Allah guideth not the disbelieving folk.",
     "original": "إِنَّمَا ٱلنَّسِىٓءُ زِيَادَةٌۭ فِى ٱلْكُفْرِ ۖ يُضَلُّ بِهِ ٱلَّذِينَ كَفَرُوا۟ يُحِلُّونَهُۥ عَامًۭا وَيُحَرِّمُونَهُۥ عَامًۭا لِّيُوَاطِـُٔوا۟ عِدَّةَ مَا حَرَّمَ ٱللَّهُ فَيُحِلُّوا۟ مَا حَرَّمَ ٱللَّهُ ۚ زُيِّنَ لَهُمْ سُوٓءُ أَعْمَٰلِهِمْ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلْكَٰفِرِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 9:40": {
+  "lines": [
+   {
+    "n": "9:40",
+    "text": "If ye help him not, still Allah helped him when those who disbelieve drove him forth, the second of two; when they two were in the cave, when he said unto his comrade: Grieve not. Lo! Allah is with us. Then Allah caused His peace of reassurance to descend upon him and supported him with hosts ye cannot see, and made the word of those who disbelieved the nethermost, while Allah's Word it was that became the uppermost. Allah is Mighty, Wise.",
+    "original": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا ۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍۢ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ ۗ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 93:1-8": {
+  "lines": [
+   {
+    "n": "93:1",
+    "text": "By the morning hours",
+    "original": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلضُّحَىٰ"
+   },
+   {
+    "n": "93:2",
+    "text": "And by the night when it is stillest,",
+    "original": "وَٱلَّيْلِ إِذَا سَجَىٰ"
+   },
+   {
+    "n": "93:3",
+    "text": "Thy Lord hath not forsaken thee nor doth He hate thee,",
+    "original": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ"
+   },
+   {
+    "n": "93:4",
+    "text": "And verily the latter portion will be better for thee than the former,",
+    "original": "وَلَلْءَاخِرَةُ خَيْرٌۭ لَّكَ مِنَ ٱلْأُولَىٰ"
+   },
+   {
+    "n": "93:5",
+    "text": "And verily thy Lord will give unto thee so that thou wilt be content.",
+    "original": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ"
+   },
+   {
+    "n": "93:6",
+    "text": "Did He not find thee an orphan and protect (thee)?",
+    "original": "أَلَمْ يَجِدْكَ يَتِيمًۭا فَـَٔاوَىٰ"
+   },
+   {
+    "n": "93:7",
+    "text": "Did He not find thee wandering and direct (thee)?",
+    "original": "وَوَجَدَكَ ضَآلًّۭا فَهَدَىٰ"
+   },
+   {
+    "n": "93:8",
+    "text": "Did He not find thee destitute and enrich (thee)?",
+    "original": "وَوَجَدَكَ عَآئِلًۭا فَأَغْنَىٰ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -87402,173 +87815,5 @@
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
- },
- "deut|Deut 27:4-7": {
-  "lines": [
-   {
-    "n": "27:4",
-    "text": "And it shall be when ye are passed over the Jordan, that ye shall set up these stones, which I command you this day, in mount Ebal, and thou shalt plaster them with plaster.",
-    "original": "וְהָיָה֮ בְּעׇבְרְכֶ֣ם אֶת־הַיַּרְדֵּן֒ תָּקִ֜ימוּ אֶת־הָאֲבָנִ֣ים הָאֵ֗לֶּה אֲשֶׁ֨ר אָנֹכִ֜י מְצַוֶּ֥ה אֶתְכֶ֛ם הַיּ֖וֹם בְּהַ֣ר עֵיבָ֑ל וְשַׂדְתָּ֥ אוֹתָ֖ם בַּשִּֽׂיד׃"
-   },
-   {
-    "n": "27:5",
-    "text": "And there shalt thou build an altar unto the LORD thy God, an altar of stones; thou shalt lift up no iron tool upon them.",
-    "original": "וּבָנִ֤יתָ שָּׁם֙ מִזְבֵּ֔חַ לַיהֹוָ֖ה אֱלֹהֶ֑יךָ מִזְבַּ֣ח אֲבָנִ֔ים לֹא־תָנִ֥יף עֲלֵיהֶ֖ם בַּרְזֶֽל׃"
-   },
-   {
-    "n": "27:6",
-    "text": "Thou shalt build the altar of the LORD thy God of unhewn stones; and thou shalt offer burnt-offerings thereon unto the LORD thy God.",
-    "original": "אֲבָנִ֤ים שְׁלֵמוֹת֙ תִּבְנֶ֔ה אֶת־מִזְבַּ֖ח יְהֹוָ֣ה אֱלֹהֶ֑יךָ וְהַעֲלִ֤יתָ עָלָיו֙ עוֹלֹ֔ת לַיהֹוָ֖ה אֱלֹהֶֽיךָ׃"
-   },
-   {
-    "n": "27:7",
-    "text": "And thou shalt sacrifice peace-offerings, and shalt eat there; and thou shalt rejoice before the LORD thy God.",
-    "original": "וְזָבַחְתָּ֥ שְׁלָמִ֖ים וְאָכַ֣לְתָּ שָּׁ֑ם וְשָׂ֣מַחְתָּ֔ לִפְנֵ֖י יְהֹוָ֥ה אֱלֹהֶֽיךָ׃"
-   }
-  ],
-  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
- },
- "gen|Gen 12:11-13": {
-  "lines": [
-   {
-    "n": "12:11",
-    "text": "And it came to pass, when he was come near to enter into Egypt, that he said unto Sarai his wife: ‘Behold now, I know that thou art a fair woman to look upon.",
-    "original": "וַיְהִ֕י כַּאֲשֶׁ֥ר הִקְרִ֖יב לָב֣וֹא מִצְרָ֑יְמָה וַיֹּ֙אמֶר֙ אֶל־שָׂרַ֣י אִשְׁתּ֔וֹ הִנֵּה־נָ֣א יָדַ֔עְתִּי כִּ֛י אִשָּׁ֥ה יְפַת־מַרְאֶ֖ה אָֽתְּ׃"
-   },
-   {
-    "n": "12:12",
-    "text": "And it will come to pass, when the Egyptians shall see thee, that they will say: This is his wife; and they will kill me, but thee they will keep alive.",
-    "original": "וְהָיָ֗ה כִּֽי־יִרְא֤וּ אֹתָךְ֙ הַמִּצְרִ֔ים וְאָמְר֖וּ אִשְׁתּ֣וֹ זֹ֑את וְהָרְג֥וּ אֹתִ֖י וְאֹתָ֥ךְ יְחַיּֽוּ׃"
-   },
-   {
-    "n": "12:13",
-    "text": "Say, I pray thee, thou art my sister; that it may be well with me for thy sake, and that my soul may live because of thee.’",
-    "original": "אִמְרִי־נָ֖א אֲחֹ֣תִי אָ֑תְּ לְמַ֙עַן֙ יִֽיטַב־לִ֣י בַעֲבוּרֵ֔ךְ וְחָיְתָ֥ה נַפְשִׁ֖י בִּגְלָלֵֽךְ׃"
-   }
-  ],
-  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
- },
- "gen|Gen 16:4-6": {
-  "lines": [
-   {
-    "n": "16:4",
-    "text": "And he went in unto Hagar, and she conceived; and when she saw that she had conceived, her mistress was despised in her eyes.",
-    "original": "וַיָּבֹ֥א אֶל־הָגָ֖ר וַתַּ֑הַר וַתֵּ֙רֶא֙ כִּ֣י הָרָ֔תָה וַתֵּקַ֥ל גְּבִרְתָּ֖הּ בְּעֵינֶֽיהָ׃"
-   },
-   {
-    "n": "16:5",
-    "text": "And Sarai said unto Abram: ‘My wrong be upon thee: I gave my handmaid into thy bosom; and when she saw that she had conceived, I was despised in her eyes: the LORD judge between me and thee.’",
-    "original": "וַתֹּ֨אמֶר שָׂרַ֣י אֶל־אַבְרָם֮ חֲמָסִ֣י עָלֶ֒יךָ֒ אָנֹכִ֗י נָתַ֤תִּי שִׁפְחָתִי֙ בְּחֵיקֶ֔ךָ וַתֵּ֙רֶא֙ כִּ֣י הָרָ֔תָה וָאֵקַ֖ל בְּעֵינֶ֑יהָ יִשְׁפֹּ֥ט יְהֹוָ֖ה בֵּינִ֥י וּבֵינֶֽיׄךָ׃"
-   },
-   {
-    "n": "16:6",
-    "text": "But Abram said unto Sarai: ‘Behold, thy maid is in thy hand; do to her that which is good in thine eyes.’ And Sarai dealt harshly with her, and she fled from her face.",
-    "original": "וַיֹּ֨אמֶר אַבְרָ֜ם אֶל־שָׂרַ֗י הִנֵּ֤ה שִׁפְחָתֵךְ֙ בְּיָדֵ֔ךְ עֲשִׂי־לָ֖הּ הַטּ֣וֹב בְּעֵינָ֑יִךְ וַתְּעַנֶּ֣הָ שָׂרַ֔י וַתִּבְרַ֖ח מִפָּנֶֽיהָ׃"
-   }
-  ],
-  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
- },
- "isa|Isa 7:14": {
-  "lines": [
-   {
-    "n": "7:14",
-    "text": "Therefore the Lord Himself shall give you a sign: behold, the young woman shall conceive, and bear a son, and shall call his name Immanuel.",
-    "original": "לָ֠כֵ֠ן יִתֵּ֨ן אֲדֹנָ֥י ה֛וּא לָכֶ֖ם א֑וֹת הִנֵּ֣ה הָעַלְמָ֗ה הָרָה֙ וְיֹלֶ֣דֶת בֵּ֔ן וְקָרָ֥את שְׁמ֖וֹ עִמָּ֥נוּ אֵֽל׃"
-   }
-  ],
-  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
- },
- "mark|Mark 1:2-4": {
-  "lines": [
-   {
-    "n": "1:2",
-    "text": "As it is written in the prophets, “Behold, I send my messenger before your face, who will prepare your way before you:"
-   },
-   {
-    "n": "1:3",
-    "text": "the voice of one crying in the wilderness, ‘Make ready the way of the Lord! Make his paths straight!’”"
-   },
-   {
-    "n": "1:4",
-    "text": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins."
-   }
-  ],
-  "edition": "World English Bible (public domain)."
- },
- "matthew|Matt 1:22-23": {
-  "lines": [
-   {
-    "n": "1:22",
-    "text": "Now all this has happened, that it might be fulfilled which was spoken by the Lord through the prophet, saying,"
-   },
-   {
-    "n": "1:23",
-    "text": "“Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel”; which is, being interpreted, “God with us.”"
-   }
-  ],
-  "edition": "World English Bible (public domain)."
- },
- "matthew|Matt 2:22-23": {
-  "lines": [
-   {
-    "n": "2:22",
-    "text": "But when he heard that Archelaus was reigning over Judea in the place of his father, Herod, he was afraid to go there. Being warned in a dream, he withdrew into the region of Galilee,"
-   },
-   {
-    "n": "2:23",
-    "text": "and came and lived in a city called Nazareth; that it might be fulfilled which was spoken through the prophets: “He will be called a Nazarene.”"
-   }
-  ],
-  "edition": "World English Bible (public domain)."
- },
- "matthew|Matt 27:27-35": {
-  "lines": [
-   {
-    "n": "27:27",
-    "text": "Then the governor’s soldiers took Jesus into the Praetorium, and gathered the whole garrison together against him."
-   },
-   {
-    "n": "27:28",
-    "text": "They stripped him, and put a scarlet robe on him."
-   },
-   {
-    "n": "27:29",
-    "text": "They braided a crown of thorns and put it on his head, and a reed in his right hand; and they kneeled down before him, and mocked him, saying, “Hail, King of the Jews!”"
-   },
-   {
-    "n": "27:30",
-    "text": "They spat on him, and took the reed and struck him on the head."
-   },
-   {
-    "n": "27:31",
-    "text": "When they had mocked him, they took the robe off him, and put his clothes on him, and led him away to crucify him."
-   },
-   {
-    "n": "27:32",
-    "text": "As they came out, they found a man of Cyrene, Simon by name, and they compelled him to go with them, that he might carry his cross."
-   },
-   {
-    "n": "27:33",
-    "text": "When they came to a place called “Golgotha”, that is to say, “The place of a skull,”"
-   },
-   {
-    "n": "27:34",
-    "text": "they gave him sour wine to drink mixed with gall. When he had tasted it, he would not drink."
-   },
-   {
-    "n": "27:35",
-    "text": "When they had crucified him, they divided his clothing among them, casting lots,"
-   }
-  ],
-  "edition": "World English Bible (public domain)."
- },
- "mishnah|Taanit 2:9": {
-  "lines": [
-   {
-    "text": "The mishna continues: One may not decree a fast on the community starting on a Thursday, so as not to cause an increase in prices. If the first of a series of fasts is on a Thursday, then on Friday everyone will come to purchase their food for after the fast and for Shabbat, which will allow the storeowners to take advantage of the crowds and raise their prices. Rather, the first set of three fasts is on a Monday, Thursday, and the following Monday, and the second set of three is on a Thursday, Monday, and the following Thursday. Rabbi Yosei says: Just as the first three fasts do not begin on Thursday, so too, neither the second set nor the last set starts on a Thursday. Instead, all the series of fasts begin on a Monday.",
-    "original": "אֵין גּוֹזְרִין תַּעֲנִית עַל הַצִּבּוּר בַּתְּחִלָּה בַּחֲמִישִׁי, שֶׁלֹּא לְהַפְקִיעַ הַשְּׁעָרִים; אֶלָּא שָׁלֹשׁ תַּעֲנִיּוֹת הָרִאשׁוֹנוֹת — שֵׁנִי וַחֲמִישִׁי וְשֵׁנִי, וְשָׁלֹשׁ שְׁנִיּוֹת — חֲמִישִׁי שֵׁנִי וַחֲמִישִׁי. רַבִּי יוֹסֵי אוֹמֵר: כְּשֵׁם שֶׁאֵין הָרִאשׁוֹנוֹת בַּחֲמִישִׁי, כָּךְ לֹא שְׁנִיּוֹת וְלֹא אַחֲרוֹנוֹת."
-   }
-  ],
-  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  }
 }

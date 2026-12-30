@@ -45,6 +45,10 @@ Use 2 to 6 short sentences, about 40 to 70 words. `npm test` fails if one has un
 | The Bible says so, and is against it. Whether they saw her as God’s wife is argued. | They worshipped a goddess called Asherah as well as the God of the Bible, and the Bible condemns them for it. Scholars disagree about whether those people saw her as God’s wife. |
 | Later, female pictures of God’s wisdom came up again, in new forms. | Later Jewish books describe God’s wisdom as a woman. |
 
+The question itself must also make sense in a list, away from its story. Not “Did they lie to him?” but “Did Joseph’s brothers lie to him about their father’s last wish?”
+
+Every fact in the answer needs a source in its `cites`, one that you have read.
+
 ## Leave out
 
 - Jokes, winks and wordplay that you must already know the story to get.

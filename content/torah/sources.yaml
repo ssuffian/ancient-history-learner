@@ -836,6 +836,16 @@ about:
 
   "kubban-stela":
     about: "Words cut in stone for King Ramesses II of Egypt, in the 1200s BCE, about a well he had dug in the desert."
+  "maimonides-guide":
+    about: "A book by Maimonides, a rabbi and doctor in Egypt, from about 1190. It tries to show that the Torah and reason agree."
+  "baal-haturim":
+    about: "Short notes on the Torah by Jacob ben Asher, a rabbi in Spain in the early 1300s. He looks for hints in its words and letters."
+  "avot-de-rabbi-natan":
+    about: "A collection of sayings and stories of the early rabbis, probably put together between about 200 and 900 CE."
+  "netziv":
+    about: "Notes on the Torah by Naftali Zvi Yehuda Berlin, called the Netziv, who led a famous Jewish school in what is now Belarus in the 1800s."
+  "lekach-tov":
+    about: "A Jewish commentary on the Torah from about 1100, by Tobiah ben Eliezer, who lived in the Balkans."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7102,3 +7112,79 @@ passages:
   "wikipedia|Collyridianism":
     note: "Describes the women who, according to Bishop Epiphanius, offered cakes to Mary. Says that many scholars doubt they existed."
     link: "https://en.wikipedia.org/wiki/Collyridianism"
+  "maimonides-guide|3:32":
+    edition: "Translation: M. Friedländer, 1903 (public domain), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_3.32"
+    lines:
+      - { text: "It was in accordance with the wisdom and plan of God, as displayed in the whole Creation, that He did not command us to give up and to discontinue all these manners of service; for to obey such a commandment it would have been contrary to the nature of man, who generally cleaves to that to which he is used." }
+  "nachmanides|Leviticus 1:9":
+    edition: "Translation: Charles B. Chavel, 1971–1976 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Ramban_on_Leviticus.1.9"
+    lines:
+      - { text: "Since man’s deeds are accomplished through thought, speech and action, therefore G-d commanded that when man sins and brings an offering, he should lay his hands upon it in contrast to the [evil] deed [committed]. He should confess his sin verbally in contrast to his [evil] speech." }
+  "baal-haturim|Exodus 27:20":
+    edition: "Translation: Yalkut, Metsudah Publications, 2009 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Kitzur_Ba'al_HaTurim_on_Exodus.27.20"
+    lines:
+      - { text: "This is the only parshah in the Torah since Moshe first appears in which he is not mentioned (outside of the book of Devarim in which he is the narrator). This is in fulfillment of the curse that he proclaimed against himself, “[And if not,] blot me out from Your book” (Shemos 32:32)." }
+  "avot-de-rabbi-natan|4":
+    edition: "Translation: A. Cohen, Soncino Press, 1965 (CC-BY), from Sefaria. A short extract."
+    link: "https://www.sefaria.org/Avot_DeRabbi_Natan.4.5"
+    lines:
+      - { text: "Rabban Joḥanan said to him, ‘My son, be not grieved, for we have another means of atonement which is as effective, and that is, the practice of lovingkindness, as it is stated, For I desire lovingkindness and not sacrifice’." }
+  "netziv|Numbers 25:12":
+    edition: "Translation: Yalkut, Metsudah Publications, 2009 (CC-BY), from Sefaria."
+    link: "https://www.sefaria.org/Haamek_Davar_on_Numbers.25.12"
+    lines:
+      - { text: "Pinchas was promised he would not become an agitated and angry person, for the nature of the act he did — killing a person with his hands — leaves a strong impression. However, since he did it for the sake of Heaven he received the blessing that he would always be in peace and serenity." }
+  "lekach-tov|Deuteronomy 34:6":
+    note: "Asks why the grave of Moses is not known. Answers: so that Israel would not go and set up a temple and altars and burn incense there, and so that other nations would not defile it with their idols."
+    link: "https://www.sefaria.org/Midrash_Lekach_Tov%2C_Deuteronomy.34.6"
+  "wikipedia|Tabernacle":
+    note: "Gives the view that the tent as described may never have existed, but reflects the worship in Jerusalem. Also gives the view that it was like tent shrines in Egypt and elsewhere, such as one at Timna, in the desert of southern Israel."
+    link: "https://en.wikipedia.org/wiki/Tabernacle"
+  "wikipedia|Vayakhel":
+    note: "Notes that Exodus 35–39 repeats chapters 25–31. Several scholars thought that the second account was added later. Umberto Cassuto answered that such repeating was normal in the writing of the ancient East."
+    link: "https://en.wikipedia.org/wiki/Vayakhel"
+  "wikipedia|Tzaraath":
+    note: "Explains that tzaraath covers skin conditions and also marks on clothes and houses, and that it is not Hansen’s disease, the illness called leprosy today."
+    link: "https://en.wikipedia.org/wiki/Tzaraath"
+  "wikipedia|Azazel":
+    note: "Lists the explanations of the name: a rugged mountain or cliff, the goat that is sent away, or a demon."
+    link: "https://en.wikipedia.org/wiki/Azazel"
+  "wikipedia|Jubilee (biblical)":
+    note: "Describes the law of the Jubilee, the argument about its age, and the orders by which kings in Babylon sometimes canceled debts or gave back land."
+    link: "https://en.wikipedia.org/wiki/Jubilee_(biblical)"
+  "wikipedia|Book of Leviticus":
+    note: "Reports that most scholars think the book grew over a long time and reached its present form in the Persian period, 538–332 BCE, though this is disputed."
+    link: "https://en.wikipedia.org/wiki/Book_of_Leviticus"
+  "wikipedia|The Exodus":
+    note: "Works out that the Bible’s count of men would mean 2.5 to 3 million people in all, far more than the Sinai desert could support."
+    link: "https://en.wikipedia.org/wiki/The_Exodus"
+  "wikipedia|Book of Numbers":
+    note: "Reports the count of 603,550 men, and the suggestion that the Hebrew word for “thousand” here means a group or a clan."
+    link: "https://en.wikipedia.org/wiki/Book_of_Numbers"
+  "wikipedia|Zipporah":
+    note: "Reports that readers differ on whether the Cushite woman was Zipporah or another wife of Moses."
+    link: "https://en.wikipedia.org/wiki/Zipporah"
+  "wikipedia|Nephilim":
+    note: "Notes that the name comes both before the flood and in the report of the spies, and that some scholars think the spies were exaggerating."
+    link: "https://en.wikipedia.org/wiki/Nephilim"
+  "wikipedia|Korach (parashah)":
+    note: "Reports the view that Numbers 16 holds two traditions: a revolt of Korah against Aaron, and one of Dathan and Abiram against Moses."
+    link: "https://en.wikipedia.org/wiki/Korach_(parashah)"
+  "wikipedia|Numbers 31":
+    note: "Reports that scholars see the total victory without one loss as historically impossible, and read the story as symbolic."
+    link: "https://en.wikipedia.org/wiki/Numbers_31"
+  "wikipedia|Stations of the Exodus":
+    note: "Says that most proposed places for the camps are guesses, and that Mount Sinai too has not been identified for certain."
+    link: "https://en.wikipedia.org/wiki/Stations_of_the_Exodus"
+  "wikipedia|Book of Deuteronomy":
+    note: "Describes the link that scholars make between the book and the reform of King Josiah of Judah, in about 622 BCE."
+    link: "https://en.wikipedia.org/wiki/Book_of_Deuteronomy"
+  "wikipedia|Shema":
+    note: "Gives the two ways to translate the line: “the LORD is one,” or “the LORD alone.”"
+    link: "https://en.wikipedia.org/wiki/Shema"
+  "wikipedia|Ki Tavo":
+    note: "Reports wide agreement among scholars that the treaties of the Assyrian king Esarhaddon influenced these curses."
+    link: "https://en.wikipedia.org/wiki/Ki_Tavo"

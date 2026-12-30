@@ -3314,6 +3314,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1kgs|1 Kgs 11:3": {
+  "lines": [
+   {
+    "n": "11:3",
+    "text": "And he had seven hundred wives, princesses, and three hundred concubines; and his wives turned away his heart.",
+    "original": "וַיְהִי־ל֣וֹ נָשִׁ֗ים שָׂרוֹת֙ שְׁבַ֣ע מֵא֔וֹת וּפִלַגְשִׁ֖ים שְׁלֹ֣שׁ מֵא֑וֹת וַיַּטּ֥וּ נָשָׁ֖יו אֶת־לִבּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1kgs|1 Kgs 11:41": {
   "lines": [
    {
@@ -20033,6 +20043,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 17:16-17": {
+  "lines": [
+   {
+    "n": "17:16",
+    "text": "Only he shall not multiply horses to himself, nor cause the people to return to Egypt, to the end that he should multiply horses; forasmuch as the LORD hath said unto you: ‘Ye shall henceforth return no more that way.’",
+    "original": "רַק֮ לֹא־יַרְבֶּה־לּ֣וֹ סוּסִים֒ וְלֹֽא־יָשִׁ֤יב אֶת־הָעָם֙ מִצְרַ֔יְמָה לְמַ֖עַן הַרְבּ֣וֹת ס֑וּס וַֽיהֹוָה֙ אָמַ֣ר לָכֶ֔ם לֹ֣א תֹסִפ֗וּן לָשׁ֛וּב בַּדֶּ֥רֶךְ הַזֶּ֖ה עֽוֹד׃"
+   },
+   {
+    "n": "17:17",
+    "text": "Neither shall he multiply wives to himself, that his heart turn not away; neither shall he greatly multiply to himself silver and gold.",
+    "original": "וְלֹ֤א יַרְבֶּה־לּוֹ֙ נָשִׁ֔ים וְלֹ֥א יָס֖וּר לְבָב֑וֹ וְכֶ֣סֶף וְזָהָ֔ב לֹ֥א יַרְבֶּה־לּ֖וֹ מְאֹֽד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 17:16-19": {
   "lines": [
    {
@@ -20894,6 +20919,16 @@
     "n": "30:14",
     "text": "But the word is very nigh unto thee, in thy mouth, and in thy heart, that thou mayest do it.",
     "original": "כִּֽי־קָר֥וֹב אֵלֶ֛יךָ הַדָּבָ֖ר מְאֹ֑ד בְּפִ֥יךָ וּבִֽלְבָבְךָ֖ לַעֲשֹׂתֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "deut|Deut 30:12": {
+  "lines": [
+   {
+    "n": "30:12",
+    "text": "It is not in heaven, that thou shouldest say: ‘Who shall go up for us to heaven, and bring it unto us, and make us to hear it, that we may do it?’",
+    "original": "לֹ֥א בַשָּׁמַ֖יִם הִ֑וא לֵאמֹ֗ר מִ֣י יַעֲלֶה־לָּ֤נוּ הַשָּׁמַ֙יְמָה֙ וְיִקָּחֶ֣הָ לָּ֔נוּ וְיַשְׁמִעֵ֥נוּ אֹתָ֖הּ וְנַעֲשֶֽׂנָּה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -23483,6 +23518,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "exod|Exod 12:26-27": {
+  "lines": [
+   {
+    "n": "12:26",
+    "text": "And it shall come to pass, when your children shall say unto you: What mean ye by this service?",
+    "original": "וְהָיָ֕ה כִּֽי־יֹאמְר֥וּ אֲלֵיכֶ֖ם בְּנֵיכֶ֑ם מָ֛ה הָעֲבֹדָ֥ה הַזֹּ֖את לָכֶֽם׃"
+   },
+   {
+    "n": "12:27",
+    "text": "that ye shall say: It is the sacrifice of the LORD’s passover, for that He passed over the houses of the children of Israel in Egypt, when He smote the Egyptians, and delivered our houses.’ And the people bowed the head and worshipped.",
+    "original": "וַאֲמַרְתֶּ֡ם זֶֽבַח־פֶּ֨סַח ה֜וּא לַֽיהֹוָ֗ה אֲשֶׁ֣ר פָּ֠סַ֠ח עַל־בָּתֵּ֤י בְנֵֽי־יִשְׂרָאֵל֙ בְּמִצְרַ֔יִם בְּנׇגְפּ֥וֹ אֶת־מִצְרַ֖יִם וְאֶת־בָּתֵּ֣ינוּ הִצִּ֑יל וַיִּקֹּ֥ד הָעָ֖ם וַיִּֽשְׁתַּחֲוֽוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "exod|Exod 12:27": {
   "lines": [
    {
@@ -24664,6 +24714,16 @@
     "n": "14:7",
     "text": "And he took six hundred chosen chariots, and all the chariots of Egypt, and captains over all of them.",
     "original": "וַיִּקַּ֗ח שֵׁשׁ־מֵא֥וֹת רֶ֙כֶב֙ בָּח֔וּר וְכֹ֖ל רֶ֣כֶב מִצְרָ֑יִם וְשָׁלִשִׁ֖ם עַל־כֻּלּֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "exod|Exod 15:1": {
+  "lines": [
+   {
+    "n": "15:1",
+    "text": "Then sang Moses and the children of Israel this song unto the LORD, and spoke, saying: I will sing unto the LORD, for He is highly exalted; The horse and his rider hath He thrown into the sea.",
+    "original": "אָ֣ז יָשִֽׁיר־מֹשֶׁה֩ וּבְנֵ֨י יִשְׂרָאֵ֜ל אֶת־הַשִּׁירָ֤ה הַזֹּאת֙ לַֽיהֹוָ֔ה וַיֹּאמְר֖וּ לֵאמֹ֑ר אָשִׁ֤ירָה לַֽיהֹוָה֙ כִּֽי־גָאֹ֣ה גָּאָ֔ה ס֥וּס וְרֹכְב֖וֹ רָמָ֥ה בַיָּֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -29382,6 +29442,15 @@
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "exodus-rabbah|13:3": {
+  "lines": [
+   {
+    "text": "Another interpretation: “As I have hardened his heart” – Rabbi Yoḥanan said: From here there is an opening for the heretics to say that he had no [opportunity] to repent, as it is stated: “As I have hardened his heart.” Rabbi Shimon ben Lakish said to him: Let the mouths of the heretics be sealed; rather, “to the scorners He scorns” (Proverbs 3:34). The Holy One blessed be He forewarns a person the first time, the second, and the third, and if he does not relent, He locks his heart from repentance in order to exact retribution for his sins. The same is true regarding the wicked Pharaoh. Once the Holy One blessed be He sent [him warnings] five times, and he disregarded His words, the Holy One blessed be He said to him: You were stubborn and hardened your heart; behold. I will add impurity to your impurity. That is: “As I have hardened [hikhbadti] his heart.” What is hikhbadti? The Holy One blessed be He rendered his heart like this liver, which, when it is cooked twice, becomes hard. Thus, Pharaoh’s heart became like that liver, and he did not accept the words of the Holy One, blessed be He. That is: “As I have hardened his heart.”",
+    "original": "דָּבָר אַחֵר, כִּי אֲנִי הִכְבַּדְתִּי אֶת לִבּוֹ, אָמַר רַבִּי יוֹחָנָן מִכָּאן פִּתְחוֹן פֶּה לַמִּינִין לוֹמַר לֹא הָיְתָה מִמֶּנּוּ שֶׁיַּעֲשֶׂה תְּשׁוּבָה, שֶׁנֶּאֱמַר: כִּי אֲנִי הִכְבַּדְתִּי אֶת לִבּוֹ. אָמַר לוֹ רַבִּי שִׁמְעוֹן בֶּן לָקִישׁ יִסָּתֵם פִּיהֶם שֶׁל מִינִים, אֶלָּא (משלי ג, לד): אִם לַלֵּצִים הוּא יָלִיץ, שֶׁהַקָּדוֹשׁ בָּרוּךְ הוּא מַתְרֶה בּוֹ בָּאָדָם פַּעַם רִאשׁוֹנָה שְׁנִיָּה וּשְׁלִישִׁית וְאֵינוֹ חוֹזֵר בּוֹ, וְהוּא נוֹעֵל לִבּוֹ מִן הַתְּשׁוּבָה כְּדֵי לִפְרֹעַ מִמֶּנּוּ מַה שֶּׁחָטָא. אַף כָּךְ פַּרְעֹה הָרָשָׁע, כֵּיוָן שֶׁשִּׁגֵּר הַקָּדוֹשׁ בָּרוּךְ הוּא חָמֵשׁ פְּעָמִים וְלֹא הִשְׁגִּיחַ עַל דְּבָרָיו, אָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא אַתָּה הִקְשֵׁיתָ עָרְפְּךָ וְהִכְבַּדְתָּ אֶת לִבְּךָ, הֲרֵינִי מוֹסִיף לְךָ טֻמְאָה עַל טֻמְאָתְךָ, הֱוֵי: כִּי אֲנִי הִכְבַּדְתִּי אֶת לִבּוֹ. מַהוּ הִכְבַּדְתִּי, שֶׁעָשָׂה הַקָּדוֹשׁ בָּרוּךְ הוּא אֶת לִבּוֹ כַּכָּבֵד הַזֶּה שֶׁהִיא מִתְבַּשֶׁלֶת שְׁנִיָּה וְאַרְטָסִיס נִכְנָס בְּתוֹכָהּ, כָּךְ נַעֲשָׂה לִבּוֹ שֶׁל פַּרְעֹה כַּכָּבֵד הַזֶּה וְלֹא הָיָה מְקַבֵּל דְּבָרָיו שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא, הֱוֵי: כִּי אֲנִי הִכְבַּדְתִּי אֶת לִבּוֹ וגו':"
+   }
+  ],
+  "edition": "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
  },
  "exodus-rabbah|16:4": {
   "lines": [
@@ -35337,6 +35406,26 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 22:1-3": {
+  "lines": [
+   {
+    "n": "22:1",
+    "text": "And it came to pass after these things, that God did prove Abraham, and said unto him: ‘Abraham’; and he said: ‘Here am I.’",
+    "original": "וַיְהִ֗י אַחַר֙ הַדְּבָרִ֣ים הָאֵ֔לֶּה וְהָ֣אֱלֹהִ֔ים נִסָּ֖ה אֶת־אַבְרָהָ֑ם וַיֹּ֣אמֶר אֵלָ֔יו אַבְרָהָ֖ם וַיֹּ֥אמֶר הִנֵּֽנִי׃"
+   },
+   {
+    "n": "22:2",
+    "text": "And He said: ‘Take now thy son, thine only son, whom thou lovest, even Isaac, and get thee into the land of Moriah; and offer him there for a burnt-offering upon one of the mountains which I will tell thee of.’",
+    "original": "וַיֹּ֡אמֶר קַח־נָ֠א אֶת־בִּנְךָ֨ אֶת־יְחִֽידְךָ֤ אֲשֶׁר־אָהַ֙בְתָּ֙ אֶת־יִצְחָ֔ק וְלֶ֨ךְ־לְךָ֔ אֶל־אֶ֖רֶץ הַמֹּרִיָּ֑ה וְהַעֲלֵ֤הוּ שָׁם֙ לְעֹלָ֔ה עַ֚ל אַחַ֣ד הֶֽהָרִ֔ים אֲשֶׁ֖ר אֹמַ֥ר אֵלֶֽיךָ׃"
+   },
+   {
+    "n": "22:3",
+    "text": "And Abraham rose early in the morning, and saddled his ass, and took two of his young men with him, and Isaac his son; and he cleaved the wood for the burnt-offering, and rose up, and went unto the place of which God had told him.",
+    "original": "וַיַּשְׁכֵּ֨ם אַבְרָהָ֜ם בַּבֹּ֗קֶר וַֽיַּחֲבֹשׁ֙ אֶת־חֲמֹר֔וֹ וַיִּקַּ֞ח אֶת־שְׁנֵ֤י נְעָרָיו֙ אִתּ֔וֹ וְאֵ֖ת יִצְחָ֣ק בְּנ֑וֹ וַיְבַקַּע֙ עֲצֵ֣י עֹלָ֔ה וַיָּ֣קׇם וַיֵּ֔לֶךְ אֶל־הַמָּק֖וֹם אֲשֶׁר־אָֽמַר־ל֥וֹ הָאֱלֹהִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 22:10-12": {
   "lines": [
    {
@@ -39207,6 +39296,51 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 30:1-8": {
+  "lines": [
+   {
+    "n": "30:1",
+    "text": "And when Rachel saw that she bore Jacob no children, Rachel envied her sister; and she said unto Jacob: ‘Give me children, or else I die.’",
+    "original": "וַתֵּ֣רֶא רָחֵ֗ל כִּ֣י לֹ֤א יָֽלְדָה֙ לְיַעֲקֹ֔ב וַתְּקַנֵּ֥א רָחֵ֖ל בַּאֲחֹתָ֑הּ וַתֹּ֤אמֶר אֶֽל־יַעֲקֹב֙ הָֽבָה־לִּ֣י בָנִ֔ים וְאִם־אַ֖יִן מֵתָ֥ה אָנֹֽכִי׃"
+   },
+   {
+    "n": "30:2",
+    "text": "And Jacob’s anger was kindled against Rachel; and he said: ‘Am I in God’s stead, who hath withheld from thee the fruit of the womb?’",
+    "original": "וַיִּֽחַר־אַ֥ף יַעֲקֹ֖ב בְּרָחֵ֑ל וַיֹּ֗אמֶר הֲתַ֤חַת אֱלֹהִים֙ אָנֹ֔כִי אֲשֶׁר־מָנַ֥ע מִמֵּ֖ךְ פְּרִי־בָֽטֶן׃"
+   },
+   {
+    "n": "30:3",
+    "text": "And she said: ‘Behold my maid Bilhah, go in unto her; that she may bear upon my knees, and I also may be builded up through her.’",
+    "original": "וַתֹּ֕אמֶר הִנֵּ֛ה אֲמָתִ֥י בִלְהָ֖ה בֹּ֣א אֵלֶ֑יהָ וְתֵלֵד֙ עַל־בִּרְכַּ֔י וְאִבָּנֶ֥ה גַם־אָנֹכִ֖י מִמֶּֽנָּה׃"
+   },
+   {
+    "n": "30:4",
+    "text": "And she gave him Bilhah her handmaid to wife; and Jacob went in unto her.",
+    "original": "וַתִּתֶּן־ל֛וֹ אֶת־בִּלְהָ֥ה שִׁפְחָתָ֖הּ לְאִשָּׁ֑ה וַיָּבֹ֥א אֵלֶ֖יהָ יַעֲקֹֽב׃"
+   },
+   {
+    "n": "30:5",
+    "text": "And Bilhah conceived, and bore Jacob a son.",
+    "original": "וַתַּ֣הַר בִּלְהָ֔ה וַתֵּ֥לֶד לְיַעֲקֹ֖ב בֵּֽן׃"
+   },
+   {
+    "n": "30:6",
+    "text": "And Rachel said: ‘God hath judged me, and hath also heard my voice, and hath given me a son.’ Therefore called she his name Dan.",
+    "original": "וַתֹּ֤אמֶר רָחֵל֙ דָּנַ֣נִּי אֱלֹהִ֔ים וְגַם֙ שָׁמַ֣ע בְּקֹלִ֔י וַיִּתֶּן־לִ֖י בֵּ֑ן עַל־כֵּ֛ן קָרְאָ֥ה שְׁמ֖וֹ דָּֽן׃"
+   },
+   {
+    "n": "30:7",
+    "text": "And Bilhah Rachel’s handmaid conceived again, and bore Jacob a second son.",
+    "original": "וַתַּ֣הַר ע֔וֹד וַתֵּ֕לֶד בִּלְהָ֖ה שִׁפְחַ֣ת רָחֵ֑ל בֵּ֥ן שֵׁנִ֖י לְיַעֲקֹֽב׃"
+   },
+   {
+    "n": "30:8",
+    "text": "And Rachel said: ‘With mighty wrestlings have I wrestled with my sister, and have prevailed.’ And she called his name Naphtali.",
+    "original": "וַתֹּ֣אמֶר רָחֵ֗ל נַפְתּוּלֵ֨י אֱלֹהִ֧ים׀נִפְתַּ֛לְתִּי עִם־אֲחֹתִ֖י גַּם־יָכֹ֑לְתִּי וַתִּקְרָ֥א שְׁמ֖וֹ נַפְתָּלִֽי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 30:11": {
   "lines": [
    {
@@ -41758,21 +41892,6 @@
     "n": "37:11",
     "text": "And his brethren envied him; but his father kept the saying in mind.",
     "original": "וַיְקַנְאוּ־ב֖וֹ אֶחָ֑יו וְאָבִ֖יו שָׁמַ֥ר אֶת־הַדָּבָֽר׃"
-   }
-  ],
-  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
- },
- "gen|Gen 37:3-4": {
-  "lines": [
-   {
-    "n": "37:3",
-    "text": "Now Israel loved Joseph more than all his children, because he was the son of his old age; and he made him a coat of many colours.",
-    "original": "וְיִשְׂרָאֵ֗ל אָהַ֤ב אֶת־יוֹסֵף֙ מִכׇּל־בָּנָ֔יו כִּֽי־בֶן־זְקֻנִ֥ים ה֖וּא ל֑וֹ וְעָ֥שָׂה ל֖וֹ כְּתֹ֥נֶת פַּסִּֽים׃"
-   },
-   {
-    "n": "37:4",
-    "text": "And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him.",
-    "original": "וַיִּרְא֣וּ אֶחָ֗יו כִּֽי־אֹת֞וֹ אָהַ֤ב אֲבִיהֶם֙ מִכׇּל־אֶחָ֔יו וַֽיִּשְׂנְא֖וּ אֹת֑וֹ וְלֹ֥א יָכְל֖וּ דַּבְּר֥וֹ לְשָׁלֹֽם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -44562,6 +44681,21 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 44:33-34": {
+  "lines": [
+   {
+    "n": "44:33",
+    "text": "Now therefore, let thy servant, I pray thee, abide instead of the lad a bondman to my lord; and let the lad go up with his brethren.",
+    "original": "וְעַתָּ֗ה יֵֽשֶׁב־נָ֤א עַבְדְּךָ֙ תַּ֣חַת הַנַּ֔עַר עֶ֖בֶד לַֽאדֹנִ֑י וְהַנַּ֖עַר יַ֥עַל עִם־אֶחָֽיו׃"
+   },
+   {
+    "n": "44:34",
+    "text": "For how shall I go up to my father, if the lad be not with me? lest I look upon the evil that shall come on my father.’",
+    "original": "כִּי־אֵיךְ֙ אֶֽעֱלֶ֣ה אֶל־אָבִ֔י וְהַנַּ֖עַר אֵינֶ֣נּוּ אִתִּ֑י פֶּ֚ן אֶרְאֶ֣ה בָרָ֔ע אֲשֶׁ֥ר יִמְצָ֖א אֶת־אָבִֽי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 44:5": {
   "lines": [
    {
@@ -47077,6 +47211,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 6:4": {
+  "lines": [
+   {
+    "n": "6:4",
+    "text": "The Nephilim were in the earth in those days, and also after that, when the sons of nobles came in unto the daughters of men, and they bore children to them; the same were the mighty men that were of old, the men of renown.",
+    "original": "הַנְּפִלִ֞ים הָי֣וּ בָאָ֘רֶץ֮ בַּיָּמִ֣ים הָהֵם֒ וְגַ֣ם אַֽחֲרֵי־כֵ֗ן אֲשֶׁ֨ר יָבֹ֜אוּ בְּנֵ֤י הָֽאֱלֹהִים֙ אֶל־בְּנ֣וֹת הָֽאָדָ֔ם וְיָלְד֖וּ לָהֶ֑ם הֵ֧מָּה הַגִּבֹּרִ֛ים אֲשֶׁ֥ר מֵעוֹלָ֖ם אַנְשֵׁ֥י הַשֵּֽׁם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 6:5-13": {
   "lines": [
    {
@@ -48889,6 +49033,15 @@
    {
     "text": "“Lemekh said to his wives, Ada and Tzila: Hear my voice, wives of Lemekh, listen to my speech, for have I slain a man for my wound or a child for my injury?” (Genesis 4:23) “Lemekh said to his wives, Ada and Tzila: Hear my voice.” Rabbi Yosei bar Ḥanina said: He propositioned them for intercourse, but they said to him: ‘Tomorrow the Flood is coming [to destroy all mankind]. Shall we heed you and bring forth children only to be cursed?’ He said to them: ‘“Have I slain a man for my wound,” that wounds should befall me on his account? “[Have I slain] a child for my injury,” that injuries should befall me on his account?’ This was a rhetorical question: Cain committed murder and yet [his punishment] was suspended for him for seven generations; I, who did not kill anyone, all the more so [punishment] should be suspended for me for that. Rabbi says: This is a flawed a fortiori argument: If so, from whom would the Holy One blessed be He ever collect His promissory note? Rabbi Yaakov bar Idi asked before Rabbi Yoḥanan: If “a man,” why “a child”; if “a child,” why “a man”? He said to him: He [Abel] was a man in terms of his limbs, but a child in terms of years. 22:4). He [Lemekh] said to them: ‘Let us go to Adam.’ They went to Adam [for consultation]. He said to them: ‘You do yours and the Holy One blessed be He will do His.’ They said to him: ‘Doctor, heal your own lameness. Have you yourself not separated from Eve for a hundred and thirty years so that you should not produce a son from her?’ This was a rhetorical question. When he heard this, he consorted [with Eve] to produce offspring.",
     "original": "וַיֹּאמֶר לֶמֶךְ לְנָשָׁיו עָדָה וְצִלָּה שְׁמַעַן קוֹלִי (בראשית ד, כג), רַבִּי יוֹסֵי בַּר חֲנִינָא אָמַר תְּבָעָן לְתַשְׁמִישׁ, אָמְרוּ לוֹ לְמָחָר הַמַּבּוּל בָּא, נִשְׁמַע לְךָ וְנִהְיֶה פָּרוֹת וְרָבוֹת לִמְאֵרָה. אָמַר לָהֶן (בראשית ד, כג): כִּי אִישׁ הָרַגְתִּי לְפִצְעִי, שֶׁיָּבוֹאוּ עָלַי פְּצָעִים בִּשְׁבִילוֹ, (בראשית ד, כג): וְיֶלֶד לְחַבֻּרָתִי, שֶׁיָבוֹאוּ עָלַי חַבּוּרוֹת בִּשְׁבִילוֹ, אֶתְמְהָא, קַיִן הָרַג וְנִתְלָה לוֹ שִׁבְעָה דּוֹרוֹת, וַאֲנִי שֶׁלֹא הָרַגְתִּי אֵינוֹ דִין שֶׁיִּתְלֶה לִי עַל זֶה. רַבִּי אוֹמֵר הֲרֵי זֶה קַל וָחוֹמֶר שֶׁל חשֶׁךְ, אִם כֵּן מֵהֵיכָן גּוֹבֶה הַקָּדוֹשׁ בָּרוּךְ הוּא שְׁטַר חוֹבוֹ. רַבִּי יַעֲקֹב בַּר אִידֵי בָּעֵי קַמֵּיהּ דְּרַבִּי יוֹחָנָן אִם אִישׁ לָמָּה יֶלֶד, וְאִם יֶלֶד לָמָּה אִישׁ, אָמַר לוֹ אִישׁ לְאֵבָרִים וְיֶלֶד לְשָׁנִים. אָמַר לָהֶן אִיתָא נֵיזֵיל גַּבֵּי אָדָם, אֲזַלּוּן לְגַבֵּי אָדָם, אָמַר לָהֶם עֲשׂוּ אַתֶּם שֶׁלָּכֶם וְהַקָּדוֹשׁ בָּרוּךְ הוּא עוֹשֶׂה אֶת שֶׁלּוֹ. וְאָמְרִין לֵיהּ אַסְיָא אַסֵּי חִגְרְתָךְ, כְּלוּם פָּרַשְׁתָּ מֵחַוָּה הֲרֵי ק\"ל שָׁנָה אֶלָּא כְּדֵי שֶׁלֹא תַּעֲמִיד מִמֶּנָּהּ בֵּן, אֶתְמְהָא, כֵּיוָן שֶׁשָּׁמַע כֵּן נִזְקָק לְהַעֲמִיד תּוֹלָדוֹת."
+   }
+  ],
+  "edition": "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
+ },
+ "genesis-rabbah|24:7": {
+  "lines": [
+   {
+    "text": "Rabbi Tanḥuma in the name of Rabbi Elazar, and Rabbi Menaḥem in the name of Rav said: Adam the first man learned all the crafts [in the world]. What is the source? “And craftsmen, they are me’adam” (Isaiah 44:11) – from Adam the first man. He learned even how to score a parchment, as it is stated: “This is the book” – it and its scoring. “[This is the book of the descendants of Adam,] on the day that God created man” – this supports what Rabbi Elazar ben Azarya said: Three miracles occurred on that day: On that day they [Adam and Eve] were created, on that day they cohabited, and on that day they produced offspring. Ben Azzai says: “This is the book of the descendants of Adam” – this verse represents the central tenet of the Torah. Rabbi Akiva says: “You shall love your neighbor as yourself” (Leviticus 19:18) – that verse represents the central tenet of the Torah, [as it teaches] that you should not say: Since I have been disparaged, let someone else be disparaged along with me; since I was cursed, let someone else be cursed along with me. Rabbi Tanḥuma said: If you do act like that, know who it is that you are disgracing: “in the likeness of God He made him” (Genesis 5:1).",
+    "original": "רַבִּי תַּנְחוּמָא בְּשֵׁם רַבִּי אֶלְעָזָר וְרַבִּי מְנַחֵם בְּשֵׁם רַב אָמַר כָּל הָאֻמָנִיּוֹת אָדָם הָרִאשׁוֹן לְמָדָם, מַאי טַעְמֵיהּ (ישעיה מד, יא): וְחָרָשִׁים הֵמָּה מֵאָדָם, מֵאָדָם הָרִאשׁוֹן. רַבָּנָן אָמְרִין אֲפִלּוּ סִרְגּוּלוֹ שֶׁל סֵפֶר, אָדָם הָרִאשׁוֹן לְמָדוֹ, שֶׁנֶּאֱמַר (בראשית ה, א): זֶה סֵפֶר, הוּא וְסִרְגּוּלוֹ. (בראשית ה, א): בְּיוֹם בְּרֹא אֱלֹהִים אָדָם, הָדָא מְסַיְּעָא לְהַהִיא דְּאָמַר רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה שָׁלשׁ פְּלָאִים נַעֲשׂוּ בְּאוֹתוֹ הַיּוֹם, בּוֹ בַּיּוֹם נִבְרְאוּ, בּוֹ בַּיּוֹם שִׁמְשׁוּ, בּוֹ בַּיּוֹם הוֹצִיאוּ תּוֹלָדוֹת. בֶּן עֲזַאי אוֹמֵר (בראשית ה, א): זֶה סֵפֶר תּוֹלְדֹת אָדָם, זֶה כְּלַל גָּדוֹל בַּתּוֹרָה, רַבִּי עֲקִיבָא אוֹמֵר (ויקרא יט, יח): וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ, זֶה כְּלַל גָּדוֹל בַּתּוֹרָה, שֶׁלֹא תֹאמַר הוֹאִיל וְנִתְבַּזֵּיתִי יִתְבַּזֶה חֲבֵרִי עִמִּי, הוֹאִיל וְנִתְקַלַּלְתִּי יִתְקַלֵּל חֲבֵרִי עִמִּי. אָמַר רַבִּי תַּנְחוּמָא אִם עָשִׂיתָ כֵּן דַּע לְמִי אַתָּה מְבַזֶּה בִּדְמוּת אֱלֹהִים עָשָׂה אוֹתוֹ."
    }
   ],
   "edition": "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria."
@@ -56894,6 +57047,41 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "judg|Judg 6:1-6": {
+  "lines": [
+   {
+    "n": "6:1",
+    "text": "And the children of Israel did that which was evil in the sight of the LORD; and the LORD delivered them into the hand of Midian seven years.",
+    "original": "וַיַּעֲשׂ֧וּ בְנֵי־יִשְׂרָאֵ֛ל הָרַ֖ע בְּעֵינֵ֣י יְהֹוָ֑ה וַיִּתְּנֵ֧ם יְהֹוָ֛ה בְּיַד־מִדְיָ֖ן שֶׁ֥בַע שָׁנִֽים׃"
+   },
+   {
+    "n": "6:2",
+    "text": "And the hand of Midian prevailed against Israel; and because of Midian the children of Israel made them the dens which are in the mountains, and the caves, and the strongholds.",
+    "original": "וַתָּ֥עׇז יַד־מִדְיָ֖ן עַל־יִשְׂרָאֵ֑ל מִפְּנֵ֨י מִדְיָ֜ן עָשׂ֥וּ לָהֶ֣ם׀ בְּנֵ֣י יִשְׂרָאֵ֗ל אֶת־הַמִּנְהָרוֹת֙ אֲשֶׁ֣ר בֶּהָרִ֔ים וְאֶת־הַמְּעָר֖וֹת וְאֶת־הַמְּצָדֽוֹת׃"
+   },
+   {
+    "n": "6:3",
+    "text": "And so it was, when Israel had sown, that the Midianites came up, and the Amalekites, and the children of the east; they came up against them;",
+    "original": "וְהָיָ֖ה אִם־זָרַ֣ע יִשְׂרָאֵ֑ל וְעָלָ֨ה מִדְיָ֧ן וַעֲמָלֵ֛ק וּבְנֵי־קֶ֖דֶם וְעָל֥וּ עָלָֽיו׃"
+   },
+   {
+    "n": "6:4",
+    "text": "and they encamped against them, and destroyed the produce of the earth, till thou come unto Gaza, and left no sustenance in Israel, neither sheep, nor ox, nor ass.",
+    "original": "וַיַּחֲנ֣וּ עֲלֵיהֶ֗ם וַיַּשְׁחִ֙יתוּ֙ אֶת־יְב֣וּל הָאָ֔רֶץ עַד־בּוֹאֲךָ֖ עַזָּ֑ה וְלֹֽא־יַשְׁאִ֤ירוּ מִֽחְיָה֙ בְּיִשְׂרָאֵ֔ל וְשֶׂ֥ה וָשׁ֖וֹר וַחֲמֽוֹר׃"
+   },
+   {
+    "n": "6:5",
+    "text": "For they came up with their cattle and their tents, and they came in as locusts for multitude; both they and their camels were without number; and they came into the land to destroy it.",
+    "original": "כִּ֡י הֵם֩ וּמִקְנֵיהֶ֨ם יַעֲל֜וּ וְאׇהֳלֵיהֶ֗ם (יבאו) [וּבָ֤אוּ] כְדֵֽי־אַרְבֶּה֙ לָרֹ֔ב וְלָהֶ֥ם וְלִגְמַלֵּיהֶ֖ם אֵ֣ין מִסְפָּ֑ר וַיָּבֹ֥אוּ בָאָ֖רֶץ לְשַׁחֲתָֽהּ׃"
+   },
+   {
+    "n": "6:6",
+    "text": "And Israel was brought very low because of Midian; and the children of Israel cried unto the LORD.",
+    "original": "וַיִּדַּ֧ל יִשְׂרָאֵ֛ל מְאֹ֖ד מִפְּנֵ֣י מִדְיָ֑ן וַיִּזְעֲק֥וּ בְנֵי־יִשְׂרָאֵ֖ל אֶל־יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "judg|Judg 6:36-40": {
   "lines": [
    {
@@ -57135,6 +57323,21 @@
     "n": "1:9",
     "text": "but its inwards and its legs shall he wash with water; and the priest shall make the whole smoke on the altar, for a burnt-offering, an offering made by fire, of a sweet savour unto the LORD.",
     "original": "וְקִרְבּ֥וֹ וּכְרָעָ֖יו יִרְחַ֣ץ בַּמָּ֑יִם וְהִקְטִ֨יר הַכֹּהֵ֤ן אֶת־הַכֹּל֙ הַמִּזְבֵּ֔חָה עֹלָ֛ה אִשֵּׁ֥ה רֵֽיחַ־נִיח֖וֹחַ לַֽיהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "lev|Lev 10:1-2": {
+  "lines": [
+   {
+    "n": "10:1",
+    "text": "And Nadab and Abihu, the sons of Aaron, took each of them his censer, and put fire therein, and laid incense thereon, and offered strange fire before the LORD, which He had not commanded them.",
+    "original": "וַיִּקְח֣וּ בְנֵֽי־אַ֠הֲרֹ֠ן נָדָ֨ב וַאֲבִיה֜וּא אִ֣ישׁ מַחְתָּת֗וֹ וַיִּתְּנ֤וּ בָהֵן֙ אֵ֔שׁ וַיָּשִׂ֥ימוּ עָלֶ֖יהָ קְטֹ֑רֶת וַיַּקְרִ֜יבוּ לִפְנֵ֤י יְהֹוָה֙ אֵ֣שׁ זָרָ֔ה אֲשֶׁ֧ר לֹ֦א צִוָּ֖ה אֹתָֽם׃"
+   },
+   {
+    "n": "10:2",
+    "text": "And there came forth fire from before the LORD, and devoured them, and they died before the LORD.",
+    "original": "וַתֵּ֥צֵא אֵ֛שׁ מִלִּפְנֵ֥י יְהֹוָ֖ה וַתֹּ֣אכַל אוֹתָ֑ם וַיָּמֻ֖תוּ לִפְנֵ֥י יְהֹוָֽה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -57429,8 +57632,18 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
- "lev|Lev 13:47-52": {
+ "lev|Lev 13:45-52": {
   "lines": [
+   {
+    "n": "13:45",
+    "text": "And the leper in whom the plague is, his clothes shall be rent, and the hair of his head shall go loose, and he shall cover his upper lip, and shall cry: ‘Unclean, unclean.’",
+    "original": "וְהַצָּר֜וּעַ אֲשֶׁר־בּ֣וֹ הַנֶּ֗גַע בְּגָדָ֞יו יִהְי֤וּ פְרֻמִים֙ וְרֹאשׁוֹ֙ יִהְיֶ֣ה פָר֔וּעַ וְעַל־שָׂפָ֖ם יַעְטֶ֑ה וְטָמֵ֥א׀טָמֵ֖א יִקְרָֽא׃"
+   },
+   {
+    "n": "13:46",
+    "text": "All the days wherein the plague is in him he shall be unclean; he is unclean; he shall dwell alone; without the camp shall his dwelling be.",
+    "original": "כׇּל־יְמֵ֞י אֲשֶׁ֨ר הַנֶּ֥גַע בּ֛וֹ יִטְמָ֖א טָמֵ֣א ה֑וּא בָּדָ֣ד יֵשֵׁ֔ב מִח֥וּץ לַֽמַּחֲנֶ֖ה מוֹשָׁבֽוֹ׃"
+   },
    {
     "n": "13:47",
     "text": "And when the plague of leprosy is in a garment, whether it be a woolen garment, or a linen garment;",
@@ -62276,6 +62489,15 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "mishnah|Sotah 9:9": {
+  "lines": [
+   {
+    "text": "The mishna further states: From the time when murderers proliferated, the ritual of the heifer whose neck is broken was nullified. The ritual was performed only when the identity of the murderer was completely unknown. Once there were many known murderers, the conditions for the performance of the ritual were no longer present, as the probable identity of the murderer was known. From the time when Eliezer ben Dinai, who was also called Teḥina ben Perisha, came, they renamed him: Son of a murderer. This is an example of a publicly known murderer. The mishna teaches a similar occurrence: From the time when adulterers proliferated, the performance of the ritual of the bitter waters was nullified; they would not administer the bitter waters to the sota. And it was Rabbi Yoḥanan ben Zakkai who nullified it, as it is stated: “I will not punish your daughters when they commit harlotry, nor your daughters-in-law when they commit adultery; for they consort with lewd women” (Hosea 4:14), meaning that when the husbands are adulterers, the wives are not punished for their own adultery. From the time when Yosei ben Yo’ezer of Tzereida and Yosei ben Yehuda of Jerusalem died, the clusters ceased, i.e., they were the last of the clusters, as explained in the Gemara, as it is stated: “There is no cluster to eat; nor first-ripe fig that my soul desires” (Micah 7:1).",
+    "original": "מִשֶּׁרַבּוּ הָרַצְחָנִין, בָּטְלָה עֶגְלָה עֲרוּפָה, מִשֶּׁבָּא אֶלְעָזָר בֶּן דִּינַאי; וּתְחִינָה בֶּן פְּרִישָׁה הָיָה נִקְרָא, חָזְרוּ לִקְרוֹתוֹ בֶּן הָרַצְחָן. מִשֶּׁרַבּוּ הַמְנָאֲפִים, פָּסְקוּ הַמַּיִם הַמָּרִים, וְרַבָּן יוֹחָנָן בֶּן זַכַּאי הִפְסִיקָן, שֶׁנֶּאֱמַר (הושע ד, יד): \"לֹא־אֶפְקוֹד עַל־בְּנוֹתֵיכֶם כִּי תִזְנֶינָה וְעַל־כַּלּוֹתֵיכֶם כִּי תְנָאַפְנָה כִּי־הֵם\" וְגוֹ'. מִשֶּׁמֵּת יוֹסֵי בֶּן יוֹעֶזֶר אִישׁ צְרֵדָה וְיוֹסֵי בֶּן יוֹחָנָן אִישׁ יְרוּשָׁלַיִם בָּטְלוּ הָאֶשְׁכּוֹלוֹת, שֶׁנֶּאֱמַר (מיכה ז, א): \"אֵין־אֶשְׁכּוֹל לֶאֱכוֹל בִּכּוּרָה אִוְּתָה נַפְשִׁי\"."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "mishnah|Sukkah 4:5": {
   "lines": [
    {
@@ -63054,6 +63276,26 @@
     "n": "13:2",
     "text": "’Send thou men, that they may spy out the land of Canaan, which I give unto the children of Israel; of every tribe of their fathers shall ye send a man, every one a prince among them.’",
     "original": "שְׁלַח־לְךָ֣ אֲנָשִׁ֗ים וְיָתֻ֙רוּ֙ אֶת־אֶ֣רֶץ כְּנַ֔עַן אֲשֶׁר־אֲנִ֥י נֹתֵ֖ן לִבְנֵ֣י יִשְׂרָאֵ֑ל אִ֣ישׁ אֶחָד֩ אִ֨ישׁ אֶחָ֜ד לְמַטֵּ֤ה אֲבֹתָיו֙ תִּשְׁלָ֔חוּ כֹּ֖ל נָשִׂ֥יא בָהֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "num|Num 13:1-3": {
+  "lines": [
+   {
+    "n": "13:1",
+    "text": "And the LORD spoke unto Moses, saying:",
+    "original": "וַיְדַבֵּ֥ר יְהֹוָ֖ה אֶל־מֹשֶׁ֥ה לֵּאמֹֽר׃"
+   },
+   {
+    "n": "13:2",
+    "text": "’Send thou men, that they may spy out the land of Canaan, which I give unto the children of Israel; of every tribe of their fathers shall ye send a man, every one a prince among them.’",
+    "original": "שְׁלַח־לְךָ֣ אֲנָשִׁ֗ים וְיָתֻ֙רוּ֙ אֶת־אֶ֣רֶץ כְּנַ֔עַן אֲשֶׁר־אֲנִ֥י נֹתֵ֖ן לִבְנֵ֣י יִשְׂרָאֵ֑ל אִ֣ישׁ אֶחָד֩ אִ֨ישׁ אֶחָ֜ד לְמַטֵּ֤ה אֲבֹתָיו֙ תִּשְׁלָ֔חוּ כֹּ֖ל נָשִׂ֥יא בָהֶֽם׃"
+   },
+   {
+    "n": "13:3",
+    "text": "And Moses sent them from the wilderness of Paran according to the commandment of the LORD; all of them men who were heads of the children of Israel.",
+    "original": "וַיִּשְׁלַ֨ח אֹתָ֥ם מֹשֶׁ֛ה מִמִּדְבַּ֥ר פָּארָ֖ן עַל־פִּ֣י יְהֹוָ֑ה כֻּלָּ֣ם אֲנָשִׁ֔ים רָאשֵׁ֥י בְנֵֽי־יִשְׂרָאֵ֖ל הֵֽמָּה׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -64279,6 +64521,36 @@
     "n": "16:33",
     "text": "So they, and all that appertained to them, went down alive into the pit; and the earth closed upon them, and they perished from among the assembly.",
     "original": "וַיֵּ֨רְד֜וּ הֵ֣ם וְכׇל־אֲשֶׁ֥ר לָהֶ֛ם חַיִּ֖ים שְׁאֹ֑לָה וַתְּכַ֤ס עֲלֵיהֶם֙ הָאָ֔רֶץ וַיֹּאבְד֖וּ מִתּ֥וֹךְ הַקָּהָֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "num|Num 16:31-35": {
+  "lines": [
+   {
+    "n": "16:31",
+    "text": "And it came to pass, as he made an end of speaking all these words, that the ground did cleave asunder that was under them.",
+    "original": "וַֽיְהִי֙ כְּכַלֹּת֔וֹ לְדַבֵּ֕ר אֵ֥ת כׇּל־הַדְּבָרִ֖ים הָאֵ֑לֶּה וַתִּבָּקַ֥ע הָאֲדָמָ֖ה אֲשֶׁ֥ר תַּחְתֵּיהֶֽם׃"
+   },
+   {
+    "n": "16:32",
+    "text": "And the earth opened her mouth and swallowed them up, and their households, and all the men that appertained unto Korah, and all their goods.",
+    "original": "וַתִּפְתַּ֤ח הָאָ֙רֶץ֙ אֶת־פִּ֔יהָ וַתִּבְלַ֥ע אֹתָ֖ם וְאֶת־בָּתֵּיהֶ֑ם וְאֵ֤ת כׇּל־הָאָדָם֙ אֲשֶׁ֣ר לְקֹ֔רַח וְאֵ֖ת כׇּל־הָרְכֽוּשׁ׃"
+   },
+   {
+    "n": "16:33",
+    "text": "So they, and all that appertained to them, went down alive into the pit; and the earth closed upon them, and they perished from among the assembly.",
+    "original": "וַיֵּ֨רְד֜וּ הֵ֣ם וְכׇל־אֲשֶׁ֥ר לָהֶ֛ם חַיִּ֖ים שְׁאֹ֑לָה וַתְּכַ֤ס עֲלֵיהֶם֙ הָאָ֔רֶץ וַיֹּאבְד֖וּ מִתּ֥וֹךְ הַקָּהָֽל׃"
+   },
+   {
+    "n": "16:34",
+    "text": "And all Israel that were round about them fled at the cry of them; for they said: ‘Lest the earth swallow us up.’",
+    "original": "וְכׇל־יִשְׂרָאֵ֗ל אֲשֶׁ֛ר סְבִיבֹתֵיהֶ֖ם נָ֣סוּ לְקֹלָ֑ם כִּ֣י אָֽמְר֔וּ פֶּן־תִּבְלָעֵ֖נוּ הָאָֽרֶץ׃"
+   },
+   {
+    "n": "16:35",
+    "text": "And fire came forth from the LORD, and devoured the two hundred and fifty men that offered the incense.",
+    "original": "וְאֵ֥שׁ יָצְאָ֖ה מֵאֵ֣ת יְהֹוָ֑ה וַתֹּ֗אכַל אֵ֣ת הַחֲמִשִּׁ֤ים וּמָאתַ֙יִם֙ אִ֔ישׁ מַקְרִיבֵ֖י הַקְּטֹֽרֶת׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -66418,12 +66690,47 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "num|Num 31:15-18": {
+  "lines": [
+   {
+    "n": "31:15",
+    "text": "And Moses said unto them: ‘Have ye saved all the women alive?",
+    "original": "וַיֹּ֥אמֶר אֲלֵיהֶ֖ם מֹשֶׁ֑ה הַֽחִיִּיתֶ֖ם כׇּל־נְקֵבָֽה׃"
+   },
+   {
+    "n": "31:16",
+    "text": "Behold, these caused the children of Israel, through the counsel of Balaam, to revolt so as to break faith with the LORD in the matter of Peor, and so the plague was among the congregation of the LORD.",
+    "original": "הֵ֣ן הֵ֜נָּה הָי֨וּ לִבְנֵ֤י יִשְׂרָאֵל֙ בִּדְבַ֣ר בִּלְעָ֔ם לִמְסׇר־מַ֥עַל בַּיהֹוָ֖ה עַל־דְּבַר־פְּע֑וֹר וַתְּהִ֥י הַמַּגֵּפָ֖ה בַּעֲדַ֥ת יְהֹוָֽה׃"
+   },
+   {
+    "n": "31:17",
+    "text": "Now therefore kill every male among the little ones, and kill every woman that hath known man by lying with him.",
+    "original": "וְעַתָּ֕ה הִרְג֥וּ כׇל־זָכָ֖ר בַּטָּ֑ף וְכׇל־אִשָּׁ֗ה יֹדַ֥עַת אִ֛ישׁ לְמִשְׁכַּ֥ב זָכָ֖ר הֲרֹֽגוּ׃"
+   },
+   {
+    "n": "31:18",
+    "text": "But all the women children, that have not known man by lying with him, keep alive for yourselves.",
+    "original": "וְכֹל֙ הַטַּ֣ף בַּנָּשִׁ֔ים אֲשֶׁ֥ר לֹא־יָדְע֖וּ מִשְׁכַּ֣ב זָכָ֑ר הַחֲי֖וּ לָכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "num|Num 31:16": {
   "lines": [
    {
     "n": "31:16",
     "text": "Behold, these caused the children of Israel, through the counsel of Balaam, to revolt so as to break faith with the LORD in the matter of Peor, and so the plague was among the congregation of the LORD.",
     "original": "הֵ֣ן הֵ֜נָּה הָי֨וּ לִבְנֵ֤י יִשְׂרָאֵל֙ בִּדְבַ֣ר בִּלְעָ֔ם לִמְסׇר־מַ֥עַל בַּיהֹוָ֖ה עַל־דְּבַר־פְּע֑וֹר וַתְּהִ֥י הַמַּגֵּפָ֖ה בַּעֲדַ֥ת יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "num|Num 31:49": {
+  "lines": [
+   {
+    "n": "31:49",
+    "text": "and they said unto Moses: ‘Thy servants have taken the sum of the men of war that are under our charge, and there lacketh not one man of us.",
+    "original": "וַיֹּֽאמְרוּ֙ אֶל־מֹשֶׁ֔ה עֲבָדֶ֣יךָ נָֽשְׂא֗וּ אֶת־רֹ֛אשׁ אַנְשֵׁ֥י הַמִּלְחָמָ֖ה אֲשֶׁ֣ר בְּיָדֵ֑נוּ וְלֹא־נִפְקַ֥ד מִמֶּ֖נּוּ אִֽישׁ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -66613,6 +66920,86 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "num|Num 33:1-15": {
+  "lines": [
+   {
+    "n": "33:1",
+    "text": "These are the stages of the children of Israel, by which they went forth out of the land of Egypt by their hosts under the hand of Moses and Aaron.",
+    "original": "אֵ֜לֶּה מַסְעֵ֣י בְנֵֽי־יִשְׂרָאֵ֗ל אֲשֶׁ֥ר יָצְא֛וּ מֵאֶ֥רֶץ מִצְרַ֖יִם לְצִבְאֹתָ֑ם בְּיַד־מֹשֶׁ֖ה וְאַהֲרֹֽן׃"
+   },
+   {
+    "n": "33:2",
+    "text": "And Moses wrote their goings forth, stage by stage, by the commandment of the LORD; and these are their stages at their goings forth.",
+    "original": "וַיִּכְתֹּ֨ב מֹשֶׁ֜ה אֶת־מוֹצָאֵיהֶ֛ם לְמַסְעֵיהֶ֖ם עַל־פִּ֣י יְהֹוָ֑ה וְאֵ֥לֶּה מַסְעֵיהֶ֖ם לְמוֹצָאֵיהֶֽם׃"
+   },
+   {
+    "n": "33:3",
+    "text": "And they journeyed from Rameses in the first month, on the fifteenth day of the first month; on the morrow after the passover the children of Israel went out with a high hand in the sight of all the Egyptians,",
+    "original": "וַיִּסְע֤וּ מֵֽרַעְמְסֵס֙ בַּחֹ֣דֶשׁ הָרִאשׁ֔וֹן בַּחֲמִשָּׁ֥ה עָשָׂ֛ר י֖וֹם לַחֹ֣דֶשׁ הָרִאשׁ֑וֹן מִֽמׇּחֳרַ֣ת הַפֶּ֗סַח יָצְא֤וּ בְנֵֽי־יִשְׂרָאֵל֙ בְּיָ֣ד רָמָ֔ה לְעֵינֵ֖י כׇּל־מִצְרָֽיִם׃"
+   },
+   {
+    "n": "33:4",
+    "text": "while the Egyptians were burying them that the LORD had smitten among them, even all their first-born; upon their gods also the LORD executed judgments.",
+    "original": "וּמִצְרַ֣יִם מְקַבְּרִ֗ים אֵת֩ אֲשֶׁ֨ר הִכָּ֧ה יְהֹוָ֛ה בָּהֶ֖ם כׇּל־בְּכ֑וֹר וּבֵאלֹ֣הֵיהֶ֔ם עָשָׂ֥ה יְהֹוָ֖ה שְׁפָטִֽים׃"
+   },
+   {
+    "n": "33:5",
+    "text": "And the children of Israel journeyed from Rameses, and pitched in Succoth.",
+    "original": "וַיִּסְע֥וּ בְנֵֽי־יִשְׂרָאֵ֖ל מֵרַעְמְסֵ֑ס וַֽיַּחֲנ֖וּ בְּסֻכֹּֽת׃"
+   },
+   {
+    "n": "33:6",
+    "text": "And they journeyed from Succoth, and pitched in Etham, which is in the edge of the wilderness.",
+    "original": "וַיִּסְע֖וּ מִסֻּכֹּ֑ת וַיַּחֲנ֣וּ בְאֵתָ֔ם אֲשֶׁ֖ר בִּקְצֵ֥ה הַמִּדְבָּֽר׃"
+   },
+   {
+    "n": "33:7",
+    "text": "And they journeyed from Etham, and turned back unto Pihahiroth, which is before Baal-zephon; and they pitched before Migdol.",
+    "original": "וַיִּסְעוּ֙ מֵֽאֵתָ֔ם וַיָּ֙שׇׁב֙ עַל־פִּ֣י הַחִירֹ֔ת אֲשֶׁ֥ר עַל־פְּנֵ֖י בַּ֣עַל צְפ֑וֹן וַֽיַּחֲנ֖וּ לִפְנֵ֥י מִגְדֹּֽל׃"
+   },
+   {
+    "n": "33:8",
+    "text": "And they journeyed from Penehahiroth, and passed through the midst of the sea into the wilderness; and they went three days’journey in the wilderness of Etham, and pitched in Marah.",
+    "original": "וַיִּסְעוּ֙ מִפְּנֵ֣י הַֽחִירֹ֔ת וַיַּֽעַבְר֥וּ בְתוֹךְ־הַיָּ֖ם הַמִּדְבָּ֑רָה וַיֵּ֨לְכ֜וּ דֶּ֣רֶךְ שְׁלֹ֤שֶׁת יָמִים֙ בְּמִדְבַּ֣ר אֵתָ֔ם וַֽיַּחֲנ֖וּ בְּמָרָֽה׃"
+   },
+   {
+    "n": "33:9",
+    "text": "And they journeyed from Marah, and came unto Elim; and in Elim were twelve springs of water, and threescore and ten palm-trees; and they pitched there.",
+    "original": "וַיִּסְעוּ֙ מִמָּרָ֔ה וַיָּבֹ֖אוּ אֵילִ֑מָה וּ֠בְאֵילִ֠ם שְׁתֵּ֣ים עֶשְׂרֵ֞ה עֵינֹ֥ת מַ֛יִם וְשִׁבְעִ֥ים תְּמָרִ֖ים וַיַּחֲנוּ־שָֽׁם׃"
+   },
+   {
+    "n": "33:10",
+    "text": "And they journeyed from Elim, and pitched by the Red Sea.",
+    "original": "וַיִּסְע֖וּ מֵאֵילִ֑ם וַֽיַּחֲנ֖וּ עַל־יַם־סֽוּף׃"
+   },
+   {
+    "n": "33:11",
+    "text": "And they journeyed from the Red Sea, and pitched in the wilderness of Sin.",
+    "original": "וַיִּסְע֖וּ מִיַּם־ס֑וּף וַֽיַּחֲנ֖וּ בְּמִדְבַּר־סִֽין׃"
+   },
+   {
+    "n": "33:12",
+    "text": "And they journeyed from the wilderness of Sin, and pitched in Dophkah.",
+    "original": "וַיִּסְע֖וּ מִמִּדְבַּר־סִ֑ין וַֽיַּחֲנ֖וּ בְּדׇפְקָֽה׃"
+   },
+   {
+    "n": "33:13",
+    "text": "And they journeyed from Dophkah, and pitched in Alush.",
+    "original": "וַיִּסְע֖וּ מִדׇּפְקָ֑ה וַֽיַּחֲנ֖וּ בְּאָלֽוּשׁ׃"
+   },
+   {
+    "n": "33:14",
+    "text": "And they journeyed from Alush, and pitched in Rephidim, where was no water for the people to drink.",
+    "original": "וַיִּסְע֖וּ מֵאָל֑וּשׁ וַֽיַּחֲנוּ֙ בִּרְפִידִ֔ם וְלֹא־הָ֨יָה שָׁ֥ם מַ֛יִם לָעָ֖ם לִשְׁתּֽוֹת׃"
+   },
+   {
+    "n": "33:15",
+    "text": "And they journeyed from Rephidim, and pitched in the wilderness of Sinai.",
+    "original": "וַיִּסְע֖וּ מֵרְפִידִ֑ם וַֽיַּחֲנ֖וּ בְּמִדְבַּ֥ר סִינָֽי׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "num|Num 33:38": {
   "lines": [
    {
@@ -66723,7 +67110,7 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
- "num|Num 5:11-15": {
+ "num|Num 5:11-24": {
   "lines": [
    {
     "n": "5:11",
@@ -66749,6 +67136,51 @@
     "n": "5:15",
     "text": "then shall the man bring his wife unto the priest, and shall bring her offering for her, the tenth part of an ephah of barley meal; he shall pour no oil upon it, nor put frankincense thereon; for it is a meal-offering of jealousy, a meal-offering of memorial, bringing iniquity to remembrance.",
     "original": "וְהֵבִ֨יא הָאִ֣ישׁ אֶת־אִשְׁתּוֹ֮ אֶל־הַכֹּהֵן֒ וְהֵבִ֤יא אֶת־קׇרְבָּנָהּ֙ עָלֶ֔יהָ עֲשִׂירִ֥ת הָאֵיפָ֖ה קֶ֣מַח שְׂעֹרִ֑ים לֹֽא־יִצֹ֨ק עָלָ֜יו שֶׁ֗מֶן וְלֹֽא־יִתֵּ֤ן עָלָיו֙ לְבֹנָ֔ה כִּֽי־מִנְחַ֤ת קְנָאֹת֙ ה֔וּא מִנְחַ֥ת זִכָּר֖וֹן מַזְכֶּ֥רֶת עָוֺֽן׃"
+   },
+   {
+    "n": "5:16",
+    "text": "And the priest shall bring her near, and set her before the LORD.",
+    "original": "וְהִקְרִ֥יב אֹתָ֖הּ הַכֹּהֵ֑ן וְהֶֽעֱמִדָ֖הּ לִפְנֵ֥י יְהֹוָֽה׃"
+   },
+   {
+    "n": "5:17",
+    "text": "And the priest shall take holy water in an earthen vessel; and of the dust that is on the floor of the tabernacle the priest shall take, and put it into the water.",
+    "original": "וְלָקַ֧ח הַכֹּהֵ֛ן מַ֥יִם קְדֹשִׁ֖ים בִּכְלִי־חָ֑רֶשׂ וּמִן־הֶֽעָפָ֗ר אֲשֶׁ֤ר יִהְיֶה֙ בְּקַרְקַ֣ע הַמִּשְׁכָּ֔ן יִקַּ֥ח הַכֹּהֵ֖ן וְנָתַ֥ן אֶל־הַמָּֽיִם׃"
+   },
+   {
+    "n": "5:18",
+    "text": "And the priest shall set the woman before the LORD, and let the hair of the woman’s head go loose, and put the meal-offering of memorial in her hands, which is the meal-offering of jealousy; and the priest shall have in his hand the water of bitterness that causeth the curse.",
+    "original": "וְהֶעֱמִ֨יד הַכֹּהֵ֥ן אֶֽת־הָאִשָּׁה֮ לִפְנֵ֣י יְהֹוָה֒ וּפָרַע֙ אֶת־רֹ֣אשׁ הָֽאִשָּׁ֔ה וְנָתַ֣ן עַל־כַּפֶּ֗יהָ אֵ֚ת מִנְחַ֣ת הַזִּכָּר֔וֹן מִנְחַ֥ת קְנָאֹ֖ת הִ֑וא וּבְיַ֤ד הַכֹּהֵן֙ יִהְי֔וּ מֵ֥י הַמָּרִ֖ים הַמְאָֽרְרִֽים׃"
+   },
+   {
+    "n": "5:19",
+    "text": "And the priest shall cause her to swear, and shall say unto the woman: ‘If no man have lain with thee, and if thou hast not gone aside to uncleanness, being under thy husband, be thou free from this water of bitterness that causeth the curse;",
+    "original": "וְהִשְׁבִּ֨יעַ אֹתָ֜הּ הַכֹּהֵ֗ן וְאָמַ֤ר אֶל־הָֽאִשָּׁה֙ אִם־לֹ֨א שָׁכַ֥ב אִישׁ֙ אֹתָ֔ךְ וְאִם־לֹ֥א שָׂטִ֛ית טֻמְאָ֖ה תַּ֣חַת אִישֵׁ֑ךְ הִנָּקִ֕י מִמֵּ֛י הַמָּרִ֥ים הַֽמְאָרְרִ֖ים הָאֵֽלֶּה׃"
+   },
+   {
+    "n": "5:20",
+    "text": "but if thou hast gone aside, being under thy husband, and if thou be defiled, and some man have lain with thee besides thy husband—",
+    "original": "וְאַ֗תְּ כִּ֥י שָׂטִ֛ית תַּ֥חַת אִישֵׁ֖ךְ וְכִ֣י נִטְמֵ֑את וַיִּתֵּ֨ן אִ֥ישׁ בָּךְ֙ אֶת־שְׁכׇבְתּ֔וֹ מִֽבַּלְעֲדֵ֖י אִישֵֽׁךְ׃"
+   },
+   {
+    "n": "5:21",
+    "text": "then the priest shall cause the woman to swear with the oath of cursing, and the priest shall say unto the woman—the LORD make thee a curse and an oath among thy people, when the LORD doth make thy thigh to fall away, and thy belly to swell;",
+    "original": "וְהִשְׁבִּ֨יעַ הַכֹּהֵ֥ן אֶֽת־הָאִשָּׁה֮ בִּשְׁבֻעַ֣ת הָאָלָה֒ וְאָמַ֤ר הַכֹּהֵן֙ לָֽאִשָּׁ֔ה יִתֵּ֨ן יְהֹוָ֥ה אוֹתָ֛ךְ לְאָלָ֥ה וְלִשְׁבֻעָ֖ה בְּת֣וֹךְ עַמֵּ֑ךְ בְּתֵ֨ת יְהֹוָ֤ה אֶת־יְרֵכֵךְ֙ נֹפֶ֔לֶת וְאֶת־בִּטְנֵ֖ךְ צָבָֽה׃"
+   },
+   {
+    "n": "5:22",
+    "text": "and this water that causeth the curse shall go into thy bowels, and make thy belly to swell, and thy thigh to fall away’; and the woman shall say: ‘Amen, Amen.’",
+    "original": "וּ֠בָ֠אוּ הַמַּ֨יִם הַמְאָרְרִ֤ים הָאֵ֙לֶּה֙ בְּֽמֵעַ֔יִךְ לַצְבּ֥וֹת בֶּ֖טֶן וְלַנְפִּ֣ל יָרֵ֑ךְ וְאָמְרָ֥ה הָאִשָּׁ֖ה אָמֵ֥ן׀אָמֵֽן׃"
+   },
+   {
+    "n": "5:23",
+    "text": "And the priest shall write these curses in a scroll, and he shall blot them out into the water of bitterness.",
+    "original": "וְ֠כָתַ֠ב אֶת־הָאָלֹ֥ת הָאֵ֛לֶּה הַכֹּהֵ֖ן בַּסֵּ֑פֶר וּמָחָ֖ה אֶל־מֵ֥י הַמָּרִֽים׃"
+   },
+   {
+    "n": "5:24",
+    "text": "And he shall make the woman drink the water of bitterness that causeth the curse; and the water that causeth the curse shall enter into her and become bitter.",
+    "original": "וְהִשְׁקָה֙ אֶת־הָ֣אִשָּׁ֔ה אֶת־מֵ֥י הַמָּרִ֖ים הַמְאָֽרְרִ֑ים וּבָ֥אוּ בָ֛הּ הַמַּ֥יִם הַֽמְאָרְרִ֖ים לְמָרִֽים׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -74759,6 +75191,27 @@
   ],
   "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
  },
+ "rashi|Exodus 1:15": {
+  "lines": [
+   {
+    "text": "למילדת (the Piel participle) — This is synonymous with מולידות (the Hiphil participle, and both denote the women who assist the mother in bringing the child to birth). But some verbs are used in forms of a light conjugation (i. e. one which has no strong Dagesh as a characteristic) or in forms of a strong conjugation (one that has such a Dagesh), as e. g., שׁוֹבֵר (Kal) and מְשַׁבֵּר (Piel); דּוֹבֵר (Kal) and מְדַבֵּר (Piel). both having the same meaning; similarly here we may have מוליד (the Hiphil — without a strong Dagesh) or מְיַלֵּד (the Piel), both signifying one who helps to bring to birth.",
+    "original": "למילדת. הוּא לְשׁוֹן מוֹלִידוֹת, אֶלָּא שֶׁיֵּשׁ לָ' קַל וְיֵשׁ לָ' כָּבֵד, כְּמוֹ שׁוֹבֵר וּמְשַׁבֵּר, דּוֹבֵר וּמְדַבֵּר, כָּךְ מוֹלִיד וּמְיַלֵּד:"
+   },
+   {
+    "text": "שפרה SHIPHRAH — This was Jochebed; she bore this additional name because she used to put the babe after its birth into good physical condition (משפרת) by the care she bestowed upon it (Sotah 11b).",
+    "original": "שפרה. יוֹכֶבֶד, עַל שֵׁם שֶׁמְּשַׁפֶּרֶת אֶת הַוָּלָד (שם):"
+   },
+   {
+    "text": "פועה PUAH — This was Miriam, and she bore this additional name because she used to Call aloud and speak and croon to the babe just as women do who soothe a child when it is crying (Sotah 11b).",
+    "original": "פועה. זוֹ מִרְיָם, שֶׁפּוֹעָה וּמְדַבֶּרֶת וְהוֹגָה לַוָּלָד (שם), כְּדֶרֶךְ הַנָּשִׁים הַמְפַיְּסוֹת תִּינוֹק הַבּוֹכֶה."
+   },
+   {
+    "text": "פועה has the meaning of crying aloud, as (Isaiah 42:14) “I will cry (אפעה) like a travailing woman”.",
+    "original": "פועה. לְשׁוֹן צְעָקָה, כְּמוֹ \"כַּיּוֹלֵדָה אֶפְעֶה\" (ישעיה מ\"ב):"
+   }
+  ],
+  "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
+ },
  "rashi|Exodus 12:40": {
   "lines": [
    {
@@ -74781,15 +75234,6 @@
    {
     "text": "וירא כי אין איש AND HE SAW THAT THERE WAS NO MAN destined to issue from him, who would become an adherent of Israel’s religion (Exodus Rabbah 1:29; cf. Targum Jonathan on Exodus 2:12) .",
     "original": "וירא כי אין איש. עָתִיד לָצֵאת מִמֶּנּוּ שֶׁיִּתְגַּיֵּר (ת\"י):"
-   }
-  ],
-  "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
- },
- "rashi|Exodus 21:24": {
-  "lines": [
-   {
-    "text": "עין תחת עין EYE FOR EYE — If one blinded the eye of his fellow-man he has to pay him the value of his eye, i. e. he pays him how much his value would be diminished if he were to be sold as a slave in the market. In the same way all other cases are to be dealt with, but it does not mean the actual cutting off of the offender’s limb — just as our Rabbis have explained in the chapter beginning with the word החובל (Bava Kamma 84a).",
-    "original": "עין תחת עין. סִמֵּא עֵין חֲבֵרוֹ נוֹתֵן לוֹ דְּמֵי עֵינוֹ כַּמָּה שֶׁפָּחֲתוּ דָּמָיו לִמְכֹּר בַּשּׁוּק, וְכֵן כֻּלָּם; וְלֹא נְטִילַת אֵבֶר מַמָּשׁ, כְּמוֹ שֶׁדָּרְשׁוּ רַבּוֹתֵינוּ בְּפֶרֶק הַחוֹבֵל (בבא קמא דף פ\"ג):"
    }
   ],
   "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
@@ -76312,15 +76756,6 @@
   ],
   "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
  },
- "rashi|Numbers 33:1": {
-  "lines": [
-   {
-    "text": "אלה מסעי THESE ARE THE JOURNEYS (STAGES) [OF THE CHILDREN OF ISRAEL] — Why are these stations recorded here? In order to make known the loving acts of the Omnipresent: that although He had decreed against them to make them move about and wander in the wilderness, you should not think that they wandered and moved about without cessation from one station to another station all the forty years, and that they had no rest, for you see that there are here only forty-two stages. Deduct from them fourteen, all of which were their stopping places in the first year after they left Egypt, before the decree was made, viz., from the time when they journeyed from Rameses until when they came to Rithmah whence the spies were sent out — as it is said. (Numbers 12:16): “And afterwards the people journeyed from Hazeroth, [and encamped in the wilderness of Paran], whereupon the Lord said unto Moses, (Numbers 13:2) \"Send thee men [who may search out the land]”; and here (v. 18) it states, “and they journeyed from Hazeroth and they encamped in Rithmah”, so you learn that it (Rithmah) is in the wilderness of Paran. — Further deduct from them the eight stages which were after Aaron’s death viz., those from Mount Hor to the plains of Moab in the fourtieth year (v. 38). It follows that during the whole of the thirty eight years they made only twenty journeys. This is excerpted from the work of R. Moses the Preacher. — R. Tanchuma gave another explanation of it (of the question why these stages are here recorded). A parable! It may be compared to the case of a king whose son was ill and whom he took to a distant place to cure him. When they returned home the father began to enumerate all the stages, saying to him, “Here we slept, here we caught cold, here you had the head-ache, etc.” (Midrash Tanchuma 4:10:3.",
-    "original": "אלה מסעי. לָמָּה נִכְתְּבוּ הַמַּסָּעוֹת הַלָּלוּ? לְהוֹדִיעַ חֲסָדָיו שֶׁל מָקוֹם, שֶׁאַעַ\"פִּ שֶׁגָּזַר עֲלֵיהֶם לְטַלְטְלַם וְלַהֲנִיעָם בַּמִּדְבָּר, לֹא תֹאמַר שֶׁהָיוּ נָעִים וּמְטֻלְטָלִים מִמַּסָּע לְמַסָּע כָּל אַרְבָּעִים שָׁנָה וְלֹא הָיְתָה לָהֶם מְנוּחָה, שֶׁהֲרֵי אֵין כָּאן אֶלָּא אַרְבָּעִים וּשְׁתַּיִם מַסָּעוֹת, צֵא מֵהֶם י\"ד שֶׁכֻּלָּם הָיוּ בְּשָׁנָה רִאשׁוֹנָה קֹדֶם גְּזֵרָה, מִשֶּׁנָּסְעוּ מֵרַעְמְסֵס עַד שֶׁבָּאוּ לְרִתְמָה שֶׁמִּשָּׁם נִשְׁתַּלְּחוּ מְרַגְּלִים, שֶׁנֶּאֱמַר \"וְאַחַר נָסְעוּ הָעָם מֵחֲצֵרוֹת\" וְגוֹ' (במדבר י\"ב), \"שְׁלַח לְךָ אֲנָשִׁים\" וְגוֹ' (שם י\"ג), וְכָאן (פסוק י\"ח) הוּא אוֹמֵר \"וַיִּסְעוּ מֵחֲצֵרֹת וַיַּחֲנוּ בְּרִתְמָה\", לָמַדְתָּ שֶׁהִיא בְמִדְבַּר פָּארָן; וְעוֹד הוֹצֵא מִשָּׁם ח' מַסָּעוֹת שֶׁהָיוּ לְאַחַר מִיתַת אַהֲרֹן — מֵהֹר הָהָר עַד עַרְבוֹת מוֹאָב — בִּשְׁנַת הָאַרְבָּעִים, נִמְצָא שֶׁכָּל שְׁמוֹנֶה וּשְׁלֹשִׁים שָׁנָה לֹא נָסְעוּ אֶלָּא עֶשְׂרִים מַסָּעוֹת, זֶה מִיסוֹדוֹ שֶׁל רַבִּי מֹשֶׁה. וְרַבִּי תַנְחוּמָא דָרַשׁ בּוֹ דְּרָשָׁה אַחֶרֶת: מָשָׁל לְמֶלֶךְ שֶׁהָיָה בְנוֹ חוֹלֶה וְהוֹלִיכוֹ לְמָקוֹם רָחוֹק לְרַפֹּאתוֹ, כֵּיוָן שֶׁהָיוּ חוֹזְרִין הִתְחִיל אָבִיו מוֹנֶה כָל הַמַּסָּעוֹת, אָמַר לוֹ, כָּאן יָשַׁנְנוּ, כָּאן הוֹקַרְנוּ, כָּאן חָשַׁשְׁתָּ אֶת רֹאשְׁךָ וְכוּ':"
-   }
-  ],
-  "edition": "English: Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934 (Public Domain), from Sefaria."
- },
  "revelation|Rev 1:10": {
   "lines": [
    {
@@ -77311,6 +77746,24 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Arakhin 15b:9": {
+  "lines": [
+   {
+    "text": "Reish Lakish says: What is the meaning of that which is written: “This shall be the law of the leper [metzora] in the day of his cleansing: He shall be brought to the priest” (Leviticus 14:2)? This means that this shall be the law of a defamer [motzi shem ra].",
+    "original": "אָמַר רֵישׁ לָקִישׁ: מַאי דִּכְתִיב ״זֹאת תִּהְיֶה תּוֹרַת הַמְּצוֹרָע״? זֹאת תִּהְיֶה תּוֹרָתוֹ שֶׁל מוֹצִיא שֵׁם רַע."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Arakhin 32b:10": {
+  "lines": [
+   {
+    "text": "Rather, when the verse states: “For since the days of Joshua,” it means to compare their arrival in Eretz Yisrael in the days of Ezra to their arrival in the days of Joshua: Just as with regard to their arrival in the days of Joshua, they counted Sabbatical Years and Jubilee Years and they sanctified walled cities, so too, with regard to their arrival in the days of Ezra, they counted Sabbatical Years and Jubilee Years and they sanctified walled cities.",
+    "original": "אֶלָּא מַקִּישׁ בִּיאָתָם בִּימֵי עֶזְרָא לְבִיאָתָם בִּימֵי יְהוֹשֻׁעַ, מָה בִּיאָתָם בִּימֵי יְהוֹשֻׁעַ מָנוּ שְׁמִיטִּין וְיוֹבְלוֹת וְקִדְּשׁוּ עָרֵי חוֹמָה, אַף בִּיאָתָן בִּימֵי עֶזְרָא מָנוּ שְׁמִיטִּין וְיוֹבְלוֹת וְקִדְּשׁוּ עָרֵי חוֹמָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Avodah Zarah 18a:9-10": {
   "lines": [
    {
@@ -78081,6 +78534,15 @@
    {
     "text": "And the Rabbis say that proof that Saul was pardoned is derived from here, from what the Gibeonites said to David: “Let seven men of his sons be given to us and we will hang them up unto the Lord in the Giva of Saul, the chosen of the Lord” (II Samuel 21:6). Certainly the Gibeonites, who were furious at Saul, would not refer to him as the chosen of the Lord. Therefore, this phrase must be understood as having been spoken by a Divine Voice that emerged and said the chosen of the Lord, because Saul had been pardoned for his transgressions and included among the completely righteous. The Gemara returns to the primary focus of the chapter, the recitation of Shema.",
     "original": "וְרַבָּנַן אָמְרִי, מֵהָכָא: ״וְהוֹקַעְנוּם לַה׳ בְּגִבְעַת שָׁאוּל בְּחִיר ה׳״. יָצְתָה בַּת קוֹל וְאָמְרָה ״בְּחִיר ה׳״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 26b:4": {
+  "lines": [
+   {
+    "text": "The dispute between the Rabbis and Rabbi Yehuda with regard to the times beyond which the different prayers may not be recited is rooted in a profound disagreement, also manifest in a later amoraic dispute. It was stated: Rabbi Yosei, son of Rabbi Ḥanina, said: The practice of praying three times daily is ancient, albeit not in its present form; prayers were instituted by the Patriarchs. However, Rabbi Yehoshua ben Levi said that the prayers were instituted based on the daily offerings sacrificed in the Holy Temple, and the prayers parallel the offerings, in terms of both time and characteristics.",
+    "original": "אִיתְּמַר, רַבִּי יוֹסֵי בְּרַבִּי חֲנִינָא אָמַר: תְּפִלּוֹת אָבוֹת תִּקְּנוּם. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי אָמַר: תְּפִלּוֹת כְּנֶגֶד תְּמִידִין תִּקְּנוּם."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -79644,6 +80106,15 @@
    {
     "text": "The Gemara asks: And say that it is the languages of Gomer and Magog that serve as sacred languages, as they too were descendants of Japheth (see Genesis 10:2). The Gemara answers that Rabbi Ḥiyya bar Abba said: This is the reason, as it is written: “God shall enlarge [yaft] Japheth [Yefet].” Yaft is etymologically similar to the Hebrew term for beauty [yofi]. The verse teaches that the beauty of Japheth shall be in the tents of Shem, and Greek is the most beautiful of the languages of the descendants of Japheth.",
     "original": "וְאֵימָא גּוֹמֶר וּמָגוֹג? אָמַר רַבִּי חִיָּיא בַּר אַבָּא: הַיְינוּ טַעְמָא, דִּכְתִיב: ״יַפְתְּ אֱלֹהִים לְיֶפֶת״, יַפְיוּתוֹ שֶׁל יֶפֶת יְהֵא בְּאׇהֳלֵי שֵׁם."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Menachot 110a:6": {
+  "lines": [
+   {
+    "text": "§ The verse states: “And in every place offerings are presented to My name, and a pure meal offering; for My name is great among the nations, says the Lord of hosts.” Does it enter your mind to say that it is permitted to sacrifice offerings in every place? Rather, Rabbi Shmuel bar Naḥmani says that Rabbi Yonatan says: These are Torah scholars, who engage in Torah study in every place. God says: I ascribe them credit as though they burn and present offerings to My name.",
+    "original": "״בְּכׇל מָקוֹם מֻקְטָר מֻגָּשׁ לִשְׁמִי״ – בְּכׇל מָקוֹם סָלְקָא דַּעְתָּךְ? אָמַר רַבִּי שְׁמוּאֵל בַּר נַחְמָנִי אָמַר רַבִּי יוֹנָתָן: אֵלּוּ תַּלְמִידֵי חֲכָמִים הָעוֹסְקִים בַּתּוֹרָה בְּכׇל מָקוֹם, מַעֲלֶה אֲנִי עֲלֵיהֶן כְּאִילּוּ מַקְטִירִין וּמַגִּישִׁין לִשְׁמִי."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -81567,6 +82038,15 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Shabbat 49b:7": {
+  "lines": [
+   {
+    "text": "Rabbi Ḥanina bar Ḥama said to them: They correspond to the labors in the Tabernacle. All types of labor that were performed in the Tabernacle are enumerated as primary categories of labor with respect to Shabbat. However, other labors, even if they are significant, are not enumerated among the primary categories of labor since they were not performed in the Tabernacle. Rabbi Yonatan, son of Rabbi Elazar, said to them that so said Rabbi Shimon, son of Rabbi Yosei ben Lakonya: They correspond to the instances of the words labor, his labor, and the labor of, that appear in the Torah a total of forty-less-one times.",
+    "original": "אָמַר לְהוּ רַבִּי חֲנִינָא בַּר חָמָא: כְּנֶגֶד עֲבוֹדוֹת הַמִּשְׁכָּן. אֲמַר לְהוּ רַבִּי יוֹנָתָן בְּרַבִּי אֶלְעָזָר, כָּךְ אָמַר רַבִּי שִׁמְעוֹן בְּרַבִּי יוֹסֵי בֶּן לָקוֹנְיָא: כְּנֶגֶד ״מְלָאכָה״ ״מְלַאכְתּוֹ״ וּ״מְלֶאכֶת״ שֶׁבַּתּוֹרָה אַרְבָּעִים חָסֵר אַחַת."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Shabbat 55a:17-18": {
   "lines": [
    {
@@ -82709,6 +83189,15 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Yevamot 65b:7": {
+  "lines": [
+   {
+    "text": "And Rabbi Ile’a further said in the name of Rabbi Elazar, son of Rabbi Shimon: It is permitted for a person to depart from the truth in a matter that will bring peace, as it is stated: “Your father commanded before he died, saying: So you shall say to Joseph: Please pardon your brothers’ crime, etc.” (Genesis 50:16–17). Jacob never issued this command, but his sons falsely attributed this statement to him in order to preserve peace between them and Joseph.",
+    "original": "וְאָמַר רַבִּי אִילְעָא מִשּׁוּם רַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן: מוּתָּר לוֹ לָאָדָם לְשַׁנּוֹת בִּדְבַר הַשָּׁלוֹם, שֶׁנֶּאֱמַר: ״אָבִיךְ צִוָּה וְגוֹ׳ כֹּה תֹאמְרוּ לְיוֹסֵף אָנָּא שָׂא נָא וְגוֹ׳״."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Yevamot 76b:11": {
   "lines": [
    {
@@ -82948,6 +83437,15 @@
    {
     "text": "§ And who buried the Ark? Josiah, king of Judea, buried it. And what did he see that he decided to bury it? He saw that it is written: “The Lord will bring you, and your king whom you shall set over you, to a nation that you have not known” (Deuteronomy 28:36). Since he knew that the Jewish people would ultimately be exiled, he felt it was better that the Ark should not be disgraced in exile, and therefore he arose and buried it.",
     "original": "וּמִי גְּנָזוֹ — יֹאשִׁיָּהוּ גְּנָזוֹ. מָה רָאָה שֶׁגְּנָזוֹ? רָאָה שֶׁכָּתוּב: ״יוֹלֵךְ ה׳ אוֹתְךָ וְאֶת מַלְכְּךָ אֲשֶׁר תָּקִים עָלֶיךָ״, עָמַד וּגְנָזוֹ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Yoma 67b:6": {
+  "lines": [
+   {
+    "text": "§ The Sages taught: The word Azazel indicates that the cliff the goat is pushed from should be rough and hard. I might have thought that it may be located in a settled area. Therefore, the verse states: “In the wilderness.” And from where does one derive that the goat is pushed from a cliff? The verse states “gezeira,” indicating an area that is sharp, like a cliff. It was taught in another baraita: Azazel is a reference to the hardest mountain, and so it says: “And the mighty [eilei] of the land he took away” (Ezekiel 17:13). Azazel is interpreted as azaz-el, with the term el connoting something rough and hard.",
+    "original": "תָּנוּ רַבָּנַן: ״עֲזָאזֵל״ — שֶׁיְּהֵא עַז וְקָשֶׁה. יָכוֹל בַּיִּשּׁוּב, תַּלְמוּד לוֹמַר: ״בַּמִּדְבָּר״, וּמִנַּיִן שֶׁבְּצוּק? תַּלְמוּד לוֹמַר: ״גְּזֵירָה״. תַּנְיָא אִידַּךְ: ״עֲזָאזֵל״ — קָשֶׁה שֶׁבֶּהָרִים, וְכֵן הוּא אוֹמֵר: ״וְאֶת אֵילֵי הָאָרֶץ לָקָח״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

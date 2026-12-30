@@ -50,7 +50,7 @@ export default async function QuestionsPage() {
         ))}
       </ul>
       <More id="stories" title="Argued about in the stories" note="Each opens at the end of its story, with the sides explained." items={list.stories} />
-      <More id="table" title="To talk about at the table" note="One for each holiday and each weekly Torah reading." items={list.table} />
+      <More id="table" title="About the holidays and the weekly readings" note="Jews read the whole Torah aloud each year, one part each week. Here is a question about each part, and about each holiday." items={list.table} />
     </TorahPage>
   );
 }

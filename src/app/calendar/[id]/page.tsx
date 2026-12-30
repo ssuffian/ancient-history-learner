@@ -83,7 +83,7 @@ export default async function ReadingPage({ params }: Props) {
       </section>
 
       <section aria-labelledby="ask" className="max-w-2xl space-y-3">
-        <h2 id="ask" className="eyebrow">To talk about</h2>
+        <h2 id="ask" className="eyebrow">A question about this reading</h2>
         <h3 className={H2}>{r.ask.q}</h3>
         <p className="font-prose text-lg leading-relaxed"><Words text={r.ask.text} /></p>
         <Cites cites={r.ask.cites} sources={sources} />

@@ -99,6 +99,20 @@ const storyBase = {
   line: z.string(),
 };
 export const ComingStory = z.object({ ...storyBase, status: z.literal("coming") });
+const GODS = ["el", "asherah", "baal", "anat", "yam", "mot"] as const;
+/** The gods of Ugarit as a family, and what the Bible does with each. The picture has a fixed place for each of the six. */
+export const GodsFamily = z.object({
+  title: z.string(), intro: z.string(), note: z.string(), cites: Cites,
+  /** The picture in words, for people who cannot see it. */
+  alt: z.string(),
+  gods: z.array(z.object({
+    id: z.enum(GODS), name: z.string(), job: z.string(), role: z.string(),
+    /** A few words on the line that leads from this god, cut into short lines. */
+    mark: z.array(z.string().max(16)).min(1).max(3), text: z.string(), bible: z.string(), cites: Cites,
+  })).refine((g) => g.map((x) => x.id).join() === GODS.join(), "all six gods, in order"),
+});
+export type GodsFamily = z.infer<typeof GodsFamily>;
+
 export const ReadyStory = z.object({
   ...storyBase,
   status: z.literal("ready"),
@@ -160,6 +174,7 @@ export const ReadyStory = z.object({
     texts: z.array(z.object({ voice: VoiceEnum, from: From, name: z.string() })).min(2),
     rows: z.array(z.object({ label: z.string(), cells: z.array(Sourced) })).min(1),
   }).optional(),
+  family: GodsFamily.optional(),
   /** One other telling, from start to finish. It opens from its teller's row. */
   fuller: z.object({
     teller: z.string(), voice: VoiceEnum, from: From, title: z.string(), intro: z.string(),
@@ -282,6 +297,8 @@ export const Question = z.object({
   essay: z.string().optional(),
   /** What happened, in order, when the answer is a history. */
   steps: z.array(z.object({ when: z.string(), title: z.string(), text: z.string(), cites: Cites })).default([]),
+  /** A story whose picture of the gods also belongs here. */
+  family: z.string().optional(),
   /** Ids of questions that follow on from this one. */
   related: z.array(z.string()).default([]),
   positions: z.array(z.object({ voice: VoiceEnum, from: From, title: z.string(), text: z.string(), cites: Cites })).min(2),

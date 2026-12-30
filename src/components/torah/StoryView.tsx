@@ -7,6 +7,7 @@ import type { StrandRun } from "@/lib/torah/strands";
 import { Cites, type SourceNames } from "./Cites";
 import { bookOf, textOf } from "@/lib/torah/book";
 import { Compare, Debates, TwoAccounts, Written } from "./Deeper";
+import { GodsFamily } from "./GodsFamily";
 import { PlaceList } from "./PlaceList";
 import { Scenes } from "./Scenes";
 import { Podcasts } from "./Podcasts";
@@ -70,6 +71,8 @@ export function StoryView({ story, places, sources, works = [], before, after, e
           </div>
         )}
       </section>
+
+      {story.family && <GodsFamily family={story.family} sources={sources} />}
 
       <section aria-labelledby="what" className="space-y-8">
         <H2 id="what">What happens</H2>

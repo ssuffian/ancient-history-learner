@@ -69,6 +69,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
       yield { owner: `${at} (two accounts, caution)`, cites: s.strands.caution.cites };
       yield { owner: `${at} (two accounts, text)`, cites: s.strands.text };
     }
+    if (s.family) for (const g of [s.family, ...s.family.gods]) yield { owner: `${at} (family of gods)`, cites: g.cites };
     for (const r of s.compare?.rows ?? []) for (const c of r.cells) yield { owner: `${at} (compare ${r.label})`, cites: c.cites };
     for (const p of s.fuller?.parts ?? []) yield { owner: `${at} (${p.title})`, cites: p.cites };
     for (const v of s.fuller?.versions ?? []) yield { owner: `${at} (${v.name})`, cites: v.cites };
@@ -280,6 +281,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   for (const q of t.questions) {
     need(kb.stories, q.essay, `question "${q.id}" essay`);
     for (const s of q.stories) need(stories, s, `question "${q.id}" story`);
+    if (q.family) need(new Set(t.stories.filter((s) => s.status === "ready" && s.family).map((s) => s.id)), q.family, `question "${q.id}" picture of the gods`);
     for (const r of q.related) need(new Set(t.questions.map((x) => x.id)), r, `question "${q.id}" related`);
     for (const p of q.positions) if (p.voice === "neighbors" && !p.from) err(`question "${q.id}" does not say which neighbor`);
   }

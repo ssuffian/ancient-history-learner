@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Cites } from "@/components/torah/Cites";
+import { GodsFamily } from "@/components/torah/GodsFamily";
 import { Positions } from "@/components/torah/Positions";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { Words } from "@/components/torah/Words";
@@ -26,6 +27,7 @@ export default async function QuestionPage({ params }: Props) {
   const { torah, sources } = await torahPageData();
   const q = torah.questions.find((x) => x.id === slug);
   if (!q) notFound();
+  const pictured = torah.stories.find((s) => s.id === q.family);
   // Cards and glossary words that lead here from the search page.
   const background = (await getEntries()).filter((e) => e.text && !e.kind.startsWith("Question") && e.more?.some((m) => m.href === `/questions/${q.id}`)).slice(0, 5);
   return (
@@ -47,6 +49,7 @@ export default async function QuestionPage({ params }: Props) {
           </ol>
         </section>
       )}
+      {pictured?.status === "ready" && pictured.family && <GodsFamily family={pictured.family} sources={sources} />}
       <section aria-labelledby="answers" className="space-y-6">
         <h2 id="answers" className="font-display text-2xl font-semibold tracking-tight">What different people say</h2>
         <Positions items={q.positions} sources={sources} />

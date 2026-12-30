@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it } from "vitest";
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import QuestionPage from "@/app/questions/[slug]/page";
 import StoryPage from "@/app/stories/[slug]/page";
 import { loadTorah } from "@/lib/torah/load";
@@ -22,6 +22,15 @@ describe("questions that tell a history", { timeout: 20_000 }, () => {
     expect(screen.getByRole("heading", { name: "How it happened, step by step" })).toBeTruthy();
     expect(screen.getByRole("heading", { name: step })).toBeTruthy();
     expect(hrefs()).toContain(next);
+  });
+  it("shows the family of gods in the story and with the question about one God", async () => {
+    for (const page of [await QuestionPage({ params: Promise.resolve({ slug: "one-god" }) }), await StoryPage({ params: Promise.resolve({ slug: "how-el-became-god" }) })]) {
+      render(page);
+      const part = screen.getByRole("region", { name: "The family of gods" });
+      expect(within(part).getByRole("img", { name: /El, the father, and Asherah, the mother/ })).toBeTruthy();
+      expect([...part.querySelectorAll("dt")].map((d) => d.textContent!.split(",")[0])).toEqual(["El", "Asherah", "Baal", "Anat", "Yam", "Mot"]);
+      cleanup();
+    }
   });
   it("leaves the steps out where there is no history to tell", async () => {
     render(await QuestionPage({ params: Promise.resolve({ slug: "which-son" }) }));

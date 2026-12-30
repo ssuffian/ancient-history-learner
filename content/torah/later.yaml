@@ -1,10 +1,11 @@
 # After Moses: the periods from Joshua to 70 CE, with their stories in reading order.
+# `led` says who was in charge, above the stories on the Stories page.
 # `places` adds places that belong to a period but to none of its dated events.
-- { period: conquest, stories: [the-walls-of-jericho] }
-- { period: judges, stories: [deborah-and-jael, hannahs-vow, the-ark-in-enemy-hands], places: [mizpah, ramah] }
-- { period: united-monarchy, stories: [the-reluctant-king, jonathans-gambit, to-obey-is-better, david-and-goliath, the-bride-price, the-informer, the-night-at-endor, the-fall-of-the-house-of-saul, the-succession], places: [beth-shan] }
-- { period: divided-kingdom, stories: [fire-on-carmel, sennacherib-at-the-gates] }
-- { period: exile, stories: [by-the-rivers-of-babylon, how-el-became-god] }
-- { period: return-and-second-temple, stories: [] }
-- { period: hellenistic, stories: [the-hammer, the-roman-handshake] }
-- { period: roman, stories: [the-temple-falls] }
+- { period: conquest, led: "Joshua, the man Moses chose to follow him.", stories: [the-walls-of-jericho] }
+- { period: judges, led: "There is no king. When enemies attack, leaders called judges step in. Most of them are fighters.", stories: [deborah-and-jael, hannahs-vow, the-ark-in-enemy-hands], places: [mizpah, ramah] }
+- { period: united-monarchy, led: "Kings now rule all twelve tribes of Israel: Saul first, then David, then David’s son Solomon.", stories: [the-reluctant-king, jonathans-gambit, to-obey-is-better, david-and-goliath, the-bride-price, the-informer, the-night-at-endor, the-fall-of-the-house-of-saul, the-succession], places: [beth-shan] }
+- { period: divided-kingdom, led: "Israel in the north and Judah in the south each have their own king. Prophets, people who say they speak for God, criticize the kings to their faces.", stories: [fire-on-carmel, sennacherib-at-the-gates] }
+- { period: exile, led: "Judah has lost its king, and the empire of Babylon rules. Prophets speak to the people who were taken there.", stories: [by-the-rivers-of-babylon, how-el-became-god] }
+- { period: return-and-second-temple, led: "The empire of Persia rules and chooses the governors. Judah has no king, so the high priest, who leads the Temple, becomes very important.", stories: [] }
+- { period: hellenistic, led: "Greek kings rule at first. Then a family of Jewish priests, the Maccabees, wins power. They become high priests, and later kings as well.", stories: [the-hammer, the-roman-handshake] }
+- { period: roman, led: "Rome rules, first through King Herod and his sons, and later mostly through its own governors. Priests run the Temple until the Romans burn it in 70 CE.", stories: [the-temple-falls] }

@@ -46,6 +46,14 @@ describe("one line of stories, Creation to 70 CE", () => {
     render(<StoryPath groups={storyLine(data.torah, data.kb)} />);
     expect(screen.getByRole("link", { name: /The Temple Falls/ }).getAttribute("href")).toBe("/stories/the-temple-falls");
   });
+
+  it("says who was in charge in every period, even one with no story, and goes on to the rabbis", () => {
+    const { container } = render(<StoryPath groups={storyLine(data.torah, data.kb)} />);
+    for (const p of data.torah.later) expect(container.querySelector(`[id="${p.period}"]`)?.textContent, p.period).toContain(p.led);
+    expect(container.querySelector("#return-and-second-temple")!.querySelector("ol")).toBeNull();
+    expect(screen.getByRole("link", { name: "Meet the rabbis" }).getAttribute("href")).toBe("/rabbis#part-temple");
+    expect(data.torah.rabbis!.flatMap((r) => r.go).map((g) => g.href)).toContain("/stories#judges");
+  });
 });
 
 describe("periods keep everything the old era, timeline and map pages had", () => {

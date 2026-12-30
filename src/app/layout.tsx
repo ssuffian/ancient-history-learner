@@ -4,6 +4,9 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SearchPalette } from "@/components/SearchPalette";
 import { GlossaryProvider } from "@/components/torah/Words";
+import { buildEntries } from "@/lib/find/build";
+import { withPages } from "@/lib/find/word-pages";
+import { getGraph, getKB } from "@/lib/kb";
 import { loadTorah } from "@/lib/torah/load";
 
 const geistSans = Geist({
@@ -37,12 +40,20 @@ export const metadata: Metadata = {
   description: "Who, what and when in the Torah and after: the stories, the family, the places, and how other traditions tell it.",
 };
 
+async function findWords() {
+  const [torah, kb, graph] = await Promise.all([loadTorah(), getKB(), getGraph()]);
+  return withPages(torah.glossary, buildEntries(torah, kb, graph));
+}
+/** The same for every page, so a build works it out once. */
+let built: ReturnType<typeof findWords> | undefined;
+const glossaryWords = () => (process.env.NODE_ENV === "production" ? (built ??= findWords()) : findWords());
+
 export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const { glossary } = await loadTorah();
+  const words = await glossaryWords();
   return (
     <html
       lang="en"
@@ -51,7 +62,7 @@ export default async function RootLayout({
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <SiteHeader />
         <SearchPalette />
-        <GlossaryProvider words={glossary}><div className="flex-1">{children}</div></GlossaryProvider>
+        <GlossaryProvider words={words}><div className="flex-1">{children}</div></GlossaryProvider>
       </body>
     </html>
   );

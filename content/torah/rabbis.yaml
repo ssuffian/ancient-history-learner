@@ -28,6 +28,7 @@
   line: "The leaders after Joshua, and then the prophets, such as Samuel, Isaiah and Jeremiah."
   text: "Pirkei Avot passes over the whole time of the judges and the kings in a few words, and it gives no names. The Bible does say that some elders lived on after Joshua and remembered what God had done. The list also leaves out the priests, although the Bible makes them teachers of the law."
   cites: ["mishnah|Avot 1:1", "josh|Josh 24:31", "lev|Lev 10:8-11"]
+  go: [{ label: "Who was in charge in those years: judges, kings and priests", href: "/stories#judges" }]
 - id: great-assembly
   name: The Great Assembly
   also: [men of the great assembly, anshei knesset hagedolah]
@@ -99,7 +100,7 @@
   basis: bible
   when: The first century CE. He died about 80 to 90 CE
   line: "The teacher who started again after the Romans burned the Temple in 70 CE."
-  text: "The Talmud says that his students carried him out of Jerusalem in a coffin while the Romans surrounded it. He asked the Roman general for one thing: the town of Yavneh, near the coast, and its teachers. There the rabbis learned to live as Jews without a Temple. The Talmud calls him the youngest of Hillel’s eighty students. He would have been very old by then, so some of this may be legend."
+  text: "The Talmud says that his students carried him out of Jerusalem in a coffin while the Romans surrounded it. He asked the Roman general to spare the town of Yavneh, near the coast, and its teachers. There the rabbis learned to live as Jews without a Temple. The Talmud calls him the youngest of Hillel’s eighty students. He would have been very old by then, so some of this may be legend."
   cites: ["mishnah|Avot 2:8", "talmud-bavli|Sukkah 28a:5", "talmud-bavli|Gittin 56a:15-18", "talmud-bavli|Gittin 56b:1-6"]
   go: [{ label: "The story of the Temple’s fall", href: "/stories/the-temple-falls" }]
 - id: eliezer-and-joshua

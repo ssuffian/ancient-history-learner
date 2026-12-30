@@ -6,7 +6,7 @@ import type { EntityRef } from "../projections/types";
 import type { Torah, TorahPlace, TorahStory } from "./schema";
 
 export interface LineStop { id: string; order: number; title: string; line: string; reference?: string; ready: boolean }
-export interface LineGroup { id: string; label: string; note?: string; stories: LineStop[] }
+export interface LineGroup { id: string; label: string; note?: string; /** Who was in charge. */ led?: string; stories: LineStop[] }
 
 /** `later` stories are listed under their period, in later.yaml. */
 const TORAH_GROUPS: Record<Exclude<TorahStory["group"], "later">, string> = {
@@ -26,12 +26,13 @@ export function storyLine(torah: Torah, kb: KnowledgeBase): LineGroup[] {
     })),
   }));
   let order = torah.stories.filter((s) => s.group !== "later").length;
-  const later = torah.later.map(({ period, stories }) => {
+  const later = torah.later.map(({ period, led, stories }) => {
     const { era } = kb.eras.get(period)!;
     return {
       id: period,
       label: era.title,
       note: years(era.from, era.to),
+      led,
       stories: stories.map((id) => {
         const told = torah.stories.find((s) => s.id === id);
         if (told) return { id, order: ++order, title: told.title, line: told.line, reference: told.reference, ready: true };

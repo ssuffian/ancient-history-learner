@@ -181,6 +181,8 @@ export type TorahStory = z.infer<typeof TorahStory>;
 /** One period after Moses: which stories belong to it, in reading order. */
 export const LaterPeriod = z.object({
   period: z.string(),
+  /** Who was in charge, for a reader of the Stories page. */
+  led: z.string(),
   stories: z.array(z.string()),
   places: z.array(z.string()).default([]),
 });
@@ -222,8 +224,12 @@ export const Work = z.object({
 export type Work = z.infer<typeof Work>;
 
 /** A word readers can tap. `match` lists the spellings to look for; the term itself if left out. */
-export const Word = z.object({ term: z.string(), match: z.array(z.string()).optional(), hebrew: z.string().optional(), text: z.string() });
-export type Word = z.infer<typeof Word>;
+export const Word = z.object({ term: z.string(), match: z.array(z.string()).optional(), hebrew: z.string().optional(), text: z.string(),
+  /** Where to read more. Only needed when no page has the word's own name: see word-pages.ts. */
+  page: z.string().startsWith("/").optional(),
+});
+/** `more`: the page to go on to, by name. */
+export type Word = z.infer<typeof Word> & { more?: { label: string; href: string } };
 
 /** When a book was probably written, for stories that only have a card. */
 export const Book = z.object({

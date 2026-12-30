@@ -5,6 +5,9 @@ import { AccountMore } from "@/components/torah/AccountMore";
 import { Scenes } from "@/components/torah/Scenes";
 import { GlossaryProvider, Words } from "@/components/torah/Words";
 import { StoryTimeline } from "@/components/torah/StoryTimeline";
+import { buildEntries } from "@/lib/find/build";
+import { withPages } from "@/lib/find/word-pages";
+import { getGraph } from "@/lib/kb";
 import { splitWords } from "@/lib/torah/glossary";
 import { lintTorah } from "@/lib/torah/lint";
 import { torahPageData } from "@/lib/torah/page-data";
@@ -80,5 +83,31 @@ describe("Hebrew words", () => {
   it("are marked as Hebrew", () => {
     render(<p><Words text="The word, tevah (תֵּבָה), means a box." /></p>);
     expect(screen.getByText("תֵּבָה").getAttribute("lang")).toBe("he");
+  });
+});
+
+describe("where a glossary word leads", () => {
+  const words = async () => withPages(data.torah.glossary, buildEntries(data.torah, data.kb, await getGraph()));
+
+  it("goes on to the page about it", async () => {
+    render(<GlossaryProvider words={await words()}><p><Words text="At Hanukkah, no pitch." /></p></GlossaryProvider>);
+    fireEvent.click(screen.getByRole("button", { name: "Hanukkah" }));
+    expect(screen.getByRole("link", { name: "Read more: Hanukkah" }).getAttribute("href")).toBe("/holidays/hanukkah");
+    fireEvent.click(screen.getByRole("button", { name: "Close" }));
+    fireEvent.click(screen.getByRole("button", { name: "pitch" }));
+    expect(screen.queryByRole("link", { name: /Read more/ })).toBeNull();
+  });
+
+  it("gives every holiday its page, and does not mix up shared names", async () => {
+    const more = new Map((await words()).map((w) => [w.term, w.more?.href]));
+    for (const h of data.torah.holidays) if (more.has(h.name)) expect(more.get(h.name), h.name).toBe(`/holidays/${h.id}`);
+    // The land, not Noah’s grandson; the rabbi, not Moses’ son; the city, not Abraham’s brother.
+    expect(more.get("Canaan")).toBe("/peoples/canaanites");
+    expect(more.get("Eliezer")).toBe("/rabbis#eliezer-and-joshua");
+    expect(more.get("Haran")).toBeUndefined();
+  });
+
+  it("refuses a page that does not exist", () => {
+    expect(() => withPages([{ term: "X", text: "x", page: "/stories/nowhere" }], [])).toThrow(/nowhere/);
   });
 });

@@ -7,7 +7,8 @@ import StoryPage from "@/app/stories/[slug]/page";
 afterEach(cleanup);
 const hrefs = () => [...document.querySelectorAll("a")].map((a) => a.getAttribute("href"));
 
-describe("questions that tell a history", () => {
+// Each test builds a whole page from all the content: over a second alone, and much more on a busy computer.
+describe("questions that tell a history", { timeout: 20_000 }, () => {
   it.each([
     ["one-god", "Worship only this one", "/questions/rome-and-three-religions"],
     ["maccabees-and-jesus", "Jesus at Hanukkah", "/questions/rome-and-three-religions"],

@@ -122,8 +122,8 @@ asks:
   - q: Does the Torah say this was the day?
     text: No. It calls Shavuot a harvest festival and never links it to Sinai. The rabbis worked out the date. The Book of Jubilees links it to Noah’s covenant after the flood.
     cites: [jubilees|6:17-18]
-tells: ["Moses at Mount Sinai","Ruth and Naomi"]
-stories: ["sinai-and-the-calf"]
+tells: ["sinai-and-the-calf","Ruth and Naomi"]
+stories: []
 portions:
   - yitro
   - emor

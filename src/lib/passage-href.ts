@@ -8,8 +8,6 @@ const EBIBLE: Record<string, string> = {
   hosea: "HOS", amos: "AMO", jonah: "JON", micah: "MIC", nah: "NAM", hab: "HAB", zeph: "ZEP", hag: "HAG", joel: "JOL", obad: "OBA", zech: "ZEC", mal: "MAL",
   sirach: "SIR", wisdom: "WIS", "1-maccabees": "1MA", "2-maccabees": "2MA",
   matthew: "MAT", mark: "MRK", luke: "LUK", john: "JHN", acts: "ACT", romans: "ROM", "1corinthians": "1CO", "2corinthians": "2CO", "1timothy": "1TI", "1john": "1JN", galatians: "GAL",
-  sirach: "SIR", "wisdom-of-solomon": "WIS", "1-maccabees": "1MA", "2-maccabees": "2MA",
-  matthew: "MAT", mark: "MRK", luke: "LUK", john: "JHN", acts: "ACT", romans: "ROM", "1corinthians": "1CO", "2corinthians": "2CO", galatians: "GAL",
   philippians: "PHP", colossians: "COL", hebrews: "HEB", james: "JAS", "1peter": "1PE", "2peter": "2PE", jude: "JUD", revelation: "REV",
 };
 

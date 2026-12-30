@@ -28,7 +28,6 @@ export const NEW_TESTAMENT: Record<string, string> = {
   sirach: "Sirach",
   "2-maccabees": "2 Maccabees", philippians: "Philippians", colossians: "Colossians",
   "2corinthians": "2 Corinthians", "1timothy": "1 Timothy", "1john": "1 John", wisdom: "Wisdom",
-  "2corinthians": "2 Corinthians", "wisdom-of-solomon": "Wisdom of Solomon",
 };
 const TALMUD = "talmud-bavli";
 
@@ -206,7 +205,7 @@ const SHORT: Record<string, string> = {
   egeria: "Egeria, Pilgrimage:", "clement-stromata": "Clement of Alexandria, Stromata", livy: "Livy, History of Rome",
   muslim: "Sahih Muslim", "spinoza-1670": "Spinoza, Theologico-Political Treatise,", "driver-1895": "Driver, Deuteronomy,",
   "two-brothers": "The Tale of Two Brothers", "famine-stela": "Famine Stela", "tertullian-jews": "Tertullian, Against the Jews", "rashbam": "Rashbam",
-  "epistle-of-barnabas": "Epistle of Barnabas", egeria: "Egeria’s journey,", "deir-alla-inscription": "Deir Alla inscription,", ramban: "Nachmanides on", "kubban-stela": "Kubban Stela,",
+  "epistle-of-barnabas": "Epistle of Barnabas", "deir-alla-inscription": "Deir Alla inscription,", "kubban-stela": "Kubban Stela,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

@@ -129,39 +129,37 @@
   also: [giving of the torah, mount sinai, moses gets the ten commandments, tablets of the law, two tablets, thou shalt not]
   text: "In the third month after leaving Egypt, Israel camps at a mountain in the desert. There is thunder, fire and the sound of a horn. God speaks the Ten Commandments, and Moses climbs up for the stone tablets. Nobody knows today which mountain it was."
   cites: ["exod|Exod 19:16-20", "exod|Exod 20:1-17"]
-  tells: sinai-and-the-calf
-  when: { group: wilderness, set: { from: -1313, to: -1313, label: "Year 2448 from Adam, fifty days after leaving Egypt" }, wrote: torah }
+  stories: [sinai-and-the-calf]
 - term: The Golden Calf
   kind: story
   also: [golden calf, worshipping idols, moses breaks the tablets, broken tablets]
   text: "Moses is on the mountain for forty days. The people are afraid that he is gone, and ask his brother Aaron for a god they can see. Aaron melts their gold earrings into a calf. Moses comes down, sees the dancing, and smashes the stone tablets. Later God gives him a second set."
   cites: ["exod|Exod 32:1-6", "exod|Exod 32:15-20", "exod|Exod 34:1"]
-  tells: sinai-and-the-calf
-  when: { group: wilderness, set: { from: -1313, to: -1313, label: "Year 2448 from Adam, weeks after Sinai" }, wrote: torah }
+  stories: [sinai-and-the-calf]
 - term: The twelve spies
   kind: story
   also: [spies, 12 spies, forty years in the desert, forty years in the wilderness, 40 years in the desert, land of milk and honey, milk and honey, caleb]
   text: "Moses sends twelve men to look at the promised land. They carry back a bunch of grapes so big that two men must hold it. The land is good, they say, but its people are giants. Only Joshua and Caleb want to go on. The people refuse, and have to stay in the desert for forty years."
   cites: ["num|Num 13:23-33", "num|Num 14:30-34"]
-  tells: the-wilderness
-  when: { group: wilderness, set: { from: -1312, to: -1312, label: "Year 2449 from Adam" }, wrote: torah }
+  stories: [the-wilderness]
 - term: Korah
   kind: story
   also: [korach, the earth swallowed them, rebellion of korah]
   text: "A cousin of Moses who leads a revolt in the desert. Everyone in Israel is holy, he says, so why should you be in charge? The ground opens and swallows the leaders. The rabbis used him as the example of an argument made for power, and not for truth."
   cites: ["num|Num 16:1-3", "num|Num 16:28-33", "mishnah|Avot 5:17"]
+  stories: [the-wilderness]
 - term: Balaam’s donkey
   kind: story
   also: [talking donkey, balaams ass, donkey that talks, balak, mah tovu]
   text: "The king of Moab, east of the Dead Sea, hires a prophet named Balaam to curse Israel. On the way his donkey sees an angel and stops. He beats her, and she speaks: what have I done to you? When Balaam opens his mouth, only blessings come out. A text about a seer with this name was found on a wall in Jordan."
   cites: ["num|Num 22:21-33", "num|Num 24:5-9", "wikipedia|Deir Alla Inscription"]
-  tells: the-wilderness
-  when: { group: wilderness, set: { from: -1274, to: -1273, label: "Near year 2488 from Adam" }, wrote: torah }
+  stories: [the-wilderness]
 - term: The bronze serpent
   kind: story
   also: [snake on a pole, brazen serpent, nehushtan, copper snake]
   text: "Snakes bite the people in the desert. God tells Moses to put a bronze snake on a pole, and whoever looks at it lives. Centuries later King Hezekiah breaks it up, because people are burning incense to it."
   cites: ["num|Num 21:6-9", "2kgs|2 Kgs 18:4"]
+  stories: [the-wilderness]
 - term: The death of Moses
   kind: story
   also: [moses dies, moses never enters the promised land, why moses could not enter, moses hits the rock, water from the rock, mount nebo view]

@@ -355,6 +355,5 @@
 - { term: "Kadesh", match: ["Kadesh"], text: "A desert oasis south of the land of Israel, where the people camp for much of the forty years." }
 - { term: "Nehushtan", match: ["Nehushtan"], text: "The name of the bronze snake that stood in Jerusalem until King Hezekiah broke it." }
 - { term: "Baal of Peor", match: ["Baal of Peor", "Baal Peor"], text: "A god worshipped in Moab, east of the Jordan River. Peor is the name of a mountain there." }
-- { term: "Nachmanides", match: ["Nachmanides"], text: "A rabbi in Spain who wrote a famous set of notes on the Torah. He died in 1270 CE. He is also called Ramban." }
 - { term: "Jerome", match: ["Jerome"], text: "The Christian scholar who translated the Hebrew Bible into Latin, around 400 CE." }
 - { term: "Egeria", match: ["Egeria"], text: "A Christian woman who visited the holy places in the 380s CE and wrote about them." }

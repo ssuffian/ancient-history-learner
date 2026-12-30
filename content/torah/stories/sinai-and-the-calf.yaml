@@ -91,7 +91,7 @@ cast:
       - { title: "The Talmud", from: 200, to: 600, when: "About 200–600 CE", text: "God holds the mountain over the people like a tub.", cites: ["talmud-bavli|Shabbat 88a:5"] }
       - { title: "Exodus Rabbah", from: 900, to: 1100, when: "Put together about 900–1100 CE", guess: true, text: "Moses defends the people like a clever lawyer.", cites: ["exodus-rabbah|43:7"] }
       - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "Aaron is only trying to win time.", cites: ["rashi|Exodus 32:5"] }
-      - { title: "Nachmanides", from: 1194, to: 1270, when: "1194–1270 CE", text: "The people did not want a new god. They wanted a new Moses.", cites: ["ramban|Exodus 32:1"] }
+      - { title: "Nachmanides", from: 1194, to: 1270, when: "1194–1270 CE", text: "The people did not want a new god. They wanted a new Moses.", cites: ["nachmanides|Exodus 32:1"] }
   - id: quran
     voice: islamic
     name: "The Qur’an and its readers"
@@ -258,7 +258,7 @@ debates:
   - question: "Did they think that the calf was a god?"
     short: "The text calls it a god. But Aaron says that the feast is for the LORD."
     sides:
-      - { voice: jewish, teller: rabbis, title: "They wanted another Moses", text: "Nachmanides says that nobody could think a calf made that morning had brought them out of Egypt. They wanted something to lead them on the road, now that Moses was gone.", cites: ["ramban|Exodus 32:1"] }
+      - { voice: jewish, teller: rabbis, title: "They wanted another Moses", text: "Nachmanides says that nobody could think a calf made that morning had brought them out of Egypt. They wanted something to lead them on the road, now that Moses was gone.", cites: ["nachmanides|Exodus 32:1"] }
       - { voice: scholars, teller: scholars, title: "It was a seat for the LORD", text: "Gods of the region were often shown standing on a bull. The people may have meant to worship Israel’s God, in a way that others found shocking.", cites: ["exod|Exod 32:5", "wikipedia|Golden calf"] }
       - { voice: christian, teller: first-christians, title: "It was an idol", text: "In Acts Stephen says that they “brought a sacrifice to the idol,” and that in their hearts they had gone back to Egypt.", cites: ["acts|Acts 7:39-41"] }
   - question: "Did the covenant end here?"

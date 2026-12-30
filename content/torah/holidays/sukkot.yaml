@@ -110,7 +110,7 @@ asks:
   - q: Were there huts in the desert?
     text: In the Exodus story the people live in tents. Two early rabbis, Akiva and Eliezer, disagreed. One said they were real huts, and the other said they were the clouds of glory that protected Israel.
     cites: [lev|Lev 23:42-43, talmud-bavli|Sukkah 11b]
-tells: ["The twelve spies"]
+tells: ["the-wilderness"]
 stories: ["out-of-egypt"]
 portions:
   - emor

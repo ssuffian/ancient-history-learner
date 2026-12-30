@@ -823,23 +823,15 @@ about:
     about: "A book of argument by Tertullian, a Christian writer in North Africa, about 200 CE. It reads people in the Hebrew Bible as signs of Christ."
   "rashbam":
     about: "Notes on the Torah by Samuel ben Meir, a rabbi in France in the 1100s and a grandson of Rashi. He looks for the plain meaning."
-  "2corinthians":
-    about: "An early Christian letter by Paul to the church in Corinth, in Greece. Written in the 50s CE."
   "epistle-of-barnabas":
     about: "A Christian letter from between about 70 and 135 CE. It carries the name of Paul’s friend Barnabas, but nobody knows who wrote it. It is not in the Bible."
-  "egeria":
-    about: "A letter by a Christian woman about her journey to the holy places, in the 380s CE. The beginning and the end are lost."
   "deir-alla-inscription":
     about: "Writing in ink on a plastered wall, from about 800 BCE, found in Jordan in 1967. It tells of a vision of Balaam, son of Beor."
-  "ramban":
-    about: "Notes on the Torah by Moses ben Nahman, a rabbi in Spain who died in 1270 CE. He is also called Nachmanides, or Ramban."
   "egyptian-hittite-treaty":
     about: "A peace treaty from about 1259 BCE between Ramesses II of Egypt and the king of the Hittites, in today’s Turkey. Copies survive from both sides."
 
   "kubban-stela":
     about: "Words cut in stone for King Ramesses II of Egypt, in the 1200s BCE, about a well he had dug in the desert."
-  "wisdom-of-solomon":
-    about: "A Jewish book in Greek, probably written in Egypt between about 50 BCE and 50 CE. It is in Catholic and Orthodox Bibles."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -6769,13 +6761,13 @@ passages:
     link: "https://www.sefaria.org/Jerusalem_Talmud_Sanhedrin.9.7.4"
     lines:
       - { text: "It was stated: not with the agreement of the Sages. Would Phineas act against the Sages? Rebbi Jehudah bar Pazi said, they wanted to excommunicate him had not the Holy Spirit jumped on him and declared that an eternal covenant of priesthood shall be for him and his descendants after him." }
-  "ramban|Exodus 32:1":
+  "nachmanides|Exodus 32:1":
     edition: "Translation: Charles B. Chavel, 1971–1976 (CC-BY), from Sefaria. A short extract."
     link: "https://www.sefaria.org/Ramban_on_Exodus.32.1"
     lines:
       - { n: "32:1", text: "Instead, they wanted another Moses, saying: “Moses, the man who showed us the way from Egypt until now, … he is now lost to us; let us make ourselves another Moses who will show us the way at the commandment of the Eternal by his hand.”" }
       - { text: "For as soon as the people saw Moses, they immediately left the calf and rejected it, and they allowed him to burn it and scatter its powder upon the water, and no one quarrelled with him at all." }
-  "ramban|Numbers 20:8":
+  "nachmanides|Numbers 20:8":
     edition: "Translation: Charles B. Chavel, 1971–1976 (CC-BY), from Sefaria. A short extract."
     link: "https://www.sefaria.org/Ramban_on_Numbers.20.8"
     lines:

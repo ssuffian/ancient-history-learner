@@ -319,3 +319,9 @@
 - { term: "Strabo", match: ["Strabo"], text: "A Greek writer at about the time of Jesus, who described the lands of the world." }
 - { term: "Cicero", match: ["Cicero"], text: "A famous Roman lawyer and politician, who died in 43 BCE." }
 - { term: "Antipater", match: ["Antipater"], text: "A rich man from Idumea, south of Judea. He helped Hyrcanus and the Romans, and was the father of King Herod." }
+- { term: "Yusuf", match: ["Yusuf"], text: "Joseph’s name in the Qur’an, where he is a prophet." }
+- { term: "Potiphar", match: ["Potiphar"], text: "The Egyptian officer who buys Joseph as a slave." }
+- { term: "Justin", match: ["Justin"], text: "A Christian teacher in Rome, killed for his faith about 165 CE. He wrote down a long debate with a Jew named Trypho." }
+- { term: "Augustine", match: ["Augustine"], text: "A bishop in North Africa, who died in 430 CE. Few writers have shaped Western Christianity more." }
+- { term: "Nachmanides", match: ["Nachmanides"], text: "A rabbi in Spain in the 1200s, who wrote notes on the whole Torah." }
+- { term: "Seir", match: ["Seir"], text: "The hill country southeast of the Dead Sea, where Esau’s people lived." }

@@ -500,3 +500,29 @@
     - "A history of Rome in eighty books, written in Greek. It begins with the city’s legends and ends in Dio’s own lifetime."
     - "Many of the books are lost. For the siege of Jerusalem we have only a shorter version, made about eight hundred years later."
   cites: ["cassius-dio|65.7"]
+- id: two-brothers
+  name: "The Tale of Two Brothers"
+  who: "An Egyptian story, written down by a scribe"
+  when: "About 1190 BCE"
+  neighbor: "egyptians"
+  about:
+    - "A papyrus from the reign of King Seti II, now in the British Museum. It begins on a farm and ends with a king."
+    - "In the first part a woman wants her husband’s young brother, and lies about him when he refuses."
+  cites: ["two-brothers|the false accusation", "wikipedia|Tale of Two Brothers"]
+- id: famine-stela
+  name: "The Famine Stela"
+  who: "Probably priests of the Egyptian god Khnum"
+  when: "About 205–180 BCE"
+  neighbor: "egyptians"
+  about:
+    - "A text cut into a large rock on Sehel, an island in the Nile near Aswan."
+    - "It says that King Djoser, long before, gave the land around to the god’s temple, after seven years of famine."
+  cites: ["famine-stela|the seven years", "wikipedia|Famine Stela"]
+- id: joseph-aseneth
+  name: "Joseph and Aseneth"
+  who: "Unknown. Many scholars think of a Jew in Egypt"
+  when: "Between about 200 BCE and 200 CE"
+  about:
+    - "A story in Greek about Joseph and the Egyptian priest’s daughter whom he marries in Genesis."
+    - "The oldest copy that we have is a translation into Syriac, made about 550 CE. Christians kept the book alive."
+  cites: ["wikipedia|Joseph and Aseneth"]

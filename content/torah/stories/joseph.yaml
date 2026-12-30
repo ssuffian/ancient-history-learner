@@ -1,0 +1,658 @@
+id: joseph
+title: Joseph in Egypt
+order: 10
+group: family
+status: ready
+reference: Genesis 37–50
+line: "The brother they sold saves them all from hunger, and the family moves to Egypt."
+who:
+  - { person: joseph, name: Joseph, role: "Jacob’s eleventh son, and his favorite. He dreams, and can say what dreams mean." }
+  - { person: jacob, name: Jacob, role: "The father of twelve sons and a daughter. He is also called Israel." }
+  - { person: judah, name: Judah, role: "Leah’s fourth son. He has the idea to sell Joseph. Later he offers to be a slave in his brother’s place." }
+  - { person: reuben, name: Reuben, role: "The eldest son, who means to save Joseph and comes back too late." }
+  - { person: benjamin, name: Benjamin, role: "The youngest, and the only other son of Joseph’s mother Rachel." }
+  - { person: tamar, name: Tamar, role: "Judah’s daughter-in-law, who is left a widow with no child." }
+  - { name: Potiphar and his wife, role: "An officer of Pharaoh, the king of Egypt, and the woman who accuses Joseph. Genesis does not give her a name." }
+  - { person: asenath, name: Asenath, role: "The daughter of an Egyptian priest, and Joseph’s wife." }
+places: [hebron, dothan, shechem, beni-hasan, heliopolis, sehel, goshen, avaris]
+torahTime:
+  label: Years 2216 to 2309 from Adam
+  year: 2216
+  basis: stated
+  text: "Joseph is seventeen when he is sold, and thirty when he stands before Pharaoh, the king of Egypt. Nine years later his father comes to Egypt, aged 130. Counting from Adam, that puts the sale in the year 2216 and the move in 2238. Joseph dies at 110."
+  cites: ["gen|Gen 37:2", "gen|Gen 41:46", "gen|Gen 45:6", "gen|Gen 47:9", "gen|Gen 50:26"]
+history:
+  status: setting
+  label: No Egyptian record of Joseph
+  text: "No Egyptian text or tomb names him. People from Canaan did live in Egypt, as slaves and as officials, and for about a century some of them ruled the north. So the setting is real. Some scholars see old memories in the story. Others think that it was made up much later by a gifted Jewish writer."
+  cites: [kitchen-2003, hoffmeier-1996, finkelstein-silberman-2001, "wikipedia|Joseph (Genesis)"]
+written:
+  label: Probably between about 900 and 400 BCE
+  short: "It is the longest single story in Genesis, and reads almost like a short novel. Scholars argue about whether one person wrote it, or whether two older versions were joined."
+  settings:
+    - { voice: scholars, title: "Two kingdoms, two brothers (about 900–720 BCE)", text: "The northern kingdom’s chief tribes were called after Joseph’s sons. The southern kingdom was Judah. A story in which Joseph rules and Judah speaks for the brothers would interest both.", cites: ["1kgs|1 Kgs 12:25-29", friedman-1987] }
+    - { voice: scholars, title: "Jews living abroad (after about 539 BCE)", text: "Joseph does well at a foreign court without giving up his God. So do Daniel and Esther, in books from the time when many Jews lived abroad. Some scholars date his story to the same centuries.", cites: ["wikipedia|Joseph (Genesis)", "dan|Dan 2:46-49"] }
+    - { voice: jewish, title: "With Moses (about 1300 BCE)", text: "In Jewish tradition Moses wrote it, a few generations after Joseph’s death.", cites: ["talmud-bavli|Bava Batra 14b"] }
+  clues:
+    - { title: Who sold him is told two ways, text: "Genesis 37 says that the buyers were Ishmaelites, and also that they were Midianites. Reuben tries to save Joseph, and so does Judah, and neither seems to know about the other.", cites: ["gen|Gen 37:21-28", "gen|Gen 37:36", "gen|Gen 39:1"] }
+    - { title: Names from a later Egypt, text: "Some scholars think that the type of Egyptian name given to Joseph and his father-in-law was not common before about 1000 BCE. If so, whoever wrote the names down lived after that.", cites: ["wikipedia|Zaphnath-Paaneah"] }
+    - { title: A chapter that does not belong, text: "Joseph is sold, and then the story leaves him for a whole chapter about Judah and Tamar. The end of chapter 37 is repeated when he comes back.", cites: ["gen|Gen 37:36", "gen|Gen 38:1", "gen|Gen 39:1"] }
+  caution: "A late writer can know old stories, and an old story can be given new names. None of these clues dates the whole of it."
+meanwhile:
+  - { who: Egypt, text: "Papyri list people with names like those in the Bible who worked in Egyptian houses in the 1700s BCE. From about 1650 BCE kings from the east, the Hyksos, ruled the north from a city called Avaris.", cites: ["wikipedia|Papyrus Brooklyn 35.1446", "wikipedia|Hyksos"] }
+  - { who: Babylon, text: "In the laws of King Hammurabi, from about 1750 BCE, a slave’s death is paid for with a third of a mina of silver. That is twenty shekels.", cites: ["hammurabi-laws|252"] }
+timeline:
+  line: "Joseph is set in an Egypt of long ago, whose kings are not named. The story as we read it took shape centuries later. It went on being told, by Jews, Christians and Muslims."
+  band: { from: -900, to: -400, label: Genesis 37–50 is probably being written }
+  set:
+    - { title: "The Bible’s own count", from: -1545, to: -1523, when: "About 1545–1523 BCE", voice: torah, text: "Years 2216 to 2238 on the traditional count, from the sale to the move.", cites: ["gen|Gen 41:46", "gen|Gen 47:9"] }
+    - { title: "When Canaanites ruled the north of Egypt", from: -1650, to: -1550, when: "About 1650–1550 BCE", voice: scholars, guess: true, text: "Some readers have put Joseph here, under kings from his own part of the world. It is a guess.", cites: ["wikipedia|Hyksos"] }
+  written:
+    - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition it is one of the parts of the Torah that Moses wrote down.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "Two versions, or one story", from: -900, to: -400, when: "Between about 900 and 400 BCE", voice: scholars, guess: true, text: "Some see an older southern and an older northern version. Others see a single author, as late as the time of the Persian kings.", cites: [friedman-1987, "wikipedia|Joseph (Genesis)"] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Egypt and Babylon"
+    when: "About 1890–180 BCE"
+    line: "Egypt never mentions Joseph. But it has a painting, a folk tale and a carved rock that readers often set beside his story."
+    works: [two-brothers, famine-stela, hammurabi-laws]
+    entries:
+      - { title: "The painting at Beni Hasan", from: -1892, to: -1888, when: "About 1890 BCE", text: "Traders from the east arrive in Egypt, in clothes with bright patterns.", cites: ["wikipedia|Khnumhotep II"] }
+      - { title: "The Tale of Two Brothers", from: -1200, to: -1190, when: "About 1200–1190 BCE", works: [two-brothers], text: "A good young man is falsely accused by a married woman.", cites: ["two-brothers|the false accusation"] }
+      - { title: "The Famine Stela", from: -205, to: -180, when: "About 205–180 BCE", works: [famine-stela], text: "A rock near Aswan tells of seven years without a proper flood.", cites: ["famine-stela|the seven years"] }
+  - id: early-jewish
+    voice: jewish
+    name: "Jubilees, Josephus and “Joseph and Aseneth”"
+    when: "About 150 BCE–200 CE"
+    line: "Early Jewish retellings. They fill in what Joseph felt, what the brothers said, and how he could marry a priest’s daughter."
+    works: [jubilees, josephus, joseph-aseneth]
+    entries:
+      - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: [jubilees], text: "The day of the bloody coat becomes a day of fasting.", cites: ["jubilees|34:18-19"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "He gives the brothers long speeches, and makes Joseph a model governor.", cites: ["josephus-antiquities|2.6.8"] }
+      - { title: "Joseph and Aseneth", from: -100, to: 200, when: "Between about 200 BCE and 200 CE", guess: true, works: [joseph-aseneth], text: "A love story in Greek about his Egyptian bride.", cites: ["wikipedia|Joseph and Aseneth"] }
+  - id: christian
+    voice: christian
+    name: "The New Testament and later Christians"
+    when: "About 80–1560 CE"
+    line: "For them Joseph is a picture of Jesus: loved by his father, sold for silver, and raised up to save the people who sold him."
+    entries:
+      - { title: "Acts and Matthew", from: 80, to: 100, when: "About 80–100 CE", text: "Stephen retells the story just before he is killed. Matthew puts Tamar among the ancestors of Jesus.", cites: ["acts|Acts 7:9-16", "matthew|Matt 1:3"] }
+      - { title: "Tertullian", from: 195, to: 210, when: "About 200 CE", text: "A Christian writer in Carthage, in North Africa, calls Joseph a figure of Christ.", cites: ["tertullian-jews|10"] }
+      - { title: "John Calvin", from: 1554, to: 1554, when: "1554 CE", text: "The Protestant reformer sees in Joseph “a lively image of Christ.”", cites: ["wikipedia|Joseph (Genesis)"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1300 CE"
+    line: "The Talmud, the comments on Genesis called midrash, and later writers such as Rashi and Nachmanides. They do not hide the family’s faults, Joseph’s included."
+    entries:
+      - { title: "Genesis Rabbah", from: 400, to: 500, when: "About 400–500 CE", text: "Never treat one child differently from the others.", cites: ["genesis-rabbah|84:8"] }
+      - { title: "The Talmud", from: 450, to: 600, when: "About 500–600 CE", text: "He sees his father’s face at the window.", cites: ["talmud-bavli|Sotah 36b:11-13"] }
+      - { title: "Nachmanides", from: 1194, to: 1270, when: "1194–1270 CE", text: "He asks why Joseph never wrote home.", cites: ["nachmanides|on Genesis 42:9"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an and its readers"
+    when: "About 610–1500 CE"
+    line: "One whole chapter of the Qur’an, the twelfth, tells of the prophet Yusuf from beginning to end. It calls itself “the best of narratives.” Scholars such as al-Tabari and Ibn Kathir explain it."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "It is the longest story in the Qur’an told in one piece.", cites: ["quran|Q 12:3"] }
+      - { title: "Ibn Kathir", from: 1300, to: 1373, when: "Died 1373 CE", text: "He collects what earlier Muslims said about each verse.", cites: ["ibn-kathir|on Q 12:30"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They ask how the story was put together, and how much its writer knew about Egypt."
+scenes:
+  - title: The coat and the dreams
+    text: "Joseph is seventeen. His father Jacob loves him more than his other sons, and makes him a special coat. The brothers hate him and cannot speak a kind word to him. Then he tells them his dreams. In one, their bundles of grain bow down to his. In the other, the sun, the moon and eleven stars bow to him. His father scolds him, but does not forget it."
+    place: hebron
+    where: "Hebron, in the hills south of Jerusalem."
+    cites: ["gen|Gen 37:1-11"]
+    accounts:
+      - voice: neighbors
+        teller: neighbors
+        title: A painting of people from the east
+        place: beni-hasan
+        text: "On the wall of an Egyptian governor’s tomb at Beni Hasan is a painting from about 1890 BCE. Men, women and children arrive from the east with donkeys. Their clothes have bright woven patterns, unlike the Egyptians’ plain white. The writing calls them Aamu, a word for people from that side. It says that there were thirty-seven of them, and that they brought black eye-paint."
+        cites: ["wikipedia|Khnumhotep II"]
+        matters: "It is often printed beside this story. It is not Joseph’s family. It shows that such journeys were made, and what the travelers wore."
+      - voice: jewish
+        teller: early-jewish
+        title: His father is pleased
+        works: [josephus]
+        text: "Josephus, a Jewish historian writing for Romans in the first century, changes the father. Jacob does not scold the boy. He works out what the dream means, and is delighted. The sun and moon are Joseph’s father and mother, he says, and one day the whole family will honor him. The brothers understand it too. They pray that it will not come true."
+        cites: ["josephus-antiquities|2.2.2-4"]
+        matters: "Genesis lets us think that the dream may be a boy’s conceit. In Josephus everybody knows that it comes from God, and the brothers are angry anyway."
+      - voice: jewish
+        teller: rabbis
+        title: Never favor one child
+        text: "The rabbis blame the father. Nobody should treat one of his children differently, they say. Because of a coat that Jacob made for Joseph, his brothers hated him. The Talmud, their great book of teaching, adds up the cost. For a little fine wool, more than he gave the others, the whole family ended up in Egypt."
+        cites: ["genesis-rabbah|84:8", "talmud-bavli|Shabbat 10b:7"]
+        matters: "It is meant as advice to parents. It also says that slavery in Egypt began with a present."
+        more:
+          about: "what Joseph said about his brothers"
+          genesis: "“Joseph brought evil report of them unto their father.” Genesis does not say what he reported, or if it was true."
+          telling:
+            - "The rabbis say that he told their father three things. His brothers ate meat from living animals. They looked down on the servants’ sons and called them slaves. And they looked at the local girls."
+            - "He was punished for each, they say, in the same way. A goat was killed for his coat. He was sold as a slave himself. And his master’s wife looked at him."
+          cites: ["gen|Gen 37:2", "genesis-rabbah|84:7"]
+      - voice: islamic
+        teller: quran
+        title: Do not tell your brothers
+        text: "The Qur’an begins with the dream of the eleven stars, the sun and the moon. Joseph tells only his father. “Tell not thy brethren of thy vision,” says Jacob, or they will plot against you. He knows at once what it means: God has chosen his son, and will teach him to explain such things. There is no coat, and Joseph has not told tales."
+        cites: ["quran|Q 12:4-6"]
+        matters: "Here Joseph does nothing to earn his brothers’ hatred. Their father does love him more, and they resent it."
+      - voice: scholars
+        teller: scholars
+        title: What was the coat?
+        theory: A word nobody can translate for certain
+        text: "The Hebrew is ketonet passim (כְּתֹנֶת פַּסִּים). The first word means a long shirt. The second is a puzzle. The old Greek translation took it as “many-colored,” and so do many English Bibles. Others think that it means a robe that reached the hands and feet. In all the Bible one other person wears one: Tamar, a daughter of King David."
+        cites: ["gen|Gen 37:3", "2sam|2 Sam 13:18-19", "wikipedia|Coat of many colors"]
+        matters: "Her verse says that kings’ daughters dressed like that. So it was a prince’s robe, whatever its color, and no use for work."
+        more:
+          about: "the other torn robe"
+          genesis: "“He made him a coat of many colours.” His brothers later take it off him before they do anything else."
+          telling:
+            - "This Tamar lived long after Joseph, and is not the Tamar who marries into Judah’s family. Her own half-brother rapes her. She tears her robe and goes away crying."
+            - "So both times that the garment appears, someone is attacked by a brother, and the robe is ruined. Some scholars think that one story was told with the other in mind."
+          cites: ["gen|Gen 37:23", "2sam|2 Sam 13:18-19"]
+    brief:
+      - { teller: christian, text: "The New Testament begins with the jealousy. Joseph’s brothers were moved by it, says Stephen, the first Christian to be killed for his faith, and sold him.", cites: ["acts|Acts 7:9-16"] }
+  - title: The pit
+    text: "Jacob sends Joseph to see how his brothers are. They see him coming, and plan to kill him. Reuben persuades them to throw him into a dry pit instead, and means to rescue him. Judah says that they should sell him. He is sold for twenty pieces of silver, and taken to Egypt. The brothers dip his coat in goat’s blood and send it to their father. Jacob will not be comforted."
+    place: dothan
+    where: "Dothan, a town on the road north of Shechem."
+    cites: ["gen|Gen 37:12-36"]
+    accounts:
+      - voice: neighbors
+        teller: neighbors
+        title: The price of a slave
+        works: [hammurabi-laws]
+        text: "In Babylon’s laws from about 1750 BCE, if an ox kills a man’s slave the owner is paid a third of a mina of silver. That is twenty shekels, Joseph’s price. An Egyptian list from the 1700s BCE names some ninety-five servants of one household. Close to half have names from Canaan and nearby, and a few are like names in the Bible."
+        cites: ["hammurabi-laws|252", "wikipedia|Papyrus Brooklyn 35.1446"]
+        matters: "So a young man from Canaan could well be a slave in Egypt. But the price alone cannot date the story. The Torah still values a boy of his age at twenty shekels."
+      - voice: jewish
+        teller: early-jewish
+        title: The saddest day of the year
+        works: [jubilees]
+        text: "Jubilees, a Jewish retelling from about 150 BCE, gives the day. The coat reached Jacob on the tenth of the seventh month, and he mourned all night. That is why Israel must be sad on that date every year, and ask forgiveness with a young goat. It is the Day of Atonement, the holiest fast of the Jewish year."
+        cites: ["jubilees|34:13-17", "jubilees|34:18-19"]
+        matters: "The Torah gives no story for that day. Jubilees says that it is about what the brothers did to Joseph and to their father."
+      - voice: christian
+        teller: christian
+        title: Sold for silver
+        text: "Around 200 CE Tertullian, a Christian writer in North Africa, says that Joseph was made a figure of Christ. He had done nothing wrong. His own brothers made him suffer for the favor God had shown him, and sold him. In the same way Jesus was sold by one of his own twelve followers, Judas."
+        cites: ["tertullian-jews|10", "matthew|Matt 26:14-16"]
+        matters: "In Greek and Latin, Judas is the same name as Judah, the brother who had the idea of selling."
+        more:
+          about: "how Christians used the comparison"
+          genesis: "“What profit is it if we slay our brother and conceal his blood?” asks Judah. “Come, and let us sell him.”"
+          telling:
+            - "The likeness is not perfect, and Christian writers knew it. Joseph was sold for twenty pieces of silver, and Jesus for thirty."
+            - "Tertullian’s book is called “Against the Jews.” He uses Joseph to argue that they had treated Jesus as the brothers treated Joseph. Such arguments did harm for centuries. The story itself ends with the brothers forgiven."
+          cites: ["gen|Gen 37:26-27", "matthew|Matt 26:14-16", "tertullian-jews|10"]
+      - voice: jewish
+        teller: rabbis
+        title: What was in the pit
+        text: "“The pit was empty, there was no water in it.” The rabbis think that this says one thing too many. There was no water, they say, but there were snakes and scorpions. They add that it was Simeon who threw him in. Years later Joseph will pick Simeon out of the ten and have him tied up."
+        cites: ["gen|Gen 37:24", "genesis-rabbah|84:16", "gen|Gen 42:24"]
+        matters: "The brothers told themselves that they had not killed him. The rabbis do not let them."
+      - voice: islamic
+        teller: quran
+        title: Joseph and the wolf
+        text: "The brothers ask to take Joseph out to play. I am afraid that a wolf will eat him, says Jacob. That gives them their story. They come home in the evening, crying, with false blood on his shirt. Jacob does not believe it. He answers with “comely patience.” In the pit God has told Joseph that one day he will remind them of this."
+        cites: ["quran|Q 12:11-18"]
+        matters: "In Genesis Jacob is fooled by the coat. In the Qur’an he is a prophet. He knows that they are lying, and has to wait."
+        more:
+          about: "how he was sold"
+          genesis: "In Genesis the brothers sit down to eat while he is in the pit. Much later they admit that he begged them, and that they would not listen."
+          telling:
+            - "In the Qur’an travelers find him. A man lets down his bucket for water, and there is a boy. Good luck, he cries. They sell him for a few silver coins, “and they attached no value to him.”"
+            - "Ibn Kathir, a scholar of the 1300s, asks who “they” are. He thinks that it was the brothers, who came back and sold him for twenty coins. Each of the ten took two."
+          cites: ["quran|Q 12:19-20", "ibn-kathir|on Q 12:20", "gen|Gen 42:21"]
+      - voice: scholars
+        teller: scholars
+        title: Who sold Joseph?
+        theory: Two versions sewn together
+        text: "Read verse 28 slowly. Midianite traders pass, “they” pull Joseph out, and he is sold to Ishmaelites. Then the Midianites sell him in Egypt. But two chapters on it is the Ishmaelites who do. Many scholars see two versions. In one, Judah has him sold to Ishmaelites. In the other, Reuben puts him in the pit, and Midianites steal him while nobody is looking."
+        cites: ["gen|Gen 37:21-36", "gen|Gen 39:1", friedman-1987]
+        matters: "It would explain why Reuben is so shocked to find the pit empty. In his version, no one had sold anybody."
+        more:
+          about: "other ways to read it"
+          genesis: "“And there passed by Midianites, merchantmen; and they drew and lifted up Joseph out of the pit, and sold Joseph to the Ishmaelites for twenty shekels of silver.”"
+          telling:
+            - "Scholars often call the first version J and the second E. J is the writer who says “the LORD,” and cares about Judah. E is a second storyteller, who usually says “God.” The letters stand for lost books that nobody has seen."
+            - "Rabbis saw the difficulty long before. Rashbam, a rabbi in France in the 1100s, read it as one story: the Midianites pulled Joseph out while the brothers sat eating some way off, and the brothers did not know. Ibn Ezra, a scholar from Spain in the same century, said that Midianites and Ishmaelites were two names for the same people."
+            - "Joseph himself says it two ways. He tells his brothers, “whom ye sold into Egypt.” But in prison he says, “I was stolen away.”"
+          cites: ["rashbam|on Genesis 37:28", "ibn-ezra|on Genesis 37:28", "gen|Gen 40:15", "gen|Gen 45:4", "judg|Judg 8:24"]
+  - title: Judah and Tamar
+    text: "The story leaves Joseph. Judah’s eldest son has died, and by custom the next son must marry the widow, Tamar. He dies too. Judah sends her home and never gives her the third. So she covers her face and sits by the road. Judah takes her for a prostitute and leaves his seal and staff as a pledge. When she is pregnant he orders her burned. She sends him his things."
+    place: hebron
+    where: "The low hills west of Hebron."
+    cites: ["gen|Gen 38:1-30"]
+    accounts:
+      - voice: jewish
+        teller: early-jewish
+        title: Judah is forgiven
+        works: [jubilees]
+        text: "Jubilees changes the beginning. Judah’s wife is a Canaanite, and Tamar is not. So the eldest son hates Tamar, and later the mother keeps the youngest from marrying. Afterwards Judah knows that he has done something evil, and is deeply sorry. He is told in a dream that he is forgiven. He never does it again, and that is why."
+        cites: ["jubilees|41:1-7", "jubilees|41:8-18", "jubilees|41:23-28"]
+        matters: "The kings of Israel come from this chapter. Jubilees wants their forefather to have put things right with God."
+      - voice: christian
+        teller: christian
+        title: In the family tree of Jesus
+        text: "Matthew’s Gospel opens with a long list of fathers and sons, from Abraham to Jesus. Four women from the Hebrew Bible are in it. The first is Tamar, the mother of Judah’s twins. She had dressed as a prostitute to get the child that was owed to her."
+        cites: ["matthew|Matt 1:2-6"]
+        matters: "Matthew does not say why he picked these women. All four had unusual stories, and a child who mattered. After them comes Mary."
+      - voice: jewish
+        teller: rabbis
+        title: She would not shame him
+        text: "Tamar is led out to be burned. She could have said Judah’s name. Instead she sends the seal and the staff with a message: the father is the man who owns these. The Talmud learns a rule from it. It is better to be thrown into a furnace than to shame another person in public."
+        cites: ["talmud-bavli|Sotah 10b:6-9", "gen|Gen 38:25-26"]
+        matters: "She leaves it to him to be honest. “She is more righteous than I,” he says. For the rabbis that is the moment when Judah becomes a leader."
+      - voice: scholars
+        teller: scholars
+        title: Why is this chapter here?
+        theory: A separate story, placed with care
+        text: "It could be lifted out and nobody would miss it. So many scholars think that it was once a story of its own, about the families of Judah. But someone chose its place. The brothers sent Jacob the coat and asked him to look: is it your son’s? Tamar sends the pledge and asks Judah to look: whose are these? The Hebrew words are the same."
+        cites: ["gen|Gen 37:32-33", "gen|Gen 38:25-26", "wikipedia|Coat of many colors"]
+        matters: "Judah deceived his father with a goat and a piece of clothing. Now he is deceived with a goat and a piece of clothing. The rabbis noticed it too."
+    brief:
+      - { teller: neighbors, text: "No neighbor tells this story. Its custom is well known: among many peoples a widow has married her dead husband’s brother.", cites: ["wikipedia|Levirate marriage"] }
+      - { teller: quran, text: "The Qur’an does not tell this story, or name Judah or Tamar.", cites: [] }
+  - title: Potiphar’s wife
+    text: "Potiphar, an officer of Pharaoh, buys Joseph and soon trusts him with everything. Joseph is very handsome. His master’s wife tells him to sleep with her, day after day, and he refuses. One day she grabs his clothes. He runs, and leaves them in her hand. She screams, and says that he attacked her. Potiphar puts him in prison. But God is with him there as well."
+    where: "Somewhere in Egypt. Genesis does not name the town."
+    cites: ["gen|Gen 39:1-23"]
+    accounts:
+      - voice: neighbors
+        teller: neighbors
+        title: The Tale of Two Brothers
+        works: [two-brothers]
+        text: "An Egyptian papyrus from about 1190 BCE tells of a man named Anpu, his wife, and his young brother Bata, who works for them. One day she tells Bata to come and lie with her. He is as angry as a panther. You are like a mother to me, he says. That evening she pretends to have been beaten, and says that he attacked her. Anpu sharpens his knife."
+        cites: ["two-brothers|the false accusation"]
+        matters: "The two scenes are very close. Most scholars think that the Egyptian tale, or one like it, was widely known. It does not prove that Genesis copied this one."
+        more:
+          about: "how the Egyptian tale goes on"
+          genesis: "“How then can I do this great wickedness, and sin against God?” Joseph gives two reasons: his master trusts him, and God forbids it."
+          telling:
+            - "The cows warn Bata that his brother is waiting behind the door. He runs, and prays to the sun god, who puts a river full of crocodiles between them. From the other bank Bata tells the truth. His brother goes home and kills his wife."
+            - "After that it becomes a tale of magic. Bata puts his soul in the flower of a tree. He dies, and comes back as a bull and as a pair of trees. In the end he is king of Egypt."
+            - "Nothing like that happens to Joseph. But he too will rise to the top in Egypt."
+          cites: ["two-brothers|the false accusation", "wikipedia|Tale of Two Brothers", "gen|Gen 39:8-9"]
+      - voice: jewish
+        teller: rabbis
+        title: His father’s face at the window
+        text: "Did he want to? Some of the rabbis in the Talmud say yes. It was a feast day and everyone had gone out. She said that she was ill. Joseph came in meaning to do it. Then he saw his father’s face at the window, and heard him say: do you want your name left out from among your brothers? He stopped."
+        cites: ["talmud-bavli|Sotah 36b:11-13", "gen|Gen 39:11"]
+        matters: "For them he is not a man without desires. He is called Joseph the righteous because he had them, and turned back."
+      - voice: islamic
+        teller: quran
+        title: The shirt, and the women with knives
+        text: "They both run to the door, and she tears his shirt from behind. Her husband is standing there. Someone of her own family says: look at the shirt. If it is torn at the back, she is lying. It is. Then the women of the city gossip. She invites them, and gives each a knife. Joseph walks in. They cut their own hands. This is an angel, they say."
+        cites: ["quran|Q 12:25-32"]
+        matters: "Here a torn garment proves that he is innocent, and everyone knows it. He goes to prison all the same. He would rather be there, he tells God, than do what they want."
+        more:
+          about: "how Muslims explained it"
+          genesis: "Genesis has no witness and no party. Potiphar hears his wife’s story and is angry."
+          telling:
+            - "The Qur’an says that Joseph would have wanted her, if he had not seen “the argument of his Lord.” What did he see? Some early Muslims said that it was his father’s face, as in the Talmud. Al-Tabari, who died in 923, said that God had left it unclear, and so should we."
+            - "Ibn Kathir, a scholar of the 1300s, quotes a saying of Muhammad: Joseph had been given half of all beauty."
+            - "The Qur’an does not name the woman. Later books call her Zulaikha. In Persian poems, above all one by Jami from 1483, she is a great lover, who learns through Joseph to love God. In that version they marry in the end."
+          cites: ["quran|Q 12:24", "ibn-kathir|on Q 12:24", "ibn-kathir|on Q 12:30", "wikipedia|Yusuf and Zulaikha"]
+    brief:
+      - { teller: early-jewish, text: "In Jubilees he remembers what his father used to read to him from the words of Abraham, and she begs him for a whole year. In Josephus she pretends to be ill on a feast day, to be alone with him.", cites: ["jubilees|39:5-13", "josephus-antiquities|2.4.1-5"] }
+      - { teller: christian, text: "In the New Testament Stephen, the first Christian to be killed for his faith, passes over it. God was with Joseph, he says, and delivered him out of all his troubles.", cites: ["acts|Acts 7:9-16"] }
+      - { teller: scholars, text: "The false accusation is an old kind of story. The Greeks had it too, about a woman named Phaedra and her stepson. A story that travels cannot tell us what happened in one house.", cites: ["wikipedia|Phaedra (mythology)"] }
+  - title: Pharaoh’s dreams
+    text: "In prison Joseph explains the dreams of two of Pharaoh’s servants, and is right. Two years later Pharaoh dreams that seven thin cows eat seven fat ones. Nobody can say why. Joseph is fetched. Seven good years are coming, he says, and then seven years of famine. Store the grain. Pharaoh makes him second only to himself, and gives him an Egyptian name and an Egyptian wife, Asenath."
+    place: heliopolis
+    where: "Asenath’s father is priest at On, or Heliopolis, now part of Cairo."
+    cites: ["gen|Gen 41:1-57", "gen|Gen 40:1-23"]
+    accounts:
+      - voice: neighbors
+        teller: neighbors
+        title: Seven years without the river
+        works: [famine-stela]
+        place: sehel
+        text: "On a rock on the island of Sehel, in the far south of Egypt, a long text tells of King Djoser, who ruled around 2650 BCE. For seven years the Nile has not risen as it should. People are starving, and the storehouses hold nothing but wind. Then the god of the river comes to the king in a dream, and promises that it will flow again."
+        cites: ["famine-stela|the seven years", "wikipedia|Famine Stela"]
+        matters: "It is not evidence for Joseph. It was carved around 200 BCE, long after the king it speaks of, and probably by priests who wanted land."
+      - voice: jewish
+        teller: early-jewish
+        title: The girl in the tower
+        works: [joseph-aseneth]
+        text: "How could Joseph marry the daughter of a pagan priest? An old story in Greek answers. At first the two keep their distance. She throws her idols out of her tower. Then someone comes to her from heaven, and feeds her honeycomb. She turns to the God of Joseph, and they fall in love and marry."
+        cites: ["wikipedia|Joseph and Aseneth"]
+        matters: "Genesis gives her one line. Here she is the model of someone who joins Israel by her own choice."
+        more:
+          about: "the rest of that story, and another answer"
+          genesis: "“And he gave him to wife Asenath the daughter of Poti-phera priest of On.” She has two sons, Manasseh and Ephraim."
+          telling:
+            - "In the second half Pharaoh’s son plots to have Joseph killed. Two of the brothers, Dan and Gad, join him. Benjamin and Levi stop them."
+            - "Nobody knows who wrote it. Many scholars think that it was a Jew in Egypt. Others think that it was a Christian. It may be from any time between about 200 BCE and 200 CE."
+            - "A rabbinic tale has another answer. She was not Egyptian at all, but the daughter of Joseph’s sister Dinah. An angel had carried her to Egypt as a baby."
+          cites: ["gen|Gen 41:45", "gen|Gen 41:50-52", "wikipedia|Joseph and Aseneth", "pirkei-de-rabbi-eliezer|38"]
+      - voice: jewish
+        teller: rabbis
+        title: Seventy languages
+        text: "Pharaoh’s wise men object. Will you put us under a slave, who was bought for twenty pieces of silver? If he were of royal blood he would know the seventy languages of the world. That night, says the Talmud, the angel Gabriel comes and teaches them to Joseph. The next day he knows one more than Pharaoh does: Hebrew."
+        cites: ["talmud-bavli|Sotah 36b:19-22"]
+        matters: "The rabbis like him clever as well as good. Pharaoh makes him swear never to tell, and Joseph finds a use for that later."
+      - voice: islamic
+        teller: quran
+        title: He will not come out yet
+        text: "The king sends for him, and Joseph refuses to leave the prison. Go back, he says, and ask about the women who cut their hands. So the king asks them. “We know no evil of him,” they say. And the wife of his master speaks: “Now the truth is out.” She had tried to seduce him, and he was honest. Only then does Joseph come."
+        cites: ["quran|Q 12:50-55"]
+        matters: "In Genesis his name is never cleared. The Qur’an makes sure of it before he takes power. Then he asks for the storehouses himself."
+      - voice: scholars
+        teller: scholars
+        title: How Egyptian is it?
+        theory: What the details can and cannot show
+        text: "The writer knows things about Egypt. Joseph shaves before he meets the king. The names are Egyptian: Potiphera means something like “he whom the sun god Ra has given.” But no Pharaoh is named. And some scholars date names of this kind, above all the one that Pharaoh gives Joseph, to about 1000 BCE or later."
+        cites: ["gen|Gen 41:14", "gen|Gen 41:45", "wikipedia|Potipherah", "wikipedia|Zaphnath-Paaneah"]
+        matters: "Egypt and Israel were neighbors for a thousand years. Knowing Egypt well does not tell us in which of those centuries the writer lived."
+        more:
+          about: "the name that Pharaoh gave him"
+          genesis: "“And Pharaoh called Joseph’s name Zaphenath-paneah.” Genesis does not translate it, and nobody is sure what it means."
+          telling:
+            - "Jewish readers heard Hebrew in it. The old Aramaic translation says that he is the man to whom hidden things are revealed."
+            - "Jerome, who translated the Bible into Latin around 400 CE, says that it is Egyptian for “savior of the world.” That suited Christians, who saw Jesus in Joseph."
+            - "Many Egyptologists have thought of a name like “the god speaks, and he lives.” Others have different answers."
+          cites: ["onkelos|Genesis 41:45", "wikipedia|Zaphnath-Paaneah"]
+    brief:
+      - { teller: christian, text: "Pharaoh tells the hungry to go to Joseph: “what he saith to you, do.” At a wedding in John’s Gospel the mother of Jesus tells the servants almost the same about her son.", cites: ["gen|Gen 41:55", "john|John 2:5"] }
+  - title: The test
+    text: "The famine reaches Canaan. Ten brothers come to Egypt to buy grain, and bow to a man they do not know. Joseph knows them. He calls them spies, keeps Simeon, and tells them to bring Benjamin, their youngest brother. When they do, he has his silver cup hidden in Benjamin’s sack. The thief will be my slave, he says. Judah steps forward: take me instead of the boy."
+    place: goshen
+    where: "Joseph’s house in Egypt, in a town that Genesis does not name."
+    cites: ["gen|Gen 42:1-28", "gen|Gen 43:1-34", "gen|Gen 44:1-34"]
+    accounts:
+      - voice: jewish
+        teller: early-jewish
+        title: To see whether they had changed
+        works: [josephus, jubilees]
+        text: "Genesis never says why Joseph does all this. The early retellers do. In Jubilees he wants to find out if there is peace among the brothers. In Josephus he is afraid that they have done away with Benjamin too. When it is over he tells them that he did it all to try their love for their brother."
+        cites: ["jubilees|42:13-25", "josephus-antiquities|2.6.2-7", "josephus-antiquities|2.6.10"]
+        matters: "They once let a brother go into slavery and went home. He puts them in the same place again. This time one of them will not go home."
+      - voice: jewish
+        teller: rabbis
+        title: Why did he not write home?
+        text: "Nachmanides, a rabbi in Spain in the 1200s, is troubled. Hebron is about six days’ travel from Egypt. Joseph has been a ruler there for years. Why let his father grieve? His answer is the dreams. Joseph believed that they came from God. All eleven brothers had to bow to him first, and then his father. So he had to bring Benjamin."
+        cites: ["nachmanides|on Genesis 42:9", "gen|Gen 42:9"]
+        matters: "It is an honest question, and not everyone has liked the answer. It makes Joseph serve his dream, at his father’s cost."
+      - voice: islamic
+        teller: quran
+        title: He tells Benjamin at once
+        text: "In the Qur’an Joseph takes the youngest aside as soon as they arrive. I am your brother, he says, do not be sad. Then the cup is hidden and found. If he steals, say the others, a brother of his stole before him. Joseph hears it and says nothing. At home their father turns away. He has cried for Joseph until his eyes are white."
+        cites: ["quran|Q 12:69-84"]
+        matters: "Benjamin is spared the fear. The brothers are not. They are still speaking ill of Joseph, to his face, without knowing it."
+      - voice: scholars
+        teller: scholars
+        title: Reuben offers, and Judah offers
+        theory: The two versions again
+        text: "Twice a brother promises Jacob to bring Benjamin back. Reuben says that Jacob may kill his two sons if he fails. Jacob says no. Then Judah says that he will answer for the boy himself, and Jacob agrees. Scholars who find two versions in the story give one offer to each. Others see one careful writer, who shows that Judah has become the leader."
+        cites: ["gen|Gen 42:37-38", "gen|Gen 43:8-10", friedman-1987]
+        matters: "Reuben offers his children, and Judah offers himself. By then Judah has lost two sons of his own."
+    brief:
+      - { teller: neighbors, text: "Drinking cups were used to tell the future in the ancient Near East, by watching oil or water in them. Joseph’s servant says that his master uses his cup this way.", cites: ["gen|Gen 44:5", "wikipedia|Lecanomancy"] }
+      - { teller: christian, text: "Acts says only that Joseph was made known to his brothers the second time they came. Some Christians have heard in that the return of Christ.", cites: ["acts|Acts 7:9-16"] }
+  - title: I am Joseph
+    text: "Joseph cannot hold back any longer. He sends the Egyptians out and weeps so loudly that Pharaoh’s house hears. “I am Joseph; doth my father yet live?” His brothers are too frightened to answer. Do not be angry with yourselves, he says. God sent me ahead of you, to keep people alive. He kisses them all. Then they go home and tell Jacob, who does not believe them until he sees the wagons."
+    place: goshen
+    where: "Joseph’s house, and then Jacob’s camp in the south of Canaan."
+    cites: ["gen|Gen 45:1-28"]
+    accounts:
+      - voice: christian
+        teller: christian
+        title: A living image of Christ
+        text: "John Calvin, a leader of the Protestant churches in the 1500s, wrote a long commentary on Genesis. In Joseph, he said, we see a lively image of Christ. Many Christians had said so before him. The brothers betray him and think that he is dead. They find him alive and in power. They are at his mercy, and he forgives them and feeds them."
+        cites: ["wikipedia|Joseph (Genesis)", "gen|Gen 45:3-8"]
+        matters: "No New Testament writer says this outright. But for many Christians this scene, more than the pit, is where the two stories meet."
+      - voice: jewish
+        teller: rabbis
+        title: They could not answer him
+        text: "“His brethren could not answer him.” A rabbi reads that and is afraid. Joseph was almost the youngest, he says, and they could not bear one sentence from him. What will we do on the day when God tells each of us what we were? In the Talmud Joseph comforts them. As I hold nothing against Benjamin, who was not there, I hold nothing against you."
+        cites: ["genesis-rabbah|93:10", "talmud-bavli|Megillah 16b:3", "gen|Gen 45:3"]
+        matters: "He does not say what they did wrong. He only says his name. The rabbis hear the whole reproach in that."
+        more:
+          about: "the wagons"
+          genesis: "“When he saw the wagons which Joseph had sent to carry him, the spirit of Jacob their father revived.” Why should wagons convince him, when words did not?"
+          telling:
+            - "The rabbis answer with a play on words. The Hebrew for wagon and for calf sound alike. On the day he left, Joseph had been studying a law about a calf with his father. Only he could know that. The wagons were a sign that it was really he."
+            - "They also have a word for the brothers. This is what happens to a liar, they say. Even when he tells the truth, nobody believes him."
+          cites: ["genesis-rabbah|94:3", "gen|Gen 45:27", "deut|Deut 21:1-9"]
+      - voice: islamic
+        teller: quran
+        title: The shirt that heals
+        text: "“Is it indeed thou who art Joseph?” they ask. He answers: “Have no fear this day! May Allah forgive you.” Then he sends his shirt to their father. While it is still on the way Jacob says that he can smell Joseph, and people think that he is a foolish old man. The shirt is laid on his face, and he can see again."
+        cites: ["quran|Q 12:90-96"]
+        matters: "A shirt with false blood brought the lie. A torn shirt showed the truth. This one brings the father back his sight."
+        more:
+          about: "how Muhammad used these words"
+          genesis: "In Genesis it is Joseph’s wagons that bring Jacob back to life. His eyes are weak only much later, when he blesses his grandsons."
+          telling:
+            - "The brothers ask their father to pray for them, and he promises to do so. In Genesis he is never told, as far as we can see, what they did."
+            - "Muslim tradition says that Muhammad spoke Joseph’s words himself. He was about to take Mecca, the city that had driven him out. A cousin who had fought against him came to ask for pardon, in the words of Joseph’s brothers. Muhammad answered him in Joseph’s."
+          cites: ["quran|Q 12:92", "quran|Q 12:97-98", "gen|Gen 48:10", "wikipedia|Conquest of Mecca"]
+      - voice: scholars
+        teller: scholars
+        title: One writer’s masterpiece?
+        theory: A short novel inside Genesis
+        text: "Most stories in Genesis are a page or two long. This one has a plot that runs for chapters, and people who hide what they feel. Joseph weeps again and again, at first where nobody can see. So many scholars think that most of it comes from a single author, a writer of fiction in the best sense. They disagree about the date, by as much as five hundred years."
+        cites: ["gen|Gen 42:24", "gen|Gen 43:30", "wikipedia|Joseph (Genesis)"]
+        matters: "If they are right, then the seams in chapter 37 were either made later, or are not seams."
+    brief:
+      - { teller: neighbors, text: "No Egyptian text tells of a high official who finds his lost brothers.", cites: [] }
+      - { teller: early-jewish, text: "In Josephus he praises them for the way they stood by Benjamin, and thanks them: without meaning to, they had helped God’s plan.", cites: ["josephus-antiquities|2.6.10"] }
+  - title: The move to Egypt
+    text: "On the way God speaks to Jacob at night: do not be afraid to go down to Egypt. Seventy people of his family go. Joseph meets his father in Goshen and cries on his neck for a long time. Jacob blesses Pharaoh. The famine goes on. Joseph sells grain for the Egyptians’ money, then for their animals, then for their land, until they belong to Pharaoh."
+    place: goshen
+    where: "Goshen, good grazing land in the east of the Nile Delta."
+    cites: ["gen|Gen 46:1-34", "gen|Gen 47:1-27"]
+    accounts:
+      - voice: neighbors
+        teller: neighbors
+        title: The city of the foreigners
+        place: avaris
+        text: "In the eastern Delta archaeologists have dug up Avaris. People from Canaan began to settle there before 1800 BCE, and kept their own kind of houses and burials. From about 1650 to 1550 BCE their kings ruled the north of Egypt. The Egyptians called them “rulers of foreign lands,” or Hyksos. Then kings from the south drove them out."
+        cites: ["wikipedia|Avaris", "wikipedia|Hyksos"]
+        matters: "It shows that people like Jacob’s family did move here, and that one of them could rise high. It does not show that Joseph was one."
+        more:
+          about: "an old argument about them"
+          genesis: "Genesis says that every shepherd is an abomination to the Egyptians. So Joseph asks for a place apart for his family, in Goshen."
+          telling:
+            - "Josephus, in the first century, already said that the Hyksos were his own ancestors. He quoted Manetho, an Egyptian priest who had written a history of his country in Greek. Josephus wanted to prove that the Jews were an old people."
+            - "Few scholars accept this today. The Hyksos were kings who were thrown out, not slaves who escaped. But some think that Egypt’s memory of them, and Canaan’s, helped to shape the stories of Joseph and of Moses."
+          cites: ["gen|Gen 46:34", "against-apion|1.14", finkelstein-silberman-2001]
+      - voice: christian
+        teller: christian
+        title: Seventy or seventy-five?
+        text: "Genesis counts seventy people. In the New Testament Stephen, the first Christian to be killed for his faith, says seventy-five. He is not careless. He is using the Bible in Greek, as most early Christians did, and there the number is seventy-five, because it adds five more descendants of Joseph. Augustine, a bishop in North Africa, already had to explain it around 420 CE."
+        cites: ["acts|Acts 7:14", "gen|Gen 46:26-27", "augustine-city-of-god|16.40"]
+        matters: "A small difference like this shows that the story was read in more than one form in the first century."
+      - voice: jewish
+        teller: rabbis
+        title: He moved them so his brothers would not be strangers
+        text: "Joseph moves the Egyptians from town to town. Genesis does not say what for. Rashi, the great French commentator of the 1000s, gives an older answer. If everyone in Egypt had been moved, then nobody could call his brothers foreigners. They would all be strangers."
+        cites: ["rashi|Genesis 47:21", "gen|Gen 47:21"]
+        matters: "It makes a hard law into a kindness, for his own family at least."
+        more:
+          about: "Joseph’s bargain with the hungry"
+          genesis: "“Buy us and our land for bread,” the people say, “and we and our land will be bondmen unto Pharaoh.” They keep four fifths of each harvest, and give one fifth to the king."
+          telling:
+            - "The Egyptians thank him: “Thou hast saved our lives.” Many readers since have been uneasy. He took everything they had. And in the next book of the Torah it is Israel that is enslaved to Pharaoh, in the same land."
+            - "Josephus softens it. When the famine is over Joseph goes from city to city and gives the people their land back."
+          cites: ["gen|Gen 47:19-25", "exod|Exod 1:8-14", "josephus-antiquities|2.7.7"]
+      - voice: islamic
+        teller: quran
+        title: The dream comes true
+        text: "Joseph takes his parents to him and says: come into Egypt, in safety. He seats them beside him on a high place, and all of them bow down. “This is the interpretation of my dream of old,” he tells his father. My Lord has made it true. He was good to me when he took me out of prison, and brought you here out of the desert."
+        cites: ["quran|Q 12:99-100"]
+        matters: "In Genesis the dream never quite comes true. His mother is dead, and we never see his father bow to him in front of everyone. In the Qur’an it does, to the letter."
+      - voice: scholars
+        teller: scholars
+        title: What would count as evidence?
+        theory: Weighing what we have
+        text: "Nothing found in Egypt names Joseph. That proves little, since most records are lost, and the Bible does not say which Pharaoh it was. What we do have is a setting. There were slaves from Canaan, foreigners in high office, and shepherds let in at the border. Some scholars say that this is old knowledge. Others answer that all of it was still true centuries later."
+        cites: [hoffmeier-1996, kitchen-2003, finkelstein-silberman-2001]
+        matters: "“It could have happened” is not the same as “it happened.” Careful scholars on both sides say so."
+    brief:
+      - { teller: early-jewish, text: "In Jubilees the Nile floods again as soon as the seven years end. Before he dies, Jacob gives all his books and those of his fathers to his son Levi, to keep for his children.", cites: ["jubilees|45:8-12", "jubilees|45:16"] }
+  - title: God meant it for good
+    text: "Jacob blesses Joseph’s two sons, and puts the younger first. He dies, and is buried in the family tomb at Hebron. Now the brothers are afraid. They send word that their father had asked Joseph to forgive them. Joseph weeps. “Ye meant evil against me,” he says, “but God meant it for good.” He dies at 110, and makes them swear to carry his bones home one day."
+    place: goshen
+    where: "Egypt, and the cave at Hebron where the family is buried."
+    cites: ["gen|Gen 50:1-26", "gen|Gen 48:1-22"]
+    accounts:
+      - voice: jewish
+        teller: early-jewish
+        title: The gates are shut
+        works: [jubilees]
+        text: "Why did they not simply take him home to be buried? Jubilees explains it. A king of Canaan had defeated Egypt’s king, and the gates of Egypt were closed, so that nobody could go in or out. Joseph knew that nobody would carry him home. So he made the children of Israel swear to take his bones with them when they left."
+        cites: ["jubilees|46:6-11"]
+        matters: "It also explains how guests became slaves. They were shut in, and a new king was afraid of them."
+      - voice: christian
+        teller: christian
+        title: He was thinking of the way out
+        text: "The Letter to the Hebrews, in the New Testament, has a list of people who trusted God. One might expect Joseph to be there for refusing Potiphar’s wife, or for forgiving his brothers. He is there for his bones. He was dying in comfort in Egypt, and he spoke of the day when Israel would leave it."
+        cites: ["hebrews|Heb 11:21-22", "gen|Gen 50:24-25"]
+        matters: "Faith, for this writer, is to act on something that you will not live to see."
+      - voice: jewish
+        teller: rabbis
+        title: A lie for the sake of peace
+        text: "Did Jacob really leave that message? Nothing in Genesis says so. The rabbis conclude that the brothers made it up. Great is peace, says one of them, if even these fathers of Israel told a lie for it. And why did they get so frightened? On the way back from the funeral, says another, they saw Joseph stop and look down into the pit."
+        cites: ["genesis-rabbah|100:8", "rashi|Genesis 50:16", "gen|Gen 50:15-17"]
+        matters: "They thought that he was remembering what they had done. He was thinking about God, says the midrash. Nobody asked."
+        more:
+          about: "what he said to comfort them"
+          genesis: "“Now therefore fear ye not; I will sustain you, and your little ones.” Then he comforts them, and speaks kindly to them."
+          telling:
+            - "In the Talmud he tells them: ten lights could not put out one light. How could one light put out ten?"
+            - "Jewish parents still bless their sons on Friday night with Jacob’s words: may God make you like Ephraim and Manasseh, Joseph’s two sons."
+          cites: ["gen|Gen 50:19-21", "talmud-bavli|Megillah 16b:7", "gen|Gen 48:20"]
+      - voice: islamic
+        teller: quran
+        title: Joseph’s prayer
+        text: "The Qur’an ends his story with a prayer. You gave me power, he says to God, and taught me what events mean. “Make me to die muslim,” that is, given over to you, and let me join the good. Then the Qur’an turns to Muhammad. He was not there when the brothers made their plan. God has told him of it now."
+        cites: ["quran|Q 12:101-102", "wikipedia|Yusuf (surah)"]
+        matters: "By Muslim tradition this chapter came to Muhammad in his last years in Mecca, when his own people had turned on him. It is easy to see what it could mean to him."
+      - voice: scholars
+        teller: scholars
+        title: The God who does not speak
+        theory: A different idea of how God works
+        text: "God talks with Abraham and wrestles with Jacob. To Joseph he never says a word. There is no angel and no miracle. There are dreams, and people who do wrong for their own reasons. Only when it is over does Joseph say that God was in it. Some scholars think that this belongs with Israel’s books of wisdom: people make plans, says Proverbs, but God’s plan is the one that stands."
+        cites: ["gen|Gen 45:5-8", "gen|Gen 50:20", "prov|Prov 19:21"]
+        matters: "Joseph does not say that the evil was good. He says that it was not the last word."
+        more:
+          about: "why Jacob crosses his hands"
+          genesis: "Jacob puts his right hand on Ephraim, the younger. Joseph tries to move it. “I know it, my son, I know it,” says Jacob."
+          telling:
+            - "Once again in Genesis the younger comes first. It was so with Isaac, with Jacob himself, and with Joseph."
+            - "Ephraim was also the name of the strongest tribe in the north. The first king of the northern kingdom came from it. So the scene explains why the smaller brother’s tribe was the greater one."
+          cites: ["gen|Gen 48:13-20", "1kgs|1 Kgs 11:26"]
+    brief:
+      - { teller: neighbors, text: "Jacob and Joseph are embalmed. That was an Egyptian custom, and took up to seventy days. Genesis counts forty days for it, and seventy days of weeping.", cites: ["gen|Gen 50:2-3", "wikipedia|Mummy"] }
+compare:
+  texts:
+    - { voice: torah, name: Genesis }
+    - { voice: jewish, name: Jubilees }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: The Qur’an }
+  rows:
+    - label: How his father takes the dream
+      cells:
+        - { text: "He scolds Joseph, and keeps it in mind.", cites: ["gen|Gen 37:10-11"] }
+        - { text: "The dreams are not told.", cites: ["jubilees|34:10", "jubilees|34:11-12"] }
+        - { text: "He is delighted.", cites: ["josephus-antiquities|2.2.2-4"] }
+        - { text: "He warns Joseph to tell nobody.", cites: ["quran|Q 12:4-6"] }
+    - label: How he is sold
+      cells:
+        - { text: "For twenty pieces of silver, to Ishmaelites, or by Midianites.", cites: ["gen|Gen 37:25-28"] }
+        - { text: "The brothers sell him to Ishmaelites.", cites: ["jubilees|34:11-12"] }
+        - { text: "Judah has him sold to Arab traders while Reuben is away.", cites: ["josephus-antiquities|2.3.1-4"] }
+        - { text: "Travelers find him in the pit, and he goes for a few coins.", cites: ["quran|Q 12:19-20"] }
+    - label: How his name is cleared
+      cells:
+        - { text: "It never is. Pharaoh needs him.", cites: ["gen|Gen 41:9-14"] }
+        - { text: "It is not cleared.", cites: ["jubilees|40:1-4", "jubilees|40:5-13"] }
+        - { text: "It is not cleared. He trusts God and keeps silent.", cites: ["josephus-antiquities|2.5.1"] }
+        - { text: "By the torn shirt, and then by the women themselves.", cites: ["quran|Q 12:25-28", "quran|Q 12:50-52"] }
+    - label: What wins him back his father
+      cells:
+        - { text: "The wagons he sends.", cites: ["gen|Gen 45:26-28"] }
+        - { text: "The wagons he sends.", cites: ["jubilees|43:14-24"] }
+        - { text: "The news alone. God can do great things, so he believes it.", cites: ["josephus-antiquities|2.7.1"] }
+        - { text: "His shirt, which gives Jacob back his sight.", cites: ["quran|Q 12:93-96"] }
+fuller:
+  teller: quran
+  voice: islamic
+  title: "The best of narratives: Joseph in the Qur’an"
+  intro: "Most stories in the Qur’an are told in pieces, spread over many chapters. Joseph’s is told once, whole, in the chapter that has his name. This is how it goes."
+  parts:
+    - { title: The warning, text: "Joseph tells his father his dream. His father tells him to keep it to himself. The brothers complain that he and his brother are loved more, though they themselves are many. One wants to kill him. Another says: put him down the well, and some caravan will find him.", cites: ["quran|Q 12:4-10"] }
+    - { title: The well, text: "They promise to look after him, and leave him there. They come home with a story about a wolf. Their father does not believe it, and waits. Travelers pull the boy up and sell him cheaply in Egypt. The man who buys him tells his wife to treat him well.", cites: ["quran|Q 12:11-21"] }
+    - { title: The locked doors, text: "When he is grown, she bolts the doors and calls him. He says that he seeks refuge in God. The torn shirt proves him right, and her husband tells her to ask forgiveness. The women of the city see him and cut their hands. She says that he will obey her, or go to prison.", cites: ["quran|Q 12:22-35"] }
+    - { title: In prison, text: "Two prisoners ask him about their dreams. Before he answers he speaks to them of God, who is one. Then he tells them: one will pour wine for his master, and the other will die. The one who lives forgets him, for years.", cites: ["quran|Q 12:36-42"] }
+    - { title: The king’s dream, text: "Seven thin cows eat seven fat ones. The man remembers at last. Joseph explains it, and says what to do. But he stays in prison until the women have told the truth. Then he asks to be put over the storehouses of the land.", cites: ["quran|Q 12:43-57"] }
+    - { title: The brothers, text: "They come for grain and do not know him. He asks for their youngest brother. Their father makes them swear, and tells them to go in by different gates. Joseph keeps the youngest by means of the cup. The eldest will not go home without him.", cites: ["quran|Q 12:58-82"] }
+    - { title: Patience, text: "Their father loses his sight from grief, and still will not give up hope. “Despair not of the Spirit of Allah,” he says. They go a third time, poor and ashamed. Do you know what you did to Joseph, the ruler asks. And they know him.", cites: ["quran|Q 12:83-91"] }
+    - { title: The end, text: "He forgives them that same day. The shirt brings back his father’s sight. The family comes, and the dream is fulfilled. “In their history verily there is a lesson for men of understanding,” says the last verse.", cites: ["quran|Q 12:92-101", "quran|Q 12:111"] }
+  versions:
+    - { when: "About 610–632 CE", name: "The Qur’an, sura 12", text: "The telling given here. The ruler is called “the king,” never Pharaoh, and the woman has no name.", cites: ["quran|Q 12:30-31", "quran|Q 12:43"] }
+    - { when: "Before 923 CE", name: "Al-Tabari", text: "He gathered what earlier Muslims had said, some of it learned from Jews and Christians, and often left a question open.", cites: ["ibn-kathir|on Q 12:24"] }
+    - { when: "1483 CE", name: "Jami, “Yusuf and Zulaikha”", text: "A long Persian love poem, in which the soul’s love for God is told as a woman’s love for Joseph.", cites: ["wikipedia|Yusuf and Zulaikha"] }
+debates:
+  - question: "Who sold Joseph?"
+    short: "The chapter names Ishmaelites and Midianites, and two brothers try to save him in two ways."
+    sides:
+      - { voice: scholars, teller: scholars, title: "Two versions were joined", text: "In one, Judah and the Ishmaelites. In the other, Reuben and the Midianites. Whoever joined them kept both.", cites: [friedman-1987, "gen|Gen 37:21-36"] }
+      - { voice: jewish, teller: rabbis, title: "One story, with several sales", text: "He passed from hand to hand, says the midrash. There were four bills of sale, or five.", cites: ["genesis-rabbah|84:22"] }
+      - { voice: jewish, teller: rabbis, title: "The Midianites, says Rashbam", text: "Rashbam, a rabbi in France in the 1100s, says that the brothers were eating and did not see it. They caused it, and so Joseph could say that they had sold him.", cites: ["rashbam|on Genesis 37:28"] }
+  - question: "Was there a Joseph?"
+    short: "Egypt is silent. The setting is believable, and that is as far as the evidence goes."
+    sides:
+      - { voice: scholars, teller: scholars, title: "There may well have been", text: "The price, the slaves with foreign names and the life at court fit the earlier centuries, say Kenneth Kitchen and James Hoffmeier, who study ancient Egypt.", cites: [kitchen-2003, hoffmeier-1996] }
+      - { voice: scholars, teller: scholars, title: "It is a story, and a late one", text: "The names look later than 1000 BCE. The plot is like other tales of a clever Jew at a foreign court.", cites: [finkelstein-silberman-2001, "wikipedia|Joseph (Genesis)"] }
+      - { voice: islamic, teller: quran, title: "It happened as God told it", text: "“It is no invented story,” says the Qur’an, but a confirmation of what came before it.", cites: ["quran|Q 12:111"] }
+  - question: "Was Joseph right to test his brothers?"
+    short: "He frightens them, and his father suffers for it. Readers have asked why."
+    sides:
+      - { voice: jewish, teller: early-jewish, title: "He had to know", text: "He could not trust them with Benjamin until he had seen them choose.", cites: ["josephus-antiquities|2.6.10", "jubilees|42:13-25"] }
+      - { voice: jewish, teller: rabbis, title: "The dreams had to come true", text: "Nachmanides says that everything he did was to bring about what God had shown him, each thing at its time.", cites: ["nachmanides|on Genesis 42:9"] }
+retellings:
+  - voice: jewish
+    title: The family that learns to speak
+    same: "The coat, the pit, Egypt, the cup and the tears are all there."
+    different: "The rabbis hold the father to account for favoring one son, and the brothers for the sale. They praise Tamar, and Judah for admitting that she was right. Joseph is called “the righteous,” because he said no. The whole story is read in synagogue every winter, around Hanukkah."
+    cites: ["genesis-rabbah|84:8", "talmud-bavli|Sotah 10b:6-9", "talmud-bavli|Sotah 36b:11-13"]
+  - voice: christian
+    title: A pattern for Jesus
+    same: "Christian Bibles have the same chapters, and Stephen retells them in Acts."
+    different: "Joseph is read as a sign of Christ: sold by his own, thought dead, and found alive. The New Testament itself does not say so in words. Tertullian does, around 200 CE. Tamar has a place among the ancestors of Jesus."
+    cites: ["acts|Acts 7:9-16", "tertullian-jews|10", "matthew|Matt 1:3"]
+  - voice: islamic
+    title: Yusuf, the prophet
+    same: "The dream, the well, the prison, the famine and the meeting are the same."
+    different: "Both Joseph and his father are prophets, and know more than they say. The torn shirt and the women with knives are here. So is the clearing of his name. Judah and Tamar are not, nor the sale of the Egyptians’ land."
+    cites: ["quran|Q 12:4-6", "quran|Q 12:25-32", "quran|Q 12:50-55"]
+  - voice: neighbors
+    from: "Egypt"
+    title: The two Egyptian brothers
+    same: "A married woman wants a young man of the house. He refuses, and she says that he attacked her."
+    different: "The two men are brothers, and there are gods, talking cows and crocodiles. The woman is killed. There is no prison and no famine."
+    cites: ["two-brothers|the false accusation"]
+  - voice: scholars
+    title: A masterpiece with a seam
+    same: "Scholars admire it as much as anyone."
+    different: "They ask if chapter 37 is two versions in one, and why Egypt’s kings have no names. Some hear the two kingdoms in it, Joseph for the north and Judah for the south. Others hear Jews making a life in a foreign land."
+    cites: [friedman-1987, finkelstein-silberman-2001, "gen|Gen 37:21-36"]
+remember:
+  - "Joseph’s brothers sell him, and years later he saves them from famine and forgives them."
+  - "The Qur’an tells his story whole, in one chapter, and calls it the best of narratives."
+  - "No Egyptian record names Joseph. What we have shows that such a life was possible there, not that he lived it."
+check:
+  - { q: "Which brother offers to become a slave in Benjamin’s place?", a: "Judah, the one who had once suggested selling Joseph." }
+  - { q: "In the Qur’an, how is it shown that Joseph is innocent?", a: "His shirt is torn at the back, so he was running away." }
+  - { q: "What does Joseph make his brothers promise before he dies?", a: "To carry his bones home when God brings Israel out of Egypt." }
+next: "Joseph’s family is safe in Egypt, and grows. Then comes a king who does not know him."

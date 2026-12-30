@@ -3,7 +3,7 @@ title: The Temple Falls
 order: 113
 group: later
 status: ready
-reference: Josephus, The Jewish War
+reference: "The Jewish War, by Josephus"
 line: "King Herod builds one of the great buildings of the ancient world. Ninety years later a Roman army burns it, and people must learn to live without it."
 who:
   - { name: Herod, role: "King of Judea for Rome. He rebuilds the Temple in Jerusalem." }
@@ -40,7 +40,7 @@ timeline:
   set:
     - { title: "From Herod’s Temple to the fire", from: -20, to: 70, when: "About 20 BCE to 70 CE", voice: scholars, text: "Josephus counts by the years of Herod’s reign, and Roman history gives the year of the siege.", cites: ["josephus-antiquities|15.11.1", "cassius-dio|65.7"] }
   written:
-    - { title: "Josephus, The Jewish War", from: 75, to: 79, when: "About 75 CE", voice: jewish, text: "The only full report of the war by someone who was there.", cites: ["josephus-wars|preface 1", "josephus-wars|6.4.5"] }
+    - { title: "The Jewish War, by Josephus", from: 75, to: 79, when: "About 75 CE", voice: jewish, text: "He writes in Rome, about five years after the fire.", cites: ["josephus-wars|preface 1", "josephus-wars|6.4.5"] }
     - { title: "The Gospel of Mark", from: 65, to: 75, when: "About 70 CE", voice: scholars, guess: true, text: "Probably the oldest of the four Gospels.", cites: ["mark|Mark 13:1-2"] }
 cast:
   - id: josephus

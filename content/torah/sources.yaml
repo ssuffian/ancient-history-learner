@@ -887,6 +887,15 @@ about:
     about: "An interview with Theodore Hiebert, a professor of the Old Testament at McCormick Theological Seminary in Chicago, about his book on the Tower of Babel. A church in New York published it in 2026."
   calvin-genesis:
     about: "Notes on every chapter of Genesis by John Calvin, a leader of the Protestant churches in Geneva. He published them in Latin in 1554."
+  # Fork D: modern scholars
+  frontline-jesus:
+    about: "The website of a television series from 1998 on Jesus and the first Christians. It prints what the historians said in their interviews, each under their own name."
+  boyarin-1994:
+    about: "A book on Paul by Daniel Boyarin, who taught the Talmud at the University of California, Berkeley. The publisher has put the whole book online, free to read."
+  reynolds-2018:
+    about: "The whole Qur’an in English, with notes that set Jewish and Christian texts beside it. By Gabriel Said Reynolds of the University of Notre Dame, in the United States. The book is not free; his university’s announcement quotes its introduction."
+  neuwirth-2010:
+    about: "An article by Angelika Neuwirth of the Free University of Berlin, on the Qur’an as words first spoken aloud and only later made into a book. It is free to read."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7401,3 +7410,28 @@ passages:
   "thetorah|Nehushtan, the Copper Serpent: Its Origins and Fate":
     note: "By Richard Lederman, who taught Bible and religion at Georgetown University. The Book of Kings implies that people honored a copper snake before King Hezekiah destroyed it. He reads the story in Numbers as a tale told to explain where that snake came from."
     link: "https://www.thetorah.com/article/nehushtan-the-copper-serpent-its-origins-and-fate"
+  # Fork D: modern scholars
+  "thetorah|When Did Jews Start Observing Torah?":
+    note: "By Yonatan Adler, an archaeologist at Ariel University. He works back from the first century CE, when many writers and finds show Jews keeping the Torah’s laws. The evidence, he says, “ends around the middle of the second century B.C.E.” Before that, people in Jerusalem ate catfish, which the Torah forbids, and coins of Judea carried pictures. The papers of the Jews of Elephantine, in Egypt, never name a day of the week. He suggests that the Torah became the law of the land under the Greek kings of Egypt, or under the Maccabees’ family. In a note he adds that the Greek king’s orders may have been aimed at the Temple’s worship, and only later described as a ban on the Torah."
+    link: "https://www.thetorah.com/article/when-did-jews-start-observing-torah"
+  "thetorah|The Jewish Origins of the Christmas Story":
+    note: "By Amy-Jill Levine, professor of New Testament and Jewish Studies at Hartford International University. She reads the birth stories in Matthew and Luke as Jewish stories told by Jews. On Isaiah 7:14 she writes: “Matthew, reading Isaiah in Greek, finds a virginal conception; other Jews, reading the Hebrew, do not.”"
+    link: "https://www.thetorah.com/article/the-jewish-origins-of-the-christmas-story"
+  "jwa|Hagar: Bible":
+    note: "By Tikva Frymer-Kensky, professor of Hebrew Bible at the University of Chicago, who died in 2006; updated by Tamar Kamionkowski. Law 146 of Hammurabi lets a mistress treat a slave who bore a child, and then claimed to be her equal, as an ordinary slave. “Hagar, the slave from Egypt, foreshadows Israel, the future slaves in Egypt.” Hagar is also the only person in the Hebrew Bible who gives God a name."
+    link: "https://jwa.org/encyclopedia/article/hagar-bible"
+  "jwa|Miriam: Bible":
+    note: "By Phyllis Trible, who taught at Union Theological Seminary in New York and at Wake Forest University. Miriam is the first woman whom the Bible calls a prophet. Trible writes that studies show the long song at the sea to be “itself the Song of Miriam,” and that later “prophecy remembers her as the equal of Moses and Aaron.” After her punishment Miriam never speaks again in the story."
+    link: "https://jwa.org/encyclopedia/article/miriam-bible"
+  "frontline-jesus|Judaism’s First Century Diversity":
+    note: "Paula Fredriksen, a historian at Boston University, speaks about the Jewish groups that the historian Josephus describes. His numbers for them are small, she says, “but there were millions of Jews in antiquity, which means that most people belonged to none of these groups.” She calls them “a silent majority,” because they left nothing in writing."
+    link: "https://www.pbs.org/wgbh/pages/frontline/shows/religion/portrait/judaism.html"
+  "boyarin-1994|Introduction and chapters 2–3":
+    note: "Boyarin reads Paul “as a Jewish cultural critic.” Paul’s letters are for him a debate inside Jewish culture. Treating Paul as the founder of a new religion describes, he says, something that happened “only after his death.” The question that troubled Paul most was how the rest of the people in God’s world fit into the plan revealed to the Jews."
+    link: "https://publishing.cdlib.org/ucpressebooks/view?docId=ft7w10086w&brand=ucpress"
+  "reynolds-2018|Introduction":
+    note: "We read these words in his university’s announcement of the book, which quotes it and him. “The Quran is an original work in literary and religious terms, but also a work which depends heavily on its audience’s knowledge of the Bible.” About a quarter of its verses tell of prophets and others known from Jewish and Christian tradition. It is “not so much borrowing from any particular work,” he says, as coming from a culture in which these traditions were discussed."
+    link: "https://news.nd.edu/news/connections-between-quran-and-bible-illuminated-in-new-commentary/"
+  "neuwirth-2010|pp. 142–143":
+    note: "Neuwirth describes the Qur’an in its first years as “a still-mobile text reflecting an oral theological-philosophical debate.” It was spoken, she writes, “to listeners whose education already comprises biblical and post-biblical lore.” She sets it beside the Talmud and the writings of the early church teachers, which were being put together in the same age: “These writings, not the Bible, as is often held, are the literary counterparts of the Qur’ān.”"
+    link: "https://journal.oraltradition.org/wp-content/uploads/files/articles/25i/10_25.1.pdf"

@@ -210,6 +210,7 @@ const SHORT: Record<string, string> = {
   jwa: "Encyclopedia of Jewish Women,", "catholic-encyclopedia": "Catholic Encyclopedia,", "encyclopaedia-iranica": "Encyclopaedia Iranica,", "bible-odyssey": "Bible Odyssey,", livius: "Livius,",
   "genesis-apocryphon": "Genesis Apocryphon,", "community-rule": "Community Rule,", "war-scroll": "War Scroll,", "pesher-habakkuk": "Commentary on Habakkuk,", "temple-scroll": "Temple Scroll,", zohar: "Zohar,", "ketef-hinnom": "Ketef Hinnom amulets,", "samaritan-torah": "Samaritan Torah,", "gospel-of-thomas": "Gospel of Thomas,", didache: "Didache", "scholem-1941": "Scholem, Major Trends in Jewish Mysticism,", "patai-1967": "Patai, The Hebrew Goddess,",
   "hiebert-2026": "Hiebert,", "calvin-genesis": "Calvin, Commentary on Genesis,",
+  "frontline-jesus": "PBS Frontline, From Jesus to Christ,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

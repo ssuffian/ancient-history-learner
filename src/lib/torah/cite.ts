@@ -191,6 +191,9 @@ const SHORT: Record<string, string> = {
   "judaea-capta": "“Judea captured” coins", "ameling-2018": "Ameling, review of Zollschan’s Rome and Judaea", "lendering-siege": "Lendering, on the destruction of Jerusalem", "iaa-2011": "Israel Antiquities Authority, 2011",
   "wikipedia": "Wikipedia:", "pilate-stone": "Pilate Stone",
   "cassius-dio": "Cassius Dio, Roman History", "arch-of-titus": "Arch of Titus",
+  "assumption-of-moses": "Testament of Moses", "philo-moses": "Philo, On the Life of Moses", "sifrei-deuteronomy": "Sifrei Deuteronomy", "ibn-ezra": "Ibn Ezra on",
+  egeria: "Egeria, Pilgrimage:", "origen-principles": "Origen, On First Principles", "clement-stromata": "Clement of Alexandria, Stromata", livy: "Livy, History of Rome",
+  muslim: "Sahih Muslim", "spinoza-1670": "Spinoza, Theologico-Political Treatise,", "driver-1895": "Driver, Deuteronomy,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

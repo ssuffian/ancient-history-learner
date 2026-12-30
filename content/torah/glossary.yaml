@@ -319,3 +319,7 @@
 - { term: "Strabo", match: ["Strabo"], text: "A Greek writer at about the time of Jesus, who described the lands of the world." }
 - { term: "Cicero", match: ["Cicero"], text: "A famous Roman lawyer and politician, who died in 43 BCE." }
 - { term: "Antipater", match: ["Antipater"], text: "A rich man from Idumea, south of Judea. He helped Hyrcanus and the Romans, and was the father of King Herod." }
+- { term: "Philo of Alexandria", match: ["Philo of Alexandria"], text: "A Jewish thinker in Egypt who lived from about 20 BCE to 50 CE. He wrote in Greek and explained the Torah with the help of Greek philosophy." }
+- { term: "Ibn Ezra", match: ["Ibn Ezra"], text: "Abraham ibn Ezra, a Jewish poet and Bible commentator from Spain, 1089–1167. He paid close attention to grammar and to hard questions in the text." }
+- { term: "Spinoza", match: ["Spinoza"], text: "Baruch Spinoza, a philosopher from the Jewish community of Amsterdam, 1632–1677. He was one of the first to argue openly that Moses did not write the Torah." }
+- { term: "Pisgah", match: ["Pisgah"], text: "A name in the Bible for the mountain, or the ridge, from which Moses sees the promised land. It is used beside the name Mount Nebo." }

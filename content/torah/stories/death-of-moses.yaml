@@ -21,7 +21,7 @@ history:
   status: none
   label: No outside evidence
   text: "No writing from Moses’ own time mentions him or his death. The Bible says that nobody knows where he was buried. The mountain is a real place in today’s Jordan, and Christians have shown it to visitors as the mountain of Moses since the 300s CE."
-  cites: [finkelstein-silberman-2001, "deut|Deut 34:1-6", "egeria|Mount Nebo"]
+  cites: ["finkelstein-silberman-2001|chapter 2, on Egyptian records and the Sinai surveys", "deut|Deut 34:1-6", "egeria|Mount Nebo"]
 written:
   label: Probably between about 700 and 400 BCE
   short: "Most scholars think that the main part of Deuteronomy, the fifth book of the Torah, was written in the 600s BCE. The last four chapters join pieces by several writers. The two poems in them may be older than the story around them."
@@ -277,7 +277,7 @@ retellings:
     title: Several endings made into one
     same: "Scholars read the same four chapters."
     different: "Most think that they join a farewell speech, two older poems and more than one account of the death. They were written down many centuries after the time of the story. Whether there is a memory of a real man behind them cannot be shown."
-    cites: ["driver-1895|on Deut 34", friedman-1987, finkelstein-silberman-2001]
+    cites: ["driver-1895|on Deut 34", friedman-1987, "finkelstein-silberman-2001|introduction, on when the history books were written"]
 remember:
   - "Moses sees the promised land and dies outside it. Joshua leads the people in."
   - "The Bible gives two reasons: God’s anger at the people, and what Moses did at the rock."

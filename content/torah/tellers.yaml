@@ -33,4 +33,4 @@
   when: "Mostly since the 1800s, and still changing."
   cares: "What can be shown: who wrote a text, when, and what the ground confirms."
   watch: "Finding no evidence is not the same as proving something did not happen. Scholars disagree, and the site says where."
-  cites: [friedman-1987, finkelstein-silberman-2001, kitchen-2003]
+  cites: [friedman-1987, "finkelstein-silberman-2001|introduction, on when the history books were written", kitchen-2003]

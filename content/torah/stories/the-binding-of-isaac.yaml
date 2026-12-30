@@ -21,7 +21,7 @@ history:
   status: setting
   label: No outside evidence
   text: "Nothing outside the Bible mentions Abraham or Isaac. The stories picture herding families moving between walled towns, a way of life known over many centuries, so the setting does not give a date. Many scholars think the stories were written down more than a thousand years after the time they describe."
-  cites: [finkelstein-silberman-2001]
+  cites: ["finkelstein-silberman-2001|chapter 1, on camels and other late details"]
 written:
   label: Probably between about 800 and 400 BCE
   short: "Genesis 22 is a finished, careful piece of writing, and it says nothing about when it was made. Scholars place it anywhere from the time of the kings of Israel to the years after the exile in Babylon."
@@ -42,7 +42,7 @@ timeline:
   band: { from: -850, to: -400, label: Genesis 22 is probably being written }
   set:
     - { title: "The traditional count", from: -1700, to: -1650, when: "About 1676 BCE", voice: jewish, text: "Year 2085 on the traditional count, if Isaac is 37.", cites: ["genesis-rabbah|55:4"] }
-    - { title: "The world the stories picture", from: -2000, to: -1200, when: "Somewhere between 2000 and 1200 BCE", voice: scholars, guess: true, cites: [finkelstein-silberman-2001] }
+    - { title: "The world the stories picture", from: -2000, to: -1200, when: "Somewhere between 2000 and 1200 BCE", voice: scholars, guess: true, cites: ["finkelstein-silberman-2001|chapter 1, on camels and other late details"] }
   written:
     - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
     - { title: "Genesis 22", from: -850, to: -400, when: "Between about 850 and 400 BCE", voice: scholars, guess: true, text: "Many scholars give it to a writer they call E, from the northern kingdom, because it says “God” in the command and not “the LORD.” Others think it was written during the exile or after it. The range is wide, because the chapter has nothing in it that can be dated.", cites: [friedman-1987, van-seters-2015] }

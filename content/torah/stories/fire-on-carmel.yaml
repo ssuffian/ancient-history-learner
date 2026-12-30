@@ -36,7 +36,7 @@ timeline:
   written:
     - { title: "Stories about Elijah", from: -850, to: -620, when: "Some time after 850 BCE", voice: scholars, guess: true, text: "Many scholars think that stories about Elijah were told on their own before they became part of Kings. How early is disputed.", cites: [wikander-2014] }
     - { title: "Kings, by tradition", from: -600, to: -570, when: "About 600–570 BCE", voice: jewish, guess: true, text: "The Talmud, the great collection of the rabbis’ teaching, names the prophet Jeremiah as the author.", cites: ["talmud-bavli|Bava Batra 15a:2"] }
-    - { title: "The books of Kings", from: -620, to: -550, when: "Between about 620 and 550 BCE", voice: scholars, guess: true, text: "One long history judges each king by one question: did he serve only the LORD?", cites: [finkelstein-silberman-2001, "1kgs|1 Kgs 16:29-33"] }
+    - { title: "The books of Kings", from: -620, to: -550, when: "Between about 620 and 550 BCE", voice: scholars, guess: true, text: "One long history judges each king by one question: did he serve only the LORD?", cites: ["finkelstein-silberman-2001|introduction, on when the history books were written", "1kgs|1 Kgs 16:29-33"] }
     - { title: "Malachi’s promise", from: -500, to: -400, when: "About the 5th century BCE", voice: torah, guess: true, text: "The last book of the prophets says that God will send Elijah again.", cites: ["mal|Mal 4:5-6"] }
 written:
   label: Older stories, joined between about 620 and 550 BCE

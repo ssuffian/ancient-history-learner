@@ -296,6 +296,18 @@ export const Authors = z.object({
 });
 export type Authors = z.infer<typeof Authors>;
 
+/** The page about Josephus, the Jewish historian (content/torah/josephus.yaml). */
+const Told = z.object({ title: z.string(), text: z.string(), cites: Cites });
+export const Josephus = z.object({
+  life: z.array(Told.extend({ when: z.string() })).min(1),
+  books: z.array(Told.extend({ when: z.string() })).min(1),
+  only: z.array(Told).min(1),
+  jesus: z.array(Told).min(1),
+  trust: z.array(Told).min(1),
+  after: z.array(Told).min(1),
+});
+export type Josephus = z.infer<typeof Josephus>;
+
 export const Teller = z.object({
   voice: VoiceEnum,
   texts: z.string(),
@@ -473,6 +485,7 @@ export interface Torah {
   timeline?: Timeline;
   writings?: Writing[];
   authors?: Authors;
+  josephus?: Josephus;
   followers?: Follower[];
   rabbis?: Follower[];
   companions?: Follower[];

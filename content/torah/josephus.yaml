@@ -1,0 +1,101 @@
+# The page about Josephus (/josephus).
+# life: his life in order. only: what we know mainly from him. jesus: what he says about Jesus, James and John.
+# trust: reasons to believe him or doubt him. after: who kept his books.
+life:
+  - when: "37 or 38 CE"
+    title: A priest’s son
+    text: "He is born in Jerusalem, about seven years after the death of Jesus. His Hebrew name is Yosef ben Matityahu, Joseph son of Matthias. His father is a priest of the Temple. By his own account, leading men come to ask him about the law when he is fourteen. As a teenager he lives for three years with a hermit in the desert."
+    cites: ["josephus-life|1", "josephus-life|2", "wikipedia|Josephus"]
+  - when: "About 64 CE"
+    title: A shipwreck on the way to Rome
+    text: "He sails to Rome to ask for the release of some Jewish priests held there. The ship sinks with about 600 people on board. He swims all night, and is one of 80 who are picked up. In Rome he meets Poppaea, the wife of the emperor Nero, and she gets the priests freed."
+    cites: ["josephus-life|3"]
+  - when: "66–67 CE"
+    title: A commander against Rome
+    text: "The Jews of Judea revolt against Rome. Josephus says that he warned them they could not win. But he joins, and is put in charge of Galilee, in the north. He is about thirty."
+    cites: ["josephus-life|4", "josephus-wars|2.20.4"]
+  - when: "67 CE"
+    title: The cave
+    text: "The Romans take Yodfat, the town that he is defending. He hides in a cave with forty others. They would rather die than surrender, so they draw lots, and each man is killed by the next. Josephus is one of the last two alive. He talks the other man into giving up with him."
+    cites: ["josephus-wars|3.8.1", "josephus-wars|3.8.7"]
+  - when: "67–69 CE"
+    title: "“You will be emperor”"
+    text: "Josephus is brought in chains to Vespasian, the Roman general. He says that God has sent him with a message: Vespasian will be emperor. Two years later it comes true, and Josephus goes free. Suetonius, a Roman writer, tells of this prediction too."
+    cites: ["josephus-wars|3.8.9", "suetonius|Vespasian 5"]
+  - when: "70 CE"
+    title: Outside the walls of Jerusalem
+    text: "Vespasian’s son Titus surrounds Jerusalem. Josephus is with him, and shouts to the people inside to give up and save the Temple. They curse him. The city falls and the Temple burns. Later he sees three men he knows hanging on crosses, and begs Titus for their lives. One of them survives."
+    cites: ["josephus-wars|6.2.1", "josephus-life|75"]
+  - when: "From 71 CE"
+    title: A writer in Rome
+    text: "Vespasian gives him rooms in his own old house, Roman citizenship and money every year. Josephus takes the family name of the emperors, Flavius. He writes in Rome for the rest of his life, and dies about 100 CE. Nobody recorded where or how."
+    cites: ["josephus-life|76", "wikipedia|Josephus"]
+books:
+  - title: The Jewish War
+    when: "About 75–79 CE"
+    text: "How the revolt began, how Jerusalem fell, and what came after. He first wrote it in his own language, and that version is lost. Helpers in Rome worked with him on the Greek. He gave copies to Vespasian and Titus, the two generals who had won."
+    cites: ["josephus-wars|preface 1", "against-apion|1.9", "wikipedia|The Jewish War"]
+  - title: Jewish Antiquities
+    when: "Finished in 93 or 94 CE"
+    text: "The history of the Jews in twenty books, from the creation of the world to the eve of the revolt. The first half retells the Hebrew Bible for Greek and Roman readers. This is the book that we quote most in our Bible stories."
+    cites: ["josephus-antiquities|preface 3", "josephus-antiquities|20.12.1"]
+  - title: Life
+    when: "Soon after 94 CE"
+    text: "His own story, and mostly about his months as a commander in Galilee. Other people had blamed him for what he did there. This is his answer."
+    cites: ["josephus-life|7", "josephus-life|76"]
+  - title: Against Apion
+    when: "After 94 CE"
+    text: "A defense of the Jews against Greek and Egyptian writers who mocked them. Apion, a scholar from Egypt, was one. To answer these writers, Josephus copies out long parts of their books. Many of those books are now lost, so his copy is all we have."
+    cites: ["against-apion|1.26", "against-apion|1.28"]
+only:
+  - title: The fall of Jerusalem
+    text: "He wrote the only full account of the war by someone who was there. Roman writers and the rabbis tell parts of it, but they lived later."
+    cites: ["josephus-wars|6.4.5"]
+  - title: Masada
+    text: "Masada is a fortress by the Dead Sea, where rebels held out after Jerusalem fell. Josephus says that 960 people there chose to die rather than be slaves. No other ancient writer tells this. He was not there. He says that two women hid with five children, and lived."
+    cites: ["josephus-wars|7.9.1", "wikipedia|Masada"]
+  - title: King Herod’s Temple
+    text: "Herod was king of Judea for the Romans when Jesus was born, according to the Gospel of Matthew. Josephus describes how he rebuilt the Temple, with a thousand wagons for the stone. Most of what we know about Herod’s life comes from Josephus."
+    cites: ["josephus-antiquities|15.11.1", "josephus-antiquities|15.11.2", "matthew|Matt 2:1"]
+  - title: Stories that the Bible does not have
+    text: "In the Bible we hear almost nothing about Moses as a child in Egypt. Josephus says that the king puts his crown on the little boy’s head, and Moses throws it down and steps on it. The rabbis tell stories like this too, but in books written much later."
+    cites: ["josephus-antiquities|2.9.7"]
+jesus:
+  - title: James, the brother of Jesus
+    text: "Josephus says that about 62 CE a high priest had a man named James stoned to death. He calls him “the brother of Jesus, who was called Christ.” Some people in Jerusalem thought it unjust, and the high priest lost his post. Most scholars think that Josephus wrote this."
+    cites: ["josephus-antiquities|20.9.1", "wikipedia|Josephus on Jesus"]
+  - title: John the Baptist
+    text: "John was a preacher who washed people in water as a sign of a new life. Josephus calls him a good man. The ruler Herod Antipas, a son of King Herod, had him killed because he feared a revolt. The Gospels give another reason: John had spoken against Herod’s marriage. Nearly all scholars think that this passage is real."
+    cites: ["josephus-antiquities|18.5.2", "mark|Mark 6:17-28", "wikipedia|Josephus on Jesus"]
+  - title: The passage about Jesus himself
+    text: "The copies we have say that Jesus was a wise man who did wonderful things, and that Pilate, the Roman governor, had him put on a cross. They also say “He was the Christ,” and that he appeared alive again on the third day. That is what a Christian would write. It is strange from a Jew who never says that he became one."
+    cites: ["josephus-antiquities|18.3.3"]
+  - title: Did a Christian change it?
+    text: "Most scholars think so. On this view Josephus wrote a few plain sentences about Jesus, and a Christian who copied the book added to them. About 248 CE Origen, a Christian teacher, had read Josephus, and wrote that he did not believe that Jesus was the Christ. An Arabic copy from the 900s has a more careful wording. A few scholars think that it is all real, and a few that it is all false."
+    cites: ["origen-celsus|1.47", "wikipedia|Josephus on Jesus"]
+trust:
+  - title: He had powerful friends to please
+    text: "The emperors who paid Josephus were the men who had destroyed Jerusalem. He writes that Titus wanted to save the Temple, and that a soldier burned it without orders. Sulpicius Severus, a Christian writing about 403 CE, says the opposite: Titus wanted it gone."
+    cites: ["josephus-life|76", "josephus-wars|6.4.3", "sulpicius-severus|2.30"]
+  - title: He had himself to defend
+    text: "Many Jews saw him as a traitor, and he tells his own story twice. In The Jewish War he is sent to Galilee as a commander. In his Life, written about twenty years later, he is sent to talk rebels into laying down their weapons. Both may be partly true, but they do not sound the same."
+    cites: ["josephus-wars|2.20.4", "josephus-life|7"]
+  - title: He changes the Bible, and says that he does not
+    text: "He promises to add nothing and take nothing away. Yet when Moses comes down from Mount Sinai, the golden calf is missing. In the Bible the people make this idol while Moses is gone. Perhaps Josephus did not want Roman readers to laugh at the Jews."
+    cites: ["josephus-antiquities|preface 3", "josephus-antiquities|3.5.7-8", "exod|Exod 32:1-6"]
+  - title: His numbers are too big
+    text: "He says that 1,100,000 people died in the siege of Jerusalem. Most historians think that the city could not have held so many."
+    cites: ["josephus-wars|6.9.3", "tacitus-histories|5.13"]
+  - title: The ground often agrees with him
+    text: "At Yodfat, where he was captured, archaeologists found a Roman ramp, dozens of arrowheads, and the bones of about thirty people in a water tank. At Masada they found the Roman camps and ramp. They have not found proof that 960 people killed themselves there."
+    cites: ["jewish-virtual-library|Yodefat", "wikipedia|Masada"]
+after:
+  - title: Christians kept his books
+    text: "They read him because he describes the world of Jesus. They also saw the fall of the Temple as something that Jesus had foretold. The oldest Greek copies we have were made by Christian monks, about a thousand years after his death."
+    cites: ["wikipedia|Josephus on Jesus", "mark|Mark 13:1-2"]
+  - title: The rabbis hardly mention him
+    text: "The rabbis, the teachers who rebuilt Jewish life after the war, almost never name him. But they tell a story very like his. In the Talmud, the great record of their teaching, it is the rabbi Yohanan ben Zakkai who leaves Jerusalem and greets Vespasian as emperor."
+    cites: ["wikipedia|The Jewish War", "talmud-bavli|Gittin 56a:15-18"]
+  - title: Jews read him again
+    text: "In the 900s a Jew in Italy retold this history in Hebrew, in a book called Josippon. For a long time many Jews thought of Josephus himself as a traitor. In the 1900s many came to see him more kindly, as a man who had saved the story of his people."
+    cites: ["wikipedia|The Jewish War"]

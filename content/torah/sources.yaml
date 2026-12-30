@@ -179,6 +179,10 @@ about:
     about: "A Jewish poet, probably in Egypt in the 2nd century BCE, who wrote a Greek play about the Exodus. About 270 lines survive."
   "against-apion":
     about: "Josephus’ defense of the Jews against the people who attacked them, written about 95 CE. It quotes at length from books that are now lost, among them Manetho’s history of Egypt."
+  "josephus-life":
+    about: "The story of his own life by the Jewish historian Josephus, written in Rome soon after 94 CE. In it he defends what he did in the war against Rome."
+  "origen-celsus":
+    about: "A long answer to Celsus, a Greek writer who had attacked the Christians. Origen, a Christian teacher in Caesarea, wrote it about 248 CE."
   "philo-byblos":
     about: "A scholar from Byblos, on the coast of Lebanon, about 100 CE. He wrote in Greek about the old gods of Phoenicia. Only the parts that later writers quoted survive."
   "inana-shukaletuda":
@@ -6973,3 +6977,113 @@ passages:
   "wikipedia|Korahites":
     note: "Says that a piece of pottery with writing from the 700s BCE was found at Tel Arad in the 1960s. It lists several families, and one is “the sons of Korah.”"
     link: "https://en.wikipedia.org/wiki/Korahites"
+  "josephus-life|1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/autobiog.html"
+    lines:
+      - { text: "I am not only sprung from a sacerdotal family in general, but from the first of the twenty-four courses; and as among us there is not only a considerable difference between one family of each course and another, I am of the chief family of that first course also; nay, further, by my mother I am of the royal blood; for the children of Asamoneus, from whom that family was derived, had both the office of the high priesthood, and the dignity of a king, for a long time together." }
+      - { text: "as was I born to Matthias in the first year of the reign of Caius Caesar." }
+  "josephus-life|2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/autobiog.html"
+    lines:
+      - { text: "when I was a child, and about fourteen years of age, I was commended by all for the love I had to learning; on which account the high priests and principal men of the city came then frequently to me together, in order to know my opinion about the accurate understanding of points of the law." }
+      - { text: "when I was informed that one, whose name was Banus, lived in the desert, and used no other clothing than grew upon trees, and had no other food than what grew of its own accord, and bathed himself in cold water frequently, both by night and by day, in order to preserve his chastity, I imitated him in those things, and continued with him three years." }
+  "josephus-life|3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/autobiog.html"
+    lines:
+      - { text: "Accordingly I came to Rome, though it were through a great number of hazards by sea; for as our ship was drowned in the Adriatic Sea, we that were in it, being about six hundred in number, swam for our lives all the night; when, upon the first appearance of the day, and upon our sight of a ship of Cyrene, I and some others, eighty in all, by God's providence, prevented the rest, and were taken up into the other ship." }
+      - { text: "became known to Poppea, Caesar's wife, and took care, as soon as possible, to entreat her to procure that the priests might be set at liberty. And when, besides this favor, I had obtained many presents from Poppea, I returned home again." }
+  "josephus-life|4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/autobiog.html"
+    lines:
+      - { text: "I therefore endeavored to put a stop to these tumultuous persons, and persuaded them to change their minds; and laid before their eyes against whom it was that they were going to fight, and told them that they were inferior to the Romans not only in martial skill, but also in good fortune;" }
+      - { text: "I foresaw that the end of such a war would be most unfortunate to us. But I could not persuade them; for the madness of desperate men was quite too hard for me." }
+  "josephus-life|7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/autobiog.html"
+    lines:
+      - { text: "they sent me and two others of the priests, who were men of excellent characters, Joazar and Judas, in order to persuade the ill men there to lay down their arms," }
+  "josephus-life|75":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/autobiog.html"
+    lines:
+      - { text: "when I was sent by Titus Caesar with Cerealins, and a thousand horsemen, to a certain village called Thecoa, in order to know whether it were a place fit for a camp, as I came back, I saw many captives crucified, and remembered three of them as my former acquaintance. I was very sorry at this in my mind, and went with tears in my eyes to Titus, and told him of them; so he immediately commanded them to be taken down, and to have the greatest care taken of them, in order to their recovery; yet two of them died under the physician's hands, while the third recovered." }
+  "josephus-life|76":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/autobiog.html"
+    lines:
+      - { text: "when we were come to Rome, I had great care taken of me by Vespasian; for he gave me an apartment in his own house, which he lived in before he came to the empire. He also honored me with the privilege of a Roman citizen, and gave me an annual pension;" }
+  "josephus-wars|preface 1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-pref.html"
+    lines:
+      - { text: "to translate those books into the Greek tongue, which I formerly composed in the language of our country, and sent to the Upper Barbarians; Joseph, the son of Matthias, by birth a Hebrew, a priest also, and one who at first fought against the Romans myself, and was forced to be present at what was done afterwards, [am the author of this work]." }
+  "josephus-wars|2.20.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-2.html"
+    lines:
+      - { text: "But John, the son of Matthias, was made governor of the toparchies of Gophnitica and Acrabattene; as was Josephus, the son of Matthias, of both the Galilees. Gamala also, which was the strongest city in those parts, was put under his command." }
+  "josephus-wars|3.8.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/war-3.html"
+    lines:
+      - { text: "there he met with forty persons of eminency that had concealed themselves, and with provisions enough to satisfy them for not a few days." }
+  "josephus-antiquities|preface 3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-pref.html"
+    lines:
+      - { text: "I have already promised so to do throughout this undertaking; and this without adding any thing to what is therein contained, or taking away any thing therefrom." }
+  "josephus-antiquities|3.5.7-8":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-3.html"
+    lines:
+      - { text: "But when the forty days, and as many nights, were over, Moses came down, having tasted nothing of food usually appointed for the nourishment of men. His appearance filled the army with gladness, and he declared to them what care God had of them, and by what manner of conduct of their lives they might live happily;" }
+      - { text: "he showed them the two tables, with the ten commandments engraven upon them, five upon each table; and the writing was by the hand of God." }
+  "josephus-antiquities|18.3.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-18.html"
+    lines:
+      - { text: "Now there was about this time Jesus, a wise man, if it be lawful to call him a man; for he was a doer of wonderful works, a teacher of such men as receive the truth with pleasure. He drew over to him both many of the Jews and many of the Gentiles. He was [the] Christ. And when Pilate, at the suggestion of the principal men amongst us, had condemned him to the cross, those that loved him at the first did not forsake him; for he appeared to them alive again the third day; as the divine prophets had foretold these and ten thousand other wonderful things concerning him. And the tribe of Christians, so named from him, are not extinct at this day." }
+  "josephus-antiquities|18.5.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-18.html"
+    lines:
+      - { text: "John, that was called the Baptist: for Herod slew him, who was a good man, and commanded the Jews to exercise virtue, both as to righteousness towards one another, and piety towards God, and so to come to baptism;" }
+      - { text: "Herod, who feared lest the great influence John had over the people might put it into his power and inclination to raise a rebellion, (for they seemed ready to do any thing he should advise,) thought it best, by putting him to death, to prevent any mischief he might cause," }
+      - { text: "Accordingly he was sent a prisoner, out of Herod's suspicious temper, to Macherus, the castle I before mentioned, and was there put to death." }
+  "josephus-antiquities|20.12.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/ant-20.html"
+    lines:
+      - { text: "this very day, which is the thirteenth year of the reign of Caesar Domitian, and the fifty-sixth year of my own life." }
+  "against-apion|1.9":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://pseudepigrapha.com/josephus/apion-1.html"
+    lines:
+      - { text: "Afterward I got leisure at Rome; and when all my materials were prepared for that work, I made use of some persons to assist me in learning the Greek tongue, and by these means I composed the history of those transactions." }
+      - { text: "to them I presented those books first of all, and after them to many of the Romans who had been in the war." }
+  "suetonius|Vespasian 5":
+    edition: "Translation: J. C. Rolfe, 1914 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Vespasian*.html"
+    lines:
+      - { text: "one of his high-born prisoners, Josephus by name, as he was being put in chains, declared most confidently that he would soon be released by the same man, who would then, however, be emperor." }
+  "origen-celsus|1.47":
+    edition: "Translation: Frederick Crombie, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/04161.htm"
+    lines:
+      - { text: "For in the 18th book of his Antiquities of the Jews , Josephus bears witness to John as having been a Baptist, and as promising purification to those who underwent the rite. Now this writer, although not believing in Jesus as the Christ" }
+  "wikipedia|Josephus":
+    note: "Gives his Jewish name, Yosef ben Mattityahu, and dates of about 37 to 100 CE. Says that he went to Rome in 71 CE with Titus, and that later Jews often saw him as a traitor."
+    link: "https://en.wikipedia.org/wiki/Josephus"
+  "wikipedia|Josephus on Jesus":
+    note: "Says that most scholars think Josephus did write about Jesus, and that Christians later added to it. Tells of the Arabic version by Agapius, found by Shlomo Pines in 1971. Says that most scholars accept the passages about James and John the Baptist."
+    link: "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
+  "wikipedia|The Jewish War":
+    note: "Dates the Greek book to about 75 CE. Says that the earlier version in his own language is lost, that the rabbis almost never name him, and that Jewish views of him had softened by the 20th century. Describes Josippon, a Hebrew book of the 900s."
+    link: "https://en.wikipedia.org/wiki/The_Jewish_War"
+  "jewish-virtual-library|Yodefat":
+    note: "Describes the dig at Yodfat, the town that Josephus defended. The diggers found a Roman siege ramp, dozens of iron arrowheads, stones thrown by machines, and the skeletons of about 30 men, women and children in a water cistern."
+    link: "https://www.jewishvirtuallibrary.org/yodefat"

@@ -31,7 +31,7 @@ export default async function TellersPage() {
               {names(t.voice).length > 0 && (
                 <div className="sm:grid sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-4">
                   <dt className="font-semibold">Writings we use most</dt>
-                  <dd><ul className="space-y-1">{names(t.voice).map((w) => <li key={w.id}>{w.name} <span className="text-foreground/70">({w.when.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())})</span></li>)}</ul></dd>
+                  <dd><ul className="space-y-1">{names(t.voice).map((w) => <li key={w.id}>{w.id === "josephus" ? <Link href="/josephus" className={link}>{w.name}</Link> : w.name} <span className="text-foreground/70">({w.when.replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())})</span></li>)}</ul></dd>
                 </div>
               )}
               {MORE[t.voice] && <div><dt className="sr-only">More</dt><dd><Link href={MORE[t.voice]!.href} className={link}>{MORE[t.voice]!.label}</Link></dd></div>}
@@ -42,7 +42,7 @@ export default async function TellersPage() {
       </ul>
       <section aria-labelledby="fit" className="max-w-2xl space-y-3 leading-relaxed">
         <h2 id="fit" className="font-display text-2xl font-semibold tracking-tight">Why these groups?</h2>
-        <p>The groups are our choice, to keep the pages easy to follow. They are not the only way to sort the tellers, and some writers fit badly. Josephus, for example, was a Jew who wrote for Romans. We put him with Jewish tradition, but the rabbis did not use his books.</p>
+        <p>The groups are our choice, to keep the pages easy to follow. They are not the only way to sort the tellers, and some writers fit badly. Josephus, for example, was a Jew who wrote for Romans. We put him with Jewish tradition, but the rabbis did not use his books. <Link href="/josephus" className={link}>Read more about Josephus</Link>.</p>
         <p>Some tellers have no group here. The Samaritans, a people closely related to the Jews, have their own copy of the Torah and their own traditions about it. We mention them where they come up.</p>
       </section>
       <p>Every work this site cites is listed in <Link href="/sources" className={link}>Sources</Link>.</p>

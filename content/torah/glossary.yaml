@@ -38,7 +38,7 @@
 - { term: "Book of Jubilees", match: ["Book of Jubilees", "Jubilees"], text: "A Jewish retelling of Genesis from the 100s BCE, full of exact dates. It is not in the Jewish Bible." }
 - { term: "Dead Sea Scrolls", text: "Hundreds of Jewish scrolls from about 250 BCE to 70 CE, found in caves near the Dead Sea from 1947 on. They include the oldest copies of most books of the Hebrew Bible." }
 - { term: "Book of Giants", text: "A Jewish story about the giants before the flood. Pieces of it were found among the Dead Sea Scrolls." }
-- { term: "Josephus", text: "A Jewish historian who wrote in Rome from about 75 to 95 CE. He retold the Bible for Greek and Roman readers." }
+- { term: "Josephus", text: "A Jewish historian who wrote in Rome from about 75 to 95 CE. He retold the Bible for Greek and Roman readers.", page: "/josephus" }
 - { term: "Covenant", hebrew: "בְּרִית", match: ["covenant"], text: "A solemn agreement or promise that binds both sides. God makes one with Noah, with Abraham, and with Israel at Sinai." }
 - { term: "Clean animals", match: ["clean animals", "clean birds"], text: "Animals fit for sacrifice, and later for eating. It has nothing to do with dirt." }
 - { term: "Exile", hebrew: "גָּלוּת", match: ["exile", "exiles"], text: "The years after 586 BCE, when Babylon destroyed Jerusalem and took many of its people away. Persia let them go home from 539 BCE.", page: "/when-where/exile" }

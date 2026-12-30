@@ -1,0 +1,347 @@
+id: the-wilderness
+title: Forty Years in the Wilderness
+order: 13
+group: wilderness
+status: ready
+reference: Numbers 13–25
+line: "Spies, a revolt, and a foreign prophet hired to curse."
+who:
+  - { person: moses, name: Moses, role: "The leader of Israel. He keeps saving the people from God’s anger, until he loses his own temper." }
+  - { person: aaron, name: Aaron, role: "Moses’ brother and the first high priest. Others think that they should have his job." }
+  - { name: Joshua and Caleb, role: "Two of the twelve spies. They alone say that the land can be taken." }
+  - { name: Korah, role: "A cousin of Moses and Aaron, from the tribe of Levi. He leads a revolt." }
+  - { name: Balaam, role: "A famous foreign prophet. The king of Moab hires him to put a curse on Israel." }
+  - { name: Phinehas, role: "Aaron’s grandson. He kills two people with a spear, and God rewards him." }
+places: [kadesh, hebron, timna, deir-alla, plains-of-moab]
+torahTime:
+  label: Years 2449 to 2488 from Adam
+  year: 2449
+  basis: tradition
+  text: "Numbers says that the wandering lasted forty years. In Jewish tradition Israel left Egypt in the year 2448, and the spies set out a year later. Aaron dies in the fortieth year, and Balaam comes soon afterward. The Torah tells almost nothing about the years in between."
+  cites: ["num|Num 14:33-34", "num|Num 33:38", "deut|Deut 2:14"]
+history:
+  status: debated
+  label: No trace has been found
+  text: "Archaeologists have dug at the oasis that is probably Kadesh, where Israel camps. They found nothing from the time of Moses. A smaller group could have passed without leaving a mark. One name does turn up outside the Bible. A wall in Jordan, painted in about 800 BCE, tells of Balaam, son of Beor."
+  cites: ["wikipedia|Kadesh (biblical)", finkelstein-silberman-2001, "deir-alla-inscription|the vision"]
+written:
+  label: Probably between about 900 and 400 BCE
+  short: "Numbers is a mixture of old poems, stories, laws and lists. Many scholars see two main layers here: older stories, and a later version by priests."
+  settings:
+    - { voice: scholars, title: "In the time of the kings (about 900–700 BCE)", text: "Israel and Judah lived next to Moab and Edom, and fought them often. A tale about a king of Moab who pays for a curse and gets a blessing would have pleased people then.", cites: ["num|Num 24:10-17", friedman-1987] }
+    - { voice: scholars, title: "When priests led the people (about 550–400 BCE)", text: "Judah had no king any more. The priests of the Temple were its leaders. Who was allowed to be a priest? The stories of Korah and Phinehas both answer that question.", cites: ["num|Num 16:40", "num|Num 25:12-13", friedman-1987] }
+    - { voice: jewish, title: "With Moses (about 1270 BCE)", text: "The Talmud says that Moses wrote the Torah. It adds that he also wrote “the portion of Balaam,” as if somebody had asked how he could know what happened there.", cites: ["talmud-bavli|Bava Batra 14b"] }
+  clues:
+    - { title: One rock too many, text: "Moses gets water from a rock near Sinai, and again here, almost forty years later. Both places are called Meribah, “quarrel.” It may be one story that was told in two ways.", cites: ["exod|Exod 17:5-7", "num|Num 20:7-13"] }
+    - { title: A name that is missing, text: "Deuteronomy and Psalm 106 remember the men whom the earth swallowed. They name Dathan and Abiram, and they never mention Korah.", cites: ["deut|Deut 11:6", "ps|Ps 106:16-18"] }
+    - { title: An order that changes, text: "God tells Balaam to go with the men. Two verses later he is angry because Balaam has gone.", cites: ["num|Num 22:20-22"] }
+  caution: "Scholars differ about how old the poems of Balaam are, and about whether the older stories were ever one book."
+meanwhile:
+  - { who: Egypt, text: "On either of the usual dates, Egypt ruled Canaan at this time. Yet the spies talk about giants and walled cities, and never mention an Egyptian.", cites: [amarna-letters, "num|Num 13:28-29"] }
+  - { who: Timna, text: "Egypt ran copper mines in the desert north of the Red Sea, and people from Midian worked there.", cites: ["jewish-virtual-library|Timna"] }
+  - { who: Israel, text: "In about 1208 BCE an Egyptian king boasts of a victory over a people called Israel. It is the oldest mention of the name that is generally accepted, and Israel is already in Canaan.", cites: [merneptah-stele] }
+timeline:
+  line: "The story takes place before Israel has a land. The wall with Balaam’s name was painted centuries later, in about the same age as the first of these stories may have been written."
+  band: { from: -900, to: -400, label: Numbers is probably being written }
+  set:
+    - { title: "The traditional count", from: -1312, to: -1273, when: "About 1312–1273 BCE", voice: jewish, text: "Forty years, starting from the traditional year of leaving Egypt.", cites: ["num|Num 14:33-34"] }
+    - { title: "The time some scholars suggest", from: -1270, to: -1210, when: "In the 1200s BCE", voice: scholars, guess: true, text: "The usual place for the story, among those who think there is a memory behind it.", cites: [hoffmeier-1996] }
+  written:
+    - { title: "Moses’ own book, by tradition", from: -1310, to: -1270, when: "About 1300–1270 BCE", voice: jewish, text: "Tradition gives him all of it except perhaps the last eight verses of the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "Older stories", from: -900, to: -700, when: "Between about 900 and 700 BCE", voice: scholars, guess: true, text: "On a common view the bronze snake, Balaam, and Dathan and Abiram belong here.", cites: [friedman-1987, baden-2012] }
+    - { title: "A look back in Deuteronomy", from: -700, to: -600, when: "About 700–600 BCE", voice: torah, text: "Moses tells the story of the spies again. He puts the blame on the people.", cites: ["deut|Deut 1:22-37"] }
+    - { title: "The priests’ version", from: -600, to: -400, when: "About 600–400 BCE", voice: scholars, guess: true, text: "Korah, the budding staff and Phinehas are usually given to priests, or to editors after them.", cites: [friedman-1987, schmid-2021] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Egypt, Moab and the Jordan Valley"
+    when: "About 1900–800 BCE"
+    line: "The countries around the desert left stories, stones and a painted wall. One of them knew Balaam."
+    works: [deir-alla-balaam]
+    entries:
+      - { title: "The Story of Sinuhe", from: -1900, to: -1800, when: "About 1900–1800 BCE", text: "An Egyptian runs away, and praises the land where he settles.", cites: ["sinuhe|a goodly land"] }
+      - { title: "The Kubban Stela", from: -1279, to: -1213, when: "In the 1200s BCE", text: "Ramesses II has water found in a desert where men died of thirst.", cites: ["kubban-stela|§§286–292"] }
+      - { title: "The snake of Timna", from: -1150, to: -1100, when: "In the 1100s BCE", guess: true, text: "A copper snake with a gilded head is left in a tent shrine.", cites: ["jewish-virtual-library|Timna"] }
+      - { title: "The Mesha Stele", from: -845, to: -830, when: "About 840 BCE", text: "A king of Moab cuts his own story in stone. In it “forty years” is a time of trouble.", cites: ["mesha-stele|forty years"] }
+      - { title: "The wall at Deir Alla", from: -825, to: -775, when: "About 800 BCE", works: [deir-alla-balaam], text: "Balaam, son of Beor, sees the gods in the night.", cites: ["deir-alla-inscription|the vision"] }
+  - id: early-jewish
+    voice: jewish
+    name: "Early Jewish writers"
+    when: "About 50 BCE–150 CE"
+    line: "Josephus, a historian, and an unknown writer called Pseudo-Philo both told these stories again. So did a book in Greek, the Wisdom of Solomon, which is not by King Solomon."
+    works: [josephus, pseudo-philo]
+    entries:
+      - { title: "The Wisdom of Solomon", from: -50, to: 50, when: "Between about 50 BCE and 50 CE", guess: true, text: "It says who really healed the people when they looked at the snake.", cites: ["wisdom-of-solomon|Wis 16:5-7"] }
+      - { title: "Pseudo-Philo", from: 1, to: 150, when: "Between about 1 and 150 CE", guess: true, works: [pseudo-philo], text: "Balaam knows that he is destroying himself.", cites: ["pseudo-philo|18:10-12"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "He gives the rebels speeches, and some of them argue well.", cites: ["josephus-antiquities|4.2.2", "josephus-antiquities|4.6.11"] }
+  - id: first-christians
+    voice: christian
+    name: "The first Christians"
+    when: "About 50–135 CE"
+    line: "Followers of Jesus. They used the desert years as a warning, and as a set of pictures of Jesus."
+    entries:
+      - { title: "Paul", from: 50, to: 60, when: "In the 50s CE", text: "He says that Christ was the rock in the desert.", cites: ["1corinthians|1 Cor 10:1-10"] }
+      - { title: "The Gospels", from: 65, to: 110, when: "About 65–110 CE", guess: true, text: "Jesus spends forty days in the desert, and compares himself to the snake on the pole.", cites: ["matthew|Matt 4:1-4", "john|John 3:14-16"] }
+      - { title: "Letters and Revelation", from: 60, to: 130, when: "About 60–130 CE", guess: true, text: "Korah and Balaam become examples of how not to live.", cites: ["jude|Jude 1:11", "2peter|2 Pet 2:15-16", "revelation|Rev 2:14"] }
+      - { title: "The Epistle of Barnabas", from: 70, to: 135, when: "Between about 70 and 135 CE", guess: true, text: "It asks why Moses broke his own law against images.", cites: ["epistle-of-barnabas|12"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1270 CE"
+    line: "The Jewish teachers of the Mishnah, the Talmud and Numbers Rabbah, a collection of comments on this book. Rashi and Nachmanides came after them, and explained it verse by verse."
+    entries:
+      - { title: "The Mishnah", from: 200, to: 220, when: "About 200 CE", text: "A snake cannot kill, and a snake cannot heal.", cites: ["mishnah|Rosh Hashanah 3:8"] }
+      - { title: "The Talmud", from: 220, to: 600, when: "About 220–600 CE", text: "One night of crying becomes a day of crying for ever.", cites: ["talmud-bavli|Taanit 29a:7"] }
+      - { title: "Numbers Rabbah", from: 1000, to: 1200, when: "Put together about 1000–1200 CE", guess: true, text: "Korah asks Moses two hard questions about the law.", cites: ["numbers-rabbah|18:3"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "The donkey dies, so that nobody can point at it.", cites: ["rashi|Numbers 22:33"] }
+      - { title: "Nachmanides", from: 1194, to: 1270, when: "1194–1270 CE", text: "He turns down one famous answer about the rock, and chooses another.", cites: ["ramban|Numbers 20:8"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an and its readers"
+    when: "About 610–1373 CE"
+    line: "The holy book of Islam tells of the people who would not go in, and of a rich man named Qarun. Ibn Kathir collected what Muslim teachers said about both."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "The earth swallows Qarun because of his pride in his money.", cites: ["quran|Q 28:76-82"] }
+      - { title: "Ibn Kathir", from: 1300, to: 1373, when: "In the 1300s CE", text: "He gives names to people whom the Qur’an leaves without one.", cites: ["ibn-kathir|on Q 5:20-26", "ibn-kathir|on Q 7:175"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1700s until now"
+    line: "They dig at the desert camps, compare the painted wall with the Bible, and ask how many stories are woven into one."
+scenes:
+  - title: The twelve spies
+    text: "Israel is close to the land it has been promised. Moses sends twelve men ahead, one from each tribe. After forty days they come back with figs, pomegranates, and a bunch of grapes so big that two men carry it on a pole. The land is good, they say. But its cities have walls, and its people are giants. Ten of the spies say that it cannot be done. Caleb says that it can."
+    place: kadesh
+    where: "Kadesh, an oasis in the desert south of Canaan. The spies come back here."
+    cites: ["num|Num 13:1-2", "num|Num 13:17-33"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Bars of iron, works: [pseudo-philo], text: "In Pseudo-Philo the ten spies say that the land “is shut up with iron bars by their mighty men.” Two men answer them. Iron cannot overcome the stars, they say. Weapons cannot beat the lightning, and birds cannot put out the thunder. In the same way, nobody in that land can stand up to God.", cites: ["pseudo-philo|15:1-2"], matters: "Both sides speak of iron. The question is only what you compare it with." }
+      - { voice: jewish, teller: rabbis, title: How big was the bunch?, text: "The rabbis work out who carried what. Eight men carried the grapes, on more than one pole. One carried a fig, and one a pomegranate. Joshua and Caleb carried nothing. The ten had brought the huge fruit to frighten people, says the Talmud, and those two would not help them.", cites: ["talmud-bavli|Sotah 34a:10", "rashi|Numbers 13:23"], matters: "In Numbers the fruit shows how good the land is. Here it is part of the plot. Fruit like this must have owners to match.", more: { about: "Caleb’s prayer, and the ants", genesis: "“We were in our own sight as grasshoppers, and so we were in their sight,” say the spies. The verse about their visit to Hebron has a small oddity in Hebrew. They went up, it says, and “he” came to Hebron.", telling: ["So the Talmud sends Caleb to Hebron alone. Abraham and his family are buried there. Caleb lies down on their graves and asks them to pray for him, so that the other spies will not win him over.", "When he is back he plays a trick. Is this the only thing that Moses has done to us, he calls out. The crowd thinks that he is going to attack Moses, and falls silent to listen. Then he reminds them of all the good.", "How did the spies know what the giants thought of them? Rashi says that they heard them talking. There are ants in the vineyards, the giants said, that look like people."], cites: ["num|Num 13:22", "num|Num 13:33", "talmud-bavli|Sotah 34b:7", "talmud-bavli|Sotah 35a:5", "rashi|Numbers 13:33"] } }
+      - { voice: islamic, teller: quran, title: “We will sit here”, text: "The Qur’an has no spies and no grapes. Moses tells his people to go into the holy land. They refuse, because “a giant people” lives there. Two men who fear God say: go in by the gate, and you will win. The people answer Moses: “So go thou and thy Lord and fight! We will sit here.”", cites: ["quran|Q 5:21-24"], matters: "Nobody brings a false report. The people simply will not go.", more: { about: "the two men, and the answer of a later army", genesis: "In Numbers the people cry all night and talk of choosing a new leader. “Let us make a captain, and let us return into Egypt.”", telling: ["The Qur’an does not name the two men. Ibn Kathir reports that they were Joshua and Caleb.", "He also tells how Joshua led the children of these people into the land forty years later. The battle was on a Friday, and evening was coming. God held back the sun until it was won."], cites: ["num|Num 14:1-4", "ibn-kathir|on Q 5:20-26"] } }
+      - { voice: scholars, teller: scholars, title: Two journeys in one, theory: More than one author, text: "Did the spies see the whole country, or only the south? One verse takes them all the way to the far north. The next has them go to Hebron and back. In some verses Caleb stands alone. In others Joshua is with him. Many scholars think that two versions were joined here.", cites: ["num|Num 13:21-24", "num|Num 13:30", "num|Num 14:6", friedman-1987], matters: "In the older version it may have been a story about Hebron, and how Caleb’s family came to own it.", more: { about: "whose idea the spies were", genesis: "In Numbers God gives the order: “Send thou men, that they may spy out the land of Canaan.”", telling: ["In Deuteronomy Moses remembers it differently. The people came to him, he says. They wanted to send men ahead, and he liked the plan.", "The spies in Deuteronomy bring a good report too. It is the people who are afraid and refuse to go up.", "Rashi puts the two together. The people asked first. God then told Moses: send them if you like, I am not ordering you to."], cites: ["num|Num 13:1-2", "deut|Deut 1:22-28", "rashi|Numbers 13:2"] } }
+    brief:
+      - { teller: neighbors, text: "An old Egyptian story praises a land in this region: “There are figs and grapes; there is wine commoner than water.”", cites: ["sinuhe|a goodly land"] }
+      - { teller: first-christians, text: "The Letter to the Hebrews warns its Christian readers with this story. The people could not go in, it says, “because of unbelief.”", cites: ["hebrews|Heb 3:15-19"] }
+  - title: Forty years
+    text: "The people cry all night and want to go back to Egypt. They are ready to stone Joshua and Caleb. God offers to destroy them all and to start again with Moses. Moses talks him out of it. “I have pardoned according to thy word,” says God. But there is a price. The spies were away for forty days, so Israel will stay in the desert for forty years, until the adults have died."
+    place: kadesh
+    where: "Kadesh, and the desert around it."
+    cites: ["num|Num 14:1-20", "num|Num 14:26-35"]
+    accounts:
+      - { voice: christian, teller: first-christians, title: Forty days alone, text: "In the Gospel of Matthew the Spirit leads Jesus into the desert. He eats nothing for “forty days and forty nights.” The devil tells him to turn stones into bread. Jesus answers with words that Moses says to Israel at the end of the forty years: “Man shall not live by bread alone.”", cites: ["matthew|Matt 4:1-4", "deut|Deut 8:2-3"], matters: "He lives through Israel’s test again, a day for each year. This time nobody complains." }
+      - { voice: jewish, teller: rabbis, title: The night of the ninth of Av, text: "“The people wept that night.” Which night was it? A rabbi in the Talmud says: the ninth day of the month of Av. God told them, “You wept needlessly that night.” So he would give their descendants a real reason to weep. On that date, says the tradition, both Temples in Jerusalem were later destroyed.", cites: ["num|Num 14:1", "talmud-bavli|Taanit 29a:7", "mishnah|Taanit 4:6"], matters: "It ties the first great failure of the people to the worst days in their history.", more: { about: "a day of fasting", genesis: "“And all the congregation lifted up their voice, and cried.” Numbers gives no date.", telling: ["The ninth of Av is called Tisha b’Av in Hebrew. It falls in the middle of summer. Many Jews still fast on it, from evening until the next night.", "The Mishnah, a book of Jewish law from about 200 CE, lists five disasters on that date. The first is that this generation was not allowed into the land. Then come the loss of the first Temple and of the second, the fall of the town of Betar, and the plowing up of Jerusalem.", "Rashi adds a detail about the forty years. The year when they left Egypt was counted in. God wanted nobody to die before the age of sixty."], cites: ["num|Num 14:1", "mishnah|Taanit 4:6", "rashi|Numbers 14:33"] } }
+      - { voice: scholars, teller: scholars, title: What was found at Kadesh, theory: Nothing from the time of Moses, text: "Most scholars place Kadesh at a rich spring in the north of Sinai. Archaeologists have dug there three times. They found forts from the time of the kings. A few pieces of pottery are older, from the early 1100s BCE. Nothing was found from the 1200s, when the story is often dated.", cites: ["wikipedia|Kadesh (biblical)"], matters: "Israel is supposed to have camped here for a long time. If a big crowd did, something should be left.", more: { about: "how many people there were", genesis: "Numbers counts 603,550 men who are old enough to fight. With women and children that would make about two million people or more.", telling: ["No desert spring could give water to so many. In other parts of Sinai archaeologists have found traces of small groups of shepherds from far earlier times. So they do know how to find a camp.", "Some answer that the Hebrew word for “thousand” can also mean a family group or a troop, and that the real numbers were much smaller. A few hundred people on the move might leave nothing.", "Others think that the forts are the clue. When they were built, the kings of Judah had soldiers at this spring. People knew the place, and told stories about it."], cites: ["num|Num 1:46", finkelstein-silberman-2001, hoffmeier-1996, "wikipedia|Kadesh (biblical)"] } }
+    brief:
+      - { teller: neighbors, text: "A king of Moab wrote that Israel held part of his land for “forty years.” It seems to have been a round number for a long, hard time.", cites: ["mesha-stele|forty years"] }
+      - { teller: early-jewish, text: "In Josephus Moses calls it the kind of punishment that parents give their children, to make them better.", cites: ["josephus-antiquities|3.15.1"] }
+      - { teller: quran, text: "In the Qur’an too the land is closed to them for forty years, and “they will wander in the earth, bewildered.”", cites: ["quran|Q 5:26"] }
+  - title: Korah’s revolt
+    text: "Korah belongs to the same tribe as Moses and Aaron. He comes with 250 leaders. “All the congregation are holy, every one of them,” he says. So why do you two stand above us? Two more men, Dathan and Abiram, refuse even to come when Moses calls. Then the ground opens and swallows the rebels with their families. Fire from God burns the 250 men."
+    where: "Somewhere in the desert. Numbers does not say where, or in which year."
+    cites: ["num|Num 16:1-35"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: A rich man with a good speech, works: [josephus], text: "Josephus makes Corah rich, clever and jealous. Moses gave the priesthood to his own brother, he tells the crowd, and nobody was asked. If money and age count, it should be mine. When the ground swallows Dathan’s people, it moves like waves in the wind. Their own relatives are pleased. Josephus says that he pities them for that.", cites: ["josephus-antiquities|4.2.2", "josephus-antiquities|4.3.3"], matters: "He lets the rebel make a real argument. Did Moses choose his brother, or did God?", more: { about: "sons who said no to their father", genesis: "Families go down into the ground together. But ten chapters later there is a short, strange sentence: “Notwithstanding the sons of Korah died not.”", telling: ["Pseudo-Philo tells what those sons did. Korah sent for his seven sons, and they would not come. A painter has to be taught before he can make a picture, they answered. We were taught God’s law so that we could walk in it. “Go thine own way.”", "In this book the rebels do not quite die. The earth holds them in the dark until the day when God makes the world new."], cites: ["num|Num 26:9-11", "pseudo-philo|16:3-6"] } }
+      - { voice: jewish, teller: rabbis, title: The blue robe, text: "Jews are told to tie fringes to their clothes, with one thread of blue. What if the whole robe is blue, asks Korah. Does it still need a thread? Yes, says Moses. And a house full of Torah scrolls, does it need the little text on its doorpost? Yes again. Then you made all this up yourself, says Korah.", cites: ["numbers-rabbah|18:3"], matters: "His question is clever. The rabbis do not blame him for asking it. They blame him because he only wanted to win.", more: { about: "a wife, a tent and a voice from the ground", genesis: "Four rebels are named at the start. One of them, On, is never mentioned again.", telling: ["His wife saved him, says the Talmud. What good will it do you, she asked. Whoever wins, you will still be a follower. She gave him wine until he fell asleep. Then she sat at the door of the tent with her hair uncovered. The rebels were too proper to look, and they went away.", "In another story a traveler in the desert is shown two cracks in the ground with smoke coming out. He listens. Voices are saying: “Moses and his Torah are true.” They come back to say so every thirty days.", "The Mishnah gives the short lesson. An argument “for the sake of Heaven,” like those of the teachers Hillel and Shammai, will last. An argument like Korah’s will not."], cites: ["num|Num 16:1", "talmud-bavli|Sanhedrin 109b:16", "talmud-bavli|Sanhedrin 110a:1", "talmud-bavli|Bava Batra 74a:5", "mishnah|Avot 5:17"] } }
+      - { voice: islamic, teller: quran, title: The man who owned too much, text: "In the Qur’an he is called Qarun, and his fault is pride in his money. Strong men can hardly carry the keys to it. “I have been given it only on account of knowledge I possess,” he says. People wish that they were like him. Then the earth swallows him and his house. The next morning they are glad that they are not.", cites: ["quran|Q 28:76-82"], matters: "There is no quarrel about priests. It is a story about what money does to people.", more: { about: "the keys on the mules", genesis: "Numbers never says that Korah was rich. It only says that the earth took the rebels “and all their goods.”", telling: ["Jews and Muslims both told of his treasure. In the Talmud the keys alone were a load for three hundred white mules. Ibn Kathir has heard of sixty mules, and of keys made of leather. The Talmud mentions the leather too.", "In the Qur’an the people around Qarun give him advice before he falls. Enjoy your share of the world, they say, and do good, as God has been good to you."], cites: ["num|Num 16:32", "talmud-bavli|Sanhedrin 110a:11", "ibn-kathir|on Q 28:76", "quran|Q 28:77"] } }
+      - { voice: scholars, teller: scholars, title: Why priests told this story, theory: A quarrel about jobs, text: "Korah is a Levite. Levites helped in the Temple, but only the family of Aaron could be priests there. Many scholars think that priests wrote this part to defend that rule. The chapter says so itself. Nobody outside Aaron’s family may come near “to burn incense before the LORD.”", cites: ["num|Num 16:40", friedman-1987], matters: "Korah says that everyone is holy. At Sinai God had said almost the same thing. We hear only the winners’ side.", more: { about: "what became of Korah’s family", genesis: "At Sinai God calls the whole people “a kingdom of priests, and a holy nation.” Korah may have been thinking of that.", telling: ["His family did well in the end. About eleven psalms in the Bible carry the heading “the sons of Korah.” One of them begins with a deer that longs for water.", "In the Books of Chronicles the Korahites sing in the Temple and guard its gates. The name was also found on a piece of pottery in the fortress of Arad, south of Hebron. So they seem to have been a real family of Temple workers."], cites: ["exod|Exod 19:6", "ps|Ps 42:0", "ps|Ps 42:1", "1chr|1 Chr 9:19", "2chr|2 Chr 20:19", "wikipedia|Korahites"] } }
+    brief:
+      - { teller: neighbors, text: "In poems from Ugarit, a town in Syria, Death is a god with a huge mouth. He threatens to swallow the storm god.", cites: ["ugaritic-texts|KTU 1.5"] }
+      - { teller: first-christians, text: "The Letter of Jude warns against false teachers. It says that they “perished in Korah’s rebellion.”", cites: ["jude|Jude 1:11"] }
+  - title: Water from the rock
+    text: "Moses’ sister Miriam dies at Kadesh. There is no water, and the people complain again. God tells Moses to take his staff and speak to a rock. Moses shouts: “Hear now, ye rebels; are we to bring you forth water out of this rock?” Then he hits it, twice. Water pours out. But God says that Moses and Aaron will not bring the people into the land."
+    place: kadesh
+    where: "Kadesh again, near the end of the forty years."
+    cites: ["num|Num 20:1-13"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: The king who could call the water, text: "In the time of King Ramesses II of Egypt, gold miners were dying of thirst on a desert road. His officials told him that he only had to speak. “If thou sayest to the water: ‘Come upon the mountain,’ the flood comes forth quickly after thy word.” He ordered a well, and his men found water.", cites: ["kubban-stela|§§286–292"], matters: "Egypt’s king took the credit, and had it cut in stone. Moses says “we” once, and loses everything." }
+      - { voice: christian, teller: first-christians, title: “The rock was Christ”, text: "Paul was a Jew who became a follower of Jesus. He writes that the people in the desert “drank of a spiritual rock that followed them, and the rock was Christ.” They had water from God, he says, and most of them failed all the same. So nobody should feel too safe.", cites: ["1corinthians|1 Cor 10:4-5", "1corinthians|1 Cor 10:11-12"], matters: "He reads the old story as a picture of his own time.", more: { about: "a rock that walks", genesis: "Water comes from a rock at the start of the journey, and again at the end, in a different place. Numbers does not say what the people drank in between.", telling: ["Jews had an answer to that. The water went with them. Pseudo-Philo speaks of “a well of water following them” for forty years. Paul seems to know a story of this kind, and gives it a new meaning.", "Rabbis later linked the well to Miriam. That explains why the water stops as soon as she dies."], cites: ["exod|Exod 17:5-6", "num|Num 20:1-2", "pseudo-philo|10:7", "talmud-bavli|Taanit 9a:9"] } }
+      - { voice: jewish, teller: rabbis, title: What was so terrible?, text: "God told him to speak, says Rashi, and Moses struck. People should have seen that even a stone does what God says. No, says the great teacher Maimonides, it was his anger. Nachmanides calls that answer empty. He likes another best. Moses said “are we to bring you forth water,” when he should have said that God would.", cites: ["rashi|Numbers 20:12", "ramban|Numbers 20:8"], matters: "One slip costs Moses the land. None of the answers seems big enough, and people have never stopped looking.", more: { about: "Moses’ last request about it", genesis: "“Because ye believed not in Me, to sanctify Me in the eyes of the children of Israel,” says God. That is all the reason he gives.", telling: ["In Numbers Rabbah Moses asks God for a favor. I am going to die in the desert, next to the people who made you angry. Everyone will think that I was like them. Please write down what I did. That is why the reason stands in the Torah.", "The same book describes the scene at the rock. The crowd points at one rock after another and tells him to try this one. He strikes once, and a few drops come out. Son of Amram, they mock, is that water for babies? Then he loses patience.", "And what did Aaron do wrong? The rabbis have Moses ask that himself. He gets no answer here."], cites: ["num|Num 20:12", "numbers-rabbah|19:9", "numbers-rabbah|19:12"] } }
+      - { voice: scholars, teller: scholars, title: No magic words, theory: One explanation among many, text: "The Bible scholar Jacob Milgrom looked at the ancient world. Magicians in Egypt did wonders by speaking. In the Torah Moses acts, and he is silent while he does it. Here he speaks first, and he says “we.” To the crowd it would look like his own magic.", cites: ["thetorah|The Ritual Violation that Bars Moses and Aaron", "num|Num 20:10-11"], matters: "On this view the sin is small to us and huge to the writer. Moses took God’s place.", more: { about: "other reasons in the Bible itself", genesis: "Numbers blames Moses and Aaron. So does God’s last message to Moses in Deuteronomy.", telling: ["In Deuteronomy Moses sees it another way. “The LORD was angry with me for your sakes,” he tells the people. On that view he pays for what they did, after the spies came back.", "A psalm shares the blame out. The people made him bitter, “and he spoke rashly with his lips.”", "So the Bible’s own writers did not agree. They all knew that Moses died outside the land. They had to say why."], cites: ["deut|Deut 32:50-52", "deut|Deut 1:37", "ps|Ps 106:32-33"] } }
+    brief:
+      - { teller: early-jewish, text: "Pseudo-Philo names three gifts: a well for Miriam’s sake, a cloud for Aaron’s and manna, the bread from heaven, for Moses’. Each came to an end.", cites: ["pseudo-philo|20:8"] }
+      - { teller: quran, text: "In the Qur’an God tells Moses to strike the rock, and he does. Twelve springs come out, one for each tribe. There is no sin in it.", cites: ["quran|Q 7:160", "quran|Q 2:60"] }
+  - title: The bronze snake
+    text: "The people walk around the land of Edom, and complain about the road and the food. God sends snakes, and many people are bitten and die. They ask Moses for help. God does not take the snakes away. He tells Moses to make one of metal and to put it on a pole. Anyone who has been bitten and looks at it will live."
+    place: timna
+    where: "On the desert road around Edom. Timna, with its copper mines, is in the same region."
+    cites: ["num|Num 21:4-9"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: A copper snake in a tent, place: timna, text: "Egypt had copper mines at Timna, in the desert north of the Red Sea. People from Midian worked there too. After the Egyptians had gone, they turned an Egyptian temple into a shrine of their own, and put up a tent over it. A small copper snake with a gilded head was found inside.", cites: ["jewish-virtual-library|Timna"], matters: "A tent for a god, a copper snake, and the people of Moses’ wife are all together in this one place. It proves nothing. But it shows that the story fits this world." }
+      - { voice: jewish, teller: early-jewish, title: Not the snake, text: "How can a statue heal anyone? The Wisdom of Solomon was written for Jews who lived among Greeks, in cities full of statues. It says that the person who turned toward the snake “was not saved because of that which was seen.” It was God who saved him, “the Saviour of all.”", cites: ["wisdom-of-solomon|Wis 16:5-7"], matters: "It is one of the oldest explanations that we have. It calls the snake a reminder, and nothing more." }
+      - { voice: christian, teller: first-christians, title: Lifted up, text: "In the Gospel of John Jesus is talking at night with a teacher named Nicodemus. “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up,” he says. He means himself, on the cross. Whoever believes in him will live. One of the most quoted lines in the New Testament comes just after this.", cites: ["john|John 3:1-2", "john|John 3:14-16"], matters: "In both cases people look at the very thing that kills, and are healed.", more: { about: "Moses breaks his own law", genesis: "The ten commandments forbid any carved image. In this story God orders one.", telling: ["The Epistle of Barnabas, an early Christian letter, asks about that. Moses had said that there must be no image. Then he made one himself, and called the people to it. Why? The writer answers that it was a secret sign of Jesus.", "The letter also thinks of the snake in the Garden of Eden. Eve did wrong because of a snake, it says. So it was snakes that bit the people in the desert."], cites: ["exod|Exod 20:4", "num|Num 21:8-9", "epistle-of-barnabas|12", "gen|Gen 3:1-5"] } }
+      - { voice: jewish, teller: rabbis, title: “Did the serpent kill?”, text: "Does a snake kill, asks the Mishnah, or does a snake give life? Neither. When the people looked up, and gave their hearts to “their Father in Heaven,” they were healed. When they did not, they wasted away. The pole was only there to make them raise their eyes.", cites: ["mishnah|Rosh Hashanah 3:8"], matters: "The rabbis ask the same about Moses’ raised hands in a battle. Hands do not win wars, they say, and metal does not heal.", more: { about: "the king who broke it", genesis: "Numbers does not say what happened to the snake. The Second Book of Kings does. It was still there about five hundred years later, and people burned incense to it.", telling: ["King Hezekiah of Judah broke it in pieces. The Talmud lists six bold things that he did. The wise men of his time agreed with him about three of them, and this was one.", "Rashi tells how Moses chose the metal. God had only said “a fiery serpent.” The Hebrew word for snake, nachash, sounds like the word for copper, nechoshet. So he made it of copper."], cites: ["2kgs|2 Kgs 18:4", "talmud-bavli|Pesachim 56a:2", "num|Num 21:8", "rashi|Numbers 21:9"] } }
+      - { voice: scholars, teller: scholars, title: The snake in the Temple, theory: The object may be older than the story, text: "For a long time there was a bronze snake in Jerusalem, and people prayed to it. Its name was Nehushtan. King Hezekiah smashed it in about 700 BCE. Some scholars turn the story around. The snake was there first, they say. The story was told to explain it, and to give it a good name.", cites: ["2kgs|2 Kgs 18:4", "wikipedia|Nehushtan", friedman-1987], matters: "The Bible reports that something made by Moses, on God’s orders, had to be destroyed.", more: { about: "other snakes of metal", genesis: "“Make thee a fiery serpent, and set it upon a pole.” The word for “fiery” is saraf. The prophet Isaiah uses the same word for creatures with six wings around God’s throne.", telling: ["Bronze snakes have been found in several Canaanite cities, among them Megiddo, Gezer and Hazor. They are older than any king of Israel.", "Snakes bite, and they also shed their skin and seem to become young again. Many ancient peoples linked them with healing as well as with death."], cites: ["num|Num 21:8", "isa|Isa 6:1-2", "wikipedia|Nehushtan"] } }
+    brief:
+      - { teller: quran, text: "The Qur’an does not tell this story. The snake that it knows is Moses’ staff, which turns into one in front of Pharaoh.", cites: ["quran|Q 7:106-107"] }
+  - title: Balaam and his donkey
+    text: "The king of Moab is afraid of Israel. He sends for Balaam, a prophet from far away, to curse it. On the road an angel with a sword blocks the way. Only the donkey can see him. She turns aside three times, and Balaam beats her. Then she speaks: “What have I done unto thee?” At last he sees the angel too. When he opens his mouth to curse Israel, blessings come out."
+    place: plains-of-moab
+    where: "The road to Moab, and the hills above Israel’s last camp, east of the Jordan River."
+    cites: ["num|Num 22:1-35", "num|Num 23:7-12", "num|Num 24:1-10"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Balaam’s name on a wall, works: [deir-alla-balaam], place: deir-alla, text: "In 1967 archaeologists at Deir Alla, in Jordan, found pieces of painted plaster. They had fallen from a wall in about 800 BCE. They tell of “Balaam, son of Beor. A divine seer was he.” The gods come to him at night with terrible news. In the morning he fasts and weeps. The gods have decided to close up the sky, and the world will be dark.", cites: ["deir-alla-inscription|the vision"], matters: "It is the same man, with the same father, in a text that does not come from Israel. For people in the books of Moses that almost never happens.", more: { about: "a prophet of other gods", genesis: "In Numbers God comes to Balaam at night too. Balaam calls him “the LORD my God,” though he is not an Israelite.", telling: ["On the wall he serves many gods. One group is called the Shaddai gods. Balaam’s poems in Numbers also use Shaddai as a name for God. The English translation there is “the Almighty.”", "Deir Alla is about 40 kilometers, or 25 miles, north of the place where Israel camps in the story. So people in this valley told of Balaam for a long time, and Israel was not the only one to do so.", "The wall does not prove that he ever lived. It shows that he was famous."], cites: ["num|Num 22:18-20", "num|Num 24:4", "deir-alla-inscription|the vision"] } }
+      - { voice: jewish, teller: rabbis, title: The donkey wins, text: "Balaam tells the donkey that he would kill her if he had a sword. Look at him, says Numbers Rabbah. He is on his way to destroy a whole nation with his mouth, and he needs a sword for one donkey. She tells him so. “He was silent and did not find an answer.”", cites: ["numbers-rabbah|20:14", "num|Num 22:29"], matters: "The rabbis had little love for Balaam. Still, his words open the morning prayers of many Jews.", more: { about: "what happened to the donkey, and the words about tents", genesis: "“How goodly are thy tents, O Jacob, Thy dwellings, O Israel!” says Balaam when he looks down at the camp.", telling: ["What was so good about the tents? Rashi says that no door faced another door. Nobody could look into the neighbor’s home.", "He also asks why the angel says that he would have saved the donkey “alive.” It means that she died after she had spoken. Otherwise people would point at her and say: there is the one that put Balaam to shame. God cares even about the honor of a bad man.", "The Mishnah lists ten things that God made at the last moment, just before the first Sabbath. The donkey’s mouth is one of them."], cites: ["num|Num 24:5", "rashi|Numbers 24:5", "rashi|Numbers 22:33", "mishnah|Avot 5:6"] } }
+      - { voice: islamic, teller: quran, title: The man who threw it away, text: "The Qur’an tells of a man, without a name, to whom God gave his signs. “He sloughed them off,” as a snake drops its skin. He “clung to the earth” and followed his own wishes. He is like a dog that pants if you chase it, and pants if you leave it alone.", cites: ["quran|Q 7:175-176"], matters: "Many early Muslim teachers thought that this was Balaam. The Qur’an itself does not say so.", more: { about: "Bal‘am and his donkey", genesis: "In Numbers Balaam says that he could not go against God for a house full of silver and gold.", telling: ["Ibn Kathir reports that many early teachers called the man Bal‘am. Others named different people.", "In the stories that he collects, Bal‘am’s donkey sits down on the way, and he beats her. At the end his tongue hangs out like a dog’s. So this later story joins the donkey of Numbers with the dog of the Qur’an."], cites: ["num|Num 22:18", "ibn-kathir|on Q 7:175"] } }
+      - { voice: scholars, teller: scholars, title: Two different Balaams, theory: A hero who became a villain, text: "In these three chapters Balaam does nothing wrong. He says only what God tells him. Later in Numbers he is blamed for a disaster and killed. Many scholars see two sources, an older one that respects him, and one by priests that does not. The donkey story, which makes fun of him, may be a third voice.", cites: ["num|Num 22:38", "num|Num 31:8", "num|Num 31:16", friedman-1987], matters: "We can watch a good name being lost. The prophet Micah still remembers him kindly.", more: { about: "how his name went down", genesis: "“God is not a man, that He should lie,” Balaam tells the king. The king has built altar after altar for him, and Balaam still will not change a word.", telling: ["The prophet Micah tells Israel to remember what the king planned and what Balaam answered. It sounds like praise.", "Deuteronomy says that God would not listen to him. So he must have wanted to curse. In the Book of Joshua he is “the soothsayer,” and he dies by the sword.", "By the time of the New Testament he is simply a man who sold himself."], cites: ["num|Num 23:14", "num|Num 23:19", "micah|Mic 6:5", "deut|Deut 23:4-5", "josh|Josh 13:22", "2peter|2 Pet 2:15-16"] } }
+    brief:
+      - { teller: early-jewish, text: "Josephus tells of the donkey, and adds that everyone may think of these things “as he pleases.” He praises Moses for writing down another man’s prophecies.", cites: ["josephus-antiquities|4.6.3", "josephus-antiquities|4.6.13"] }
+      - { teller: first-christians, text: "The Second Letter of Peter says that Balaam “loved the wages of wrongdoing,” and that a donkey had to stop him.", cites: ["2peter|2 Pet 2:15-16"] }
+  - title: The killing at Peor
+    text: "At the last camp, men of Israel sleep with women of Moab and join in the worship of their god, the Baal of Peor. A plague begins. God orders the leaders put to death. While people weep, an Israelite brings a woman from Midian into the camp. Aaron’s grandson Phinehas follows them with a spear and kills them both. The plague stops, and 24,000 are dead. God gives Phinehas a “covenant of peace.”"
+    place: plains-of-moab
+    where: "Shittim, in the plains of Moab, across the river from Jericho."
+    cites: ["num|Num 25:1-15"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: The dead man’s speech, works: [josephus], text: "Numbers does not let the Israelite, Zimri, say a word. Josephus gives him a long speech. You are a tyrant, he tells Moses, harder on us than the Egyptians were. I have married a foreign woman, and I will not hide it. I will look for the truth by asking many people. The crowd is silent, and Moses does not answer.", cites: ["josephus-antiquities|4.6.11", "josephus-antiquities|4.6.12"], matters: "Josephus is on the side of Phinehas. Even so, he lets us hear the best case against Moses.", more: { about: "Balaam’s advice", genesis: "Six chapters later Moses says that the women did this “through the counsel of Balaam.” Until then nobody has mentioned it.", telling: ["Josephus tells how it was done. Balaam goes home without his pay, but first he gives the king a plan. Israel cannot be destroyed, he says. It can only be hurt for a short time. Send your most beautiful daughters, and let them ask the young men to give up their laws.", "So in this telling it begins with love. The men beg the women to stay. The women will stay only with men who worship as they do."], cites: ["num|Num 31:16", "josephus-antiquities|4.6.6"] } }
+      - { voice: jewish, teller: rabbis, title: A law that is not taught, text: "The rabbis were uneasy. The Mishnah says that zealots may strike a man in such a case. But if he comes to ask, says the Talmud, no court may tell him to do it. Had the couple moved apart, Phinehas would have been a murderer. The Jerusalem Talmud says that the wise men wanted to ban him, until God spoke up for him.", cites: ["mishnah|Sanhedrin 9:6", "talmud-bavli|Sanhedrin 82a:9-10", "jerusalem-talmud|Sanhedrin 9:7"], matters: "The Torah praises him, so they could not condemn him. They made sure that nobody could copy him.", more: { about: "what the angels thought", genesis: "“Behold, I give unto him My covenant of peace,” says God. It is an odd gift for a man with a spear.", telling: ["The Talmud says that if Zimri had turned and killed Phinehas, he would not have been punished. He would have been defending himself.", "It also tells what happened just before. Zimri dragged the woman to Moses and asked: is she forbidden? And who allowed you yours? Moses’ own wife came from Midian. Moses had no answer, and everyone wept.", "Even the angels wanted to push Phinehas away, says one rabbi. God told them to leave him alone."], cites: ["num|Num 25:12", "talmud-bavli|Sanhedrin 82a:10", "talmud-bavli|Sanhedrin 82a:12", "talmud-bavli|Sanhedrin 82b:4"] } }
+      - { voice: scholars, teller: scholars, title: From Moab to Midian, theory: Two stories joined, text: "The chapter begins with women from Moab and ends with a woman from Midian. It begins with an order to kill the leaders, and that order is never carried out. Many scholars see an old story about the Baal of Peor, and a second one by priests, about Phinehas. The second explains why his family will be priests for ever.", cites: ["num|Num 25:1-5", "num|Num 25:6-15", friedman-1987], matters: "It is hard to know what happened. It is easier to see who gained from the story.", more: { about: "two views of the women of Midian", genesis: "Moses once ran away to Midian. A priest there took him in and gave him his daughter Zipporah as a wife.", telling: ["In that story Midian is a friend. Her father even gives Moses good advice, and Moses follows it. After Peor God orders a war against Midian, and all its men are killed.", "Some scholars think that rival families of priests are behind this. One traced itself to Aaron, and perhaps another to Moses and his Midianite wife. A priest who kills a Midianite woman in front of Moses would then be a message.", "The Bible has other voices on foreign wives. The Book of Ruth is about a woman from Moab. She becomes the great-grandmother of King David."], cites: ["exod|Exod 2:15-21", "exod|Exod 18:17-24", "num|Num 31:7", "ruth|Ruth 4:13-17", friedman-1987] } }
+    brief:
+      - { teller: neighbors, text: "On his own stone the king of Moab thanks a god called Chemosh. The Baal of Peor was probably the god of one place, a mountain called Peor.", cites: ["mesha-stele|the anger of Chemosh", "num|Num 23:28"] }
+      - { teller: first-christians, text: "Paul uses this as a warning to Christians in Corinth, a Greek city. He says that 23,000 died, and not 24,000. Nobody is sure why.", cites: ["1corinthians|1 Cor 10:8", "num|Num 25:9"] }
+      - { teller: quran, text: "The Qur’an does not tell this story. It does say that Israel once saw people with idols, and asked Moses to make them a god as well.", cites: ["quran|Q 7:138"] }
+strands:
+  intro:
+    - "Korah’s revolt is one of the clearest cases of two stories in one chapter. Read it closely. Korah and his men stand at the holy tent with incense. Dathan and Abiram stay at home, in their own tents. One group is burned and the other is swallowed."
+    - "Taken apart, each story makes sense alone. The rebels are different people, and they want different things."
+  accounts:
+    - { id: first, name: Dathan and Abiram, known: "Scholars call it J, the older story", note: "Two men from the tribe of Reuben refuse to obey Moses. He has brought them into a desert to die, and wants to be their prince. The earth swallows them." }
+    - { id: second, name: Korah and the 250, known: "Scholars call it P, the priests’ story", note: "A Levite and 250 leaders say that the whole people is holy, and not only the priests. Each man brings incense to the holy tent. Fire burns them." }
+  rows:
+    - label: What the rebels say
+      cells:
+        - { text: "You took us out of a good land, and now you play the prince.", cites: ["num|Num 16:12-14"] }
+        - { text: "Everyone is holy. Why are you above us?", cites: ["num|Num 16:3"] }
+    - label: Who is attacked
+      cells:
+        - { text: "Moses alone.", cites: ["num|Num 16:13"] }
+        - { text: "Moses, and above all Aaron.", cites: ["num|Num 16:3", "num|Num 16:10-11"] }
+    - label: Where it ends
+      cells:
+        - { text: "At the doors of their own tents.", cites: ["num|Num 16:27"] }
+        - { text: "At the door of the tent of meeting, God’s tent.", cites: ["num|Num 16:18"] }
+    - label: How they die
+      cells:
+        - { text: "The ground opens and closes over them.", cites: ["num|Num 16:31-33"] }
+        - { text: "Fire comes out from God.", cites: ["num|Num 16:35"] }
+  caution:
+    text: "The split follows one that was printed by the website TheTorah, slightly simplified. In verses 24, 27 and 32 the names stand together. Scholars think that an editor added some of them, to tie the two stories into one. Not everyone agrees that the priests’ story was ever separate."
+    cites: ["thetorah|Korah, Datan and Abiram", baden-2012, schmid-2021]
+  text: ["num|Num 16:1-35"]
+  parts:
+    - { in: second, verses: "16:1", to: "the son of Levi," }
+    - { in: first, verses: "16:1", from: "with Dathan and Abiram" }
+    - { in: first, verses: "16:2", to: "in face of Moses," }
+    - { in: second, verses: "16:2", from: "with certain of the children of Israel" }
+    - { in: second, verses: "16:3-11" }
+    - { in: first, verses: "16:12-15" }
+    - { in: second, verses: "16:16-24" }
+    - { in: first, verses: "16:25-26" }
+    - { in: second, verses: "16:27", to: "on every side;" }
+    - { in: first, verses: "16:27", from: "and Dathan and Abiram came out" }
+    - { in: first, verses: "16:28-34" }
+    - { in: second, verses: "16:35" }
+compare:
+  texts:
+    - { voice: torah, name: Numbers }
+    - { voice: torah, name: Deuteronomy }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: The Qur’an }
+  rows:
+    - label: Who wants to send spies
+      cells:
+        - { text: "God.", cites: ["num|Num 13:1-2"] }
+        - { text: "The people. Moses agrees.", cites: ["deut|Deut 1:22-23"] }
+        - { text: "Moses. He is getting ready for war.", cites: ["josephus-antiquities|3.14.1"] }
+        - { text: "Nobody. There are no spies.", cites: ["quran|Q 5:21-24"] }
+    - label: Why they must wander
+      cells:
+        - { text: "A year for each day of the spies’ trip.", cites: ["num|Num 14:34"] }
+        - { text: "Until all the men of that age have died.", cites: ["deut|Deut 2:14"] }
+        - { text: "To teach them, as parents do.", cites: ["josephus-antiquities|3.15.1"] }
+        - { text: "Because they refused to go in.", cites: ["quran|Q 5:24-26"] }
+    - label: Whom the earth swallows
+      cells:
+        - { text: "Dathan, Abiram and their families, and Korah’s people. A later chapter adds Korah.", cites: ["num|Num 16:27-33", "num|Num 26:10"] }
+        - { text: "Dathan and Abiram. Korah is not named.", cites: ["deut|Deut 11:6"] }
+        - { text: "Dathan’s side. Corah dies in the fire.", cites: ["josephus-antiquities|4.3.3", "josephus-antiquities|4.3.4"] }
+        - { text: "Qarun and his house.", cites: ["quran|Q 28:81"] }
+    - label: Why Moses stays outside
+      cells:
+        - { text: "He did not trust God at the rock.", cites: ["num|Num 20:12"] }
+        - { text: "Because of the people, he says. God blames the rock.", cites: ["deut|Deut 3:26", "deut|Deut 32:51"] }
+        - { text: "This part of his book gives no reason.", cites: ["josephus-antiquities|3.15.1"] }
+        - { text: "It is not explained.", cites: ["quran|Q 5:25-26"] }
+    - label: Who Balaam is
+      cells:
+        - { text: "A prophet who obeys God, and later the man behind Peor.", cites: ["num|Num 22:38", "num|Num 31:16"] }
+        - { text: "A man paid to curse. God would not listen to him.", cites: ["deut|Deut 23:4-5"] }
+        - { text: "The best prophet of his time. He gives bad advice to please the king.", cites: ["josephus-antiquities|4.6.2", "josephus-antiquities|4.6.6"] }
+        - { text: "Not named. Some find him in the man who threw away God’s signs.", cites: ["quran|Q 7:175-176", "ibn-kathir|on Q 7:175"] }
+fuller:
+  teller: early-jewish
+  voice: jewish
+  from: Pseudo-Philo
+  title: The prophet who knew
+  intro: "This Jewish book was written in about the first century CE. It leaves out most of the donkey, and makes Balaam a sad figure. He is neither a hero nor a fool. He knows from the start what is right."
+  parts:
+    - { title: The question, text: "The king of Moab sends for Balaam. He does not know, says Balaam, that God’s plans are not like ours. The spirit of prophecy is only lent to us. At night God asks him: who are these men? Balaam answers with a question. “Wherefore, Lord, dost thou tempt the race of man?” You knew all this before the world began.", cites: ["pseudo-philo|18:3-6"] }
+    - { title: The warning, text: "God tells him about Abraham, and about the people that he has chosen. If you curse them, he asks, “who is he that shall bless thee?” In the morning Balaam sends the men away.", cites: ["pseudo-philo|18:3-6", "pseudo-philo|18:7-9"] }
+    - { title: The road, text: "The king sends again, and promises more. This time God lets him go, and says that the journey will end badly. The donkey sees the angel, and then Balaam does too. He bows down to the ground. The angel tells him to hurry. What you say will happen.", cites: ["pseudo-philo|18:7-9"] }
+    - { title: The light goes out, text: "He looks at Israel, and the spirit begins to leave him. It would be easier to put out the sun, he says, than to pull up what God has planted. Only a little of the holy spirit is left in me. I listened to the king, and “I have lost the days of my life.”", cites: ["pseudo-philo|18:10-12"] }
+    - { title: His last words, text: "People will remember what I said, he goes on. “When I cursed I perished, and though I blessed I was not blessed.” Then he falls silent.", cites: ["pseudo-philo|18:10-12"] }
+    - { title: What he did next, text: "And still he helps the king. Send your most beautiful women, he tells him. Then he goes home, and the people of Israel are led astray.", cites: ["pseudo-philo|18:13-14"] }
+  versions:
+    - { when: "About 800 BCE", name: The wall at Deir Alla, text: "Balaam weeps because of what the gods will do. Israel is not in it.", cites: ["deir-alla-inscription|the vision"] }
+    - { when: "Between about 1 and 150 CE", name: The Biblical Antiquities, text: "The book by Pseudo-Philo, told above. Balaam grieves for himself.", cites: ["pseudo-philo|18:10-12"] }
+    - { when: "About 94 CE", name: Josephus, text: "He wants to please everyone, God and the king.", cites: ["josephus-antiquities|4.6.2", "josephus-antiquities|4.6.6"] }
+    - { when: "About 220–600 CE", name: The Talmud, text: "He is called wicked. His one skill was to know the moment of each day when God is angry.", cites: ["talmud-bavli|Sanhedrin 105b:5"] }
+debates:
+  - question: "What did Moses do wrong at the rock?"
+    short: "God says that Moses did not trust him. Nobody is sure which act he means."
+    sides:
+      - { voice: jewish, teller: rabbis, title: "He hit it", text: "He was told to speak. Rashi thinks that a rock which obeys a word would have taught the people to obey too.", cites: ["rashi|Numbers 20:12"] }
+      - { voice: jewish, teller: rabbis, title: "He said “we”", text: "Nachmanides prefers this answer. It sounded as if Moses and Aaron could make water by themselves.", cites: ["ramban|Numbers 20:8"] }
+      - { voice: torah, title: "He did nothing", text: "In Deuteronomy Moses says that God was angry with him because of the people.", cites: ["deut|Deut 1:37", "deut|Deut 3:26"] }
+  - question: "Was Balaam a prophet or a villain?"
+    short: "The Bible has both. Later readers mostly chose the villain."
+    sides:
+      - { voice: torah, title: "A true prophet", text: "He speaks only the words that God gives him, and he will not sell them for any money.", cites: ["num|Num 22:18", "num|Num 24:12-13"] }
+      - { voice: jewish, teller: early-jewish, title: "Both at once", text: "In Pseudo-Philo he sees the truth clearly, and does wrong all the same.", cites: ["pseudo-philo|18:10-12", "pseudo-philo|18:13-14"] }
+      - { voice: christian, teller: first-christians, title: "A man for hire", text: "Jude speaks of “the error of Balaam for hire.” Revelation blames him for teaching a king how to make Israel sin.", cites: ["jude|Jude 1:11", "revelation|Rev 2:14"] }
+  - question: "Was Phinehas right?"
+    short: "God rewards him in Numbers. Many of those who came after were careful about praising him."
+    sides:
+      - { voice: torah, title: "Yes, he saved lives", text: "The plague stopped. A psalm says that it was “counted unto him for righteousness.”", cites: ["num|Num 25:8-13", "ps|Ps 106:30-31"] }
+      - { voice: jewish, teller: rabbis, title: "Only he, and only then", text: "The Talmud sets so many conditions that the case can hardly come up again. If he had asked first, he would have been told no.", cites: ["talmud-bavli|Sanhedrin 82a:9-10"] }
+      - { voice: scholars, teller: scholars, title: "It is a claim to power", text: "The story gives one family of priests a right from God. It tells us about the priests who told it, and not about a crime in the desert.", cites: ["num|Num 25:13", friedman-1987] }
+retellings:
+  - voice: jewish
+    title: Balaam in the synagogue
+    same: "Jews say “How goodly are thy tents, O Jacob” when they come into a synagogue in the morning. The prayer is called Ma Tovu, which is Hebrew for “how good.”"
+    different: "The tents have become houses of prayer and study. It is the only common Jewish prayer whose first words come from someone who was not a Jew, and he had come to curse."
+    cites: ["num|Num 24:5", "wikipedia|Ma Tovu"]
+  - voice: christian
+    title: Michelangelo’s snakes
+    same: "In one corner of the ceiling of the Sistine Chapel, in Rome, people fight with snakes. Others turn to the bronze one on its pole."
+    different: "The painter gives most of the space to the people who are dying. The other three corners also show Israel being saved. Christians saw the rescue by Jesus in all four."
+    cites: ["num|Num 21:6-9", "wikipedia|Sistine Chapel ceiling"]
+  - voice: islamic
+    title: The lake of Qarun
+    same: "The earth swallows a man from Moses’ own people, with everything that he has."
+    different: "He is known for his treasure, and not for a revolt. His name is still on the map. A salt lake southwest of Cairo is called Birket Qarun, the lake of Qarun."
+    cites: ["quran|Q 28:76-82", "wikipedia|Lake Moeris"]
+  - voice: neighbors
+    from: The wall at Deir Alla
+    title: Balaam without Israel
+    same: "Balaam, son of Beor, is a man to whom gods speak at night. What he hears in the dark he has to tell in the morning."
+    different: "There is no king of Moab, no donkey and no curse in the parts that can be read. He tries to warn his own people, and he weeps for them."
+    cites: ["deir-alla-inscription|the vision"]
+remember:
+  - "Ten of the twelve spies say that the land cannot be taken. The people believe them, and a whole generation dies in the desert."
+  - "Moses strikes a rock when he should have spoken to it. He is not allowed into the land, and people still argue about why."
+  - "Balaam is hired to curse Israel, and blesses it. His name was found on a wall in Jordan from about 800 BCE."
+check:
+  - { q: "Why does the wandering last forty years?", a: "The spies were away for forty days. God gives a year for each day." }
+  - { q: "Which two stories may be joined in the chapter about Korah?", a: "One about Korah, a Levite who wants to be a priest, and one about Dathan and Abiram, who refuse to obey Moses." }
+  - { q: "What did King Hezekiah do with the bronze snake?", a: "He broke it in pieces, because people were burning incense to it." }
+next: "The forty years are over, and Israel can see the land across the river. Moses climbs a mountain to look at it. He will not go in."

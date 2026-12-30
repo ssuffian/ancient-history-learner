@@ -200,9 +200,9 @@
   parts:
     - { title: "Jethro’s advice", text: "Moses’ father-in-law, a priest of Midian, sees him judging alone all day. “The thing that thou doest is not good.” Share the work.", cites: ["exod|Exod 18:13-23"] }
     - { title: "The mountain", text: "There is thunder, fire and the blast of a horn. The people stand at the foot of Sinai, trembling.", cites: ["exod|Exod 19:16-19"] }
-    - { title: "The Ten Commandments", text: "No other gods, no idols, keep the Sabbath, honor parents, do not murder or steal. The people ask Moses to stand between them and the voice.", cites: ["exod|Exod 20:1-14"] }
+    - { title: "The Ten Commandments", text: "No other gods, no idols, keep the Sabbath, honor parents, do not murder or steal. The people ask Moses to stand between them and the voice.", cites: ["exod|Exod 20:1-17"] }
   matters: "The portion with the Ten Commandments is named after a Midianite. Just before Israel receives its law, it learns how to run a court from an outsider."
-  ask: { q: "What did the people really hear?", text: "The text can be read as saying they heard everything, or only thunder. In the Talmud they heard the first two commandments from God, and Moses told them the rest.", cites: ["exod|Exod 20:15-18", "talmud-bavli|Makkot 24a"] }
+  ask: { q: "What did the people really hear?", text: "The text can be read as saying they heard everything, or only thunder. In the Talmud they heard the first two commandments from God, and Moses told them the rest.", cites: ["exod|Exod 20:18-21", "talmud-bavli|Makkot 24a"] }
 - id: mishpatim
   name: "Mishpatim"
   hebrew: "משפטים"

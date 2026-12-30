@@ -55,6 +55,12 @@ async function hebrewBible(source: string, locus: string): Promise<Passage> {
   const lines: Line[] = [];
   for (let v = from; v <= to; v++) {
     const [c, n] = hebrewVerses(source, chapter, v);
+    const before = v > from ? hebrewVerses(source, chapter, v - 1) : undefined;
+    if (before && before[0] === c && before[1] === n) { // several English verses share this Hebrew one
+      const last = lines[lines.length - 1];
+      last.n = `${last.n!.split("-")[0]}-${v}`;
+      continue;
+    }
     const t = await sefaria(`${HEBREW[source]} ${c}`, JPS);
     lines.push({ n: `${chapter}:${v}`, text: t.en[n - 1], original: t.he[n - 1] });
   }

@@ -500,3 +500,47 @@
     - "A history of Rome in eighty books, written in Greek. It begins with the city’s legends and ends in Dio’s own lifetime."
     - "Many of the books are lost. For the siege of Jerusalem we have only a shorter version, made about eight hundred years later."
   cites: ["cassius-dio|65.7"]
+- id: "enuma-elish"
+  name: "Enuma Elish"
+  who: "Babylon, in what is now southern Iraq"
+  when: "Probably about 1200–1000 BCE; best copies from the 600s BCE and later"
+  neighbor: "mesopotamians"
+  about:
+    - "The Babylonian poem of creation, on seven clay tablets. The name is its first two words, “when above.” A late tablet says that it was recited at the new year."
+    - "It begins with two waters, Apsu and the sea goddess Tiamat, before anything has a name. The young god Marduk kills Tiamat, makes the sky from half of her body, and becomes king of the gods. People are made to do the gods’ work, and Babylon is built for Marduk."
+    - "The first pieces were found in the ruins of Nineveh, in northern Iraq, and published in the 1870s. Readers saw at once that some lines sounded like Genesis."
+  cites: ["enuma-elish|The whole poem", "thetorah|Five Ancient Near Eastern Myths"]
+- id: "adapa-poem"
+  name: "Adapa"
+  who: "Babylonia, in what is now southern Iraq"
+  when: "Tablets from about 1900–600 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "A short poem about Adapa, a priest whom the god Ea made very wise, though not immortal. He breaks the wing of the south wind and is called to heaven to explain himself."
+    - "One copy was found in Egypt, among the letters of a king of the 1300s BCE. So the story was known far from Babylon."
+  cites: ["adapa|The food of life", "thetorah|Five Ancient Near Eastern Myths"]
+- id: "enki-poem"
+  name: "Enki and Ninhursag"
+  who: "Sumer, in what is now southern Iraq"
+  when: "Copies from about 1800 BCE; the story may be older"
+  neighbor: "mesopotamians"
+  about:
+    - "A Sumerian poem set in Dilmun, a pure land in the Persian Gulf where nobody is sick or old. The god Enki brings it fresh water."
+    - "Enki eats eight plants and falls ill under a curse. The goddess Ninhursag, a mother of gods, heals him part by part."
+  cites: ["enki-ninhursag|Dilmun", "enki-ninhursag|The rib"]
+- id: "shepherd-and-farmer"
+  name: "Dumuzid and Enkimdu"
+  who: "Sumer, in what is now southern Iraq"
+  when: "Copies from about 1800 BCE; the story may be older"
+  neighbor: "mesopotamians"
+  about:
+    - "A Sumerian song about the goddess Inana and two men who want to marry her, a shepherd and a farmer. She likes the farmer better. The shepherd picks a quarrel, and the farmer will not fight."
+  cites: ["dumuzid-enkimdu|The dispute"]
+- id: "life-of-adam-and-eve"
+  name: "Life of Adam and Eve"
+  who: "Jewish or early Christian; nobody knows which"
+  when: "Perhaps about 100–400 CE"
+  about:
+    - "A retelling of what happened to Adam and Eve after the garden. It survives in Greek, Latin and several other languages, copied by Christians."
+    - "In it Adam and Eve stand in rivers to show that they are sorry, and the devil explains why he hates them."
+  cites: ["life-of-adam-and-eve|Vita 1–8", "life-of-adam-and-eve|Vita 12–16"]

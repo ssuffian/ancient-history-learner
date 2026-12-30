@@ -319,3 +319,9 @@
 - { term: "Strabo", match: ["Strabo"], text: "A Greek writer at about the time of Jesus, who described the lands of the world." }
 - { term: "Cicero", match: ["Cicero"], text: "A famous Roman lawyer and politician, who died in 43 BCE." }
 - { term: "Antipater", match: ["Antipater"], text: "A rich man from Idumea, south of Judea. He helped Hyrcanus and the Romans, and was the father of King Herod." }
+- { term: "Eden", hebrew: "עֵדֶן", match: ["Eden"], text: "The place where God plants the garden in Genesis. The Hebrew word sounds like a word for delight." }
+- { term: "Enuma Elish", match: ["Enuma Elish"], text: "The Babylonian poem of creation, in seven clay tablets. The name is its first two words, “when above.”" }
+- { term: "Tiamat", match: ["Tiamat"], text: "The sea as a goddess, in the Babylonian poem of creation. The god Marduk kills her and builds the world from her body." }
+- { term: "Dilmun", match: ["Dilmun"], text: "A trading land in the Persian Gulf, around today’s Bahrain. In a Sumerian poem nobody there is sick or old." }
+- { term: "Iblis", match: ["Iblis"], text: "The name of the devil in the Qur’an. He is thrown out because he will not bow to Adam." }
+- { term: "Irenaeus", match: ["Irenaeus"], text: "A Christian bishop in Lyon, in what is now France, about 180 CE." }

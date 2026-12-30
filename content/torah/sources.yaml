@@ -735,6 +735,34 @@ about:
     about: "A letter from the Christians of Smyrna, now Izmir in Turkey, on how their bishop Polycarp was killed. From the 100s CE."
   colossians:
     about: "An early Christian letter in Paul’s name, to a church in what is now Turkey. Scholars do not agree on whether Paul wrote it."
+  "enuma-elish":
+    about: "The Babylonian poem of creation, in seven clay tablets, recited at the new year in Babylon. The god Marduk kills the sea goddess Tiamat and builds the world from her body."
+  "adapa":
+    about: "A Babylonian story about a wise man who is offered the food of life in heaven and turns it down. The oldest tablets are over 3,500 years old."
+  "enki-ninhursag":
+    about: "A Sumerian poem about a pure land, a god who eats forbidden plants, and the goddess who heals him. About 1800 BCE or older."
+  "dumuzid-enkimdu":
+    about: "A Sumerian song about a shepherd and a farmer who both want to marry a goddess."
+  "life-of-adam-and-eve":
+    about: "An old retelling of what happened after Eden, kept by Christians in Latin, Greek and other languages. Scholars do not agree on whether a Jew or a Christian wrote it first."
+  "targum-jonathan":
+    about: "A Jewish retelling of the Torah in Aramaic, with many added stories. It was finished late, perhaps after 600 CE, and uses older material."
+  "alphabet-of-ben-sira":
+    about: "An unsigned Jewish book of the Middle Ages, from about 700–1000 CE. Parts of it are so rude that scholars argue about whether it was meant as a joke."
+  "origen-first-principles":
+    about: "A book on the main ideas of Christianity, by a teacher from Alexandria in Egypt. About 225 CE."
+  "wheatley-1773":
+    about: "A book of poems by Phillis Wheatley, a woman enslaved in Boston. It was the first book of poems printed by an African American."
+  "lds-race-priesthood":
+    about: "A page by the Church of Jesus Christ of Latter-day Saints, often called Mormons, about how the church once treated Black members."
+  "2corinthians":
+    about: "A letter from Paul to the Christians of Corinth in Greece, about 55 CE."
+  "1timothy":
+    about: "A letter in Paul’s name about how to run a church. Many scholars think that a later follower wrote it, about 100 CE."
+  "1john":
+    about: "A Christian letter about love, close in style to John’s Gospel. About 100 CE."
+  "wisdom":
+    about: "The Wisdom of Solomon, a Jewish book written in Greek, probably in Egypt, between about 50 BCE and 50 CE. It is in Catholic and Orthodox Bibles, but not in the Jewish Bible."
 
 passages:
 
@@ -4755,3 +4783,378 @@ passages:
   "wikipedia|Isnad":
     note: "Explains the chain of names in front of a report. Says that most modern scholars doubt how much can be traced back to Muhammad himself, and that one scholar, Josef Horovitz, linked the custom to the chains of the rabbis."
     link: "https://en.wikipedia.org/wiki/Isnad"
+  "jubilees|2:17-20":
+    note: "The angel who is speaking says that God told the two highest kinds of angels to keep the Sabbath, and here is what follows."
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/2.htm"
+    lines:
+      - { n: "2:17-20", text: "keep the Sabbath with Him in heaven and on earth. And He said unto us: 'Behold, I will separate unto Myself a people from among all the peoples, and these shall keep the Sabbath day, and I will sanctify them unto Myself as My people, and will bless them; as I have sanctified the Sabbath day and do sanctify (it) unto Myself, even so will I bless them, and they shall be My people and I will be their God. And I have chosen the seed of Jacob from amongst all that I have seen, and have written him down as My first-born son, and have sanctified him unto Myself for ever and ever;" }
+  "jubilees|2:30-31":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/2.htm"
+    lines:
+      - { n: "2:30-31", text: "on this we kept Sabbath in the heavens before it was made known to any flesh to keep Sabbath thereon on the earth. And the Creator of all things blessed it, but he did not sanctify all peoples and nations to keep Sabbath thereon, but Israel alone: them alone he permitted to eat and drink and to keep Sabbath thereon on the earth." }
+  "jubilees|3:1-7":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/3.htm"
+    lines:
+      - { n: "3:1-3", text: "And on the six days of the second week we brought, according to the word of God, unto Adam all the beasts, and all the cattle, and all the birds, and everything that moves on the earth, and everything that moves in the water, according to their kinds, and according to their types: the beasts on the first day; the cattle on the second day; the birds on the third day; and all that which moves on the earth on the fourth day; and that which moves in the water on the fifth day. And Adam named them all by their respective names, and as he called them, so was their name. And on these five days Adam saw all these, male and female, according to every kind that was on the earth, but he was alone and found no helpmeet for him." }
+      - { n: "3:4-6", text: "And the Lord said unto us: 'It is not good that the man should be alone: let us make a helpmeet for him.' And the Lord our God caused a deep sleep to fall upon him, and he slept, and He took for the woman one rib from amongst his ribs, and this rib was the origin of the woman from amongst his ribs, and He built up the flesh in its stead, and built the woman. And He awaked Adam out of his sleep and on awaking he rose on the sixth day, and He brought her to him, and he knew her, and said unto her: 'This is now bone of my bones and flesh of my flesh; she shall be called [my] wife; because she was taken from her husband.'" }
+  "jubilees|3:8-12":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/3.htm"
+    lines:
+      - { n: "3:8-9", text: "In the first week was Adam created, and the rib -his wife: in the second week He showed her unto him: and for this reason the commandment was given to keep in their defilement, for a male seven days, and for a female twice seven days. And after Adam had completed forty days in the land where he had been created, we brought him into the garden of Eden to till and keep it, but his wife they brought in on the eightieth day, and after this she entered into the garden of Eden." }
+      - { n: "3:12", text: "And when she had completed these eighty days we brought her into the garden of Eden, for it is holier than all the earth besides and every tree that is planted in it is holy." }
+  "jubilees|3:15-16":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/3.htm"
+    lines:
+      - { n: "3:15-16", text: "Adam and his wife were in the garden of Eden for seven years tilling and keeping it, and we gave him work and we instructed him to do everything that is suitable for tillage. And he tilled (the garden), and was naked and knew it not, and was not ashamed, and he protected the garden from the birds and beasts and cattle, and gathered its fruit, and eat, and put aside the residue for himself and for his wife [and put aside that which was being kept]." }
+  "jubilees|3:17-22":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/3.htm"
+    lines:
+      - { n: "3:17-22", text: "And after the completion of the seven years, which he had completed there, seven years exactly, and in the second month, on the seventeenth day (of the month), the serpent came and approached the woman, and the serpent said to the woman, 'Hath God commanded you, saying, Ye shall not eat of every tree of the garden?' And she said to it, 'Of all the fruit of the trees of the garden God hath said unto us, Eat; but of the fruit of the tree which is in the midst of the garden God hath said unto us, Ye shall not eat thereof, neither shall ye touch it, lest ye die.' And the serpent said unto the woman, 'Ye shall not surely die: for God doth know that on the day ye shall eat thereof, your eyes will be opened, and ye will be as gods, and ye will know good and evil. And the woman saw the tree that it was agreeable and pleasant to the eye, and that its fruit was good for food, and she took thereof and eat. And when she had first covered her shame with figleaves, she gave thereof to Adam and he eat, and his eyes were opened, and he saw that he was naked. And he took figleaves and sewed (them) together, and made an apron for himself, and covered his shame." }
+  "jubilees|3:26-32":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/3.htm"
+    lines:
+      - { n: "3:26-29", text: "And He made for them coats of skin, and clothed them, and sent them forth from the Garden of Eden. And on that day on which Adam went forth from the Garden, he offered as a sweet savour an offering, frankincense, galbanum, and stacte, and spices in the morning with the rising of the sun from the day when he covered his shame. And on that day was closed the mouth of all beasts, and of cattle, and of birds, and of whatever walks, and of whatever moves, so that they could no longer speak: for they had all spoken one with another with one lip and with one tongue. And He sent out of the Garden of Eden all flesh that was in the Garden of Eden, and all flesh was scattered according to its kinds, and according to its types unto the places which had been created for them." }
+      - { n: "3:30-32", text: "And to Adam alone did He give (the wherewithal) to cover his shame, of all the beasts and cattle. On this account, it is prescribed on the heavenly tablets as touching all those who know the judgment of the law, that they should cover their shame, and should not uncover themselves as the Gentiles uncover themselves. And on the new moon of the fourth month, Adam and his wife went forth from the Garden of Eden, and they dwelt in the land of Elda in the land of their creation." }
+  "jubilees|4:1-4":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/4.htm"
+    lines:
+      - { n: "4:1-4", text: "And in the third week in the second jubilee she gave birth to Cain, and in the fourth she gave birth to Abel, and in the fifth she gave birth to her daughter Âwân. And in the first (year) of the third jubilee, Cain slew Abel because (God) accepted the sacrifice of Abel, and did not accept the offering of Cain. And he slew him in the field: and his blood cried from the ground to heaven, complaining because he had slain him. And the Lord reproved Cain because of Abel, because he had slain him, and he made him a fugitive on the earth because of the blood of his brother," }
+  "jubilees|4:5-6":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/4.htm"
+    lines:
+      - { n: "4:5-6", text: "And on this account it is written on the heavenly tables, 'Cursed is he who smites his neighbour treacherously, and let all who have seen and heard say, So be it; and the man who has seen and not declared (it), let him be accursed as the other.' And for this reason we announce when we come before the Lord our God all the sin which is committed in heaven and on earth, and in light and in darkness, and everywhere." }
+  "jubilees|4:7-9":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/4.htm"
+    lines:
+      - { n: "4:7-9", text: "And Adam and his wife mourned for Abel four weeks of years, and in the fourth year of the fifth week they became joyful, and Adam knew his wife again, and she bare him a son, and he called his name Seth; for he said 'GOD has raised up a second seed unto us on the earth instead of Abel; for Cain slew him.' And in the sixth week he begat his daughter Azûrâ. And Cain took Âwân his sister to be his wife and she bare him Enoch at the close of the fourth jubilee. And in the first year of the first week of the fifth jubilee, houses were built on the earth, and Cain built a city, and called its name after the name of his son Enoch." }
+  "jubilees|4:29-32":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/4.htm"
+    lines:
+      - { n: "4:29-30", text: "Adam died, and all his sons buried him in the land of his creation, and he was the first to be buried in the earth. And he lacked seventy years of one thousand years; for one thousand years are as one day in the testimony of the heavens and therefore was it written concerning the tree of knowledge: 'On the day that ye eat thereof ye shall die.' For this reason he did not complete the years of this day; for he died during it." }
+      - { n: "4:31-32", text: "At the close of this jubilee Cain was killed after him in the same year; for his house fell upon him and he died in the midst of his house, and he was killed by its stones; for with a stone he had killed Abel, and by a stone was he killed in righteous judgment. For this reason it was ordained on the heavenly tablets: With the instrument with which a man kills his neighbour with the same shall he be killed; after the manner that he wounded him, in like manner shall they deal with him.'" }
+  "josephus-antiquities|1.1.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "1.1.1", text: "Accordingly Moses says, That in just six days the world, and all that is therein, was made. And that the seventh day was a rest, and a release from the labor of such operations; whence it is that we Celebrate a rest from our labors on that day, and call it the Sabbath, which word denotes rest in the Hebrew tongue." }
+  "josephus-antiquities|1.1.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "1.1.2", text: "Moreover, Moses, after the seventh day was over begins to talk philosophically; and concerning the formation of man, says thus: That God took dust from the ground, and formed man, and inserted in him a spirit and a soul. This man was called Adam, which in the Hebrew tongue signifies one that is red, because he was formed out of red earth, compounded together; for of that kind is virgin and true earth." }
+      - { n: "1.1.2", text: "But when he saw that Adam had no female companion, no society, for there was no such created, and that he wondered at the other animals which were male and female, he laid him asleep, and took away one of his ribs, and out of it formed the woman; whereupon Adam knew her when she was brought to him, and acknowledged that she was made out of himself. Now a woman is called in the Hebrew tongue Issa; but the name of this woman was Eve, which signifies the mother of all living." }
+  "josephus-antiquities|1.1.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "1.1.3", text: "Now the garden was watered by one river, which ran round about the whole earth, and was parted into four parts. And Phison, which denotes a multitude, running into India, makes its exit into the sea, and is by the Greeks called Ganges. Euphrates also, as well as Tigris, goes down into the Red Sea. Now the name Euphrates, or Phrath, denotes either a dispersion, or a flower: by Tiris, or Diglath, is signified what is swift, with narrowness; and Geon runs through Egypt, and denotes what arises from the east, which the Greeks call Nile." }
+  "josephus-antiquities|1.1.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "1.1.4", text: "But while all the living creatures had one language, at that time the serpent, which then lived together with Adam and his wife, shewed an envious disposition, at his supposal of their living happily, and in obedience to the commands of God; and imagining, that when they disobeyed them, they would fall into calamities, he persuaded the woman, out of a malicious intention, to taste of the tree of knowledge, telling them, that in that tree was the knowledge of good and evil; which knowledge, when they should obtain, they would lead a happy life; nay, a life not inferior to that of a god: by which means he overcame the woman, and persuaded her to despise the command of God." }
+      - { n: "1.1.4", text: "for the tree sharpened their understanding; and they covered themselves with fig-leaves; and tying these before them, out of modesty, they thought they were happier than they were before, as they had discovered what they were in want of. But when God came into the garden, Adam, who was wont before to come and converse with him, being conscious of his wicked behavior, went out of the way. This behavior surprised God; and he asked what was the cause of this his procedure;" }
+      - { n: "1.1.4", text: "He also deprived the serpent of speech, out of indignation at his malicious disposition towards Adam. Besides this, he inserted poison under his tongue, and made him an enemy to men; and suggested to them, that they should direct their strokes against his head, that being the place wherein lay his mischievous designs towards men, and it being easiest to take vengeance on him, that way. And when he had deprived him of the use of his feet, he made him to go rolling all along, and dragging himself upon the ground." }
+  "josephus-antiquities|1.2.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "1.2.1", text: "Adam and Eve had two sons: the elder of them was named Cain; which name, when it is interpreted, signifies a possession: the younger was Abel, which signifies sorrow. They had also daughters. Now the two brethren were pleased with different courses of life: for Abel, the younger, was a lover of righteousness; and believing that God was present at all his actions, he excelled in virtue; and his employment was that of a shepherd. But Cain was not only very wicked in other respects, but was wholly intent upon getting; and he first contrived to plough the ground. He slew his brother on the occasion following:—They had resolved to sacrifice to God. Now Cain brought the fruits of the earth, and of his husbandry; but Abel brought milk, and the first-fruits of his flocks: but God was more delighted with the latter oblation, when he was honored with what grew naturally of its own accord, than he was with what was the invention of a covetous man, and gotten by forcing the ground; whence it was that Cain was very angry that Abel was preferred by God before him; and he slew his brother, and hid his dead body, thinking to escape discovery." }
+      - { n: "1.2.1", text: "At first he said that he was himself at a loss about his brother's disappearing; but when he was provoked by God, who pressed him vehemently, as resolving to know what the matter was, he replied, he was not his brother's guardian or keeper, nor was he an observer of what he did. But, in return, God convicted Cain, as having been the murderer of his brother; and said, \"I wonder at thee, that thou knowest not what is become of a man whom thou thyself hast destroyed.\" God therefore did not inflict the punishment [of death] upon him, on account of his offering sacrifice, and thereby making supplication to him not to be extreme in his wrath to him; but he made him accursed, and threatened his posterity in the seventh generation. He also cast him, together with his wife, out of that land. And when he was afraid that in wandering about he should fall among Wild beasts, and by that means perish, God bid him not to entertain such a melancholy suspicion, and to go over all the earth without fear of what mischief he might suffer from wild beasts; and setting a mark upon him, that he might be known, he commanded him to depart." }
+  "josephus-antiquities|1.2.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "1.2.2", text: "And when Cain had traveled over many countries, he, with his wife, built a city, named Nod, which is a place so called, and there he settled his abode; where also he had children. However, he did not accept of his punishment in order to amendment, but to increase his wickedness; for he only aimed to procure every thing that was for his own bodily pleasure, though it obliged him to be injurious to his neighbors. He augmented his household substance with much wealth, by rapine and violence; he excited his acquaintance to procure pleasures and spoils by robbery, and became a great leader of men into wicked courses. He also introduced a change in that way of simplicity wherein men lived before; and was the author of measures and weights. And whereas they lived innocently and generously while they knew nothing of such arts, he changed the world into cunning craftiness. He first of all set boundaries about lands: he built a city, and fortified it with walls, and he compelled his family to come together to it; and called that city Enoch, after the name of his eldest son Enoch." }
+      - { n: "1.2.2", text: "Lamech; who had seventy-seven children by two wives, Silla and Ada. Of those children by Ada, one was Jabal: he erected tents, and loved the life of a shepherd. But Jubal, who was born of the same mother with him, exercised himself in music; and invented the psaltery and the harp. But Tubal, one of his children by the other wife, exceeded all men in strength, and was very expert and famous in martial performances. He procured what tended to the pleasures of the body by that method; and first of all invented the art of making brass." }
+  "josephus-antiquities|1.2.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "1.2.3", text: "and had a vehement desire of children, he being two hundred and thirty years old;" }
+      - { n: "1.2.3", text: "They also were the inventors of that peculiar sort of wisdom which is concerned with the heavenly bodies, and their order. And that their inventions might not be lost before they were sufficiently known, upon Adam's prediction that the world was to be destroyed at one time by the force of fire, and at another time by the violence and quantity of water, they made two pillars, the one of brick, the other of stone: they inscribed their discoveries on them both, that in case the pillar of brick should be destroyed by the flood, the pillar of stone might remain, and exhibit those discoveries to mankind; and also inform them that there was another pillar of brick erected by them. Now this remains in the land of Siriad to this day." }
+  "life-of-adam-and-eve|Vita 1–8":
+    edition: "Translation: L. S. A. Wells, in R. H. Charles, 1913 (public domain). “Vita” is the Latin version of the book."
+    link: "https://ccel.org/c/charles/otpseudepig/adamnev.htm"
+    lines:
+      - { n: "1", text: "When they were driven out from paradise, they made themselves a booth, and spent seven days mourning and lamenting in great grief." }
+      - { n: "6–8", text: "And do thou stand in the water of the river thirty-seven days." }
+      - { n: "6", text: "But I will spend forty days in the water of Jordan, perchance the Lord God will take pity upon us.'" }
+  "life-of-adam-and-eve|Vita 12–16":
+    edition: "Translation: L. S. A. Wells, in R. H. Charles, 1913 (public domain). “Vita” is the Latin version of the book."
+    link: "https://ccel.org/c/charles/otpseudepig/adamnev.htm"
+    lines:
+      - { n: "12–13", text: "And with a heavy sigh, the devil spake: 'O Adam! all my hostility, envy, and sorrow is for thee, since it is for thee that I have been expelled from my glory, which I possessed in the heavens in the midst of the angels and for thee was I cast out in the earth.' Adam answered, 'What dost thou tell me? What have I done to thee or what is my fault against thee? Seeing that thou hast received no harm or injury from us, why dost thou pursue us?' The devil replied, 'Adam, what dost thou tell me? It is for thy sake that I have been hurled from that place. When thou wast formed. I was hurled out of the presence of God and banished from the company of the angels. When God blew into thee the breath of life and thy face and likeness was made in the image of God, Michael also brought thee and made (us) worship thee in the sight of God; and God the Lord spake: Here is Adam. I have made thee in our image and likeness." }
+      - { n: "14–16", text: "And Michael went out and called all the angels saying: 'Worship the image of God as the Lord God hath commanded.' And Michael himself worshipped first; then he called me and said: 'Worship the image of God the Lord.' And I answered, 'I have no (need) to worship Adam.' And since Michael kept urging me to worship, I said to him, 'Why dost thou urge me? I will not worship an inferior and younger being (than I). I am his senior in the Creation, before he was made was I already made. It is his duty to worship me.' When the angels, who were under me, heard this, they refused to worship him. And Michael saith, 'Worship the image of God, but if thou wilt not worship him, the Lord God will be wrath with thee.' And I said, 'If He be wrath with me, I will set my seat above the stars of heaven and will be like the Highest.' And God the Lord was wrath with me and banished me and my angels from our glory; and on thy account were we expelled from our abodes into this world and hurled on the earth. And straightway we were overcome with grief, since we had been spoiled of so great glory. And we were grieved when we saw thee in such joy and luxury. And with guile I cheated thy wife and caused thee to be expelled through her (doing) from thy joy and luxury, as I have been driven out of my glory." }
+  "life-of-adam-and-eve|Vita 22–24":
+    edition: "Translation: L. S. A. Wells, in R. H. Charles, 1913 (public domain). “Vita” is the Latin version of the book."
+    link: "https://ccel.org/c/charles/otpseudepig/adamnev.htm"
+    lines:
+      - { n: "22–23", text: "And Eve said to Adam: 'My lord, while I slept, I saw a vision, as it were the blood of our son Abel in the hand of Cain, who was gulping it down in his mouth. Therefore I have sorrow.' And Adam said, 'Alas if Cain slew Abel. Yet let us separate them from each other mutually, and let us make for each of them separate dwellings.' And they made Cain an husbandman, (but) Abel they made a shepherd; in order that in this wise they might be mutually separated." }
+  "life-of-adam-and-eve|Apocalypse of Moses 20":
+    edition: "Translation: L. S. A. Wells, in R. H. Charles, 1913 (public domain). “Apocalypse of Moses” is the Greek version of the book."
+    link: "https://ccel.org/c/charles/otpseudepig/apcmose.htm"
+    lines:
+      - { n: "20", text: "And I began to seek, in my nakedness, in my part for leaves to hide my shame, but I found none, for, as soon as I had eaten, the leaves showered down from all the trees in my part, except the fig tree only. But I took leaves from it and made for myself a girdle and it was from the very same plant of which I had eaten." }
+  "enuma-elish|Tablet I, before anything had a name":
+    edition: "Translation: E. A. Wallis Budge, The Babylonian Legends of the Creation, 1921 (public domain). Brackets mark broken clay or added words."
+    link: "https://www.gutenberg.org/ebooks/9914"
+    lines:
+      - { n: "1–5", text: "When the heavens above were yet unnamed, And the name of the earth beneath had not been recorded, Apsu, the oldest of beings, their progenitor, \"Mummu\" Tiamat, who bare each and all of them-- Their waters were merged into a single mass." }
+      - { n: "9", text: "The gods came into being in the midst of them." }
+      - { n: "15–16", text: "The god Anshar made his eldest son Anu in his own image. And the god Anu begat Nudimmud (Ea) the image of himself." }
+  "enuma-elish|Tablet IV, the sky is made":
+    edition: "Translation: E. A. Wallis Budge, The Babylonian Legends of the Creation, 1921 (public domain). Brackets mark broken clay or added words."
+    link: "https://www.gutenberg.org/ebooks/9914"
+    lines:
+      - { n: "137", text: "He slit Tiamat open like a flat (?) fish [cut into] two pieces," }
+      - { n: "138", text: "The one half he raised up and shaded the heavens therewith," }
+      - { n: "139", text: "He pulled the bolt, he posted a guard," }
+      - { n: "140", text: "He ordered them not to let her water escape." }
+  "enuma-elish|Tablet VI, people are made":
+    edition: "Translation: E. A. Wallis Budge, The Babylonian Legends of the Creation, 1921 (public domain). Brackets mark broken clay or added words."
+    link: "https://www.gutenberg.org/ebooks/9914"
+    lines:
+      - { n: "3–4", text: "\"I will solidify blood, I will form bone. \"I will set up man, 'Man' [shall be] his name." }
+      - { n: "6", text: "\"The service of the gods shall be established, and I will set them (i.e., the gods) free." }
+      - { n: "23–24", text: "\"[It was] Kingu who created the strife, \"Who made Tiamat to revolt, to join battle [with thee].\"" }
+      - { n: "26", text: "From his blood he (i.e., Ea) fashioned mankind for the service of the gods, and he set the gods free." }
+  "enuma-elish|Tablet VI, the temple of Babylon":
+    edition: "Translation: E. A. Wallis Budge, The Babylonian Legends of the Creation, 1921 (public domain). Brackets mark broken clay or added words."
+    link: "https://www.gutenberg.org/ebooks/9914"
+    lines:
+      - { n: "45", text: "\"I will make ... a city, I will fashion a splendid shrine.\"" }
+      - { n: "52", text: "\"This Babylon shall be your abode." }
+  "enuma-elish|The whole poem":
+    note: "Budge’s summary of the seven tablets: the noisy young gods, the killing of Apsu, Tiamat’s monsters, Marduk’s fight with net, winds and spear, the sky and stars, the making of people, the building of Babylon, and Marduk’s many names."
+    link: "https://www.gutenberg.org/ebooks/9914"
+  "adapa|The food of life":
+    edition: "Translation: Morris Jastrow, The Religion of Babylonia and Assyria, 1898 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/20758"
+    lines:
+      - { n: "Ea’s advice", text: "When thou comest before Anu they will offer thee food of death. Do not eat. They will offer thee waters of death. Do not drink." }
+      - { n: "In heaven", text: "'Now what shall we grant him? Offer him food of life, that he may eat of it.' They brought it to him, but he did not eat. Waters of life they brought him, but he did not drink. A garment they brought him. He put it on. Oil they brought him. He anointed himself." }
+  "gilgamesh|The plant of youth":
+    edition: "Retold by Morris Jastrow, The Religion of Babylonia and Assyria, 1898 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/20758"
+    lines:
+      - { n: "Tablet XI, near the end", text: "finds this plant, which is called 'the restoration of old age to youth.' It is a long journey to the place. The plant grows at the side or at the bottom of a fountain. Gilgamesh secures it, but scarcely have his hands grasped the plant when it slips out of his hand and is snatched away by a demon that takes on the form of a serpent. All is lost! Gilgamesh sits down and weeps bitter tears." }
+  "enki-ninhursag|Dilmun":
+    note: "The translation at Oxford University is not free to copy here. Dilmun is a pure land. The lion does not kill, the wolf does not carry off lambs, and nobody says “I am sick” or “I am old.” The god Enki gives it fresh water."
+    link: "https://etcsl.orinst.ox.ac.uk/section1/tr111.htm"
+  "enki-ninhursag|The rib":
+    note: "The translation at Oxford University is not free to copy here. Enki eats eight plants, and the goddess Ninhursag curses him. Later she heals him. She asks what hurts, and for each part she gives birth to a god or goddess. For the ribs, ti in Sumerian, it is Ninti."
+    link: "https://etcsl.orinst.ox.ac.uk/section1/tr111.htm"
+  "dumuzid-enkimdu|The dispute":
+    note: "The translation at Oxford University is not free to copy here. The goddess Inana prefers the farmer Enkimdu. The shepherd Dumuzid boasts of his milk and cheese and picks a quarrel. The farmer will not fight. He offers his fields and water for the sheep, and they part as friends."
+    link: "https://etcsl.orinst.ox.ac.uk/section4/tr40833.htm"
+  "septuagint|Gen 2:2":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/GEN02.htm"
+    lines:
+      - { n: "2:2", text: "And God finished on the sixth day his works which he made, and he ceased on the seventh day from all his works which he made." }
+  "septuagint|Gen 4:7":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/GEN04.htm"
+    lines:
+      - { n: "4:7", text: "Hast thou not sinned if thou hast brought it rightly, but not rightly divided it? be still, to thee shall be his submission, and thou shalt rule over him." }
+  "septuagint|Gen 4:8":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/GEN04.htm"
+    lines:
+      - { n: "4:8", text: "And Cain said to Abel his brother, Let us go out into the plain; and it came to pass that when they were in the plain Cain rose up against Abel his brother, and slew him." }
+  "origen-first-principles|4.1.16":
+    edition: "Translation: Frederick Crombie, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/04124.htm"
+    lines:
+      - { n: "4.1.16", text: "And who is so foolish as to suppose that God, after the manner of a husbandman, planted a paradise in Eden, towards the east, and placed in it a tree of life, visible and palpable, so that one tasting of the fruit by the bodily teeth obtained life? And again, that one was a partaker of good and evil by masticating what was taken from the tree? And if God is said to walk in the paradise in the evening, and Adam to hide himself under a tree, I do not suppose that anyone doubts that these things figuratively indicate certain mysteries, the history having taken place in appearance, and not literally." }
+  "irenaeus|3.22.4":
+    edition: "Translation: Alexander Roberts and William Rambaut, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0103322.htm"
+    lines:
+      - { n: "3.22.4", text: "the knot of Eve's disobedience was loosed by the obedience of Mary. For what the virgin Eve had bound fast through unbelief, this did the virgin Mary set free through faith" }
+  "irenaeus|3.23.6":
+    edition: "Translation: Alexander Roberts and William Rambaut, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0103323.htm"
+    lines:
+      - { n: "3.23.6", text: "because He pitied him, [and did not desire] that he should continue a sinner for ever, nor that the sin which surrounded him should be immortal, and evil interminable and irremediable. But He set a bound to his [state of] sin, by interposing death, and thus causing sin to cease, Romans 6:7 putting an end to it by the dissolution of the flesh, which should take place in the earth, so that man, ceasing at length to live to sin, and dying to it, might begin to live to God" }
+  "irenaeus|4.38.1":
+    edition: "Translation: Alexander Roberts and William Rambaut, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0103438.htm"
+    lines:
+      - { n: "4.38.1", text: "For as it certainly is in the power of a mother to give strong food to her infant, [but she does not do so], as the child is not yet able to receive more substantial nourishment; so also it was possible for God Himself to have made man perfect from the first, but man could not receive this [perfection], being as yet an infant." }
+  "irenaeus|5.23.2":
+    edition: "Translation: Alexander Roberts and William Rambaut, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0103523.htm"
+    lines:
+      - { n: "5.23.2", text: "And there are some, again, who relegate the death of Adam to the thousandth year; for since a day of the Lord is as a thousand years, 2 Peter 3:8 he did not overstep the thousand years, but died within them, thus bearing out the sentence of his sin" }
+  "augustine-city-of-god|11.6":
+    edition: "Translation: Marcus Dods, 1871 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/45304"
+    lines:
+      - { n: "11.6", text: "What kind of days these were it is extremely difficult, or perhaps impossible for us to conceive, and how much more to say!" }
+  "augustine-city-of-god|11.7":
+    edition: "Translation: Marcus Dods, 1871 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/45304"
+    lines:
+      - { n: "11.7", text: "but the first three days of all were passed without sun, since it is reported to have been made on the fourth day." }
+  "augustine-city-of-god|15.5":
+    edition: "Translation: Marcus Dods, 1871 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/45305"
+    lines:
+      - { n: "15.5", text: "Thus the founder of the earthly city was a fratricide. Overcome with envy, he slew his own brother, a citizen of the eternal city, and a sojourner on earth. So that we cannot be surprised that this first specimen, or, as the Greeks say, archetype of crime, should, long afterwards, find a corresponding crime at the foundation of that city" }
+  "augustine-city-of-god|15.1":
+    edition: "Translation: Marcus Dods, 1871 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/45305"
+    lines:
+      - { n: "15.1", text: "it is recorded of Cain that he built a city, but Abel, being a sojourner, built none." }
+  "wheatley-1773|On being brought from Africa to America":
+    edition: "Phillis Wheatley, Poems on Various Subjects, Religious and Moral, 1773 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/409"
+    lines:
+      - { n: "Lines 5–6", text: "Some view our sable race with scornful eye, \"Their colour is a diabolic die.\"" }
+      - { n: "Lines 7–8", text: "Remember, Christians, Negroes, black as Cain, May be refin'd, and join th' angelic train." }
+  "targum-jonathan|Gen 4:8":
+    edition: "Translation: J. W. Etheridge, 1862 (public domain)."
+    link: "https://www.sefaria.org/Targum_Jonathan_on_Genesis.4:8"
+    lines:
+      - { n: "4:8", text: "And Kain said to Habel his brother, Come, and let us two go forth into the field. And it was that when they two had gone forth into the field, Kain answered and said to Habel, I perceive that the world was created in goodness, but it is not governed (or conducted) according to the fruit of good works, for there is respect to persons in judgment; therefore it is that thy offering was accepted, and mine not accepted with good will. Habel answered and said to Kain, In goodness was the world created, and according to the fruit of good works is it governed; and there is no respect of persons in judgment; but because the fruits of my works were better than thine, my oblation, before thine, hath been accepted with good will. Kain answered and said to Habel, There is neither judgment nor Judge, nor another world; nor will good reward be given to the righteous, nor vengeance be taken of the wicked. And Habel answered and said to Kain, There is a judgment, and there is a Judge; and there is another world, and a good reward given to the righteous, and vengeance taken of the wicked. And because of these words they had contention upon the face of the field; and Kain arose against Habel his brother, and drave a stone into his forehead, and killed him." }
+  "targum-jonathan|Gen 4:15":
+    edition: "Translation: J. W. Etheridge, 1862 (public domain)."
+    link: "https://www.sefaria.org/Targum_Jonathan_on_Genesis.4:15"
+    lines:
+      - { n: "4:15", text: "And the Lord said to him, Behold now, any one who killeth Kain, unto seven generations vengeance shall be taken of him. And the Lord sealed upon the face of Kain the mark of the Name great and honourable, that any one who might find him should not kill him when he saw it upon him." }
+  "pirkei-de-rabbi-eliezer|21":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain)."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.21"
+    lines:
+      - { n: "21", text: "Now Cain was a man who loved the ground in order to sow seed; and Abel was a man who loved to tend the sheep; the one gave of his produce as food for the other, and the latter gave of his produce as food for his (brother). The evening of the festival of Passover arrived. Adam called his sons and said to them: In this (night) in the future Israel will bring Paschal offerings, bring ye also (offerings) before your Creator." }
+      - { n: "21", text: "(Cain) brought the remnants of his meal of roasted grain, (and) the seed of flax, and Abel brought of the firstlings of his sheep, and of their fat, he-lambs, which had not been shorn of their wool. The offering of Cain was precluded, and the offering of Abel was acceptable, as it is said, \"And the Lord had respect unto Abel and to his offering\" (Gen. 4:4)." }
+      - { n: "21", text: "Rabbi Zadok said: A great hatred entered Cain's heart against his brother Abel, because his offering had been accepted. Not only (on this account), but also because Abel's twin-sister was the most beautiful of women, and he desired her in his heart. Moreover he said: I will slay Abel my brother, and I will take his twin-sister from him, as it is said, \"And it came to pass when they were in the field\" (Gen. 4:8). \"In the field\" means woman, who is compared to a field." }
+      - { n: "21", text: "He took the stone and embedded it in the forehead of Abel, and slew him, as it is said, \"And Cain rose up against Abel his brother, and slew him\" (ibid.)." }
+      - { n: "21", text: "Rabbi Jochanan said: Cain did not know that the secrets are revealed before the Holy One, blessed be He. He took the corpse of his brother Abel and hid it in the field. The Holy One, blessed be He, said to him: \"Where is Abel thy brother?\" (Gen. 4:9). He replied to Him: Sovereign of the world ! A keeper of vineyard and field hast Thou made me. A keeper of my brother Thou hast not made me; as it is said, \"Am I my brother's keeper?\" (ibid.). The Holy One, blessed be He, said to him: \"Hast thou killed, and also taken possession?\" (1 Kings 21:19). \"The voice of thy brother's blood crieth unto me from the ground\" (Gen. 4:10). When Cain heard this word he was confused. And He cursed him, that he became a wanderer on the earth because of the shedding of the blood, and because of the evil death." }
+      - { n: "21", text: "Cain spake before the Holy One, blessed be He: Sovereign of all the worlds ! \"My sin is too great to be borne\" (Gen. 4:13), for it has no atonement. This utterance was reckoned to him as repentance, as it is said, \"And Cain said unto the Lord, My sin is too great to be borne\" (ibid.); further, Cain said before the Holy One, blessed be He: Now will a certain righteous one arise on the earth and mention Thy great Name against me and slay me. What did the Holy One, blessed be He, do? He took one letter from the twenty-two letters, and put (it) upon Cain's arm that he should not be killed, as it is said, \"And the Lord appointed a sign for Cain\" (Gen. 4:15). The dog which was guarding Abel's flock also guarded his corpse from all the beasts of the field and all the fowl of the heavens. Adam and his helpmate were sitting and weeping and mourning for him, and they did not know what to do (with Abel), for they were unaccustomed to burial. A raven (came), one of its fellow birds was dead (at its side). (The raven) said: I will teach this man what to do. It took its fellow and dug in the earth, hid it and buried it before them. Adam said: Like this raven will I act. He took the corpse of Abel and dug in the earth and buried it. The Holy One, blessed be He, gave a good reward to the ravens in this world. What reward did He give them? When they bear their young and see that they are white they fly from them, thinking that they are the offspring of a serpent, and the Holy One, blessed be He, gives them their sustenance without lack, as it is said, \"Who provideth for the raven his food, when his young ones cry unto God, and wander for lack of meat\" (Job 38:41). Moreover, that rain should be given upon the earth (for their sakes), and the Holy One, blessed be He, answers them, as it is said, \"He giveth to the beast his food, and to the young ravens which cry\" (Ps. 147:9)." }
+  "pirkei-de-rabbi-eliezer|13":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain)."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.13"
+    lines:
+      - { n: "13", text: "Sammael was the great prince in heaven; the Chajjôth had four wings and the Seraphim had six wings, and Sammael had twelve wings. What did Sammael do? He took his band and descended and saw all the creatures which the Holy One, blessed be He, had created in His world and he found among them none so skilled to do evil as the serpent, as it is said, \"Now the serpent was more subtil than any beast of the field\" (Gen. 3:1). Its appearance was something like that of the camel, and he mounted and rode upon it. The Torah began to cry aloud, saying, Why, O Sammael! now that the world is created, is it the time to rebel against the Omnipresent? Is it like a time when thou shouldst lift up thyself on high? The Lord of the world \"will laugh at the horse and its rider\" (Job 39:18)." }
+      - { n: "13", text: "The serpent went and touched the tree, which commenced to cry out, saying: Wicked One! do not touch me! as it is said, \"Let not the foot of pride come against me, and let not the hand of the wicked drive me away. There are the workers of iniquity fallen\" (Ps. 36:11, 12)." }
+  "pseudo-philo|2:1-3":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://ccat.sas.upenn.edu/rak/publics/pseudepig/LAB.html"
+    lines:
+      - { n: "2:3", text: "Now Cain was 15 years old when he did these things; and from that time he began to build cities, until he had founded seven cities. And these are the names of the cities: The name of the first city according to the name of his son Enoch." }
+  "tabari|vol. 1, pp. 276–279":
+    note: "The translation by Franz Rosenthal, 1989, is not free to copy here. Iblis asks the snake to carry him past the guards of the garden. It is a beautiful animal with four feet, like a camel, and it takes him in its mouth. Al-Tabari also gives other reports."
+    link: "https://archive.org/details/tabarivolume01"
+  "tabari|vol. 1, pp. 291–292":
+    note: "The translation by Franz Rosenthal, 1989, is not free to copy here. Reports that Adam came down in India, or in Ceylon, and Eve at Jeddah, and that they met and knew each other at Arafat. Al-Tabari thinks that only the report about India is well supported."
+    link: "https://archive.org/details/tabarivolume01"
+  "tabari|vol. 1, pp. 308–309":
+    note: "The translation by Franz Rosenthal, 1989, is not free to copy here. Each son is to marry the other’s twin sister, and Cain wants his own. Abel offers a fat young sheep, and Cain a sheaf, from which he has eaten the best ear. Fire takes Abel’s gift. Cain kills him asleep with a rock. God sends two ravens."
+    link: "https://archive.org/details/tabarivolume01"
+  "tabari|vol. 1, pp. 314–315":
+    note: "The translation by Franz Rosenthal, 1989, is not free to copy here. Cain dies when his own blind son shoots at him. Then comes a saying of Muhammad, with several chains of names: Adam’s first son shares in the guilt of every wrongful killing, because he was the first to kill."
+    link: "https://archive.org/details/tabarivolume01"
+  "ibn-kathir|on Q 2:35":
+    note: "Quotes al-Tabari: we do not know which tree it was, and it would do us no good to know. Also passes on a report that Eve was made from Adam’s rib while he slept. We link the page and do not copy the translation."
+    link: "https://quran.com/2:35/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 7:22":
+    note: "Passes on a saying that Adam and Eve were covered with light until they ate. Adam asked God to forgive him, and Iblis asked only for more time, and each was given what he asked for. We link the page and do not copy the translation."
+    link: "https://quran.com/7:22/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 5:27":
+    note: "Names the two sons Habil and Qabil, and tells of the twin sisters. Abel was the stronger, but fear of God held back his hand. We link the page and do not copy the translation."
+    link: "https://quran.com/5:27/tafsirs/en-tafisr-ibn-kathir"
+  "alphabet-of-ben-sira|Lilith":
+    note: "No free translation to print here. The first woman, made from the ground like Adam, will not lie beneath him. She says the name of God and flies away. Three angels go after her. She will not come back, and promises to spare any baby who wears their names."
+    link: "https://en.wikipedia.org/wiki/Lilith"
+  "wikipedia|Curse and mark of Cain":
+    note: "Tells how some white preachers in America said that the mark was dark skin, to defend slavery and separation. The largest Baptist church of the South apologized for its past in 1995."
+    link: "https://en.wikipedia.org/wiki/Curse_and_mark_of_Cain"
+  "wikipedia|Kenites":
+    note: "A people in the south of the land, friendly to Israel. Scholars since the 1800s have linked their name to Cain and to smiths. No ancient text says that they were smiths."
+    link: "https://en.wikipedia.org/wiki/Kenites"
+  "wikipedia|Dilmun":
+    note: "A trading land in the Persian Gulf, in and around today’s Bahrain, known from Sumerian texts."
+    link: "https://en.wikipedia.org/wiki/Dilmun"
+  "wikipedia|Tomb of Eve":
+    note: "A long grave in Jeddah, in today’s Saudi Arabia, that many Muslims held to be Eve’s. It was destroyed in 1928 and covered with concrete in 1975."
+    link: "https://en.wikipedia.org/wiki/Tomb_of_Eve"
+  "wikipedia|Garden of Eden":
+    note: "Lists places where people have looked for Eden, among them the head of the Persian Gulf and Armenia."
+    link: "https://en.wikipedia.org/wiki/Garden_of_Eden"
+  "wikipedia|Day-age creationism":
+    note: "The view of some Christians that each “day” of Genesis stands for a very long age. Others hold to six days of 24 hours, about 6,000 years ago. It gives the measured age of the universe as 13.8 billion years, and of the earth as 4.5 billion."
+    link: "https://en.wikipedia.org/wiki/Day-age_creationism"
+  "wikipedia|Original sin":
+    note: "Says that Augustine (354–430 CE) was the first to use the words “original sin,” and how later churches took up the idea or did not."
+    link: "https://en.wikipedia.org/wiki/Original_sin"
+  "wikipedia|Hadad-yith‘i inscription":
+    note: "A stone statue of a local king, found by a farmer in Syria in 1979, with writing in Aramaic and Assyrian, probably from the 800s BCE. The scholar Richard Hess compared its words with “image” and “likeness” in Genesis 1:26 (Bible Review, 1991)."
+    link: "https://en.wikipedia.org/wiki/Hadad-yith%27i_bilingual_inscription"
+  "thetorah|How the Forbidden Fruit Became an Apple":
+    note: "By Azzan Yadin-Israel. Genesis says only “fruit.” Early readers named wheat, grapes, figs and citrons. The apple came in only in the 12th century CE."
+    link: "https://www.thetorah.com/article/how-the-forbidden-fruit-became-an-apple"
+  "thetorah|Genesis’ Two Creation Accounts":
+    note: "By Konrad Schmid. The two accounts were probably written separately and set side by side later. In the first, plants come before people. In the second, a man is made when there are no plants yet."
+    link: "https://www.thetorah.com/article/genesis-two-creation-accounts-compiled-and-interpreted-as-one"
+  "thetorah|How Creation Became Seven Days":
+    note: "By Christoph Berner. He argues that the account was divided into six days after the exile in Babylon, to explain the Sabbath."
+    link: "https://www.thetorah.com/article/from-the-primordial-light-to-shabbat-how-creation-became-seven-days"
+  "thetorah|Gender Equality at Creation":
+    note: "By Raanan Eichler. He argues that the word translated “help” does not mean someone of lower rank, and that the second account sees man and woman as equals."
+    link: "https://www.thetorah.com/article/gender-equality-at-creation"
+  "thetorah|Five Ancient Near Eastern Myths":
+    note: "By Shawna Dolansky. Dates the Babylonian stories, and sets them beside Genesis. She notes that Genesis 2–3 has no apple and no devil, and that the word “sin” first comes in chapter 4. She links the Hebrew word for the deep, tehom, with the name Tiamat, and says that most scholars now read the first line as “When God began to create.”"
+    link: "https://www.thetorah.com/article/five-ancient-near-eastern-myths-behind-the-bibles-three-creation-accounts"
+  "thetorah|What Really Happened in the Garden of Eden":
+    note: "By Jack Sasson. Reads the snake’s words closely, and shows how the Hebrew plays on arum, “sly,” and arumim, “naked.”"
+    link: "https://www.thetorah.com/article/what-really-happened-in-the-garden-of-eden"
+  "thetorah|Why Did Cain Kill Abel?":
+    note: "By David J. Zucker. Genesis gives no reason for God’s choice, and Cain’s words to Abel are missing. The Samaritan Torah has “let us go to the field.” That may be the lost line, or a guess at it."
+    link: "https://www.thetorah.com/article/why-did-cain-kill-abel"
+  "thetorah|Cain’s (Im)Penitent Response":
+    note: "By Eliezer Finkelman. Cain’s three Hebrew words in Genesis 4:13 can be read in several ways, as “my punishment” or “my sin,” and as a statement or a question."
+    link: "https://www.thetorah.com/article/cains-im-penitent-response-to-his-punishment"
+  "thetorah|The Evolution of Civilization":
+    note: "By Samuel Z. Glaser. Reads Cain and his children as a story about farmers, herders and the first cities."
+    link: "https://www.thetorah.com/article/the-evolution-of-civilization-the-biblical-story"
+  "jewish-encyclopedia|Cain":
+    note: "Sums up what critics thought in 1906: Genesis 4 joins two stories about Cain, and the wandering Cain may stand for the Kenites, whose mark was the sign of their tribe."
+    link: "https://www.jewishencyclopedia.com/articles/3904-cain"
+  "lds-race-priesthood|The curse of Cain":
+    note: "The church says that its leaders once kept Black members from the priesthood and gave the curse of Cain as a reason. The ban ended in 1978. It now rejects the idea that black skin is a sign of a curse."
+    link: "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/race-and-the-priesthood?lang=eng"
+  "wikipedia|Lilith":
+    note: "A night demon in the Talmud. The Alphabet of Ben Sira, from about the 700s to the 900s CE, is the oldest book in which she is Adam’s first wife. Some scholars have called that book satire, and one early expert thought it was meant seriously. Charms against her were used for centuries."
+    link: "https://en.wikipedia.org/wiki/Lilith"
+  "wikipedia|Cherub":
+    note: "Winged beings in the Bible. Scholars have linked the word with a Babylonian name for figures set at the gates of temples and palaces."
+    link: "https://en.wikipedia.org/wiki/Cherub"
+  "wikipedia|Enuma Elish":
+    note: "A ritual text from the time of the Greek kings says that the poem was recited at the new year feast in Babylon. Scholars debate how that was done, and how old the custom was."
+    link: "https://en.wikipedia.org/wiki/En%C5%ABma_Eli%C5%A1"
+  "wikipedia|Image of God":
+    note: "In the ancient Near East the idea of a god’s image was used of statues and of kings. Genesis uses it of all human beings."
+    link: "https://en.wikipedia.org/wiki/Image_of_God"
+  "wikipedia|Rabisu":
+    note: "A spirit in Babylonian texts, “the lurker.” A modern Catholic Bible translates Genesis 4:7 as “sin is a demon lurking at the door,” because the Hebrew word is so like its name. Other scholars say that the two are not the same."
+    link: "https://en.wikipedia.org/wiki/Rabisu"
+  "wikipedia|East of Eden":
+    note: "John Steinbeck’s novel of 1952. In it a group of Chinese scholars study Hebrew for two years, and find that the word in Genesis 4:7 means “thou mayest.”"
+    link: "https://en.wikipedia.org/wiki/East_of_Eden_(novel)"
+  "wikipedia|Phillis Wheatley":
+    note: "A poet in Boston, born about 1753 and died in 1784. She is considered the first African American author of a published book of poetry."
+    link: "https://en.wikipedia.org/wiki/Phillis_Wheatley"

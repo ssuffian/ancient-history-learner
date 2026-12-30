@@ -615,6 +615,19 @@
   text: "Hebrew for “anointed,” someone made king or priest with oil. After the kings were gone, many Jews hoped that God would send a new king from David’s family. Christians believe that he was Jesus. “Christ” is the same word in Greek. Most Jews say that he has not come. The Qur’an also calls Jesus the Messiah, and does not call him God’s son."
   cites: ["1sam|1 Sam 16:13", "isa|Isa 11:1-5", "mark|Mark 8:27-29", "quran|Q 4:171"]
 
+- term: Monotheism
+  kind: idea
+  also: [monotheism, one god, belief in one god, evolution of monotheism, polytheism, monolatry, henotheism, many gods, first monotheists]
+  text: "The belief that there is only one God. Judaism, Christianity and Islam all teach it. The Bible’s story begins with one God. Many historians think that Israel came to the idea in steps: first many gods, then worship of only one, and then the belief that no others exist."
+  cites: ["isa|Isa 45:5", "quran|Q 112:1-4", smith-2002]
+  questions: [one-god]
+- term: Constantine
+  kind: person
+  also: [constantine the great, emperor constantine, edict of milan, christian roman empire]
+  text: "The first Roman emperor to support Christianity. In 313 CE he and his partner Licinius let Christians worship freely. In 325 he called church leaders to a meeting at Nicaea, in what is now Turkey. He did not make Christianity the religion of the empire. The emperor Theodosius did that in 380."
+  cites: ["wikipedia|Edict of Milan", "wikipedia|First Council of Nicaea", "wikipedia|Edict of Thessalonica"]
+  questions: [rome-and-three-religions]
+
 # --- Jewish life and learning ---
 - term: Kabbalah
   kind: idea

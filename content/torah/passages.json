@@ -2656,6 +2656,23 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1corinthians|1 Cor 15:3-5": {
+  "lines": [
+   {
+    "n": "15:3",
+    "text": "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures,"
+   },
+   {
+    "n": "15:4",
+    "text": "that he was buried, that he was raised on the third day according to the Scriptures,"
+   },
+   {
+    "n": "15:5",
+    "text": "and that he appeared to Cephas, then to the twelve."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1corinthians|1 Cor 15:3-8": {
   "lines": [
    {
@@ -53735,6 +53752,23 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "john|John 10:22-24": {
+  "lines": [
+   {
+    "n": "10:22",
+    "text": "It was the Feast of the Dedication at Jerusalem."
+   },
+   {
+    "n": "10:23",
+    "text": "It was winter, and Jesus was walking in the temple, in Solomon’s porch."
+   },
+   {
+    "n": "10:24",
+    "text": "The Jews therefore came around him and said to him, “How long will you hold us in suspense? If you are the Christ, tell us plainly.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "john|John 10:22-33": {
   "lines": [
    {
@@ -76483,6 +76517,35 @@
    {
     "n": "11:29",
     "text": "For the gifts and the calling of God are irrevocable."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "romans|Rom 15:23-28": {
+  "lines": [
+   {
+    "n": "15:23",
+    "text": "but now, no longer having any place in these regions, and having these many years a longing to come to you,"
+   },
+   {
+    "n": "15:24",
+    "text": "whenever I travel to Spain, I will come to you. For I hope to see you on my journey, and to be helped on my way there by you, if first I may enjoy your company for a while."
+   },
+   {
+    "n": "15:25",
+    "text": "But now, I say, I am going to Jerusalem, serving the saints."
+   },
+   {
+    "n": "15:26",
+    "text": "For it has been the good pleasure of Macedonia and Achaia to make a certain contribution for the poor among the saints who are at Jerusalem."
+   },
+   {
+    "n": "15:27",
+    "text": "Yes, it has been their good pleasure, and they are their debtors. For if the Gentiles have been made partakers of their spiritual things, they owe it to them also to serve them in fleshly things."
+   },
+   {
+    "n": "15:28",
+    "text": "When therefore I have accomplished this, and have sealed to them this fruit, I will go on by way of you to Spain."
    }
   ],
   "edition": "World English Bible (public domain)."

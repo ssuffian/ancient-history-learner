@@ -22,7 +22,7 @@ const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
   <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
 );
 
-export function StoryView({ story, places, sources, works = [], before, after, essay, runs, year, podcasts = [] }: {
+export function StoryView({ story, places, sources, works = [], before, after, essay, runs, year, podcasts = [], questions = [] }: {
   story: ReadyStory;
   places: TorahPlace[];
   sources: SourceNames;
@@ -30,6 +30,8 @@ export function StoryView({ story, places, sources, works = [], before, after, e
   before?: LineStop;
   after?: LineStop;
   essay?: ReactNode;
+  /** Questions with a page of their own that this story is part of. */
+  questions?: { id: string; question: string; short: string }[];
   podcasts?: Podcast[];
   /** The weekly readings and holidays that take up this story, with their dates. */
   year?: { built: string; items: YearItem[] };
@@ -136,6 +138,12 @@ export function StoryView({ story, places, sources, works = [], before, after, e
 
       <Podcasts episodes={podcasts} />
 
+      {questions.length > 0 && (
+        <section aria-labelledby="bigger" className="space-y-3">
+          <h2 id="bigger" className="font-display text-2xl font-semibold tracking-tight">Bigger questions</h2>
+          <ul className="max-w-2xl space-y-3">{questions.map((q) => <li key={q.id}><Link href={`/questions/${q.id}`} className="font-semibold text-lapis underline underline-offset-2">{q.question}</Link><span className="block leading-relaxed text-foreground/85">{q.short}</span></li>)}</ul>
+        </section>
+      )}
       {essay && (
         <details className="border-t border-[var(--limestone-line)] pt-4">
           <summary className="cursor-pointer font-medium">Read the longer essay</summary>

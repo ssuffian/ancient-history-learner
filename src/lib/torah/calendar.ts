@@ -37,7 +37,7 @@ export function related(torah: Torah, reading: string) {
     people: torah.people.filter((p) => here(p.cites)),
     names: torah.names.filter((n) => here(n.torah.cites)),
     neighbors: torah.neighbors.filter((n) => n.says.some((s) => here(s.cites))),
-    questions: torah.questions.filter((q) => q.positions.some((p) => here(p.cites))),
+    questions: torah.questions.filter((q) => [...q.steps, ...q.positions].some((p) => here(p.cites))),
   };
 }
 

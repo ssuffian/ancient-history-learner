@@ -23,7 +23,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
   }
   for (const n of t.neighbors) for (const s of n.says) yield { owner: `neighbor "${n.id}" (${s.title})`, cites: s.cites };
   for (const w of t.works) yield { owner: `work "${w.id}"`, cites: w.cites };
-  for (const q of t.questions) for (const p of q.positions) yield { owner: `question "${q.id}" (${p.title})`, cites: p.cites };
+  for (const q of t.questions) for (const p of [...q.steps, ...q.positions]) yield { owner: `question "${q.id}" (${p.title})`, cites: p.cites };
   for (const h of t.holidays) {
     for (const x of [...h.story, ...h.changed, ...h.around]) yield { owner: `holiday "${h.id}" (${x.title})`, cites: x.cites };
     for (const x of h.disputed) yield { owner: `holiday "${h.id}" (${x.claim})`, cites: x.cites };
@@ -279,6 +279,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   for (const q of t.questions) {
     need(kb.stories, q.essay, `question "${q.id}" essay`);
     for (const s of q.stories) need(stories, s, `question "${q.id}" story`);
+    for (const r of q.related) need(new Set(t.questions.map((x) => x.id)), r, `question "${q.id}" related`);
     for (const p of q.positions) if (p.voice === "neighbors" && !p.from) err(`question "${q.id}" does not say which neighbor`);
   }
   for (const p of t.places)

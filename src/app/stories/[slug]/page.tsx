@@ -51,6 +51,7 @@ async function torahStory(slug: string) {
       year={{ built: today(), items: yearItems(torah, story.id, today()) }}
       podcasts={podcastsFor(torah, { story: story.id })}
       story={story}
+      questions={torah.questions.filter((q) => q.stories.includes(story.id))}
       places={story.places.map((id) => torah.places.find((p) => p.id === id)!)}
       sources={sources}
       works={torah.works}

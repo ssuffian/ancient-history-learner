@@ -272,6 +272,10 @@ export const Question = z.object({
   settled: z.enum(SETTLED),
   stories: z.array(z.string()).default([]),
   essay: z.string().optional(),
+  /** What happened, in order, when the answer is a history. */
+  steps: z.array(z.object({ when: z.string(), title: z.string(), text: z.string(), cites: Cites })).default([]),
+  /** Ids of questions that follow on from this one. */
+  related: z.array(z.string()).default([]),
   positions: z.array(z.object({ voice: VoiceEnum, from: From, title: z.string(), text: z.string(), cites: Cites })).min(2),
 });
 export type Question = z.infer<typeof Question>;

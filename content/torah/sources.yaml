@@ -4066,6 +4066,11 @@ passages:
     link: "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_I/Church_History_of_Eusebius/Book_III/Chapter_5"
     lines:
       - { text: "But the people of the church in Jerusalem had been commanded by a revelation, vouchsafed to approved men there before the war, to leave the city and to dwell in a certain town of Perea called Pella." }
+  "eusebius|10.8-9":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://www.newadvent.org/fathers/250110.htm"
+    lines:
+      - { text: "… and raised up a deliverer for all, leading into those regions with a lofty arm, his servant, Constantine. To him, therefore, God granted, from heaven above, the deserved fruit of piety, the trophies of victory over the impious …" }
   "eusebius|3.39.15":
     edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
     link: "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_I/Church_History_of_Eusebius/Book_III/Chapter_39"
@@ -4207,6 +4212,45 @@ passages:
   "wikipedia|Easter":
     note: "Covers the early argument over the day, the two calendars, and how eastern, western and Protestant churches keep the feast."
     link: "https://en.wikipedia.org/wiki/Easter"
+  "wikipedia|Woman with seven sons":
+    note: "Describes the mother and her seven sons, and how Jews and Christians have remembered them. Catholic and Orthodox churches honor them on August 1."
+    link: "https://en.wikipedia.org/wiki/Woman_with_seven_sons"
+  "wikipedia|Atenism":
+    note: "Describes the sun worship of King Akhenaten, and the debate on whether it was belief in one god."
+    link: "https://en.wikipedia.org/wiki/Atenism"
+  "wikipedia|Yahwism":
+    note: "Describes the early worship of the God of Israel, with the goddess named beside him at Elephantine in Egypt and the dates that scholars give for belief in one God."
+    link: "https://en.wikipedia.org/wiki/Yahwism"
+  "wikipedia|Zoroastrianism":
+    note: "Says that scholars disagree on whether this old religion of Persia had one god, two powers or many gods."
+    link: "https://en.wikipedia.org/wiki/Zoroastrianism"
+  "wikipedia|Galilee":
+    note: "Says that the first Maccabee king took much of Galilee, and that many Jews moved there afterward."
+    link: "https://en.wikipedia.org/wiki/Galilee"
+  "wikipedia|Fiscus Judaicus":
+    note: "Describes the tax that Rome made Jews pay after it destroyed the Temple in 70 CE."
+    link: "https://en.wikipedia.org/wiki/Fiscus_Judaicus"
+  "wikipedia|Bar Kokhba revolt":
+    note: "Describes the revolt of 132–135 CE, the ban on Jews in Jerusalem, and the move of Jewish life to Galilee."
+    link: "https://en.wikipedia.org/wiki/Bar_Kokhba_revolt"
+  "wikipedia|Judah ha-Nasi":
+    note: "Describes the rabbi who put the Mishnah together, and who dealt with the Romans for the Jews."
+    link: "https://en.wikipedia.org/wiki/Judah_ha-Nasi"
+  "wikipedia|Edict of Milan":
+    note: "Describes the agreement of 313 CE that let Christians worship freely in the Roman Empire."
+    link: "https://en.wikipedia.org/wiki/Edict_of_Milan"
+  "wikipedia|Edict of Thessalonica":
+    note: "Describes the order of 380 CE that made one form of Christianity the religion of the Roman state."
+    link: "https://en.wikipedia.org/wiki/Edict_of_Thessalonica"
+  "wikipedia|Split of Christianity and Judaism":
+    note: "Describes how the two religions slowly became separate over the first few centuries CE."
+    link: "https://en.wikipedia.org/wiki/Split_of_Christianity_and_Judaism"
+  "wikipedia|Early Muslim conquests":
+    note: "Says that a long war had worn out Rome and Persia just before Muslim armies defeated both."
+    link: "https://en.wikipedia.org/wiki/Early_Muslim_conquests"
+  "wikipedia|Dome of the Rock":
+    note: "Describes the building finished in Jerusalem in 691–692 CE, and its early Islamic inscriptions."
+    link: "https://en.wikipedia.org/wiki/Dome_of_the_Rock"
   "wikipedia|First Council of Nicaea":
     note: "Explains that the council separated Easter from the Jewish calendar but gave no detailed rule for the date."
     link: "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"

@@ -207,7 +207,7 @@ const SHORT: Record<string, string> = {
   "two-brothers": "The Tale of Two Brothers", "famine-stela": "Famine Stela", "tertullian-jews": "Tertullian, Against the Jews", "rashbam": "Rashbam",
   "maimonides-guide": "Maimonides, Guide for the Perplexed", "baal-haturim": "Baal HaTurim on", "avot-de-rabbi-natan": "Avot de-Rabbi Natan", "netziv": "The Netziv on", "lekach-tov": "Lekach Tov on",
   "epistle-of-barnabas": "Epistle of Barnabas", "deir-alla-inscription": "Deir Alla inscription,", "kubban-stela": "Kubban Stela,",
-  jwa: "Encyclopedia of Jewish Women,", "catholic-encyclopedia": "Catholic Encyclopedia,", "encyclopaedia-iranica": "Encyclopaedia Iranica,", "bible-odyssey": "Bible Odyssey,", livius: "Livius,",
+  jwa: "Encyclopedia of Jewish Women,", "catholic-encyclopedia": "Catholic Encyclopedia,", "bible-odyssey": "Bible Odyssey,", livius: "Livius,",
   "genesis-apocryphon": "Genesis Apocryphon,", "community-rule": "Community Rule,", "war-scroll": "War Scroll,", "pesher-habakkuk": "Commentary on Habakkuk,", "temple-scroll": "Temple Scroll,", zohar: "Zohar,", "ketef-hinnom": "Ketef Hinnom amulets,", "samaritan-torah": "Samaritan Torah,", "gospel-of-thomas": "Gospel of Thomas,", didache: "Didache", "scholem-1941": "Scholem, Major Trends in Jewish Mysticism,", "patai-1967": "Patai, The Hebrew Goddess,",
   "hiebert-2026": "Hiebert,", "calvin-genesis": "Calvin, Commentary on Genesis,",
   "frontline-jesus": "PBS Frontline, From Jesus to Christ,",

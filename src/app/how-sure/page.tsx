@@ -104,21 +104,21 @@ export default async function HowSurePage() {
       />
 
       {/* 1 — the claim is the unit */}
-      <Section eyebrow="The basic unit" title="Statements with their sources">
+      <Section eyebrow="What a page is made of" title="Statements with their sources">
         <div className="space-y-4 font-prose text-lg leading-relaxed text-foreground/80">
           <p>
             Our pages about people, places, nations and events are built from single statements. We call
-            each one a <em>claim</em>. Each claim records where it comes from, who holds that view,
-            which tradition it belongs to, and how sure anyone can be. We do not present
-            these statements as plain facts. Most of what can be said about ancient Israel
-            is a judgment made from limited evidence.
+            each one a <em>claim</em>. Each claim says where it comes from, who holds that view,
+            which tradition it belongs to, and how sure anyone can be. We do not write
+            them as plain facts, because most of them are not. Little evidence is left
+            from ancient Israel, and most of what anyone says about it is a judgment.
           </p>
           <p>
             The site holds{" "}
             <strong className="text-foreground">{p.totalClaims.toLocaleString()}</strong>{" "}
-            claims. Here is one of them. Every claim is shown this way, with the statement
-            first and the details about its source below it. When a claim cites a passage from
-            the Bible, the Talmud or the Qur’an, you can tap it to read that passage:
+            claims. Here is one of them. Every claim looks like this: the statement
+            first, and under it where it comes from. When a claim cites a passage from
+            the Jewish Bible, the New Testament, the Talmud or the Qur’an, you can tap it to read the passage:
           </p>
         </div>
         {featured ? <ExampleClaim ex={featured} /> : null}
@@ -127,12 +127,11 @@ export default async function HowSurePage() {
       {/* 2 — certainty scale */}
       <Section eyebrow="How sure anyone can be" title="The five levels of certainty">
         <p className="font-prose text-lg leading-relaxed text-foreground/80">
-          Every claim has one of five labels that say how sure anyone can be. The list
-          below runs from the strongest to the weakest. The labels do not use different
-          colors. A stronger label is drawn darker and more solid, and a weaker one is
-          drawn lighter. The label <em>debated</em> is different from the others. It does
-          not measure strength. It means that scholars disagree. The number beside each
-          label is how many claims carry it.
+          Every claim has one of five labels. The list below runs from the strongest
+          to the weakest. The labels are not in different colors. A stronger label is
+          darker and more solid, and a weaker one is lighter. The label <em>debated</em> is
+          not a step on that scale. It means that scholars disagree. The number beside each
+          label is how many claims have it.
         </p>
         <dl className="divide-y divide-[var(--limestone-line)]">
           {p.certainty.map((c) => (
@@ -157,8 +156,8 @@ export default async function HowSurePage() {
       {/* 3 — attribution */}
       <Section eyebrow="Who holds this view" title="Who says so">
         <p className="font-prose text-lg leading-relaxed text-foreground/80">
-          Many claims name who holds the view. A claim may come straight from the text of
-          the Bible. It may be the view of a named scholar, or the teaching of a religious
+          Many claims name who holds the view. A claim may come straight from a
+          scripture or another old text. It may be the view of a named scholar, or the teaching of a religious
           tradition. It may be a summary written for this site, which is listed as “The project.” Where
           we could find no source for a statement, we mark it as “AI synthesis,” so that you
           know to treat it with more caution. The numbers below show how many claims are of each kind.
@@ -184,10 +183,9 @@ export default async function HowSurePage() {
       <Section eyebrow="Four points of view" title="Traditions and disagreements">
         <div className="space-y-4 font-prose text-lg leading-relaxed text-foreground/80">
           <p>
-            People often understand the same event in four ways: the Jewish, the
-            Christian, the Islamic, and that of modern historians, which is listed as
-            “Academic.” These views do not
-            always agree. We do not blend them into one answer. We keep each view as its
+            The same event is often told in four ways: by Jews, by Christians, by
+            Muslims, and by modern historians, whose view is listed as “Academic.” The four do not
+            always agree, and none of them is the measure of the others. We do not blend them into one answer. We keep each view as its
             own claim and link the claims to each other. One claim can{" "}
             <span className="text-bronze">disagree</span> with another,{" "}
             <span className="text-bronze">support</span> it, or{" "}
@@ -236,18 +234,20 @@ export default async function HowSurePage() {
         <p className="font-prose text-lg leading-relaxed text-foreground/80">
           The claims rest on{" "}
           <strong className="text-foreground">{p.sources.total.toLocaleString()}</strong>{" "}
-          sources. They include books of the Bible, ancient inscriptions, reports from
-          archaeological digs, the work of modern scholars, and ancient Jewish, Christian,
-          Islamic, Greek and Roman writings. They are all on one page.
+          sources. They are the Jewish Bible, the New Testament and the Qur’an, and what
+          Jews, Christians and Muslims wrote later. They are also the writings of ancient
+          Israel’s neighbors, of the Greeks and of the Romans, words found on stone and clay,
+          reports from digs, and the work of modern scholars. All of them are on one page,
+          each with a line that says what it is.
         </p>
         <p className="font-prose text-lg leading-relaxed text-foreground/80">
-          English Bibles differ in wording, because each is a different translation of the
-          Hebrew, Aramaic or Greek. The pages about people, places, nations, events and gods quote the{" "}
+          Translations differ in wording. The pages about people, places, nations, events and gods quote the{" "}
           <Lnk href="https://ebible.org/engwebu/">World English Bible Updated</Lnk>, a modern
           translation that anyone may copy. When you tap a verse in a story or on a holiday page,
-          the words come from two other free translations. The Hebrew Bible, which Christians
-          call the Old Testament, is in the Jewish Publication Society’s translation of 1917.
-          The New Testament is in the World English Bible.
+          the words come from other free translations. The Jewish Bible is in the Jewish
+          Publication Society’s translation of 1917, with the Hebrew beside it. The New
+          Testament is in the World English Bible. The Qur’an is in Marmaduke Pickthall’s
+          translation of 1930, with the Arabic beside it.
         </p>
         <p><a className="text-lapis underline underline-offset-2" href="/sources">See all the sources</a></p>
       </Section>
@@ -299,8 +299,8 @@ export default async function HowSurePage() {
           <li className="border-l-2 border-bronze/40 pl-4">
             <strong className="text-foreground">A clear end point.</strong> Our history of
             ancient Israel ends in 70 CE, the year when the Romans destroyed the Temple in
-            Jerusalem. After that we follow only how people passed on the stories and kept
-            the holidays, and how Christianity and Islam grew from them.
+            Jerusalem. After that we follow only how Jews, Christians and Muslims told the
+            stories and kept their holidays.
           </li>
         </ul>
       </Section>

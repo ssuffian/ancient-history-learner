@@ -3,7 +3,7 @@
 id: <kebab-case-id>
 title: <Plain title>
 order: <a number no other story uses>
-group: <beginnings | family | egypt | wilderness | later | after>   # later = Joshua to 70 CE; also list it in later.yaml. after = after the Bible
+group: <beginnings | family | egypt | wilderness | later | after>   # later = Joshua to 70 CE; also list it in later.yaml. after = after 70 CE
 status: ready
 reference: <Book and chapter, such as 1 Samuel 17>
 line: "<The whole story in one sentence.>"

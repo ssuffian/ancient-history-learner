@@ -54,6 +54,7 @@ cast:
     works: [septuagint, josephus]
     entries:
       - { title: "The Greek translation", from: -200, to: -100, when: "About the 2nd century BCE", guess: true, works: [septuagint], text: "Jews in the Greek world translate the story. Some details differ from the Hebrew Bible used today.", cites: ["septuagint|1 Sam 11:14-15"] }
+      - { title: "The Temple Scroll", from: -120, to: -100, when: "After 120 BCE", guess: true, text: "A scroll of laws from the caves by the Dead Sea. Its king has one wife, and a council that he must listen to.", cites: ["temple-scroll|column 57"] }
       - { title: "A Dead Sea Scroll of Samuel", from: -60, to: -40, when: "About 50 BCE", guess: true, text: "A broken Hebrew scroll. It says more about King Nahash than any other copy.", cites: ["4qsama|1 Sam 11:1"] }
       - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "A Jewish historian retells the story for Roman readers. He was a guest of the emperor.", cites: ["josephus-antiquities|6.3.3"] }
   - id: christian-readers

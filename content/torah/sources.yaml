@@ -851,8 +851,6 @@ about:
     about: "A free encyclopedia of Jewish women, from the Bible to today. Each article is signed by the scholar who wrote it."
   catholic-encyclopedia:
     about: "An encyclopedia by Catholic scholars, printed in New York from 1907 to 1912. Each article is signed. Some of its history has been revised since."
-  encyclopaedia-iranica:
-    about: "A large encyclopedia of Iran and its neighbors, written by specialists and free to read. Each article is signed."
   bible-odyssey:
     about: "Short articles on the Bible by university scholars, published free by the Society of Biblical Literature. Each one is signed."
   livius:
@@ -4385,18 +4383,6 @@ passages:
   "wikipedia|Zoroastrianism":
     note: "Says that scholars disagree on whether this old religion of Persia had one god, two powers or many gods."
     link: "https://en.wikipedia.org/wiki/Zoroastrianism"
-  "wikipedia|Galilee":
-    note: "Says that the first Maccabee king took much of Galilee, and that many Jews moved there afterward."
-    link: "https://en.wikipedia.org/wiki/Galilee"
-  "wikipedia|Fiscus Judaicus":
-    note: "Describes the tax that Rome made Jews pay after it destroyed the Temple in 70 CE."
-    link: "https://en.wikipedia.org/wiki/Fiscus_Judaicus"
-  "wikipedia|Bar Kokhba revolt":
-    note: "Describes the revolt of 132–135 CE, the ban on Jews in Jerusalem, and the move of Jewish life to Galilee."
-    link: "https://en.wikipedia.org/wiki/Bar_Kokhba_revolt"
-  "wikipedia|Judah ha-Nasi":
-    note: "Describes the rabbi who put the Mishnah together, and who dealt with the Romans for the Jews."
-    link: "https://en.wikipedia.org/wiki/Judah_ha-Nasi"
   "wikipedia|Edict of Milan":
     note: "Describes the agreement of 313 CE that let Christians worship freely in the Roman Empire."
     link: "https://en.wikipedia.org/wiki/Edict_of_Milan"
@@ -5002,9 +4988,6 @@ passages:
   "wikipedia|Uthman":
     note: "Gives his rule as 644 to 656. Says that he had a standard Qur’an made and sent out, and that rebels killed him in his house."
     link: "https://en.wikipedia.org/wiki/Uthman"
-  "wikipedia|Ali":
-    note: "Says that he was Muhammad’s cousin and son-in-law, was raised by him, became the fourth caliph in 656, was killed in 661, and is the first imam for Shia Muslims."
-    link: "https://en.wikipedia.org/wiki/Ali"
   "wikipedia|Fatima":
     note: "Says that she was the daughter of Muhammad and Khadija, the wife of Ali, and the mother of Hasan and Husayn. Tells of her dispute with Abu Bakr over land, and of how Shia Muslims compare her with Mary."
     link: "https://en.wikipedia.org/wiki/Fatima"
@@ -5023,12 +5006,15 @@ passages:
   "wikipedia|Caliphate":
     note: "Follows the title of caliph through the ruling families in Damascus, Baghdad, Cairo and Istanbul, until Turkey ended it in 1924."
     link: "https://en.wikipedia.org/wiki/Caliphate"
-  "wikipedia|Sunni Islam":
-    note: "Says that it is the largest branch of Islam, about 85 to 90 percent of Muslims, and that it holds that Muhammad did not name anyone to follow him."
-    link: "https://en.wikipedia.org/wiki/Sunni_Islam"
   "wikipedia|Shia Islam":
     note: "Says that it is the second-largest branch of Islam, an estimated 10 to 13 percent of Muslims, and that it holds that Muhammad named Ali to lead after him."
     link: "https://en.wikipedia.org/wiki/Shia_Islam"
+  "wikipedia|Isnad":
+    note: "Explains the chain of names in front of a report. Says that most modern scholars doubt how much can be traced back to Muhammad himself, and that one scholar, Josef Horovitz, linked the custom to the chains of the rabbis."
+    link: "https://en.wikipedia.org/wiki/Isnad"
+  "wikipedia|Sunni Islam":
+    note: "Says that it is the largest branch of Islam, about 85 to 90 percent of Muslims, and that it holds that Muhammad did not name anyone to follow him."
+    link: "https://en.wikipedia.org/wiki/Sunni_Islam"
   "wikipedia|Husayn ibn Ali":
     note: "Says that he was the third imam, that he refused to accept Yazid as ruler, and that he was killed at Karbala on 10 October 680."
     link: "https://en.wikipedia.org/wiki/Husayn_ibn_Ali"
@@ -5053,9 +5039,6 @@ passages:
   "wikipedia|Muhammad al-Bukhari":
     note: "Gives his dates, 810 to 870. Says that he chose 7,563 reports, with repeats, from over 600,000."
     link: "https://en.wikipedia.org/wiki/Muhammad_al-Bukhari"
-  "wikipedia|Isnad":
-    note: "Explains the chain of names in front of a report. Says that most modern scholars doubt how much can be traced back to Muhammad himself, and that one scholar, Josef Horovitz, linked the custom to the chains of the rabbis."
-    link: "https://en.wikipedia.org/wiki/Isnad"
   "jubilees|2:17-20":
     note: "The angel who is speaking says that God told the two highest kinds of angels to keep the Sabbath, and here is what follows."
     edition: "Translation: R. H. Charles, 1913 (public domain)."
@@ -5365,9 +5348,6 @@ passages:
   "wikipedia|Tomb of Eve":
     note: "A long grave in Jeddah, in today’s Saudi Arabia, that many Muslims held to be Eve’s. It was destroyed in 1928 and covered with concrete in 1975."
     link: "https://en.wikipedia.org/wiki/Tomb_of_Eve"
-  "wikipedia|Garden of Eden":
-    note: "Lists places where people have looked for Eden, among them the head of the Persian Gulf and Armenia."
-    link: "https://en.wikipedia.org/wiki/Garden_of_Eden"
   "wikipedia|Day-age creationism":
     note: "The view of some Christians that each “day” of Genesis stands for a very long age. Others hold to six days of 24 hours, about 6,000 years ago. It gives the measured age of the universe as 13.8 billion years, and of the earth as 4.5 billion."
     link: "https://en.wikipedia.org/wiki/Day-age_creationism"
@@ -5681,9 +5661,6 @@ passages:
   "ibn-kathir|on Q 11:81":
     note: "Gives two views of Lot’s wife. Most say that she never left the town. Others say that she left with him, turned when she heard the crash, and was killed by a stone."
     link: "https://quran.com/11:81/tafsirs/en-tafisr-ibn-kathir"
-  "wikipedia|Tower of Babel":
-    note: "Summarizes the study of the story. Reports Theodore Hiebert’s view that the change of languages explains the variety of cultures and is not a punishment for pride, and Ellen van Wolde’s view that the builders had no plan against God. Says that most scholars link the tower with Etemenanki in Babylon."
-    link: "https://en.wikipedia.org/wiki/Tower_of_Babel"
   "wikipedia|Etemenanki":
     note: "Gives the history of Babylon’s temple tower, and the debate on its height: about 91 meters in a Babylonian tablet, and perhaps 66 meters in a modern study."
     link: "https://en.wikipedia.org/wiki/Etemenanki"
@@ -7232,30 +7209,18 @@ passages:
     link: "https://www.newadvent.org/fathers/04161.htm"
     lines:
       - { text: "For in the 18th book of his Antiquities of the Jews , Josephus bears witness to John as having been a Baptist, and as promising purification to those who underwent the rite. Now this writer, although not believing in Jesus as the Christ" }
-  "wikipedia|Josephus":
-    note: "Gives his Jewish name, Yosef ben Mattityahu, and dates of about 37 to 100 CE. Says that he went to Rome in 71 CE with Titus, and that later Jews often saw him as a traitor."
-    link: "https://en.wikipedia.org/wiki/Josephus"
   "wikipedia|Josephus on Jesus":
     note: "Says that most scholars think Josephus did write about Jesus, and that Christians later added to it. Tells of the Arabic version by Agapius, found by Shlomo Pines in 1971. Says that most scholars accept the passages about James and John the Baptist."
     link: "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
-  "wikipedia|The Jewish War":
-    note: "Dates the Greek book to about 75 CE. Says that the earlier version in his own language is lost, that the rabbis almost never name him, and that Jewish views of him had softened by the 20th century. Describes Josippon, a Hebrew book of the 900s."
-    link: "https://en.wikipedia.org/wiki/The_Jewish_War"
   "jewish-virtual-library|Yodefat":
     note: "Describes the dig at Yodfat, the town that Josephus defended. The diggers found a Roman siege ramp, dozens of iron arrowheads, stones thrown by machines, and the skeletons of about 30 men, women and children in a water cistern."
     link: "https://www.jewishvirtuallibrary.org/yodefat"
-  "wikipedia|Shekhinah":
-    note: "Explains the word, its use by the rabbis, and how Kabbalah made it the female side of God. Quotes Gershom Scholem on how new that idea was. Describes Raphael Patai’s book The Hebrew Goddess."
-    link: "https://en.wikipedia.org/wiki/Shekhinah"
   "wikipedia|Judean pillar figure":
     note: "Describes the clay figures of women found in Judah, mostly in houses of the 700s and 600s BCE. Gives the view that they show Asherah, and the scholars who doubt it."
     link: "https://en.wikipedia.org/wiki/Judean_pillar_figure"
   "wikipedia|Queen of Heaven (antiquity)":
     note: "Lists the goddesses who had this title in the ancient Near East, and the ones scholars suggest for the Book of Jeremiah."
     link: "https://en.wikipedia.org/wiki/Queen_of_Heaven_(antiquity)"
-  "wikipedia|Theotokos":
-    note: "Explains the Greek title for Mary, “the one who gives birth to God,” and how the Council of Ephesus confirmed it in 431 CE."
-    link: "https://en.wikipedia.org/wiki/Theotokos"
   "wikipedia|Collyridianism":
     note: "Describes the women who, according to Bishop Epiphanius, offered cakes to Mary. Says that many scholars doubt they existed."
     link: "https://en.wikipedia.org/wiki/Collyridianism"
@@ -7371,9 +7336,6 @@ passages:
     link: "http://dss.collections.imj.org.il/war"
   "pesher-habakkuk|columns 2–6":
     note: "The prophet’s words about a fierce nation are said to mean the Kittim, who “trample the earth with their horses,” come from far away, and “sacrifice to their standards and worship their weapons of war.” We read it in the translation of Geza Vermes."
-    link: "https://ccat.sas.upenn.edu/gopher/other/courses/rels/225/Texts/Pesher%20Habakkuk"
-  "pesher-habakkuk|column 7":
-    note: "God told Habakkuk to write down what would happen to the last generation, “but He did not make known to him when time would come to an end.” The full meaning was shown only to the group’s own teacher, called the Teacher of Righteousness."
     link: "https://ccat.sas.upenn.edu/gopher/other/courses/rels/225/Texts/Pesher%20Habakkuk"
   "pesher-habakkuk|Israel Museum":
     note: "By Adolfo Roitman, the curator of the Dead Sea Scrolls at the Israel Museum. The scroll is from the 1st century BCE. Its two subjects are a quarrel among the priests of Jerusalem and the coming of the Romans, whom it calls Chaldeans or Kittim. It names nobody. Who “the Teacher of Righteousness” and “the Wicked Priest” were is still not known."

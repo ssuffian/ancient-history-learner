@@ -5,13 +5,13 @@
   watch: "The other tellers all start from it. The stories are told here as the text tells them, without deciding whether they happened."
   cites: ["deut|Deut 31:9", friedman-1987]
 - voice: jewish
-  texts: "The Mishnah, the Talmud, collections of midrash such as Genesis Rabbah, and commentators such as Rashi."
-  when: "Mishnah about 200 CE; Talmud about 500 to 600 CE; Rashi in the 1000s CE."
+  texts: "Old retellings such as Jubilees and the Dead Sea Scrolls, the Mishnah, the Talmud, collections of midrash such as Genesis Rabbah, commentators such as Rashi, and the Zohar, the chief book of Jewish mysticism."
+  when: "Dead Sea Scrolls from about 200 BCE on; Mishnah about 200 CE; Talmud about 500 to 600 CE; Rashi in the 1000s CE; the Zohar in the late 1200s CE."
   cares: "The gaps. Rabbis ask why a word is there, what was left out, and what it asks of a reader today."
   watch: "Rabbis disagree often and on purpose. “The Jewish view” on this site is usually one well-known view among several."
-  cites: ["talmud-bavli|Sanhedrin 108a", "talmud-bavli|Bava Batra 14b"]
+  cites: ["talmud-bavli|Sanhedrin 108a", "talmud-bavli|Bava Batra 14b", "community-rule|Israel Museum", "encyclopaedia-judaica|Zohar"]
 - voice: christian
-  texts: "The New Testament. Christians also keep the Torah, as the start of the Old Testament."
+  texts: "The New Testament. Christians also keep the Jewish Bible as scripture, and call it the Old Testament."
   when: "About 50 to 120 CE."
   cares: "How the old stories point toward Jesus, and what they say about faith."
   watch: "The Torah is Christian scripture too. This voice covers what Christian readers add to it."

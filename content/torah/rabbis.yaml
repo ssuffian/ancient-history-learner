@@ -6,7 +6,7 @@
   group: start
   when: No certain date
   line: "In the Bible, he leads the people of Israel out of Egypt and receives the Torah at Mount Sinai."
-  text: "The Torah is the first five books of the Bible. The rabbis taught that Moses received more than those books. God also taught him how to understand them, they said, and this teaching was passed on by word of mouth. They call it the Oral Torah. This chain is their account of how it reached them. It opens Pirkei Avot, “Chapters of the Fathers,” a short book of rabbis’ sayings from about 200 CE."
+  text: "The Torah is the first five books of the Jewish Bible. The rabbis taught that Moses received more than those books. God also taught him how to understand them, they said, and this teaching was passed on by word of mouth. They call it the Oral Torah. This chain is their account of how it reached them. It opens Pirkei Avot, “Chapters of the Fathers,” a short book of rabbis’ sayings from about 200 CE."
   cites: ["mishnah|Avot 1:1", "exod|Exod 24:12"]
   see: [Moses at Mount Sinai]
   holidays: [shavuot]

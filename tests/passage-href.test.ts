@@ -16,8 +16,8 @@ describe("passageHref", () => {
 
   it("knows every Bible book that the site cites", () => {
     const files = fs.readdirSync("content/sources").filter((f) => /^type: biblical-text$/m.test(fs.readFileSync(`content/sources/${f}`, "utf8")));
-    // Dead Sea Scroll copies, the Greek translation as a whole, and two books that no profile page cites.
-    const other = /^(4q|septuagint|judith|psalm-151)/;
+    // Dead Sea Scroll copies, the Greek translation and the Samaritan Torah as wholes, and two books that no profile page cites.
+    const other = /^(4q|septuagint|samaritan-torah|judith|psalm-151)/;
     const ids = files.map((f) => f.replace(".yaml", "")).filter((id) => !other.test(id));
     expect(ids.length).toBeGreaterThan(30);
     for (const id of [...ids, ...Object.keys(HEBREW), ...Object.keys(NEW_TESTAMENT)]) expect(passageHref(id, "X 1:1"), id).toContain("ebible.org");

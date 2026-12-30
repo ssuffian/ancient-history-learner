@@ -17,7 +17,7 @@ const TORAH_GROUPS: Record<Exclude<TorahStory["group"], "later" | "after">, stri
 export const years = (from: number, to: number) =>
   from === to ? formatYear(from) : from < 0 && to < 0 ? `${-from}–${-to} BCE` : `${formatYear(from)} – ${formatYear(to)}`;
 
-/** Every story in reading order: the Torah's own, then Joshua to 70 CE, then what came after the Bible. */
+/** Every story in reading order: the Torah's own, then Joshua to 70 CE, then what came after 70 CE. */
 export function storyLine(torah: Torah, kb: KnowledgeBase): LineGroup[] {
   const own = (Object.keys(TORAH_GROUPS) as (keyof typeof TORAH_GROUPS)[]).map((g) => ({
     id: g,
@@ -45,7 +45,7 @@ export function storyLine(torah: Torah, kb: KnowledgeBase): LineGroup[] {
   const after = torah.stories.filter((s) => s.group === "after").map((s) => ({
     id: s.id, order: ++order, title: s.title, line: s.line, reference: s.reference, ready: s.status === "ready",
   }));
-  return [...own, ...later, ...(after.length > 0 ? [{ id: "after", label: "After the Bible", stories: after }] : [])];
+  return [...own, ...later, ...(after.length > 0 ? [{ id: "after", label: "After 70 CE", stories: after }] : [])];
 }
 
 export interface PeriodEvent {

@@ -18,8 +18,8 @@ describe("the followers of Jesus", () => {
     const people = (await loadTorah()).followers!;
     expect(document.querySelectorAll("details")).toHaveLength(people.length);
     for (const p of people) if (p.from && p.from !== "jesus" && p.id !== "jesus") expect(card(p.id).parentElement!.parentElement!.parentElement).toBe(card(p.from).parentElement);
-    expect(within(card("irenaeus")).getByText(/not in the Bible/)).toBeTruthy();
-    expect(within(card("paul")).queryByText(/not in the Bible/)).toBeNull();
+    expect(within(card("irenaeus")).getByText(/not in the New Testament/)).toBeTruthy();
+    expect(within(card("paul")).queryByText(/not in the New Testament/)).toBeNull();
     expect(screen.getByText(/These are not family trees/)).toBeTruthy();
   });
   it("opens the person the address names", async () => {

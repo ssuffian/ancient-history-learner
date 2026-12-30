@@ -74,6 +74,7 @@ cast:
     works: [1-enoch, jubilees]
     entries:
       - { title: "The Book of Enoch, on the angels", from: -300, to: -200, when: "About 300–200 BCE", guess: true, works: ["1-enoch"], text: "The rebel angels, the giants, and the blood that brings the flood.", cites: ["1-enoch|9:1-10"] }
+      - { title: "The Genesis Apocryphon", from: -200, to: -100, when: "Probably the 100s BCE", guess: true, text: "One of the Dead Sea Scrolls, in Aramaic. Noah’s father fears that his newborn son is the child of an angel.", cites: ["genesis-apocryphon|column 2"] }
       - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: ["jubilees"], text: "Genesis told again, with exact dates and no gaps.", cites: ["jubilees|5:1-5"] }
   - id: new-testament
     voice: christian

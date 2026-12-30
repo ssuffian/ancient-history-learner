@@ -14,7 +14,7 @@ const LINE = "border-[var(--ink)]";
 const ink = (color: string) => ({ "--ink": color }) as CSSProperties;
 
 /** `color` marks the religion. `jump` is said beside a tie whose basis is "later". */
-export function Person({ p, links, sources, color = CHRISTIAN, jump = "not in the Bible" }: { p: Follower; links: FollowerLinks[]; sources: SourceNames; color?: string; jump?: string }) {
+export function Person({ p, links, sources, color = CHRISTIAN, jump = "not in the New Testament" }: { p: Follower; links: FollowerLinks[]; sources: SourceNames; color?: string; jump?: string }) {
   return (
     <details id={p.id} style={ink(color)} className="group scroll-mt-4 rounded-md border border-[var(--limestone-line)] bg-card open:border-[var(--ink)]">
       <summary className="flex cursor-pointer list-none items-start justify-between gap-3 px-3.5 py-2.5 [&::-webkit-details-marker]:hidden">

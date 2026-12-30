@@ -68,6 +68,7 @@ cast:
     line: "Jewish writers from before the rabbis. They tell Genesis again and fill in what it leaves out."
     works: [jubilees, josephus]
     entries:
+      - { title: "The Genesis Apocryphon", from: -200, to: -100, when: "Probably the 100s BCE", guess: true, text: "One of the Dead Sea Scrolls, in Aramaic. Abram tells his own story: a dream of two trees, and Sarai taken to Pharaoh.", cites: ["genesis-apocryphon|column 19"] }
       - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: [jubilees], text: "An angel tells the story to Moses. Abraham burns his father’s idols.", cites: ["jubilees|12:12-14"] }
       - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "A Jewish historian in Rome makes Abraham a philosopher.", cites: ["josephus-antiquities|1.7.1"] }
   - id: new-testament

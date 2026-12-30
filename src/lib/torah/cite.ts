@@ -198,6 +198,9 @@ const SHORT: Record<string, string> = {
   "philo-abraham": "Philo, On Abraham", "philo-confusion": "Philo, On the Confusion of Tongues", enmerkar: "Enmerkar and the Lord of Aratta,", "etemenanki-inscriptions": "Building records of Babylon’s tower,",
   "ovid-metamorphoses": "Ovid, Metamorphoses", "airburst-retraction-2025": "Scientific Reports, retraction of 2025,",
   apollodorus: "Apollodorus, Library", "papyrus-anastasi-vi": "Papyrus Anastasi VI,", nachmanides: "Nachmanides on", "ibn-ezra": "Ibn Ezra on", "ben-yosef-2019": "Ben-Yosef and others, on copper and Edom",
+  "assumption-of-moses": "Testament of Moses", "philo-moses": "Philo, On the Life of Moses", "sifrei-deuteronomy": "Sifrei Deuteronomy", "ibn-ezra": "Ibn Ezra on",
+  egeria: "Egeria, Pilgrimage:", "origen-principles": "Origen, On First Principles", "clement-stromata": "Clement of Alexandria, Stromata", livy: "Livy, History of Rome",
+  muslim: "Sahih Muslim", "spinoza-1670": "Spinoza, Theologico-Political Treatise,", "driver-1895": "Driver, Deuteronomy,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

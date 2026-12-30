@@ -797,6 +797,28 @@ about:
     about: "A study of camel bones from ancient copper mines south of the Dead Sea."
   "ben-yosef-2019":
     about: "A study of waste from ancient copper smelting in the land of Edom. It argues that a kingdom arose there early."
+  assumption-of-moses:
+    about: "A Jewish book from about the time of Jesus, also called the Testament of Moses. Moses tells Joshua the future of Israel. Only one copy survives, in Latin, and its end is missing."
+  philo-moses:
+    about: "A life of Moses in Greek, by Philo, a Jewish thinker in Alexandria in Egypt who lived from about 20 BCE to 50 CE."
+  sifrei-deuteronomy:
+    about: "One of the oldest collections of rabbis’ comments on Deuteronomy, put together in the land of Israel about 200–300 CE."
+  ibn-ezra:
+    about: "Notes on the Bible by Abraham ibn Ezra, a Jewish scholar and poet from Spain who lived from 1089 to 1167."
+  egeria:
+    about: "A long letter by a Christian woman who traveled in Egypt, Sinai and the Holy Land about 381–384 CE. She wrote it for a group of women at home."
+  origen-principles:
+    about: "A book on Christian belief by Origen, a scholar from Alexandria in Egypt, written about 220–230 CE."
+  clement-stromata:
+    about: "Notes on faith and learning by Clement, a Christian teacher in Alexandria in Egypt, written about 200 CE."
+  livy:
+    about: "A history of Rome from its beginnings, written in Latin by Livy, who lived at the time of the emperor Augustus."
+  muslim:
+    about: "One of the two most trusted Sunni collections of hadith, reports of what Muhammad said and did. Muslim ibn al-Hajjaj put it together in the 800s CE."
+  spinoza-1670:
+    about: "A book on religion and freedom by Baruch Spinoza, a philosopher in the Netherlands. It argues that Moses did not write the Torah."
+  driver-1895:
+    about: "A detailed commentary on Deuteronomy by S. R. Driver, a professor of Hebrew at Oxford. It explains each verse and which writer he thought it came from."
 
 passages:
 
@@ -5853,3 +5875,287 @@ passages:
   "wikipedia|Jacob":
     note: "Says that the origin of the name is uncertain. Similar names are known from about 1800 BCE on, and one suggestion is that it is short for “may El protect.” El is a word for God, and the name of a god."
     link: "https://en.wikipedia.org/wiki/Jacob"
+  "assumption-of-moses|11:1-4":
+    edition: "Translation: R. H. Charles, 1897 (public domain). The book is also called the Testament of Moses."
+    link: "https://archive.org/details/assumptionofmose00unknuoft"
+    lines:
+      - { n: "11:1", text: "And when Joshua had heard the words of Moses that were written in his writing as well as all that he had before said, he rent his clothes and cast himself at Moses’ feet." }
+      - { n: "11:2", text: "And Moses comforted him and wept with him." }
+      - { n: "11:4", text: "“Why dost thou comfort me, (my) lord Moses? And how shall I be comforted in regard to that which thou hast spoken—the bitter word which has gone forth from thy mouth, which is full of tears and lamentation, in that thou departest from this people?”" }
+  "assumption-of-moses|11:4-8":
+    edition: "Translation: R. H. Charles, 1897 (public domain). The book is also called the Testament of Moses."
+    link: "https://archive.org/details/assumptionofmose00unknuoft"
+    lines:
+      - { n: "11:5", text: "“But now what place will receive thee?" }
+      - { n: "11:6", text: "Or what will be the sign that marks (thy) sepulchre?" }
+      - { n: "11:7", text: "Or who will dare to move thy body from thence as a man from place to place?" }
+      - { n: "11:8", text: "For all men when they die have according to their age their sepulchres on earth; but thy sepulchre is from the rising to the setting sun, and from the south to the confines of the north: all the world is thy sepulchre.”" }
+  "assumption-of-moses|11:9-19":
+    edition: "Translation: R. H. Charles, 1897 (public domain). The book is also called the Testament of Moses."
+    link: "https://archive.org/details/assumptionofmose00unknuoft"
+    lines:
+      - { n: "11:9", text: "“My lord, thou art departing, and who will feed this people?" }
+      - { n: "11:13", text: "And how shall I supply them with food and drink according to the pleasure of their will?" }
+      - { n: "11:15", text: "And what wisdom or understanding have I that I should judge or answer by word in the house of the Lord?" }
+      - { n: "11:17", text: "If the enemy have but once wrought impiously against their Lord, they have no advocate to offer prayers on their behalf to the Lord, as did Moses the great messenger, who every hour day and night had his knees fixed to the earth, praying and looking for help to Him that ruleth all the world with compassion and righteousness …" }
+      - { n: "11:18", text: "For they will say: ‘He is not with them: let us go therefore and destroy them from off the face of the earth.’”" }
+  "assumption-of-moses|12:1-3":
+    edition: "Translation: R. H. Charles, 1897 (public domain). The book is also called the Testament of Moses."
+    link: "https://archive.org/details/assumptionofmose00unknuoft"
+    lines:
+      - { n: "12:1", text: "And when Joshua had finished (these) words, he cast himself again at the feet of Moses." }
+      - { n: "12:2", text: "And Moses took his hand and raised him into the seat before him, and answered and said unto him:" }
+      - { n: "12:3", text: "“Joshua, do not despise thyself, but set thy mind at ease, and hearken to my words.”" }
+  "assumption-of-moses|the lost ending":
+    note: "Charles collects lines about a lost ending from Jude, Clement, Origen and later Christians, and rebuilds the story. Michael is sent to bury Moses. Satan claims the body, first as lord of matter, and then because Moses murdered the Egyptian. Michael says that the Lord should rebuke him, and that God’s spirit made the world. Joshua sees two Moseses, one taken up and one buried. Our summary of pages 105–107."
+    link: "https://archive.org/details/assumptionofmose00unknuoft"
+  "josephus-antiquities|4.4.6-7":
+    note: "The passage goes from Miriam’s death to Aaron’s. It has nothing about water from a rock."
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.4.6", text: "Then it was that Miriam, the sister of Moses, came to her end … They then made a public funeral for her, at a great expense." }
+      - { n: "4.4.7", text: "Now when this purification, which their leader made upon the mourning for his sister, as it has been now described, was over, he caused the army to remove and to march through the wilderness and through Arabia …" }
+      - { text: "… Aaron went up one of them in the sight of the whole army, Moses having before told him that he was to die, for this place was over against them." }
+  "josephus-antiquities|4.8.44":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.8.44", text: "After this, he read to them a poetic song, which was composed in hexameter verse, and left it to them in the holy book: it contained a prediction of what was to come to pass afterward; agreeably whereto all things have happened all along, and do still happen to us; and wherein he has not at all deviated from the truth." }
+  "josephus-antiquities|4.8.48":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.8.48", text: "When Moses had spoken thus at the end of his life, and had foretold what would befall to every one of their tribes afterward, with the addition of a blessing to them, the multitude fell into tears, insomuch that even the women, by beating their breasts, made manifest the deep concern they had when he was about to die. The children also lamented still more, as not able to contain their grief;" }
+      - { text: "The old grieved because they knew what a careful protector they were to be deprived of, and so lamented their future state; but the young grieved, not only for that, but also because it so happened that they were to be left by him before they had well tasted of his virtue." }
+      - { text: "for although he was always persuaded that he ought not to be cast down at the approach of death, since the undergoing it was agreeable to the will of God and the law of nature, yet what the people did so overbore him, that he wept himself." }
+      - { text: "Now as he went thence to the place where he was to vanish out of their sight, they all followed after him weeping; but Moses beckoned with his hand to those that were remote from him, and bade them stay behind in quiet, while he exhorted those that were near to him that they would not render his departure so lamentable." }
+      - { text: "All those who accompanied him were the senate, and Eleazar the high priest, and Joshua their commander. Now as soon as they were come to the mountain called Abarim, [which is a very high mountain, situate over against Jericho, and one that affords, to such as are upon it, a prospect of the greatest part of the excellent land of Canaan,] he dismissed the senate; and as he was going to embrace Eleazar and Joshua, and was still discoursing with them, a cloud stood over him on the sudden, and he disappeared in a certain valley, although he wrote in the holy books that he died, which was done out of fear, lest they should venture to say that, because of his extraordinary virtue, he went to God." }
+  "josephus-antiquities|4.8.49":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "4.8.49", text: "Now Moses lived in all one hundred and twenty years; a third part of which time, abating one month, he was the people's ruler; and he died on the last month of the year, which is called by the Macedonians Dystrus, but by us Adar, on the first day of the month. He was one that exceeded all men that ever were in understanding, and made the best use of what that understanding suggested to him." }
+      - { text: "He had a very graceful way of speaking and addressing himself to the multitude; and as to his other qualifications, he had such a full command of his passions, as if he hardly had any such in his soul, and only knew them by their names, as rather perceiving them in other men than in himself. He was also such a general of an army as is seldom seen, as well as such a prophet as was never known, and this to such a degree, that whatsoever he pronounced, you would think you heard the voice of God himself." }
+      - { text: "nor were those that had experienced his conduct the only persons that desired him, but those also that perused the laws he left behind him had a strong desire after him, and by them gathered the extraordinary virtue he was master of." }
+  "philo-moses|2.288":
+    edition: "Translation: C. D. Yonge, 1854–55 (public domain)."
+    link: "http://www.earlychristianwritings.com/yonge/book25.html"
+    lines:
+      - { n: "2.288", text: "And some time afterwards, when he was about to depart from hence to heaven, to take up his abode there, and leaving this mortal life to become immortal, having been summoned by the Father, who now changed him, having previously been a double being, composed of soul and body, into the nature of a single body, transforming him wholly and entirely into a most sun-like mind; he then, being wholly possessed by inspiration, does not seem any longer to have prophesied comprehensively to the whole nation altogether, but to have predicted to each tribe separately what would happen to each of them, and to their future generations, some of which things have already come to pass, and some are still expected, because the accomplishment of those predictions which have been fulfilled is the clearest testimony to the future." }
+      - { n: "2.289", text: "For it was very appropriate that those who were different in the circumstances of their birth and in the mothers, from whom they were descended, should differ also in the variety of their designs and counsels, and also in the excessive diversity of their pursuits in life, and should therefore have for their inheritance, as it were, a different distribution of oracles and predictions." }
+  "philo-moses|2.291":
+    edition: "Translation: C. D. Yonge, 1854–55 (public domain)."
+    link: "http://www.earlychristianwritings.com/yonge/book25.html"
+    lines:
+      - { n: "2.290", text: "These things, therefore, are wonderful; and most wonderful of all is the end of his sacred writings, which is to the whole book of the law what the head is to an animal." }
+      - { n: "2.291", text: "For when he was now on the point of being taken away, and was standing at the very starting-place, as it were, that he might fly away and complete his journey to heaven, he was once more inspired and filled with the Holy Spirit, and while still alive, he prophesied admirably what should happen to himself after his death, relating, that is, how he had died when he was not as yet dead, and how he was buried without any one being present so as to know of his tomb, because in fact he was entombed not by mortal hands, but by immortal powers, so that he was not placed in the tomb of his forefathers, having met with particular grace which no man ever saw; and mentioning further how the whole nation mourned for him with tears a whole month, displaying the individual and general sorrow on account of his unspeakable benevolence towards each individual and towards the whole collective host, and of the wisdom with which he had ruled them." }
+  "pseudo-philo|19:7":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "19:7", text: "But unto thee will I show the land before thou die, but thou shalt not enter therein in this age, lest thou see the graven images whereby this people will be deceived and led out of the way." }
+  "pseudo-philo|19:10":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "19:10", text: "Then the Lord shewed him the land and all that is therein and said: This is the land which I will give to my people. And he shewed him the place from whence the clouds draw up water to water all the earth, and the place whence the river receiveth his water, and the land of Egypt, and the place of the firmament, from whence the holy land only drinketh. He shewed him also the place from whence it rained manna for the people, and even unto the paths of paradise. And he shewed him the measures of the sanctuary, and the number of the offerings, and the sign whereby men shall interpret the heaven, and said: These are the things which were forbidden to the sons of men because they sinned." }
+  "pseudo-philo|19:11":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "19:11", text: "And now, thy rod wherewith the signs were wrought shall be for a witness between me and my people. And when they sin I shall be wroth with them and remember my rod, and spare them according to my mercy, and thy rod shall be in my sight for a remembrance all the days, and shall be like unto the bow wherein I made a covenant with Noe when he came out of the ark …" }
+  "pseudo-philo|19:12":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "19:12", text: "But thee will I take hence and give thee sleep with thy fathers and give thee rest in thy slumber, and bury thee in peace, and all the angels shall lament for thee … But there shall not any, of angels or men, know thy sepulchre wherein thou art to be buried, but thou shalt rest therein until I visit the world, and raise thee up and thy fathers out of the earth wherein ye shall sleep, and ye shall come together and dwell in an immortal habitation that is not subject unto time." }
+  "pseudo-philo|19:14-15":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "19:14", text: "And Moses said: If I may ask yet one thing of thee, O Lord, according to the multitude of thy mercy, be not wroth with me. And shew me what measure of time hath passed by and what remaineth." }
+      - { n: "19:15", text: "And the Lord said to him: An instant, the topmost part of a hand, the fulness of a moment, and the drop of a cup. And time hath fulfilled all. For 4½ have passed by, and 2½ remain." }
+  "pseudo-philo|19:16":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "19:16", text: "And Moses when he heard was filled with understanding, and his likeness was changed gloriously: and he died in glory according to the mouth of the Lord, and he buried him as he had promised him, and the angels lamented at his death … And on that day the hymn of the hosts was not said because of the departure of Moses. Neither was there any day like unto it since the Lord made man upon earth, neither shall there be any such for ever, that he should make the hymn of the angels to cease because of a man; for he loved him greatly; and he buried him with his own hands on an high place of the earth, and in the light of the whole world." }
+  "livy|1.16":
+    edition: "Translation: D. Spillan, 1853 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/19725"
+    lines:
+      - { n: "1.16", text: "on a sudden a storm having arisen, with great thunder and lightning, enveloped the king in so dense a mist, that it took all sight of him from the assembly. Nor was Romulus after this seen on earth." }
+      - { text: "Then, a commencement having been made by a few, the whole multitude salute Romulus a god, son of a god, the king and parent of the Roman city;" }
+  "septuagint|Deut 32:43":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/DEU32.htm"
+    lines:
+      - { n: "32:43", text: "Rejoice, ye heavens, with him, and let all the angels of God worship him; rejoice ye Gentiles, with his people, and let all the sons of God strengthen themselves in him; for he will avenge the blood of his sons, and he will render vengeance, and recompense justice to his enemies, and will reward them that hate him; and the Lord shall purge the land of his people." }
+  "septuagint|Deut 34:5-6":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/DEU34.htm"
+    lines:
+      - { n: "34:5", text: "So Moses the servant of the Lord died in the land of Moab by the word of the Lord." }
+      - { n: "34:6", text: "And they buried him in Gai near the house of Phogor; and no one has seen his sepulchre to this day." }
+  "justin-trypho|113":
+    edition: "Translation: The Ante-Nicene Fathers, 1885 (public domain). “Oshea” is Hoshea, and Nave is Nun."
+    link: "https://www.ccel.org/ccel/schaff/anf01.viii.iv.cxiii.html"
+    lines:
+      - { n: "113", text: "But you make a theological discussion as to why one ‘α’ was added to Abraham’s first name … But why do you not similarly investigate the reason why the name of Oshea the son of Nave (Nun), which his father gave him, was changed to Jesus (Joshua)?" }
+      - { text: "… and as he, not Moses, led the people into the Holy Land, and as he distributed it by lot to those who entered along with him, so also Jesus the Christ will turn again the dispersion of the people, and will distribute the good land to each one, though not in the same manner. For the former gave them a temporary inheritance, seeing he was neither Christ who is God, nor the Son of God; but the latter, after the holy resurrection, shall give us the eternal possession." }
+  "origen-principles|3.2.1":
+    edition: "Translation: Frederick Crombie, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/04123.htm"
+    lines:
+      - { n: "3.2.1", text: "And in the first place, in the book of Genesis, the serpent is described as having seduced Eve; regarding whom, in the work entitled The Ascension of Moses (a little treatise, of which the Apostle Jude makes mention in his Epistle), the archangel Michael, when disputing with the devil regarding the body of Moses, says that the serpent, being inspired by the devil, was the cause of Adam and Eve’s transgression." }
+  "clement-stromata|6.15":
+    edition: "Translation: William Wilson, 1885 (public domain). “Jesus the son of Nave” is Joshua son of Nun, whose name is the same in Greek."
+    link: "https://www.newadvent.org/fathers/02106.htm"
+    lines:
+      - { n: "6.15", text: "Rightly, therefore, Jesus the son of Nave saw Moses, when taken up [to heaven], double—one Moses with the angels, and one on the mountains, honoured with burial in their ravines." }
+      - { text: "Since some look at the body of the Scriptures, the expressions and the names as to the body of Moses; while others see through to the thoughts and what it is signified by the names, seeking the Moses that is with the angels." }
+  "egeria|Mount Nebo":
+    edition: "Translation: M. L. McClure and C. L. Feltoe, 1919 (public domain). They spell her name Etheria."
+    link: "https://www.ccel.org/m/mcclure/etheria/etheria.htm"
+    lines:
+      - { text: "… nevertheless the greater part could be ascended sitting on asses, though a little bit was steeper and had to be climbed laboriously on foot, which was done." }
+      - { text: "We arrived, then, at the summit of the mountain, where there is now a church of no great size, on the very top of mount Nebo. Inside the church, in the place where the pulpit is, I saw a place a little raised, containing about as much space as tombs usually contain. I asked the holy men what this was, and they answered: “Here was holy Moses laid by the angels …”" }
+      - { text: "From the door of the church we saw the place where the Jordan runs into the Dead Sea, which place appeared below us as we stood. On the opposite side we saw not only Livias, which was on the near side of Jordan, but also Jericho, which was beyond Jordan … The greatest part of Palestine, the land of promise, was in sight …" }
+      - { text: "But believe me, reverend ladies, the pillar itself cannot be seen, only the place is shown … Certainly when we saw the place we saw no pillar, I cannot therefore deceive you in this." }
+  "egeria|The plain of Moab":
+    edition: "Translation: M. L. McClure and C. L. Feltoe, 1919 (public domain). They spell her name Etheria."
+    link: "https://www.ccel.org/m/mcclure/etheria/etheria.htm"
+    lines:
+      - { text: "So when we had arrived at this plain, we went to the very spot, and prayer was made; here, too, a certain part of Deuteronomy was read, as well as his song, with the blessings which he pronounced over the children of Israel …" }
+  "spinoza-1670|chapter 8":
+    edition: "Translation: R. H. M. Elwes, 1883 (public domain). Aben Ezra is Ibn Ezra, and the Pentateuch is the Torah."
+    link: "https://www.gutenberg.org/ebooks/990"
+    lines:
+      - { n: "8.9", text: "Aben Ezra, a man of enlightened intelligence, and no small learning, who was the first, so far as I know, to treat of this opinion, dared not express his meaning openly, but confined himself to dark hints which I shall not scruple to elucidate, thus throwing full light on the subject." }
+      - { n: "8.11", text: "In these few words he hints, and also shows that it was not Moses who wrote the Pentateuch, but someone who lived long after him, and further, that the book which Moses wrote was something different from any now extant." }
+      - { n: "8.48", text: "From what has been said, it is thus clearer than the sun at noonday that the Pentateuch was not written by Moses, but by someone who lived long after Moses." }
+  "deuteronomy-rabbah|9:9":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. Part of the section."
+    link: "https://www.sefaria.org/Devarim_Rabbah.9.9"
+    lines:
+      - { text: "Since Moses knew that he was supposed to die on that day, what did he do? Rabbi Yanai said: He wrote thirteen Torah scrolls; twelve for the twelve tribes, and one, he placed in the Ark, so that if one would seek to falsify a matter, they would be able to find the one that is in the Ark." }
+      - { text: "“Summon Joshua” – he [Moses] said before Him: ‘Master of the universe, let Joshua take my kingdom, but I will live.’ The Holy One blessed be He said to him: ‘Act to him just as he acts to you.’" }
+      - { text: "Moses walked to Joshua’s left. They entered the Tent of Meeting. The pillar of cloud descended and partitioned between them. When the pillar of cloud ascended, Moses went to Joshua and said: ‘What did the Divine Speech say to you?’ Joshua said to him: ‘When the Divine Speech was revealed to you, would I know what it was speaking with you?’ At that moment, Moses shouted and said: ‘One hundred deaths, but not one [instance of] jealousy.’" }
+  "deuteronomy-rabbah|11:5":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. Part of the section."
+    link: "https://www.sefaria.org/Devarim_Rabbah.11.5"
+    lines:
+      - { text: "What is “before his death”? The Rabbis said: What did Moses do? He took the angel of death and cast him before him. He blessed the tribes, each and every one in accordance with its blessing." }
+  "deuteronomy-rabbah|11:10":
+    note: "The whole scene is much longer. The page linked here has all of it."
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. Part of the section."
+    link: "https://www.sefaria.org/Devarim_Rabbah.11.10"
+    lines:
+      - { text: "When Moses saw that his sentence had been sealed, he decreed a fast upon himself, drew a small circle, stood within it, and said: ‘I am not moving from here until You void this decree.’" }
+      - { text: "He proclaimed at each and every gate of each and every firmament and each and every court that they should not accept Moses’ prayer and they should not take it up before Him, because the decree had been sealed in his regard." }
+      - { text: "Just as I saw their trouble, so, I will see their well-being, but now, when the well-being of Israel has arrived, You say to me: “You will not cross this Jordan”? You are rendering Your Torah a forgery, as it is written: “On his day you shall give his wage, and the sun shall not set upon it as he is poor, and he anticipates it, lest he cry out against you to the Lord and it will be a sin in you” (Deuteronomy 24:15). Is this payment for the work of forty years that I toiled …" }
+      - { text: "He said before him: ‘Master of the universe, if not, leave me in this world, like this bird that flies in all directions of the world, and gathers its sustenance each day, and in the evening it returns to its nest. So, let my soul be like one of them.’ He said to him: “Enough for you.”" }
+      - { text: "the Holy One blessed be He said to Gavriel: ‘Gavriel, go out and bring Moses’ soul.’ He said before Him: ‘Master of the universe, one who is the equivalent of sixty myriads, how can I see his death? And one who possesses these qualities, how can I act toward him with fury?’ Then He said to Mikhael: ‘Go out and bring Moses soul.’ He said before Him: ‘Master of the universe, I was his teacher, and he was my disciple, and I am not able to see his death.’" }
+      - { text: "Moses immediately became furious at him, took in his hand his staff, on which the ineffable Name was inscribed, and smote Samael with all his strength, until he fled from before him. He pursued him with the ineffable Name, and removed the beam of glory from between his eyes and blinded his eyes." }
+      - { text: "I ask You, please, do not hand me over to the angel of death.’ A Divine Voice emerged and said to him: ‘Fear not, I, Myself, will tend to you and to your burial.’" }
+      - { text: "At that moment, the Holy One blessed be He kissed him, and took his soul with a kiss on the mouth." }
+  "ibn-ezra|Deut 34:1":
+    note: "Ibn Ezra writes that, as he sees it, Joshua wrote from this verse on, because Moses did not write after he went up the mountain. That covers all twelve verses of the chapter. The translation is not free to copy here."
+    link: "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy.34.1"
+  "ibn-ezra|Deut 1:2":
+    note: "Ibn Ezra says that whoever understands the secret of the twelve will recognize the truth. He names a few other verses with it, such as “the Canaanite was then in the land.” He does not explain. The translation is not free to copy here."
+    link: "https://www.sefaria.org/Ibn_Ezra_on_Deuteronomy.1.2"
+  "sifrei-deuteronomy|357":
+    note: "Goes through the view place by place. Moses is shown each part of the land at peace, and then its enemies. He also sees people who will live there, such as Samson, Barak, David and Solomon, and all that will happen until the last day. He asks to enter as an ordinary man, or dead, and God refuses. It also gives the two answers about who wrote the last verses, and the story of the Romans who looked for the grave. The translation is not free to copy here."
+    link: "https://www.sefaria.org/Sifrei_Devarim.357"
+  "mishneh-torah|Torah Scroll 7:1":
+    note: "Maimonides counts it as a commandment that every Jewish man should write a Torah scroll for himself, even if his ancestors left him one. If he cannot write, others may write it for him. The translation is not free to copy here."
+    link: "https://www.sefaria.org/Mishneh_Torah%2C_Tefillin%2C_Mezuzah_and_the_Torah_Scroll.7.1"
+  "bukhari|3407":
+    note: "The angel of death is sent to Moses, who slaps him on the eye. God tells the angel to go back and offer Moses a year of life for every hair of an ox that his hand covers. Moses asks what comes after that. Death, says God. Then let it come now, says Moses. He asks to die a stone’s throw from the Sacred Land. Muhammad says that he could show his friends the grave, by the road below the red sand hill."
+    link: "https://sunnah.com/bukhari:3407"
+  "bukhari|3408":
+    note: "A Muslim and a Jew quarrel over whether Muhammad or Moses is greater. Muhammad says not to rank him above Moses. At the resurrection he will find Moses holding a side of God’s throne."
+    link: "https://sunnah.com/bukhari:3408"
+  "bukhari|3401":
+    note: "A long report about the journey of Moses to meet a wise servant of God. It names the young man who travels with him: Yusha son of Nun, the Bible’s Joshua."
+    link: "https://sunnah.com/bukhari:3401"
+  "muslim|2372":
+    note: "The same report as in al-Bukhari: Moses strikes the angel of death, is offered a year for each hair under his hand, and chooses to die at once, near the Sacred Land."
+    link: "https://sunnah.com/muslim:2372a"
+  "muslim|2375":
+    note: "Muhammad says that on the night of his journey he passed Moses near the red hill, and that Moses was standing in his grave and praying."
+    link: "https://sunnah.com/muslim:2375a"
+  "tabari|The death of Moses, the envy":
+    note: "From Ibn Ishaq. Moses hates death, and God wants to make him love it. So prophecy passes to Joshua. Each time they meet, Moses asks him what God has told him. Joshua answers: O prophet of God, I was with you for so many years, and did I ever ask you such a thing? He tells him nothing, and Moses comes to hate life and to love death. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|The death of Moses, the shirt":
+    note: "Moses is walking with Joshua when a black wind comes. Joshua thinks that the last hour has come and holds on to him. Moses is drawn out from under his shirt, and the shirt stays in Joshua’s hands. The people accuse him of murder and want to kill him. He asks for three days, and prays. Each of his guards is told in a dream that Joshua did not kill Moses, and that God has raised him up. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|The death of Moses, the grave":
+    note: "From Wahb ibn Munabbih. Moses passes some angels who are digging a grave, the most beautiful he has ever seen. It is for a servant whom God honors, they say, and they ask if he would like to be that servant. He lies down in it, turns to his Lord, and breathes the easiest breath he has ever breathed. God takes his soul, and the angels level the earth over him. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|The death of Moses, the angel":
+    note: "The angel of death used to come to people so that they saw him, until he came to Moses, who struck him and put out his eye. God offers Moses a year for each hair of an ox under his hand, and he chooses to die at once. After that the angel comes to people unseen. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "tabari|The death of Moses, who took Jericho":
+    note: "Al-Tabari sets out a disagreement. Some scholars said that Moses and Aaron died in the desert, and that Joshua took the city of the giants. Others said that Moses took it, with Joshua leading the front of his army. Our summary, from the Arabic text linked here."
+    link: "https://ar.wikisource.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B7%D8%A8%D8%B1%D9%8A/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%A3%D9%88%D9%84"
+  "driver-1895|on Deut 1:37":
+    note: "Driver says that this verse ties the ban on Moses to the people’s disobedience after the spies came back, in the second year. The priests’ account ties it to Moses’ own act at the rock, 37 years later. He takes this as one of many cases where the Torah keeps two traditions. Our summary."
+    link: "https://archive.org/details/criticalexegetic05driv"
+  "driver-1895|on Deut 31:14-23":
+    note: "Driver thinks that God’s charge to Joshua comes from an older account than Moses’ charge to him earlier in the chapter, and that the introduction to the song has been put in the middle of it. Our summary."
+    link: "https://archive.org/details/criticalexegetic05driv"
+  "driver-1895|on Deut 32":
+    note: "Driver says that nothing in the song points to Moses as its author. The escape from Egypt is in the distant past. Israel is settled in the land, has turned to idols, and is hard pressed by enemies. He finds its ideas closest to the prophets, from the 700s BCE on. Our summary."
+    link: "https://archive.org/details/criticalexegetic05driv"
+  "driver-1895|on Deut 33":
+    note: "Driver thinks that the blessing is old, but later than Moses. It looks back on the taking of the land. Reuben has become small, and Simeon has been absorbed into Judah. The poem speaks warmly of the northern tribes and has only a few words for Judah. He prefers a date soon after the kingdom split in two, about 930 BCE. Our summary."
+    link: "https://archive.org/details/criticalexegetic05driv"
+  "driver-1895|on Deut 34":
+    note: "Driver expects that all the main writers of the Torah told of Moses’ death, and finds parts of several in this chapter. The priests’ account has the plains of Moab, Mount Nebo, Moses’ age and the thirty days of mourning. An older account has the top of Pisgah and the lines on the prophet like whom none has come. Our summary."
+    link: "https://archive.org/details/criticalexegetic05driv"
+  "driver-1895|on Deut 34:1-3":
+    note: "Driver says that neither Dan nor the Mediterranean can be seen from the mountain, because the hills of central Palestine hide the sea. He takes the list as a grand way of speaking, not to be read word for word. Our summary."
+    link: "https://archive.org/details/criticalexegetic05driv"
+  "driver-1895|on Deut 34:6":
+    note: "Driver says that the Hebrew could be put in English as “they buried him,” but that God is doubtless meant. He takes the valley to be probably the Wadi Hesban, north of the mountain. Our summary."
+    link: "https://archive.org/details/criticalexegetic05driv"
+  "wikipedia|Assumption of Moses":
+    note: "Says that the book is known from one incomplete Latin copy of the 6th century, found by Antonio Ceriani in the Ambrosian Library in Milan and published in 1861. Two lost works, a Testament and an Assumption of Moses, may lie behind the names."
+    link: "https://en.wikipedia.org/wiki/Assumption_of_Moses"
+  "wikipedia|Sefer Torah":
+    note: "Describes how a Torah scroll is written by hand, and says that writing one is the last commandment in the text of Deuteronomy. When a scroll is finished, guests are invited to write one of the last letters."
+    link: "https://en.wikipedia.org/wiki/Sefer_Torah"
+  "wikipedia|Haazinu":
+    note: "Sets out how the copies of Deuteronomy 32 differ. In verse 8 a Dead Sea scroll and the Greek have the children of God, where the standard Hebrew has the children of Israel. In verse 43 another Dead Sea scroll calls on the heavens to rejoice, and on all the gods to bow down."
+    link: "https://en.wikipedia.org/wiki/Haazinu"
+  "wikipedia|Egeria":
+    note: "Says that Egeria is widely thought to have written a long letter to a circle of women at home, about a journey to the Holy Land in about 381 to 384. She is usually said to have come from Spain, though some scholars suggest another western province."
+    link: "https://en.wikipedia.org/wiki/Egeria_(pilgrim)"
+  "wikipedia|Mount Nebo":
+    note: "Gives the height as about 700 meters. Jericho can usually be seen from the top, and Jerusalem on a very clear day. The remains of a church were found in 1933 on the highest point, Syagha. It was first built in the late 300s, enlarged in the late 400s and rebuilt in 597."
+    link: "https://en.wikipedia.org/wiki/Mount_Nebo"
+  "wikipedia|Madaba Map":
+    note: "Describes a floor mosaic in a church at Madaba in Jordan, made between 542 and 570. It is the oldest surviving map of the Holy Land, and shows Jericho ringed with palm trees."
+    link: "https://en.wikipedia.org/wiki/Madaba_Map"
+  "wikipedia|Nabi Musa":
+    note: "Says that Sultan Baybars built a shrine here in 1269. Before that, it was a place where pilgrims rested and could see Mount Nebo across the valley. The historian Jerome Murphy-O’Connor thinks that the lookout was gradually confused with the tomb itself. Mujir al-Din, a writer in Jerusalem in the 1490s, admitted that the claim was weak, but called it the most popular of several such sites."
+    link: "https://en.wikipedia.org/wiki/Nabi_Musa"
+  "wikipedia|Seventh of Adar":
+    note: "Says that the seventh of Adar is remembered as the day of Moses’ birth and death. Some communities fast. Burial societies often hold a yearly dinner on it."
+    link: "https://en.wikipedia.org/wiki/Seventh_of_Adar"
+  "wikipedia|Baruch Spinoza":
+    note: "Says that the Jewish community of Amsterdam expelled Spinoza in 1656, and that secular authorities and later the Catholic Church banned his works."
+    link: "https://en.wikipedia.org/wiki/Baruch_Spinoza"
+  "wikipedia|Muhammad in the Bible":
+    note: "Lists verses that Muslim writers have read as speaking of Muhammad. Deuteronomy 18:18 was among them by about 800 CE."
+    link: "https://en.wikipedia.org/wiki/Muhammad_in_the_Bible"
+  "deuteronomy-rabbah|11:7":
+    edition: "English: The Sefaria Midrash Rabbah, 2022 (CC-BY), from Sefaria. Part of the section."
+    link: "https://www.sefaria.org/Devarim_Rabbah.11.7"
+    lines:
+      - { text: "Moses was circulating in the city and exerting himself three days and three nights to find Joseph’s coffin, as they were not able to depart from Egypt without Joseph." }
+      - { text: "Israel were bearing the gold and the silver that they took from Egypt, and Moses was bearing Joseph’s coffin. The Holy One blessed be He said to him: ‘Moses, you say that you performed a minor action; as you live, this kindness that you performed is great, and you did not pay attention to the silver and the gold. I, too, will perform this kindness for you, and I will tend to you.’" }

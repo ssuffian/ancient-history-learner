@@ -9,4 +9,3 @@
 - { id: joseph, title: Joseph in Egypt, order: 10, group: family, status: coming, reference: Genesis 37–50, line: "The brother they sold saves them all, and the family moves to Egypt." }
 - { id: sinai-and-the-calf, title: Sinai and the Golden Calf, order: 12, group: wilderness, status: coming, reference: Exodus 19–34, line: "Israel accepts a law, and breaks it within weeks." }
 - { id: the-wilderness, title: Forty Years in the Wilderness, order: 13, group: wilderness, status: coming, reference: Numbers 13–25, line: "Spies, a revolt, and a foreign prophet hired to curse." }
-- { id: death-of-moses, title: The Death of Moses, order: 14, group: wilderness, status: coming, reference: Deuteronomy 31–34, line: "Moses sees the land and does not enter it." }

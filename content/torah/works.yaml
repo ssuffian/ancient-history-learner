@@ -581,3 +581,19 @@
     - "A long poem in Latin that retells some 250 Greek and Roman myths. The title means “changes of shape.” In each story somebody is changed into something else, such as a tree, a bird or a stone."
     - "Ovid says that the story of the old couple Baucis and Philemon comes from Phrygia, now part of Turkey. Nobody has found it in an older book."
   cites: ["ovid-metamorphoses|8.626-724"]
+- id: "philo-of-alexandria"
+  name: "On the Life of Moses"
+  who: "Philo, a Jewish thinker in Alexandria, Egypt"
+  when: "About 1–50 CE"
+  about:
+    - "A life of Moses in Greek, for readers who might not know the Bible. It shows him as the best of kings, lawgivers, priests and prophets."
+    - "Philo knew Greek philosophy well, and he looked for deeper meanings in the Torah. Christians copied his books and kept them. The rabbis never mention him by name."
+  cites: ["philo-moses|2.291"]
+- id: "testament-of-moses"
+  name: "The Testament of Moses"
+  who: "An unknown Jewish writer, probably in the land of Israel"
+  when: "About 1–50 CE"
+  about:
+    - "Moses’ last words to Joshua. He tells him what will happen to Israel until the end of the world. It is also called the Assumption of Moses, which means his being taken up to heaven."
+    - "One Latin copy is known, from the 500s, and its last pages are missing. Early Christians quote a book about Moses’ burial that may have been its ending."
+  cites: ["assumption-of-moses|11:4-8", "wikipedia|Assumption of Moses"]

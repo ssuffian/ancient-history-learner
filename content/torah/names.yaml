@@ -77,7 +77,7 @@
   hebrew: יהוה
   say: "traditionally not said aloud; Jews say Adonai, “my Lord”"
   torah: { text: "At the burning bush God says “I am that I am,” then gives this name. It looks like the Hebrew verb “to be.”", cites: ["exod|Exod 3:13-15"] }
-  scholars: { text: "The original sound and meaning are uncertain. Many scholars link it to regions south of Canaan.", cites: [smith-2002] }
+  scholars: { text: "The original sound and meaning are uncertain. Many scholars link it to regions south of Canaan.", cites: ["smith-2002|pp. 32–35", "smith-2002|pp. 25–27"] }
 - id: abraham
   name: Abraham
   person: abraham
@@ -105,7 +105,7 @@
   hebrew: יַעֲקֹב · יִשְׂרָאֵל
   say: yah-ah-KOV, yis-rah-EL
   torah: { text: "He is born holding his twin’s heel, and Jacob sounds like “heel.” Esau hears “cheat” in it. After a night of wrestling he is renamed Israel, “for you have striven with God.”", cites: ["gen|Gen 25:26", "gen|Gen 27:36", "gen|Gen 32:28"] }
-  scholars: { text: "Jacob looks like a short form of a common ancient name that means “may God protect.” The “el” in Israel is a word for God, and also the name of the chief god of Canaan.", cites: [kitchen-2003, smith-2002] }
+  scholars: { text: "Jacob looks like a short form of a common ancient name that means “may God protect.” The “el” in Israel is a word for God, and also the name of the chief god of Canaan.", cites: [kitchen-2003, "smith-2002|pp. 32–35"] }
   forms:
     - { voice: islamic, form: Yaqub, text: "A prophet, who asks his sons on his deathbed whom they will worship.", cites: ["quran|Q 2:133"] }
 - id: joshua

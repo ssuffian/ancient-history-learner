@@ -620,7 +620,7 @@
   kind: idea
   also: [monotheism, one god, belief in one god, evolution of monotheism, polytheism, monolatry, henotheism, many gods, first monotheists]
   text: "The belief that there is only one God. Judaism, Christianity and Islam all teach it. The Bible’s story begins with one God. Many historians think that Israel came to the idea in steps: first many gods, then worship of only one, and then the belief that no others exist."
-  cites: ["isa|Isa 45:5", "quran|Q 112:1-4", smith-2002]
+  cites: ["isa|Isa 45:5", "quran|Q 112:1-4", "smith-2002|pp. 195–198"]
   questions: [one-god]
 - term: Constantine
   kind: person
@@ -663,8 +663,8 @@
 - term: Kosher
   kind: idea
   also: [kashrut, kashrus, treif, trayf, pork, milk and meat, separate milk and meat, shellfish, keeping kosher]
-  text: "Fit to eat by Jewish law. The Torah allows animals that chew their food twice and have split hooves, and fish with fins and scales. So pork and shellfish are out. “Do not cook a young goat in its mother’s milk” became the rule to keep milk and meat apart."
-  cites: ["lev|Lev 11:2-12", "exod|Exod 23:19", "deut|Deut 14:21"]
+  text: "Fit to eat by Jewish law. The Torah allows animals that chew their food twice and have split hooves, and fish with fins and scales. So pork and shellfish are out. “Do not cook a young goat in its mother’s milk” became the rule to keep milk and meat apart. When most Jews began to keep these rules is argued. Yonatan Adler, an Israeli archaeologist, notes that people in Jerusalem still ate catfish, which has no scales, under Persian rule, which ended in 332 BCE. He finds the first clear signs of the rules in the 100s BCE. The older view is that Jews took on the Torah’s laws in the 400s BCE."
+  cites: ["lev|Lev 11:2-12", "exod|Exod 23:19", "deut|Deut 14:21", "adler-2022|pp. 46–49", "adler-2022|pp. 10–12"]
 - term: Mezuzah
   kind: idea
   also: [mezuza, thing on the doorpost, box on the door, tefillin, phylacteries, teffilin]
@@ -693,8 +693,8 @@
 - term: Mikveh
   kind: idea
   also: [mikvah, mikva, ritual bath]
-  text: "A bath of rain or spring water, used to become pure in the sense of Jewish law. Many ancient ones have been found around Jerusalem. People who convert to Judaism use one, and so do many married women each month. John the Baptist’s washing in the Jordan came from the same world."
-  cites: ["lev|Lev 15:13", "wikipedia|Mikveh"]
+  text: "A bath of rain or spring water, used to become pure in the sense of Jewish law. Many ancient ones have been found around Jerusalem. The oldest known were built about 100 BCE, writes Yonatan Adler, an Israeli archaeologist. People who convert to Judaism use one, and so do many married women each month. John the Baptist’s washing in the Jordan came from the same world."
+  cites: ["lev|Lev 15:13", "adler-2022|pp. 82–83", "wikipedia|Mikveh"]
 - term: Hasidic Jews
   kind: idea
   also: [hasidim, chasidim, hasid, chassidic, hasidic, baal shem tov, besht, chabad, lubavitch, hasidism, ultra orthodox, haredi]
@@ -824,6 +824,6 @@
 - term: The clay women of Judah
   kind: idea
   also: [judean pillar figurines, pillar figurines, asherah figurines, fertility figurines]
-  text: "Small clay figures of women, with a post in place of legs. Hundreds were found in and around Jerusalem, mostly in houses of the 700s and 600s BCE. Many scholars think they show the goddess Asherah. Others think they were charms, for having children or for protection. No writing explains them."
-  cites: ["wikipedia|Judean pillar figure"]
+  text: "Small clay figures of women, with a post in place of legs. Hundreds were found in and around Jerusalem, mostly in houses of the 700s and 600s BCE. William Dever, an American archaeologist, thinks that they show the goddess Asherah and were kept as charms, above all for having children. He says that most scholars now agree. Others think that they show a woman at prayer, or stand for the person who prayed. No writing explains them."
+  cites: ["dever-2005|pp. 179–181", "dever-2005|pp. 187–189"]
   questions: [did-god-have-a-wife]

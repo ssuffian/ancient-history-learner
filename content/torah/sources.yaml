@@ -226,7 +226,7 @@ about:
   "cross-1973":
     about: "Essays by a Harvard scholar on how Israel’s religion grew out of that of Canaan. One of them is on the song at the sea."
   "smith-2002":
-    about: "A history of how the God of Israel came to be seen as the only one, using the tablets of Ugarit."
+    about: "A history of how the God of Israel came to be seen as the only one, using the tablets of Ugarit. Much of it is Smith’s own argument, and he says so: the work “remains highly inferential.” The page numbers are those of the second edition of 2002. Its new preface reviews what had changed since 1990 and grants that he may be wrong about Asherah."
   "levenson-1993":
     about: "By a Jewish scholar of the Bible. It argues that giving the beloved son to God is an idea that runs from Exodus through Judaism and Christianity."
   "firestone-1990":
@@ -588,7 +588,7 @@ about:
   "tigay-1986":
     about: "A study of Hebrew inscriptions. We cite it for the count of personal names that contain the name of a god."
   "dever-2005":
-    about: "An archaeologist’s book on the religion of ordinary people in ancient Israel. We cite it for the view that many of them honored Asherah as God’s wife."
+    about: "An archaeologist’s book on the religion of ordinary people in ancient Israel. We cite it for the view that many of them honored Asherah as God’s wife. Dever argues against Mark S. Smith, who doubts it."
   "psalms-of-solomon":
     about: "Eighteen Jewish poems from Jerusalem, written about 60 to 30 BCE, after the Roman general Pompey took the city. They are not by King Solomon."
   "strabo":
@@ -1047,6 +1047,9 @@ about:
     about: "A detailed commentary on Genesis by John Skinner, who taught the Hebrew Bible at a Presbyterian college in Cambridge, England. It was first printed in 1910. It explains each verse and which writer he thought it came from."
     link: "https://archive.org/details/criticalexegetic00skinuoft"
     linkText: "Read the book at the Internet Archive"
+  # Checking Smith, Dever and Adler against their books.
+  "adler-2022":
+    about: "An Israeli archaeologist asks when ordinary Jews began to keep the laws of the Torah. He works back from the first century CE through the finds and the texts, and loses the trail in the 100s BCE. Scholars before him mostly put the change in the 400s BCE, in the time of Ezra."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7276,9 +7279,6 @@ passages:
   "jewish-virtual-library|Yodefat":
     note: "Describes the dig at Yodfat, the town that Josephus defended. The diggers found a Roman siege ramp, dozens of iron arrowheads, stones thrown by machines, and the skeletons of about 30 men, women and children in a water cistern."
     link: "https://www.jewishvirtuallibrary.org/yodefat"
-  "wikipedia|Judean pillar figure":
-    note: "Describes the clay figures of women found in Judah, mostly in houses of the 700s and 600s BCE. Gives the view that they show Asherah, and the scholars who doubt it."
-    link: "https://en.wikipedia.org/wiki/Judean_pillar_figure"
   "wikipedia|Queen of Heaven (antiquity)":
     note: "Lists the goddesses who had this title in the ancient Near East, and the ones scholars suggest for the Book of Jeremiah."
     link: "https://en.wikipedia.org/wiki/Queen_of_Heaven_(antiquity)"
@@ -8405,3 +8405,50 @@ passages:
   "jewish-encyclopedia|Samson":
     note: "From the article “Samson,” by Joseph Jacobs, Ira Maurice Price, Wilhelm Bacher and Jacob Zallel Lauterbach, 1905. It says that the name comes from shemesh, the Hebrew word for sun, that his family was of the tribe of Dan, from the town of Zorah, and that his fights, made alone, did not free Israel from the Philistines."
     link: "https://www.jewishencyclopedia.com/articles/13071-samson"
+  # Checking Smith’s The Early History of God, second edition of 2002. Our summaries.
+  "smith-2002|pp. xxxi–xxxvi":
+    note: "From the preface that Smith added in 2002. He writes that most scholars now think Asherah was a goddess in Israel under the kings, and names more than a dozen, William Dever among them. A few do not. Smith still holds that “his asherah” on the jars of Kuntillet Ajrud was a holy object that had become the LORD’s own. He now allows that her worship may have lasted longer than he first wrote. The case for her, he writes, has not been proved or disproved, “and I must concede that I may be wrong.”"
+  "smith-2002|pp. 1–2":
+    note: "Smith says that the clay tablets found since 1929 at Ras Shamra, the old city of Ugarit on the coast of Syria, gave scholars their first source written by people of Canaan’s own religion. Before that there were the Bible’s laws and prophets, which condemn it."
+  "smith-2002|pp. 2–4":
+    note: "Smith describes the view that he argues against. Many scholars, among them William Albright, Yehezkel Kaufmann and Jeffrey Tigay, held that Israel had always worshipped the LORD alone without denying that other gods exist, and that this grew into belief in one God at about the time of the exile in Babylon. Other gods in Israel were seen as borrowed from the neighbors."
+  "smith-2002|pp. 6–9":
+    note: "Smith’s own argument. The finds suggest that early Israel’s culture was largely that of Canaan, so that Baal and Asherah were part of Israel’s own past. He names two changes. In the first, El and the LORD were identified and the LORD took on traits of other gods. In the second, from the 800s BCE on, old practices were rejected as foreign. Both shaped the belief in one God that was stated in the exile."
+  "smith-2002|pp. 25–27":
+    note: "Smith notes two things in early Israel that are not from Canaan: the old tradition that the LORD’s home was in the south, at Sinai, Paran, Edom and Teman, and the tradition of coming out of Egypt. A note reports that Frank Moore Cross took the name YHWH for a shortened title of El, that others reject this, and that some link the name to a place south of Canaan in Egyptian records. He then discusses the stone of King Merneptah, of about 1208 BCE, which names Israel apart from Canaan."
+  "smith-2002|pp. 32–35":
+    note: "Smith writes that “the original god of Israel was El,” since the name Israel contains El and not YHWH. In the old wording of Deuteronomy 32:8–9 he sees the LORD as one of the sons of El, the Most High, who receives Israel as his share. He thinks the LORD was a warrior god from the south, brought into the hill country perhaps through trade with Edom and Midian, and then identified with El. One sign is that the Bible never attacks El. In Exodus 6:2–3 the priests’ writer joins the two names. A note calls the case for a southern home plausible and says that the origin of the name is disputed."
+  "smith-2002|pp. 35–39":
+    note: "Smith lists what the LORD shares with El in the tablets of Ugarit: an old, bearded king on a throne, a council of heavenly beings around him, kindness to people, and a tent for a home. In a tale from Canaan, he notes, El lives in a tent."
+  "smith-2002|pp. 56, 144":
+    note: "Smith’s two remarks on Psalm 82 in this book. “Sons of the Most High” in verse 6 means other gods, and reflects El’s place as father of the gods. The word elohim in verse 1 seems to mean “gods,” because it stands beside “the council of El.” He counts the psalm among texts that show the LORD as the leading member of a council. His fuller reading of the psalm is in a later book, which we have not read."
+  "smith-2002|pp. 57–58":
+    note: "Smith, following the scholar Patrick Miller, counts the commandment against “other gods” in Exodus 20:3 among the things that pushed Israel toward worshipping one God alone. On p. 17 he explains that worshipping one god is not the same as believing that no other exists, and may go with accepting that other peoples have their own gods."
+  "smith-2002|pp. 80–82":
+    note: "Smith sets the Bible’s pictures of the LORD in the storm beside those of Baal at Ugarit: the march of the warrior god, nature shaking, thunder as his voice, a chariot of cloud. Baal’s title is “cloud-rider.” In Psalm 68:4 the Hebrew is literally “rider over the steppes,” which Smith takes as a change made to fit the LORD’s home in the southern desert, though the LORD rides a cloud there too. On p. 47 he names Psalm 29 among old poems that use Baal’s imagery for the LORD."
+  "smith-2002|pp. 118–126":
+    note: "Smith on the blessings “by YHWH and his asherah” from Kuntillet Ajrud, of about 800 BCE, and Khirbet el-Qom. Hebrew does not put “his” on a personal name, though Ugaritic sometimes does, so he keeps to the rule and reads a thing. He concludes that it was a symbol once named for the goddess that had become part of the LORD’s own worship. He says that most scholars think she was a goddess in Israel and the LORD’s wife, and reports Saul Olyan’s argument that she became so when the LORD and El were identified, which he calls a workable explanation."
+  "smith-2002|pp. 191–194":
+    note: "Smith writes that texts from the exile, or just before it, are the first to say without doubt that there is one God. He points to Isaiah 45:5–7, by the unnamed prophet whom scholars call Second Isaiah, for whom other gods do not exist. Judah had lost its standing in the world, and its God came to be seen as the God of all nations."
+  "smith-2002|pp. 195–198":
+    note: "Smith sets out how scholars differ. Some put belief in one God as early as Moses. Others stress the kings, or a party of the 800s BCE that wanted the LORD alone. Many stress the exile. He holds that belief in one God was not part of Israel’s earliest history, and that it grew from a limited worship of several gods, through worship of one, to the denial of all others. He adds that the causes cannot be traced back to Israel’s beginnings."
+  # Checking Dever’s Did God Have a Wife? Our summaries.
+  "dever-2005|pp. 162–167":
+    note: "Dever describes the writing and drawings at Kuntillet Ajrud, which name the LORD of Samaria and of Teman “and his Asherah.” He takes this to mean a goddess, the LORD’s wife in the religion of ordinary people, as Asherah was El’s wife in Canaan. He says that he was almost alone in this view in 1982–1984. He admits “a grammatical problem,” since Hebrew does not usually put “his” on a personal name, and calls the reading as a tree or pole “rather desperate.”"
+  "dever-2005|pp. 179–181":
+    note: "Dever on the clay figures of women from Judah, with a pillar in place of legs. They became common in the 700s and 600s BCE. One count gives 854, and about 400 come from Jerusalem alone. Nearly all were found in and around houses, and few in tombs or shrines, so he ties them to the religion of the family."
+  "dever-2005|pp. 187–189":
+    note: "Dever argues that the clay figures show the goddess Asherah and were used as charms, above all for having and feeding children. He lists two other views: that they show a woman at prayer, or stand for the person who prays. He says that most scholars have come round to his view. He grants that how they were used is still a guess."
+  # Checking Adler’s The Origins of Judaism. Our summaries.
+  "adler-2022|pp. 10–12":
+    note: "Adler describes the view he argues against. Julius Wellhausen, a German scholar of the 1800s, held that Judaism began when Ezra read the Torah in Jerusalem, which he dated to 444 BCE. Eduard Meyer added in 1896 that the Persian king stood behind it. Both, Adler says, took the story in Ezra and Nehemiah as history and did not look for evidence of what ordinary people did. The idea that Judaism began after the exile stayed “the standard hypothesis” of Bible scholars through the 1900s, he writes, and was never tested."
+  "adler-2022|pp. 46–49":
+    note: "Adler reports the fish bones dug up in Jerusalem. Catfish, which has no scales and so is forbidden by the Torah, makes up 13 to 27 percent of the fish bones from the time of Babylonian and Persian rule. He concludes that people of Judah ate it regularly then. Before the 100s BCE, he writes, nothing that survives shows them keeping the Torah’s food laws."
+  "adler-2022|pp. 82–83":
+    note: "Adler writes that no stepped bath of the kind used for ritual washing has been dated earlier than the late 100s BCE. The oldest, from about 100 BCE, are at Jericho, Jerusalem and Qumran."
+  "adler-2022|pp. 143–146":
+    note: "Adler notes that several legal papers of the Jews of Elephantine, in Egypt, were signed in the 400s BCE on days that work out to be Saturdays. One letter asks someone to meet a boat “on Sabbath.” Late books of the Bible complain that the day is not kept. He concludes that most people were not keeping the Sabbath’s rules then."
+  "adler-2022|pp. 190–197":
+    note: "Adler retells the chapters in which Ezra reads the Torah and the people swear to keep it. He calls them stories with a purpose, written by authors we know nothing about, and says that whoever takes them as history must prove it. He adds that the book does not claim a lasting change: in Nehemiah 13 the people are again breaking the Sabbath and marrying foreign wives."
+  "adler-2022|pp. 229–235":
+    note: "Adler’s own proposal, which he calls a conjecture. The Maccabees’ family, who ruled Judea after the revolt of 167 BCE, may have made the five books of Moses the law of their new state, and presented this as a return to an old law. He notes that their heirs imposed the Torah on peoples they conquered, and that Jewish groups began to quarrel over its meaning at this time. He grants that some customs, perhaps circumcision among them, may be much older."

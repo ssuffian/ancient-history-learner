@@ -65,7 +65,7 @@
   stories: [out-of-egypt, the-wilderness]
   says:
     - { voice: torah, title: Refuge and war, text: "They come from Abraham and Keturah. A Midianite priest takes Moses in, and Moses marries his daughter. Later Israel goes to war with Midian.", cites: ["gen|Gen 25:1-2", "exod|Exod 2:15-21", "num|Num 31:1-8"] }
-    - { voice: scholars, title: Did they know the LORD first?, text: "Moses meets God while keeping a Midianite’s sheep. Some scholars suggest Israel’s worship of the LORD began in this southern region. The evidence is thin, and it is debated.", cites: [smith-2002, "exod|Exod 3:1"] }
+    - { voice: scholars, title: Did they know the LORD first?, text: "Moses meets God while keeping a Midianite’s sheep. Some scholars, among them Mark S. Smith, think that Israel’s worship of the LORD began in this southern region and was brought north. They point to old poems in the Bible in which God comes from the south. It cannot be proved.", cites: ["smith-2002|pp. 32–35", "smith-2002|pp. 25–27", "exod|Exod 3:1"] }
 - id: ishmaelites
   name: Ishmaelites
   where: The deserts from Egypt to Arabia

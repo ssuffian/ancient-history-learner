@@ -99,7 +99,7 @@ cast:
     when: "From the 1800s until now"
     line: "They read the story beside the tablets from Ugarit, and ask when it was written, and for whom."
     entries:
-      - { title: "The tablets of Ugarit are read", from: 1929, to: 2025, when: "From 1929 until now", text: "Before then, almost everything known about Baal came from his enemies.", cites: [wikander-2014, smith-2002] }
+      - { title: "The tablets of Ugarit are read", from: 1929, to: 2025, when: "From 1929 until now", text: "Before then, almost everything known about Baal came from his enemies.", cites: [wikander-2014, "smith-2002|pp. 1–2"] }
 scenes:
   - title: No rain
     text: "Ahab, the king of Israel, marries Jezebel, a princess from Sidon, and builds a temple for her god, Baal, in his capital, Samaria. Then a man named Elijah stands before him. “There shall not be dew nor rain these years,” he says, until I give the word. God sends Elijah away to hide by a stream, where ravens bring him bread and meat every morning and every evening. But no rain falls, and after a while the stream dries up too."

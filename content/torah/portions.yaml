@@ -538,7 +538,7 @@
     - { title: "The Ten Commandments again", text: "Nearly the same words. But now the reason for the Sabbath is that you were a slave, and not that God rested.", cites: ["deut|Deut 5:12-15"] }
     - { title: "Hear, O Israel", text: "The LORD is one. Love him, teach your children, and write these words on your doorposts.", cites: ["deut|Deut 6:4-9"] }
   matters: "The best-known Jewish prayer is given by a man who has just had his own prayer refused. He goes on teaching."
-  ask: { q: "What does “the LORD is one” mean?", text: "It can mean two things. The words come from the Shema, the best-known Jewish prayer, which Moses teaches in this reading. They could mean that there is only one God. Or they could mean that Israel must worship the LORD alone, whatever others worship. Many scholars think that the second meaning came first and grew into the other.", cites: ["deut|Deut 6:4-9", "wikipedia|Shema", "smith-2002"] }
+  ask: { q: "What does “the LORD is one” mean?", text: "It can mean two things. The words come from the Shema, the best-known Jewish prayer, which Moses teaches in this reading. They could mean that there is only one God. Or they could mean that Israel must worship the LORD alone, whatever others worship. Many scholars think that Israel first worshipped the LORD alone, and only later held that no other god exists.", cites: ["deut|Deut 6:4-9", "wikipedia|Shema", "smith-2002|pp. 2–4", "smith-2002|pp. 195–198"] }
 - id: eikev
   name: "Eikev"
   hebrew: "עקב"

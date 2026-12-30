@@ -357,7 +357,7 @@ scenes:
           telling:
             - "In names of this kind God is usually the one who acts. So many scholars think that Israel first meant something like “El rules” or “El fights.” El is a word for God, and was also the name of the chief god of Canaan."
             - "The English archaeologist Flinders Petrie found the stone in 1896. The king was wrong about the seed, and his boast is now known mostly for that one name."
-          cites: ["gen|Gen 32:28", smith-2002, "wikipedia|Israel (name)", "wikipedia|Merneptah Stele"]
+          cites: ["gen|Gen 32:28", "smith-2002|pp. 32–35", "wikipedia|Israel (name)", "wikipedia|Merneptah Stele"]
       - voice: jewish
         teller: early-jewish
         title: Left out, or a victory

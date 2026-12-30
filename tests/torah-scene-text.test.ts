@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { sceneText } from "@/lib/torah/book";
+import { ownCount, sceneText, textOf } from "@/lib/torah/book";
 import { HEBREW } from "@/lib/torah/cite";
 import { loadTorah } from "@/lib/torah/load";
 
@@ -13,5 +13,10 @@ describe("the name above a scene", () => {
   it("names Josephus, the Talmud and the New Testament", () => {
     const from = (sourceId: string) => sceneText({ group: "later" }, [{ sourceId }]).from;
     expect([from("josephus-wars"), from("talmud-bavli"), from("mark"), from("1sam")]).toEqual(["Josephus, a Jewish historian", "The Talmud", "The New Testament", "The Bible"]);
+  });
+  it("does not call a New Testament story the Bible’s own", () => {
+    const from = (sourceId: string) => ({ group: "later", scenes: [{ cites: [{ sourceId }] }] });
+    expect([textOf({ group: "egypt" }), textOf(from("neh")), textOf(from("mark"))]).toEqual(["Torah", "Bible", "main story"]);
+    expect(ownCount(from("mark"))).toBe("By its first tellers’ count");
   });
 });

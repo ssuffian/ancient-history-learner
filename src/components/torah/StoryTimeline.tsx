@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { ChevronDown } from "lucide-react";
 import type { Dated, ReadyStory, Voice, Work } from "@/lib/torah/schema";
-import { bookOf, sceneText, textOf } from "@/lib/torah/book";
+import { bookOf, ownCount, sceneText, textOf } from "@/lib/torah/book";
 import { useVoice } from "@/lib/torah/voice-store";
 import { shows } from "@/lib/torah/voices";
 import { cn } from "@/lib/utils";
@@ -55,13 +55,16 @@ export function StoryTimeline({ story, works, sources }: { story: ReadyStory; wo
   const entries = (items: Mark[]) => items.length > 0 && <ul className="space-y-4">{items.map((x) => <Entry key={x.title} entry={x} works={works} sources={sources} />)}</ul>;
   const eyebrow = "eyebrow";
 
+  /** Whose text the story itself is: the first scene decides. */
+  const own = sceneText(story, story.scenes[0].cites).voice;
+
   const rows: { id: string; voice: Voice; name: string; when: string; marks: Mark[]; panel: ReactNode }[] = [
     {
-      id: "set", voice: "torah", name: "When it is set", when: torahTime.label, marks: seen(timeline.set),
+      id: "set", voice: own, name: "When it is set", when: torahTime.label, marks: seen(timeline.set),
       panel: (
         <>
           <div className="space-y-1.5">
-            <p className={eyebrow}>By the {textOf(story)}’s own count</p>
+            <p className={eyebrow}>{ownCount(story)}</p>
             <p className="font-semibold">{torahTime.label} <Basis basis={torahTime.basis} /></p>
             <p className="leading-relaxed text-foreground/85"><Words text={torahTime.text} /></p>
             <Cites cites={torahTime.cites} sources={sources} />
@@ -88,7 +91,7 @@ export function StoryTimeline({ story, works, sources }: { story: ReadyStory; wo
       ),
     },
     {
-      id: "written", voice: "torah", name: `${bookOf(story)} is written`, when: written?.label ?? band.label, marks: seen(timeline.written),
+      id: "written", voice: own, name: `${bookOf(story)} is written`, when: written?.label ?? band.label, marks: seen(timeline.written),
       panel: (
         <>
           {written && <p className="leading-relaxed text-foreground/85"><Words text={written.short} /></p>}

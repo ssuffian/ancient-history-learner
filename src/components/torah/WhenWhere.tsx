@@ -1,6 +1,6 @@
 "use client";
 
-import { inTorah } from "@/lib/torah/book";
+import { inTorah, textOf } from "@/lib/torah/book";
 import Link from "next/link";
 import { aliveAt } from "@/lib/torah/kin";
 import type { ReadyStory, TorahPerson, TorahPlace, TorahStory } from "@/lib/torah/schema";
@@ -38,7 +38,7 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
 
       <section aria-labelledby="count" className="space-y-5">
         <div className="max-w-2xl space-y-2">
-          <h2 id="count" className="font-display text-2xl font-semibold tracking-tight">{!inTorah(story) ? "When, by the Bible’s own count" : "Who was alive, by the Torah’s own count"}</h2>
+          <h2 id="count" className="font-display text-2xl font-semibold tracking-tight">{textOf(story) === "main story" ? "When, by its first tellers’ count" : !inTorah(story) ? "When, by the Bible’s own count" : "Who was alive, by the Torah’s own count"}</h2>
           <p className="text-lg font-semibold">{story.torahTime.label} <Basis basis={story.torahTime.basis} /></p>
           <p className="leading-relaxed text-foreground/80">{story.torahTime.text}</p>
           {year !== undefined && alive.length > 0 && (

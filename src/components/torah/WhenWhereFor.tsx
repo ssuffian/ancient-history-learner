@@ -29,7 +29,7 @@ export async function WhenWhereFor({ id }: { id?: string }) {
   );
   const story = torah.stories.find((s) => s.id === id)!;
   return (
-    <TorahPage title={`${story.title}: where and when`} intro="The Bible counts its own years. History counts differently, and often cannot say.">
+    <TorahPage title={`${story.title}: where and when`} intro="The story has its own way of saying when it happened. Historians count differently, and often cannot say.">
       <p><Link href={`/stories/${story.id}`} className="text-lapis underline underline-offset-2">Back to the story</Link></p>
       <WhenWhereView data={{ stories: torah.stories, people: torah.people, places: torah.places, sources }} storyId={story.id} />
     </TorahPage>

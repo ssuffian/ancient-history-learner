@@ -27,6 +27,7 @@ export const NEW_TESTAMENT: Record<string, string> = {
   acts: "Acts", romans: "Romans", revelation: "Revelation", "1-maccabees": "1 Maccabees",
   sirach: "Sirach",
   "2-maccabees": "2 Maccabees", philippians: "Philippians", colossians: "Colossians",
+  "2corinthians": "2 Corinthians", "1timothy": "1 Timothy", "1john": "1 John", wisdom: "Wisdom",
 };
 const TALMUD = "talmud-bavli";
 
@@ -191,6 +192,9 @@ const SHORT: Record<string, string> = {
   "judaea-capta": "“Judea captured” coins", "ameling-2018": "Ameling, review of Zollschan’s Rome and Judaea", "lendering-siege": "Lendering, on the destruction of Jerusalem", "iaa-2011": "Israel Antiquities Authority, 2011",
   "wikipedia": "Wikipedia:", "pilate-stone": "Pilate Stone",
   "cassius-dio": "Cassius Dio, Roman History", "arch-of-titus": "Arch of Titus",
+  "enuma-elish": "Enuma Elish,", adapa: "Adapa,", "enki-ninhursag": "Enki and Ninhursag,", "dumuzid-enkimdu": "Dumuzid and Enkimdu,",
+  "life-of-adam-and-eve": "Life of Adam and Eve,", "targum-jonathan": "Targum Jonathan,", "alphabet-of-ben-sira": "Alphabet of Ben Sira,",
+  "origen-first-principles": "Origen, On First Principles", "wheatley-1773": "Phillis Wheatley,", "lds-race-priesthood": "Church of Jesus Christ of Latter-day Saints,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

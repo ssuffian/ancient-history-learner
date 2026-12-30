@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { cloneElement } from "react";
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen, within } from "@testing-library/react";
 import QuestionPage from "@/app/questions/[slug]/page";
@@ -42,7 +43,8 @@ describe("questions that tell a history", { timeout: 20_000 }, () => {
     const question = screen.getByRole("heading", { level: 1 }).textContent!;
     const [page, id] = screen.getByRole("link", { name: /Read more: the longer answer/ }).getAttribute("href")!.split("#");
     cleanup();
-    render(await StoryPage({ params: Promise.resolve({ slug: page.replace("/stories/", "") }) }));
+    // Without the older essay at the end, which only the server can render.
+    render(cloneElement(await StoryPage({ params: Promise.resolve({ slug: page.replace("/stories/", "") }) }), { essay: undefined }));
     const debate = document.getElementById(id) as HTMLDetailsElement;
     expect(debate.querySelector("summary h3")!.textContent).toBe(question);
     expect(debate.querySelector(`a[href="/questions/${slug}"]`)).toBeTruthy();

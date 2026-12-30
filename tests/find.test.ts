@@ -20,6 +20,7 @@ const HEARD: [string, RegExp][] = [
   ["guy who wrestled an angel", /^Jacob wrestles the angel$/], ["split the baby", /^Solomon and the two mothers$/], ["Nebuchadnezar", /^Nebuchadnezzar/],
   ["Bathsheeba", /^Bathsheba$/], ["who killed Goliath", /^Who killed Goliath\?$|^David and Goliath$/],
   ["chanukah", /^Hanukkah$/], ["channukah", /^Hanukkah$/], ["christmas", /^Christmas$/], ["esther", /^Esther/], ["breaking the glass", /^Breaking a glass/],
+  ["queen of heaven", /^The Queen of Heaven$/], ["shechinah", /Shekhinah$/], ["divine feminine", /Shekhinah$/], ["sophia", /^Lady Wisdom$/], ["did God have a wife", /^Did God once have a wife\?$/],
   ["monotheism", /^Monotheism$/], ["Constantine", /^Constantine$/],
   ["noah’s ark", /^The Flood$/], ["noahs ark", /^The Flood$/], ["lots wife", /^Lot’s wife$/], ["the golem", /^The Golem of Prague$/], ["shabbos", /^Sabbath$/],
 ];

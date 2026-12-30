@@ -357,3 +357,4 @@
 - { term: "Baal of Peor", match: ["Baal of Peor", "Baal Peor"], text: "A god worshipped in Moab, east of the Jordan River. Peor is the name of a mountain there.", page: "/stories/the-wilderness" }
 - { term: "Jerome", match: ["Jerome"], text: "The Christian scholar who translated the Hebrew Bible into Latin, around 400 CE." }
 - { term: "Egeria", match: ["Egeria"], text: "A Christian woman who visited the holy places in the 380s CE and wrote about them." }
+- { term: "Shekhinah", hebrew: "שְׁכִינָה", match: ["Shekhinah"], text: "A Hebrew word for God’s presence close to people. In Kabbalah, the Jewish mystical tradition, it is the female side of the one God.", page: "/questions/did-god-have-a-wife" }

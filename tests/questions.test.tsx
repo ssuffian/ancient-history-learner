@@ -3,6 +3,8 @@ import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen } from "@testing-library/react";
 import QuestionPage from "@/app/questions/[slug]/page";
 import StoryPage from "@/app/stories/[slug]/page";
+import { loadTorah } from "@/lib/torah/load";
+import { questionsAbout } from "@/lib/torah/questions-about";
 
 afterEach(cleanup);
 const hrefs = () => [...document.querySelectorAll("a")].map((a) => a.getAttribute("href"));
@@ -11,6 +13,7 @@ const hrefs = () => [...document.querySelectorAll("a")].map((a) => a.getAttribut
 describe("questions that tell a history", { timeout: 20_000 }, () => {
   it.each([
     ["one-god", "Worship only this one", "/questions/rome-and-three-religions"],
+    ["did-god-have-a-wife", "The women answer back", "/questions/one-god"],
     ["maccabees-and-jesus", "Jesus at Hanukkah", "/questions/rome-and-three-religions"],
     ["rome-and-three-religions", "Rome burns the Temple", "/questions/maccabees-and-jesus"],
   ])("shows the steps of %s and leads on to the next question", async (slug, step, next) => {
@@ -22,6 +25,11 @@ describe("questions that tell a history", { timeout: 20_000 }, () => {
   it("leaves the steps out where there is no history to tell", async () => {
     render(await QuestionPage({ params: Promise.resolve({ slug: "which-son" }) }));
     expect(screen.queryByRole("heading", { name: "How it happened, step by step" })).toBeNull();
+  });
+  it("finds the questions about a god, by the whole name only", async () => {
+    const about = async (name: string) => questionsAbout((await loadTorah()).questions, name).map((q) => q.id);
+    expect(await about("Asherah")).toEqual(["one-god", "did-god-have-a-wife"]);
+    expect(await about("Ashera")).toEqual([]);
   });
   it("links a story to its bigger questions", async () => {
     render(await StoryPage({ params: Promise.resolve({ slug: "the-hammer" }) }));

@@ -52256,6 +52256,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "isa|Isa 42:14": {
+  "lines": [
+   {
+    "n": "42:14",
+    "text": "I have long time held My peace, I have been still, and refrained Myself; Now will I cry like a travailing woman, Gasping and panting at once.",
+    "original": "הֶחֱשֵׁ֙יתִי֙ מֵֽעוֹלָ֔ם אַחֲרִ֖ישׁ אֶתְאַפָּ֑ק כַּיּוֹלֵדָ֣ה אֶפְעֶ֔ה אֶשֹּׁ֥ם וְאֶשְׁאַ֖ף יָֽחַד׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "isa|Isa 43:16-19": {
   "lines": [
    {
@@ -52582,6 +52592,16 @@
     "n": "6:3",
     "text": "And one called unto another, and said: Holy, holy, holy, is the LORD of hosts; The whole earth is full of His glory.",
     "original": "וְקָרָ֨א זֶ֤ה אֶל־זֶה֙ וְאָמַ֔ר קָד֧וֹשׁ׀קָד֛וֹשׁ קָד֖וֹשׁ יְהֹוָ֣ה צְבָא֑וֹת מְלֹ֥א כׇל־הָאָ֖רֶץ כְּבוֹדֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "isa|Isa 66:13": {
+  "lines": [
+   {
+    "n": "66:13",
+    "text": "As one whom his mother comforteth, So will I comfort you; and ye shall be comforted in Jerusalem.",
+    "original": "כְּאִ֕ישׁ אֲשֶׁ֥ר אִמּ֖וֹ תְּנַחֲמֶ֑נּוּ כֵּ֤ן אָֽנֹכִי֙ אֲנַ֣חֶמְכֶ֔ם וּבִירוּשָׁלַ֖͏ִם תְּנֻחָֽמוּ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -67069,6 +67089,86 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "prov|Prov 8:1-4": {
+  "lines": [
+   {
+    "n": "8:1",
+    "text": "Doth not wisdom call, And understanding put forth her voice?",
+    "original": "הֲלֹֽא־חׇכְמָ֥ה תִקְרָ֑א וּ֝תְבוּנָ֗ה תִּתֵּ֥ן קוֹלָֽהּ׃"
+   },
+   {
+    "n": "8:2",
+    "text": "In the top of high places by the way, Where the paths meet, she standeth;",
+    "original": "בְּרֹאשׁ־מְרֹמִ֥ים עֲלֵי־דָ֑רֶךְ בֵּ֖ית נְתִיב֣וֹת נִצָּֽבָה׃"
+   },
+   {
+    "n": "8:3",
+    "text": "Beside the gates, at the entry of the city, At the coming in at the doors, she crieth aloud:",
+    "original": "לְיַד־שְׁעָרִ֥ים לְפִי־קָ֑רֶת מְב֖וֹא פְתָחִ֣ים תָּרֹֽנָּה׃"
+   },
+   {
+    "n": "8:4",
+    "text": "’Unto you, O men, I call, And my voice is to the sons of men.",
+    "original": "אֲלֵיכֶ֣ם אִישִׁ֣ים אֶקְרָ֑א וְ֝קוֹלִ֗י אֶל־בְּנֵ֥י אָדָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "prov|Prov 8:22-31": {
+  "lines": [
+   {
+    "n": "8:22",
+    "text": "The LORD made me as the beginning of His way, The first of His works of old.",
+    "original": "יְֽהֹוָ֗ה קָ֭נָנִי רֵאשִׁ֣ית דַּרְכּ֑וֹ קֶ֖דֶם מִפְעָלָ֣יו מֵאָֽז׃"
+   },
+   {
+    "n": "8:23",
+    "text": "I was set up from everlasting, from the beginning, Or ever the earth was.",
+    "original": "מֵ֭עוֹלָם נִסַּ֥כְתִּי מֵרֹ֗אשׁ מִקַּדְמֵי־אָֽרֶץ׃"
+   },
+   {
+    "n": "8:24",
+    "text": "When there were no depths, I was brought forth; When there were no fountains abounding with water.",
+    "original": "בְּאֵין־תְּהֹמ֥וֹת חוֹלָ֑לְתִּי בְּאֵ֥ין מַ֝עְיָנ֗וֹת נִכְבַּדֵּי־מָֽיִם׃"
+   },
+   {
+    "n": "8:25",
+    "text": "Before the mountains were settled, Before the hills was I brought forth;",
+    "original": "בְּטֶ֣רֶם הָרִ֣ים הׇטְבָּ֑עוּ לִפְנֵ֖י גְבָע֣וֹת חוֹלָֽלְתִּי׃"
+   },
+   {
+    "n": "8:26",
+    "text": "While as yet He had not made the earth, nor the fields, Nor the beginning of the dust of the world.",
+    "original": "עַד־לֹ֣א עָ֭שָׂה אֶ֣רֶץ וְחוּצ֑וֹת וְ֝רֹ֗אשׁ עַפְר֥וֹת תֵּבֵֽל׃"
+   },
+   {
+    "n": "8:27",
+    "text": "When He established the heavens, I was there; When He set a circle upon the face of the deep,",
+    "original": "בַּהֲכִינ֣וֹ שָׁ֭מַיִם שָׁ֣ם אָ֑נִי בְּחֻ֥קוֹ ח֝֗וּג עַל־פְּנֵ֥י תְהֽוֹם׃"
+   },
+   {
+    "n": "8:28",
+    "text": "When He made firm the skies above, When the fountains of the deep showed their might,",
+    "original": "בְּאַמְּצ֣וֹ שְׁחָקִ֣ים מִמָּ֑עַל בַּ֝עֲז֗וֹז עִינ֥וֹת תְּהֽוֹם׃"
+   },
+   {
+    "n": "8:29",
+    "text": "When He gave to the sea His decree, That the waters should not transgress His commandment, When He appointed the foundations of the earth;",
+    "original": "בְּשׂ֘וּמ֤וֹ לַיָּ֨ם׀ חֻקּ֗וֹ וּ֭מַיִם לֹ֣א יַֽעַבְרוּ־פִ֑יו בְּ֝חוּק֗וֹ מ֣וֹסְדֵי אָֽרֶץ׃"
+   },
+   {
+    "n": "8:30",
+    "text": "Then I was by Him, as a nursling; And I was daily all delight, Playing always before Him,",
+    "original": "וָאֶהְיֶ֥ה אֶצְל֗וֹ אָ֫מ֥וֹן וָאֶהְיֶ֣ה שַׁ֭עֲשׁוּעִים י֤וֹם׀י֑וֹם מְשַׂחֶ֖קֶת לְפָנָ֣יו בְּכׇל־עֵֽת׃"
+   },
+   {
+    "n": "8:31",
+    "text": "Playing in His habitable earth, And my delights are with the sons of men.",
+    "original": "מְ֭שַׂחֶקֶת בְּתֵבֵ֣ל אַרְצ֑וֹ וְ֝שַׁעֲשֻׁעַ֗י אֶת־בְּנֵ֥י אָדָֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "ps|Ps 104:20-27": {
   "lines": [
    {
@@ -73069,6 +73169,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 5:116": {
+  "lines": [
+   {
+    "n": "5:116",
+    "text": "And when Allah saith: O Jesus, son of Mary! Didst thou say unto mankind: Take me and my mother for two gods beside Allah? he saith: Be glorified! It was not mine to utter that to which I had no right. If I used to say it, then Thou knewest it. Thou knowest what is in my mind, and I know not what is in Thy Mind. Lo! Thou, only Thou, art the Knower of Things Hidden?",
+    "original": "وَإِذْ قَالَ ٱللَّهُ يَٰعِيسَى ٱبْنَ مَرْيَمَ ءَأَنتَ قُلْتَ لِلنَّاسِ ٱتَّخِذُونِى وَأُمِّىَ إِلَٰهَيْنِ مِن دُونِ ٱللَّهِ ۖ قَالَ سُبْحَٰنَكَ مَا يَكُونُ لِىٓ أَنْ أَقُولَ مَا لَيْسَ لِى بِحَقٍّ ۚ إِن كُنتُ قُلْتُهُۥ فَقَدْ عَلِمْتَهُۥ ۚ تَعْلَمُ مَا فِى نَفْسِى وَلَآ أَعْلَمُ مَا فِى نَفْسِكَ ۚ إِنَّكَ أَنتَ عَلَّٰمُ ٱلْغُيُوبِ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 5:20-26": {
   "lines": [
    {
@@ -73505,6 +73615,16 @@
     "n": "54:37",
     "text": "They even asked of him his guests for an ill purpose. Then We blinded their eyes (and said): Taste now My punishment after My warnings!",
     "original": "وَلَقَدْ رَٰوَدُوهُ عَن ضَيْفِهِۦ فَطَمَسْنَآ أَعْيُنَهُمْ فَذُوقُوا۟ عَذَابِى وَنُذُرِ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 6:101": {
+  "lines": [
+   {
+    "n": "6:101",
+    "text": "The Originator of the heavens and the earth! How can He have a child, when there is for Him no consort, when He created all things and is Aware of all things?",
+    "original": "بَدِيعُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ أَنَّىٰ يَكُونُ لَهُۥ وَلَدٌۭ وَلَمْ تَكُن لَّهُۥ صَٰحِبَةٌۭ ۖ وَخَلَقَ كُلَّ شَىْءٍۢ ۖ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌۭ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."

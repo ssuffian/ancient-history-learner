@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Prose } from "@/components/torah/Prose";
 import { loadKnowledgeBase } from "@/lib/content";
+import { loadTorah } from "@/lib/torah/load";
+import { questionsAbout } from "@/lib/torah/questions-about";
 import { buildGraph } from "@/lib/graph";
 import { profileMetadata } from "@/lib/profile-metadata";
 import { buildProfile } from "@/lib/projections/build";
@@ -29,6 +32,7 @@ export default async function DeityPage({ params }: { params: Promise<{ slug: st
   if (!le || le.entity.type !== "deity") notFound();
   const profile = buildProfile(kb, g, slug);
   const e = le.entity;
+  const questions = questionsAbout((await loadTorah()).questions, e.name);
 
   const eyebrow = e.pantheon ? `Deity · ${e.pantheon}` : "Deity";
 
@@ -55,6 +59,14 @@ export default async function DeityPage({ params }: { params: Promise<{ slug: st
             </div>
           )}
           <ProfileStories stories={profile.stories} />
+          {questions.length > 0 && (
+            <section aria-labelledby="questions">
+              <h2 id="questions" className="mb-4 font-display text-xl font-semibold tracking-tight text-foreground">Questions people ask</h2>
+              <ul className="space-y-4">
+                {questions.map((q) => <li key={q.id}><Link href={`/questions/${q.id}`} className="font-semibold text-lapis underline underline-offset-2">{q.question}</Link><span className="block leading-relaxed text-foreground/85">{q.short}</span></li>)}
+              </ul>
+            </section>
+          )}
           {(profile.relationships.length > 0 || profile.appearsAlongside.length > 0) && (
             <section>
               <h2 className="mb-5 font-display text-xl font-semibold tracking-tight text-foreground">

@@ -1,0 +1,302 @@
+id: babel
+title: The Tower of Babel
+order: 4
+group: beginnings
+status: ready
+reference: Genesis 11
+line: "Everyone speaks one language and builds a city with a tower to the sky, until God mixes up their speech and they scatter."
+who:
+  - { name: The builders, role: "“The whole earth,” Genesis says: everyone alive after Noah’s flood. No builder is named." }
+  - { person: peleg, name: Peleg, role: "A descendant of Noah’s son Shem. His name means “division,” because the earth was divided in his time." }
+  - { name: Nimrod, role: "A hunter and king in Genesis 10, whose kingdom begins at Babel. Later writers make him the builder of the tower. Genesis does not." }
+  - { person: abraham, name: Abraham, role: "The ancestor of Israel. He is not in this story, but later Jewish writers put him there. His own story begins right after it." }
+places: [babylon, ur, haran-city]
+torahTime:
+  label: About year 1996 from Adam
+  year: 1996
+  basis: tradition
+  text: "Genesis gives no date. It says that the earth was divided in the days of Peleg, who lives from year 1757 to year 1996 when the ages in Genesis are added up. An old Jewish book of dates, Seder Olam, puts it at the very end of his life. Abraham is then 48."
+  cites: ["gen|Gen 10:25", "gen|Gen 11:16-19", "rashi|Genesis 10:25"]
+history:
+  status: setting
+  label: A real tower stood in Babylon
+  text: "Babel is the Hebrew name for Babylon, a great city in what is now Iraq. It had a huge stepped tower of brick, and most scholars think that this tower lies behind the story. The story itself is not history. Languages did not begin in one place on one day. People were writing in several unrelated languages long before anyone wrote in Hebrew."
+  cites: [george-2007, "wikipedia|Tower of Babel"]
+written:
+  label: Probably between about 950 and 500 BCE
+  short: "Nobody knows who wrote these nine verses, or when. The writer knew how Babylon was built, and knew that it had a famous tower. That could be true of someone in Jerusalem, or of someone who had been taken to Babylon as a captive."
+  settings:
+    - { voice: scholars, title: "While Assyria ruled the region (about 720–610 BCE)", text: "In 689 BCE Sennacherib, king of Assyria in what is now northern Iraq, wrecked Babylon. Its tower then lay unfinished for most of a century. A traveler could have told people in Judah about a great tower in Babylon that nobody had completed.", cites: [george-2007] }
+    - { voice: scholars, title: "During the exile in Babylon (after 597 BCE)", text: "King Nebuchadnezzar of Babylon brought captives from Judah to his own country. In the same years he was finishing the tower, with workers from many lands. Some scholars think that the story was written by people who had seen this.", cites: ["2kgs|2 Kgs 24:14-16", "etemenanki-inscriptions|Nebuchadnezzar", "wikipedia|Tower of Babel"] }
+    - { voice: jewish, title: "With Moses (about 1300 BCE)", text: "In Jewish tradition Moses wrote this story, as he wrote all of Genesis.", cites: ["talmud-bavli|Bava Batra 14b"] }
+  clues:
+    - { title: The building materials, text: "The story explains to its readers that these people used baked brick for stone, and tar for mortar. That is how Babylon was built. In Israel people built with stone. So the writer knew Babylon, and expected readers who did not.", cites: ["gen|Gen 11:3", greenstein-2020] }
+    - { title: God’s name, text: "The story calls God “the LORD,” and he comes down to look at the tower himself. Many scholars therefore give it to the writer whom they call J, or “the LORD’s writer.” That writer often describes God as close by.", cites: ["gen|Gen 11:5", friedman-1987] }
+    - { title: The joke on the name, text: "The story says that Babel means “confusion.” The people of Babylon explained the name as “gate of the god.” Whoever wrote this was not an admirer of the city.", cites: ["gen|Gen 11:9", george-1992] }
+  caution: "The story does not mention a king, a war or any event that can be dated. The dates given here are guesses from its style and from what it knows about Babylon."
+meanwhile:
+  - { who: Babylon, text: "The tower was named Etemenanki. That means “House, the foundation of heaven and the underworld” in Sumerian, an old language of southern Iraq. Its base was about 91 meters on each side.", cites: [george-2007] }
+  - { who: Many peoples in one city, text: "King Nebuchadnezzar says that he brought workers to the tower from all the lands he ruled. Many languages must have been spoken on the building site.", cites: ["etemenanki-inscriptions|Nebuchadnezzar"] }
+timeline:
+  line: "The traditional date is about 1765 BCE. The story was probably written down a thousand years later, while the real tower in Babylon was being destroyed and rebuilt."
+  band: { from: -950, to: -500, label: "Genesis 11:1-9 is probably being written" }
+  set:
+    - { title: "The traditional count", from: -2004, to: -1765, when: "Between 2004 and 1765 BCE", voice: jewish, guess: true, text: "The years when Peleg is alive, if the ages in Genesis are added up. Jewish tradition puts the scattering at the end of them.", cites: ["gen|Gen 10:25", "rashi|Genesis 10:25"] }
+  written:
+    - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
+    - { title: "The story of the tower", from: -950, to: -500, when: "Between about 950 and 500 BCE", voice: scholars, guess: true, text: "Most scholars who divide Genesis among several writers give it to J, “the LORD’s writer.” They do not agree on when that writer lived.", cites: [friedman-1987, van-seters-2015] }
+    - { title: "The list of nations", from: -600, to: -400, when: "Parts of it between about 600 and 400 BCE", voice: scholars, guess: true, text: "Genesis 10 lists the peoples who came from Noah’s sons. Much of it probably comes from priests, who liked lists. They wrote separately from the author of the tower story.", cites: [friedman-1987, schmid-2021] }
+cast:
+  - id: neighbors
+    voice: neighbors
+    name: "Sumer and Babylon"
+    when: "About 1800–560 BCE"
+    line: "The people of southern Iraq, where the story is set. They left a poem about a world with one language, and the building records of the real tower."
+    works: [enmerkar, etemenanki-records]
+    entries:
+      - { title: "A poem about one language", from: -1850, to: -1750, when: "Copies from about 1800 BCE", guess: true, works: [enmerkar], text: "A king of the city of Uruk sends a spell about a day when all lands speak to one god in one language.", cites: ["enmerkar|lines 134–155"] }
+      - { title: "The tower is wrecked", from: -689, to: -689, when: "689 BCE", text: "Sennacherib, king of Assyria, attacks Babylon and leaves its tower in ruins.", cites: [george-2007] }
+      - { title: "Two kings rebuild it", from: -625, to: -562, when: "Finished about 590 BCE", works: [etemenanki-records], text: "Nabopolassar and his son Nebuchadnezzar write on clay how they raised it again.", cites: ["etemenanki-inscriptions|Nabopolassar", "etemenanki-inscriptions|Nebuchadnezzar"] }
+  - id: early-jewish
+    voice: jewish
+    name: "Early Jewish writers"
+    when: "About 150 BCE–100 CE"
+    line: "Jewish writers from before the rabbis: the Book of Jubilees, the thinker Philo of Alexandria in Egypt, the historian Josephus, and an unknown writer now called Pseudo-Philo. All of them say why the tower was wrong."
+    works: [jubilees, philo, josephus, pseudo-philo]
+    entries:
+      - { title: "Jubilees", from: -160, to: -140, when: "About 150 BCE", guess: true, works: [jubilees], text: "The tower takes 43 years to build, and a wind knocks it down.", cites: ["jubilees|10:18-21", "jubilees|10:22-26"] }
+      - { title: "Philo of Alexandria", from: 10, to: 50, when: "About 10–50 CE", guess: true, works: [philo], text: "He answers people who say that the story is only a fable.", cites: ["philo-confusion|2-6"] }
+      - { title: "Josephus", from: 90, to: 97, when: "About 94 CE", works: [josephus], text: "Nimrod builds the tower so that no flood can reach the top.", cites: ["josephus-antiquities|1.4.2"] }
+      - { title: "Pseudo-Philo", from: 50, to: 150, when: "About 100 CE", guess: true, works: [pseudo-philo], text: "Twelve men refuse to make bricks, and Abraham is thrown into the furnace.", cites: ["pseudo-philo|6:3-5"] }
+  - id: christian
+    voice: christian
+    name: "Acts and Augustine"
+    when: "About 80–426 CE"
+    line: "The Book of Acts, in the New Testament, tells of a day when a crowd from many countries could understand each other. Augustine was a bishop in North Africa who wrote about the tower at length."
+    works: []
+    entries:
+      - { title: "Acts of the Apostles", from: 80, to: 100, when: "About 80–100 CE", guess: true, text: "Visitors to Jerusalem each hear their own language.", cites: ["acts|Acts 2:4-11"] }
+      - { title: "Augustine", from: 413, to: 426, when: "413–426 CE", text: "In his book The City of God, the tower is a picture of human pride.", cites: ["augustine-city-of-god|16.4"] }
+  - id: rabbis
+    voice: jewish
+    name: "The rabbis"
+    when: "About 200–1100 CE"
+    line: "Jewish teachers whose sayings are in the Talmud, in Genesis Rabbah and in Pirkei de-Rabbi Eliezer, an old book of retold Bible stories. Rashi, in France, gathered many of them into short notes."
+    entries:
+      - { title: "Genesis Rabbah", from: 400, to: 500, when: "About 400–500 CE", text: "One worker asks for an axe and is handed a shovel.", cites: ["genesis-rabbah|38:10"] }
+      - { title: "The Talmud", from: 400, to: 600, when: "About 500 CE", guess: true, text: "Three groups of builders want three different things.", cites: ["talmud-bavli|Sanhedrin 109a:5"] }
+      - { title: "Pirkei de-Rabbi Eliezer", from: 700, to: 900, when: "About the 700s CE", guess: true, text: "The builders weep for a brick and not for a man.", cites: ["pirkei-de-rabbi-eliezer|24, the bricks"] }
+      - { title: "Rashi", from: 1040, to: 1105, when: "1040–1105 CE", text: "God spared the builders because they got along.", cites: ["rashi|Genesis 11:9"] }
+  - id: quran
+    voice: islamic
+    name: "The Qur’an"
+    when: "About 610–632 CE"
+    line: "The holy book of Islam. It does not tell this story. It does have another king who orders a tower of baked clay, and it says what the many languages are for."
+    entries:
+      - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", text: "Pharaoh, the king of Egypt, wants a tower to look for the God of Moses.", cites: ["quran|Q 28:38"] }
+  - id: muslim-writers
+    voice: islamic
+    name: "Later Muslim writers"
+    when: "About 900–1373 CE"
+    line: "Al-Tabari, a historian in Baghdad, collected reports about the tower and named Nimrod as its builder. Ibn Kathir, a scholar in Damascus, was more careful."
+    works: [al-tabari-history]
+    entries:
+      - { title: "Al-Tabari’s History", from: 900, to: 915, when: "About 915 CE", works: [al-tabari-history], text: "Nimrod tries to reach heaven with eagles, and then with a tower.", cites: ["tabari|Vol. 2, pp. 107–108"] }
+      - { title: "Ibn Kathir", from: 1300, to: 1373, when: "1300s CE", text: "He doubts that the Qur’an has this tower in mind.", cites: ["ibn-kathir|on Q 16:26"] }
+  - id: scholars
+    voice: scholars
+    name: "Scholars today"
+    when: "From the 1800s until now"
+    line: "They compare the story with what has been found in Babylon, and argue about what it says is wrong."
+scenes:
+  - title: One language
+    text: "All the people on earth speak one language and use the same words. They travel together and find a wide plain in the land of Shinar, the Bible’s name for southern Iraq. They settle there. In Genesis these are the children and grandchildren of Noah’s family, the only people who lived through the flood. The story does not say how many they are, or how long ago the flood was."
+    place: babylon
+    where: "The plain of Shinar, in what is now southern Iraq. Babylon, or Babel, was built there."
+    cites: ["gen|Gen 11:1-2", "gen|Gen 10:32"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: A day with one language, works: [enmerkar], text: "A poem from Sumer, in southern Iraq, tells of King Enmerkar of the city of Uruk. He wants gold and blue stone from a far country named Aratta. His messenger must recite a spell there. It speaks of a day with no snakes, no lions and no fear. On that day the whole world will speak to Enlil, the chief god, “in a single language.”", cites: ["enmerkar|lines 134–155"], matters: "The idea of one language for everyone was at least a thousand years older than Genesis. It was told in the very land where Genesis sets the tower.", more: { about: "two ways to read the spell", genesis: "“And the whole earth was of one language and of one speech.”", telling: ["The spell is hard to read, because Sumerian verbs do not always show whether something is past or future. When it was first translated, scholars read it as a story about the past. Long ago everyone spoke one language, and then the clever god Enki changed their speech. On that reading it is very close to Babel.", "Herman Vanstiphout, who translated the poem again in 2003, reads it as a promise. One day Enki will change the many languages into one, and then all lands can talk to Enlil. He thinks a spell should be about what is going to happen. He adds that the other reading is not impossible.", "So the poem may be about languages becoming many, or about languages becoming one. Scholars still disagree."], cites: ["vanstiphout-2003|the spell of Nudimmud", "greenstein-2020|The Tower of Babel"] } }
+      - { voice: jewish, teller: early-jewish, title: They were told to spread out, works: [josephus], text: "Josephus was a Jewish historian who wrote for Romans in about 94 CE. In his telling, God orders the people to send out colonies, so that they will not quarrel and will have enough to eat. They refuse. They think that their good life is their own doing. They also suspect that God wants to divide them so that they will be easier to rule.", cites: ["josephus-antiquities|1.4.1"], matters: "Genesis never says that they broke an order here. Josephus gives them one to break, and so the punishment that follows has a reason." }
+      - { voice: christian, teller: christian, title: Hebrew stayed in one family, works: [], text: "Augustine, a bishop in North Africa in about 420 CE, also thinks that the first language was Hebrew. At the tower other families were given new languages. The family of Heber, an ancestor of Abraham, kept the old one, because they had not joined in. That is why it is called Hebrew, he says, after Heber.", cites: ["augustine-city-of-god|16.11"], matters: "For more than a thousand years many Christians believed that Adam and Eve spoke Hebrew. No scholar of languages holds this now. Hebrew is one of a family of related languages, and not the oldest." }
+      - { voice: jewish, teller: rabbis, title: What did they say to each other?, text: "Genesis says that they had “one language.” Rashi, the best-known Jewish explainer of the Bible, says that it was Hebrew. The rabbis also looked hard at the other words in the line, which can be read as “the same things.” One of them took it to mean shared goods. What belonged to one person belonged to everyone.", cites: ["rashi|Genesis 11:1", "genesis-rabbah|38:6"], matters: "In this reading the builders are not simply wicked. They are generous to each other, and that will matter at the end." }
+      - { voice: scholars, teller: scholars, title: The languages are already there, theory: Two writers side by side, text: "One chapter earlier Genesis lists the peoples who came from Noah’s three sons. Three times it says that they lived in their own lands, “after their tongues,” which means each with its own language. Then chapter 11 begins with everybody speaking the same one. Many scholars think that two separate accounts were placed next to each other.", cites: ["gen|Gen 10:5", "gen|Gen 10:20", "gen|Gen 10:31", "gen|Gen 11:1", friedman-1987], matters: "In the first account, many languages are simply what happens when families grow. In the second they are something that God did in one moment.", more: { about: "how older readers solved it", genesis: "“These are the sons of Shem, after their families, after their tongues, in their lands, after their nations.”", telling: ["Readers noticed the problem long ago. Augustine’s answer was that chapter 10 runs ahead and gives the result, and chapter 11 goes back to explain how it came about.", "Scholars who find several writers in Genesis give much of the list in chapter 10 to priests, who were fond of lists and order. They give the tower to a different writer, who tells stories about God walking and looking. Whoever joined the two left both as they were."], cites: ["augustine-city-of-god|16.4", friedman-1987] } }
+    brief:
+      - { teller: quran, text: "The Qur’an says that people were once a single community, and then came to differ. It does not tell of a tower or a plain, and it does not mention language there.", cites: ["quran|Q 10:19"] }
+      - { teller: muslim-writers, text: "Al-Tabari, a historian in Baghdad in about 915 CE, reports that the one language was Syriac. Christians in Iraq and Syria spoke it in his time.", cites: ["tabari|Vol. 2, pp. 107–108"] }
+  - title: Bricks and tar
+    text: "They say to each other: Come, let us make bricks and bake them hard. The story stops to explain this. “And they had brick for stone, and slime had they for mortar.” The slime is a kind of natural tar, which seeps out of the ground in Iraq. There is little stone in that flat country, so people there built with baked clay, and stuck it together with tar."
+    place: babylon
+    where: "Southern Iraq is a river plain of mud and clay, with very little stone."
+    cites: ["gen|Gen 11:3"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Bricks like drops of rain, works: [etemenanki-records], text: "Nabopolassar, king of Babylon from about 625 to 605 BCE, rebuilt the city’s great tower and wrote about it on clay. He had bricks baked “like countless drops of rain,” he says. The river carried tar to him “like a raging flood.” He tied up his royal robe and carried bricks and mud on his own head, for the god Marduk.", cites: ["etemenanki-inscriptions|Nabopolassar"], matters: "The materials are the ones in Genesis. For the king, making bricks is an act of worship. The tower is the god’s house, and it was the god who asked for it.", more: { about: "the prince who carried mud", genesis: "“Come, let us make brick, and burn them thoroughly.”", telling: ["The king says that he made his eldest son work beside the laborers. The boy carried mud mixed with wine, oil and sweet-smelling herbs. His name was Nebuchadnezzar. He later became king himself, finished the tower, and destroyed Jerusalem.", "Nabopolassar also had statues made of himself with a workman’s basket, and buried them in the foundations."], cites: ["etemenanki-inscriptions|Nabopolassar"] } }
+      - { voice: jewish, teller: early-jewish, title: Forty-three years of work, works: [jubilees], text: "Jubilees is a Jewish book of about 150 BCE that tells Genesis again with dates and numbers. In it the building takes 43 years. The tar comes out of the sea and out of springs in the ground. The tower rises 5,433 cubits and two palms. A cubit is the length of a forearm, so that is about two and a half kilometers.", cites: ["jubilees|10:18-21"], matters: "Numbers make the tower feel like a real building. They also make it impossible. No tower on earth today is even half as high." }
+      - { voice: jewish, teller: rabbis, title: They wept for a brick, text: "Pirkei de-Rabbi Eliezer is a Jewish book of retold Bible stories, from about the 700s CE. In it the tower has a ramp for going up and another for coming down. If a man fell and died, nobody paid attention. If a brick fell, they sat down and wept: “Woe is us! when will another one come in its stead?”", cites: ["pirkei-de-rabbi-eliezer|24, the bricks"], matters: "Genesis does not say what was wrong with the tower. This book does: the work had become worth more than the people doing it.", more: { about: "the visitor who cursed them", genesis: "Genesis says nothing at all about how the workers were treated.", telling: ["In the same book Abraham walks by and sees the building. He curses it in God’s name, with words from a psalm: “Swallow up, O Lord, divide their language.” They pay no attention to him.", "By the count of years in Genesis, Abraham could have been there. He is born before Peleg dies, and tradition puts the scattering in Peleg’s last year. Several Jewish writers therefore bring him into the story."], cites: ["pirkei-de-rabbi-eliezer|24, the bricks", "gen|Gen 11:18-26"] } }
+      - { voice: islamic, teller: quran, title: Pharaoh orders a tower, text: "In the Qur’an the king who wants a tower is Pharaoh, the ruler of Egypt in the time of Moses. He tells his minister Haman to bake the mud. Then he is to “set up for me a lofty tower in order that I may survey the god of Moses.” He adds that he thinks Moses is a liar.", cites: ["quran|Q 28:38"], matters: "It has the same baked clay and the same wish to reach heaven, but another land and another time. The Qur’an uses the tower to show a ruler who thinks that he can check on God.", more: { about: "whether the two towers are related", genesis: "In Genesis the builders are everyone on earth, and no king is mentioned.", telling: ["The Qur’an tells of Pharaoh’s tower twice. In the second passage he wants to reach “the roads of the heavens.” The passage ends by saying that his plan came to nothing.", "Ibn Kathir, a scholar in Damascus in the 1300s CE, explains why Pharaoh wanted it. He meant to climb up, find nobody there, and prove to his people that Moses had lied.", "Some modern scholars think that this story grew out of the tower of Babel. In the Bible, Haman is a minister of Persia and not of Egypt. Muslims answer that this is another man with the same name, and another tower."], cites: ["quran|Q 40:36-37", "ibn-kathir|on Q 28:38", "esth|Esth 3:1"] } }
+      - { voice: scholars, teller: scholars, title: Explaining a foreign building, text: "Edward Greenstein, a Bible scholar, points out that the writer is comparing two ways of building. In Israel walls were made of stone and set in mortar. In Babylon they were brick and tar. The Hebrew words sound alike. Brick is levenah, and “for stone” is le’aven. Tar is chemar, and mortar is chomer.", cites: ["gen|Gen 11:3", greenstein-2020], matters: "In a story about language, one small change of sound makes a different word. The writer may have enjoyed that." }
+    brief:
+      - { teller: christian, text: "The New Testament does not mention the bricks or the building.", cites: [] }
+      - { teller: muslim-writers, text: "Al-Tabari does not describe the materials. His reports pass quickly to the tower itself.", cites: ["tabari|Vol. 2, pp. 107–108"] }
+  - title: A tower and a name
+    text: "Now they say what they want. They will build “a city, and a tower, with its top in heaven.” They will make themselves a name, “lest we be scattered abroad upon the face of the whole earth.” To make a name means to become famous. So they give two reasons: they want to be remembered, and they want to stay together. God has not spoken yet."
+    place: babylon
+    where: "Babylon’s own tower stood in the middle of the city, beside the temple of its god Marduk."
+    cites: ["gen|Gen 11:4"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: “To have its summit rival the heavens”, works: [etemenanki-records], text: "The tower of Babylon was named Etemenanki. King Nabopolassar writes that the god Marduk himself told him to rebuild it, with its foundation set firmly in the underworld and its top rivaling the heavens. His son Nebuchadnezzar finished it. He says that he brought workers from every land he ruled, from one sea to the other.", cites: ["etemenanki-inscriptions|Nabopolassar", "etemenanki-inscriptions|Nebuchadnezzar"], matters: "A top in heaven was the proper way to praise a temple tower. Nobody meant to attack the sky. The tower was there to join heaven and earth, so that the god could be near his city.", more: { about: "how high it really was", genesis: "“A tower, with its top in heaven.” Genesis gives no measurements.", telling: ["Towers like this are called ziggurats. They were solid brick, built in steps, with a temple on the top. German archaeologists dug at the site in 1913 and found the base, a square of about 91 meters on each side.", "A Babylonian tablet says that the tower was as high as it was wide, about 90 meters. Andrew George, who published that tablet again, thinks it may describe a plan. The finished tower may have been lower.", "Nothing much is left to measure. The tower was already in ruins when Alexander the Great, the Greek conqueror, came to Babylon in 331 BCE. The rubble was cleared away so that it could be built again. That never happened."], cites: [george-2007, "wikipedia|Etemenanki"] } }
+      - { voice: jewish, teller: early-jewish, title: Nimrod’s plan against the next flood, works: [josephus], text: "Josephus names the man in charge. It is Nimrod, great-grandson of Noah, a strong and daring man who makes himself a tyrant. He tells the people that their happiness comes from their own courage and not from God. If God wants to drown the world again, Nimrod will build a tower too high for the water. And he will take revenge for the ancestors who drowned.", cites: ["josephus-antiquities|1.4.2"], matters: "The builders have a motive that anyone can understand: they are afraid of another flood. Josephus, who had lived under Roman emperors, also shows how a fearful people gets a tyrant.", more: { about: "how Nimrod came into the story", genesis: "“And the beginning of his kingdom was Babel.” That is in chapter 10. The story of the tower, in chapter 11, never names him.", telling: ["Genesis says that Nimrod was “a mighty hunter before the LORD,” and that his kingdom began with Babel. It says nothing bad about him. Later readers put the two chapters together. If he ruled Babel, they thought, then he must have built the tower.", "His name helped. In Hebrew it sounds like a word for rebelling. The Talmud says that he “caused the entire world to rebel,” and told the people to build the tower. In Jewish, Christian and Muslim books he became the first tyrant. In some he also throws young Abraham into a furnace. None of that is in Genesis."], cites: ["gen|Gen 10:8-10", "talmud-bavli|Pesachim 94b", "genesis-rabbah|38:13"] } }
+      - { voice: christian, teller: christian, title: The other way up, text: "Augustine asks what the builders thought they could do to God. No tower could hurt him, however high it was. Their real mistake was pride. “The safe and true way to heaven is made by humility,” he writes. It lifts the heart to God, and not against him. He calls Nimrod the tower’s founder and a hunter “against” the LORD.", cites: ["augustine-city-of-god|16.4"], matters: "This became the usual Christian reading: the tower stands for pride. It is still the first thing that many people think of when they hear the name Babel." }
+      - { voice: jewish, teller: rabbis, title: Three groups with three plans, text: "The Talmud asks what the sin was. One school says that the builders wanted to chop the sky open with axes, so that its water would run out. Teachers in the land of Israel laughed at this: then why build in a valley? Another rabbi says that there were three groups. One wanted to live up there, one to worship idols, and one to make war.", cites: ["talmud-bavli|Sanhedrin 109a:4-5"], matters: "The rabbis saw that Genesis does not name the sin. They offered several answers, and kept them all side by side.", more: { about: "the idol with a sword", genesis: "“Let us make us a name.” The builders do not mention God.", telling: ["Genesis Rabbah, a collection of the rabbis’ comments on Genesis, has the builders complain. Why should God keep the heavens for himself and give us the earth? They plan to set an idol on top of the tower with a sword in its hand, so that it will seem to be fighting him.", "The same book says openly that the Bible explains what the people of the flood did, and does not explain what the people of the tower did."], cites: ["genesis-rabbah|38:6"] } }
+      - { voice: islamic, teller: muslim-writers, title: Eagles first and then a tower, works: [al-tabari-history], text: "Al-Tabari, a historian in Baghdad in about 915 CE, reports an older tale about Nimrod. He wants to see the God of Abraham. He raises young eagles, ties them to a chest, sits in it, and holds up meat so that they fly after it. He rises until he is frightened, and comes down. After that he builds the tower.", cites: ["tabari|Vol. 2, pp. 107–108"], matters: "Here the tower comes after Abraham, as part of his quarrel with a cruel king. It is one more way in which a man who calls himself a god tries to reach the real one." }
+      - { voice: scholars, teller: scholars, title: Is anything wrong yet?, text: "Most readers hear pride in “its top in heaven.” But the Bible also says that ordinary cities in Canaan were “fortified up to heaven,” and it only means very high. The Bible scholar Theodore Hiebert says that the builders’ real wish is in their last words. They do not want to be scattered. They want to stay one people in one place.", cites: ["gen|Gen 11:4", "deut|Deut 1:28", "wikipedia|Tower of Babel"], matters: "If he is right, the story is not about pride. It is about people who want to be all alike, and a God who wants a world that is full and varied.", more: { about: "the case for pride", genesis: "“Let us make us a name.” In the next chapter God says to Abraham, “I will bless thee, and make thy name great.”", telling: ["Other scholars disagree with Hiebert. They point to the name. In the next chapter God promises to make Abraham’s name great. The builders try to do for themselves what God gives to Abraham.", "There are also other places where the Bible mocks Babylon for wanting to rise too high. In the Book of Isaiah its king says in his heart, “I will ascend into heaven,” and is thrown down. Jeremiah warns the city, “though Babylon should mount up to heaven.” Readers in Israel who knew those lines may have heard the tower in the same way."], cites: ["gen|Gen 12:2", "isa|Isa 14:13-15", "jer|Jer 51:53"] } }
+    brief:
+      - { teller: quran, text: "In the Qur’an Pharaoh gives the reason for his own tower, in Egypt. He wants to look at the God of Moses.", cites: ["quran|Q 40:36-37"] }
+  - title: God comes down to look
+    text: "“And the LORD came down to see the city and the tower.” The people are building up to heaven, and God has to come down to see it. He says that they are one people with one language, and that this is only the beginning. From now on nothing that they plan will be impossible for them. Then he says: “Come, let us go down, and there confound their language.”"
+    place: babylon
+    where: "God comes down to the city and the tower in Shinar, which is southern Iraq."
+    cites: ["gen|Gen 11:5-7"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: “We descended with him”, works: [jubilees], text: "Who is “us”? In Jubilees, a Jewish book of about 150 BCE, an angel is telling the whole story to Moses. God speaks to his angels, and they go down together. “And the Lord descended, and we descended with him to see the city and the tower.” God’s reason is given too. When they are divided into nations, they will no longer share one plan.", cites: ["jubilees|10:22-26"], matters: "It explains a puzzling word. God is not talking to other gods. He is talking to his servants, and one of them is telling us what happened." }
+      - { voice: jewish, teller: rabbis, title: A judge must see for himself, text: "Why would God need to come down in order to see? He did not need to, says Rashi. The Bible puts it like this to teach judges a rule: do not find anyone guilty until you have looked and understood. In Genesis Rabbah God even gives the builders a chance to be sorry. They say no.", cites: ["rashi|Genesis 11:5", "genesis-rabbah|38:9"], matters: "The rabbis were troubled by a God who has to come and look, and by a punishment without a trial. This answers both.", more: { about: "the word they read as “no”", genesis: "“And now nothing will be withholden from them, which they purpose to do.”", telling: ["In Hebrew this sentence has the word ve’atah (וְעַתָּה), “and now.” In other places in the Torah “and now” comes before a call to turn back to God. So one rabbi heard an offer in it. The next word is lo (לֹא), “no” or “not.” He took that as the builders’ answer.", "The rabbis often read this way. They take the words of the text one at a time and hear a conversation in them. They did not think that this was the plain meaning."], cites: ["genesis-rabbah|38:9", "deut|Deut 10:12"] } }
+      - { voice: scholars, teller: scholars, title: Is God afraid?, text: "The line can sound as if God feels threatened: “nothing will be withholden from them.” Something like it comes at the end of the Eden story. There God says that the man has become “as one of us,” and must not also eat from the tree of life. Many scholars give both stories to the same writer.", cites: ["gen|Gen 11:6", "gen|Gen 3:22", friedman-1987], matters: "In both stories people reach for more, and God sets a limit. The writer does not explain whether the limit protects God or protects them.", more: { about: "who “us” may be", genesis: "“Come, let us go down.” The same plural is in the first chapter: “Let us make man in our image.”", telling: ["In the ancient Near East people pictured the chief god as a king with a court around him. The Bible has traces of the same picture. In the Book of Job “the sons of God” come and stand before the LORD. Many scholars think that “us” means this heavenly court.", "Christians have often heard the Trinity in it: God as Father, Son and Holy Spirit. Augustine allows that, but in this story he prefers angels.", "The writer may also have liked the echo. The builders say “Come, let us” twice. Then God says it too."], cites: ["gen|Gen 1:26", "job|Job 1:6", "augustine-city-of-god|16.6", "gen|Gen 11:3-4"] } }
+    brief:
+      - { teller: neighbors, text: "The kings of Babylon write the opposite. Their god Marduk is pleased with the tower, and they ask him to live in it with joy.", cites: ["etemenanki-inscriptions|Nabopolassar"] }
+      - { teller: christian, text: "The New Testament does not tell this part. Augustine thinks that God is speaking to his angels here.", cites: ["augustine-city-of-god|16.6"] }
+      - { teller: quran, text: "The Qur’an has nothing like this. God does not come down to look at Pharaoh’s tower.", cites: ["quran|Q 40:36-37"] }
+      - { teller: muslim-writers, text: "Al-Tabari has no council in heaven. In his report God simply takes hold of the tower’s foundations.", cites: ["tabari|Vol. 2, pp. 107–108"] }
+  - title: Nobody understands
+    text: "God confuses their language, “that they may not understand one another’s speech.” That is all he does. No fire falls, and nobody is said to die. The story does not say that the tower was knocked down. People can no longer work together, and they stop building the city. “So the LORD scattered them abroad from thence upon the face of all the earth.” What they were afraid of has happened."
+    place: babylon
+    where: "The unfinished city. From here people go off in every direction."
+    cites: ["gen|Gen 11:7-8"]
+    accounts:
+      - { voice: jewish, teller: early-jewish, title: Bring me bricks, works: [pseudo-philo], text: "Pseudo-Philo is the name now given to an unknown Jewish writer of about 100 CE. He shows how the work broke down. The builders asked their helpers for bricks, and were brought water. They asked for water, and got straw. God changed more than their speech. He “changed their likeness” as well, so that a man no longer knew his own brother.", cites: ["pseudo-philo|7:1-5"], matters: "Losing a language here means losing your family. It is told as a sad thing, and not as a joke." }
+      - { voice: christian, teller: christian, title: Everyone hears their own language, text: "Acts, in the New Testament, tells of a day in Jerusalem soon after Jesus died. His followers are together when a sound comes like a strong wind. They begin to speak in other languages. A crowd of Jews from many countries gathers, and each one hears “in our own native language.” Some are amazed. Others say that the speakers are drunk.", cites: ["acts|Acts 2:1-13"], matters: "Christians have long read this as Babel turned around. But the languages do not become one again. Everybody keeps their own, and understands.", more: { about: "the feast called Pentecost", genesis: "“That they may not understand one another’s speech.”", telling: ["The day was Shavuot, a Jewish feast fifty days after Passover. In Greek it was called Pentecost, “the fiftieth.” That is why Jews from so many countries were in Jerusalem. Christians celebrate Pentecost every year as the beginning of the church.", "Acts does not mention Babel. It gives a list of peoples, from Persia to Rome, and some readers think that the list is meant to recall the nations in Genesis 10. The link became common among later Christian writers. Many churches read the two passages together at Pentecost."], cites: ["acts|Acts 2:1-13", "gen|Gen 10:32"] } }
+      - { voice: jewish, teller: rabbis, title: An axe and a shovel, text: "In Genesis Rabbah one man says, “Give me an axe,” and is handed a shovel. He hits the other man and splits his head open. In Pirkei de-Rabbi Eliezer God goes down with seventy angels, and makes seventy languages for seventy nations. The people take up swords, and half of the world dies in the fighting.", cites: ["genesis-rabbah|38:10", "pirkei-de-rabbi-eliezer|24, seventy languages"], matters: "God only changed the words. The killing was what people did when they could not understand each other." }
+      - { voice: islamic, teller: quran, title: Languages are a sign, text: "The Qur’an does not say that languages began at a tower, and does not call them a punishment. It lists them among God’s signs, the things in the world that show who made it. One of these signs is “the creation of the heavens and the earth, and the difference of your languages and colours.”", cites: ["quran|Q 30:22"], matters: "In Genesis the many languages stop a plan. Here they are something to look at and to learn from.", more: { about: "why there are different nations", genesis: "In Genesis 11 people become many nations against their will.", telling: ["Another verse says why God made people into nations and tribes: “that ye may know one another.” The best among them, it goes on, are the ones who behave best.", "The Qur’an names Babel once. It says that two angels, Harut and Marut, taught magic there, and warned everyone who came that it was a test. There is no tower in that verse."], cites: ["quran|Q 49:13", "quran|Q 2:102"] } }
+      - { voice: islamic, teller: muslim-writers, title: One night in Babylon, works: [al-tabari-history], text: "Al-Tabari reports a saying of Ibn Abbas, a companion of Muhammad. People in Babylon had turned to idols under Nimrod. In the evening they all spoke Syriac. By morning God had confused their speech, and nobody could understand anyone. The families of Noah’s three sons now had 72 languages: 18 for Shem, 18 for Ham and 36 for Japheth.", cites: ["tabari|Vol. 2, p. 18"], matters: "Jews and Christians also counted about seventy languages, one for each nation in Genesis 10. The number shows how much the three religions borrowed from each other’s learning." }
+      - { voice: scholars, teller: scholars, title: A punishment or a plan?, text: "Is this a punishment at all? Hiebert says no. The text never calls it one and never says that God is angry. After the flood God told people to “replenish the earth,” which means to fill it. The builders stayed in one place. By scattering them God makes sure that it is filled, with many peoples and many ways to speak.", cites: ["gen|Gen 9:1", "gen|Gen 11:8", "wikipedia|Tower of Babel"], matters: "It changes what the story says about today. Either different languages are damage, or they are part of how the world was meant to be." }
+    brief:
+      - { teller: neighbors, text: "In the Sumerian spell it is Enki, the god of wisdom, who changes people’s speech. Whether he turns one language into many, or many into one, is still disputed.", cites: ["enmerkar|lines 134–155"] }
+  - title: The name Babel
+    text: "“Therefore was the name of it called Babel,” says Genesis, because God confused everyone’s language there. In Hebrew, balal (בָּלַל) means to mix up, and it sounds like Bavel (בָּבֶל), the Hebrew name for Babylon. The people wanted to make themselves a name. This is the name that the place gets. Next comes a list of Shem’s descendants, and it ends with Abraham, who will leave this country."
+    place: babylon
+    where: "Babel is Babylon. From southern Iraq, Abraham’s family will set out for Haran in the north."
+    cites: ["gen|Gen 11:9", "gen|Gen 11:26-31"]
+    accounts:
+      - { voice: neighbors, teller: neighbors, title: Gate of the god, text: "The people of Babylon explained their city’s name differently. In Akkadian, their language, bab-ili means “gate of the god.” It was the place where heaven opened to the earth. The name may be even older than Akkadian, from a language now lost. In that case both explanations are guesses about an old word.", cites: [george-1992], matters: "Each side heard its own opinion in the name. To Babylon the city was the door to heaven. To the writer in Genesis it was a muddle." }
+      - { voice: jewish, teller: early-jewish, title: A wind knocks it down, works: [jubilees, josephus], text: "Genesis does not say what happened to the tower. Jubilees does. God sent a great wind that threw it to the ground, and people called the ruin “Overthrow.” Josephus quotes the Sibyl, a prophetess whose verses were read by Jews and Greeks. She too says that storms blew it over, and that this is how Babylon got its name.", cites: ["jubilees|10:22-26", "josephus-antiquities|1.4.3"], matters: "Most people today picture the tower falling. That picture comes from books like these, and not from Genesis." }
+      - { voice: jewish, teller: rabbis, title: How great is peace, text: "The people of the flood were drowned, and the people of the tower were only scattered. Yet the builders had wanted to fight God himself. Why were they let off more lightly? Rashi answers that the people of the flood robbed and fought each other. The builders loved each other. From this you learn, he says, “how great is peace.”", cites: ["rashi|Genesis 11:9", "genesis-rabbah|38:6"], matters: "It is a surprising lesson to find here. Even people who are completely wrong are better off if they care for one another.", more: { about: "the piece that was still standing", genesis: "“And they left off to build the city.” The tower is not mentioned in that verse.", telling: ["A rabbi in the Talmud says that the top third of the tower was burned and the bottom third sank into the ground. The middle third was still there. Anyone who goes near it forgets what he has learned.", "Many of the rabbis of the Talmud lived in Babylonia, and there were large ruins around them. The Talmud also mentions the town of Borsippa, close to Babylon. It had a tower of its own, and part of it is still standing. For centuries travelers were told that this was the Tower of Babel."], cites: ["talmud-bavli|Sanhedrin 109a:7", "genesis-rabbah|38:11", george-2007] } }
+      - { voice: islamic, teller: muslim-writers, title: Is this verse about the tower?, works: [al-tabari-history], text: "The Qur’an says of some unnamed plotters that God “struck at the foundations of their building, and then the roof fell down upon them.” Al-Tabari’s sources say that this was Nimrod’s tower. People were so frightened that they began to speak in 73 languages. Ibn Kathir, 400 years later, reports that view but prefers another. The verse is a comparison, for anyone who plots against God.", cites: ["quran|Q 16:26", "tabari|Vol. 2, pp. 107–108", "ibn-kathir|on Q 16:26"], matters: "It shows how the story of Babel came into Islam. It is not in the Qur’an, but readers who knew it found a place for it there." }
+      - { voice: scholars, teller: scholars, title: A story told against Babylon, text: "In ancient Hebrew writing Babel is not a made-up place. It is the ordinary word for Babylon, the city that burned Jerusalem and took its people away in 586 BCE. A story in which that city is an unfinished mistake, with a silly name, would have pleased the people it had conquered. Scholars do not know if the story was written before or after that.", cites: ["gen|Gen 11:9", "2kgs|2 Kgs 25:8-11", george-2007], matters: "It is a story about all of humanity. It may also be a small nation laughing at the greatest city in the world.", more: { about: "what comes next in Genesis", genesis: "“And Haran died in the presence of his father Terah in the land of his nativity, in Ur of the Chaldees.” Ur was another great city of southern Iraq.", telling: ["The first eleven chapters of Genesis are about the whole world. After the tower they narrow to one family. A man named Terah leaves Ur, a city in the same region, with his son Abraham.", "In chapter 12 God tells Abraham to leave his land, and says that all the families of the earth will be blessed through him. Many scholars think that the two stories were put side by side on purpose. The families of the earth have just been scattered, and here is the plan for them."], cites: ["gen|Gen 11:28-31", "gen|Gen 12:1-3"] } }
+    brief:
+      - { teller: christian, text: "In Revelation, the last book of the New Testament, “Babylon” is a wicked city whose sins “have reached to the sky.” Most scholars think that it means Rome.", cites: ["revelation|Rev 18:2-5"] }
+      - { teller: quran, text: "The Qur’an says that Pharaoh’s plan “ended but in ruin.” It does not explain the name Babel.", cites: ["quran|Q 40:36-37"] }
+retellings:
+  - voice: jewish
+    title: The generation that was divided
+    same: "The city, the tower, one language, and God who mixes it up."
+    different: "Jewish writers add what Genesis leaves out: a leader, Nimrod, and a sin, which is war against God, idols, or caring more for bricks than for people. Some bring in young Abraham, who refuses to help. The Mishnah, the first law book of the rabbis, says that the builders have no share in the world to come."
+    cites: ["josephus-antiquities|1.4.2", "pirkei-de-rabbi-eliezer|24, the bricks", "pseudo-philo|6:3-5", "mishnah|Sanhedrin 10:3"]
+  - voice: christian
+    title: Pride, and Pentecost
+    same: "The story is the one in Genesis."
+    different: "For Augustine the tower is a picture of human pride. Christians also set it beside the story of Pentecost in Acts, when people from many lands understood the followers of Jesus, each in their own language."
+    cites: ["augustine-city-of-god|16.4", "acts|Acts 2:1-13"]
+  - voice: islamic
+    title: Another king and another tower
+    same: "Baked clay, a tall tower, and a ruler who wants to look at God."
+    different: "The Qur’an does not tell this story. Its tower is ordered by Pharaoh in Egypt. It calls the many languages a sign of God. Later Muslim historians told of Nimrod’s tower at Babel, and said that people’s speech was confused when it fell."
+    cites: ["quran|Q 28:38", "quran|Q 30:22", "tabari|Vol. 2, pp. 107–108"]
+  - voice: neighbors
+    from: Sumer and Babylon
+    title: A tower to be proud of
+    same: "A tower with its top in heaven, made of baked brick and tar, in the city of Babylon."
+    different: "For its kings the tower was a duty to their god, and a great success. They do not say that any god was angry about it. A Sumerian poem speaks of one language for all lands, but it has no tower that causes a change."
+    cites: ["etemenanki-inscriptions|Nabopolassar", "enmerkar|lines 134–155"]
+  - voice: scholars
+    title: A story about a real city
+    same: "Scholars study the same nine verses."
+    different: "They connect the tower with Etemenanki, the temple tower of Babylon. They disagree on whether the story condemns pride, or explains why the world has so many peoples and languages."
+    cites: [george-2007, "wikipedia|Tower of Babel"]
+compare:
+  texts:
+    - { voice: torah, name: Genesis }
+    - { voice: neighbors, from: Babylon, name: The kings of Babylon }
+    - { voice: jewish, name: Josephus }
+    - { voice: islamic, name: Al-Tabari }
+  rows:
+    - label: Who builds it
+      cells:
+        - { text: "Everyone on earth. No leader is named.", cites: ["gen|Gen 11:1-4"] }
+        - { text: "Two kings, with workers from every land they ruled.", cites: ["etemenanki-inscriptions|Nebuchadnezzar"] }
+        - { text: "Nimrod, a tyrant, and the people who follow him.", cites: ["josephus-antiquities|1.4.2"] }
+        - { text: "Nimrod, the king who fought with Abraham.", cites: ["tabari|Vol. 2, pp. 107–108"] }
+    - label: Why
+      cells:
+        - { text: "To make a name, and not to be scattered.", cites: ["gen|Gen 11:4"] }
+        - { text: "Because the god Marduk commanded it.", cites: ["etemenanki-inscriptions|Nabopolassar"] }
+        - { text: "To be safe from another flood, and to take revenge on God.", cites: ["josephus-antiquities|1.4.2"] }
+        - { text: "To reach the God of Abraham.", cites: ["tabari|Vol. 2, pp. 107–108"] }
+    - label: What God or the god does
+      cells:
+        - { text: "He comes down, looks, and confuses their language.", cites: ["gen|Gen 11:5-8"] }
+        - { text: "Marduk is asked to live in the tower with joy.", cites: ["etemenanki-inscriptions|Nabopolassar"] }
+        - { text: "He gives them different languages. He does not destroy them.", cites: ["josephus-antiquities|1.4.3"] }
+        - { text: "He takes hold of the foundations, and the tower falls.", cites: ["tabari|Vol. 2, pp. 107–108"] }
+    - label: What the first language was
+      cells:
+        - { text: "It does not say.", cites: ["gen|Gen 11:1"] }
+        - { text: "They do not mention it.", cites: ["etemenanki-inscriptions|Nebuchadnezzar"] }
+        - { text: "He does not say. The place is named in Hebrew.", cites: ["josephus-antiquities|1.4.3"] }
+        - { text: "Syriac.", cites: ["tabari|Vol. 2, p. 18"] }
+    - label: What happens to the tower
+      cells:
+        - { text: "It does not say. They stop building the city.", cites: ["gen|Gen 11:8"] }
+        - { text: "It is finished. It decays later, and the rubble is cleared away.", cites: [george-2007] }
+        - { text: "The Sibyl, whom he quotes, says that a storm blew it over.", cites: ["josephus-antiquities|1.4.3"] }
+        - { text: "It collapses.", cites: ["tabari|Vol. 2, pp. 107–108"] }
+fuller:
+  teller: early-jewish
+  voice: jewish
+  title: The twelve who would not make bricks
+  intro: "An unknown Jewish writer of about 100 CE, now called Pseudo-Philo, retold the Bible from Adam to King Saul. His story of the tower has a hero, and Genesis has none. The hero is Abraham, or Abram, as he is still called here."
+  parts:
+    - { title: The fear, text: "The people live together on a plain in Babylon. They are afraid of the future. One day we will be scattered, they say, and in the end we will fight each other. So let us build a tower that reaches heaven, and make ourselves a great name.", cites: ["pseudo-philo|6:1-2"] }
+    - { title: A name on every brick, text: "Everyone is to write his own name on a brick and bake it in the fire. Twelve men will not do it. Among them are Abram, his brother Nahor, and Lot. They are dragged before the leaders. “One Lord know we, and him do we worship,” they say. The leaders answer that whoever will not give a brick will be burned with the bricks.", cites: ["pseudo-philo|6:3-5"] }
+    - { title: The way out, text: "The chief leader, Joktan, secretly believes in the same God. He asks for seven days, and shuts the twelve in his house. At night he offers them an escape to the mountains, with food and guards. Eleven thank him and go. Abram says nothing. Then he explains that he will not run. If he has done some wrong and must burn, “the will of God be done.”", cites: ["pseudo-philo|6:6-11"] }
+    - { title: The furnace, text: "The people find only Abram in the house. They build a furnace, and he is put in with the bricks. God sends an earthquake. Fire bursts out of the furnace and kills 83,500 people who are standing around it. Abram is not hurt at all. He walks out, and goes to the hills to find the other eleven.", cites: ["pseudo-philo|6:16-18"] }
+    - { title: The tower after all, text: "Even now the people do not change their minds. They begin a city and a tower that “shall never be removed.” God divides their speech and changes their faces. When a builder asks for bricks, he is brought water. God scatters them, and says that he has chosen his servant Abram and will lead him to another land.", cites: ["pseudo-philo|7:1-5"] }
+  versions:
+    - { when: "About 400–500 CE", name: "Genesis Rabbah", text: "Nimrod throws Abraham into a furnace for refusing to worship fire. The tower is not part of that story.", cites: ["genesis-rabbah|38:13"] }
+    - { when: "About 610–632 CE", name: "The Qur’an", text: "Abraham breaks the idols of his people and is thrown into a fire, which God makes cool. No tower is mentioned.", cites: ["quran|Q 21:57-69"] }
+    - { when: "About the 700s CE", name: "Pirkei de-Rabbi Eliezer", text: "Abraham walks past the tower and curses it. No furnace is mentioned there.", cites: ["pirkei-de-rabbi-eliezer|24, the bricks"] }
+debates:
+  - question: "What was wrong with building it?"
+    short: "Genesis does not say. Readers have been filling the gap for more than two thousand years."
+    sides:
+      - { voice: christian, teller: christian, title: "Pride", text: "Augustine says that they set themselves up against God. The tongue gives orders, he adds, so it was the tongue that was punished.", cites: ["augustine-city-of-god|16.4"] }
+      - { voice: jewish, teller: rabbis, title: "War with heaven, or cruelty", text: "In the Talmud some builders want to fight God, and others want to worship idols. In a later Jewish book they weep for a broken brick and not for a dead man.", cites: ["talmud-bavli|Sanhedrin 109a:5", "pirkei-de-rabbi-eliezer|24, the bricks"] }
+      - { voice: scholars, teller: scholars, title: "Perhaps nothing", text: "Theodore Hiebert finds no crime and no anger in the text. The builders want everyone to stay together and alike. God wants the earth filled. He changes their plan, and does not punish them.", cites: ["wikipedia|Tower of Babel", "gen|Gen 9:1"] }
+      - { voice: scholars, teller: scholars, title: "Yes, there is a fault", text: "Others answer that “let us make us a name” is meant to sound bad. God gives Abraham a great name in the very next chapter, as a gift.", cites: ["gen|Gen 11:4", "gen|Gen 12:2"] }
+  - question: "Was it the real tower in Babylon?"
+    short: "Most scholars think that the real tower inspired the story. That does not make the story a report about it."
+    sides:
+      - { voice: scholars, teller: scholars, title: "Probably", text: "The city, the baked brick, the tar and the top in heaven all fit the temple tower of Babylon. It also lay in ruins for a long time after 689 BCE, which would explain why the tower in the story is not finished.", cites: [george-2007, "etemenanki-inscriptions|Nabopolassar"] }
+      - { voice: scholars, teller: scholars, title: "Not certainly", text: "Babylonia had many such towers, in several cities. Andrew George notes that at least one scholar, Christoph Uehlinger, has argued against the usual link.", cites: [george-2007] }
+      - { voice: jewish, teller: rabbis, title: "It was still there", text: "Rabbis who lived in Babylonia thought that part of the tower was standing in their own time. They may have been looking at another ruin.", cites: ["talmud-bavli|Sanhedrin 109a:7"] }
+  - question: "Did Sumer tell the same story first?"
+    short: "It had a text about one language for all. What that text means is not settled."
+    sides:
+      - { voice: scholars, teller: scholars, title: "Yes, in part", text: "Edward Greenstein reads the poem about King Enmerkar as looking back. People once had one language, and the god Enki put an end to it. That is a story about where languages come from, without a tower.", cites: ["greenstein-2020|The Tower of Babel", "enmerkar|lines 134–155"] }
+      - { voice: scholars, teller: scholars, title: "It may say the opposite", text: "Herman Vanstiphout reads it as looking ahead. One day everyone will speak one language, and it will be Sumerian. Then it is a boast by a powerful king, and hardly a parallel to Babel.", cites: ["vanstiphout-2003|the spell of Nudimmud"] }
+remember:
+  - "Genesis never says what the builders did wrong, or that the tower fell. Later books supply both."
+  - "Babel is the Hebrew name of Babylon, a real city with a real temple tower of brick and tar."
+  - "In Genesis the many languages end a plan. In the Qur’an they are a sign of God, and in Acts people understand each other without giving them up."
+check:
+  - { q: "What two reasons do the builders give?", a: "They want to make a name for themselves, and they do not want to be scattered over the earth." }
+  - { q: "Does Genesis say that Nimrod built the tower?", a: "No. It says that Babel was the beginning of his kingdom. Josephus and other later writers made him the builder." }
+  - { q: "What did the name Babylon mean to its own people?", a: "“Gate of the god.” Genesis connects it with a Hebrew word for mixing up." }
+next: "One family sets out from this country. God tells Abraham to leave his home, and promises to make his name great."

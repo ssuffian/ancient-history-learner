@@ -195,6 +195,8 @@ const SHORT: Record<string, string> = {
   "enuma-elish": "Enuma Elish,", adapa: "Adapa,", "enki-ninhursag": "Enki and Ninhursag,", "dumuzid-enkimdu": "Dumuzid and Enkimdu,",
   "life-of-adam-and-eve": "Life of Adam and Eve,", "targum-jonathan": "Targum Jonathan,", "alphabet-of-ben-sira": "Alphabet of Ben Sira,",
   "origen-first-principles": "Origen, On First Principles", "wheatley-1773": "Phillis Wheatley,", "lds-race-priesthood": "Church of Jesus Christ of Latter-day Saints,",
+  "philo-abraham": "Philo, On Abraham", "philo-confusion": "Philo, On the Confusion of Tongues", enmerkar: "Enmerkar and the Lord of Aratta,", "etemenanki-inscriptions": "Building records of Babylon’s tower,",
+  "ovid-metamorphoses": "Ovid, Metamorphoses", "airburst-retraction-2025": "Scientific Reports, retraction of 2025,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

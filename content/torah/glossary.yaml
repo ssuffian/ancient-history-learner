@@ -325,3 +325,11 @@
 - { term: "Dilmun", match: ["Dilmun"], text: "A trading land in the Persian Gulf, around today’s Bahrain. In a Sumerian poem nobody there is sick or old." }
 - { term: "Iblis", match: ["Iblis"], text: "The name of the devil in the Qur’an. He is thrown out because he will not bow to Adam." }
 - { term: "Irenaeus", match: ["Irenaeus"], text: "A Christian bishop in Lyon, in what is now France, about 180 CE." }
+- { term: "Nimrod", match: ["Nimrod"], text: "A hunter and king in Genesis, whose kingdom begins at Babel. Later Jewish, Christian and Muslim books make him a tyrant who built the tower." }
+- { term: "Etemenanki", match: ["Etemenanki"], text: "The great stepped tower of Babylon, built of brick for the god Marduk. Most scholars think that it lies behind the story of the Tower of Babel." }
+- { term: "Enmerkar", match: ["Enmerkar"], text: "A king of the city of Uruk in Sumerian poems, which are among the oldest in the world." }
+- { term: "Philo", match: ["Philo of Alexandria"], text: "A Jewish thinker in Egypt, who lived at the same time as Jesus and explained the Bible in Greek." }
+- { term: "Pirkei de-Rabbi Eliezer", match: ["Pirkei de-Rabbi Eliezer"], text: "A Jewish book that retells the Bible’s stories with many additions, from about the 700s CE." }
+- { term: "Lut", match: ["Lut"], text: "The name of Lot in the Qur’an. There he is a prophet, sent to warn his town." }
+- { term: "Ezekiel", match: ["Ezekiel"], text: "A prophet who lived among the captives from Judah in Babylon, from about 593 BCE." }
+- { term: "Ovid", match: ["Ovid"], text: "A Roman poet, who retold Greek and Roman myths in a long poem of about 8 CE." }

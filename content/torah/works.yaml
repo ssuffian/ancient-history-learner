@@ -544,3 +544,40 @@
     - "A retelling of what happened to Adam and Eve after the garden. It survives in Greek, Latin and several other languages, copied by Christians."
     - "In it Adam and Eve stand in rivers to show that they are sorry, and the devil explains why he hates them."
   cites: ["life-of-adam-and-eve|Vita 1–8", "life-of-adam-and-eve|Vita 12–16"]
+- id: "enmerkar"
+  name: "Enmerkar and the Lord of Aratta"
+  who: "Sumer, in what is now southern Iraq"
+  when: "Copies from about 1800 BCE; the poem may be a few centuries older"
+  neighbor: "mesopotamians"
+  about:
+    - "A long poem in Sumerian, one of the oldest written languages in the world. King Enmerkar of the city of Uruk wants gold, silver and blue stone from Aratta, a rich land behind seven mountain ranges. A messenger runs back and forth with threats and riddles."
+    - "In one of the messages is a spell about a day when the whole world speaks to one god in one language. Scholars disagree on whether it looks back to a lost age or ahead to a new one."
+    - "In the end the messages become too long to remember. So the king invents writing on clay."
+  cites: ["enmerkar|lines 134–155", "vanstiphout-2003|the spell of Nudimmud"]
+- id: "etemenanki-records"
+  name: "Building records of Babylon’s tower"
+  who: "Nabopolassar and Nebuchadnezzar, kings of Babylon"
+  when: "About 625–562 BCE"
+  neighbor: "mesopotamians"
+  about:
+    - "When a king of Babylon repaired a temple, he had the work described on clay and buried in the building. Later kings, and the god, were meant to read it."
+    - "Several of these texts are about Etemenanki, the great stepped tower beside the temple of the god Marduk. The father began the repair and the son finished it."
+    - "They praise the king and leave out what went wrong. But they show how such a tower was built, and what it was for."
+  cites: ["etemenanki-inscriptions|Nabopolassar", "etemenanki-inscriptions|Nebuchadnezzar", "george-2007|the tower’s history"]
+- id: "philo"
+  name: "The books of Philo of Alexandria"
+  who: "Philo, a Jewish thinker in Egypt"
+  when: "About 10–50 CE"
+  about:
+    - "Philo came from a rich Jewish family in Alexandria, the great Greek city of Egypt. He lived at the same time as Jesus. He wrote in Greek, and knew the Bible in its Greek translation."
+    - "He explains the stories of Genesis one after another. Often he says that they are about the soul: a journey is the mind learning, and a tower is an unsound idea."
+    - "Christians copied his books and kept them. The rabbis do not mention him."
+  cites: ["philo-abraham|133-135", "philo-confusion|2-6"]
+- id: "ovid"
+  name: "Ovid’s Metamorphoses"
+  who: "Ovid, a Roman poet"
+  when: "About 8 CE"
+  about:
+    - "A long poem in Latin that retells some 250 Greek and Roman myths. The title means “changes of shape.” In each story somebody is changed into something else, such as a tree, a bird or a stone."
+    - "Ovid says that the story of the old couple Baucis and Philemon comes from Phrygia, now part of Turkey. Nobody has found it in an older book."
+  cites: ["ovid-metamorphoses|8.626-724"]

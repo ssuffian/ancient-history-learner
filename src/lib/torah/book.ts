@@ -2,10 +2,13 @@ import { NEW_TESTAMENT, type Cite } from "./cite";
 import type { Voice } from "./schema";
 
 /** The book a story is told in: "Exodus 1–15" is in Exodus. */
-/** Is the story one of the Torah’s own? `later` is Joshua to 70 CE, and `after` is what came after the Bible. */
+/** Is the story one of the Torah’s own? `later` is Joshua to 70 CE, and `after` is after 70 CE. */
 export const inTorah = (story: { group: string }) => story.group !== "later" && story.group !== "after";
 /** What a story’s own text is called. */
 export const textOf = (story: { group: string }) => (story.group === "later" ? "Bible" : story.group === "after" ? "main story" : "Torah");
+
+/** The heading over the date that a story's own texts give. */
+export const ownCount = (story: { group: string }) => (story.group === "after" ? "By its first tellers’ count" : `By the ${textOf(story)}’s own count`);
 
 export const bookOf = (story: { reference: string }) => story.reference.replace(/ [\d–:-]+$/, "");
 

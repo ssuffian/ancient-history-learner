@@ -1,0 +1,286 @@
+id: muhammads-call
+title: Muhammad’s Call
+order: 200
+group: after
+status: ready
+reference: Ibn Ishaq’s Life of Muhammad
+line: "In a cave near Mecca, a merchant named Muhammad hears the first words of the Qur’an. His town turns against him, and he leaves for Medina."
+who:
+  - { name: Muhammad, role: "A merchant of Mecca, a town in western Arabia. Muslims hold him to be the last prophet of God." }
+  - { name: Khadija, role: "His wife, a merchant with her own business. She is the first to believe him." }
+  - { name: Waraqa, role: "Khadija’s cousin, an old blind man who had become a Christian." }
+  - { name: Gabriel, role: "The angel who brings God’s words. Muslims call him Jibril." }
+  - { name: Abu Talib, role: "Muhammad’s uncle, who raised him and protects him in Mecca." }
+  - { name: Ali, role: "Abu Talib’s young son, who grows up in Muhammad’s house." }
+  - { name: Abu Bakr, role: "A merchant of Mecca and Muhammad’s close friend." }
+  - { person: moses, name: Moses, role: "The prophet who led Israel out of Egypt, long before. Muslims honor him as a prophet too. Waraqa says that Muhammad’s visitor is the one who came to Moses." }
+  - { person: abraham, name: Abraham, role: "The ancestor that Jews, Christians and Muslims all honor. The Qur’an names him among those to whom God gave the same religion." }
+places: [mecca, hira, thawr, medina, jerusalem]
+torahTime:
+  label: From a night in the month of Ramadan to the move to Medina, ten or thirteen years later
+  basis: stated
+  text: "The first tellers give months and weekdays, and count in years of Muhammad’s life. Ibn Ishaq says that the first words came in the month of Ramadan, and that Muhammad reached the edge of Medina on a Monday, the 12th of the month Rabi al-Awwal. Reports that al-Tabari collected say that he stayed in Mecca for ten years after the first words, or thirteen, or fifteen. Muslims later began to count their years from the move."
+  cites: ["ibn-ishaq|pp. 111–112", "ibn-ishaq|p. 227", "tabari|vol. 6, pp. 153–156", crone-2008]
+history:
+  status: debated
+  label: About 610–622 CE
+  text: "Historians do not doubt that Muhammad lived, and that he preached in Arabia in these years. A Christian priest named Thomas, in what is now southeastern Turkey, named him in a chronicle about 640, eight years after his death. The move to Medina is normally dated to 622. But apart from the Qur’an, no writing from Mecca or Medina in his lifetime has come down to us. The details rest on Muslim books that were written four or five generations later."
+  cites: [crone-2008, "hoyland-1997|p. 120", "goerke-2012|p. 3"]
+written:
+  label: The Qur’an in Muhammad’s time. The full life about 750–830 CE, from older reports
+  short: "The Qur’an itself tells no life story. The oldest full life of Muhammad is by Ibn Ishaq, a scholar born in Medina, who died about 767. We have it as it was edited by Ibn Hisham, who died about 833. So the book in our hands was finished about two hundred years after Muhammad."
+  settings:
+    - { voice: islamic, title: "Passed on by name, from teacher to student", text: "Muslim scholars did not see this as a gap. Each report comes with the names of the people who passed it on. The story of the cave is told from Aisha, Muhammad’s wife, to her nephew Urwa, to a scholar named al-Zuhri, and so on. Al-Bukhari, who put together the best-known collection of such reports in the 800s, gives the chain of names before each one.", cites: ["bukhari|3", "tabari|vol. 6, pp. 67–76"] }
+    - { voice: scholars, title: "In Medina and Baghdad, four or five generations later", text: "Ibn Ishaq was born in Medina about 704 and died in Baghdad about 767. Patricia Crone, a historian, notes that the Muslim books about Muhammad begin only between 750 and 800. By then the tellers also had arguments of their own, about belief and about who should have led. Al-Tabari’s translator sees such an argument behind the reports that Abu Bakr believed first.", cites: ["ibn-ishaq|p. xiii", crone-2008, "watt-1988|p. xli"] }
+    - { voice: scholars, title: "Edited again, before about 833", text: "Ibn Hisham says what he did to Ibn Ishaq’s book. He left out parts that did not mention Muhammad, poems he doubted, “things which it is disgraceful to discuss,” and things that would upset some people. Other writers, such as al-Tabari, copied from Ibn Ishaq too, and they keep some of what he cut.", cites: ["ibn-ishaq|p. 691", "ibn-ishaq|p. xvii"] }
+  clues:
+    - { title: Chains of names, text: "Scholars compare the versions of one report that came down through different students. Where the versions agree, the report is older than those students. Andreas Görke, Harald Motzki and Gregor Schoeler use this to trace some reports back to Urwa, Aisha’s nephew, about the year 700. Stephen Shoemaker, another historian, answers that such reports can be traced only to al-Zuhri, a scholar of the next generation.", cites: ["goerke-2012|p. 3", "goerke-2012|pp. 28–29"] }
+    - { title: Versions that do not agree, text: "Al-Tabari, who wrote about 915, often sets several reports of one event side by side and does not choose. He has three answers to the question of who believed first, and three for how many years Muhammad stayed in Mecca.", cites: ["tabari|vol. 6, pp. 80–87", "tabari|vol. 6, pp. 153–156"] }
+    - { title: A document that later writers would not have invented, text: "The agreement of Medina calls the town by its old name, Yathrib, and counts Jews in one community with the believers. That troubled later Muslim scholars, and some left the document out of their books. Patricia Crone, a historian who doubted much of the tradition, saw good reasons to accept the document as broadly real.", cites: ["ibn-ishaq|pp. 231–233", crone-2008, "wikipedia|Constitution of Medina"] }
+  caution: "Nobody has Ibn Ishaq’s book as he wrote it. Nobody has dug in Mecca or Medina to test the story. How much of it is memory and how much grew later is still argued, and may never be settled."
+meanwhile: []
+timeline:
+  line: "The story covers about twelve years, from about 610 to 622 CE. The Qur’an comes from those years and the ten that followed. The books that tell the whole life were written between about 750 and 920."
+  band: { from: 750, to: 833, label: Ibn Ishaq’s Life of Muhammad is written and edited }
+  set:
+    - { title: "From the cave to Medina", from: 610, to: 622, when: "About 610–622 CE", voice: islamic, text: "Historians’ years for the same events. The Muslim calendar begins with the year of the move, 622.", cites: [crone-2008, "watt-1988|pp. xliv–xlvi"] }
+  written:
+    - { title: "The Qur’an", from: 610, to: 632, when: "About 610–632 CE", voice: islamic, text: "Muslims hold that it came to Muhammad piece by piece over these years. It was gathered into one book after he died. A report in al-Bukhari’s collection says that Uthman, the third leader after him, had copies made and sent to every province.", cites: ["quran|Q 17:106", "bukhari|4987"] }
+    - { title: "Ibn Ishaq and his editor Ibn Hisham", from: 750, to: 833, when: "About 750–833 CE", voice: islamic, guess: true, text: "The oldest full life of Muhammad that we have.", cites: ["ibn-ishaq|p. xiii", "ibn-ishaq|p. xvii"] }
+    - { title: "Al-Bukhari’s collection", from: 840, to: 870, when: "The middle of the 800s CE", voice: islamic, guess: true, text: "The best-known collection of short reports about what Muhammad said and did. Each one opens with the names of the people who passed it on.", cites: ["bukhari|3"] }
+cast:
+  - id: tabari
+    voice: islamic
+    name: "Al-Tabari"
+    when: "About 915 CE"
+    line: "A Muslim scholar in Baghdad who wrote a history of the world down to 915. He copied the reports he found, with the names of those who told them, and often gives several versions of one event."
+    entries:
+      - { title: "The History of Prophets and Kings", from: 900, to: 915, when: "About 915 CE", text: "He keeps parts of Ibn Ishaq’s book that the editor Ibn Hisham left out.", cites: ["tabari|vol. 6, pp. 67–76"] }
+  - id: shia
+    voice: islamic
+    name: "Shia writers"
+    when: "From the 700s CE until now"
+    line: "Shia Muslims are the second largest branch of Islam. They hold that Muhammad named his cousin Ali to lead after him. They doubt some reports that Sunni Muslims, the largest branch, accept."
+    entries:
+      - { title: "WikiShia", from: 2014, to: 2024, when: "Today", text: "An online encyclopedia that explains Shia Islam from the inside. It sums up the older Shia books, and names them.", cites: ["wikishia|Bi'tha"] }
+  - id: christians
+    voice: christian
+    name: "Christian writers of the time"
+    when: "About 634–740 CE"
+    line: "Christians in Syria, Armenia and North Africa, who saw Arab armies arrive. They are the first people outside Arabia to mention Muhammad. They wrote as frightened neighbors, and they knew little of Mecca."
+    entries:
+      - { title: "The Teaching of Jacob", from: 634, to: 640, when: "About 634 CE", guess: true, text: "A Greek book from North Africa. It quotes a letter about “a prophet” who has come with the Arabs.", cites: ["doctrina-jacobi|Abraham’s letter"] }
+      - { title: "Thomas the Presbyter", from: 640, to: 640, when: "About 640 CE", text: "A priest who seems to have lived near Mardin, in what is now southeastern Turkey. His chronicle is the first book outside Islam to give Muhammad’s name.", cites: ["hoyland-1997|p. 120"] }
+      - { title: "The Armenian history called Sebeos", from: 655, to: 665, when: "The 660s CE", guess: true, text: "The first telling by an outsider of what Muhammad taught. It is known by the name Sebeos.", cites: ["sebeos|chapter 30", crone-2008] }
+      - { title: "John of Damascus", from: 730, to: 740, when: "The 730s CE", guess: true, text: "A Christian who wrote in Greek about what he called the false beliefs of the Arabs.", cites: ["hoyland-1997|p. 486"] }
+  - id: jews
+    voice: jewish
+    name: "Jewish writers"
+    when: "About 640–1906 CE"
+    line: "No book by the Jews of Medina has come down to us. Jewish voices here are later: a vision written in the first years of Arab rule, a rabbi’s letter of the late 1100s, and a Jewish encyclopedia of 1906."
+    entries:
+      - { title: "The Secrets of Rabbi Simon", from: 640, to: 760, when: "Begun about 640 CE, finished after 750", guess: true, text: "A Jewish book of visions. Its oldest part seems to come from the years of the Arab conquests.", cites: ["hoyland-1997|p. 309"] }
+      - { title: "Maimonides, Letter to Yemen", from: 1153, to: 1193, when: "The late 1100s CE", guess: true, text: "A rabbi in Egypt writes to the Jews of Yemen, who were being forced to become Muslims.", cites: ["maimonides-yemen|on the verses of the Torah"] }
+      - { title: "The Jewish Encyclopedia", from: 1901, to: 1906, when: "1906", text: "Its article on Muhammad retells his life from the Muslim books, and judges him harshly.", cites: ["jewish-encyclopedia|Mohammed"] }
+  - id: scholars
+    voice: scholars
+    name: "Historians today"
+    when: "From the 1980s until now"
+    line: "They ask how old each report is, and what can be known apart from the Muslim books. Some trust the outline of the story. Others trust very little beyond the Qur’an."
+    entries:
+      - { title: "W. Montgomery Watt", from: 1988, to: 1988, when: "1988", text: "A translator of al-Tabari’s history. He accepted the outline of the Muslim story, and looked for its causes in the life of Mecca.", cites: ["watt-1988|p. xxix"] }
+      - { title: "Patricia Crone", from: 2008, to: 2008, when: "2008", text: "A historian who doubted much of the tradition. Here she sums up what can still be known.", cites: [crone-2008] }
+      - { title: "Görke, Motzki and Schoeler", from: 2012, to: 2012, when: "2012", text: "Three scholars who trace some reports back to the first hundred years after Muhammad.", cites: ["goerke-2012|p. 3"] }
+      - { title: "Stephen Shoemaker", from: 2022, to: 2022, when: "2022", text: "A historian who holds that the lives of Muhammad tell us little about his own time.", cites: ["shoemaker-2022|pp. 230–231"] }
+scenes:
+  - title: The cave on Mount Hira
+    text: "Muhammad is a merchant in Mecca, a town in western Arabia. He is about forty. He often spends nights praying alone in a cave on Mount Hira, outside the town. One night an angel comes and says, “Read!” Muhammad answers that he cannot read. The angel squeezes him until he can bear no more. This happens three times. Then the angel says: “Read in the name of your Lord who created.” Muslims hold these to be the first words of the Qur’an, their holy book."
+    place: hira
+    where: "The cave of Hira, on a mountain just outside Mecca"
+    cites: ["bukhari|3", "quran|Q 96:1-5", "tabari|vol. 6, pp. 153–156"]
+    accounts:
+      - { voice: islamic, teller: tabari, title: "Asleep, or awake?", text: "Al-Tabari, a Muslim historian who wrote about 915, sets several reports side by side. In the one from Aisha, Muhammad’s wife, the angel comes to the cave. In Ibn Ishaq’s, the angel Gabriel comes while Muhammad sleeps, and holds a cloth with writing on it. In a third, a companion named Jabir says the first words were not “Read” at all. They were “You, wrapped in your cloak, arise and warn.”", cites: ["tabari|vol. 6, pp. 67–76"], matters: "The oldest Muslim historians did not have one fixed story. They had several, and al-Tabari passed all of them on.", more: { about: "what Muhammad answers", telling: ["The reports do not agree about Muhammad’s answer. In one he says, “I cannot recite.” In another he asks, “What shall I recite?” He says it only so that the angel will not press him again.", "The Qur’an itself says that Muhammad had never read a book before it, or written one with his hand. It gives this as a reason to trust that the words are not his own.", "Al-Tabari also has a report of a different kind. Two angels weigh Muhammad against ten men, then a hundred, then a thousand, and he outweighs them all."], cites: ["tabari|vol. 6, pp. 67–76", "quran|Q 29:48"] } }
+      - { voice: islamic, teller: shia, title: "Ready for the angel", text: "Shia Muslims, the second largest branch of Islam, tell of the cave and the same first words. But their writers stress that Muhammad was ready. He had seen signs of the unseen world for years. So they doubt the reports in which he is unsure what has happened to him. They mark the day on the 27th of the month of Rajab, not in Ramadan, and keep it as a feast.", cites: ["wikishia|Bi'tha"], matters: "The question is what a prophet is like. In this view, God would not leave his messenger confused about his own call." }
+      - { voice: scholars, teller: scholars, title: "How old is the report?", theory: "Worked out by comparing versions", text: "No historian can test whether an angel came. They ask how old the report is. The scholar Gregor Schoeler traces it to Urwa, a nephew of Muhammad’s wife Aisha, who taught about the year 700. He thinks Urwa may have had it from a storyteller. Stephen Shoemaker, another historian, holds that it can be traced only to a scholar named al-Zuhri, a generation later.", cites: ["goerke-2012|pp. 28–29", "goerke-2012|p. 3"], matters: "Even on the earlier date, the report was shaped by people who already believed. On the later one, a century lies between the night and its telling." }
+    brief:
+      - { teller: christians, text: "No Christian writer of the time tells of the cave. They first hear of Muhammad about twenty-four years later, far to the north.", cites: ["doctrina-jacobi|Abraham’s letter"] }
+      - { teller: jews, text: "No Jewish writer of the time tells of the cave." }
+  - title: Khadija and Waraqa
+    text: "Muhammad comes home with his heart pounding. “Cover me!” he says, and his wife Khadija wraps him up until the fear has passed. He tells her what he saw. She says that God will never shame a man so good to his family and to the poor. She takes him to her cousin Waraqa, an old blind man who has become a Christian. Waraqa says that this is the same one whom God sent to Moses. He adds that Muhammad’s people will drive him out."
+    place: mecca
+    where: "Mecca, in Khadija’s house"
+    cites: ["bukhari|3"]
+    accounts:
+      - { voice: islamic, teller: tabari, title: "Halfway up the mountain", text: "Al-Tabari, a Muslim historian who wrote about 915, keeps lines from Ibn Ishaq that the later editor left out. Muhammad fears that he has become a poet or a man possessed, the two things he hates most. He climbs the mountain to throw himself down. Halfway up, a voice from the sky says: “O Muhammad, you are the Messenger of God, and I am Gabriel.” He stands still until Khadija’s messengers find him.", cites: ["tabari|vol. 6, pp. 67–76", "ibn-ishaq|pp. 105–107"], matters: "Some early Muslims told of a frightened man who thought of dying. The editor Ibn Hisham left these lines out. He says that he dropped things that would distress people.", more: { about: "how Khadija tested the visitor", telling: ["Ibn Ishaq has one more story about Khadija. She asks Muhammad to tell her when his visitor comes again. When he does, she has him sit close to her, and then she takes off her veil.", "“Can you see him?” she asks. He says no. Then she is sure. “He is an angel and not a satan,” she says. An angel would turn away from a woman who is uncovered.", "Ibn Ishaq says of her that she was the first to believe. When people called Muhammad a liar, he went home to her, and she made it lighter for him."], cites: ["ibn-ishaq|pp. 105–107", "ibn-ishaq|pp. 111–112"] } }
+      - { voice: islamic, teller: shia, title: "No need of Waraqa", text: "Shia writers accept that Muhammad came home and asked to be covered. They explain it by the weight of what he had been given. But they doubt the reports in which he fears for his mind and needs Khadija’s cousin to tell him what he has seen. A prophet whom God had prepared for years, they say, would know an angel.", cites: ["wikishia|Bi'tha"], matters: "Sunni collections keep the visit to Waraqa as a sound report. Here the two branches read the same night differently." }
+      - { voice: christian, teller: christians, title: "A monk behind him", text: "Christian writers under Muslim rule gave their own answer to where the message came from. John of Damascus wrote in the 730s. He says that Muhammad came across the Jewish and Christian scriptures and talked with a monk whose teaching the main churches rejected. Then he made a teaching of his own. Theophanes, a later Greek writer, says that Muhammad’s wife told her fears about his visions to such a monk.", cites: ["hoyland-1997|p. 486", "hoyland-1997|p. 479"], matters: "In the Muslim report a Christian confirms that the message is from God. In these Christian books a Christian is its human source. Each side used the same kind of figure for its own case." }
+      - { voice: scholars, teller: scholars, title: "Was Waraqa there?", theory: "Two readings of the same reports", text: "The historian W. Montgomery Watt doubted that Waraqa ever spoke with Muhammad. But he thought Waraqa’s ideas may have reached him through Khadija, and helped him see himself in the line of earlier prophets. Stephen Shoemaker, another historian, goes further. Waraqa is missing from the shortest versions, he notes, and seems to have been added later to give the message a Christian witness.", cites: ["watt-1988|p. xxix", "shoemaker-2022|pp. 245–246"], matters: "If Shoemaker is right, there may have been no Christian cousin at all. If Watt is right, the meeting is doubtful but the link is real.", more: { about: "the word Waraqa uses", telling: ["In the Arabic, Waraqa says that the “Namus” has come to Muhammad, the one that came to Moses. Muslim tellers explain the word as a name for the angel Gabriel.", "Watt reports that Western scholars have linked it to the Greek word nomos, which means law, and so to the law of Moses.", "Watt himself read it another way. Waraqa may have meant that the Lord who came to Muhammad was God, who had come to Moses."], cites: ["watt-1988|p. xxxviii", "ibn-ishaq|pp. 105–107"] } }
+    brief:
+      - { teller: jews, text: "No Jewish writer of the time mentions Khadija or Waraqa." }
+  - title: The silence, and the order to warn
+    text: "Waraqa soon dies, and for a time no more words come. Muhammad grieves. Then he hears: “Your Lord has not forsaken you.” Another day he sees the angel seated between the sky and the earth. He hurries home and asks to be wrapped up. New words come: “You, wrapped in your cloak, arise and warn.” Khadija is the first to believe him. For three years he tells only people he trusts. Then he is told to speak openly, and to warn his own family first."
+    place: mecca
+    where: "Mecca"
+    cites: ["bukhari|4", "bukhari|3", "quran|Q 93:1-8", "quran|Q 74:1-5", "ibn-ishaq|pp. 111–112", "ibn-ishaq|pp. 117–119", "quran|Q 15:94", "quran|Q 26:214"]
+    accounts:
+      - { voice: islamic, teller: tabari, title: "Who believed first?", text: "All agree that Khadija was first. After her, says al-Tabari, a Muslim historian of about 915, the early scholars differ. Some reports name Ali, Muhammad’s young cousin, who lived in his house. Others name Abu Bakr, his friend. Others name Zayd, a freed slave whom Muhammad had raised as a son. Al-Tabari gives the reports for each, one after another.", cites: ["tabari|vol. 6, pp. 80–87", "watt-1988|p. xli"], matters: "This became more than a question of dates. Al-Tabari’s translator notes that the claim for Abu Bakr served to show that he was the best fitted to lead after Muhammad.", more: { about: "how Ibn Ishaq orders them", telling: ["Ibn Ishaq puts Ali first among the men, as a boy of ten. He adds that the boy went out to the valleys to pray with Muhammad, in secret from his father.", "He puts Zayd second and Abu Bakr third. He adds that Abu Bakr brought others to believe, among them the later leader Uthman."], cites: ["ibn-ishaq|pp. 114–115"] } }
+      - { voice: islamic, teller: shia, title: "The meal for the family", text: "Shia writers make much of a report about the order to warn the family. Muhammad invites about forty relatives to a meal, and asks who will help him. Nobody speaks except Ali, the youngest. Muhammad lays a hand on his neck and says: “This is my brother, my executor, and my successor among you.” The relatives laugh. The report is in al-Tabari’s copy of Ibn Ishaq.", cites: ["ibn-ishaq|pp. 117–119", "wikishia|Hadith Yawm al-Dar"], matters: "For Shia Muslims this shows that Ali was named as the next leader from the very start. Ibn Hisham’s edition of the same book does not have the report." }
+    brief:
+      - { teller: christians, text: "No Christian writer of the time tells of these first years." }
+      - { teller: jews, text: "No Jewish writer of the time tells of these first years." }
+      - { teller: scholars, text: "Historians cannot say which words of the Qur’an came first. The historian W. Montgomery Watt notes that some scholars place other chapters before “Read.”", cites: ["watt-1988|p. xxxviii"] }
+  - title: Hard years in Mecca
+    text: "The leading families of Mecca, Muhammad’s own tribe of Quraysh, turn against him when he speaks in public against their gods. His uncle Abu Talib will not hand him over. Believers without protectors suffer most. Bilal, an enslaved man, is laid under a rock in the hot sun and keeps saying, “One, one.” Some believers cross the sea to the Christian king of Abyssinia, in Africa. Quraysh refuse to trade or marry with Muhammad’s clan. Then, in one year, Khadija and Abu Talib both die."
+    place: mecca
+    where: "Mecca"
+    cites: ["ibn-ishaq|pp. 117–119", "ibn-ishaq|pp. 143–144", "ibn-ishaq|p. 146", "ibn-ishaq|p. 159", "ibn-ishaq|p. 191"]
+    accounts:
+      - { voice: islamic, teller: shia, title: "Abu Talib believed", text: "Sunni reports say that Abu Talib, the uncle who protected Muhammad, died without accepting his message. Shia Muslims are sure that he believed. They point to his many poems, which speak of Muhammad as a prophet. A saying of one of their early leaders calls Abu Talib the best of those who helped Muhammad in secret, as his son Ali was the best of those who helped openly.", cites: ["wikishia|Faith of Abu Talib", "ibn-ishaq|pp. 117–119"], matters: "Abu Talib was Ali’s father. For Shia Muslims, the family that stood by Muhammad in the worst years was a family of believers." }
+      - { voice: scholars, teller: scholars, title: "What was the quarrel about?", theory: "Readings of the Qur’an and of Mecca’s trade", text: "The historian W. Montgomery Watt saw a town grown rich on trade, with new troubles that the riches brought. Islam, he wrote, grew as an answer to them. Patricia Crone, another historian, read the Qur’an’s own arguments. Its opponents already believe in one creator God. The quarrel is over the lesser beings they pray to, and over whether the dead will rise.", cites: ["watt-1988|p. xxix", crone-2008], matters: "Crone notes that one well-known later book shows the people of Mecca as simple worshippers of stones and idols. In the Qur’an itself they sound much closer to Muhammad than that.", more: { about: "a doubt about Mecca itself", telling: ["Crone raised a harder question. No writer outside Arabia mentions Mecca before the Arab conquests. The Qur’an describes its opponents as farmers who grow grain, grapes and olives, and olives do not grow at Mecca.", "The Qur’an also says that its opponents pass the ruins of Lot’s people morning and evening. To Crone that pointed to the region of the Dead Sea, far to the north. She notes that most historians have kept to the traditional account.", "She did not doubt the man. The evidence that a prophet was at work among the Arabs in the early 600s, she wrote, is “exceptionally good.” She also thought that most of what the tradition tells is probably right in some sense."], cites: [crone-2008] } }
+    brief:
+      - { teller: tabari, text: "Al-Tabari found three answers to how long Muhammad stayed in Mecca after the first words: ten years, thirteen, or fifteen.", cites: ["tabari|vol. 6, pp. 153–156"] }
+      - { teller: christians, text: "No Christian writer of the time tells of these years. In Ibn Ishaq’s book, the Christian king of Abyssinia weeps when he hears the Qur’an’s words about Mary, and refuses to send the believers back.", cites: ["ibn-ishaq|pp. 151–152", "quran|Q 19:16-21"] }
+      - { teller: jews, text: "No Jewish writer of the time tells of these years." }
+  - title: The promise at Aqaba
+    text: "Muhammad looks for help in Taif, a town in the hills nearby, and is driven out. Muslims place the night journey in these years, when God takes him to “the farthest place of prayer.” Then, at the yearly fair, he meets six men from Yathrib, an oasis town to the north. They believe him, and two years later, seventy-three men and two women from Yathrib meet him by night at Aqaba, outside Mecca. They promise to protect him as they protect their own families."
+    place: mecca
+    where: "Aqaba, a valley outside Mecca where pilgrims camp"
+    cites: ["ibn-ishaq|pp. 192–193", "quran|Q 17:1", "ibn-ishaq|pp. 197–198", "ibn-ishaq|pp. 202–204"]
+    accounts:
+      - { voice: jewish, teller: jews, title: "A town that already knew of one God", text: "The Jewish Encyclopedia of 1906 explains why Yathrib listened. Its Arab tribes had lived for a long time beside Jewish tribes, and had heard their ideas about one God. Ibn Ishaq, the first Muslim to write Muhammad’s life, says more. The Jews of Yathrib used to tell their Arab neighbors that a prophet would come soon. The six men said to each other: “This is the very prophet of whom the Jews warned us.”", cites: ["jewish-encyclopedia|Mohammed", "ibn-ishaq|pp. 197–198"], matters: "A Muslim book and a Jewish one agree that the Jews of the town had prepared the ground. They would not agree about what followed." }
+      - { voice: scholars, teller: scholars, title: "Why Yathrib wanted him", text: "The historian W. Montgomery Watt looked at the town’s own troubles. Yathrib was an oasis that grew dates and grain, split into clans that had been killing each other for years. A great battle about 617 had drawn in nearly all of them. The peace was weak. A man from outside, whose authority all sides accepted, could judge their quarrels.", cites: ["watt-1988|pp. xliv–xlvi"], matters: "On this reading the people of Yathrib were not only gaining a prophet. They were hiring a judge, and that explains what the agreement of Medina says.", more: { about: "what was promised that night", telling: ["Ibn Ishaq gives the scene from a man who was there. They slipped out of the pilgrims’ camp after a third of the night, “like sandgrouse,” a shy desert bird.", "Muhammad’s uncle Abbas, who was not a believer, spoke first. If you mean to give him up later, he said, leave him now, for he is safe where he is.", "One man of Yathrib asked what would happen to their old ties with the Jews, and whether Muhammad would leave them once he had won. He smiled and said: “I am of you and you are of me.”"], cites: ["ibn-ishaq|pp. 202–204"] } }
+    brief:
+      - { teller: tabari, text: "Al-Tabari tells of the meetings at Aqaba from Ibn Ishaq’s book.", cites: ["tabari|vol. 6, p. 131"] }
+      - { teller: shia, text: "Shia writers also tell of the promise that the people of Yathrib made.", cites: ["wikishia|Laylat al-Mabit"] }
+      - { teller: christians, text: "No Christian writer of the time mentions Yathrib or the promise." }
+  - title: The cave on the road
+    text: "Most believers slip away to Yathrib. The leaders of Quraysh agree that one young man from each clan will strike Muhammad together, so that no one clan can be blamed. That night his cousin Ali sleeps in his bed, under his green cloak. Muhammad and his friend Abu Bakr hide for three days in a cave on Mount Thawr. “If one of them looks down, he will see us,” says Abu Bakr. Muhammad answers: “What do you think of two, when God is the third?”"
+    place: thawr
+    where: "The cave of Thawr, on a mountain south of Mecca"
+    cites: ["ibn-ishaq|pp. 221–224", "bukhari|3653", "quran|Q 9:40", "quran|Q 8:30"]
+    accounts:
+      - { voice: islamic, teller: shia, title: "The night in the bed", text: "For Shia Muslims the hero of this night is Ali, who lay down in Muhammad’s bed knowing that armed men stood outside. They call it the Night of the Bed. He asked only one question: will you be safe if I do this? Shia writers, and some Sunni ones, say that a verse of the Qur’an is about him. It praises the one “who would sell himself” to please God.", cites: ["wikishia|Laylat al-Mabit", "quran|Q 2:207"], matters: "Sunni Muslims point to Abu Bakr, whom the Qur’an calls “the second of two” in the cave. Each branch honors the man it later followed.", more: { about: "what Ali did next", telling: ["Ibn Ishaq says that Ali stayed in Mecca for three more days. People in Mecca who feared for their valuables used to leave them with Muhammad, because he was known to be honest. Ali gave everything back.", "Then he went to Yathrib and joined Muhammad."], cites: ["ibn-ishaq|pp. 221–224", "ibn-ishaq|p. 227"] } }
+      - { voice: scholars, teller: scholars, title: "What the Qur’an says, and what it leaves out", text: "The Qur’an speaks of a plot to hold, kill or drive out its prophet, and of two men in a cave. It names no town, no year and no companion. The historian Patricia Crone notes that it mentions an emigration but never describes it. The names and the route come from the later books. The scholar Andreas Görke traces the oldest report of the journey to Urwa, a nephew of Muhammad’s wife Aisha, about the year 700.", cites: ["quran|Q 8:30", "quran|Q 9:40", crone-2008, "goerke-2012|p. 3"], matters: "Few doubt the move itself, since Muslims count their years from it. The well-known scenes rest on reports that were passed on for two or three generations before they were written." }
+    brief:
+      - { teller: tabari, text: "Al-Tabari follows Ibn Ishaq’s book closely here, as his translators note.", cites: ["tabari|vol. 6, pp. 139–147"] }
+      - { teller: christians, text: "No Christian writer of the time tells of the journey. The Armenian history called Sebeos does not know that Muhammad ever left his home town." , cites: ["sebeos|chapter 30"] }
+      - { teller: jews, text: "No Jewish writer of the time tells of the journey. In Ibn Ishaq’s book the first person in Yathrib to see Muhammad arrive is a Jew, who calls out the news to his Arab neighbors.", cites: ["ibn-ishaq|p. 227"] }
+  - title: The agreement of Yathrib
+    text: "Muhammad reaches Yathrib, which is later called Medina. Ibn Ishaq copies out a document that Muhammad wrote there. The believers from Mecca and those of Yathrib are “one community.” Each clan goes on paying its own blood debts. The Jews who live among the Arab clans are named too: “the Jews have their religion and the Muslims have theirs.” Jews and believers must help each other against anyone who attacks Yathrib. Any quarrel that could cause trouble goes to God and to Muhammad."
+    place: medina
+    where: "Yathrib, later called Medina, north of Mecca"
+    cites: ["ibn-ishaq|pp. 231–233"]
+    accounts:
+      - { voice: christian, teller: christians, title: "A merchant who knew the story of Moses", text: "An Armenian history of the 660s, known by the name Sebeos, is the first book by an outsider to say what Muhammad taught. It calls him a merchant who knew the story of Moses well. He taught the Arabs to know the God of Abraham. He forbade them to eat animals found dead, to drink wine, to lie and to commit adultery. In this telling Jews join the Arabs from the start.", cites: ["sebeos|chapter 30"], matters: "This Christian writer knows nothing of Mecca or Medina. But he has heard, within a lifetime, that Jews and Arabs had stood together, as the agreement says.", more: { about: "two older Christian notices", telling: ["The oldest is in a Greek book from about 634, set in North Africa. It quotes a letter from a Jew in Palestine. A prophet has appeared with the Arabs, he writes. He asked an old man about it, and the old man groaned: prophets do not come with a sword.", "The letter shows what Jews and Christians in Palestine were saying as the Arab armies arrived. It speaks as if the prophet were still alive and with them. Muslim books say that Muhammad had died two years earlier.", "About 640 a priest named Thomas, in what is now southeastern Turkey, wrote of a battle near Gaza in 634 between the Romans and “the Arabs of Muhammad.” It is the first time a writer outside Islam gives his name."], cites: ["doctrina-jacobi|Abraham’s letter", "hoyland-1997|p. 120", crone-2008] } }
+      - { voice: jewish, teller: jews, title: "Friendly at first", text: "The Jewish Encyclopedia of 1906 says that in his first year in Medina Muhammad was on friendly terms with the Jews, and that they were included in his treaty with the town. He did not yet see their religion as different from his own, it says. It lists customs that the believers shared with the Jews of Medina: set times of prayer, a fast, rules about food, and prayer facing Jerusalem.", cites: ["jewish-encyclopedia|Mohammed"], matters: "The encyclopedia calls these customs borrowed. Muslims see them as the same commands from the same God, given earlier to Moses and given again.", more: { about: "a Jewish vision that welcomed the Arabs", telling: ["A Jewish book of visions, The Secrets of Rabbi Simon, has a part that seems to come from the years of the Arab conquests. The rabbi, hiding in a cave from the emperor, sees “the kingdom of Ishmael” coming, and is afraid. Ishmael is the son of Abraham from whom the Arabs trace their line.", "An angel tells him not to fear. God is bringing this kingdom only to free the Jews from “the wicked one,” which means the Christian empire of Rome. God “raises up over them a prophet according to His will.”", "The Roman emperor Heraclius had ordered Jews to be baptized by force, and the book may have that order in mind. To its writer, the Arabs looked like rescue."], cites: ["hoyland-1997|p. 309"] } }
+      - { voice: scholars, teller: scholars, title: "One document, or several?", theory: "Readings of the document’s wording", text: "The document is widely accepted as real, even by Patricia Crone, a historian who doubted much else. Scholars disagree about what it is. The scholar R. B. Serjeant saw eight separate papers from about seven years, copied as one. Most scholars now treat it as a single document. The three best-known Jewish tribes of Medina are not named in it. One suggestion is that the text took shape only after they were gone.", cites: [crone-2008, "wikipedia|Constitution of Medina"], matters: "It has been called the world’s first written constitution. Historians more often treat it as a pact among clans. The words are the same, and the question is what kind of community they describe." }
+    brief:
+      - { teller: tabari, text: "Al-Tabari leaves the document out of his history.", cites: ["wikipedia|Constitution of Medina"] }
+      - { teller: shia, text: "Shia writers do not tell this step differently, as far as we could find." }
+  - title: Facing Jerusalem, then Mecca
+    text: "In Medina, Muhammad and the believers pray facing Jerusalem for sixteen or seventeen months. Then a verse of the Qur’an tells them to turn toward the Kaaba, the house of prayer in Mecca that Muslims trace to Abraham. Some Jews of Medina object. The Qur’an answers that east and west both belong to God. Ibn Ishaq tells that within five years the three largest Jewish tribes of Medina are gone. Two are driven out, and the men of the third are killed."
+    place: medina
+    where: "Medina. Jerusalem lies far to the north, and Mecca to the south."
+    cites: ["bukhari|399", "bukhari|40", "quran|Q 2:142-144", "quran|Q 2:125-127", "ibn-ishaq|p. 363", "ibn-ishaq|pp. 437–438", "ibn-ishaq|p. 464", "jewish-encyclopedia|Mohammed"]
+    accounts:
+      - { voice: jewish, teller: jews, title: "What happened to the Jewish tribes", text: "Ibn Ishaq, the first Muslim to write Muhammad’s life, gives a reason each time. The Qaynuqa broke their agreement, and gave up after a siege. The Nadir plotted to drop a rock on Muhammad, and were sent away. The chief of the Qurayza broke his promise during an attack on Medina. A judge from their own Arab allies ordered the men killed, and Ibn Ishaq counts 600 to 900. The Jewish Encyclopedia of 1906 retells this, and calls the first two reasons pretexts.", cites: ["ibn-ishaq|p. 363", "ibn-ishaq|pp. 437–438", "ibn-ishaq|p. 453", "ibn-ishaq|p. 464", "jewish-encyclopedia|Mohammed"], matters: "Every detail comes from Muslim books, because nothing written by these tribes has come down to us. Muslim and Jewish readers have judged the same reports very differently.", more: { about: "a rabbi who fought for Muhammad", telling: ["Ibn Ishaq also tells of Mukhayriq, a learned and rich rabbi of Medina. On the day of a battle against Mecca, he told the other Jews that they were bound to help Muhammad. They answered that it was the Sabbath, the day of rest.", "He took his weapons and went alone. Before he left, he said that if he died, his date palms should go to Muhammad. He was killed in the battle. Muhammad, says Ibn Ishaq, called him “the best of the Jews.”", "A report in al-Bukhari’s collection has Muhammad say that if only ten of the Jews had believed him, all of them would have. It shows how few did."], cites: ["ibn-ishaq|p. 241", "bukhari|3941"] } }
+      - { voice: scholars, teller: scholars, title: "Jerusalem before Medina", text: "The turn toward Mecca is in the Qur’an, though the Qur’an does not name Jerusalem. That comes from the reports. One of them, in Ibn Ishaq, says that Muhammad already prayed “towards Syria,” which means toward Jerusalem, while he was still in Mecca. The translators of al-Tabari note that this was how the Jews prayed. Another report says that Muhammad told his followers to fast on a day when he saw the Jews of Medina fasting.", cites: ["quran|Q 2:142-144", "ibn-ishaq|pp. 202–204", "tabari|vol. 6, p. 131", "bukhari|2004", "bukhari|40"], matters: "For Muslims the change shows that the faith goes back to Abraham, whom they hold to have built the Kaaba. The reports tie it to the quarrel with the Jews of Medina, who were pleased with the first direction and not with the second." }
+    brief:
+      - { teller: tabari, text: "Al-Tabari’s translators date the turn toward Mecca to about February 624.", cites: ["tabari|vol. 6, p. 131"] }
+      - { teller: shia, text: "We found no Shia telling of this step that differs." }
+      - { teller: christians, text: "No Christian writer of the time mentions the Jews of Medina." }
+retellings:
+  - voice: islamic
+    title: One story, with different heroes
+    same: "Every Muslim telling has the cave, the first words, the hard years and the move to Medina."
+    different: "Al-Tabari keeps several versions and does not choose. Shia writers stress Ali and his father Abu Talib, and doubt that Muhammad was ever unsure. Sunni writers stress Abu Bakr in the cave on the road."
+    cites: ["tabari|vol. 6, pp. 67–76", "wikishia|Bi'tha", "wikishia|Laylat al-Mabit", "bukhari|3653"]
+  - voice: christian
+    title: A prophet seen from far away
+    same: "The first Christian writers know his name, that he was a merchant, and that he taught the Arabs about the God of Abraham."
+    different: "They know nothing of Mecca, the cave or the move to Medina. They meet him through his armies, and most of them call him a false prophet."
+    cites: ["sebeos|chapter 30", "doctrina-jacobi|Abraham’s letter", "hoyland-1997|p. 486"]
+  - voice: jewish
+    title: Hope first, and then grief
+    same: "Jewish writers accept that Jews lived in Medina, and that Muhammad first made an agreement with them."
+    different: "One early vision welcomes the Arabs as rescuers from Rome. Later writers, living under Muslim rule or looking back, do not accept Muhammad as a prophet, and they mourn the tribes of Medina."
+    cites: ["hoyland-1997|p. 309", "maimonides-yemen|on the verses of the Torah", "jewish-encyclopedia|Mohammed"]
+  - voice: scholars
+    title: How much can be known
+    same: "Historians agree that Muhammad lived, preached one God in Arabia, and moved with his followers to Medina."
+    different: "Some accept the outline of the Muslim story and look for its causes. Others hold that the lives were written too late to trust in detail, and start from the Qur’an and the outsiders."
+    cites: ["watt-1988|pp. xliv–xlvi", crone-2008, "goerke-2012|p. 3", "shoemaker-2022|pp. 230–231"]
+compare:
+  texts:
+    - { voice: islamic, name: "The Qur’an" }
+    - { voice: islamic, name: "Ibn Ishaq and al-Bukhari" }
+    - { voice: christian, name: "Sebeos" }
+  rows:
+    - label: How the message comes
+      cells:
+        - { text: "The angel Gabriel brings it down to Muhammad’s heart, by God’s leave. No place is named.", cites: ["quran|Q 2:97-98"] }
+        - { text: "An angel comes to the cave of Hira and tells him to read.", cites: ["bukhari|3"] }
+        - { text: "A command comes “from On High.” The writer adds “supposedly.”", cites: ["sebeos|chapter 30"] }
+    - label: The prophets before him
+      cells:
+        - { text: "God gave the same religion to Noah, Abraham, Moses and Jesus.", cites: ["quran|Q 42:13"] }
+        - { text: "Waraqa says that the one who came to Moses has come again.", cites: ["bukhari|3"] }
+        - { text: "Muhammad knows the story of Moses, and teaches the God of Abraham.", cites: ["sebeos|chapter 30"] }
+    - label: Why he leaves his town
+      cells:
+        - { text: "Unbelievers plot to hold him, kill him or drive him out. He is one of two in a cave.", cites: ["quran|Q 8:30", "quran|Q 9:40"] }
+        - { text: "Quraysh plan to kill him. He hides in the cave of Thawr and goes to Yathrib.", cites: ["ibn-ishaq|pp. 221–224"] }
+        - { text: "It does not say that he left.", cites: ["sebeos|chapter 30"] }
+    - label: The Jews
+      cells:
+        - { text: "God gave the Torah, with guidance and light. Some of the people of the Book are later driven from their homes.", cites: ["quran|Q 5:44", "quran|Q 59:2"] }
+        - { text: "They are in the agreement of Yathrib. Later three tribes are driven out or killed.", cites: ["ibn-ishaq|pp. 231–233", "ibn-ishaq|p. 464"] }
+        - { text: "Jews come to the Arabs for help, and the two set out together.", cites: ["sebeos|chapter 30"] }
+fuller:
+  teller: christians
+  voice: christian
+  title: "The Armenian history, start to finish"
+  intro: "This is how Muhammad’s story looked from Armenia, a Christian country far to the north of Arabia, about thirty years after his death. The writer says he heard it from men who had been prisoners of the Arabs."
+  parts:
+    - { title: "Jews leave Edessa", text: "The Roman emperor Heraclius takes back the city of Edessa, in what is now Turkey, from the Persians. The Jews of the city had shut its gates against him. He lets them go, and they take the desert road to the Arabs, whom the writer calls the sons of Ishmael. They tell the Arabs that the two peoples are related, as their scriptures say.", cites: ["sebeos|chapter 30"] }
+    - { title: "A merchant preaches", text: "At that time one of the Arabs, a merchant named Muhammad, becomes well known. He teaches them to know the God of Abraham, “especially since he was informed and knowledgeable about Mosaic history.” They leave their old worship and turn to the living God, who had appeared to their father Abraham.", cites: ["sebeos|chapter 30"] }
+    - { title: "Four laws and a promise", text: "Muhammad forbids them to eat animals found dead, to drink wine, to lie and to commit adultery. Then he tells them that God promised the land to Abraham and his children. “Now you are the sons of Abraham,” he says. They should go and take the land, and nobody will be able to stand against them.", cites: ["sebeos|chapter 30"] }
+    - { title: "The armies set out", text: "The Arabs gather in twelve tribes, like the twelve sons of Ishmael in Genesis, and Jews march with them. They write to the emperor that the land belongs to Abraham’s sons. He answers that their share is the desert. They defeat his army and cross the Jordan River, and the people of Jerusalem submit. The writer does not say where Muhammad is by then, or when he died.", cites: ["sebeos|chapter 30", "gen|Gen 25:13-16"] }
+debates:
+  - question: "How do we know about the life of Muhammad?"
+    short: "Mostly from Muslim books written more than a century after Muhammad, the prophet of Islam, died in 632. The oldest full life is by Ibn Ishaq, who died about 767. It rests on reports passed from teacher to student, and Muslim scholars trust the best of those chains. Some historians accept the outline. Others say the reports changed too much in passing, and rely on the Qur’an and on a few Christian writers of the 600s."
+    sides:
+      - { voice: islamic, title: "Tested chains of trustworthy people", text: "Each report names who told it, back to someone who was there. Aisha, Muhammad’s wife, tells of the cave. Al-Bukhari’s collection, from the 800s, gives such a chain before every report, and it is the best known of all. Shia writers weigh the reports again. They doubt those in which Muhammad is unsure of his own call.", cites: ["bukhari|3", "wikishia|Bi'tha"] }
+      - { voice: scholars, title: "The outline is old", text: "Andreas Görke, Harald Motzki and Gregor Schoeler compare all the versions of a report. They conclude that some, such as the reports of the move to Medina, go back to Urwa, a nephew of Aisha, about the year 700. They agree that this gives much less than the long later books. But they hold that it is real information from people close to the events.", cites: ["goerke-2012|p. 3", "goerke-2012|pp. 40–42"] }
+      - { voice: scholars, title: "Very little is certain", text: "The historian Stephen Shoemaker calls the lives of Muhammad a devout memory that grew over centuries. He allows a few real pieces of the early 600s, buried and hard to find. Patricia Crone was less severe. She thought most of the tradition probably right in some sense, but held that the details and the setting cannot be trusted without other evidence.", cites: ["shoemaker-2022|pp. 230–231", crone-2008] }
+      - { voice: christian, title: "Outsiders noticed him early", text: "Christian writers mention Muhammad within a few years of his death. A Greek book of about 634 speaks of a prophet among the Arabs. A priest named Thomas names him about 640. An Armenian history of the 660s sums up his teaching. They show that he was real and what he was known for. They do not tell his life.", cites: ["doctrina-jacobi|Abraham’s letter", "hoyland-1997|p. 120", "sebeos|chapter 30"] }
+  - question: "Where did Muhammad learn about Abraham, Moses and Jesus?"
+    short: "Muslims believe that God taught him. The Qur’an, the holy book of Islam, tells of Abraham, Moses and Jesus, and says that Muhammad, a merchant in Arabia in the early 600s, had read no book before it. Christian writers of the time said that a monk taught him. Some historians think that these stories were already well known to his hearers. They disagree about how much Muhammad knew, and from whom."
+    sides:
+      - { voice: islamic, title: "From God, who sent the same message before", text: "The Qur’an says that God gave Muhammad the same religion that he gave to Noah, Abraham, Moses and Jesus. It says that he had never read a book or written one before. So Muslims do not see the Qur’an as built on older books. They see one message from one God, sent again. The Qur’an says of itself that it confirms the Torah and the Gospel.", cites: ["quran|Q 42:13", "quran|Q 29:48", "quran|Q 3:3"] }
+      - { voice: islamic, title: "The charge is in the Qur’an itself", text: "The Qur’an reports what Muhammad’s opponents in Mecca said: that a man was teaching him, and that these were old tales that someone dictated to him morning and evening. It answers that the man they point to speaks a foreign language, while this is clear Arabic.", cites: ["quran|Q 16:103", "quran|Q 25:4-5"] }
+      - { voice: christian, title: "A monk taught him", text: "John of Damascus, a Christian writer of the 730s, wrote that Muhammad had come across the Jewish and Christian scriptures and had talked with a monk. Later Christian writers told the story of the monk in many forms. It explained the likeness between the faiths without granting that God had spoken.", cites: ["hoyland-1997|p. 486", "hoyland-1997|p. 479"] }
+      - { voice: jewish, title: "Not foretold in the Torah", text: "Some Muslims said that the Torah itself promises Muhammad, where Moses speaks of a prophet to come. Maimonides, a rabbi in Egypt in the late 1100s, answered that the verse means prophets from Israel. He wrote sharply, to Jews in Yemen who were being forced to convert. The Jewish Encyclopedia of 1906 held that Muhammad took nothing from the Jewish scriptures at first hand.", cites: ["maimonides-yemen|on the verses of the Torah", "deut|Deut 18:15", "jewish-encyclopedia|Mohammed"] }
+      - { voice: scholars, title: "Part of a wider conversation", text: "The historian W. Montgomery Watt thought there was no way to find out how much Muhammad knew of Judaism and Christianity before his call. He doubted that anyone in Mecca had the scriptures in Arabic. Patricia Crone, another historian, held that the Qur’an knows far more than a trader would pick up on the road. Its first hearers knew the stories too. In her view he took full part in the religious debates of his age.", cites: ["watt-1988|p. xxxiii", "watt-1988|p. xxxviii", crone-2008] }
+  - question: "What was the agreement of Medina?"
+    short: "It was a written pact that Muhammad made when he moved to Medina, a town in Arabia, in 622. It joined the believers from Mecca, the Arab clans of Medina and the Jews who lived among them in one community, with Muhammad as judge. It is widely accepted as real. Historians disagree about whether it was one document or several, and whether the three largest Jewish tribes were part of it."
+    sides:
+      - { voice: islamic, title: "A pact that kept each religion", text: "Ibn Ishaq says that Muhammad made a friendly agreement with the Jews, and left them their religion and their property. The document says that the Jews have their religion and the Muslims have theirs, and that each side pays its own costs and helps the other in war. It has been called the first constitution to protect freedom of religion.", cites: ["ibn-ishaq|pp. 231–233", "wikipedia|Constitution of Medina"] }
+      - { voice: jewish, title: "A treaty that did not last", text: "The Jewish Encyclopedia of 1906 agrees that the Jews were included in the treaty, and that relations were friendly for about a year. Then, it says, Muhammad saw that the Jews would not accept him as a prophet, and turned on them. It reads the later charges against the tribes as excuses.", cites: ["jewish-encyclopedia|Mohammed"] }
+      - { voice: scholars, title: "Real, and hard to read", text: "The document uses the town’s old name, and counts Jews in one community with the believers, which later Muslim scholars found hard. So historians widely accept that nobody later made it up. But it does not name the three best-known Jewish tribes. One scholar saw eight papers of different years in it, though most now treat it as one document. Another suggests that it took shape after those tribes were gone.", cites: [crone-2008, "wikipedia|Constitution of Medina"] }
+  - question: "Why did Muhammad leave Mecca?"
+    short: "Muhammad, the prophet of Islam, left because the leaders of Mecca, his home town in Arabia, were about to kill him. So the first Muslim books say. He went in 622 to Medina, whose people had promised to protect him. Muslims call the move the hijra. Historians accept the danger, and add other causes: his protector had died, few in Mecca would listen any more, and Medina wanted a judge from outside to end its feuds."
+    sides:
+      - { voice: islamic, title: "Driven out for saying “God is our Lord”", text: "The Qur’an speaks of people driven from their homes only because they said, “Our Lord is God.” It says that the unbelievers plotted to hold Muhammad, kill him or drive him out. Ibn Ishaq adds that Muhammad waited in Mecca until God gave him leave to go, after nearly all the others had left.", cites: ["quran|Q 22:39-40", "quran|Q 8:30", "ibn-ishaq|pp. 212–213", "ibn-ishaq|pp. 221–224"] }
+      - { voice: scholars, title: "No protector, and a town that needed him", text: "The historian W. Montgomery Watt thought that there may well have been a plot. But he stressed two other things. In Mecca a man was safe only while a clan stood behind him, and after Abu Talib’s death Muhammad’s clan no longer did. And the clans of Medina, tired of killing each other, wanted a man whom all could accept.", cites: ["watt-1988|pp. xliv–xlvi"] }
+      - { voice: jewish, title: "To build a community", text: "The Jewish Encyclopedia of 1906 says that Muhammad came to see that Mecca was not the place to carry out his ideas for a community, and looked for a better one. It calls his leaving a hasty departure, “as in flight.”", cites: ["jewish-encyclopedia|Mohammed"] }
+      - { voice: christian, title: "The first outsiders did not know of it", text: "The Armenian history of the 660s says nothing of a move from one town to another. In its telling Muhammad preaches, the Arabs unite, and they march north. The move that begins the Muslim calendar was not yet known to this Christian neighbor.", cites: ["sebeos|chapter 30"] }
+remember:
+  - "Muslims believe that the Qur’an began in a cave near Mecca, when an angel told Muhammad to read. They hold it to be the same message that God gave to Abraham, Moses and Jesus."
+  - "Mecca turned against him, and in 622 he moved to Medina, where he made a written agreement that included Jews. Later, the Muslim books say, two of the largest Jewish tribes there were driven out, and the men of a third were killed."
+  - "The full story was written down more than a century later. Historians agree on the outline and argue about the details."
+check:
+  - { q: "What does Waraqa, the old Christian, say about Muhammad’s visitor?", a: "He says that this is the same one whom God sent to Moses, and that Muhammad’s people will drive him out." }
+  - { q: "Why is the year 622 important to Muslims?", a: "It is the year Muhammad moved from Mecca to Medina. The Muslim calendar counts its years from that move." }
+  - { q: "Which way did the first Muslims face when they prayed?", a: "Toward Jerusalem. After sixteen or seventeen months in Medina they turned toward the Kaaba in Mecca." }
+next: "Muhammad lives ten more years in Medina. After he dies, in 632, his followers must decide who will lead. Sunni and Shia Muslims still answer that question differently."

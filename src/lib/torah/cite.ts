@@ -206,7 +206,8 @@ const SHORT: Record<string, string> = {
   muslim: "Sahih Muslim", "spinoza-1670": "Spinoza, Theologico-Political Treatise,", "driver-1895": "Driver, Deuteronomy,",
   "two-brothers": "The Tale of Two Brothers", "famine-stela": "Famine Stela", "tertullian-jews": "Tertullian, Against the Jews", "rashbam": "Rashbam",
   "maimonides-guide": "Maimonides, Guide for the Perplexed", "baal-haturim": "Baal HaTurim on", "avot-de-rabbi-natan": "Avot de-Rabbi Natan", "netziv": "The Netziv on", "lekach-tov": "Lekach Tov on",
-  "epistle-of-barnabas": "Epistle of Barnabas", "deir-alla-inscription": "Deir Alla inscription,", "kubban-stela": "Kubban Stela,",
+  "epistle-of-barnabas": "Epistle of Barnabas", "deir-alla-inscription": "Deir Alla inscription,", "kubban-stela": "Kubban Stela,",  "ibn-ishaq": "Ibn Ishaq, Life of Muhammad,", "watt-1988": "Watt, foreword to al-Tabari,", "crone-2008": "Crone, What do we actually know about Mohammed?", "shoemaker-2022": "Shoemaker, Creating the Qur’an,",
+  "goerke-2012": "Görke, Motzki and Schoeler,", "hoyland-1997": "Hoyland, Seeing Islam as Others Saw It,", "doctrina-jacobi": "The Teaching of Jacob,", sebeos: "Sebeos, History,", "maimonides-yemen": "Maimonides, Letter to Yemen,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

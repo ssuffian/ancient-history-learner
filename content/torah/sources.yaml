@@ -846,6 +846,25 @@ about:
     about: "Notes on the Torah by Naftali Zvi Yehuda Berlin, called the Netziv, who led a famous Jewish school in what is now Belarus in the 1800s."
   "lekach-tov":
     about: "A Jewish commentary on the Torah from about 1100, by Tobiah ben Eliezer, who lived in the Balkans."
+  # Muhammad’s call
+  "ibn-ishaq":
+    about: "The oldest full life of Muhammad that we have. Ibn Ishaq, a scholar born in Medina, died about 767. His book reaches us as Ibn Hisham edited it, before about 833."
+  "watt-1988":
+    about: "A historian’s introduction to the part of al-Tabari’s history that covers Muhammad’s years in Mecca. It weighs how far each report can be trusted."
+  "crone-2008":
+    about: "A short article from 2008 by Patricia Crone, a historian of early Islam who doubted much of the traditional story. She sets out what can and cannot be known about Muhammad."
+  "shoemaker-2022":
+    about: "A book of 2022 by a historian of religion. He argues that the Qur’an was gathered later than Muslims hold, and that the lives of Muhammad tell us little about his own time."
+  "goerke-2012":
+    about: "An article of 2012 by three scholars. They argue that some reports about Muhammad go back to the first hundred years after him, and answer a historian who doubts it."
+  "hoyland-1997":
+    about: "A book of 1997 that collects and weighs what Christians, Jews and others wrote about the Arabs and Islam between about 630 and 780."
+  "doctrina-jacobi":
+    about: "A Christian book in Greek, set in North Africa in 634. A Jew who was baptized by force argues with other Jews. One page reports news of a prophet among the Arabs."
+  "sebeos":
+    about: "A history written in Armenia in the 660s by a Christian, known by the name Sebeos. It is the oldest telling by an outsider of what Muhammad taught."
+  "maimonides-yemen":
+    about: "A letter by Maimonides, a rabbi and doctor in Egypt in the late 1100s, to the Jews of Yemen. Their ruler was forcing them to become Muslims, and he wrote to give them courage."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7188,3 +7207,175 @@ passages:
   "wikipedia|Ki Tavo":
     note: "Reports wide agreement among scholars that the treaties of the Assyrian king Esarhaddon influenced these curses."
     link: "https://en.wikipedia.org/wiki/Ki_Tavo"
+  # Muhammad’s call
+  "ibn-ishaq|p. xiii":
+    note: "The translator’s introduction. It says that Ibn Ishaq was born in Medina about the year 85 of the Muslim calendar, which is about 704 CE, and died in Baghdad in 150 or 151, which is about 767."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. xvii":
+    note: "The translator’s introduction. It says that a copy of Ibn Ishaq’s book reached Ibn Hisham, who died in the year 218 of the Muslim calendar, about 833 CE. His text is shortened and sometimes altered, and it is the main way the book is known."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 691":
+    note: "Ibn Hisham’s own note on how he edited the book. He left out what did not concern Muhammad, poems he doubted, “things which it is disgraceful to discuss,” things that would distress some people, and reports he could not trust."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 105–107":
+    note: "The first revelation. Muhammad spends a month each year on Mount Hira. Gabriel comes in his sleep with a cloth that has writing on it and says “Read!” Lines kept by al-Tabari tell of his fear and of the voice from the sky. Khadija takes him to Waraqa, who says that the one who came to Moses has come to him. Khadija then tests that the visitor is an angel."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 111–112":
+    note: "Says that the revelation began in the month of Ramadan, that Khadija was the first to believe, and that the words then stopped for a time until the chapter “By the morning brightness” came."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 114–115":
+    note: "Names Ali, aged ten, as the first male to believe, then Zayd, then Abu Bakr. Abu Talib says that he cannot leave the religion of his fathers, but that no harm will reach Muhammad while he lives."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 117–119":
+    note: "After three years Muhammad is told to preach openly and to warn his family. In a report that the translator takes from al-Tabari, he feeds his relatives and names Ali “my brother, my executor, and my successor.” Quraysh turn against him when he speaks against their gods. He will not stop even “if they put the sun in my right hand and the moon in my left.”"
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 143–144":
+    note: "The clans attack their own weaker members who believe. Bilal is laid under a great rock in the heat and says “One, one.” Abu Bakr buys him and frees him."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 146":
+    note: "Muhammad tells his followers to go to Abyssinia, whose Christian king “will not tolerate injustice.”"
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 151–152":
+    note: "Before the king of Abyssinia, Muhammad’s cousin Jafar recites from the Qur’an’s chapter about Mary. The king weeps and says that this and what Jesus brought come from the same source. He refuses to hand the believers over."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 159":
+    note: "Quraysh write a document that nobody will marry or trade with the clan of Hashim, Muhammad’s clan, and hang it inside the Kaaba."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 191":
+    note: "Khadija and Abu Talib die in the same year, about three years before the move to Medina. After that Quraysh treat Muhammad worse than before."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 192–193":
+    note: "Muhammad goes to the town of Taif for help. Its leaders set a crowd to insult him. A Christian servant from Nineveh, named Addas, brings him grapes."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 197–198":
+    note: "At the fair Muhammad meets six men of Yathrib. Their Jewish neighbors used to tell them that a prophet would soon come. They believe him, and hope that God will unite their people through him."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 202–204":
+    note: "The second meeting at Aqaba, told by a man who was there. One of them had prayed toward the Kaaba while the others prayed “towards Syria.” Seventy-three men and two women meet Muhammad by night. They promise to protect him as they protect their women and children. He says, “I am of you and you are of me.”"
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 212–213":
+    note: "Says that God now gave leave to fight those who had wronged the believers, and that Muhammad told his companions to move to Yathrib while he waited in Mecca for God’s leave."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 221–224":
+    note: "The leaders of Quraysh agree that a young man from each clan will strike Muhammad together. Gabriel warns him. Ali sleeps in his bed under his green cloak. Muhammad and Abu Bakr leave by a window at the back of Abu Bakr’s house and hide three days in a cave on Mount Thawr. Ali stays behind to give back what people had left in Muhammad’s keeping."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 227":
+    note: "Muhammad reaches Quba, at the edge of Yathrib, at noon on Monday the 12th of the month Rabi al-Awwal. The first to see him is a Jew, who calls out to the people. Ali follows after three days."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 231–233":
+    note: "The document. Ibn Ishaq says that Muhammad wrote it for the believers from Mecca and those of Yathrib, and that in it he made a friendly agreement with the Jews. The believers are “one community.” The Jews of each named Arab clan are a community with the believers: “the Jews have their religion and the Muslims have theirs.” Each side helps the other against attack, and quarrels go to God and to Muhammad."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 241":
+    note: "The story of Mukhayriq, a learned and rich rabbi who fought for Muhammad on a Sabbath, left him his property and was killed. Muhammad is said to have called him “the best of the Jews.”"
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 363":
+    note: "Says that the Qaynuqa were the first of the Jews to break their agreement with Muhammad. He besieged them until they gave up, and an Arab ally pleaded for them."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|pp. 437–438":
+    note: "Says that the Nadir planned to drop a rock on Muhammad as he sat by a wall. He besieged them and had palm trees cut down. They left with what their camels could carry, some for the oasis of Khaybar and some for Syria."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 453":
+    note: "During the siege of Medina, an enemy of Muhammad persuades Kab, the chief of the Qurayza. “Thus Ka‘b broke his promise.”"
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "ibn-ishaq|p. 464":
+    note: "The Qurayza give up, and their fate is left to Sad ibn Muadh, of their Arab allies. He rules that the men be killed and the women and children taken captive. Ibn Ishaq gives 600 or 700 dead, and says that some put it at 800 or 900."
+    link: "https://archive.org/details/GuillaumeLifeOfMuhammad"
+  "tabari|vol. 6, pp. 67–76":
+    note: "Al-Tabari sets out several reports of the first revelation, each with the names of those who passed it on. One is from Aisha through her nephew Urwa and the scholar al-Zuhri. One is Ibn Ishaq’s, with the lines about Muhammad’s fear. In one, a companion named Jabir says the first words were “O you enveloped in your cloak.” In another, two angels weigh Muhammad against other men."
+    link: "https://archive.org/details/tabarivolume06"
+  "tabari|vol. 6, pp. 80–87":
+    note: "Reports on who was the first male to believe: some name Ali, some Abu Bakr, some Zayd. An early scholar is quoted as saying that there was a difference of opinion."
+    link: "https://archive.org/details/tabarivolume06"
+  "tabari|vol. 6, p. 131":
+    note: "Al-Tabari gives Ibn Ishaq’s account of the meeting at Aqaba. The translators’ note says that to face Syria in prayer means to face Jerusalem, as the Jews did, and that the change to Mecca came about February 624."
+    link: "https://archive.org/details/tabarivolume06"
+  "tabari|vol. 6, pp. 139–147":
+    note: "The plot of Quraysh and the journey to Medina. The translators’ notes say that al-Tabari here follows Ibn Ishaq’s text closely."
+    link: "https://archive.org/details/tabarivolume06"
+  "tabari|vol. 6, pp. 153–156":
+    note: "Reports that Muhammad stayed in Mecca for ten years after the first revelation, or thirteen, or fifteen, and that it came when he was forty, or forty-three."
+    link: "https://archive.org/details/tabarivolume06"
+  "watt-1988|p. xxix":
+    note: "Says that Islam grew as an answer to the problems that came with Mecca’s wealth from trade. Also doubts that Waraqa ever spoke to Muhammad, but thinks his ideas may have reached Muhammad through Khadija."
+    link: "https://archive.org/details/tabarivolume06"
+  "watt-1988|p. xxxiii":
+    note: "“There is no way of discovering how much he knew about Judaism and Christianity before his revelations began.” Watt thinks it unlikely that the Bible had been put into Arabic, or that anyone in Mecca had a copy."
+    link: "https://archive.org/details/tabarivolume06"
+  "watt-1988|p. xxxviii":
+    note: "Asks whether the chapter that begins “Read” was really the first, and says that some scholars placed several chapters before it. Reports that Western scholars have linked the word Namus to the Greek for law, and reads Waraqa as saying that Muhammad’s Lord was the God who came to Moses."
+    link: "https://archive.org/details/tabarivolume06"
+  "watt-1988|p. xli":
+    note: "Weighs the reports about the first male believer. Watt calls the claim for Abu Bakr a Sunni one, made to show that he was the best fitted to lead after Muhammad."
+    link: "https://archive.org/details/tabarivolume06"
+  "watt-1988|pp. xliv–xlvi":
+    note: "Medina’s clans had fought for years, with a great battle about 617, and wanted someone to settle their quarrels. Watt thinks there may well have been a plot in Mecca, and that Muhammad had lost his clan’s protection. He dates the arrival near Medina to 24 September 622."
+    link: "https://archive.org/details/tabarivolume06"
+  "shoemaker-2022|pp. 230–231":
+    note: "Calls the lives of Muhammad “little more than a devout reminiscence” that grew over time, with real memories of his age few and hard to find."
+    link: "https://library.oapen.org/handle/20.500.12657/54672"
+  "shoemaker-2022|pp. 245–246":
+    note: "Argues that Waraqa is missing from the earliest versions of the first revelation and was added later, to give a Christian witness to Muhammad’s call."
+    link: "https://library.oapen.org/handle/20.500.12657/54672"
+  "goerke-2012|p. 3":
+    note: "The opening. The Muslim books were written 150 to 200 years after Muhammad, they often disagree, and nobody has dug in Mecca or Medina. The authors hold that older layers can still be recovered, such as the reports of Urwa, Aisha’s nephew, on the first revelation and the move to Medina."
+    link: "https://www.pure.ed.ac.uk/ws/files/12692843/First_Century_Sources_for_the_Life_of_Muhammad_a_debate.pdf"
+  "goerke-2012|pp. 28–29":
+    note: "On the report of the first revelation. Schoeler traces it to Urwa and suggests, as a guess, that Urwa had it from a storyteller. The authors answer Shoemaker, who traces it no further back than al-Zuhri."
+    link: "https://www.pure.ed.ac.uk/ws/files/12692843/First_Century_Sources_for_the_Life_of_Muhammad_a_debate.pdf"
+  "goerke-2012|pp. 40–42":
+    note: "The conclusion. The authors agree that what can be traced back is small beside the long later books. But they hold that several reports truly go back to Urwa, Aisha’s nephew, and carry real information."
+    link: "https://www.pure.ed.ac.uk/ws/files/12692843/First_Century_Sources_for_the_Life_of_Muhammad_a_debate.pdf"
+  "hoyland-1997|p. 120":
+    note: "Quotes the chronicle of Thomas, a priest, finished in 640. It tells of a battle on 4 February 634 between the Romans and “the Arabs of Muhammad,” twelve miles east of Gaza. The page before places Thomas near Mardin."
+    link: "https://archive.org/details/SeeingIslamAsOthersSawItASurveyAndEvaluationOfChristianJewishAndZoroastrianWritingsOnEarlyIslam"
+  "hoyland-1997|p. 309":
+    note: "Quotes The Secrets of Rabbi Simon ben Yohai. An angel says that God brings the kingdom of Ishmael to free Israel from Rome, and “raises up over them a prophet according to His will.” The page before says that this part seems to date from the Arab conquests."
+    link: "https://archive.org/details/SeeingIslamAsOthersSawItASurveyAndEvaluationOfChristianJewishAndZoroastrianWritingsOnEarlyIslam"
+  "hoyland-1997|p. 479":
+    note: "On the Christian stories of a monk who taught Muhammad. Theophanes, who died in 818, tells of a monk to whom Muhammad’s wife told her fears about his visions."
+    link: "https://archive.org/details/SeeingIslamAsOthersSawItASurveyAndEvaluationOfChristianJewishAndZoroastrianWritingsOnEarlyIslam"
+  "hoyland-1997|p. 486":
+    note: "Quotes John of Damascus, writing in the 730s. He calls Muhammad a false prophet who came upon the Jewish and Christian scriptures, talked with a monk, and “put together his own heresy.”"
+    link: "https://archive.org/details/SeeingIslamAsOthersSawItASurveyAndEvaluationOfChristianJewishAndZoroastrianWritingsOnEarlyIslam"
+  "doctrina-jacobi|Abraham’s letter":
+    note: "A Jew named Abraham writes from Palestine that a prophet has appeared with the Arabs. An old man tells him: “He is a deceiver. Do prophets come with swords and chariots?”"
+    link: "http://andrewjacobs.org/translations/doctrina.html"
+  "sebeos|chapter 30":
+    note: "Jews leave the city of Edessa and go to the Arabs. A merchant named Muhammad teaches the Arabs to know the God of Abraham, “especially since he was informed and knowledgeable about Mosaic history.” He gives them four laws and tells them that God promised the land to Abraham’s children. Then the armies set out."
+    link: "https://www.attalus.org/armenian/seb9.htm"
+  "maimonides-yemen|on the verses of the Torah":
+    edition: "Translation from Sefaria (CC-BY-SA). A short extract."
+    link: "https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Teiman.11"
+    lines:
+      - { text: "Moreover, another notion is conveyed in the words \"from the midst of thee from thy brethren like unto me,\" namely, that he will be one of you, that is, a Jew." }
+      - { text: "… The words \"like unto me\" were specifically added to indicate that only the descendants of Jacob are meant." }
+  "jewish-encyclopedia|Mohammed":
+    note: "Retells Muhammad’s life from the Muslim books. Says that the Arabs of Medina knew of one God from the Jewish tribes there, that the Jews were included in his treaty with the town, and that relations were friendly for a year. Calls the charges against two Jewish tribes pretexts. Its judgment of Muhammad is harsh."
+    link: "https://www.jewishencyclopedia.com/articles/10918-mohammed"
+  "wikipedia|Constitution of Medina":
+    note: "Sums up what scholars say of the document: that it is widely accepted as real, that one scholar saw eight papers in it but most now treat it as one, that the three best-known Jewish tribes are not named, that some early Muslim historians, al-Tabari among them, left it out, and that it has been called the world’s first constitution."
+    link: "https://en.wikipedia.org/wiki/Constitution_of_Medina"
+  "wikishia|Bi'tha":
+    note: "Gives the Shia view of Muhammad’s call: on the 27th of the month of Rajab, thirteen years before the move to Medina, and kept as a feast. It doubts the reports in which he is afraid or needs Waraqa to assure him."
+    link: "https://en.wikishia.net/view/Bi'tha"
+  "wikishia|Hadith Yawm al-Dar":
+    note: "Tells of the meal at which Muhammad called about forty of his relatives to Islam and named Ali as the one to follow him. Shia scholars use it as proof that Ali was to lead straight after Muhammad."
+    link: "https://en.wikishia.net/view/Hadith_Yawm_al-Dar"
+  "wikishia|Faith of Abu Talib":
+    note: "Says that Shia Muslims agree that Abu Talib believed in Muhammad, and that Sunni writers deny it. Quotes his poems, and a saying that he was the best of those who helped Muhammad in secret."
+    link: "https://en.wikishia.net/view/Faith_of_Abu_Talib"
+  "wikishia|Laylat al-Mabit":
+    note: "Tells of the night when Ali slept in Muhammad’s bed. Ali asks only whether Muhammad will be safe. Says that Shia and Sunni scholars report that a verse of the Qur’an, 2:207, came down about him."
+    link: "https://en.wikishia.net/view/Laylat_al-Mabit"
+  "bukhari|4":
+    note: "A companion named Jabir reports that the revelation paused. Then Muhammad saw the angel seated between the sky and the earth, went home and asked to be wrapped up, and the words “O you wrapped up, arise and warn” came."
+    link: "https://sunnah.com/bukhari:4"
+  "bukhari|40":
+    note: "Reports that in Medina Muhammad prayed facing Jerusalem for sixteen or seventeen months, then turned to the Kaaba. The Jews had been pleased with the first direction and disapproved of the change."
+    link: "https://sunnah.com/bukhari:40"
+  "bukhari|399":
+    note: "Reports that Muhammad prayed facing Jerusalem for sixteen or seventeen months and wished to face the Kaaba, and that a verse of the Qur’an then told him to."
+    link: "https://sunnah.com/bukhari:399"
+  "bukhari|3941":
+    note: "Muhammad is reported to have said that if ten of the Jews had believed him, all the Jews would have."
+    link: "https://sunnah.com/bukhari:3941"

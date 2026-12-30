@@ -46,10 +46,10 @@ export function StoryPath({ groups }: { groups: LineGroup[] }) {
   return (
     <div className="space-y-10">
       {groups.filter((g) => g.id !== "after" && (g.stories.length > 0 || g.led)).map((g) => <Part key={g.id} g={g} />)}
-      <section id="after-the-temple" aria-labelledby="g-after" className="grid scroll-mt-6 gap-4 lg:grid-cols-[12rem_minmax(0,1fr)]">
+      <section id="after-the-temple" aria-labelledby="g-after-the-temple" className="grid scroll-mt-6 gap-4 lg:grid-cols-[12rem_minmax(0,1fr)]">
         <div>
-          <h2 id="g-after" className="font-display text-xl font-semibold">After the Temple: the rabbis</h2>
-          <p className="text-sm text-foreground/70">After 70 CE</p>
+          <h2 id="g-after-the-temple" className="font-display text-xl font-semibold">After the Temple: the rabbis</h2>
+          <p className="text-sm text-foreground/70">From 70 CE</p>
         </div>
         <p className="max-w-2xl leading-relaxed">
           <span className="font-semibold">Who is in charge:</span> Rome still rules the land. With no Temple, the priests lose their main work. Over the next centuries the rabbis, teachers of Jewish law, become the people Jews turn to.{" "}

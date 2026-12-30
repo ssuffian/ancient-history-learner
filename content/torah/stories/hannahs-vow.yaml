@@ -248,13 +248,13 @@ fuller:
     - { title: "The hard message", text: "Eli’s sons put off changing their lives. “When we grow old, then will we repent,” they say. At night God speaks to Samuel, in voices that will not frighten a child. The message is about the man who brought him up. Eli tells him to hide nothing. Before you were born, he says, God promised Israel that you would be a prophet.", cites: ["pseudo-philo|52.4", "pseudo-philo|53.1-5", "pseudo-philo|53.12"] }
 debates:
   - question: "Was this once the story of King Saul’s birth?"
-    short: "Hannah explains Samuel’s name with a word that is really Saul’s name."
+    short: "Some scholars think so. In the Bible, Hannah names her son Samuel because she asked God for him. But the Hebrew word for “asked” is close to the name Saul, not Samuel. So a story about Saul, Israel’s first king, may have been moved to Samuel, the prophet. Others say that it is only loose wordplay."
     sides:
       - { voice: scholars, teller: scholars, title: "Yes, it was moved to Samuel", text: "The word “ask” comes again and again, and once it is exactly the name Saul. People who admired Samuel may have taken a story about the king and given it to the prophet.", cites: ["1sam|1 Sam 1:28", mccarter-1980] }
       - { voice: scholars, teller: scholars, title: "No, it is a play on words", text: "Bible writers explain names loosely. The writer may want us to think of Saul here, because Samuel will one day make him king. That does not mean the story was ever about him.", cites: ["1sam|1 Sam 1:20", "1sam|1 Sam 10:1"] }
       - { voice: jewish, teller: rabbis, title: "The name fits Samuel", text: "Rashi hears two parts in it. The end, “el,” means God. The rest reminds him of “I asked.” Together they say: I asked God for him.", cites: ["rashi|I Samuel 1:20"] }
   - question: "Who first sang Hannah’s song?"
-    short: "The song prays for a king, at a time when Israel has none."
+    short: "Many scholars think that it was first sung for a king. In the Bible, Hannah sings it when she leaves her little son Samuel to serve God. But it is about winning battles, and it prays for a king when Israel has none. Jewish tradition says that Hannah was a prophet, and could see that kings were coming."
     sides:
       - { voice: scholars, teller: scholars, title: "Singers at a king’s court", text: "It is a song of victory. It fits a king who has beaten his enemies better than a mother who leaves her child. A writer chose it for her because of one line.", cites: ["1sam|1 Sam 2:1-10", mccarter-1980] }
       - { voice: jewish, teller: rabbis, title: "Hannah, who could see ahead", text: "Hannah was a prophet. She sang about kings who were not yet born, and one of them would be made king by her own son.", cites: ["talmud-bavli|Megillah 14a:13", "talmud-bavli|Megillah 14a:18"] }

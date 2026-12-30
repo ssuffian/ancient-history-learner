@@ -213,19 +213,19 @@ fuller:
     - { when: About 405 BCE, name: "Euripides, Iphigenia at Aulis", text: "The fullest telling of the sacrifice itself.", cites: [iphigenia] }
 debates:
   - question: "Which son was it?"
-    short: "In Genesis it is Isaac. The Qur’an gives no name, and most Muslims today say Ismail."
+    short: "Genesis says that it was Isaac, Abraham’s son with his wife Sarah. The Qur’an tells the story without naming the son. Most Muslims today say that it was Ismail (Ishmael in English), Abraham’s firstborn, whose mother was Hagar. The earliest Muslim scholars were divided about it."
     sides:
       - { voice: jewish, teller: rabbis, title: Isaac, text: "Genesis names him four words after “thine only son.” The rabbis noticed that this is hard on Ishmael, and had Abraham say so.", cites: ["gen|Gen 22:1-2", "rashi|Genesis 22:2"] }
       - { voice: islamic, teller: quran, title: "Ismail, say most", text: "The birth of Isaac is announced after the story, as a reward. And only the firstborn was ever an “only son.”", cites: ["quran|Q 37:112-113"] }
       - { voice: scholars, teller: scholars, title: "Early Muslims were divided", text: "Reuven Firestone counted the early reports and found the two sides about even. Ismail became the usual answer only later.", cites: [firestone-1990] }
   - question: "Is the story against child sacrifice?"
-    short: "It is usually read that way. The text itself is harder than that."
+    short: "Many readers think so. God tells Abraham to sacrifice his son, then stops him, and a ram dies in the boy’s place. On this view the story explains why Israel does not kill children for God. Others point out that nobody in the story calls the command wrong. Abraham is even praised for being ready to obey it."
     sides:
       - { voice: scholars, teller: scholars, title: "Yes: it shows the custom ending", text: "God says stop, and an animal takes the child’s place. The story explains why Israel does not do what its neighbors did.", cites: ["gen|Gen 22:12-13", "deut|Deut 12:31"] }
       - { voice: scholars, teller: scholars, title: "No: it praises the readiness", text: "Levenson points out that nobody in the story condemns the command. Abraham is blessed because he was willing. The ideal stays, and an animal is allowed to stand in.", cites: [levenson-1993, "gen|Gen 22:16-18"] }
       - { voice: jewish, teller: rabbis, title: "God never wanted it", text: "The Talmud reads Jeremiah’s line “neither came it into My mind” as being about Isaac.", cites: ["talmud-bavli|Taanit 4a", "jer|Jer 19:5"] }
   - question: "Should Abraham have said no?"
-    short: "He argued with God to save the strangers of Sodom. For his own son he says nothing."
+    short: "Readers disagree. In Genesis, God tells Abraham to sacrifice his son, and he sets out without a word of protest. The German philosopher Immanuel Kant said that he should have refused. The Danish Christian thinker Søren Kierkegaard said that only faith can make sense of what he did. In a Jewish tradition Abraham did have an objection, and told God about it afterward."
     sides:
       - { voice: scholars, teller: scholars, title: "Yes, said Kant", text: "The German philosopher Immanuel Kant thought he should have answered: that I ought not to kill my good son is certain. That you, who appear to me, are God is not.", cites: [kant-1798] }
       - { voice: christian, teller: new-testament, title: "It cannot be explained, said Kierkegaard", text: "The Danish Christian thinker Søren Kierkegaard wrote that by every rule of right and wrong Abraham is a murderer. Only faith makes him something else, and nobody else can understand it. That should frighten us.", cites: [kierkegaard-1843] }

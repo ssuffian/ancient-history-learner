@@ -261,13 +261,13 @@ fuller:
     - { title: "The song", text: "The women come out dancing, and give David ten thousands and Saul only thousands. Saul is displeased. He becomes afraid of David, and sends him away to lead a thousand men.", cites: ["septuagint|1 Sam 18:6-8"] }
 debates:
   - question: "Who killed Goliath?"
-    short: "The Bible names David in one place and Elhanan in another."
+    short: "The Bible gives two answers. In the famous story the young David kills Goliath, the giant, with a sling. But a short list in 2 Samuel says that a soldier named Elhanan killed him. Many scholars think that Elhanan did it, and that people later told the story about David. Others say that Elhanan was another name for David, or that he killed Goliath’s brother."
     sides:
       - { voice: scholars, teller: scholars, title: "Elhanan, and the story moved to David", text: "A short note in an army list has no reason to invent anything. It is easier to see how a soldier’s deed was given to his king than the other way around.", cites: ["2sam|2 Sam 21:19", mccarter-1984] }
       - { voice: jewish, teller: rabbis, title: "Elhanan is David", text: "Rashi reads the two verses together. We know that David killed Goliath, so Elhanan must be another name for him.", cites: ["rashi|II Samuel 21:19"] }
       - { voice: torah, title: "Elhanan killed his brother", text: "The Book of Chronicles says that Elhanan killed Lahmi, the brother of Goliath. Some readers think this is the correct line, and that a copyist damaged the one in Samuel.", cites: ["1chr|1 Chr 20:5"] }
   - question: "Which version came first, the long one or the short one?"
-    short: "The oldest Greek copies are much shorter than the Hebrew. Someone added, or someone cut."
+    short: "Scholars disagree. The story of David and Goliath is much shorter in the oldest Greek copies of the Bible than in the Hebrew. Some think that the short story came first, and that a second one was joined to it later. Others think that the long one came first, and that an editor cut the parts that did not agree with each other."
     sides:
       - { voice: scholars, teller: scholars, title: "The short one", text: "The short story makes sense alone, and so do the extra parts. Two complete stories were probably joined after the Greek translators’ copy was made.", cites: [mccarter-1980, "septuagint|1 Sam 17:11-32"] }
       - { voice: scholars, teller: scholars, title: "The long one", text: "Other scholars answer that the long story is full of problems, and the short one has none. An editor who wanted a tidy story would cut exactly the parts that are missing.", cites: ["1sam|1 Sam 17:55-58", "septuagint|1 Sam 17:11-32"] }

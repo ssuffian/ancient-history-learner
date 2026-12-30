@@ -240,18 +240,18 @@ fuller:
     - { title: "The price", text: "Joshua rises from his grave, and tells him the only way. Talut gives up his kingdom. His thirteen sons go into battle before him and fall, and then he falls too. David becomes king, and God makes him a prophet.", cites: ["tabari|Talut and David, the repentance"] }
 debates:
   - question: "Whose fault was it?"
-    short: "Doeg spoke, Saul gave the order, and David had lied. Readers have argued about the blame ever since."
+    short: "King Saul gave the order, but others had a part in it. David lies to the priests of the town of Nob to get food. Doeg, one of Saul’s men, sees him there and tells Saul, and Saul has the priests killed. The Jewish historian Josephus blames Saul. The rabbis blamed several people, David among them. The Bible also ties the deaths to an old warning against the priests’ family."
     sides:
       - { voice: jewish, title: "Saul’s", text: "Josephus says that the priest’s answer was fair, and that Saul acted out of fear and power. A king should have asked for proof.", cites: ["josephus-antiquities|6.12.6", "josephus-antiquities|6.12.7"] }
       - { voice: jewish, title: "Many people’s", text: "The rabbis find something for everyone to answer for. Doeg informed, David lied, and Jonathan forgot the bread. Abner, some say, should have protested.", cites: ["talmud-bavli|Sanhedrin 95a:6", "talmud-bavli|Sanhedrin 104a:5", "talmud-bavli|Sanhedrin 20a:10"] }
       - { voice: torah, title: "It had been foretold", text: "The Bible also ties these deaths to an old warning against the family of Eli, whose sons had been bad priests. It never says that this makes Saul innocent.", cites: ["1sam|1 Sam 2:31-33", "1kgs|1 Kgs 2:27"] }
   - question: "Did the priest know that David was running away?"
-    short: "He was afraid when he saw David alone. He told Saul that he knew nothing."
+    short: "Probably not. David comes to the priest Ahimelech alone and says that he is on a secret errand for King Saul. In fact he is running away from him. Ahimelech gives him bread, and later tells Saul that he knew nothing. Saul does not believe him and has him killed. But the reader has heard David’s lie, and knows that the priest was deceived."
     sides:
       - { voice: jewish, title: "No, he was deceived", text: "David told him that he was on the king’s business. In Josephus the priest says that he would have wronged the king if he had refused.", cites: ["1sam|1 Sam 21:2", "josephus-antiquities|6.12.5"] }
       - { voice: torah, title: "Saul was sure that he did", text: "Saul says that the priests “knew that he fled” and did not tell him. The storyteller lets us hear David’s lie, so we know that the king is wrong.", cites: ["1sam|1 Sam 22:17", "1sam|1 Sam 21:2"] }
   - question: "Why does Mark name the wrong priest?"
-    short: "In the Gospel of Mark, Jesus says that Abiathar was high priest. In Samuel it is his father, Ahimelech."
+    short: "It is probably a simple mistake, many scholars think. In the Gospel of Mark, Jesus says that David was given holy bread when Abiathar was high priest. In the First Book of Samuel the priest is Ahimelech, Abiathar’s father. Some Christians answer that Mark means only that it happened in Abiathar’s lifetime."
     sides:
       - { voice: scholars, title: "It is a mix-up", text: "Father and son served one after the other, and the son was better known. Matthew and Luke tell the same scene without the name, perhaps because they saw the problem.", cites: ["mark|Mark 2:26", "matthew|Matt 12:3-4", "luke|Luke 6:3-4"] }
       - { voice: christian, title: "It means “in the time of Abiathar”", text: "Abiathar was alive then, and became the famous priest of David’s reign. On this reading Mark names the time, and not the man who gave the bread.", cites: ["mark|Mark 2:26", "1sam|1 Sam 22:20", "1sam|1 Sam 23:6"] }

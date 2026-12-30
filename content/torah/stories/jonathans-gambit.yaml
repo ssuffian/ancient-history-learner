@@ -202,12 +202,12 @@ fuller:
     - { title: "Father and son", text: "God does not answer the priest. Saul swears to kill the guilty man, even if it is his son. The lot falls on Jonathan. He does not beg. It is a comfort, he says, to die when my people have won. But the army swears that it will not let him die. They take him away from his father, and pray for him.", cites: ["josephus-antiquities|6.6.5"] }
 debates:
   - question: "Are the lost words in Saul’s prayer really the old ones?"
-    short: "The prayer is much longer in Greek than in Hebrew."
+    short: "Many scholars think so. King Saul prays to find out who has broken his order. The prayer is short in the Hebrew Bible and much longer in the old Greek translation. A copyist’s eye may have jumped from one word to the same word further on, and so lost the middle. The short Hebrew can still be read as a sentence that makes sense."
     sides:
       - { voice: scholars, teller: scholars, title: "Yes, they were skipped by accident", text: "The same word comes at both ends of the gap, and that is just where copyists’ eyes jump. The longer prayer also explains what the short one means.", cites: [mccarter-1980, "septuagint|1 Sam 14:41-42"] }
       - { voice: jewish, teller: rabbis, title: "The Hebrew makes sense as it is", text: "Rashi worked with the short Hebrew sentence. He understood it as a prayer about the lots: give a true lot. He did not know that there was a longer one.", cites: ["rashi|I Samuel 14:41"] }
   - question: "Did the British army really copy Jonathan’s plan in 1918?"
-    short: "One officer says so, in a book he wrote five years later."
+    short: "Perhaps, but there is only one witness. In the Bible, Saul’s son Jonathan surprises an enemy camp at Michmash by a hidden path. A British officer, Vivian Gilbert, wrote that his army read this story in 1918 and took the same village in the same way. The army did take it at dawn. But its own record says nothing about the Bible."
     sides:
       - { voice: scholars, teller: scholars, title: "It may be true", text: "The village was taken at dawn, just as Gilbert says. Many British officers knew their Bibles well, and the valley had not changed.", cites: ["gilbert-1923|chapter 13", "eef-record-1919|14 February 1918"] }
       - { voice: scholars, teller: scholars, title: "It should be told with care", text: "The army’s record names a different brigade from Gilbert’s own, and says nothing about the Bible. Gilbert names no names. A story this neat needs a second witness.", cites: ["eef-record-1919|14 February 1918", "gilbert-1923|chapter 13"] }

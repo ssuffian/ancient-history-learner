@@ -230,19 +230,19 @@ fuller:
     - { when: "About 150 BCE", name: "Jubilees", text: "Two oaths, a broken promise, and a brother killed.", cites: ["jubilees|37:1-13", "jubilees|38:1-9"] }
 debates:
   - question: "Did Isaac know who was in front of him?"
-    short: "He doubts it aloud, touches, smells, and asks again. Then he blesses him all the same."
+    short: "Genesis says that he did not. Isaac is old and blind, and means to bless his older son, Esau. The younger son, Jacob, comes in dressed as Esau. Isaac notices that the voice is Jacob’s, but blesses him all the same. So some modern readers think that a part of him knew."
     sides:
       - { voice: jewish, title: "He was deceived", text: "Genesis says that he did not recognize him, and that he trembled when he found out. The rabbis have two angels hold Jacob up, because he was so afraid of being caught.", cites: ["gen|Gen 27:23", "gen|Gen 27:33", "genesis-rabbah|65:19"] }
       - { voice: jewish, title: "Heaven kept him from knowing", text: "Jubilees says that God took away his power to notice. The rabbis say that he became blind so that Jacob could take the blessings.", cites: ["jubilees|26:13-18", "rashi|Genesis 27:1"] }
       - { voice: scholars, title: "Part of him knew", text: "He names Jacob’s voice himself, and still goes on. Some modern readers think that he let it happen, because he could not bring himself to choose. The text does not say so.", cites: ["gen|Gen 27:21-23"] }
   - question: "Were Rebekah and Jacob right?"
-    short: "God had told her how it would end. Nobody told her to do it this way."
+    short: "Readers disagree. Rebekah helps her son Jacob trick his blind father, Isaac, into giving him the blessing meant for his brother, Esau. Some rabbis defend them, because God had told Rebekah that the younger son would lead. Other Jewish texts say that Jacob did wrong and that his family paid for it. Augustine, an early Christian teacher, called it a holy sign and not a lie."
     sides:
       - { voice: jewish, title: "They did what God wanted", text: "Rashi explains Jacob’s words so that they are not a lie, and says that the birthright was already his. Isaac himself lets the blessing stand.", cites: ["rashi|Genesis 27:19", "rashi|Genesis 27:36", "gen|Gen 27:33"] }
       - { voice: jewish, title: "They did wrong, and paid for it", text: "The prophet Hosea brings up Jacob’s heel-holding when he accuses the people. The rabbis hear Esau’s cry come back in the days of Esther.", cites: ["hosea|Hosea 12:2-3", "genesis-rabbah|67:4"] }
       - { voice: christian, title: "It was a sign of something greater", text: "Augustine will not call it a lie. For him the scene points to Christ and to the peoples who will be blessed in him.", cites: ["augustine-city-of-god|16.37"] }
   - question: "What does “Esau I hated” mean?"
-    short: "The words are from the prophet Malachi, and Paul repeats them. Readers disagree about whom they are about."
+    short: "It is probably about two countries, not two brothers. The prophet Malachi says that God loved Jacob and hated Esau. By then the two names stood for two peoples: Israel, and its neighbor Edom, which lay in ruins. In the New Testament Paul uses the line to say that God is free to choose. Christians have argued ever since about whether he meant whole peoples or each person."
     sides:
       - { voice: scholars, title: "It is about two countries", text: "Malachi is looking at the ruins of Edom after its fall. He says that God has kept Judah alive and has not rebuilt Edom.", cites: ["mal|Mal 1:2-4"] }
       - { voice: christian, title: "It is about God’s free choice", text: "For Paul it shows that God’s choice does not depend on what people have done. Some Christians, from Augustine on, concluded that God chooses each person who will be saved. Others say that Paul means peoples and their tasks.", cites: ["romans|Rom 9:10-13"] }

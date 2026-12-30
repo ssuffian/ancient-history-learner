@@ -254,26 +254,26 @@ fuller:
     - { when: "About 900–600 BCE", name: "In Assyria", text: "Assyria, in the north of Iraq, had its own chief god, Ashur. Some copies made there put him in Marduk’s place.", cites: ["wikipedia|Enuma Elish"] }
 debates:
   - question: "How old is the world, and how long were the days?"
-    short: "Some readers take the days and the ages literally. Others, in all three faiths, have not for a very long time."
+    short: "Science measures the earth at about 4.5 billion years old. The Bible gives no number. Some Jews and Christians add up the ages in it, take the six days of creation as real days, and get about 6,000 years. Many others in both faiths, and most Muslims, think that God’s “days” can mean very long ages."
     sides:
       - { voice: christian, teller: christians, title: "Six real days, about 6,000 years ago", text: "James Ussher, an Irish archbishop, worked out in 1650 that the world began in 4004 BCE. Many Christians today still hold to six days of 24 hours, and to an earth that is only thousands of years old.", cites: [ussher-1650, "wikipedia|Day-age creationism"] }
       - { voice: jewish, teller: rabbis, title: "The calendar counts, and the text does not say", text: "The Jewish calendar counts from 3761 BCE, and some Jews take that as the world’s age. Others point to Rashi, who says that the first line does not teach the order of things, or to the rabbis’ earlier worlds.", cites: ["rashi|Genesis 1:1", "genesis-rabbah|3:7"] }
       - { voice: islamic, teller: quran, title: "God’s days are not ours", text: "The Qur’an speaks of a day like a thousand years. So most Muslims have had little trouble with a very old earth. The making of Adam himself is argued about more.", cites: ["quran|Q 22:47", "quran|Q 32:5"] }
       - { voice: scholars, teller: scholars, title: "Billions of years, and another kind of text", text: "The universe is measured at about 13.8 billion years and the earth at 4.5 billion. Many Bible scholars say that Genesis 1 was never meant to answer that. It says who made the world, and that it is good.", cites: ["wikipedia|Day-age creationism", "thetorah|Five Ancient Near Eastern Myths"] }
   - question: "Who was the snake?"
-    short: "In Genesis it is an animal. The devil was found in it later."
+    short: "In Genesis the snake is only an animal, and the devil is never mentioned. Later readers said more. Most Christians say that the snake was Satan. In Jewish tradition it is a jealous animal, or an animal that a wicked angel rode on."
     sides:
       - { voice: scholars, teller: scholars, title: "A snake", text: "Genesis lists it among the beasts, and its punishment is that of an animal. Satan is never named in Genesis.", cites: ["gen|Gen 3:1", "gen|Gen 3:14", "thetorah|Five Ancient Near Eastern Myths"] }
       - { voice: christian, teller: christians, title: "Satan", text: "The Book of Revelation calls the devil “the old serpent.” Most Christians have read the garden in that light ever since.", cites: ["revelation|Rev 12:9"] }
       - { voice: jewish, teller: rabbis, title: "A jealous animal, or an angel’s mount", text: "In the Talmud it is an animal that envied Adam. A later book has the angel Sammael riding on it.", cites: ["talmud-bavli|Sanhedrin 59b:22", "pirkei-de-rabbi-eliezer|13"] }
   - question: "Are we all paying for what they did?"
-    short: "Genesis says that life became hard and that people die. Whether guilt is passed on is where the faiths part."
+    short: "The religions disagree. Many Christians teach that everyone is born sharing in the guilt or the damage of Adam and Eve’s sin. Judaism and Islam teach that each person answers only for their own deeds. Genesis itself says that life became hard and that people die, but does not speak of guilt passed on to children."
     sides:
       - { voice: christian, teller: christians, title: "Yes, and Christ sets it right", text: "Paul says that death came to all through Adam. Augustine taught that his guilt is inherited too. Not all churches follow him in that.", cites: ["romans|Rom 5:12-19", "wikipedia|Original sin"] }
       - { voice: jewish, teller: rabbis, title: "Each for his own deeds", text: "The Talmud quotes the prophet Ezekiel: a son shall not carry his father’s wrong. Another view there is that death itself did come from the garden.", cites: ["talmud-bavli|Shabbat 55a:17-18", "talmud-bavli|Shabbat 55b:3", "ezek|Ezek 18:20"] }
       - { voice: islamic, teller: quran, title: "No. God forgave them", text: "Adam and his wife asked for mercy and were given it. No soul carries another’s load.", cites: ["quran|Q 7:23", "quran|Q 2:37", "quran|Q 35:18"] }
   - question: "Does the story put men above women?"
-    short: "It has been used that way for two thousand years. Readers have found the opposite in it too."
+    short: "Readers disagree. One letter in the New Testament says that women should not teach men, because Adam was made first and Eve was tricked. Many scholars answer that Genesis makes man and woman equal at first, both in God’s image. The husband’s rule over his wife comes only later, as one of the bad results of eating the fruit."
     sides:
       - { voice: christian, teller: christians, title: "Yes, said one letter", text: "First Timothy says that Adam was made first and that Eve was tricked. So a woman should not teach a man.", cites: ["1timothy|1 Tim 2:11-15"] }
       - { voice: jewish, teller: rabbis, title: "They began as one", text: "In one midrash man and woman were a single body with two faces. Neither came first.", cites: ["genesis-rabbah|8:1", "talmud-bavli|Berakhot 61a:5"] }

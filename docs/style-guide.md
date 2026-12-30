@@ -28,6 +28,23 @@ Say who or what something is in the same sentence where it first appears.
 - Add names that come up on many pages to `content/torah/glossary.yaml`. The reader can then tap them. A tap is a bonus. The sentence must work without it.
 - Never write "of course", "famously" or "as everyone knows".
 
+## The first answer to a question
+
+This is the short text under every question: `short` in `questions.yaml`, `short` in a story's `debates`, and the text of a weekly reading's `ask`. Many readers read nothing else, so it must be a real answer and make sense alone.
+
+1. **Answer first.** Start with "Yes", "Probably not, most historians say", "The Bible gives two answers" or "Nobody knows". The reader should not have to work out which it is.
+2. **Say what the question is about.** Name the people, the event and the place, and explain each one. A reader may not know the story.
+3. **Say who disagrees, and about what.** Not "this is argued". Say "Some scholars think …. Others think …."
+4. **Give the content, not a hint of it.** If the answer says that there are reasons, sides or changes, say what they are.
+
+Use 2 to 6 short sentences, about 40 to 70 words. `npm test` fails if one has under 25 words or over 80.
+
+| Not this | This |
+|---|---|
+| Genesis simply says that he had one. | Genesis does not say who she was or where she came from. The old Jewish answer is that Cain married his sister. |
+| The Bible says so, and is against it. Whether they saw her as God’s wife is argued. | They worshipped a goddess called Asherah as well as the God of the Bible, and the Bible condemns them for it. Scholars disagree about whether those people saw her as God’s wife. |
+| Later, female pictures of God’s wisdom came up again, in new forms. | Later Jewish books describe God’s wisdom as a woman. |
+
 ## Leave out
 
 - Jokes, winks and wordplay that you must already know the story to get.

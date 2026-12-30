@@ -248,13 +248,13 @@ fuller:
     - { title: "Thanks, and a curse", text: "Rahab comes to Joshua. He thanks her, gives her land, and honors her always. He knocks down what the fire has left. Whoever builds the city again, he says, will lose his oldest and his youngest son.", cites: ["josephus-antiquities|5.1.7", "josephus-antiquities|5.1.8"] }
 debates:
   - question: "Did the walls of Jericho fall in Joshua’s time?"
-    short: "There are fallen walls at Jericho. The argument is about how old they are."
+    short: "Probably not, most archaeologists say. Jericho, near the Jordan River, did have great walls that fell. But the city burned about 1550 BCE, some three hundred years before the time when most scholars would put Joshua, who leads Israel in the story. The American archaeologist Bryant Wood dates the fire to about 1400 BCE and thinks that it fits the Bible. Few others accept his date."
     sides:
       - { voice: scholars, teller: scholars, title: "No, they fell long before", text: "Kathleen Kenyon showed that the wall which looked like Joshua’s was about a thousand years too old. The last great city burned about 1550 BCE. Later tests on burned grain from that fire agree with her.", cites: [kenyon-1957, bruins-1995] }
       - { voice: scholars, teller: scholars, title: "Yes, about 1400 BCE", text: "Bryant Wood, an American archaeologist, looked at the pottery again in 1990, and thinks that the great fire was about 1400 BCE. He points to the jars full of burned grain: a hungry army would have taken it, but the Bible says that Israel kept nothing. Few others accept his date.", cites: [wood-1990] }
       - { voice: scholars, teller: scholars, title: "The wall may have washed away", text: "Kenneth Kitchen, a British expert on Egypt, thinks that there was a small town in the 1200s BCE. He says that wind and rain have worn its remains away. Others answer that a missing wall cannot prove anything.", cites: [kitchen-2003, dever-2003] }
   - question: "How can people read the killing at Jericho?"
-    short: "Readers who honor this book have struggled with the chapter for two thousand years."
+    short: "There is no answer that everyone accepts. In the Book of Joshua, Israel kills nearly everyone in Jericho, children too, because God orders it. Some Christians read it as a picture of fighting our own faults. The rabbis said that every city was offered peace first. Some scholars say that the story has been used to excuse real killing, and that readers must call it wrong."
     sides:
       - { voice: christian, teller: christians, title: "As a war inside us", text: "Origen, writing about 250 CE, says that the enemies are our own faults. Read in this way, the book teaches peace.", cites: ["origen-joshua|1.7", "origen-joshua|14.1"] }
       - { voice: jewish, teller: rabbis, title: "As a last choice", text: "The rabbis say that every city was first offered peace, or a safe way out. Only those who chose war had one.", cites: ["deuteronomy-rabbah|5:14"] }

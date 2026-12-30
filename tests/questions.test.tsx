@@ -4,6 +4,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import QuestionPage from "@/app/questions/[slug]/page";
 import StoryPage from "@/app/stories/[slug]/page";
 import { loadTorah } from "@/lib/torah/load";
+import { questionList } from "@/lib/find/build";
 import { questionsAbout } from "@/lib/torah/questions-about";
 
 afterEach(cleanup);
@@ -34,5 +35,15 @@ describe("questions that tell a history", { timeout: 20_000 }, () => {
   it("links a story to its bigger questions", async () => {
     render(await StoryPage({ params: Promise.resolve({ slug: "the-hammer" }) }));
     expect(hrefs()).toContain("/questions/maccabees-and-jesus");
+  });
+});
+
+describe("the first answer to a question", () => {
+  it("is a full answer, not a teaser", async () => {
+    const { full, stories, table } = questionList(await loadTorah());
+    // Holiday questions are longer: they are talked through at the table.
+    const all = [...full, ...stories, ...table.filter((x) => x.href.startsWith("/calendar/"))];
+    const count = (x: { text: string }) => x.text.split(/\s+/).length;
+    expect(all.filter((x) => count(x) < 25 || count(x) > 80).map((x) => `${count(x)} words: ${x.q}`)).toEqual([]);
   });
 });

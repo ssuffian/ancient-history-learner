@@ -257,19 +257,19 @@ fuller:
     - { when: "Before 923 CE", name: "Al-Tabari", text: "Several reports side by side. In one the child scrapes the ground with his foot, and the water comes up there.", cites: ["tabari|vol. 2, pp. 72–75"] }
 debates:
   - question: "Did Abraham really live?"
-    short: "Nobody can show it either way. The argument is about how old the stories are."
+    short: "Nobody can prove it either way. No writing or object from his time names him. Some scholars think that his stories were made up many centuries later, because they mention camel caravans and peoples of a later age. Others think that the way of life in them is truly old. Many Jews, Christians and Muslims believe that he lived because their scriptures say so."
     sides:
       - { voice: scholars, title: "The stories are late", text: "Israel Finkelstein and Neil Asher Silberman point to camel caravans, Philistines and Chaldeans. All of these belong to the time after 1200 BCE, and mostly after 1000. In their view the stories mirror the world of the kings of Judah.", cites: [finkelstein-silberman-2001] }
       - { voice: scholars, title: "The background is old", text: "The Egyptologist Kenneth Kitchen argues that the way of life and some of the names suit the years 2000 to 1500 BCE. Later scribes, he says, brought a few words up to date.", cites: [kitchen-2003] }
       - { voice: islamic, title: "He was a prophet of God", text: "For most Muslims, as for many Jews and Christians, Abraham’s life is known from revelation. It does not wait for proof from the ground.", cites: ["quran|Q 19:41-50"] }
   - question: "Was Sarah right to send them away?"
-    short: "God takes her side in Genesis. Readers of all three faiths have still been troubled."
+    short: "Readers disagree. Sarah has Abraham send away Hagar, a slave who had borne him a son, and the boy, Ishmael. In Genesis God tells Abraham to do as Sarah says. Many rabbis defended her, and said that Ishmael was a danger to her own son, Isaac. Many readers today feel for Hagar, who is sent into the desert with a little bread and water."
     sides:
       - { voice: jewish, title: "Yes: Isaac was in danger", text: "Many rabbis say that Ishmael worshiped idols, or shot at his brother. Rashi repeats these charges. He also says that Sarah saw farther than Abraham did.", cites: ["genesis-rabbah|53:11", "rashi|Genesis 21:9", "rashi|Genesis 21:12"] }
       - { voice: jewish, title: "It was about the inheritance", text: "Rabbi Shimon ben Yohai says that Ishmael only claimed his double share. Sarah’s own words are about who will inherit.", cites: ["genesis-rabbah|53:11", "gen|Gen 21:10"] }
       - { voice: scholars, title: "Look at it from Hagar’s side", text: "Modern readers have pointed out that she is used, and then put out with a little bread and water. God does not undo that, but he hears the boy, speaks to her by name, and stays with them.", cites: ["gen|Gen 21:14-20", "wikipedia|Hagar"] }
   - question: "Did Hagar leave twice, or is it one story told twice?"
-    short: "Genesis has two scenes. Many scholars think that they began as one."
+    short: "Many scholars think that it is one story told twice. In Genesis 16 Hagar, Sarah’s slave, runs away into the desert. In Genesis 21 she is sent away. Both times an angel speaks to her near water. The rabbis read them as two separate events, fourteen years or more apart."
     sides:
       - { voice: scholars, title: "One story, two versions", text: "Both have Sarah’s anger, the desert, an angel, water and a promise. One says “the LORD” and the other says “God.” An editor kept both and sent Hagar home in between.", cites: ["gen|Gen 16:7-14", "gen|Gen 21:14-19", friedman-1987] }
       - { voice: jewish, title: "Two events", text: "The rabbis read them in order, fourteen years or more apart. In Genesis Rabbah Hagar reminds God, at the second well, of what he told her at the first.", cites: ["genesis-rabbah|53:13"] }

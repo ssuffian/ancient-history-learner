@@ -631,19 +631,19 @@ fuller:
     - { when: "About 94 CE", name: "Josephus, Jewish Antiquities", text: "The family explained to Romans.", cites: ["josephus-antiquities|1.19.8"] }
 debates:
   - question: "Who was the wrestler?"
-    short: "Genesis says “a man,” Hosea says an angel, and Jacob says that he saw God. Readers have never agreed."
+    short: "The Bible gives three answers. Jacob wrestles all night with a stranger by a river. Genesis calls him “a man,” Jacob says that he has seen God, and the prophet Hosea speaks of an angel. The rabbis said that he was the guardian angel of Jacob’s brother, Esau. Some early Christians said that he was Christ."
     sides:
       - { voice: jewish, teller: rabbis, title: "Esau’s guardian angel", text: "The angel had to admit that the blessing was truly Jacob’s. After that Jacob could face the real Esau.", cites: ["genesis-rabbah|77:3", "rashi|Genesis 32:25"] }
       - { voice: christian, teller: christian, title: "Christ", text: "The wrestler is a man, and yet Jacob says that he has seen God. Justin and Augustine, two early Christian teachers, both saw Jesus here, giving in to someone weaker than himself.", cites: ["justin-trypho|125", "augustine-city-of-god|16.39"] }
       - { voice: scholars, teller: scholars, title: "Once a river spirit, perhaps", text: "The stranger guards a river crossing and fears the dawn, which fits many old tales. On this view the Bible’s writers let him speak for God, and left his name out.", cites: ["wikipedia|Jacob wrestling with the angel", "gen|Gen 32:26-29"] }
   - question: "Were Simeon and Levi right?"
-    short: "Simeon and Levi killed every man of Shechem after the prince’s son raped their sister Dinah. Their father blames them, and they answer him with a question. Genesis does not settle it."
+    short: "Jewish teachers have disagreed for about two thousand years. A prince of the town of Shechem raped Dinah, and her brothers Simeon and Levi killed every man there. Some said that the whole town was guilty, because it did nothing to stop the crime. Others said that the brothers killed innocent people. Their father, Jacob, later cursed their anger."
     sides:
       - { voice: jewish, teller: early-jewish, title: "Yes, says Jubilees", text: "It was counted to them as a good deed, and earned Levi the priesthood.", cites: ["jubilees|30:18-23"] }
       - { voice: jewish, teller: rabbis, title: "Yes, by law, says Maimonides", text: "A town must judge its criminals. Shechem’s people saw a crime, did nothing, and so were guilty too.", cites: ["mishneh-torah|Kings and Wars 9:14"] }
       - { voice: jewish, teller: rabbis, title: "No, says Nachmanides", text: "They killed men who had trusted them, and who had done them no harm. Jacob’s curse is the judgment.", cites: ["nachmanides|Genesis 34:13", "gen|Gen 49:5-7"] }
   - question: "Did twelve brothers become twelve tribes?"
-    short: "The Bible says so. Many scholars think it was the other way round."
+    short: "The Bible says yes: each of Jacob’s twelve sons was the father of one tribe of Israel. Many scholars think that the tribes came first. Separate groups in the hills of Canaan slowly joined together. Then they told a story in which their founders were brothers, to say that they were now one people."
     sides:
       - { voice: jewish, teller: rabbis, title: "Yes", text: "Tradition takes the family as history. Leah and Rachel are still named in blessings as the two who built the house of Israel, in the words of the Book of Ruth.", cites: ["ruth|Ruth 4:11", "gen|Gen 35:22-26"] }
       - { voice: scholars, teller: scholars, title: "The tribes came first", text: "Groups in the hills of Canaan joined together over time. Making their founders into brothers said that they were one people. The lists of tribes in the Bible do not all match, which fits this.", cites: [finkelstein-silberman-2001, "judg|Judg 5:14-18"] }

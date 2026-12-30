@@ -264,17 +264,17 @@ fuller:
     - { title: "The last fight", text: "Baal takes his throne again. Death comes back too, and the two of them fight. The sun goddess stops them. Death gives in, and says that Baal is king.", cites: ["ugaritic-texts|KTU 1.6"] }
 debates:
   - question: "Was there really a drought in Ahab’s time?"
-    short: "Josephus found a dry year in a book about the kings of Tyre. Is it the same one?"
+    short: "Perhaps. In the Bible the prophet Elijah says that no rain will fall on Israel, in the time of King Ahab, about 870–850 BCE. The Jewish historian Josephus found a one-year drought from about that time in a book by a Greek writer, Menander. He said that it was the same one. But dry years are common in the region, so this does not prove much."
     sides:
       - { voice: jewish, title: "Yes, and a foreign book proves it", text: "Josephus says that Menander means this drought, because King Ethbaal ruled in Tyre at the time when Ahab ruled in Israel.", cites: ["josephus-antiquities|8.13.2"] }
       - { voice: scholars, title: "Perhaps, but it proves little", text: "Dry years are common in this part of the world. Menander’s lasts one year, and Israel is not in it. A story could also grow around a drought that people remembered.", cites: ["josephus-antiquities|8.13.2", "1kgs|1 Kgs 18:1-6"] }
   - question: "Was Ahab really a servant of Baal?"
-    short: "Kings calls him the worst king so far. A few details do not fit."
+    short: "Partly, many scholars think. Ahab was a king of Israel in the 800s BCE. The Bible says that he built a temple for the storm god Baal, and was worse than all the kings before him. But he gave his sons names that honor Israel’s God, and asked that God’s prophets for advice. He may have worshipped both."
     sides:
       - { voice: torah, title: "Yes", text: "He built an altar and a temple for Baal in his capital, and did more to make God angry than any king before him.", cites: ["1kgs|1 Kgs 16:29-33"] }
       - { voice: scholars, title: "He served both", text: "Ahab named his sons Ahaziah and Joram, and both names have the name of Israel’s God in them. He also asked the prophets of the LORD for advice before a battle. Perhaps he saw nothing wrong with having two gods. That was the very thing Elijah could not accept.", cites: ["1kgs|1 Kgs 22:40", "2kgs|2 Kgs 3:1", "1kgs|1 Kgs 22:5-6"] }
   - question: "Was it right to kill the prophets of Baal?"
-    short: "The story does not say what God thought of it."
+    short: "The Bible does not say what God thought of it. The prophet Elijah wins a contest on Mount Carmel, in the north of Israel, and then has the prophets of the god Baal killed. A law in Deuteronomy orders death for prophets who lead Israel to other gods. But the rabbis said that Elijah’s anger went too far. In the Gospel of Luke Jesus stops his followers from acting like him."
     sides:
       - { voice: torah, title: "It was the law", text: "Deuteronomy says that a prophet who leads Israel to other gods must be put to death. Elijah does what it asks.", cites: ["deut|Deut 13:1-5", "1kgs|1 Kgs 18:40"] }
       - { voice: jewish, title: "He was too hard", text: "The rabbis do not discuss these deaths here. But they do say that Elijah’s zeal went too far, and that God told him so on the mountain.", cites: ["pirkei-de-rabbi-eliezer|29", "song-rabbah|1:6"] }

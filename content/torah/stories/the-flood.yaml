@@ -348,32 +348,32 @@ fuller:
     - { title: Hungry gods, text: "With no farmers left there are no offerings, and the gods go hungry. When Atrahasis survives and sacrifices, they gather to eat. Enlil is angry, then gives in. Humans may live, but there must be fewer of them: some women will be barren, some babies will die, and some priestesses will not have children.", cites: ["atrahasis|Tablet III, the new rules"] }
 debates:
   - question: "One writer or two?"
-    short: "Most critical scholars see more than one hand. They argue about how the pieces came together."
+    short: "Most scholars who study how the Bible was written think that more than one person wrote the flood story. It says some things twice, and its numbers do not agree. They argue about whether two full stories were joined, or one story was added to. Jewish tradition says that Moses wrote all of it."
     sides:
       - { voice: scholars, teller: scholars, title: Two complete accounts, text: "The doubles, the two names for God and the clashing numbers sort themselves into two stories that each make sense alone. The American scholar Joel Baden and others have defended this view again in recent years.", cites: [friedman-1987, baden-2012] }
       - { voice: scholars, teller: scholars, title: "One account, added to later", text: "Many scholars, especially in Europe, no longer think there was a second full flood story. They see one basic account that later writers expanded. The Swiss Bible scholar Konrad Schmid has argued against the newer two-source approach.", cites: [schmid-2021] }
       - { voice: scholars, teller: scholars, title: One careful design, text: "The British scholar Gordon Wenham pointed out that the story is a mirror. Seven days, forty days and a hundred and fifty go up; a hundred and fifty, forty and seven come down. “God remembered Noah” sits in the middle. To him that looks like one author. Others answer that a good editor could do it too.", cites: [wenham-1978, "gen|Gen 8:1"] }
       - { voice: jewish, teller: rabbis, title: Moses wrote it, text: "In Jewish tradition Moses wrote the Torah. Repetition is not a seam but a sign that there is something more to learn.", cites: ["talmud-bavli|Bava Batra 14b"] }
   - question: "How did a Babylonian story reach Israel?"
-    short: "Almost everyone agrees the stories are related. When they met is open."
+    short: "Nobody knows for certain. Almost all scholars agree that the flood story in Genesis is related to older ones from Babylonia, in what is now Iraq. Some think that Jews learned it there after 586 BCE, when Babylon took many of them away. Others think that it reached their land centuries earlier. Many Muslims say that all these stories remember one real event."
     sides:
       - { voice: scholars, teller: scholars, title: In exile, text: "After 586 BCE, Judeans lived in Babylonia. Irving Finkel, a curator at the British Museum, thinks some learned to read cuneiform there, met the flood story at school, and rewrote it.", cites: [finkel-2014] }
       - { voice: scholars, teller: scholars, title: Centuries earlier, text: "A piece of Gilgamesh, written before about 1200 BCE, turned up at Megiddo, in what is now northern Israel. It is not the flood part. But it shows that scribes in Canaan could read the epic long before the exile.", cites: [megiddo-gilgamesh] }
       - { voice: islamic, teller: quran, title: "One event, remembered by many", text: "The Qur’an presents the story as news from God, unknown to Muhammad and his people. On this view, similar stories elsewhere are echoes of something that happened.", cites: ["quran|Q 11:49"] }
   - question: "Was there a real flood behind it?"
-    short: "Not a worldwide one, geologists say. Whether a big local flood started the story cannot be shown."
+    short: "There was no flood that covered the whole world, geologists say. The rivers of southern Iraq did flood badly, and one of those floods may have started the story, but nobody can show that. Some Jews and Christians still believe that it happened just as Genesis tells it."
     sides:
       - { voice: scholars, teller: scholars, title: River floods, text: "Southern Iraq is flat, and its rivers flood. Shuruppak was hit in about 2900 BCE. A story could easily grow in such a place without any single great disaster.", cites: [crawford-1991, montgomery-2012] }
       - { voice: scholars, teller: scholars, title: The Black Sea, text: "In 1997 two geologists, William Ryan and Walter Pitman, proposed that the Mediterranean burst into the Black Sea about 7,600 years ago and drowned its shores.", cites: [ryan-pitman-1998] }
       - { voice: scholars, teller: scholars, title: "The Black Sea, but smaller", text: "In 2009 a team led by the geologist Liviu Giosan drilled in the Danube delta and concluded that the sea rose 5 to 10 meters, not 50 to 60. A link to Noah was always a guess.", cites: [giosan-2009] }
       - { voice: torah, teller: rabbis, title: The whole earth, text: "Genesis itself says that all the high mountains under heaven were covered. Many Jews and Christians today read this as poetry or as teaching. Others hold that it happened as written.", cites: ["gen|Gen 7:19-20"] }
   - question: "Has the ark been found?"
-    short: "No. Some people say that a boat-shaped hill in Turkey is the ark, but nobody has shown it."
+    short: "No. Some people say that a boat-shaped hill in eastern Turkey, called Durupınar, is Noah’s ark. Geologists who studied it call it a natural rock formation. In 2026 a team said that it had found very old burned wood there, but old wood does not show that anyone built a ship."
     sides:
       - { voice: scholars, teller: scholars, title: What was announced in 2026, text: "A team drilled into the Durupınar formation, near Mount Ararat. In November it said charred wood from about nine meters down is some 4,300 years old. Its leader says this does not prove the hill is the ark. By December 2026 the team had not published this in a peer-reviewed journal.", cites: [durupinar-2026] }
       - { voice: scholars, teller: scholars, title: A natural hill, text: "Geologists have studied the site before and called it an ordinary rock formation. One author of the 1996 paper, David Fasold, had once believed in the ark there. Old wood shows when a tree grew. It does not show that anyone built a ship.", cites: [collins-fasold-1996] }
   - question: "How was Noah’s curse used?"
-    short: "For centuries it was used to defend slavery. The text does not support that."
+    short: "It was used to defend slavery. In Genesis, Noah curses his grandson Canaan, the son of Ham, to be a servant. Centuries later, slaveholders claimed that Black Africans were Ham’s children and shared the curse. Genesis does not say that. It curses Canaan and not Ham, and never mentions skin color."
     sides:
       - { voice: scholars, teller: scholars, title: The curse of Ham, text: "Slaveholders claimed that Black Africans were Ham’s children, cursed to serve. In Genesis, Noah curses Canaan and not Ham, and nothing is said about skin color. The historian David Goldenberg traces how the idea grew in Jewish, Christian and Muslim writing.", cites: [goldenberg-2003, "gen|Gen 9:25-27"] }
       - { voice: jewish, teller: rabbis, title: A troubling line, text: "One passage in the Talmud says Ham was punished in his skin for what he did on the ark. It is a separate tale and does not mention slavery, but later writers put the two together.", cites: ["talmud-bavli|Sanhedrin 108b:15"] }

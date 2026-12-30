@@ -222,14 +222,14 @@ fuller:
     - { title: "King again", text: "At Gilgal Samuel pours oil on Saul’s head in front of everyone. From that day, Josephus says, the Hebrews are ruled by kings.", cites: ["josephus-antiquities|6.5.4"] }
 debates:
   - question: "Was it wrong to ask for a king?"
-    short: "God says that he has been rejected. Then he says yes."
+    short: "The Bible itself sounds divided. The people ask the prophet Samuel for a king, like other nations have. God says that they have rejected him, and then tells Samuel to give them one. Some rabbis said that the Torah had told Israel to have a king. Others said that God only allowed it, because he knew that the people would ask."
     sides:
       - { voice: jewish, teller: rabbis, title: "No, a king was commanded", text: "Rabbi Yehuda says that Israel was told to have a king once it had its land. Rabbi Eliezer adds that the elders asked in the right way. Only the crowd spoiled it, by wanting to be like everyone else.", cites: ["talmud-bavli|Sanhedrin 20b:8", "talmud-bavli|Sanhedrin 20b:10"] }
       - { voice: jewish, teller: rabbis, title: "Yes, the law only allows for a weakness", text: "Rabbi Nehorai says that the Torah speaks of a king only because God knew that people would complain and ask for one.", cites: ["talmud-bavli|Sanhedrin 20b:9"] }
       - { voice: christian, teller: christian-readers, title: "Yes, and it still is", text: "Thomas Paine told Americans in 1776 that God had protested here against all government by kings.", cites: ["paine-1776|Of Monarchy"] }
       - { voice: islamic, teller: quran, title: "No, but keep your word", text: "The Qur’an does not blame the people for asking. It blames those who asked for a king to lead them in war, and then would not fight.", cites: ["quran|Q 2:246"] }
   - question: "Did a scribe lose the paragraph about Nahash?"
-    short: "It is in one old Hebrew scroll and in Josephus, and in no other old copy."
+    short: "Many scholars think so. The missing paragraph tells how Nahash, a cruel king from across the Jordan River, blinded people in the right eye. It explains why he then attacks the town of Jabesh. It is found in one Dead Sea Scroll and in the work of the Jewish historian Josephus, but not in the usual Hebrew Bible. Others think that a later writer added it to explain the attack."
     sides:
       - { voice: scholars, teller: scholars, title: "Yes, it was lost", text: "The story is hard to follow without it. Copyists often skipped lines by accident, and Josephus knew the longer version.", cites: [mccarter-1980, "josephus-antiquities|6.5.1"] }
       - { voice: scholars, teller: scholars, title: "No, it was added", text: "Later writers liked to fill in reasons that the Bible does not give. The paragraph also solves a problem in the Book of Judges, which had said that the men of Jabesh were all dead.", cites: [goldstein-2013, "judg|Judg 21:8-12"] }

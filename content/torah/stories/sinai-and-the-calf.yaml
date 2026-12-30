@@ -250,19 +250,19 @@ fuller:
     - { when: "In the 1300s CE", name: Ibn Kathir, text: "Adds what teachers said later: the angel Gabriel’s horse, and where al-Samiri came from.", cites: ["ibn-kathir|on Q 20:95-98"] }
 debates:
   - question: "How guilty was Aaron?"
-    short: "Exodus blames him and does not punish him. Everyone since has had to explain that."
+    short: "The books disagree. In Exodus Aaron, the brother of Moses, makes the golden calf himself, and Moses says that he has brought a great sin on the people. Yet the book does not say that he was punished. Many Jewish teachers said that he was only trying to slow the people down until Moses came back. In the Qur’an someone else makes the calf, and Aaron tries to stop it."
     sides:
       - { voice: torah, title: "Guilty, and saved by a prayer", text: "Moses says that Aaron has brought a great sin on the people. In Deuteronomy God is angry enough to destroy him, until Moses prays.", cites: ["exod|Exod 32:21", "deut|Deut 9:20"] }
       - { voice: jewish, teller: rabbis, title: "He meant well", text: "Rashi, a commentator of the 11th century, says that every step Aaron took was a delay. Aaron hoped that Moses would be back by morning.", cites: ["rashi|Exodus 32:5"] }
       - { voice: islamic, teller: quran, title: "Not guilty", text: "Aaron told the people to stop, and they nearly killed him. Somebody else made the calf.", cites: ["quran|Q 20:90-91", "quran|Q 7:150"] }
   - question: "Did they think that the calf was a god?"
-    short: "The text calls it a god. But Aaron says that the feast is for the LORD."
+    short: "Readers disagree. While Moses is away on Mount Sinai, the people of Israel make a golden calf and say that it brought them out of Egypt. But Aaron, his brother, calls the feast a feast for the LORD. So some scholars think that the calf was a seat for Israel’s own God. The rabbi Nachmanides said that they wanted a new guide. The New Testament calls the calf an idol."
     sides:
       - { voice: jewish, teller: rabbis, title: "They wanted another Moses", text: "Nachmanides, a commentator of the 13th century, says that nobody could think a calf made that morning had brought them out of Egypt. They wanted something to lead them on the road, now that Moses was gone.", cites: ["nachmanides|Exodus 32:1"] }
       - { voice: scholars, teller: scholars, title: "It was a seat for the LORD", text: "Gods of the region were often shown standing on a bull. The people may have meant to worship Israel’s God, in a way that others found shocking.", cites: ["exod|Exod 32:5", "wikipedia|Golden calf"] }
       - { voice: christian, teller: first-christians, title: "It was an idol", text: "In the book of Acts, in the New Testament, Stephen says that they “brought a sacrifice to the idol,” and that in their hearts they had gone back to Egypt.", cites: ["acts|Acts 7:39-41"] }
   - question: "Did the covenant end here?"
-    short: "It was broken and made again. Some early Christians said that it was only broken."
+    short: "No, says the Torah: the covenant was broken, and God made it again. The covenant is the agreement between God and Israel. When the people worshipped a golden calf, Moses smashed its stone tablets, and later God had him cut new ones. Some early Christians said that the Jews had lost it forever. The Catholic Church rejected that kind of teaching in 1965."
     sides:
       - { voice: torah, title: "God made it again", text: "God tells Moses to cut two new tablets “like unto the first,” and says that he is making a covenant.", cites: ["exod|Exod 34:1", "exod|Exod 34:10"] }
       - { voice: christian, teller: first-christians, title: "The Jews lost it", text: "So says the Epistle of Barnabas, an early Christian letter. The idea shaped Christian teaching about Jews for a very long time, and did great harm.", cites: ["epistle-of-barnabas|4"] }

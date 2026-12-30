@@ -242,12 +242,12 @@ fuller:
     - { title: "To Assyria", text: "In 689 BCE Sennacherib, the king of Assyria, destroyed Babylon and took the statue. It came back in 668, when his grandson Ashurbanipal was king. Fires were lit along the road, offerings were made on the way, and the army played music day and night.", cites: [miller-roberts-1977] }
 debates:
   - question: "When was the story of the ark first written?"
-    short: "One view puts it soon after the battle. The other puts it about three hundred years later."
+    short: "Scholars disagree by about three hundred years. In the story the Philistines, Israel’s enemies, capture the ark, the holy chest that stood for God’s presence, and then send it back. Some think that it was written soon after such a battle, while the Philistines were still strong. Others think that it was written in the 700s BCE, to honor the town where the ark was kept."
     sides:
       - { voice: scholars, teller: scholars, title: "Very early, before David’s victories", text: "The story asks if Israel’s God is weaker than Dagon. That question hurts only while the Philistines are winning. Texts from Babylon show that such stories were written soon after a god’s return.", cites: [miller-roberts-1977] }
       - { voice: scholars, teller: scholars, title: "In the 700s BCE, in the northern kingdom", text: "The real subject is how the ark moved from Shiloh to Kiriath-jearim. The great platform there was built in the 700s BCE. A story about the ark’s new home fits that time.", cites: [finkelstein-romer-2020, kiriath-jearim-2025] }
   - question: "Why did people die at Beth-shemesh?"
-    short: "The Hebrew says that they looked at the ark. Few readers have been content with that."
+    short: "The Bible says that they looked at the ark, or into it, and that God struck them down. The ark was the holy chest that stood for God’s presence, and it had just come back from enemies. Many readers found that too harsh. Some Jewish writers said that the people touched it, or were rude to it. Many scholars think that the Hebrew sentence was damaged in copying."
     sides:
       - { voice: jewish, teller: early-jewish, title: "They were not priests", text: "Josephus says that they came up to the ark and touched it. Only priests may do that.", cites: ["josephus-antiquities|6.1.4"] }
       - { voice: jewish, teller: rabbis, title: "They were rude to it", text: "Some rabbis say that they bowed with their tools still in their hands. Others say that they made fun of the ark for being captured.", cites: ["talmud-bavli|Sotah 35a:23", "talmud-bavli|Sotah 35b:1"] }

@@ -249,12 +249,12 @@ fuller:
     - { title: "The king who is still to come", text: "Now look, Lord, and raise up a king for us, a son of David. Give him strength. Let him make Jerusalem clean from the nations that trample it.", cites: ["psalms-of-solomon|17:21-25"] }
 debates:
   - question: "What did Rome promise Judah?"
-    short: "First Maccabees quotes a treaty. Historians argue about what it was worth."
+    short: "At least friendship, and perhaps help in war. In about 161 BCE Judah Maccabee, who led the Jews against their Greek king, sent men to Rome. The First Book of Maccabees quotes the treaty they brought back. Some historians think that it was only an honor. Others think that it was a real alliance. No Roman army came to help him."
     sides:
       - { voice: scholars, title: "Friendship, and no more", text: "The historian Linda Zollschan argues that the senate declared the Jews free, and called them friends of Rome. That was an honor. It did not oblige any Roman to fight.", cites: ["ameling-2018"] }
       - { voice: scholars, title: "A real alliance", text: "Walter Ameling answers that the text never uses the word friendship. It speaks of help in war. The senate could agree to that by a simple vote.", cites: ["ameling-2018", "1-maccabees|1 Macc 8:23-28"] }
   - question: "Who lost the country’s freedom?"
-    short: "Every teller points at someone else."
+    short: "Ancient writers blamed different people. In 63 BCE the Roman general Pompey took Jerusalem, and the Jewish kingdom lost its freedom. The Jewish historian Josephus blames two royal brothers, Hyrcanus and Aristobulus, who fought over the throne. Some Jewish poems of the time blame the whole royal family. A Roman writer says that the same thing was happening to kingdoms all over the east."
     sides:
       - { voice: jewish, title: "The two brothers", text: "Josephus says it plainly. The misery came because Hyrcanus and Aristobulus fought each other.", cites: ["josephus-antiquities|14.4.5"] }
       - { voice: jewish, title: "The whole royal family", text: "The Psalms of Solomon go further back. Priests should never have made themselves kings. God used a foreigner to bring them down.", cites: ["psalms-of-solomon|17:4-9"] }

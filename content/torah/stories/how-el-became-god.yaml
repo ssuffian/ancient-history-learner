@@ -279,19 +279,19 @@ fuller:
     - { title: "Baal lives", text: "El dreams that Baal is alive, and he is. But Death comes back as well. The two fight until neither can win. Then the sun goddess warns Death that El has taken Baal’s side. Death gives up, and Baal is king. Nobody says for how long.", cites: ["ugaritic-texts|KTU 1.6"] }
 debates:
   - question: "Did Israel once worship many gods?"
-    short: "The Bible itself says that many people did. The argument is about whether that was a lapse or the way things had always been."
+    short: "Yes, many people did, and the Bible itself says so. The argument is about what that means. The Bible says that Israel had promised to worship one God, and broke the promise. Many scholars think that worshipping several gods was normal in early Israel, and that the rule of one God came later. A few think that other gods were never very popular there."
     sides:
       - { voice: torah, title: "Yes, and it was a betrayal", text: "Israel knew better, says the Book of Kings. They had promised to serve the LORD alone, and they followed the gods of the nations around them.", cites: ["2kgs|2 Kgs 17:7-12"] }
       - { voice: scholars, teller: scholars, title: "Yes, and at first it was normal", text: "Mark S. Smith and many other scholars think the early Israelites were largely people of Canaan, with the gods of Canaan. The rule of one God came later. The Book of Kings then judged the past by a law which that past had not known.", cites: [smith-2002, kuntillet-ajrud] }
       - { voice: scholars, teller: scholars, title: "Not very much", text: "The Israeli scholar Yehezkel Kaufmann held that the belief in one God is as old as Israel. Jeffrey Tigay’s count of the names on Israel’s seals and letters points the same way. If people had loved other gods, more of them would have named their children after those gods.", cites: [kaufmann-1960, tigay-1986] }
   - question: "What was “his asherah”?"
-    short: "The same few words on the jars and in a tomb can mean a goddess, an object or both."
+    short: "It was either a goddess or a holy object, and scholars disagree about which. Hebrew blessings from about 800 BCE, on jars and in a tomb, ask for help from the LORD “and his asherah.” Asherah was a goddess, the wife of the god El in older stories. But the same word also means a wooden pole or a tree that stood beside altars."
     sides:
       - { voice: scholars, teller: scholars, title: "God’s wife", text: "In older texts Asherah is the wife of El. If El and the LORD became one, she may have stayed beside him. The archaeologist William Dever thinks that many families in the villages honored her, whatever the priests said.", cites: [dever-2005, "ugaritic-texts|KTU 1.4"] }
       - { voice: scholars, teller: scholars, title: "A holy object", text: "The word “his” fits a thing better than a person. The blessing would then mean: by the LORD, and by the sacred pole in his shrine.", cites: [kuntillet-ajrud, "2kgs|2 Kgs 23:6"] }
       - { voice: jewish, teller: rabbis, title: "A tree that people worship", text: "The Mishnah, the first great collection of rabbinic law, describes an asherah as a tree. It may have been planted for worship, or trimmed for it. There is no goddess in the definition.", cites: ["mishnah|Avodah Zarah 3:7"] }
   - question: "What changed: God, or what people knew?"
-    short: "Historians describe beliefs. Believers speak about God himself. The two can disagree, but they do not always answer the same question."
+    short: "Believers and historians answer in different ways. Historians can show that ideas about God changed over time. Many Jews and Muslims say that God is always the same, and that people forgot the truth and had to be reminded. Many Christians say that God showed himself step by step. History cannot prove or disprove any of these beliefs about God."
     sides:
       - { voice: jewish, teller: rabbis, title: "People forgot, and remembered", text: "Maimonides, a Jewish teacher of the 1100s, puts the truth at the beginning. The history of religion is then a long loss, and Abraham starts the way back.", cites: ["mishneh-torah|Idolatry 1:1-3"] }
       - { voice: christian, teller: new-testament, title: "God showed more over time", text: "The Letter to the Hebrews says that God spoke in many ways, and at last through his Son. A growing knowledge is what one would expect from a God who teaches.", cites: ["hebrews|Heb 1:1-2"] }

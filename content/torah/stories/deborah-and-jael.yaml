@@ -231,13 +231,13 @@ fuller:
     - { title: "The song and the farewell", text: "Deborah sings of everything that God has done, from Abraham until now. She leads Israel for forty years. Before she dies, she tells the people to do right while they live. They mourn for her for seventy days.", cites: ["pseudo-philo|32:1-17", "pseudo-philo|33:1-6"] }
 debates:
   - question: "How old is the Song of Deborah?"
-    short: "It may be the oldest poem in the Bible, or a late poem that sounds old."
+    short: "Most scholars think that it is very old, from about 1100 BCE. That would make it one of the oldest poems in the Bible. In it Deborah, a leader of Israel, sings about winning a battle. Some scholars think that it was written about six hundred years later. Others think that an old hymn was added to over time."
     sides:
       - { voice: scholars, teller: scholars, title: "Very old, about 1100 BCE", text: "Its words and its rhythm are like those of the old poems of Canaan and Syria. It knows of no king and no Judah. This is what most scholars think.", cites: [cross-1973] }
       - { voice: scholars, teller: scholars, title: "Late, around the 500s BCE", text: "Serge Frolov thinks that it was written for the place where it stands now. In his view the strange words prove nothing about its age.", cites: [frolov-song] }
       - { voice: scholars, teller: scholars, title: "Both", text: "Jacob Wright thinks that an old hymn about God’s victory grew over time. The lines about Deborah, Barak and Jael came later.", cites: [wright-2020] }
   - question: "Was Jael right to do it?"
-    short: "She ended a war, and killed a guest who trusted her."
+    short: "The Bible praises her, but later readers were less sure. Jael invites Sisera, an enemy general, to rest in her tent, and kills him in his sleep with a tent peg. The song in the Bible calls her blessed. The rabbis said that it was a wrong done for a good reason. Some Christian teachers took her only as a picture of faith."
     sides:
       - { voice: torah, title: "She is blessed", text: "The song calls her the most blessed of women in tents. It shows no doubt at all.", cites: ["judg|Judg 5:24"] }
       - { voice: jewish, teller: rabbis, title: "It was a wrong, for a good end", text: "The Talmud calls it a transgression, done for the sake of Heaven. It is praised, but it is not made into a rule for others.", cites: ["talmud-bavli|Nazir 23b:6"] }

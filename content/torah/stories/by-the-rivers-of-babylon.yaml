@@ -262,18 +262,18 @@ fuller:
     - { title: "He wakes", text: "God opens Jeremiah’s eyes. He thinks that he has slept for an hour. All around him people are building. “I know that God is powerful over everything,” he says.", cites: ["tabari|vol. 4, pp. 44–46"] }
 debates:
   - question: "Why did Jerusalem fall?"
-    short: "The Bible, the rabbis and historians each look in a different place."
+    short: "The Babylonian army destroyed it in 586 BCE, but people explain the reason in different ways. The Book of Kings says that God was punishing the crimes of King Manasseh. The rabbis blamed the whole people, for how they treated God and each other. Historians say that Judah was a small kingdom caught between two great powers, Babylon and Egypt."
     sides:
       - { voice: torah, title: "Because of its kings", text: "The Book of Kings says that God sent the enemy, because King Manasseh had filled the city with innocent blood. Fifty years later that was still not forgiven.", cites: ["2kgs|2 Kgs 24:3-4"] }
       - { voice: jewish, title: "Because of its people", text: "The rabbis look at everyone. They speak of idols and murder, but also of children kept from school and neighbors who said nothing. A whole city is responsible.", cites: ["talmud-bavli|Yoma 9b:3", "talmud-bavli|Shabbat 119b:6-9"] }
       - { voice: scholars, title: "Because it lay between two empires", text: "Judah stood on the road between Babylon and Egypt, and its kings changed sides again and again. When Egypt’s army came to help, it soon went home. No small kingdom in that place could win.", cites: ["2kgs|2 Kgs 24:1", "2kgs|2 Kgs 24:7", "jer|Jer 37:5-8"] }
   - question: "How empty was the land?"
-    short: "The Bible gives two pictures, and archaeologists argue as well."
+    short: "Archaeologists disagree. In 586 BCE Babylon destroyed Jerusalem and took many people of Judah away. Some think that only about one person in ten was left in the land. Others think that most people stayed, many of them just north of the city. The Bible gives both pictures too: an empty land, and poor people left to work the fields."
     sides:
       - { voice: scholars, title: "Almost empty", text: "The Israeli archaeologist Avraham Faust thinks that perhaps only one person in ten was left. Many had been killed or taken away, and hunger and disease had killed more. The end of Chronicles also speaks of a land that lay resting.", cites: [faust-2012, "2chr|2 Chr 36:20-21"] }
       - { voice: scholars, title: "Many people stayed", text: "The Israeli archaeologist Oded Lipschits agrees that Jerusalem and the towns near it were ruined. But most people in Judah stayed, he argues, and many of them lived just to the north, in the land of Benjamin. Kings too says that some of the poor were left to work the fields.", cites: [lipschits-1999, "2kgs|2 Kgs 25:12"] }
   - question: "Did Cyrus really send them home?"
-    short: "The Bible quotes his order. His own words do not mention Judah."
+    short: "Probably he let them go, but perhaps not in the words that the Bible quotes. Cyrus was the Persian king who took Babylon in 539 BCE. The Book of Ezra quotes his order that the Jews may go home and rebuild their Temple. No Persian copy of it has been found. His own writing speaks of helping other peoples, but does not mention Judah."
     sides:
       - { voice: torah, title: "Yes, and the order is quoted", text: "The Book of Ezra gives it twice, once in Hebrew and once in Aramaic, the language of the Persian offices. The second time it is said to come from the king’s own archive.", cites: ["ezra|Ezra 1:1-4", "ezra|Ezra 6:1-5"] }
       - { voice: scholars, title: "Not quite in those words", text: "Cyrus’ cylinder speaks only of Babylon and towns around it. No Persian copy of an order about Jerusalem has been found. In Ezra, Cyrus speaks of the LORD just as a Jew would. So perhaps a Jewish writer put a real permission into his own words.", cites: [kuhrt-1983, "cyrus-cylinder|the gods sent home", "ezra|Ezra 1:1-4"] }

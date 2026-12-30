@@ -10,7 +10,7 @@
     - { title: "The garden", text: "A second telling starts with one man made from the ground. A woman, a snake and a forbidden fruit follow, and the two are sent out of Eden.", cites: ["gen|Gen 3:1-13"] }
     - { title: "The first murder", text: "Cain kills his brother Abel over an offering. He asks God, “Am I my brother’s keeper?”", cites: ["gen|Gen 4:3-10"] }
   matters: "It sets up the problem that the rest of the Torah tries to solve. The world is good, people are made for something great, and they hurt each other almost at once."
-  ask: { q: "Why does the Torah open with creation, and not with the first law?", text: "Rashi asks this in his very first comment. If the Torah is a law book, it should start with a commandment. His answer is that it shows the whole earth belongs to God, who can give a land to whom he likes.", cites: ["rashi|Genesis 1:1"] }
+  ask: { q: "Why does the Torah open with creation, and not with the first law?", text: "To show that the whole earth belongs to God, said Rashi, a rabbi in France in the 1000s. The Torah is a book of laws, so he asked why it does not start with one. His answer is that God made the earth, and so can give a land to whom he likes.", cites: ["rashi|Genesis 1:1"] }
 - id: noach
   name: "Noach"
   hebrew: "נח"
@@ -22,7 +22,7 @@
     - { title: "The rainbow", text: "God promises never to do it again, and sets his bow in the clouds as a reminder to himself.", cites: ["gen|Gen 9:8-17"] }
     - { title: "The tower", text: "People with one language build a tower to heaven to make a name for themselves. God mixes up their speech and they scatter.", cites: ["gen|Gen 11:1-9"] }
   matters: "The covenant here is with everyone alive, animals included. Israel’s own covenant comes later and sits inside this wider one."
-  ask: { q: "Was Noah really so good?", text: "He was righteous “in his generations.” Some rabbis said that makes it more impressive. Others said that in Abraham’s time he would have been nobody special.", cites: ["rashi|Genesis 6:9"] }
+  ask: { q: "Was Noah really so good?", text: "The rabbis disagreed. Genesis says that Noah was a good man “in his generations,” meaning among the people of his time. Some rabbis said that this makes him more impressive, because everyone around him was wicked. Others said that in Abraham’s time he would have been nobody special.", cites: ["rashi|Genesis 6:9"] }
 - id: lech-lecha
   name: "Lech Lecha"
   hebrew: "לך־לך"
@@ -34,7 +34,7 @@
     - { title: "Hagar", text: "Sarai has no child, so she gives Abram her servant Hagar. Hagar runs away, and an angel finds her by a spring. She gives God a name.", cites: ["gen|Gen 16:1-14"] }
     - { title: "New names", text: "Abram becomes Abraham and Sarai becomes Sarah. Circumcision becomes the sign of the covenant.", cites: ["gen|Gen 17:1-10"] }
   matters: "The story narrows from all people to one family. But the promise points back out: through Abraham all the families of the earth will be blessed."
-  ask: { q: "Why Abraham?", text: "The Torah never says. It simply starts with “Go.” Later Jewish and Muslim stories fill the gap with a boy who works out that idols are worthless and breaks his father’s.", cites: ["gen|Gen 12:1-3"] }
+  ask: { q: "Why Abraham?", text: "The Torah never says why God chose him. God simply tells him, “Go,” and he goes. Later Jewish and Muslim stories fill the gap. In them Abraham is a boy who works out that idols, statues worshipped as gods, are worthless, and he breaks his father’s.", cites: ["gen|Gen 12:1-3"] }
 - id: vayera
   name: "Vayera"
   hebrew: "וירא"
@@ -46,7 +46,7 @@
     - { title: "Bargaining for Sodom", text: "Abraham asks if God would destroy good people along with the bad. He bargains from fifty down to ten.", cites: ["gen|Gen 18:23-32"] }
     - { title: "The binding of Isaac", text: "God tells Abraham to offer up his son. At the last moment an angel stops him.", cites: ["gen|Gen 22:1-14"] }
   matters: "It puts two pictures of faith side by side. In one, being faithful means arguing. In the other it means saying nothing and going."
-  ask: { q: "Why does he argue for strangers and not for Isaac?", text: "Some readers think he trusted that it would not happen. Others think he failed the test, since God never speaks to him directly again in the Torah.", cites: ["gen|Gen 22:15-19"] }
+  ask: { q: "Why does he argue for strangers and not for Isaac?", text: "Genesis does not say. Abraham argues with God to save the city of Sodom, but says nothing when God tells him to sacrifice his own son, Isaac. Some readers think he trusted that it would not happen. Others think he failed the test, since God never speaks to him directly again in the Torah.", cites: ["gen|Gen 22:15-19"] }
 - id: chayei-sarah
   name: "Chayei Sarah"
   hebrew: "חיי שרה"
@@ -58,7 +58,7 @@
     - { title: "Rebekah at the well", text: "A servant prays for a sign: the right girl will offer water to his camels too. Rebekah does.", cites: ["gen|Gen 24:12-20"] }
     - { title: "Together at the grave", text: "Abraham dies. Isaac and Ishmael bury him together.", cites: ["gen|Gen 25:7-10"] }
   matters: "God promised a land and many children. When Sarah dies, Abraham owns one burial cave, and Isaac, the son of the promise, is not yet married. Abraham acts as though that is enough to begin with."
-  ask: { q: "Did Rebekah have a choice?", text: "Her family asks her, “Wilt thou go with this man?” and she says, “I will go.” Rashi takes from this that a woman may not be married without her consent.", cites: ["gen|Gen 24:57-58", "rashi|Genesis 24:57"] }
+  ask: { q: "Did Rebekah have a choice?", text: "It seems that she did. A servant comes to take Rebekah to a far country, to marry Isaac. Her family asks her, “Wilt thou go with this man?” and she says, “I will go.” Rashi, a rabbi in France in the 1000s, takes from this that a woman may not be married without her consent.", cites: ["gen|Gen 24:57-58", "rashi|Genesis 24:57"] }
 - id: toldot
   name: "Toldot"
   hebrew: "תולדות"
@@ -70,7 +70,7 @@
     - { title: "A bowl of stew", text: "Esau comes home starving and sells his birthright to Jacob for a meal.", cites: ["gen|Gen 25:29-34"] }
     - { title: "The stolen blessing", text: "Jacob dresses in goatskin and tricks his blind father. Esau comes in too late and cries out, “Bless me, even me also.”", cites: ["gen|Gen 27:18-35"] }
   matters: "The hero of the story gets his place by lying to his father. The Torah does not excuse it. Jacob will spend years being tricked in return."
-  ask: { q: "Did Isaac know?", text: "He says that the voice is Jacob’s and the hands are Esau’s. Some readers think a blind old man was fooled. Others think he half knew and let it happen.", cites: ["gen|Gen 27:21-23"] }
+  ask: { q: "Did Isaac know?", text: "Readers disagree. Isaac is old and blind, and Jacob pretends to be his brother, Esau, to get his blessing. Isaac says that the voice is Jacob’s and the hands are Esau’s. Some readers think that he was fooled. Others think that he half knew and let it happen.", cites: ["gen|Gen 27:21-23"] }
 - id: vayetzei
   name: "Vayetzei"
   hebrew: "ויצא"
@@ -82,7 +82,7 @@
     - { title: "The wrong bride", text: "He works seven years for Rachel. In the morning, it is Leah. Her father says that here the younger does not go before the older.", cites: ["gen|Gen 29:18-27"] }
     - { title: "Twelve children", text: "Two sisters and two servants compete to have sons. Their names tell the story of the rivalry.", cites: ["gen|Gen 29:31-35"] }
   matters: "The trickster is tricked with his own trick: one sibling in place of another, in the dark. Out of this unhappy house come the tribes of Israel."
-  ask: { q: "Is a family like this a model?", text: "The Torah later forbids marrying two sisters. The rabbis had to ask how Jacob could do it. The text shows the pain and leaves the judging to us.", cites: ["lev|Lev 18:18"] }
+  ask: { q: "Is a family like this a model?", text: "No, or at least the Torah itself later forbids it. Jacob marries two sisters, Leah and Rachel, and a later law says that no man may do so. The rabbis had to ask how he could. Genesis shows how much pain it caused, and leaves the judging to us.", cites: ["lev|Lev 18:18"] }
 - id: vayishlach
   name: "Vayishlach"
   hebrew: "וישלח"
@@ -94,7 +94,7 @@
     - { title: "The brothers meet", text: "Jacob expects an attack. Esau runs to him, hugs him, and they both weep.", cites: ["gen|Gen 33:1-11"] }
     - { title: "Dinah", text: "Jacob’s daughter is taken by a prince of Shechem. Her brothers trick the town and kill its men. Dinah never speaks.", cites: ["gen|Gen 34:25-31"] }
   matters: "Israel means something like “he struggles with God.” A people is named for wrestling and not for obeying."
-  ask: { q: "Who was the man?", text: "The text says “a man,” and Jacob says he has seen God. The prophet Hosea calls him an angel. Rashi, following the rabbis, says it was Esau’s guardian angel.", cites: ["rashi|Genesis 32:25"] }
+  ask: { q: "Who was the man?", text: "The Bible gives more than one answer. A stranger wrestles with Jacob all night. Genesis calls him “a man,” and Jacob says that he has seen God. The prophet Hosea calls him an angel. The rabbis said that he was the guardian angel of Jacob’s brother, Esau.", cites: ["rashi|Genesis 32:25"] }
 - id: vayeshev
   name: "Vayeshev"
   hebrew: "וישב"
@@ -106,7 +106,7 @@
     - { title: "Sold", text: "The brothers throw him in a pit and sell him to traders on the way to Egypt. They show their father a coat dipped in blood.", cites: ["gen|Gen 37:23-35"] }
     - { title: "Tamar", text: "Judah wrongs his son’s widow, and she tricks him into doing right. He admits it: “She is more righteous than I.”", cites: ["gen|Gen 38:24-26"] }
   matters: "Judah is the brother who suggested the sale. Tamar teaches him to admit he was wrong. Without that, he could not do what he does later in Egypt."
-  ask: { q: "Whose fault was it?", text: "Joseph brags, Jacob has a favorite, and the brothers hate. The Talmud blames the father: never treat one child differently from the others.", cites: ["gen|Gen 37:3-4", "talmud-bavli|Shabbat 10b"] }
+  ask: { q: "Whose fault was it?", text: "Nearly everyone in the family had a part in it. Joseph’s brothers sell him as a slave. Before that, Joseph brags about his dreams, and their father, Jacob, loves him more than the others. The Talmud, the great record of the rabbis’ teaching, blames the father: never treat one child differently from the rest.", cites: ["gen|Gen 37:3-4", "talmud-bavli|Shabbat 10b"] }
 - id: miketz
   name: "Miketz"
   hebrew: "מקץ"
@@ -118,7 +118,7 @@
     - { title: "Second to the king", text: "Pharaoh gives him a ring, a new name and a wife. He is thirty.", cites: ["gen|Gen 41:39-46"] }
     - { title: "The brothers arrive", text: "They come to buy food and bow to him. He knows them, and they do not know him.", cites: ["gen|Gen 42:6-9"] }
   matters: "It is almost always read during Hanukkah. Both are about how far a Jew can go into another culture, with its clothes, name and language, and still be himself."
-  ask: { q: "Why does he not tell them?", text: "It may be revenge. Or it may be a test, to see if they would give up another of Rachel’s sons to save themselves.", cites: ["gen|Gen 42:18-24"] }
+  ask: { q: "Why does he not tell them?", text: "Genesis does not say. Joseph’s brothers, who sold him as a slave, come to Egypt for food. He knows them, but hides who he is. It may be revenge. Or it may be a test, to see if they would give up Benjamin, his mother Rachel’s other son, to save themselves.", cites: ["gen|Gen 42:18-24"] }
 - id: vayigash
   name: "Vayigash"
   hebrew: "ויגש"
@@ -130,7 +130,7 @@
     - { title: "I am Joseph", text: "Joseph sends everyone out, weeps, and tells them who he is. He says that God sent him ahead to save lives.", cites: ["gen|Gen 45:1-8"] }
     - { title: "Down to Egypt", text: "Jacob and the whole family, seventy people, move to Goshen.", cites: ["gen|Gen 46:1-7"] }
   matters: "This is the first time in Genesis that brothers really repair things. It happens because one of them, given the same choice again, chooses differently."
-  ask: { q: "Was it God’s plan or their crime?", text: "Joseph says God sent him. That does not make the sale right. The Torah lets both be true and does not explain how.", cites: ["gen|Gen 45:5-8"] }
+  ask: { q: "Was it God’s plan or their crime?", text: "The Torah lets it be both. Joseph’s brothers sold him as a slave, and in Egypt he rose to power and saved many people from hunger. He tells them that God sent him there. That does not make the sale right, and the Torah does not explain how both can be true.", cites: ["gen|Gen 45:5-8"] }
 - id: vayechi
   name: "Vayechi"
   hebrew: "ויחי"
@@ -142,7 +142,7 @@
     - { title: "Twelve blessings", text: "He speaks to each son in turn. Some of the blessings are closer to a scolding.", cites: ["gen|Gen 49:1-10"] }
     - { title: "The end of Genesis", text: "The brothers fear Joseph will now take revenge. He answers, “Am I in the place of God?”", cites: ["gen|Gen 50:15-21"] }
   matters: "Genesis began with one brother killing another. It ends with a brother who has every reason and all the power, and forgives."
-  ask: { q: "Did they lie to him?", text: "They tell Joseph that their father asked him to forgive them. Genesis never shows Jacob saying it. The rabbis concluded that a lie is allowed for the sake of peace.", cites: ["rashi|Genesis 50:16"] }
+  ask: { q: "Did they lie to him?", text: "Probably, the rabbis thought. After their father, Jacob, dies, Joseph’s brothers fear that he will punish them for selling him. They tell him that their father had asked him to forgive them. Genesis never shows Jacob saying it. The rabbis concluded that a lie is allowed for the sake of peace.", cites: ["rashi|Genesis 50:16"] }
 - id: shemot
   name: "Shemot"
   hebrew: "שמות"
@@ -154,7 +154,7 @@
     - { title: "The basket", text: "A mother hides her son in a basket on the Nile. Pharaoh’s own daughter finds him and names him Moses.", cites: ["exod|Exod 2:1-10"] }
     - { title: "The burning bush", text: "God calls Moses from a bush that burns and is not burned up. Moses finds five ways to say no.", cites: ["exod|Exod 3:1-14"] }
   matters: "The rescue starts with women who disobey the king: two midwives, a mother, a sister and a princess. Moses would not be alive without each of them."
-  ask: { q: "Were the midwives Hebrews?", text: "The Hebrew, ha-meyaldot ha-ivriyot (הַמְיַלְּדֹת הָעִבְרִיֹּת), can mean “the Hebrew midwives” or “the midwives of the Hebrews.” If they were Egyptian, the first people to defy Pharaoh did it for strangers.", cites: ["exod|Exod 1:15-21"] }
+  ask: { q: "Were the midwives Hebrews?", text: "The Hebrew can be read both ways. Pharaoh, the king of Egypt, orders two midwives to kill Hebrew baby boys, and they refuse. The words ha-meyaldot ha-ivriyot (הַמְיַלְּדֹת הָעִבְרִיֹּת) can mean “the Hebrew midwives” or “the midwives of the Hebrews.” If they were Egyptian, the first people to defy Pharaoh did it for strangers.", cites: ["exod|Exod 1:15-21"] }
 - id: vaera
   name: "Va’era"
   hebrew: "וארא"
@@ -166,7 +166,7 @@
     - { title: "The people cannot hear", text: "Moses tells the Israelites. They do not listen, because of “impatience of spirit, and for cruel bondage.”", cites: ["exod|Exod 6:9-12"] }
     - { title: "Blood, frogs and the rest", text: "Seven plagues strike. Several times Pharaoh gives in. Each time the plague stops, he changes his mind.", cites: ["exod|Exod 7:14-22"] }
   matters: "The plagues are not only punishment. They are an argument about who runs the world: Pharaoh, who is treated as a god, or the God of his slaves."
-  ask: { q: "Was it fair to harden Pharaoh’s heart?", text: "For the first plagues Pharaoh hardens his own heart. Later the text says that God does it. Some readers say that a choice made often enough stops being a choice.", cites: ["exod|Exod 9:7-12"] }
+  ask: { q: "Was it fair to harden Pharaoh’s heart?", text: "Readers have long worried that it was not. Pharaoh, the king of Egypt, refuses to free the people of Israel, and God punishes Egypt with plagues. For the first plagues Pharaoh hardens his own heart. Later the text says that God does it. Some readers say that a choice made often enough stops being a choice.", cites: ["exod|Exod 9:7-12"] }
 - id: bo
   name: "Bo"
   hebrew: "בא"
@@ -178,7 +178,7 @@
     - { title: "The first Passover", text: "Each house eats a lamb, dressed to travel, with blood on the doorposts. They are told to remember it before it has happened.", cites: ["exod|Exod 12:3-14"] }
     - { title: "Out", text: "Every firstborn in Egypt dies. Pharaoh sends them away that night, with bread that has had no time to rise.", cites: ["exod|Exod 12:29-39"] }
   matters: "The first law given to Israel as a people is about time: “This month shall be unto you the beginning of months.” Slaves do not own their time. Free people keep a calendar."
-  ask: { q: "What do you tell the children?", text: "Three times in this portion the Torah tells parents what to say to a child about that night. That is the root of the Seder, the Passover meal, where children ask and adults answer.", cites: ["exod|Exod 13:8-14"] }
+  ask: { q: "What do you tell the children?", text: "The story of the night when Israel left Egypt. Three times in this portion the Torah tells parents what to say to a child about it. That is the root of the Seder, the Passover meal, where children ask and adults answer.", cites: ["exod|Exod 13:8-14"] }
 - id: beshalach
   name: "Beshalach"
   hebrew: "בשלח"
@@ -190,7 +190,7 @@
     - { title: "The song", text: "Moses and the people sing. Miriam takes a drum and leads the women. The Sabbath when this is read is called Shabbat Shirah, the Sabbath of song.", cites: ["exod|Exod 15:19-21"] }
     - { title: "Bread from heaven", text: "They miss the food in Egypt. Manna falls each morning, enough for one day, and double before the Sabbath.", cites: ["exod|Exod 16:13-21"] }
   matters: "Getting out took one night. Learning to live free takes forty years. Manna is the first lesson: take what you need, and trust that there will be more."
-  ask: { q: "Should we celebrate when enemies drown?", text: "In a story in the Talmud the angels want to sing, and God stops them: my creatures are drowning, and you would sing?", cites: ["talmud-bavli|Megillah 10b"] }
+  ask: { q: "Should we celebrate when enemies drown?", text: "One story in the Talmud, the great record of the rabbis’ teaching, says no. When the sea closes over the Egyptian army, the angels want to sing. God stops them: my creatures are drowning, and you would sing? But in the Torah the people who have just escaped do sing.", cites: ["talmud-bavli|Megillah 10b"] }
 - id: yitro
   name: "Yitro"
   hebrew: "יתרו"
@@ -202,7 +202,7 @@
     - { title: "The mountain", text: "There is thunder, fire and the blast of a horn. The people stand at the foot of Sinai, trembling.", cites: ["exod|Exod 19:16-19"] }
     - { title: "The Ten Commandments", text: "No other gods, no idols, keep the Sabbath, honor parents, do not murder or steal. The people ask Moses to stand between them and the voice.", cites: ["exod|Exod 20:1-17"] }
   matters: "The portion with the Ten Commandments is named after a Midianite. Just before Israel receives its law, it learns how to run a court from an outsider."
-  ask: { q: "What did the people really hear?", text: "The text can be read as saying they heard everything, or only thunder. In the Talmud they heard the first two commandments from God, and Moses told them the rest.", cites: ["exod|Exod 20:18-21", "talmud-bavli|Makkot 24a"] }
+  ask: { q: "What did the people really hear?", text: "The Torah is not clear. God speaks the Ten Commandments at Mount Sinai. The text can be read as saying that the people heard every word, or only thunder. In the Talmud, the great record of the rabbis’ teaching, they heard the first two from God, and Moses told them the rest.", cites: ["exod|Exod 20:18-21", "talmud-bavli|Makkot 24a"] }
 - id: mishpatim
   name: "Mishpatim"
   hebrew: "משפטים"
@@ -214,7 +214,7 @@
     - { title: "Harm and payment", text: "What if an ox gores, a pit is left open, or a fight injures someone? “Eye for eye” appears here.", cites: ["exod|Exod 21:22-27"] }
     - { title: "The stranger", text: "Do not wrong a stranger, a widow or an orphan, “for ye were strangers in the land of Egypt.”", cites: ["exod|Exod 22:21-24"] }
   matters: "The Torah goes straight from the greatest moment in the story to who pays for a dead ox. Holiness is meant to show up in how you treat your neighbor’s animal."
-  ask: { q: "Does “eye for eye” mean that?", text: "The rabbis said no: it means the value of an eye, paid in money. The laws of Hammurabi, a king of Babylon in the 1700s BCE, have a similar rule, and there it could mean a real eye if both men were nobles.", cites: ["rashi|Exodus 21:24"] }
+  ask: { q: "Does “eye for eye” mean that?", text: "The rabbis said no. For them it means that you must pay the value of the eye in money. The laws of Hammurabi, a king of Babylon in the 1700s BCE, have a similar rule. There it could mean a real eye, if both men were nobles.", cites: ["rashi|Exodus 21:24"] }
 - id: terumah
   name: "Terumah"
   hebrew: "תרומה"
@@ -226,7 +226,7 @@
     - { title: "The ark", text: "A gold-covered chest holds the tablets. On the lid two cherubim face each other, and God will speak from the space between them.", cites: ["exod|Exod 25:10-22"] }
     - { title: "The tent", text: "Curtains, frames, a table and a lamp, all with exact measurements, so that it can be taken apart and carried.", cites: ["exod|Exod 26:30-35"] }
   matters: "God does not say “I will live in it.” He says “let them make Me a sanctuary, that I may dwell among them.” The tent is for the people."
-  ask: { q: "Is this older than Solomon’s temple?", text: "Some scholars think later priests pictured the tent with their own temple in mind. Others point to tent shrines in Egypt and the desert that are as old as the story.", cites: ["exod|Exod 25:8-9"] }
+  ask: { q: "Is this older than Solomon’s temple?", text: "Scholars disagree. The Torah describes a holy tent that Israel carried through the desert. Some think that later priests imagined it, with their own temple in Jerusalem in mind. Others point to tent shrines in Egypt and the desert that are as old as the story.", cites: ["exod|Exod 25:8-9"] }
 - id: tetzaveh
   name: "Tetzaveh"
   hebrew: "תצוה"
@@ -238,7 +238,7 @@
     - { title: "Clothes for glory", text: "The high priest wears twelve stones over his heart, one for each tribe, and bells on his hem.", cites: ["exod|Exod 28:15-30"] }
     - { title: "Seven days of making priests", text: "Aaron and his sons are washed, dressed and anointed. The rite takes a week.", cites: ["exod|Exod 29:1-9"] }
   matters: "The priest carries the names of all the tribes on his shoulders and his heart whenever he goes in. He goes in for them and not for himself."
-  ask: { q: "Where is Moses?", text: "From his birth to the end of Numbers, Moses is named in almost every portion. Here he is not. One old explanation ties it to the day he asked to be blotted out of God’s book.", cites: ["exod|Exod 32:31-33"] }
+  ask: { q: "Where is Moses?", text: "He is there, but he is not named. From his birth to the end of the Book of Numbers, Moses is named in almost every portion, but not in this one. One old explanation ties it to the day when he asked God to forgive the people, or else to blot him out of God’s book.", cites: ["exod|Exod 32:31-33"] }
 - id: ki-tisa
   name: "Ki Tisa"
   hebrew: "כי תשא"
@@ -250,7 +250,7 @@
     - { title: "The broken tablets", text: "Moses begs God not to destroy them. Then he sees the dancing, and smashes the tablets himself.", cites: ["exod|Exod 32:15-20"] }
     - { title: "Show me your glory", text: "Moses asks to see God. He sees only his back, and hears a description: merciful, gracious, slow to anger.", cites: ["exod|Exod 33:18-23"] }
   matters: "The covenant is broken almost as soon as it is made, and then it is made again. The words God says here, “merciful and gracious,” are sung on the High Holy Days."
-  ask: { q: "Why a calf?", text: "Bulls stood for gods all over the region. In the Book of Kings, King Jeroboam sets up two golden calves with nearly the same words. Some scholars think this story is aimed at him.", cites: ["1kgs|1 Kgs 12:26-30"] }
+  ask: { q: "Why a calf?", text: "Bulls stood for gods all over the region, so a golden calf was a natural choice. Some scholars think that the story also has a later target. In the Book of Kings, King Jeroboam of Israel sets up two golden calves, and says nearly the same words. The story may have been told to condemn him.", cites: ["1kgs|1 Kgs 12:26-30"] }
 - id: vayakhel
   name: "Vayakhel"
   hebrew: "ויקהל"
@@ -262,7 +262,7 @@
     - { title: "Too much", text: "They bring so many gifts that the craftsmen ask Moses to make them stop.", cites: ["exod|Exod 36:2-7"] }
     - { title: "The mirrors", text: "The washing basin is made from the bronze mirrors of the women who served at the entrance.", cites: ["exod|Exod 38:8"] }
   matters: "The same people gave gold for the calf. Now they give it for the tent. The wish to give was never the problem."
-  ask: { q: "What counts as work?", text: "The Torah bans work on the Sabbath and hardly says what that is. The rabbis took their list, thirty-nine kinds of work, from the jobs needed to build this tent.", cites: ["exod|Exod 35:1-3"] }
+  ask: { q: "What counts as work?", text: "The Torah bans work on the Sabbath, the weekly day of rest, but hardly says what work is. The rabbis made a list of thirty-nine kinds, such as sewing, writing and lighting a fire. They took it from the jobs needed to build God’s tent, which this portion describes.", cites: ["exod|Exod 35:1-3"] }
 - id: pekudei
   name: "Pekudei"
   hebrew: "פקודי"
@@ -274,7 +274,7 @@
     - { title: "As the LORD commanded", text: "The clothes and the parts are finished, and Moses checks the work and blesses them.", cites: ["exod|Exod 39:42-43"] }
     - { title: "The cloud", text: "The tent goes up on the first day of the year. The glory fills it, and even Moses cannot go in.", cites: ["exod|Exod 40:33-38"] }
   matters: "Exodus begins with people building store cities for a king who uses them. It ends with the same people building something of their own, by choice."
-  ask: { q: "Why list it all again?", text: "These chapters repeat the instructions almost word for word. Some see two versions joined. Others see the point: after the calf, they did it exactly right.", cites: ["exod|Exod 39:32-43"] }
+  ask: { q: "Why list it all again?", text: "Readers give two answers. The Torah first gives the instructions for God’s tent, and then tells how it was built, in almost the same words. Some see two versions joined. Others see a point in it: after the people had sinned with the golden calf, they did this exactly right.", cites: ["exod|Exod 39:32-43"] }
 - id: vayikra
   name: "Vayikra"
   hebrew: "ויקרא"
@@ -286,7 +286,7 @@
     - { title: "When you did not mean it", text: "Much of this is about mistakes. The high priest, the leader and the ordinary person each have a way to put things right.", cites: ["lev|Lev 4:27-31"] }
     - { title: "Pay it back", text: "Someone who has cheated a neighbor must return it and add a fifth, and only then bring an offering.", cites: ["lev|Lev 6:1-7"] }
   matters: "You cannot settle with God first and leave your neighbor waiting. The money goes back before the ram goes up."
-  ask: { q: "Did God want sacrifices?", text: "Maimonides, a rabbi in Egypt in the 1100s, wrote that God allowed them because people then could not imagine worship without them. Nachmanides, a rabbi in Spain in the 1200s, strongly disagreed.", cites: ["lev|Lev 1:1-9"] }
+  ask: { q: "Did God want sacrifices?", text: "Two great rabbis disagreed. Maimonides, in Egypt in the 1100s, wrote that God allowed animal sacrifices because people then could not imagine worship without them. Nachmanides, in Spain in the 1200s, strongly disagreed, and said that they have a real meaning of their own.", cites: ["lev|Lev 1:1-9"] }
 - id: tzav
   name: "Tzav"
   hebrew: "צו"
@@ -298,7 +298,7 @@
     - { title: "Thanks", text: "A person saved from danger brings a thank offering with bread, and it must be eaten that day.", cites: ["lev|Lev 7:11-15"] }
     - { title: "The first priests", text: "Moses dresses Aaron and his sons. Blood goes on the ear, the thumb and the toe.", cites: ["lev|Lev 8:22-24"] }
   matters: "The holiest job in Israel begins every day with carrying out the ashes. And a thank offering has to be shared, because nobody could finish it alone in a day."
-  ask: { q: "What replaced all this?", text: "After Rome destroyed the Temple in 70 CE, there were no more sacrifices. The rabbis put prayer, study and kindness in their place.", cites: ["lev|Lev 6:8-13"] }
+  ask: { q: "What replaced all this?", text: "Prayer, study and kindness did, the rabbis taught. This portion tells priests how to offer animals and grain to God. Jews did this at the Temple in Jerusalem until Rome destroyed it in 70 CE. Since then there have been no sacrifices.", cites: ["lev|Lev 6:8-13"] }
 - id: shemini
   name: "Shemini"
   hebrew: "שמיני"
@@ -310,7 +310,7 @@
     - { title: "Nadab and Abihu", text: "Two sons of Aaron bring “strange fire.” Fire comes out again and kills them. “And Aaron held his peace.”", cites: ["lev|Lev 10:1-3"] }
     - { title: "What to eat", text: "Animals that chew the cud and have split hooves, fish with fins and scales, and a list of forbidden birds.", cites: ["lev|Lev 11:1-12"] }
   matters: "The same fire that accepts the offering kills the priests. In this story, being close to something holy is dangerous."
-  ask: { q: "What did they do wrong?", text: "The text says only that God had not commanded it. Rashi gives two old answers. They had been drinking, or they made a ruling in front of Moses, their teacher, without asking him.", cites: ["rashi|Leviticus 10:2"] }
+  ask: { q: "What did they do wrong?", text: "The Torah says only that they brought fire that God had not commanded. Nadav and Avihu, two sons of Aaron, the first high priest, die for it. Rashi, a rabbi in France in the 1000s, gives two old explanations. They had been drinking, or they had made a ruling in front of Moses, their teacher, without asking him.", cites: ["rashi|Leviticus 10:2"] }
 - id: tazria
   name: "Tazria"
   hebrew: "תזריע"
@@ -322,7 +322,7 @@
     - { title: "The priest looks", text: "A mark on the skin is shown to a priest. He does not treat it. He decides what it is, and may wait a week.", cites: ["lev|Lev 13:1-6"] }
     - { title: "Outside the camp", text: "A person with the disease lives alone outside and calls out, “Unclean.”", cites: ["lev|Lev 13:45-46"] }
   matters: "“Unclean” here does not mean dirty or bad. Birth, sickness and death all make a person unclean for a while. These are the edges of life, where people feel helpless."
-  ask: { q: "Was it leprosy?", text: "Probably not. The Hebrew word, tzaraat (צָרַעַת), also covers mold on clothes and houses. The old translation “leprosy” has caused a lot of harm to people with that illness.", cites: ["lev|Lev 13:47-52"] }
+  ask: { q: "Was it leprosy?", text: "Probably not. This portion describes a skin disease that makes a person unfit to come near God’s tent. The Hebrew word for it, tzaraat (צָרַעַת), also covers mold on clothes and houses. The old translation “leprosy” has caused a lot of harm to people with that illness.", cites: ["lev|Lev 13:47-52"] }
 - id: metzora
   name: "Metzora"
   hebrew: "מצרע"
@@ -334,7 +334,7 @@
     - { title: "A sick house", text: "Even a house can have it. The owner empties it, and a priest comes to look at the walls.", cites: ["lev|Lev 14:33-42"] }
     - { title: "The body", text: "Rules for discharges and menstruation, for men and for women.", cites: ["lev|Lev 15:19-24"] }
   matters: "The priest goes out of the camp to meet the sick person. The aim of the whole system is to get people back in, not to keep them out."
-  ask: { q: "Is it a punishment?", text: "The rabbis linked the disease to gossip, because Miriam gets it when she speaks against Moses. Leviticus itself never says that it is anyone’s fault.", cites: ["num|Num 12:9-15"] }
+  ask: { q: "Is it a punishment?", text: "Leviticus never says that this skin disease is anyone’s fault. But the rabbis linked it to gossip. In the Book of Numbers Miriam, the sister of Moses, gets it when she speaks against him.", cites: ["num|Num 12:9-15"] }
 - id: acharei-mot
   name: "Acharei Mot"
   hebrew: "אחרי מות"
@@ -346,7 +346,7 @@
     - { title: "Two goats", text: "Lots are drawn. One goat is offered. The other carries the people’s sins away into the wilderness.", cites: ["lev|Lev 16:7-10"] }
     - { title: "Not like Egypt", text: "Do not do as they do in Egypt or Canaan. A list of forbidden relationships follows.", cites: ["lev|Lev 18:1-5"] }
   matters: "This is the source of Yom Kippur and of the word “scapegoat.” The idea is that a people needs a way, once a year, to send its wrongs away for good."
-  ask: { q: "Who is Azazel?", text: "The second goat is “for Azazel.” It may mean a rocky place, or “the goat that goes,” or the name of a demon. In the Book of Enoch, Azazel is one of the angels who fell before the flood.", cites: ["lev|Lev 16:7-10", "1-enoch|10:1-8"] }
+  ask: { q: "Who is Azazel?", text: "Nobody is sure. On the Day of Atonement one goat is given to God, and a second is sent into the desert “for Azazel.” The word may mean a rocky place, or “the goat that goes,” or the name of a demon. In the Book of Enoch, Azazel is one of the angels who fell before the flood.", cites: ["lev|Lev 16:7-10", "1-enoch|10:1-8"] }
 - id: kedoshim
   name: "Kedoshim"
   hebrew: "קדשים"
@@ -358,7 +358,7 @@
     - { title: "Fair dealing", text: "Do not hold back a worker’s pay overnight, curse the deaf, or trip the blind.", cites: ["lev|Lev 19:13-16"] }
     - { title: "Love your neighbor", text: "“Thou shalt love thy neighbour as thyself.” A few lines later it says the same about the stranger.", cites: ["lev|Lev 19:17-18"] }
   matters: "It is spoken to everyone, not only to priests. Much of holiness here is fair dealing, such as paying workers on time."
-  ask: { q: "Is that the whole Torah?", text: "Rabbi Akiva, one of the greatest of the early rabbis, called “love thy neighbour” the great principle of the Torah. Jesus, about a century earlier, named it one of the two greatest commandments.", cites: ["lev|Lev 19:17-18", "matthew|Matthew 22:36-40"] }
+  ask: { q: "Is that the whole Torah?", text: "Some great teachers came close to saying so. The words are “love thy neighbour as thyself.” Rabbi Akiva, one of the greatest of the early rabbis, called them the great principle of the Torah. Jesus, about a century earlier, named them as one of the two greatest commandments.", cites: ["lev|Lev 19:17-18", "matthew|Matthew 22:36-40"] }
 - id: emor
   name: "Emor"
   hebrew: "אמור"
@@ -370,7 +370,7 @@
     - { title: "The holidays", text: "The Sabbath, Passover, the counting of seven weeks, the day of the horn, the Day of Atonement and Sukkot.", cites: ["lev|Lev 23:4-14"] }
     - { title: "A curse", text: "A man with an Israelite mother and an Egyptian father curses God in a fight, and is put to death.", cites: ["lev|Lev 24:10-16"] }
   matters: "Set in the middle of the holidays is a law about leaving grain for the poor. You cannot celebrate the harvest and forget who has none."
-  ask: { q: "When does the counting begin?", text: "The text says “the morrow after the day of rest.” The Pharisees, a Jewish group in the last centuries of the Temple, took that as the day after Passover begins, and other groups took it as a Sunday. They ended up with different dates for Shavuot.", cites: ["lev|Lev 23:15-16"] }
+  ask: { q: "When does the counting begin?", text: "Jewish groups once disagreed about it. The Torah says to count seven weeks from Passover to the festival of Shavuot, starting on “the morrow after the day of rest.” The Pharisees, a Jewish group in the last centuries of the Temple, began the day after Passover starts. Other groups began on a Sunday. So they kept Shavuot on different dates.", cites: ["lev|Lev 23:15-16"] }
 - id: behar
   name: "Behar"
   hebrew: "בהר"
@@ -382,7 +382,7 @@
     - { title: "The Jubilee", text: "Every fiftieth year a horn is blown, land goes back to the families that first held it, and servants go free.", cites: ["lev|Lev 25:8-13"] }
     - { title: "If your brother grows poor", text: "Help him, and take no interest.", cites: ["lev|Lev 25:35-38"] }
   matters: "“The land is Mine; for ye are strangers and settlers with Me.” If nobody really owns the land, nobody can lose it forever."
-  ask: { q: "Was the Jubilee ever kept?", text: "There is no clear record of one. Kings in Babylon did cancel debts from time to time. The Torah’s version takes the choice away from the king and puts it on the calendar.", cites: ["lev|Lev 25:8-13"] }
+  ask: { q: "Was the Jubilee ever kept?", text: "Nobody knows, because there is no clear record of one. The Jubilee is every fiftieth year, when land goes back to its first owners and slaves go free. Kings in Babylon did cancel debts from time to time. The Torah’s version takes the choice away from the king and puts it on the calendar.", cites: ["lev|Lev 25:8-13"] }
 - id: bechukotai
   name: "Bechukotai"
   hebrew: "בחקתי"
@@ -394,7 +394,7 @@
     - { title: "The warnings", text: "If not: sickness, defeat, hunger and exile. It is often read quickly and in a low voice.", cites: ["lev|Lev 26:14-20"] }
     - { title: "Not forever", text: "Even in the land of their enemies, God says, I will not reject them or break my covenant.", cites: ["lev|Lev 26:40-45"] }
   matters: "The land will rest while the people are in exile, to make up the Sabbaths it missed. Even the disaster is told in terms of the calendar."
-  ask: { q: "Written before the exile or after?", text: "It describes ruined cities and life in enemy lands so closely that many scholars think it was finished during the exile. Tradition reads it as a warning given long before.", cites: ["lev|Lev 26:31-35"] }
+  ask: { q: "Written before the exile or after?", text: "Tradition and many scholars disagree. The chapter warns Israel of ruined cities and life in enemy lands if it disobeys God. That is what happened after 586 BCE, when Babylon took many Jews away. So many scholars think it was finished during that exile. Tradition reads it as a warning given long before.", cites: ["lev|Lev 26:31-35"] }
 - id: bamidbar
   name: "Bamidbar"
   hebrew: "במדבר"
@@ -406,7 +406,7 @@
     - { title: "The camp", text: "The tribes camp in a square with the tent in the middle, three on each side.", cites: ["num|Num 2:1-9"] }
     - { title: "The Levites", text: "They are not counted with the army. They carry the tent and camp around it.", cites: ["num|Num 3:5-13"] }
   matters: "The English name, Numbers, is about the count. The Hebrew name, Bemidbar (בְּמִדְבַּר), “in the wilderness,” is about the place. It is always read shortly before Shavuot, the holiday of receiving the Torah in the desert."
-  ask: { q: "Were there really 600,000 men?", text: "That would mean over two million people. The desert shows no sign of so many. Some scholars think the word for “thousand,” elef, once meant a clan or a fighting unit.", cites: ["num|Num 1:45-47"] }
+  ask: { q: "Were there really 600,000 men?", text: "Probably not, many scholars say. With women and children, that would mean over two million people, and the desert shows no sign of so many. Some scholars think that the Hebrew word for “thousand,” elef, once meant a clan or a fighting unit. The number would then be much smaller.", cites: ["num|Num 1:45-47"] }
 - id: nasso
   name: "Nasso"
   hebrew: "נשא"
@@ -418,7 +418,7 @@
     - { title: "The nazirite", text: "A man or woman can take a vow for a time: no wine, no haircut, no contact with the dead.", cites: ["num|Num 6:1-8"] }
     - { title: "The priests’ blessing", text: "“The LORD bless thee, and keep thee.” Three short lines.", cites: ["num|Num 6:22-27"] }
   matters: "Two tiny silver scrolls with words very close to this blessing were found in a tomb in Jerusalem. They date from about 600 BCE and are the oldest known writing that matches words in the Bible."
-  ask: { q: "Was the water test cruel or kind?", text: "It shames a woman on suspicion alone. But it also takes the matter away from an angry husband, and the drink itself is harmless. The rabbis later ended the practice.", cites: ["num|Num 5:11-15"] }
+  ask: { q: "Was the water test cruel or kind?", text: "Readers see both in it. A husband who suspects his wife of cheating may bring her to a priest, who makes her drink bitter water. It shames her on suspicion alone. But it also takes the matter away from an angry husband, and the drink itself is harmless. The rabbis later ended the practice.", cites: ["num|Num 5:11-15"] }
 - id: behaalotcha
   name: "Beha’alotcha"
   hebrew: "בהעלתך"
@@ -430,7 +430,7 @@
     - { title: "We want meat", text: "They are tired of manna and remember the fish in Egypt. Moses tells God he cannot carry these people alone.", cites: ["num|Num 11:4-15"] }
     - { title: "Miriam and Aaron", text: "They speak against Moses and his Cushite wife. Miriam gets a skin disease, and the whole camp waits seven days for her.", cites: ["num|Num 12:1-15"] }
   matters: "Moses, the greatest leader in the Torah, says that he would rather die than go on. God does not scold him. He gives him seventy helpers."
-  ask: { q: "Who was the Cushite wife?", text: "Cush is usually the land south of Egypt. She may be Zipporah or a second wife. The complaint may be about her origin. If so, God’s anger is at the people who complained.", cites: ["num|Num 12:1-9"] }
+  ask: { q: "Who was the Cushite wife?", text: "The Torah does not say. Moses’ sister, Miriam, and brother, Aaron, complain that he married a woman from Cush, usually the land south of Egypt. She may be Zipporah, the wife we know, or a second one. The complaint may be about where she came from. If so, God’s anger is at the people who complained.", cites: ["num|Num 12:1-9"] }
 - id: shelach
   name: "Shelach"
   hebrew: "שלח־לך"
@@ -442,7 +442,7 @@
     - { title: "Let us go back", text: "The people cry all night and want to return to Egypt. Joshua and Caleb say that it can be done.", cites: ["num|Num 14:1-10"] }
     - { title: "Forty years", text: "God says this generation will die in the desert. Their children will go in.", cites: ["num|Num 14:26-35"] }
   matters: "“We were in our own sight as grasshoppers, and so we were in their sight.” The spies cannot know how they looked to others. They only know how they felt."
-  ask: { q: "Are these the giants from before the flood?", text: "The spies say that they saw the Nephilim, the name used just before the flood. Everyone outside the ark should have drowned. They may have been exaggerating, or the two stories were once told separately.", cites: ["num|Num 13:31-33"] }
+  ask: { q: "Are these the giants from before the flood?", text: "The Torah uses the same name, but does not explain it. Moses sends spies into Canaan, and they say that they saw the Nephilim, the name used just before the flood. Everyone outside the ark should have drowned. The spies may have been exaggerating, or the two stories were once told separately.", cites: ["num|Num 13:31-33"] }
 - id: korach
   name: "Korach"
   hebrew: "קורח"
@@ -454,7 +454,7 @@
     - { title: "The ground opens", text: "The earth swallows the leaders, their families and what they own.", cites: ["num|Num 16:28-35"] }
     - { title: "The staff that bloomed", text: "Twelve staffs are left in the tent overnight. Aaron’s grows almonds.", cites: ["num|Num 17:1-8"] }
   matters: "Korah’s words sound right. God did say that the whole people would be holy. The story asks you to tell a real demand for fairness from one that is about getting the job."
-  ask: { q: "Is it one rebellion or two?", text: "Korah wants to be a priest. Dathan and Abiram complain about Moses as leader. They do not even die in the same way. Many scholars think two stories were joined here, as with the flood.", cites: ["num|Num 16:12-15"] }
+  ask: { q: "Is it one rebellion or two?", text: "Many scholars think that two stories were joined here, as with the flood. In one, Korah wants to be a priest. In the other, two men named Dathan and Abiram complain about Moses as leader. The rebels do not even all die in the same way.", cites: ["num|Num 16:12-15"] }
 - id: chukat
   name: "Chukat"
   hebrew: "חוקת"
@@ -466,7 +466,7 @@
     - { title: "The rock", text: "There is no water. God says to speak to the rock. Moses hits it twice, and is told that he will not enter the land.", cites: ["num|Num 20:7-13"] }
     - { title: "The bronze snake", text: "Snakes bite the people. Whoever looks up at a bronze snake on a pole lives.", cites: ["num|Num 21:4-9"] }
   matters: "In a few lines the story jumps almost forty years. The generation that left Egypt is gone, and so, soon, are all three who led it."
-  ask: { q: "What did Moses do wrong?", text: "He hit the rock and did not speak to it, or he lost his temper, or he said “are we to bring you forth water,” as if he could do it himself. Commentators have argued for centuries. The punishment still feels too big.", cites: ["num|Num 20:7-13", "rashi|Numbers 20:12"] }
+  ask: { q: "What did Moses do wrong?", text: "The Torah is not clear, and readers have argued about it for centuries. The people are thirsty, and God tells Moses to speak to a rock to bring out water. He hits it instead, and shouts, “are we to bring you forth water,” as if he could do it himself. God then says that he may not enter the promised land.", cites: ["num|Num 20:7-13", "rashi|Numbers 20:12"] }
 - id: balak
   name: "Balak"
   hebrew: "בלק"
@@ -478,7 +478,7 @@
     - { title: "The donkey", text: "Balaam’s donkey sees an angel in the road that he cannot see. He beats her, and she speaks.", cites: ["num|Num 22:22-34"] }
     - { title: "The blessing", text: "He opens his mouth to curse, and out comes: “How goodly are thy tents, O Jacob.”", cites: ["num|Num 24:1-9"] }
   matters: "The Israelites never know that any of this is happening. The blessing was spoken by an enemy’s hired prophet, and Jews say it on entering a synagogue."
-  ask: { q: "Was Balaam real?", text: "In 1967 diggers at Deir Alla in Jordan found writing on plaster from about 800 BCE, about “Balaam son of Beor,” a seer of the gods. He was famous outside Israel too.", cites: ["num|Num 22:2-6"] }
+  ask: { q: "Was Balaam real?", text: "Perhaps, and people outside Israel told stories about him too. Balaam is the foreign prophet who is hired to curse Israel. In 1967 diggers at Deir Alla in Jordan found writing on plaster from about 800 BCE. It is about “Balaam son of Beor,” a man who saw visions of the gods.", cites: ["num|Num 22:2-6"] }
 - id: pinchas
   name: "Pinchas"
   hebrew: "פינחס"
@@ -490,7 +490,7 @@
     - { title: "Five sisters", text: "Zelophehad’s daughters say that it is unfair for their father’s land to be lost because he had no sons. God says they are right.", cites: ["num|Num 27:1-7"] }
     - { title: "The next leader", text: "Moses asks God not to leave the people like sheep without a shepherd. He lays his hands on Joshua.", cites: ["num|Num 27:15-23"] }
   matters: "Two ways to face a crisis stand side by side. One man takes the law into his own hands. Five women come forward and argue, and the law itself changes."
-  ask: { q: "Why reward violence with peace?", text: "The rabbis were uneasy. In one tradition the elders wanted to ban Phinehas. Some say that he needed a covenant of peace because of what the killing had done to him.", cites: ["num|Num 25:10-13"] }
+  ask: { q: "Why reward violence with peace?", text: "The Torah does not explain, and the rabbis were uneasy. Phinehas, a priest, kills a man and a woman without a trial, and God gives him a “covenant of peace.” In one tradition the elders wanted to ban him. Some say that he needed peace because of what the killing had done to him.", cites: ["num|Num 25:10-13"] }
 - id: matot
   name: "Matot"
   hebrew: "מטות"
@@ -502,7 +502,7 @@
     - { title: "War on Midian", text: "Israel attacks Midian. Moses is angry that the women were spared. It is one of the hardest chapters in the Torah.", cites: ["num|Num 31:7-18"] }
     - { title: "East of the river", text: "The tribes of Reuben and Gad want to settle east of the Jordan River, outside the promised land. Moses agrees, if they fight beside the others first.", cites: ["num|Num 32:16-23"] }
   matters: "Moses’ own wife and father-in-law were Midianites, and Jethro helped Israel. The Torah does not comment on that when it tells of this war."
-  ask: { q: "How should we read chapter 31?", text: "Traditional readers limit it to one command at one time. Many scholars doubt that it happened as told, since Midian is strong again in the Book of Judges. Neither makes it easy to read.", cites: ["num|Num 31:1-7"] }
+  ask: { q: "How should we read chapter 31?", text: "There is no easy way. In this chapter Moses orders Israel to kill the people of Midian, even boys and most of the women. Traditional readers limit it to one command at one time. Many scholars doubt that it happened as told, since Midian is strong again in the Book of Judges.", cites: ["num|Num 31:1-7"] }
 - id: masei
   name: "Masei"
   hebrew: "מסעי"
@@ -514,7 +514,7 @@
     - { title: "Cities of refuge", text: "Someone who kills by accident can run to one of six cities and be safe from the family’s revenge.", cites: ["num|Num 35:9-15"] }
     - { title: "The five sisters again", text: "Zelophehad’s daughters marry within their tribe, so that the land stays in it.", cites: ["num|Num 36:5-12"] }
   matters: "Most of the places are unknown, and nothing is said to have happened at many of them. They are listed anyway. Rashi, a rabbi in France in the 1000s, compares it to a king who retraces a journey with his son, who had been ill on the way."
-  ask: { q: "Can the route be mapped?", text: "Only in pieces. Kadesh and a few others can be guessed at. The rest have been lost, and so has the mountain itself.", cites: ["rashi|Numbers 33:1"] }
+  ask: { q: "Can the route be mapped?", text: "Only in pieces. This portion lists the places where Israel camped on the way from Egypt. Kadesh, in the desert south of Canaan, and a few others can be guessed at. The rest have been lost, and so has Mount Sinai itself.", cites: ["rashi|Numbers 33:1"] }
 - id: devarim
   name: "Devarim"
   hebrew: "דברים"
@@ -526,7 +526,7 @@
     - { title: "The spies, again", text: "This time the people ask for the spies. In Numbers, God told Moses to send them.", cites: ["deut|Deut 1:19-28"] }
     - { title: "Leave them alone", text: "Do not fight Edom, Moab or Ammon. They are relatives, and God gave them their lands too.", cites: ["deut|Deut 2:4-9"] }
   matters: "The man who once said “I am not a man of words” now gives a speech as long as a book. It is always read on the Sabbath before Tisha B’Av."
-  ask: { q: "Why are the details different?", text: "Moses may be teaching and not reporting, so he shows the people their own part. Most scholars think Deuteronomy had a different writer, and link it to a scroll found in the Temple in 622 BCE.", cites: ["2kgs|2 Kgs 22:8-13"] }
+  ask: { q: "Why are the details different?", text: "Most scholars think that Deuteronomy had a different writer from the earlier books, and link it to a scroll found in the Temple in 622 BCE. In it Moses tells again what happened in the desert, and some things change. Traditional readers answer that he is teaching and not reporting, so he shows the people their own part.", cites: ["2kgs|2 Kgs 22:8-13"] }
 - id: vaetchanan
   name: "Vaetchanan"
   hebrew: "ואתחנן"
@@ -538,7 +538,7 @@
     - { title: "The Ten Commandments again", text: "Nearly the same words. But now the reason for the Sabbath is that you were a slave, and not that God rested.", cites: ["deut|Deut 5:12-15"] }
     - { title: "Hear, O Israel", text: "The LORD is one. Love him, teach your children, and write these words on your doorposts.", cites: ["deut|Deut 6:4-9"] }
   matters: "The best-known Jewish prayer is given by a man who has just had his own prayer refused. He goes on teaching."
-  ask: { q: "What does “the LORD is one” mean?", text: "It could mean that there is only one God. It could mean that the LORD alone is ours, whatever others worship. Many scholars think that the second came first and grew into the other.", cites: ["deut|Deut 6:4-9"] }
+  ask: { q: "What does “the LORD is one” mean?", text: "It can mean two things. It could mean that there is only one God. Or it could mean that Israel must worship the LORD alone, whatever others worship. Many scholars think that the second meaning came first and grew into the other.", cites: ["deut|Deut 6:4-9"] }
 - id: eikev
   name: "Eikev"
   hebrew: "עקב"
@@ -550,7 +550,7 @@
     - { title: "My own power", text: "When you have houses and silver, do not say, “My power and the might of my hand hath gotten me this wealth.”", cites: ["deut|Deut 8:11-18"] }
     - { title: "What God wants", text: "Respect God, love, serve. And love the stranger, because God does.", cites: ["deut|Deut 10:12-19"] }
   matters: "Moses worries more about comfort than about hunger. Hungry people pray. Full people forget. The blessing after meals comes from this portion."
-  ask: { q: "Not because you are good", text: "Moses tells them plainly that they are not getting the land for their goodness, and calls them stubborn. It is a strange thing for a nation to keep in its own book.", cites: ["deut|Deut 9:4-7"] }
+  ask: { q: "Not because you are good", text: "Moses tells the people plainly that they are not getting the land for their goodness. God is giving it to them because the nations there are wicked, and because of his promise to Abraham, Isaac and Jacob. He even calls them stubborn. It is a strange thing for a nation to keep in its own book.", cites: ["deut|Deut 9:4-7"] }
 - id: reeh
   name: "Re’eh"
   hebrew: "ראה"
@@ -562,7 +562,7 @@
     - { title: "One place", text: "Sacrifice only at the place God will choose. Tear down the others.", cites: ["deut|Deut 12:2-7"] }
     - { title: "Open your hand", text: "If someone is poor, lend, even if the year of canceled debts is near.", cites: ["deut|Deut 15:7-11"] }
   matters: "Deuteronomy never names the one place. Later readers were sure that it was Jerusalem. The Samaritans, who have the same Torah, were just as sure that it was Mount Gerizim."
-  ask: { q: "Will there always be poor people?", text: "One verse says “there shall be no needy among you.” A few verses later: “the poor shall never cease out of the land.” One is the aim, and the other is why you keep going.", cites: ["deut|Deut 15:4-11"] }
+  ask: { q: "Will there always be poor people?", text: "The Torah seems to say both. One verse says “there shall be no needy among you.” A few verses later it says “the poor shall never cease out of the land.” Many readers take the first as the aim, and the second as the reason to keep giving.", cites: ["deut|Deut 15:4-11"] }
 - id: shoftim
   name: "Shoftim"
   hebrew: "שופטים"
@@ -574,7 +574,7 @@
     - { title: "The king", text: "He may not have too many horses, wives or too much gold. He must write out his own copy of the law and read it every day.", cites: ["deut|Deut 17:14-20"] }
     - { title: "Trees in war", text: "When you surround a city, do not cut down its fruit trees.", cites: ["deut|Deut 20:19-20"] }
   matters: "Kings elsewhere made the law. Here the king is under it. That is an unusual idea for the ancient world."
-  ask: { q: "Is this about Solomon?", text: "The list of what a king must not do is close to what the Book of Kings says that Solomon did: horses, gold and seven hundred wives. Many scholars think the writer had him in mind.", cites: ["1kgs|1 Kgs 10:26-29"] }
+  ask: { q: "Is this about Solomon?", text: "Many scholars think so. The Torah says that a king must not have too many horses, too much gold or too many wives. The Book of Kings says that King Solomon had all three, with seven hundred wives. The writer of this law may have had him in mind.", cites: ["1kgs|1 Kgs 10:26-29"] }
 - id: ki-teitzei
   name: "Ki Teitzei"
   hebrew: "כי־תצא"
@@ -586,7 +586,7 @@
     - { title: "The mother bird", text: "Send the mother away before you take the eggs or the young.", cites: ["deut|Deut 22:6-7"] }
     - { title: "Fair weights", text: "Do not keep two sets of weights, a big one and a small one.", cites: ["deut|Deut 25:13-16"] }
   matters: "Most of these laws are about people with little power: a captured woman, an unloved wife’s son, a hired worker, a runaway slave."
-  ask: { q: "What about the laws that trouble us?", text: "A rebellious son may be stoned. The rabbis added so many conditions that, they said, there never was such a son and never will be. They read the law in a way that kept it from being used.", cites: ["deut|Deut 21:18-21", "talmud-bavli|Sanhedrin 71a"] }
+  ask: { q: "What about the laws that trouble us?", text: "The rabbis sometimes read a law in a way that kept it from being used. This portion says that a son who will not obey his parents may be stoned to death. The rabbis added so many conditions that, they said, there never was such a son and never will be.", cites: ["deut|Deut 21:18-21", "talmud-bavli|Sanhedrin 71a"] }
 - id: ki-tavo
   name: "Ki Tavo"
   hebrew: "כי־תבוא"
@@ -598,7 +598,7 @@
     - { title: "Stones with writing", text: "They are to cover great stones with plaster and write the Torah on them.", cites: ["deut|Deut 27:1-8"] }
     - { title: "The curses", text: "A long and frightening list of what will come if they turn away. It is read quietly.", cites: ["deut|Deut 28:15-20"] }
   matters: "Even a rich farmer has to say each year that his family was once homeless. The good harvest comes with a memory."
-  ask: { q: "Where do these curses come from?", text: "Some match an Assyrian treaty of 672 BCE closely, almost in the same order. Many scholars think the writer took the empire’s oath of loyalty and turned it into loyalty to God.", cites: ["deut|Deut 28:23-34"] }
+  ask: { q: "Where do these curses come from?", text: "Some of them match a treaty of the Assyrian empire closely, almost in the same order. In that treaty, from 672 BCE, people swore loyalty to the king and called down curses on anyone who broke the oath. Many scholars think that the writer took this oath and turned it into loyalty to God.", cites: ["deut|Deut 28:23-34"] }
 - id: nitzavim
   name: "Nitzavim"
   hebrew: "נצבים"
@@ -610,7 +610,7 @@
     - { title: "Not in heaven", text: "The law is not too hard or too far. “It is not in heaven… but the word is very nigh unto thee.”", cites: ["deut|Deut 30:11-14"] }
     - { title: "Choose life", text: "“I have set before thee life and death, the blessing and the curse; therefore choose life.”", cites: ["deut|Deut 30:15-20"] }
   matters: "It is always read just before Rosh Hashanah. After many chapters about what will happen, Moses says that it has not been decided. You can turn back."
-  ask: { q: "Who decides what the Torah means?", text: "In a famous Talmud story a voice from heaven takes one rabbi’s side. Another answers, “It is not in heaven,” and the majority wins. God laughs and says, my children have defeated me.", cites: ["talmud-bavli|Bava Metzia 59b"] }
+  ask: { q: "Who decides what the Torah means?", text: "The rabbis said that people do, by majority. In a famous story in the Talmud, the record of their teaching, a voice from heaven takes one rabbi’s side in an argument. Another answers, “It is not in heaven,” and the majority wins. God laughs and says, my children have defeated me.", cites: ["talmud-bavli|Bava Metzia 59b"] }
 - id: vayeilech
   name: "Vayeilech"
   hebrew: "וילך"
@@ -622,7 +622,7 @@
     - { title: "Read it aloud", text: "Every seven years, on Sukkot, the whole people gathers, men, women, children and strangers, to hear the Torah.", cites: ["deut|Deut 31:9-13"] }
     - { title: "Write a song", text: "God says that the people will go wrong, so Moses is to teach them a song they will remember.", cites: ["deut|Deut 31:19-22"] }
   matters: "It is the shortest portion, only thirty verses. Moses makes sure that nothing depends on him: there is a new leader, a written book, and a song."
-  ask: { q: "Who wrote the end?", text: "It says that Moses wrote the Torah and gave it to the priests. Then the story goes on, past his own death. The Talmud suggests that Joshua wrote the last eight verses.", cites: ["talmud-bavli|Bava Batra 14b"] }
+  ask: { q: "Who wrote the end?", text: "Nobody knows. The Torah says that Moses wrote it and gave it to the priests. Then the story goes on, past his own death. The Talmud, the great record of the rabbis’ teaching, suggests that Joshua, the next leader, wrote the last eight verses.", cites: ["talmud-bavli|Bava Batra 14b"] }
 - id: haazinu
   name: "Ha’azinu"
   hebrew: "האזינו"
@@ -634,7 +634,7 @@
     - { title: "An eagle", text: "God found Israel in the desert and carried him as an eagle carries its young.", cites: ["deut|Deut 32:7-12"] }
     - { title: "Go up and die", text: "That same day God sends Moses up Mount Nebo to see the land and die there.", cites: ["deut|Deut 32:48-52"] }
   matters: "The Torah’s laws are in prose, but its last warning is in verse. A poem is harder to forget."
-  ask: { q: "The sons of whom?", text: "Verse 8 says that God divided the nations by the number of “the children of Israel.” A Dead Sea Scroll has “the sons of God.” Genesis uses the same phrase just before the flood. A later copyist may have changed it here.", cites: ["deut|Deut 32:8-9", "4qdeutj|Deut 32:8"] }
+  ask: { q: "The sons of whom?", text: "The old copies disagree. In this poem God divides up the nations. The usual Hebrew says that he did it by the number of “the children of Israel.” One of the Dead Sea Scrolls, the oldest copies we have, says “the sons of God,” meaning beings in heaven. A later copyist may have changed it, because it sounded like many gods.", cites: ["deut|Deut 32:8-9", "4qdeutj|Deut 32:8"] }
 - id: vezot-haberachah
   name: "Vezot Haberachah"
   hebrew: "וזאת הברכה"
@@ -646,4 +646,4 @@
     - { title: "The view", text: "From Mount Nebo he sees it all. “I have caused thee to see it with thine eyes, but thou shalt not go over thither.”", cites: ["deut|Deut 34:1-6"] }
     - { title: "No one like him", text: "Nobody knows where his grave is. No prophet like him has risen since.", cites: ["deut|Deut 34:7-12"] }
   matters: "The Torah ends outside the land it has been heading for since Abraham. On Simchat Torah the last lines are read, and then at once the first: “In the beginning.”"
-  ask: { q: "Why hide the grave?", text: "Perhaps so that nobody would worship there. Kings of Egypt were buried in great tombs. Moses, who defeated one of them, lies in a valley, and nobody knows where.", cites: ["deut|Deut 34:5-6"] }
+  ask: { q: "Why hide the grave?", text: "The Torah does not say. It tells us only that God buried Moses in a valley, and that nobody knows where. Many readers think that this was so that nobody would worship there. Kings of Egypt were buried in great tombs, and Moses, who defeated one of them, has none.", cites: ["deut|Deut 34:5-6"] }

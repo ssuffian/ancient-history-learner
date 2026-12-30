@@ -219,26 +219,26 @@ fuller:
     - { when: "About 400–500 CE", name: "Genesis Rabbah", text: "No raven yet. Birds and clean animals buried Abel, and God blessed them for it.", cites: ["genesis-rabbah|22:8"] }
 debates:
   - question: "Why did God not accept Cain’s gift?"
-    short: "Genesis gives no reason. Nearly everyone who retold it gave one."
+    short: "Genesis does not say. It tells us only that God accepted the lamb of Cain’s brother Abel, and not Cain’s crops. Later Jews, Christians and Muslims filled the gap. They said that Cain gave leftovers, or had no faith, or did not try to do right. Some scholars think that the missing reason is the point, because life is often unfair."
     sides:
       - { voice: jewish, teller: rabbis, title: "It was a poor gift", text: "Abel brought the best he had. Cain brought leftovers.", cites: ["genesis-rabbah|22:5"] }
       - { voice: christian, teller: christians, title: "He had no faith", text: "Abel gave in faith, says the Letter to the Hebrews. The First Letter of John says that Cain’s deeds were bad already.", cites: ["hebrews|Heb 11:4", "1john|1 John 3:12"] }
       - { voice: islamic, teller: quran, title: "He was not careful to do right", text: "God accepts only from people who guard themselves against evil. So says Abel in the Qur’an.", cites: ["quran|Q 5:27"] }
       - { voice: scholars, teller: scholars, title: "We are not told, and that is the point", text: "Life often gives to one and not to another, with no reason that we can see. The story asks what Cain will do about it.", cites: ["thetorah|Why Did Cain Kill Abel?", "gen|Gen 4:6-7"] }
   - question: "What was the mark of Cain?"
-    short: "Nobody knows what it looked like. What it was for is clear: it kept him alive."
+    short: "Nobody knows what it looked like. After Cain killed his brother Abel, God put a mark on him so that nobody would kill him in return. The rabbis guessed at a letter, a dog or a horn. It was not a skin color, though some preachers in America once said so to defend slavery."
     sides:
       - { voice: jewish, teller: rabbis, title: "A letter, a dog or a horn", text: "Several guesses stand side by side. In each of them it protects Cain, or makes him an example.", cites: ["genesis-rabbah|22:12", "rashi|Genesis 4:15"] }
       - { voice: scholars, teller: scholars, title: "Perhaps the sign of a tribe", text: "Some scholars have compared it with marks that desert tribes cut or painted on their skin. The Hebrew word, ot (אוֹת), just means a sign. The rainbow after the flood is one as well.", cites: ["jewish-encyclopedia|Cain", "gen|Gen 9:12-13"] }
       - { voice: christian, teller: christians, title: "It was never a skin color", text: "Some preachers in America said so to defend slavery. The Bible does not, and churches that once taught it have rejected it.", cites: ["wikipedia|Curse and mark of Cain", "lds-race-priesthood|The curse of Cain"] }
   - question: "Was Cain sorry?"
-    short: "His words in Hebrew can be a complaint, a confession or a question."
+    short: "Readers disagree. After Cain kills his brother Abel, God punishes him, and Cain answers with a Hebrew sentence that can mean “my punishment is too great to bear” or “my sin is too great to forgive.” Some rabbis thought that he was truly sorry, and others that he was pretending. In the Qur’an he is sorry, but he does not ask to be forgiven."
     sides:
       - { voice: jewish, teller: rabbis, title: "Yes, or he was a good actor", text: "In one midrash he turns back, and his father learns from him. In another he only pretends.", cites: ["genesis-rabbah|22:13", "pirkei-de-rabbi-eliezer|21"] }
       - { voice: jewish, teller: early-jewish, title: "No", text: "Josephus says that he became worse than before.", cites: ["josephus-antiquities|1.2.2"] }
       - { voice: islamic, teller: quran, title: "He was sorry, too late", text: "The raven made him sorry. The Qur’an does not say that he asked God to forgive him, as his parents had done.", cites: ["quran|Q 5:31", "quran|Q 7:23"] }
   - question: "Who was Cain’s wife?"
-    short: "Genesis simply says that he had one."
+    short: "Genesis does not say who she was or where she came from. That is a puzzle, because the only people named so far are Adam, Eve and their sons. The old Jewish answer is that Cain married his sister. Many scholars think that his story was first told about a world that already had many people in it."
     sides:
       - { voice: jewish, teller: early-jewish, title: "His sister", text: "Jubilees names her Awan. Adam and Eve had daughters too, and there was no one else.", cites: ["jubilees|4:7-9", "gen|Gen 5:4"] }
       - { voice: scholars, teller: scholars, title: "A woman from another story", text: "Cain fears strangers, marries, and builds a city. That fits a tale in which the world already had many people. It was set here later.", cites: ["gen|Gen 4:14-17", "jewish-encyclopedia|Cain"] }

@@ -314,7 +314,7 @@ fuller:
     - { title: The sea, text: "At the Red Sea Artapanus reports two opinions, one with a low tide and one with a miracle. He ends with a portrait of Moses: tall and ruddy, with long white hair, and dignified, about eighty-nine years old.", cites: ["artapanus|the sea"] }
 debates:
   - question: "Did it happen?"
-    short: "There is no evidence for it outside the Bible, and good evidence against it on the scale the Torah gives. Whether something smaller happened is open."
+    short: "Probably not as the Bible tells it, most historians say. Nothing outside the Bible records an escape of Hebrew slaves from Egypt, and a crowd of millions in the desert should have left traces. Some scholars think that a small group did escape, and that its story became everyone’s. Others think that nothing of the kind happened, or that the Bible is close to the truth."
     sides:
       - { voice: scholars, teller: scholars, title: No exodus, text: "The archaeologist Israel Finkelstein and the writer Neil Silberman point out that Sinai has been searched and nothing was found. That includes Kadesh, where Israel is said to have stayed for years. The first Israelite villages in the hills look like those of local people. On this view Israel grew up inside Canaan.", cites: [finkelstein-silberman-2001, dever-2003] }
       - { voice: scholars, teller: scholars, title: A small one, text: "The Bible scholar Richard Friedman and others think a small group, perhaps the Levites, really came out of Egypt. The Levites are the ones with Egyptian names: Moses, Phinehas, Hophni. Their story then became everyone’s.", cites: [friedman-2017] }
@@ -322,19 +322,19 @@ debates:
       - { voice: scholars, teller: scholars, title: Egypt came to them, text: "For about three centuries Egypt ruled Canaan, took its people as slaves, and then lost control. On this view people were freed from Egypt without moving. The memory of that slavery may lie behind the story.", cites: [amarna-letters, finkelstein-silberman-2001] }
       - { voice: jewish, teller: rabbis, title: It happened, and it is still happening, text: "Jewish practice puts the weight elsewhere. The question at the Passover table is whether you can see yourself in the story.", cites: ["mishnah|Pesachim 10:5"] }
   - question: "Who was the Pharaoh?"
-    short: "Exodus does not say. Ramesses II is the usual guess, because of the city’s name."
+    short: "Nobody knows, because the Bible never names him. The usual guess is Ramesses II, who ruled Egypt from 1279 to 1213 BCE and built a city with a name like one in the story. People who count the Bible’s years exactly choose a king about 200 years earlier. Others think that he stands for all the kings of Egypt."
     sides:
       - { voice: scholars, teller: scholars, title: Ramesses II, text: "He ruled from 1279 to 1213 BCE and built Pi-Ramesses. His mummy is in Cairo. He lived to about ninety.", cites: [hoffmeier-1996, "exod|Exod 1:11"] }
       - { voice: torah, teller: scholars, title: A king about 200 years earlier, text: "Counting back from Solomon’s Temple gives about 1446 BCE, in the time of Thutmose III or Amenhotep II. Those who take the number literally choose one of them.", cites: ["1kgs|1 Kgs 6:1"] }
       - { voice: scholars, teller: scholars, title: No one king, text: "If the story grew over centuries, its Pharaoh is a mixture, or simply stands for Egypt. Leaving him without a name may be on purpose. He asks who the LORD is, and nobody remembers who he was.", cites: ["exod|Exod 5:1-2"] }
   - question: "Did Moses get his one God from Akhenaten?"
-    short: "It is a famous idea, and most scholars doubt it."
+    short: "Probably not, most scholars say. Akhenaten was a king of Egypt, about 1350 BCE, who closed the temples and worshipped only the sun. Sigmund Freud, the founder of psychoanalysis, suggested that Moses learned from him. But Akhenaten’s god gives no laws and frees no slaves, and the first commandment does not say that other gods do not exist."
     sides:
       - { voice: scholars, teller: scholars, title: "Yes, said Freud", text: "Akhenaten, king of Egypt about 1350 BCE, closed the temples and worshipped only the sun’s disk. In 1939 Sigmund Freud, the founder of psychoanalysis, suggested that Moses was an Egyptian who had followed him.", cites: [freud-1939] }
       - { voice: scholars, teller: scholars, title: A memory gone wrong, text: "The Egyptologist Jan Assmann thinks Egyptians were so shaken by Akhenaten that they remembered him without his name, as a wicked priest. Later they mixed him up with the Jews. So Manetho’s Moses may be partly Akhenaten. That tells us about Egypt’s memory, not about where Israel’s God came from.", cites: [assmann-1997, "against-apion|1.26"] }
       - { voice: scholars, teller: scholars, title: "Two different ideas", text: "Akhenaten’s god is the light of the sun, and cares for nature. He gives no laws and frees no one. The Torah’s first commandment does not even say that there are no other gods, only that Israel must not have them.", cites: ["exod|Exod 20:2-3", smith-2002] }
   - question: "Why does God harden Pharaoh’s heart?"
-    short: "Readers have worried about this for two thousand years."
+    short: "The Bible does not fully explain it, and it troubles many readers: why punish a king for a choice that God made for him? The rabbis pointed out that Pharaoh hardens his own heart during the first plagues, and God does it only later. Paul, in the New Testament, says that God is free to do as he likes. Many scholars see two writers with different ideas."
     sides:
       - { voice: jewish, teller: rabbis, title: He did it to himself first, text: "In the first five plagues Pharaoh’s heart hardens, or he hardens it. Only then does God take over. Refuse often enough, and you lose the power to choose.", cites: ["rashi|Exodus 7:3", "exod|Exod 9:12"] }
       - { voice: christian, teller: new-testament, title: God may do as he likes, text: "Paul says that God shows mercy to some and hardens others, and that a pot cannot argue with the potter.", cites: ["romans|Rom 9:17-21"] }

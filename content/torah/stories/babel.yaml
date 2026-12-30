@@ -274,20 +274,20 @@ fuller:
     - { when: "About the 700s CE", name: "Pirkei de-Rabbi Eliezer", text: "Abraham walks past the tower and curses it. No furnace is mentioned there.", cites: ["pirkei-de-rabbi-eliezer|24, the bricks"] }
 debates:
   - question: "What was wrong with building it?"
-    short: "Genesis does not say. Readers have been filling the gap for more than two thousand years."
+    short: "Genesis does not say clearly. The builders want a city, a tower that reaches heaven and a famous name, and God stops them by mixing up their language. Many Jews and Christians say that they were proud, or were fighting against God. Some scholars see no crime at all. They think that God only wanted people to spread out over the earth."
     sides:
       - { voice: christian, teller: christian, title: "Pride", text: "Augustine says that they set themselves up against God. The tongue gives orders, he adds, so it was the tongue that was punished.", cites: ["augustine-city-of-god|16.4"] }
       - { voice: jewish, teller: rabbis, title: "War with heaven, or cruelty", text: "In the Talmud some builders want to fight God, and others want to worship idols. In a later Jewish book they weep for a broken brick and not for a dead man.", cites: ["talmud-bavli|Sanhedrin 109a:5", "pirkei-de-rabbi-eliezer|24, the bricks"] }
       - { voice: scholars, teller: scholars, title: "Perhaps nothing", text: "Theodore Hiebert finds no crime and no anger in the text. The builders want everyone to stay together and alike. God wants the earth filled, so he changes their plan, and does not punish them.", cites: ["wikipedia|Tower of Babel", "gen|Gen 9:1"] }
       - { voice: scholars, teller: scholars, title: "Yes, there is a fault", text: "Others answer that “let us make us a name” is meant to sound bad. God gives Abraham a great name in the very next chapter, as a gift.", cites: ["gen|Gen 11:4", "gen|Gen 12:2"] }
   - question: "Was it the real tower in Babylon?"
-    short: "Most scholars think that the real tower inspired the story. That does not make the story a report about it."
+    short: "Probably, most scholars say. Babylon, a great city in what is now Iraq, had a huge temple tower of baked brick, and it lay in ruins for a long time. That fits the story well. It does not mean that the events in the story happened. Other cities nearby had such towers too."
     sides:
       - { voice: scholars, teller: scholars, title: "Probably", text: "The city, the baked brick, the tar and the top in heaven all fit the temple tower of Babylon. It also lay in ruins for a long time after 689 BCE, which would explain why the tower in the story is not finished.", cites: [george-2007, "etemenanki-inscriptions|Nabopolassar"] }
       - { voice: scholars, teller: scholars, title: "Not certainly", text: "Babylonia had many such towers, in several cities. Andrew George notes that at least one scholar, Christoph Uehlinger, has argued against the usual link.", cites: [george-2007] }
       - { voice: jewish, teller: rabbis, title: "It was still there", text: "Rabbis who lived in Babylonia thought that part of the tower was standing in their own time. They may have been looking at another ruin.", cites: ["talmud-bavli|Sanhedrin 109a:7"] }
   - question: "Did Sumer tell the same story first?"
-    short: "It had a text about one language for all. What that text means is not settled."
+    short: "Perhaps in part. A poem from Sumer, an even older land in what is now southern Iraq, speaks of all people sharing one language. It has no tower. Some scholars think that it explains how that one language was lost. Others think that it looks forward to a day when everyone will speak Sumerian."
     sides:
       - { voice: scholars, teller: scholars, title: "Yes, in part", text: "Edward Greenstein reads the poem about King Enmerkar as looking back. People once had one language, and the god Enki put an end to it. That is a story about where languages come from, without a tower.", cites: ["greenstein-2020|The Tower of Babel", "enmerkar|lines 134–155"] }
       - { voice: scholars, teller: scholars, title: "It may say the opposite", text: "Herman Vanstiphout reads it as looking ahead. One day everyone will speak one language, and it will be Sumerian. Then it is a boast by a powerful king, and hardly a parallel to Babel.", cites: ["vanstiphout-2003|the spell of Nudimmud"] }

@@ -1,6 +1,6 @@
 - id: which-son
   question: Which son was on the altar?
-  short: "Genesis says Isaac. The Qur’an tells the story without a name, and most Muslims today understand it to be Ishmael."
+  short: "Genesis says that it was Isaac, Abraham’s son with his wife Sarah. God tells Abraham to sacrifice his son, and stops him at the last moment. The Qur’an tells the story too, but does not name the son. Most Muslims today say that it was Ishmael, Abraham’s firstborn, whose mother was Hagar."
   settled: a matter of faith
   stories: [the-binding-of-isaac, abrahams-call]
   positions:
@@ -11,7 +11,7 @@
     - { voice: scholars, title: What the debate shows, text: "The texts cannot settle it, because each community is telling the story of its own ancestor. A study of early Muslim writers shows that opinion moved toward Ishmael over time.", cites: [firestone-1990] }
 - id: was-there-an-exodus
   question: Was there an Exodus?
-  short: "Nothing outside the Bible confirms it, and an escape of millions is very unlikely. Whether a smaller escape lies behind the story is still argued."
+  short: "Probably not as the Bible tells it, most historians say. In the Bible, Moses leads the people of Israel, millions of them, out of slavery in Egypt. Nothing outside the Bible records this, and so many people should have left traces in the desert. Scholars still argue about whether a smaller group escaped, and whether the story grew from that."
   settled: debated
   stories: [out-of-egypt]
   positions:
@@ -22,7 +22,7 @@
     - { voice: scholars, title: Perhaps a smaller escape, text: "Several details fit Egypt well: the city of Rameses, foreign workers in the Nile Delta, in northern Egypt, and Egyptian names such as Moses. And nations do not usually invent a past as slaves.", cites: [hoffmeier-1996, "exod|Exod 1:11"] }
 - id: is-the-flood-older
   question: Is the flood story older than Genesis?
-  short: "Yes, in Mesopotamia. Written versions there are older than any likely date for Genesis. How the story reached Israel is not known."
+  short: "Yes. People in Mesopotamia, now mostly Iraq, wrote down a very similar story hundreds of years before Genesis was written. In it a god warns one man, who builds a boat and saves his family and the animals. Nobody knows for certain how the story reached Israel."
   settled: widely agreed
   stories: [the-flood]
   positions:
@@ -32,7 +32,7 @@
     - { voice: islamic, title: "One true event, retold", text: "The Qur’an says that God revealed this story to Muhammad, and that he and his people had not known it before.", cites: ["quran|Q 11:49"] }
 - id: how-did-el-become-god
   question: How did El become God?
-  short: "El was the chief god of Canaan, and it is also a Hebrew word for God (אֵל). Many scholars think Israel came to see El and the LORD as one."
+  short: "Many scholars think that two gods came to be seen as one. El was the chief god of Canaan, the land that became Israel. The people of Israel worshipped a God whom the Bible calls the LORD. In time they used El’s name for him too. In Hebrew, El (אֵל) is still a word for God. The Bible itself treats both as names of the one God."
   settled: debated
   stories: [abrahams-call, out-of-egypt]
   related: [did-god-have-a-wife, one-god]
@@ -45,7 +45,7 @@
     - { voice: scholars, title: When there was only one, text: "“You shall have no other gods before me” asks for loyalty and does not say other gods are unreal. A plain statement that there is no other God comes in the book of Isaiah, in chapters that most scholars date to the exile in Babylon, in the 500s BCE.", cites: [smith-2002, "exod|Exod 20:3", "isa|Isa 45:5"] }
 - id: one-god
   question: How did people come to believe in only one God?
-  short: "The Bible’s story starts with one God. Many historians see a slow change instead: Israel first had several gods, then worshipped only one, and then said that no others exist."
+  short: "Slowly, many historians think. At first people in Israel knew of several gods. Then they were told to worship only one. Later, probably in the 500s BCE, their prophets said that no other gods exist at all. The Bible tells it differently: there was one God from the beginning, and people kept forgetting him."
   settled: debated
   stories: [how-el-became-god, fire-on-carmel, by-the-rivers-of-babylon]
   related: [did-god-have-a-wife, how-did-el-become-god, rome-and-three-religions]
@@ -68,7 +68,7 @@
     - { voice: scholars, title: Did Persia play a part?, text: "Persia, now Iran, ruled the Jews from 539 BCE. Its kings honored a great god called Ahura Mazda, and some scholars think this shaped Jewish ideas. But experts do not agree that the Persian religion had only one god, so it is hard to prove.", cites: ["wikipedia|Zoroastrianism"] }
 - id: did-god-have-a-wife
   question: Did God once have a wife?
-  short: "Some people in ancient Israel honored a goddess, Asherah, along with their God. The Bible says so, and is against it. Whether they saw her as God’s wife is argued. Later, female pictures of God’s wisdom and presence came up again, in new forms."
+  short: "Some people in ancient Israel may have thought so. They worshipped a goddess called Asherah as well as the God of the Bible, and the Bible condemns them for it. Scholars disagree about whether those people saw her as God’s wife. Later Jewish books describe God’s wisdom, and God’s presence on earth, as a woman."
   settled: debated
   stories: [how-el-became-god]
   related: [one-god, how-did-el-become-god]
@@ -93,7 +93,7 @@
     - { voice: scholars, title: Is it all one story?, text: "Raphael Patai, a scholar born in Hungary, argued in The Hebrew Goddess that Judaism always kept a female side of God, from Asherah to the Shekhinah. It is a famous idea, but hard to prove. About 1,800 years lie between Josiah and the first books of Kabbalah.", cites: ["wikipedia|Shekhinah"] }
 - id: maccabees-and-jesus
   question: What does Hanukkah have to do with Jesus?
-  short: "Hanukkah remembers a Jewish family, the Maccabees, who won back the Temple about 160 years before Jesus was born. Their revolt and their kingdom helped make the world he grew up in."
+  short: "Hanukkah remembers a war that helped to shape the world Jesus was born into. About 160 years before his birth, a Jewish family called the Maccabees won back the Temple in Jerusalem from a Greek king, who had banned the Jewish way of life. Their family then ruled the country. Some people say that without them there would have been no Christianity, but nobody can test that."
   settled: debated
   stories: [the-hammer, the-roman-handshake, the-temple-falls]
   related: [rome-and-three-religions, one-god]
@@ -112,7 +112,7 @@
     - { voice: scholars, title: The danger may be overstated, text: "The books of Maccabees were written by people who admired the revolt. Sylvie Honigman, a historian, argues that the quarrel was really about taxes and control, and was told later as a war on religion. If so, Judaism itself was in less danger.", cites: [honigman-2014] }
 - id: rome-and-three-religions
   question: How did the Roman Empire shape Judaism, Christianity and Islam?
-  short: "Rome destroyed the Temple, and Judaism was rebuilt around the rabbis. Rome killed Jesus, and later made his religion its own. Islam began just outside the empire, and soon ruled much of its land."
+  short: "Rome changed all three. In 70 CE its army destroyed the Temple in Jerusalem, and Jewish teachers called rabbis rebuilt Judaism around prayer and study. A Roman governor had Jesus killed, but about 350 years later Christianity became the empire’s official religion. Islam began in Arabia, just outside the empire, and Muslim armies soon ruled much of its land."
   settled: widely agreed
   stories: [the-roman-handshake, the-temple-falls]
   related: [maccabees-and-jesus, one-god]

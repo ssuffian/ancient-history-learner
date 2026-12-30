@@ -226,13 +226,13 @@ fuller:
     - { title: "The last word", text: "Esther asks the rabbis to write her story down. They are not sure that they may, because the Bible has already spoken of Amalek. In the end they find a verse that lets them. And the Talmud adds that some of Haman’s own descendants became students of the Torah.", cites: ["talmud-bavli|Megillah 7a:4-5", "talmud-bavli|Gittin 57b:7"] }
 debates:
   - question: "Does God change his mind?"
-    short: "Verse 11 says yes, verse 29 says no, and verse 35 says yes again."
+    short: "The Bible says both, in one chapter. In 1 Samuel 15 God is sorry that he made Saul king. Then the prophet Samuel says that God never changes his mind. Then the chapter says again that God was sorry. Some Jewish and Christian teachers explain that God only seems to change, because the Bible uses human words. Many scholars think that a later reader added the verse in the middle."
     sides:
       - { voice: christian, teller: christian-readers, title: "No, only our words do", text: "Augustine says that the Bible speaks of God in human words. God is said to be sorry when things on earth are about to change.", cites: ["augustine-city-of-god|17.7"] }
       - { voice: jewish, teller: rabbis, title: "Not about this", text: "Rashi reads verse 29 as an answer to Saul. It is too late to say sorry. God has promised the kingdom to someone else, and he will not break that promise.", cites: ["rashi|I Samuel 15:29"] }
       - { voice: scholars, teller: scholars, title: "Yes, and somebody did not like it", text: "Many scholars think that verse 29 was added by a reader who could not accept that God might be sorry.", cites: [mccarter-1980, "1sam|1 Sam 15:29"] }
   - question: "How can anyone read the command to kill everyone?"
-    short: "Readers have asked since ancient times, and have not agreed."
+    short: "Readers have never agreed. In 1 Samuel 15 the prophet Samuel tells King Saul, in God’s name, to kill all the Amalekites, an enemy people, even the children. Some Jewish teachers said that God must have had good reasons. Others said that peace had to be offered first, or that Amalek stands for cruelty itself. Many people today say that the writer shared an old idea about war that was wrong."
     sides:
       - { voice: jewish, teller: rabbis, title: "God knows better than we do", text: "The voice in the Talmud tells Saul not to be more righteous than God. But the Talmud also lets him ask, and gives him strong reasons.", cites: ["talmud-bavli|Yoma 22b:8-9"] }
       - { voice: jewish, teller: rabbis, title: "Peace must be offered first", text: "Maimonides rules that even Amalek must be offered peace. Only those who refuse it may be fought.", cites: ["maimonides-kings|6.1-4"] }

@@ -251,14 +251,14 @@ fuller:
     - { title: "Another day to remember", text: "The wars go on. At the end Judah defeats Nicanor once more, and Nicanor is killed. That day becomes a festival too. The writer stops there and hopes that he has told it well. Judah is still alive.", cites: ["2-maccabees|2 Macc 15:25-39"] }
 debates:
   - question: "Why did Antiochus forbid the Jewish way of life?"
-    short: "Greek kings almost never banned a religion. Each old book gives a different reason, and so do historians."
+    short: "Nobody is sure, because Greek kings almost never banned a religion. Antiochus IV, a Greek king who ruled from Syria, did it in Judea in 167 BCE. One old book says that he wanted all his peoples to be alike. The Jewish historian Josephus blames a Jewish high priest, Menelaus, who gave him the idea. Some historians think that he was punishing a revolt."
     sides:
       - { voice: torah, title: "He wanted one people", text: "The First Book of Maccabees says that the king ordered every nation in his kingdom to give up its own laws. But no such order is known from any other land that he ruled.", cites: ["1-maccabees|1 Macc 1:41-42"] }
       - { voice: jewish, teller: josephus, title: "Menelaus gave him the idea", text: "Josephus says that the high priest Menelaus was the cause of all the trouble. He had persuaded the king to make the Jews leave their religion. The next king had him killed for it.", cites: ["josephus-antiquities|12.9.7", "2-maccabees|2 Macc 13:3-8"] }
       - { voice: scholars, teller: scholars, title: "Jews who wanted change", text: "The historian Elias Bickerman built on this. He thought Menelaus and his friends wanted a Judaism without the rules that kept Jews apart. Martin Hengel, a German scholar, developed the idea. Critics answer that the old books are hostile to Menelaus and cannot tell us what he wanted.", cites: [bickerman-1979, hengel-1974] }
       - { voice: scholars, teller: scholars, title: "He was punishing a revolt", text: "The historian Victor Tcherikover turned the order around. The people had already risen against the men the king had chosen, and the king tried to break them. The Second Book of Maccabees says something close to this: he thought Judea was in revolt.", cites: [tcherikover-1959, "2-maccabees|2 Macc 5:11"] }
   - question: "What does Hanukkah celebrate?"
-    short: "A victory, a clean altar, freedom or a miracle. The answers follow one another in time."
+    short: "It celebrates the day in 164 BCE when Jewish fighters, the Maccabees, won back the Temple in Jerusalem and made it holy again. The oldest book about it speaks of a new altar. The historian Josephus speaks of the freedom to worship. The rabbis, centuries later, tell of a small jar of oil that burned for eight days. Most Jews today know the oil story best."
     sides:
       - { voice: torah, title: "A new altar", text: "In the First Book of Maccabees the eight days are for “the dedication of the altar.” Hanukkah is the Hebrew word for dedication.", cites: ["1-maccabees|1 Macc 4:56-59"] }
       - { voice: jewish, teller: josephus, title: "Freedom", text: "For Josephus it is about the right to worship. Freedom came back when nobody hoped for it any more.", cites: ["josephus-antiquities|12.7.7"] }

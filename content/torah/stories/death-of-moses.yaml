@@ -240,19 +240,19 @@ fuller:
     - { title: The kiss, text: "Close your eyes, God tells him. Put your hands on your chest. Put your feet together. Then he calls the soul to come out. It does not want to. No body is purer than this one, it says. I love it, let me stay. So God kisses Moses, and takes his soul with the kiss. And God weeps. Heaven weeps, and earth weeps. Joshua looks for his teacher and cannot find him.", cites: ["deuteronomy-rabbah|11:10"] }
 debates:
   - question: "Who wrote the last eight verses of the Torah?"
-    short: "They tell of Moses’ death and what came after it. By Jewish and Christian tradition Moses wrote the Torah, so readers have had to explain them for two thousand years."
+    short: "Nobody knows. These verses tell of Moses’ death and what came after it, so it is hard to see how he could have written them. In the Talmud, the great record of the rabbis’ teaching, one rabbi says that Moses wrote them in tears, and another that Joshua, the next leader, did. Most scholars today think that several later writers made this chapter."
     sides:
       - { voice: jewish, title: "Moses did", text: "Philo and Josephus thought so in the 1st century. In the Talmud, Rabbi Shimon says that God spoke the words and Moses wrote them with tears.", cites: ["philo-moses|2.291", "josephus-antiquities|4.8.48", "talmud-bavli|Bava Batra 15a:4-6"] }
       - { voice: jewish, title: "Joshua did", text: "The Talmud says this too. Ibn Ezra, in the 1100s, began Joshua’s part a little earlier, where Moses climbs the mountain and does not come back.", cites: ["talmud-bavli|Bava Batra 15a:4-6", "ibn-ezra|Deut 34:1"] }
       - { voice: scholars, title: "Later writers did, here and elsewhere", text: "Since Spinoza, in 1670, many have seen these verses as the clearest sign that the Torah was put together long after Moses. Most scholars today find several writers in this chapter alone.", cites: ["spinoza-1670|chapter 8", "driver-1895|on Deut 34"] }
   - question: "Was it fair to keep Moses out?"
-    short: "He led the people for forty years, and he is stopped a day’s walk from the end. The Bible gives more than one reason."
+    short: "Many readers have felt that it was not. Moses leads Israel for forty years, and then God lets him see the promised land but not enter it. One reason in the Bible is his own mistake, when he hit a rock for water. Another is that the people had sinned. In one story of the rabbis Moses argues that this is unfair, and God does not say that he is wrong."
     sides:
       - { voice: jewish, title: "He was an example to everyone", text: "Rashi says that a leader’s fault in public has to be answered in public. He had shown a worse doubt once, in private, and nobody was told.", cites: ["rashi|Numbers 20:12"] }
       - { voice: jewish, title: "He argued that it was not", text: "In Deuteronomy Rabbah Moses quotes God’s own law back to him. A worker must be paid on the same day. Is this my pay for forty years? God does not say that he is wrong. He says only: enough.", cites: ["deuteronomy-rabbah|11:10", "deut|Deut 24:15"] }
       - { voice: islamic, title: "It was never his fault", text: "In the Qur’an the people refuse to go in, and the land is closed to them. Moses is told not to grieve.", cites: ["quran|Q 5:20-26"] }
   - question: "Did Moses really die?"
-    short: "The Bible says so in plain words. But it also says that God buried him and nobody knows where, and that left room for other ideas."
+    short: "The Bible says yes, in plain words. It also says that God buried him and that nobody knows where, and so other stories grew. The Jewish historian Josephus, in the first century CE, has him vanish in a cloud. A few rabbis said that he is still serving God. Most Jewish teachers say that he died, as everyone must."
     sides:
       - { voice: jewish, title: "Yes, like everyone else", text: "This is the usual Jewish view. The rabbis’ longest story about it makes the point strongly. If even Moses, with all his prayers, had to die, nobody can escape it.", cites: ["deut|Deut 34:1-6", "deuteronomy-rabbah|11:10"] }
       - { voice: jewish, title: "Some said that he did not", text: "Josephus has him vanish in a cloud. In the Talmud a few rabbis say that he is still standing and serving God.", cites: ["josephus-antiquities|4.8.48", "talmud-bavli|Sotah 13b:25"] }

@@ -264,18 +264,18 @@ fuller:
     - { title: "The throne", text: "I entered Nineveh with joy and sat on my father’s throne. The right wind blew, and the signs were good. I found the soldiers who had helped my brothers, and punished them, and killed their children.", cites: ["esarhaddon-prism|the throne"] }
 debates:
   - question: "Did David really promise the throne to Solomon?"
-    short: "Bathsheba and David both speak of an oath. No earlier chapter mentions it."
+    short: "The Bible’s books do not agree. In the Book of Kings David is old, and his wife Bathsheba tells him that he once swore to make their son Solomon king. No earlier chapter mentions it. Some scholars think that she and the prophet Nathan made it up. In the Book of Chronicles, God himself had chosen Solomon, and everyone knew."
     sides:
       - { voice: scholars, title: "No, it was invented", text: "Andrew Knapp reads it this way. The promise first appears when Nathan needs it, and he tells Bathsheba what to say. David is old and no longer knows what goes on in his own house.", cites: [knapp-2020, "1kgs|1 Kgs 1:11-14"] }
       - { voice: torah, title: "Yes, before he was born", text: "In Chronicles God himself names Solomon as the next king, and David announces it to the whole country. Nobody needs to remind him.", cites: ["1chr|1 Chr 22:9-10", "1chr|1 Chr 28:5"] }
       - { voice: jewish, title: "Yes, and the story is about keeping it", text: "Josephus puts the two books together. God’s choice comes first. Then David forgets to act on it, until Nathan and Bathsheba make him keep his word.", cites: ["josephus-antiquities|7.14.2", "josephus-antiquities|7.14.5"] }
   - question: "Is the story for Solomon or against him?"
-    short: "It gives a reason for every death. It also shows us things that a friend of Solomon might have hidden."
+    short: "Scholars disagree. When Solomon becomes king of Israel, his brother and several of his father’s men are put to death. Some think that the story defends him, because it gives a reason for each death. Others think that it quietly accuses him. It shows him killing a brother who only made a request, and a man who was holding on to God’s altar."
     sides:
       - { voice: scholars, title: "It defends him", text: "Adonijah broke the condition that Solomon had set, Joab was a murderer, and Shimei broke his oath. David himself asked for two of the deaths. A story that explains so carefully is answering someone.", cites: [mccarter-1984, "1kgs|1 Kgs 2:28-34"] }
       - { voice: scholars, title: "It exposes him", text: "Solomon kills a brother for making a request, and a man who is holding on to God’s altar. Then comes the calm last line: the kingdom was his. A reader may well ask what it cost.", cites: ["1kgs|1 Kgs 2:19-25", "1kgs|1 Kgs 2:36-46"] }
   - question: "Why does Chronicles leave all of this out?"
-    short: "The writer of Chronicles used the books of Samuel and Kings. He must have known the story."
+    short: "Probably to give a better picture of David and Solomon, many scholars think. The Book of Chronicles retells the history of Israel’s kings, but leaves out the palace fight over who would follow David. It cares most about the Temple, which David planned and Solomon built. Or the writer may have left it out because readers could find the story in the Book of Kings."
     sides:
       - { voice: scholars, title: "To give a better example", text: "Chronicles cares most about the Temple. David plans it and Solomon builds it. Two such men should not begin with a palace quarrel.", cites: ["1chr|1 Chr 28:5", "1chr|1 Chr 22:9-10"] }
       - { voice: scholars, title: "Because readers could find it elsewhere", text: "Chronicles tells its readers that more about David is written in other books. There is even one small sign of the story: it says that Solomon was made king “the second time.”", cites: ["1chr|1 Chr 29:29", "1chr|1 Chr 29:22-24"] }

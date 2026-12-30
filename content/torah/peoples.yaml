@@ -11,7 +11,7 @@
   parts:
     - { title: The rival next door, text: "Elam’s great city was Susa. Its armies helped to bring down Ur. Later an Elamite king carried off the stone with Hammurabi’s laws as a prize of war. That is why it was dug up in Iran and not in Iraq.", cites: [wikipedia|Elam, wikipedia|Code of Hammurabi] }
     - { title: In the Bible, text: "In Genesis a king of Elam leads four kings in a raid, and Abraham rescues his nephew Lot from them. Much later the story of Esther is set in the palace at Susa.", cites: ["gen|Gen 14:1-16", "esth|Esth 1:1-3"] }
-    - { title: What became of them, text: "Assyria sacked Susa in the 640s BCE. The Persians then took over the land, and made Susa one of their own capitals.", cites: [wikipedia|Elam] }
+    - { title: What became of them, text: "Ashurbanipal, king of Assyria, took Susa in the 640s BCE and emptied its treasure houses. The Persians then took over the land, and their kings ruled from Susa.", cites: ["assyrian-records|§809", "herodotus|5.25"] }
   see: [Hammurabi, Lot, Melchizedek, Esther saves her people]
 - id: egypt
   parts:
@@ -86,7 +86,7 @@
 - id: crete
   parts:
     - { title: Palaces by the sea, text: "The palace at Knossos had storerooms, drains and bright wall paintings. One shows people jumping over a bull. Later Greeks told of a maze there, with a monster that was half man and half bull.", cites: [wikipedia|Minoan civilization, wikipedia|Minotaur] }
-    - { title: In the Bible, text: "The Bible says that the Philistines came from a place called Caphtor. Many scholars think that this means Crete, or somewhere near it.", cites: ["amos|Amos 9:7", "jer|Jer 47:4", wikipedia|Caphtor] }
+    - { title: In the Bible, text: "The Bible says that the Philistines came from a place called Caphtor. Crete is the usual guess. Others have looked for Caphtor on the southwest coast of Turkey. Nobody is sure.", cites: ["amos|Amos 9:7", "jer|Jer 47:4", "jewish-encyclopedia|Caphtor"] }
     - { title: What became of them, text: "About 1450 BCE most of the palaces were destroyed. After that Greeks from the mainland were in charge, and used a changed form of the writing for Greek.", cites: [wikipedia|Minoan civilization] }
   see: [Philistines]
 - id: greeks
@@ -103,7 +103,7 @@
   see: [Phoenicia, Jezebel, Ahab, Sidon, Baal, Philo of Byblos, Solomon]
 - id: philistia
   parts:
-    - { title: Newcomers from the west, text: "Their early pots look like those of Greece and Cyprus. They ate pork, which was rare in the villages of the hills. In 2019 a study of old bones from Ashkelon found that some early Philistines had ancestors in southern Europe.", cites: [wikipedia|Philistines] }
+    - { title: Newcomers from the west, text: "Their early pots were made in the style of Greece. Most of their towns ate pork, which their neighbors mostly did not. In 2019 a study of old bones from Ashkelon found that the first Philistines there had some ancestors from Europe. Later that trace was gone.", cites: ["bible-odyssey|The Philistines and Their Cities", "feldman-2019|abstract"] }
     - { title: In the Bible, text: "They are Israel’s enemy in the stories of Samson, Samuel, Saul and David. They capture the Ark of the Covenant, the holy chest. They send out Goliath. Yet David also hides among them, and works for one of their kings.", cites: ["judg|Judg 16:21-30", "1sam|1 Sam 5:1-2", "1sam|1 Sam 17:4", "1sam|1 Sam 27:1-7"] }
     - { title: What became of them, text: "Babylon destroyed their cities and took people away, and the Philistines fade from the records. Their name stayed on the map. Greek writers called the area Palestine after them, and Rome later used that name for a province.", cites: [wikipedia|Philistines, wikipedia|Palestine (region)] }
   see: [Philistines, Goliath, Samson and Delilah, Dagon, Ark of the covenant, Gath, Beelzebub]
@@ -115,13 +115,13 @@
   see: [The Exodus, Joshua, Deborah, Gideon’s three hundred, Samson and Delilah, The Merneptah Stele, Shiloh]
 - id: israel
   parts:
-    - { title: The bigger, richer kingdom, text: "The northern kingdom had better farmland and busier roads than Judah. King Omri built its capital, Samaria. Assyrian scribes went on calling the kingdom “the house of Omri” long after his family was gone.", cites: ["1kgs|1 Kgs 16:23-24", wikipedia|Kingdom of Israel (Samaria)] }
+    - { title: The bigger, richer kingdom, text: "The northern kingdom had better farmland and busier roads than Judah. King Omri built its capital, Samaria. Assyrian scribes went on calling the kingdom “the house of Omri” long after his family was gone.", cites: ["1kgs|1 Kgs 16:23-24", "assyrian-records|§80"] }
     - { title: In the Bible, text: "The Book of Kings was written from Judah’s side, and it judges nearly every northern king to be bad. The first of them, Jeroboam, sets up golden calves so that people need not go to Jerusalem. The prophets Elijah, Elisha, Amos and Hosea all speak here.", cites: ["1kgs|1 Kgs 12:26-30", "amos|Amos 7:10-13"] }
-    - { title: What became of them, text: "In 722 BCE Assyria took Samaria and sent many people far away. They are the “ten lost tribes” of legend. Many others stayed, or fled south to Judah.", cites: ["2kgs|2 Kgs 17:5-6", wikipedia|Ten Lost Tribes] }
+    - { title: What became of them, text: "In 722 BCE Assyria took Samaria and sent many people far away. Its king Sargon wrote that he carried off 27,290 of them and put his own officers over the rest. Those who were taken are the “ten lost tribes” of legend.", cites: ["2kgs|2 Kgs 17:5-6", "assyrian-records|§55", "jewish-encyclopedia|Tribes, Lost Ten"] }
   see: [King David, Solomon, The kingdom splits, Jeroboam, Elijah, Naboth’s vineyard, The ten lost tribes, Samaria]
 - id: judah
   parts:
-    - { title: A small kingdom in the hills, text: "Judah was smaller and poorer than Israel, and at first Jerusalem was not large. After Israel fell the city grew many times over. King Hezekiah’s workers cut a water tunnel through the rock under it, which you can still walk through.", cites: [finkelstein-silberman-2001, "2kgs|2 Kgs 20:20", wikipedia|Siloam tunnel] }
+    - { title: A small kingdom in the hills, text: "Judah was smaller and poorer than Israel, and at first Jerusalem was not large. After Israel fell the city grew many times over. King Hezekiah’s workers cut a water tunnel through the rock under it, which you can still walk through.", cites: [finkelstein-silberman-2001, "2kgs|2 Kgs 20:20", "siloam-inscription|the meeting of the diggers"] }
     - { title: In the Bible, text: "One family rules from David to the end, for about four hundred years. Under King Josiah a “book of the law” is found in the Temple, and he changes the way people worship. Many scholars think that it was a form of Deuteronomy.", cites: ["2kgs|2 Kgs 22:8-13", "2kgs|2 Kgs 23:1-3"] }
     - { title: What became of them, text: "In 586 BCE Babylon burned the city and the Temple. The exiles kept their stories and their God without a king or a land. That is how the people of Judah became the Jews.", cites: ["2kgs|2 Kgs 25:8-11", wikipedia|Kingdom of Judah] }
   see: [King David, Hezekiah, Josiah, King Josiah finds a book, Jeremiah, Temple, Exile, Jerusalem]
@@ -135,13 +135,13 @@
   parts:
     - { title: The other people of the Torah, text: "Their Bible is the five books of the Torah, in an old Hebrew script. They had their own temple on Mount Gerizim. John Hyrcanus, a Jewish ruler, destroyed it in the late 100s BCE.", cites: [wikipedia|Samaritans] }
     - { title: In the Bible, text: "The Book of Kings says that Assyria brought in foreigners, who mixed the worship of God with their own. The Samaritans reject this story. In the New Testament Jesus makes a Samaritan the hero of a story because his listeners do not expect it.", cites: ["2kgs|2 Kgs 17:24-34", "luke|Luke 10:30-37"] }
-    - { title: Still here, text: "There were once very many of them. Today there are fewer than a thousand, on the mountain and in the Israeli city of Holon. They still offer lambs on Gerizim at Passover.", cites: [wikipedia|Samaritans] }
+    - { title: Still here, text: "They are now a very small people. Their own count in 2009 was 723, on the mountain and in the Israeli city of Holon. They still sacrifice lambs at Passover.", cites: ["israelite-samaritans|Population", "israelite-samaritans|About Israelite Samaritans"] }
   see: [Samaritans, The Good Samaritan, Samaria, Passover]
 - id: moab
   parts:
     - { title: Israel’s close cousin, text: "People of Moab spoke a language very close to Hebrew. Their god was Chemosh. On King Mesha’s stone, Chemosh is angry with his land and then saves it, much as God does in the Bible.", cites: [mesha-stele, wikipedia|Moab] }
     - { title: In the Bible, text: "In Genesis, Moab is the son of Lot and Lot’s own elder daughter. Many scholars read that as a story told to insult a neighbor. Moab’s king hires the seer Balaam to curse Israel. Moses dies and is buried in this land. But the kind and loyal Ruth is a Moabite too.", cites: ["gen|Gen 19:36-37", "num|Num 22:4-6", "deut|Deut 34:5-6", "ruth|Ruth 1:16-17"] }
-    - { title: What became of them, text: "Moab paid taxes to Assyria. Josephus says that Babylon conquered it a few years after Jerusalem. After that it is no longer heard of as a kingdom.", cites: [wikipedia|Moab] }
+    - { title: What became of them, text: "Moab paid taxes to Assyria. Josephus says that Babylon conquered it a few years after Jerusalem. After that it is no longer heard of as a kingdom.", cites: ["jewish-encyclopedia|Moab", "josephus-antiquities|10.9.7"] }
   see: [Moab, Mesha, Chemosh, Lot, Ruth and Naomi, Balaam’s donkey, The death of Moses]
   neighbor: moabites
 - id: ammon
@@ -155,14 +155,14 @@
   parts:
     - { title: Copper and red rock, text: "Edom means “red.” Large copper mines worked here from before 1000 BCE. Its god was called Qos. Later its people were pushed west by tribes from the desert.", cites: [wikipedia|Edom] }
     - { title: In the Bible, text: "Esau, red and hairy, sells his rights as the first son for a bowl of red stew. His children become Edom. When Moses asks to pass through, Edom says no. Still, the Torah tells Israel not to hate an Edomite, “for he is your brother.”", cites: ["gen|Gen 25:25-34", "num|Num 20:14-21", "deut|Deut 23:7"] }
-    - { title: What became of them, text: "Babylon ended the kingdom in the 500s BCE. Some of its people moved west and are later called Idumeans. The rabbis went on using “Edom” as a code word for Rome.", cites: [wikipedia|Edom] }
+    - { title: What became of them, text: "After Babylon conquered Judah in 586 BCE, people of Edom settled in the south of that land. They are later called Idumeans. The rabbis went on using “Edom” as a name for Rome.", cites: ["jewish-encyclopedia|Edom, Idumea"] }
   see: [Edom, Esau, Jacob and Esau]
   neighbor: edomites
 - id: idumeans
   parts:
-    - { title: The people next door, text: "They settled in the south of Judah after Jerusalem fell to Babylon in 586 BCE. The Jewish ruler John Hyrcanus conquered them in the late 100s BCE. Josephus says that they could stay if they were circumcised and kept the Jewish laws.", cites: ["josephus-antiquities|13.9.1", wikipedia|Edom] }
-    - { title: Herod’s family, text: "Herod the Great was the son of Antipater, an Idumean who helped the Romans. Rome made Herod king of the Jews. He rebuilt the Temple, but some people still called him only half a Jew.", cites: ["josephus-antiquities|14.15.2", wikipedia|Herod the Great] }
-    - { title: What became of them, text: "Thousands of Idumeans came to fight in Jerusalem in the war against Rome. After the war they are no longer heard of as a separate people.", cites: [wikipedia|Edom] }
+    - { title: The people next door, text: "They settled in the south of Judah after Jerusalem fell to Babylon in 586 BCE. The Jewish ruler John Hyrcanus conquered them in the late 100s BCE. Josephus says that they could stay if they were circumcised and kept the Jewish laws.", cites: ["josephus-antiquities|13.9.1", "jewish-encyclopedia|Edom, Idumea"] }
+    - { title: Herod’s family, text: "Herod the Great was the son of Antipater, a rich Idumean who was active in the politics of Judea. Rome made Herod king of the Jews. He rebuilt the Temple, but some people still called him only half a Jew.", cites: ["josephus-antiquities|14.1.3", "josephus-antiquities|14.14.4", "josephus-antiquities|15.11.1", "josephus-antiquities|14.15.2"] }
+    - { title: What became of them, text: "Twenty thousand Idumeans came to fight in Jerusalem in the war against Rome. After the war they are no longer heard of as a separate people.", cites: ["josephus-wars|4.4.2", "jewish-encyclopedia|Edom, Idumea"] }
   see: [Idumeans, Herod, Antipater, Edom, Hasmoneans]
 - id: arameans
   parts:
@@ -186,7 +186,7 @@
   neighbor: midianites
 - id: arabs
   parts:
-    - { title: Masters of the camel, text: "With camels, people could cross the dry lands and carry incense from the south of Arabia to the sea. In the 700s and 600s BCE the tribe of Qedar was the strongest in the north. Assyrian records name several of its queens.", cites: [wikipedia|Qedarites] }
+    - { title: Masters of the camel, text: "With camels, people could cross the dry lands and carry incense from the south of Arabia to the sea. In the 700s and 600s BCE the kings of Assyria wrote about them. Sargon lists camels sent to him by Samsi, “queen of Arabia.” Ashurbanipal tells of a war with a king of the tribe of Qedar.", cites: ["assyrian-records|§55", "assyrian-records|§820"] }
     - { title: In the Bible, text: "Ishmael, the son of Abraham and Hagar, has twelve sons, and Qedar is one of them. The Queen of Sheba, a rich land probably in Yemen, comes to test Solomon with riddles. An Arab named Geshem mocks Nehemiah for building a wall.", cites: ["gen|Gen 25:12-16", "1kgs|1 Kgs 10:1-3", "neh|Neh 2:19"] }
     - { title: What became of them, text: "In the 600s CE Muhammad, an Arab from Mecca, began to preach Islam. Arab armies then carried the new faith, and the Arabic language, from Spain to Iran.", cites: [wikipedia|Arabs] }
   see: [Ismail, Hagar and Ishmael, The Queen of Sheba, Mecca, Muhammad, Kaaba]
@@ -199,13 +199,13 @@
   see: [Urartu, Mountains of Ararat, Noah, Sennacherib]
 - id: phrygia
   parts:
-    - { title: King Midas was real, text: "Assyrian records name a King Mita who lived in the 700s BCE. He is probably the Midas of the Greek stories. In a huge burial mound at his capital, Gordion, diggers found a king’s body with bowls and wooden tables from the funeral meal.", cites: [wikipedia|Phrygia, wikipedia|Gordion] }
+    - { title: King Midas was real, text: "Sargon, a king of Assyria in the late 700s BCE, names a King Mita as his enemy. He is probably the Midas of the Greek stories. In a huge burial mound at his capital, Gordion, diggers found a king’s body with bowls and wooden tables from the funeral meal.", cites: ["assyrian-records|§80", wikipedia|Gordion] }
     - { title: In the Bible, text: "The kingdom itself is not named. In the New Testament there are Jews from Phrygia in Jerusalem at Shavuot, and Paul travels through the region.", cites: ["acts|Acts 2:10", "acts|Acts 16:6"] }
     - { title: What became of them, text: "Raiders from the north broke the kingdom about 695 BCE. Lydia and then Persia took it over. The Phrygians’ mother goddess, whom the Romans called Cybele, was later worshiped in Rome.", cites: [wikipedia|Phrygia, wikipedia|Cybele] }
   see: [Paul]
 - id: lydia
   parts:
-    - { title: Rich as Croesus, text: "King Croesus was so wealthy that his name became a saying. The Greek writer Herodotus says that he asked an oracle whether to attack Persia. It said that he would destroy a great empire. He attacked, and the empire was his own.", cites: [wikipedia|Croesus] }
+    - { title: Rich as Croesus, text: "King Croesus was so wealthy that his name became a saying. The Greek writer Herodotus says that he asked an oracle whether to attack Persia. It said that he would destroy a great empire. He attacked, and the empire was his own.", cites: ["herodotus|1.53", "herodotus|1.91"] }
     - { title: Jews in Sardis, text: "Sardis was the capital. In Roman times it had one of the largest synagogues known from the ancient world. Its marble hall has been dug up. The Jewish community there lasted for centuries.", cites: [wikipedia|Sardis Synagogue] }
   see: [Cyrus, Herodotus]
 - id: medes
@@ -216,9 +216,9 @@
   see: [The ten lost tribes, The writing on the wall, Daniel in the lions’ den, Cyrus]
 - id: persia
   parts:
-    - { title: Many peoples under one king, text: "The empire was split into provinces, joined by good roads and fast messengers. Kings let peoples keep their own gods and customs, as long as they paid their taxes. The kings honored Ahura Mazda, the god of the prophet Zoroaster’s followers.", cites: [wikipedia|Achaemenid Empire, wikipedia|Zoroastrianism] }
+    - { title: Many peoples under one king, text: "The empire was split into provinces, joined by good roads and fast messengers. Kings let peoples keep their own gods and customs, as long as they paid their taxes. The kings honored Ahura Mazda, the god of the prophet Zoroaster’s followers.", cites: ["herodotus|3.89", "herodotus|5.52", "herodotus|8.98", "cyrus-cylinder|the gods sent home", wikipedia|Zoroastrianism] }
     - { title: In the Bible, text: "Persia is the one empire that the Bible speaks well of. The Book of Isaiah calls King Cyrus God’s “anointed,” the word that gives us messiah. Nehemiah serves wine to a Persian king, and is sent to rebuild Jerusalem’s walls. Esther becomes a Persian queen.", cites: ["isa|Isa 45:1", "neh|Neh 2:1-6", "esth|Esth 2:17"] }
-    - { title: What became of them, text: "Alexander defeated the last king. The palace at Persepolis burned in 330 BCE while his army was there. Many scholars think that much of the Torah was put into its final form while Persia ruled Judah.", cites: [wikipedia|Persepolis, wikipedia|Composition of the Torah] }
+    - { title: What became of them, text: "Alexander defeated the last king. The palace at Persepolis burned in 330 BCE while his army was there. Many scholars think that much of the Torah was put into its final form while Persia ruled Judah.", cites: ["diodorus|17.72", wikipedia|Composition of the Torah] }
   see: [Persia, Cyrus, The Cyrus Cylinder, Ezra, Nehemiah rebuilds the wall, Esther saves her people, Second Isaiah]
 - id: macedon
   parts:
@@ -234,9 +234,9 @@
   see: [Alexander the Great, Ptolemies, Seleucids]
 - id: ptolemies
   parts:
-    - { title: Greeks on the pharaoh’s throne, text: "They ruled from Alexandria, with its great library and lighthouse. They were painted as pharaohs on Egyptian temples, but Cleopatra, the last of them, is the only one known to have learned Egyptian.", cites: [wikipedia|Ptolemaic Kingdom, wikipedia|Cleopatra] }
+    - { title: Greeks on the pharaoh’s throne, text: "They ruled from Alexandria, with its great library and lighthouse. They were painted as pharaohs on Egyptian temples, but the Greek writer Plutarch says that Cleopatra, the last of them, was the first who took the trouble to learn Egyptian.", cites: [wikipedia|Ptolemaic Kingdom, "plutarch-antony|27"] }
     - { title: The Greek Torah, text: "Alexandria had one of the largest Jewish communities in the world. An old legend says that seventy-two scholars turned the Torah into Greek for a Ptolemy’s library. This Greek Bible is called the Septuagint. The first Christians used it.", cites: ["josephus-antiquities|12.2.1", wikipedia|Septuagint] }
-    - { title: What became of them, text: "Cleopatra and the Roman general Antony lost a war to the future emperor Augustus. In 30 BCE Egypt became Roman.", cites: [wikipedia|Ptolemaic Kingdom] }
+    - { title: What became of them, text: "Cleopatra and the Roman general Antony lost a war to the future emperor Augustus. In 30 BCE Egypt became Roman.", cites: ["cassius-dio|51.17"] }
   see: [Ptolemies, The Greek Bible (Septuagint), Antony, Octavian]
 - id: seleucids
   parts:
@@ -247,13 +247,14 @@
 - id: judea
   parts:
     - { title: Priests who became kings, text: "The Maccabee family, also called the Hasmoneans, ruled for about a century. They were high priests and later also kings. Not everyone liked that. Groups such as the Pharisees and Sadducees argued over how to keep the Torah.", cites: [wikipedia|Hasmonean dynasty] }
-    - { title: Herod and Rome, text: "Two Hasmonean brothers fought over the throne, and Rome’s general Pompey stepped in. Later Rome made Herod king. He rebuilt the Temple on a huge platform. Its western side wall still stands.", cites: [wikipedia|Hasmonean dynasty, wikipedia|Second Temple] }
+    - { title: Herod and Rome, text: "Two Hasmonean brothers fought over the throne, and Rome’s general Pompey stepped in. Later Rome made Herod king. He rebuilt the Temple on a huge platform. Its western side wall still stands.", cites: ["josephus-antiquities|14.1.3", "plutarch-pompey|39", "josephus-antiquities|14.14.4", "josephus-antiquities|15.11.1", wikipedia|Second Temple] }
     - { title: In the New Testament, text: "Jesus is born near the end of Herod’s rule, and is put to death under Pontius Pilate, one of the Roman governors.", cites: ["matthew|Matt 2:1", "luke|Luke 23:23-25"] }
+    - { title: Most Jews joined no group, text: "Josephus, a Jewish historian of the first century CE, describes the Pharisees, the Sadducees and the Essenes. Paula Fredriksen, a historian at Boston University, points out that his numbers for them are small, while there were millions of Jews. So most Jews belonged to none of these groups. They kept the Torah as it was explained where they lived, and they left no writings.", cites: ["frontline-jesus|Judaism’s First Century Diversity"] }
   see: [Judea, Hasmoneans, Herod, Pharisees, Sadducees, The Western Wall, Pontius Pilate, The birth of Jesus]
 - id: nabataeans
   parts:
     - { title: Water in the desert, text: "They cut channels and cisterns into the rock and saved every drop of rain. That let thousands of people live in Petra. They grew rich by guiding caravans of incense and spices to the sea.", cites: [wikipedia|Nabataeans, wikipedia|Petra] }
-    - { title: Neighbors of the Jews, text: "Their kings were sometimes allies of Judea and sometimes enemies. King Herod’s mother came from a noble family there. His son Herod Antipas married a Nabataean princess, then left her for Herodias, the mother of Salome. The princess’s father went to war over it.", cites: [wikipedia|Nabataeans, wikipedia|Herod Antipas] }
+    - { title: Neighbors of the Jews, text: "King Herod’s mother came from a noble family there. His son Herod Antipas married a Nabataean princess, then left her for Herodias, the mother of Salome. The princess’s father went to war over it.", cites: ["josephus-wars|1.8.9", "josephus-antiquities|18.5.1", "josephus-antiquities|18.5.4"] }
     - { title: What became of them, text: "Rome made their land a province in 106 CE. Their way of writing grew, step by step, into the Arabic alphabet.", cites: [wikipedia|Nabataeans, wikipedia|Arabic alphabet] }
   see: [Herod, Salome and John the Baptist, Edom]
 - id: anatolia
@@ -271,20 +272,20 @@
 - id: carthage
   parts:
     - { title: Cousins of the Bible’s neighbors, text: "Settlers from Tyre founded it, probably in the 800s BCE. Its people spoke Punic, a language close to Hebrew. The general Hannibal took elephants over the Alps to attack Rome.", cites: [wikipedia|Ancient Carthage, wikipedia|Hannibal] }
-    - { title: The children’s graveyard, text: "A field of urns there holds the burned bones of babies and young animals. Some scholars see child sacrifice, as Greek and Roman writers claimed. Others see a cemetery for babies who had died. The Bible forbids giving children to Moloch, and the two are often compared.", cites: ["lev|Lev 18:21", wikipedia|Tophet] }
+    - { title: The children’s graveyard, text: "A field of urns there holds the burned bones of babies and young animals. Some scholars see child sacrifice, as Greek writers claimed. In 2010 a team that studied the bones said that most of the babies had died just before or after birth. They see a cemetery for the very young. The Bible forbids giving children to Moloch, and the two are often compared.", cites: ["lev|Lev 18:21", "diodorus|20.14", "schwartz-2010|abstract"] }
     - { title: What became of them, text: "Rome destroyed the city in 146 BCE and later built its own Carthage there. That city became a center of early Christianity in the West.", cites: [wikipedia|Ancient Carthage, wikipedia|Early African church] }
   see: [Moloch, Phoenicia, Tertullian]
 - id: rome
   parts:
     - { title: Friend first, ruler later, text: "Judah Maccabee sent to Rome for help against the Greek kings. A hundred years later, in 63 BCE, the Roman general Pompey walked into the holiest room of the Temple. From then on Rome had the last word in Judea.", cites: ["1-maccabees|1 Macc 8:17-20", "josephus-antiquities|14.4.4"] }
-    - { title: Two revolts, text: "Jews rose against Rome in 66 CE. In 70 the Romans burned the Temple. A second revolt, led by Bar Kokhba, ended in 135 with terrible loss of life. Jews were then banned from Jerusalem.", cites: ["josephus-wars|6.252-253", wikipedia|Bar Kokhba revolt] }
-    - { title: From cross to empire, text: "Roman soldiers crucified Jesus, and emperors at times killed his followers. Then Emperor Constantine allowed the new faith in 313, and by 380 it was the religion of the empire.", cites: [wikipedia|Christianity as the Roman state religion] }
+    - { title: Two revolts, text: "Jews rose against Rome in 66 CE. In 70 the Romans burned the Temple. A second revolt, led by Bar Kokhba, ended in 135 with terrible loss of life. Jews were then banned from Jerusalem and the land around it.", cites: ["josephus-wars|6.252-253", "cassius-dio|69.12-14", "eusebius|4.6"] }
+    - { title: From cross to empire, text: "Roman soldiers crucified Jesus, and emperors at times killed his followers. In 313 the emperors Constantine and Licinius let Christians, and everyone else, worship as they chose. Theodosius, who was emperor from 379 to 395, ordered all his peoples to follow the faith of the bishops of Rome and Alexandria.", cites: ["matthew|Matt 27:27-35", "tacitus-annals|15.44", "edict-of-milan|Lactantius 48", "theodosian-code|16.1.2"] }
   see: [Pompey, Titus, Masada, Bar Kokhba, The death of Jesus, Paul, Josephus, Tisha B’Av]
 - id: parthia
   parts:
     - { title: Archers on horseback, text: "Parthian riders could turn in the saddle and shoot backward as they rode away. In 53 BCE they destroyed a Roman army at Carrhae, the Haran of the Bible. Their empire was a loose one, with many local kings.", cites: [wikipedia|Parthian Empire, wikipedia|Battle of Carrhae] }
-    - { title: Parthians in Jerusalem, text: "In 40 BCE they took Judea from the Romans and put a Hasmonean, Antigonus, on the throne. Herod fled to Rome, came back with an army, and won the kingdom.", cites: ["josephus-antiquities|14.13.3", wikipedia|Antigonus II Mattathias] }
-    - { title: The Jews of Babylonia, text: "A large Jewish community lived under the Parthians, far from Rome’s wars. Its leader, called the head of the exile, was said to come from King David’s family.", cites: [wikipedia|Exilarch] }
+    - { title: Parthians in Jerusalem, text: "In 40 BCE they took Judea from the Romans and put a Hasmonean, Antigonus, on the throne. Herod fled to Rome, where the senate made him king. He came back and won the kingdom.", cites: ["josephus-antiquities|14.13.3", "josephus-antiquities|14.14.4"] }
+    - { title: The Jews of Babylonia, text: "The Jews of Babylonia lived under the Parthians, far from Rome’s wars. Their leader, called the head of the exile, was said to come from King David’s family.", cites: ["jewish-encyclopedia|Exilarch, under the Parthians"] }
   see: [Parthians, Herod, Haran, Hasmoneans]
 - id: palmyra
   parts:
@@ -295,7 +296,7 @@
 - id: sasanians
   parts:
     - { title: Fire temples and kings of kings, text: "The state religion was that of the prophet Zoroaster, whose followers keep a sacred fire. Jews and Christians mostly lived in peace under these kings, though some rulers turned against them.", cites: [wikipedia|Sasanian Empire] }
-    - { title: The home of the Talmud, text: "At schools in Sura and Pumbedita, in Iraq, rabbis debated Jewish law for generations. Their work became the Babylonian Talmud, the main book of Jewish law to this day.", cites: [wikipedia|Talmudic academies in Babylonia] }
+    - { title: The home of the Talmud, text: "At schools in Sura and Pumbedita, in Iraq, rabbis debated Jewish law for generations. Their work became the Babylonian Talmud, the main book of Jewish law to this day.", cites: ["jewish-encyclopedia|Academies in Babylonia"] }
     - { title: In the Qur’an, text: "One chapter opens with this empire’s long war against Rome. It says that the Romans have been defeated, but will win within a few years. Rome did win, in 628. Both empires were worn out when the Muslim armies came.", cites: ["quran|Q 30:2-4", wikipedia|Sasanian Empire] }
   see: [Talmud, Dura-Europos, Muhammad]
 - id: ghassanids
@@ -312,5 +313,5 @@
   parts:
     - { title: The first four, text: "When Muhammad died, his friend Abu Bakr was chosen to lead. Umar, Uthman and Ali followed. Sunni Muslims honor all four. Shia Muslims believe that Ali, Muhammad’s cousin and son-in-law, should have come first.", cites: [wikipedia|Rashidun Caliphate, wikipedia|Shia–Sunni relations] }
     - { title: Jerusalem, text: "The city gave itself up to Umar in about 637. Jews had long been banned from living there, and were now allowed back. The golden Dome of the Rock was finished about 691, on the platform where the Temple had stood.", cites: [wikipedia|Siege of Jerusalem (636–637), wikipedia|Dome of the Rock] }
-    - { title: Jews and Christians under Islam, text: "The Qur’an calls them People of the Book. They could keep their faith, but paid a special tax and had a lower standing in law.", cites: ["quran|Q 9:29", wikipedia|Dhimmi] }
+    - { title: Jews and Christians under Islam, text: "The Qur’an calls them People of the Book. They could keep their faith, but paid a special tax and had a lower standing in law.", cites: ["quran|Q 9:29", "pact-of-umar|the terms"] }
   see: [Muhammad, Umar, Muhammad’s night journey, Mecca, Kaaba, Ashura]

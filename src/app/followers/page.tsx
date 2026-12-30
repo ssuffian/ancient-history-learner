@@ -16,8 +16,8 @@ export default async function FollowersPage() {
       <div className="max-w-2xl space-y-3 leading-relaxed">
         <p>The words above each name say what links that person to the one before. Tap a name to read more.</p>
         <ul aria-label="Key" className="space-y-2 text-sm">
-          <li className="flex items-center gap-3"><span aria-hidden className="w-9 shrink-0 border-t-2 border-[var(--voice-christian)]" />The New Testament, the Christian part of the Bible, tells of this link.</li>
-          <li className="flex items-center gap-3"><span aria-hidden className="w-9 shrink-0 border-t-2 border-dashed border-[var(--voice-christian)]" />Not in the Bible: later writers or churches tell of this link.</li>
+          <li className="flex items-center gap-3"><span aria-hidden className="w-9 shrink-0 border-t-2 border-[var(--voice-christian)]" />The New Testament, the Christians’ own scripture, tells of this link.</li>
+          <li className="flex items-center gap-3"><span aria-hidden className="w-9 shrink-0 border-t-2 border-dashed border-[var(--voice-christian)]" />Not in the New Testament: later writers or churches tell of this link.</li>
         </ul>
       </div>
       <FollowerTree people={people} links={followerLinks(torah, people)} sources={sources} />

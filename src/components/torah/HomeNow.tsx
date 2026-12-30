@@ -23,7 +23,7 @@ export function HomeNow({ built, calendar, portions, holidays }: Omit<CalendarDa
       <section aria-labelledby="week" className="space-y-5">
         <div className="space-y-1">
           <h2 id="week" className={H2}>This week’s reading</h2>
-          <p className="text-sm leading-relaxed text-foreground/75">Each week Jews read the next part of the Torah, the first five books of the Bible, aloud in synagogue. This one is for Saturday, {longDate(now.sabbath).replace(/^\w+, /, "")}.</p>
+          <p className="text-sm leading-relaxed text-foreground/75">Each week Jews read the next part of the Torah, the first five books of the Jewish Bible, aloud in synagogue. This one is for Saturday, {longDate(now.sabbath).replace(/^\w+, /, "")}.</p>
         </div>
         {now.week ? now.week.portions.map(portion).map((p) => (
           <div key={p.id} className="space-y-1.5 border-l-4 border-bronze pl-4">

@@ -146,7 +146,7 @@ scenes:
         teller: scholars
         title: Where couples meet
         theory: A pattern that storytellers used
-        text: "Three couples in the Torah, the first five books of the Bible, meet this way. Abraham’s servant finds Rebekah, a wife for Isaac, at a well, and Jacob meets Rachel at one. Later Moses, on the run from Egypt, helps seven sisters at a well in Midian and marries one of them. Each time a stranger comes from far away, water is drawn, a girl runs home, and he is asked in."
+        text: "Three couples in the Torah, the first five books of the Jewish Bible, meet this way. Abraham’s servant finds Rebekah, a wife for Isaac, at a well, and Jacob meets Rachel at one. Later Moses, on the run from Egypt, helps seven sisters at a well in Midian and marries one of them. Each time a stranger comes from far away, water is drawn, a girl runs home, and he is asked in."
         cites: ["gen|Gen 24:10-28", "exod|Exod 2:15-21"]
         matters: "Once the pattern is known, the changes stand out. Isaac was not even present at his own meeting, while Jacob does the heavy work himself."
     brief:
@@ -275,7 +275,7 @@ scenes:
         title: Twelve tribes in a family tree
         theory: A list of peoples told as a birth story
         text: "Each son’s name is also the name of a tribe with its own land. Many scholars read the list as a map of who was close to whom. The sons of Leah and Rachel are at the center, and the sons of the servants mostly at the edges. One very old poem in the Book of Judges, the Song of Deborah, praises and scolds ten groups, and Judah is not among them."
-        cites: ["judg|Judg 5:14-18", "wikipedia|Twelve Tribes of Israel"]
+        cites: ["judg|Judg 5:14-18", "thetorah|Did Israel Always Have Twelve Tribes?"]
         matters: "On this view, groups that had joined together said so in the way people did then, by calling themselves brothers."
         more:
           about: "what the names say"
@@ -452,7 +452,7 @@ scenes:
         cites: ["gen|Gen 33:3", "gen|Gen 33:10-11", "gen|Gen 27:29"]
         matters: "He never says that he is sorry. What he does is give the blessing back, piece by piece."
     brief:
-      - { teller: neighbors, text: "Edom, the people of Esau, was a real kingdom. Assyrian kings later listed its rulers among those who paid them.", cites: ["wikipedia|Edom"] }
+      - { teller: neighbors, text: "Edom, the people of Esau, was a real kingdom. Assyrian kings later listed its rulers among those who paid them.", cites: ["thetorah|The Edomites: A History of the People Behind Jacob’s Brother Esau"] }
       - { teller: early-jewish, text: "Josephus, a Jewish historian who had once been a general, explains how Jacob placed his people in case of an attack. Jubilees, an older Jewish retelling, says only that the brothers made peace.", cites: ["josephus-antiquities|1.20.1", "josephus-antiquities|1.20.3", "jubilees|29:13"] }
       - { teller: quran, text: "The Qur’an never mentions Esau.", cites: [] }
   - title: Dinah
@@ -569,8 +569,8 @@ scenes:
         teller: scholars
         title: One woman, two graves
         theory: Two towns that both had a claim
-        text: "Genesis buries Rachel on the way to Ephrath, and explains that this is Bethlehem, south of Jerusalem. But the first book of Samuel puts her tomb on the border of Benjamin, in the north. The prophet Jeremiah hears her weep in Ramah, which is there too. Many scholars think that the northern grave is older. The words about Bethlehem would then be a later note by someone from the south."
-        cites: ["gen|Gen 35:16-20", "1sam|1 Sam 10:2", "jer|Jer 31:15", "wikipedia|Rachel's Tomb"]
+        text: "Genesis buries Rachel on the way to Ephrath, and explains that this is Bethlehem, south of Jerusalem. But the first book of Samuel puts her tomb on the border of Benjamin, in the north. The prophet Jeremiah hears her weep in Ramah, which is there too. Aaron Demsky, a historian of the Bible at Bar-Ilan University in Israel, argues that Genesis also means a place in the north. Other scholars think that two tribes each had their own tradition about her grave."
+        cites: ["gen|Gen 35:16-20", "1sam|1 Sam 10:2", "jer|Jer 31:15", "thetorah|Where Was Rachel Buried?"]
         matters: "Rachel was the mother of the northern tribes, and Bethlehem was the town of King David in the south. Both wanted her."
         more:
           about: "the tomb that people visit"

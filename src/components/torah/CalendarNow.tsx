@@ -30,7 +30,7 @@ export function CalendarNow({ built, calendar, portions, holidays, podcasts }: C
       <section aria-labelledby="week" className="space-y-6">
         <div className="space-y-1">
           <h2 id="week" className={H2}>This week</h2>
-          <p className="max-w-2xl leading-relaxed text-foreground/75">Each week Jews read the next part of the Torah, the first five books of the Bible, aloud in synagogue. This one is for {longDate(now.sabbath)}.</p>
+          <p className="max-w-2xl leading-relaxed text-foreground/75">Each week Jews read the next part of the Torah, the first five books of the Jewish Bible, aloud in synagogue. This one is for {longDate(now.sabbath)}.</p>
         </div>
         {now.week ? (
           <>

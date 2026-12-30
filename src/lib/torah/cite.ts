@@ -216,8 +216,13 @@ const SHORT: Record<string, string> = {
   "jerome-helvidius": "Jerome, Against Helvidius", "tanwir-al-miqbas": "Tanwir al-Miqbas,",
   // The Last Week of Jesus
   "tacitus-annals": "Tacitus, Annals", "philo-embassy": "Philo, Embassy to Gaius", "vatican-notes-1985": "Vatican, Notes on Jews and Judaism, 1985,",
-  "klawans-2001": "Klawans, Was Jesus’ Last Supper a Seder?", "frontline-jesus": "Frontline, From Jesus to Christ: scholars on the arrest and execution", "fatoohi-2023": "Fatoohi, The Non-Crucifixion Verse,",
+  "klawans-2001": "Klawans, Was Jesus’ Last Supper a Seder?", "frontline-jesus": "PBS Frontline, From Jesus to Christ,", "fatoohi-2023": "Fatoohi, The Non-Crucifixion Verse,",
   "caiaphas-ossuary": "Bone box of Joseph son of Caiaphas", "yehohanan-heel": "Heel bone of the crucified man Yehohanan",
+  jwa: "Encyclopedia of Jewish Women,", "catholic-encyclopedia": "Catholic Encyclopedia,", "bible-odyssey": "Bible Odyssey,", livius: "Livius,",
+  "genesis-apocryphon": "Genesis Apocryphon,", "community-rule": "Community Rule,", "war-scroll": "War Scroll,", "pesher-habakkuk": "Commentary on Habakkuk,", "temple-scroll": "Temple Scroll,", zohar: "Zohar,", "ketef-hinnom": "Ketef Hinnom amulets,", "samaritan-torah": "Samaritan Torah,", "gospel-of-thomas": "Gospel of Thomas,", didache: "Didache", "scholem-1941": "Scholem, Major Trends in Jewish Mysticism,", "patai-1967": "Patai, The Hebrew Goddess,",
+  "hiebert-2026": "Hiebert,", "calvin-genesis": "Calvin, Commentary on Genesis,",
+  "council-of-nicaea": "Council of Nicaea,", "council-of-ephesus": "Council of Ephesus,", catechism: "Catechism of the Catholic Church,", "lactantius-persecutors": "Lactantius, On the Deaths of the Persecutors", "theodosian-code": "Theodosian Code", "magness-masada": "Magness, on Masada", "shah-kazemi-ali": "Shah-Kazemi, on Ali",
+  "pact-of-umar": "Pact of Umar,", "edict-of-milan": "Edict of Milan,", "plutarch-antony": "Plutarch, Life of Antony", "plutarch-pompey": "Plutarch, Life of Pompey", "schwartz-2010": "Schwartz and others, on the children of Carthage,", "feldman-2019": "Feldman and others, on Philistine DNA,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

@@ -22,7 +22,7 @@ story:
   - title: 'Matthew: the escape to Egypt'
     text: Another dream warns Joseph that Herod wants to kill the child. The family flees to Egypt by night. Herod orders the death of all the boys in Bethlehem who are two or younger. When Herod dies, the family comes back. They are afraid of his son, who now rules in the south. So they go north and settle in Nazareth.
     cites: [matthew|Matt 2:13-18, matthew|Matt 2:19-23]
-rests: The story is in the New Testament, the Christian part of the Bible, and not in the Torah. It is set about 4 BCE or a little before. Most scholars think Matthew and Luke wrote it down some 80 to 100 years later, and neither gives a date for the birth.
+rests: The story is in the New Testament, the Christians’ own scripture. It is set about 4 BCE or a little before. Most scholars think Matthew and Luke wrote it down some 80 to 100 years later, and neither gives a date for the birth.
 changed:
   - from: 200
     to: 200
@@ -112,6 +112,9 @@ asks:
   - q: Why are there two different stories of one birth?
     text: Luke starts in Nazareth, and has a count of the people, a manger and shepherds. Matthew starts in Bethlehem, and has a star, wise men and an escape to Egypt. Many Christians fit the two together as one longer story. Many scholars think each writer shaped his own. Matthew’s Jesus is like Moses, saved from a king who kills baby boys. Luke’s is good news for the poor. Both agree on Mary, Joseph, Bethlehem and King Herod’s time.
     cites: [matthew|Matt 2:13-18, luke|Luke 2:8-16, wikipedia|Nativity of Jesus]
+  - q: Did the prophet Isaiah say that a virgin would have a child?
+    text: It depends on which Bible you read. Matthew, one of the four Gospels, quotes Isaiah, a prophet of the Hebrew Bible. A virgin will have a son, it says. Amy-Jill Levine, a Jewish scholar of the New Testament at Hartford International University, explains that Isaiah’s Hebrew word, almah, means a young woman. The old Greek translation used parthenos, which by Matthew’s time meant a virgin. Matthew read Isaiah in Greek. Other Jews read him in Hebrew, and found no virgin birth.
+    cites: [matthew|Matt 1:22-23, isa|Isa 7:14, thetorah|The Jewish Origins of the Christmas Story]
 tells: ["The birth of Jesus"]
 stories: []
 portions: []

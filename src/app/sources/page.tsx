@@ -5,7 +5,7 @@ import { getKB } from "@/lib/kb";
 import { listSources } from "@/lib/source-list";
 import { loadPassages } from "@/lib/torah/passages";
 
-export const metadata: Metadata = { title: "Sources", description: "Every text, inscription, dig report and book that this site uses, with links." };
+export const metadata: Metadata = { title: "Sources", description: "Every scripture, ancient writing, inscription, dig report and modern book that this site uses, with a line on what each one is and a link to read it." };
 
 const link = "text-lapis underline underline-offset-2";
 
@@ -13,12 +13,12 @@ export default async function SourcesPage() {
   const [kb, { about, passages }] = await Promise.all([getKB(), loadPassages()]);
   const groups = listSources(kb.sources.values(), about, passages);
   return (
-    <TorahPage title="Sources" intro={`Everything this site uses: ${kb.sources.size} texts, finds and books. Open one to read it for yourself.`} filter={false}>
+    <TorahPage title="Sources" intro={`Everything we have read to make this site: ${kb.sources.size} texts, finds and books. Under each is a line on what it is, who made it and when. Tap a title to read it yourself.`} filter={false}>
       <nav aria-label="Kinds of source">
         <ul className="space-y-1">
           {groups.map((g) => <li key={g.id}><a href={`#${g.id}`} className={link}>{g.title}</a> <span className="text-foreground/70">({g.sources.length})</span></li>)}
         </ul>
-        <p className="pt-4 text-foreground/80">See also <Link href="/how-sure" className={link}>how sure we are</Link>.</p>
+        <p className="pt-4 text-foreground/80">Judaism, Christianity and Islam come first, in the order in which they began. A source is not right because it is on this page. <Link href="/how-sure" className={link}>How sure we are</Link> explains how we weigh them.</p>
       </nav>
       {groups.map((g) => (
         <section key={g.id} id={g.id} aria-labelledby={`h-${g.id}`} className="max-w-3xl scroll-mt-6 space-y-4">

@@ -60,7 +60,7 @@ cast:
     voice: christian
     name: "Early Christians"
     when: "About 50–400 CE"
-    line: "Writers of the New Testament, the Christian part of the Bible, and later Christian teachers and travelers. They often read Moses’ story as a picture of Jesus."
+    line: "Writers of the New Testament, the Christians’ own scripture, and later Christian teachers and travelers. They often read Moses’ story as a picture of Jesus."
     entries:
       - { title: "The New Testament", from: 50, to: 120, when: "About 50–120 CE", text: "Moses appears again, on another mountain, talking with Jesus.", cites: ["matthew|Matt 17:1-8"] }
       - { title: "Justin and Origen", from: 150, to: 250, when: "About 150–250 CE", text: "Two teachers who read Joshua, whose name is the same as Jesus in Greek, as a sign of him.", cites: ["justin-trypho|113"] }

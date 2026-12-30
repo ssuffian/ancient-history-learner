@@ -40,6 +40,12 @@ changed:
     title: A day for promises
     text: The Book of Jubilees retells Genesis and adds new details. It says God made a covenant with Noah in this month, and that the feast of weeks renews it every year. It also ties the month to the covenant at Sinai. This is an early step from a harvest feast to a feast about God’s promises.
     cites: [jubilees|6:11-17]
+  - from: -120
+    to: -100
+    when: After 120 BCE
+    title: Wheat, then wine, then oil
+    text: The Temple Scroll is one of the Dead Sea Scrolls, old Jewish writings found in caves near the Dead Sea. It keeps the feast of weeks for the new wheat. Then it counts fifty more days to a feast of new wine, and fifty more to a feast of new oil. These two feasts are not in the Torah, and the rabbis did not keep them.
+    cites: [temple-scroll|columns 19–22, temple-scroll|Israel Museum]
   - from: -100
     to: 70
     when: Before 70 CE
@@ -68,8 +74,8 @@ changed:
     to: 1600
     when: About 1300 to 1600
     title: A night without sleep
-    text: The custom of studying all night is first recorded about 1300. In 1533 Joseph Karo, a leading scholar of Jewish law, held such a night in Salonika, in what is now Greece. Mystics in the town of Safed later set an order of readings. It is called Tikkun Leil Shavuot, and many communities still keep it.
-    cites: [wikipedia|Shavuot, wikipedia|Tikkun Leil Shavuot]
+    text: The custom of studying all night is first described in the Zohar, the chief book of Jewish mysticism, written in Spain in the late 1200s. In it Rabbi Shimon and his friends study all night to dress “the bride,” God’s presence, for her wedding in the morning. In 1533 Joseph Karo, a leading scholar of Jewish law, held such a night in Salonika, in what is now Greece. Mystics in the town of Safed later set an order of readings. It is called Tikkun Leil Shavuot, and many communities still keep it.
+    cites: [zohar|Introduction 14:1-2, encyclopaedia-judaica|Zohar, wikipedia|Shavuot, wikipedia|Tikkun Leil Shavuot]
   - from: 1800
     to: 1900
     when: 1800s
@@ -109,8 +115,8 @@ around:
     cites: [wikipedia|Samaritanism, wikipedia|Counting of the Omer]
 disputed:
   - claim: Jews have always studied all night on Shavuot.
-    text: The first clear record is from about 1300. That writer says that people of earlier times did it too, but his is the first record we have. A rabbinic story says that Israel overslept on the morning of Sinai, and the study makes up for it. The story was linked to the custom later.
-    cites: [wikipedia|Shavuot]
+    text: The first clear record is in the Zohar, a book of Jewish mysticism written in Spain in the late 1200s. It speaks of the night as a duty that was already taught, but it is the first record we have. A rabbinic story says that Israel overslept on the morning of Sinai, and the study makes up for it. The story was linked to the custom later.
+    cites: [zohar|Introduction 14:1-2, encyclopaedia-judaica|Zohar, wikipedia|Shavuot]
   - claim: Milk foods are eaten because Israel had just received the food laws.
     text: This is one explanation among many. Another compares the Torah to milk and honey. Moses Isserles, a rabbi in Poland in the 1500s, had another reason. He linked a milk meal and then a meat meal to the two loaves once brought to the Temple. Nobody knows which came first, or why the custom began.
     cites: [wikipedia|Shavuot, shulchan-arukh|Orach Chaim 494:3]

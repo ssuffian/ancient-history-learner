@@ -103,10 +103,10 @@ describe.each(WRITTEN)("story page: %s", (id) => {
   });
 
   it("tells the story first, then why it was written, then compares the tellers, then the arguments", () => {
-    open(id);
+    const story = open(id);
     const heard = podcastsFor(torah, { story: id }).length > 0;
     const ids = [...document.querySelectorAll("h2[id]")].map((h) => h.id);
-    expect(ids).toEqual(["what", "written", "compare", "others", "debates", "remember", "check", "places", ...(heard ? ["podcasts"] : [])]);
+    expect(ids).toEqual([...(story.family ? ["gods"] : []), "what", "written", "compare", "others", "debates", "remember", "check", "places", ...(heard ? ["podcasts"] : [])]);
   });
 
   it("keeps the answers closed until asked", () => {

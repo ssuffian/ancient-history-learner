@@ -7,8 +7,10 @@ import { Modal } from "./Modal";
 
 const EDGE = ["border-lapis", "border-bronze"];
 
-/** Reads one account straight through, or both as they stand in Genesis. */
-export function StrandReader({ runs, accounts }: { runs: StrandRun[]; accounts: { id: string; name: string; known: string }[] }) {
+/** Reads one account straight through, or both as they stand in the Torah. `about` names the text and whose division it is. */
+export function StrandReader({ runs, accounts, about }: {
+  runs: StrandRun[]; accounts: { id: string; name: string; known: string }[]; about: { title: string; words: string; follows: string };
+}) {
   const [view, setView] = useState<string>();
   const views = [...accounts.map((a) => ({ id: a.id, label: a.name })), { id: "both", label: "Woven together" }];
   const button = "min-h-9 rounded-full border px-3 text-sm";
@@ -21,7 +23,7 @@ export function StrandReader({ runs, accounts }: { runs: StrandRun[]; accounts: 
         ))}
       </div>
       {view && (
-        <Modal title="Two accounts of the flood" onClose={() => setView(undefined)}>
+        <Modal title={about.title} onClose={() => setView(undefined)}>
           <div className="space-y-5">
             <div role="group" aria-label="Which account" className="flex flex-wrap gap-2">
               {views.map((v) => (
@@ -45,7 +47,7 @@ export function StrandReader({ runs, accounts }: { runs: StrandRun[]; accounts: 
               })}
             </div>
             <p className="border-t border-[var(--limestone-line)] pt-3 text-sm text-foreground/70">
-              The words are Genesis 6:5–9:17 in the 1917 Jewish Publication Society translation. Nothing is left out. The division follows Richard Friedman.
+              The words are {about.words} in the 1917 Jewish Publication Society translation. Nothing is left out. {about.follows}
             </p>
           </div>
         </Modal>

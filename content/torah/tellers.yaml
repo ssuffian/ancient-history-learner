@@ -3,7 +3,7 @@
   when: "By tradition, written by Moses. Most scholars think it was put together from older sources between about 900 and 400 BCE."
   cares: "How one family became a people, what God promised them, and what they promised back."
   watch: "The other tellers all start from it. The stories are told here as the text tells them, without deciding whether they happened."
-  cites: ["deut|Deut 31:9", friedman-1987]
+  cites: ["deut|Deut 31:9", "friedman-1987|pp. 22–28"]
 - voice: jewish
   texts: "Old retellings such as Jubilees and the Dead Sea Scrolls, the Mishnah, the Talmud, collections of midrash such as Genesis Rabbah, commentators such as Rashi, and the Zohar, the chief book of Jewish mysticism."
   when: "Dead Sea Scrolls from about 200 BCE on; Mishnah about 200 CE; Talmud about 500 to 600 CE; Rashi in the 1000s CE; the Zohar in the late 1200s CE."
@@ -33,4 +33,4 @@
   when: "Mostly since the 1800s, and still changing."
   cares: "What can be shown: who wrote a text, when, and what the ground confirms."
   watch: "Finding no evidence is not the same as proving something did not happen. Scholars disagree, and the site says where."
-  cites: [friedman-1987, finkelstein-silberman-2001, kitchen-2003]
+  cites: ["friedman-1987|pp. 22–28", finkelstein-silberman-2001, kitchen-2003]

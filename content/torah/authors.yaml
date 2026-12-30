@@ -7,10 +7,10 @@ writers:
     name: The LORD’s writer
     sign: "Calls God by his personal name from the start. It is spelled YHWH in Hebrew, and English Bibles print it as “the LORD.” Here God is close to people. He walks in the garden and is sorry that he made human beings."
     where: "Adam and Eve in the garden, one half of the flood story, and many stories about Abraham and Jacob."
-    who: "Unknown. Many of the stories are set in the south, around Hebron, so scholars often guess a writer in the kingdom of Judah. The letter J comes from the German spelling of the name, Jahwe."
+    who: "Unknown. Many of the stories are set in the south, around Hebron, so scholars often guess a writer in the kingdom of Judah. The letter J comes from the German spelling of the name, Jahwe. The American scholar Richard Friedman thinks that this writer may have been a woman, because these stories pay close attention to women. He says that it is only a possibility."
     when: "Much disputed. Guesses run from about 950 to 500 BCE."
     sure: "Debated. Most scholars agree that these stories did not come from the priests. Many doubt that one person wrote them all."
-    cites: ["gen|Gen 3:8", "gen|Gen 6:5-8", friedman-1987]
+    cites: ["gen|Gen 3:8", "gen|Gen 6:5-8", "friedman-1987|pp. 61–67", "friedman-1987|pp. 85–88"]
   - id: elohim
     letter: E
     name: The second storyteller
@@ -19,25 +19,25 @@ writers:
     who: "Unknown. Often thought to come from the northern kingdom of Israel. The American scholar Richard Friedman suggests priests from Shiloh, an old holy place in the north."
     when: "If this writer existed, perhaps about 850 to 720 BCE."
     sure: "The weakest case of the four. Many scholars today doubt that there was a separate book by this writer."
-    cites: ["gen|Gen 20:3-6", "gen|Gen 22:1-12", friedman-1987, van-seters-2015]
+    cites: ["gen|Gen 20:3-6", "gen|Gen 22:1-12", "friedman-1987|pp. 70–76", van-seters-2015]
   - id: priests
     letter: P
     name: The priests
     sign: "Likes order: dates, ages, measurements, family lists and exact rules. God is mighty and far away. He speaks, and it happens."
     where: "The seven days of creation, the other half of the flood story, the plans for the holy tent, and most of Leviticus."
     who: "Priests, or people close to them, probably from Jerusalem. There may have been several, over a long time."
-    when: "Usually put at about 600 to 400 BCE, around the exile in Babylon and after it. Some scholars say earlier."
+    when: "Usually put at about 600 to 400 BCE, around the exile in Babylon and after it. Some scholars say earlier. Friedman argues for about 700 BCE, under King Hezekiah of Judah. That would make the priests older than the writer of Deuteronomy."
     sure: "Widely accepted. This is the writing that scholars find easiest to pick out."
-    cites: ["gen|Gen 1:1-5", "gen|Gen 6:14-16", "lev|Lev 1:1-9", schmid-2021]
+    cites: ["gen|Gen 1:1-5", "gen|Gen 6:14-16", "lev|Lev 1:1-9", schmid-2021, "friedman-1987|pp. 161–173", "friedman-1987|pp. 210–214"]
   - id: deuteronomy
     letter: D
     name: The writer of Deuteronomy
     sign: "Writes long speeches in which Moses tells the people to love God, remember, and obey. Sacrifices may be offered at one place only."
     where: "Almost all of Deuteronomy, the fifth book, and hardly anything before it."
-    who: "Unknown. Perhaps scribes or priests at the court in Jerusalem. The second book of Kings says that a lost scroll of the law was found in the Temple in 622 BCE, under King Josiah. Many scholars think it was an early form of this book. Friedman suggests that the prophet Jeremiah, or his scribe Baruch, gave the book its final form."
+    who: "Unknown. Perhaps scribes or priests at the court in Jerusalem. The second book of Kings says that a lost scroll of the law was found in the Temple in 622 BCE, under King Josiah. Many scholars think it was an early form of this book. Friedman thinks that one man gave the book its form: Baruch, the scribe of the prophet Jeremiah, who worked from Jeremiah’s ideas. Scholars more often speak of a group of writers."
     when: "The main part is usually put at about 700 to 600 BCE. More was added later."
     sure: "Widely accepted as a separate work, though probably not by one person."
-    cites: ["deut|Deut 6:4-9", "deut|Deut 12:13-14", "2kgs|2 Kgs 22:8-13", friedman-1987]
+    cites: ["deut|Deut 6:4-9", "deut|Deut 12:13-14", "2kgs|2 Kgs 22:8-13", "friedman-1987|pp. 101–102", "friedman-1987|pp. 145–147"]
   - id: holiness
     letter: H
     name: The holiness writer
@@ -59,10 +59,10 @@ writers:
     name: The editors
     sign: "Somebody joined all of this into one work. They often kept two versions of a story and did not choose between them."
     where: "You can see their work where two versions meet, as in the flood story."
-    who: "Unknown, and probably more than one. Friedman suggests Ezra, a priest who brought a book of the law from Babylon to Jerusalem."
+    who: "Unknown, and probably more than one. Friedman thinks that it was probably Ezra, a priest who brought a book of the law from Babylon to Jerusalem in the 400s BCE. He says that this cannot be proven."
     when: "Many scholars say about 450 to 350 BCE, when Persia ruled the land."
     sure: "Everyone who finds several writers agrees that somebody joined them. How it was done is debated."
-    cites: ["ezra|Ezra 7:6", "neh|Neh 8:1-3", friedman-1987]
+    cites: ["ezra|Ezra 7:6", "neh|Neh 8:1-3", "friedman-1987|pp. 223–225"]
 name:
   - text: "Not by itself. In the first writer’s stories, people use the name YHWH, “the LORD,” from the earliest times. The priests’ account does not. There God tells Moses that Abraham, Isaac and Jacob did not know him by that name."
     cites: ["gen|Gen 4:26", "exod|Exod 6:2-3"]
@@ -97,7 +97,7 @@ examples:
   - title: Joseph is sold
     writers: [lord, elohim]
     text: "Joseph’s brothers throw him into a pit. In some verses Judah has the idea to sell him, and the buyers are Ishmaelites. In others Reuben wants to save him, and traders from Midian take him. Many scholars see two versions here. Others read it as one story."
-    cites: ["gen|Gen 37:21-22", "gen|Gen 37:25-28", "gen|Gen 37:36"]
+    cites: ["gen|Gen 37:21-22", "gen|Gen 37:25-28", "gen|Gen 37:36", "friedman-1987|pp. 61–67"]
   - title: Israel crosses the sea
     story: out-of-egypt
     writers: [lord, priests]
@@ -111,8 +111,8 @@ views:
     text: "Muslims believe that God gave Moses a holy book called the Tawrat. Many Muslim scholars have taught that the Torah we have today is not exactly that book, because people changed its words or its meaning."
     cites: ["quran|Q 5:44", "quran|Q 2:75"]
   - title: "Four books were joined together"
-    text: "This view became famous through Julius Wellhausen, a German scholar, in 1878. It says that J, E, D and P were each a complete work once, and that editors joined them. Some scholars still defend it, among them Richard Friedman and Joel Baden in the United States."
-    cites: [wellhausen-1885, friedman-1987, baden-2012]
+    text: "This view became famous through Julius Wellhausen, a German scholar, in 1878. It says that J, E, D and P were each a complete work once, and that editors joined them. Some scholars still defend it, among them Richard Friedman and Joel Baden in the United States. Friedman changes one part of it. He dates the priests’ writing before Deuteronomy, where Wellhausen put it last."
+    cites: [wellhausen-1885, "friedman-1987|pp. 22–28", "friedman-1987|p. 11", "friedman-1987|pp. 161–173", baden-2012]
   - title: "It grew piece by piece"
     text: "Many scholars, above all in Europe, now see only two large parts that are clear: the priests’ writing and Deuteronomy. The rest, they say, began as separate groups of stories. One was about Abraham’s family, and another was about Moses. Writers joined them and added to them over centuries."
     cites: [schmid-2021]

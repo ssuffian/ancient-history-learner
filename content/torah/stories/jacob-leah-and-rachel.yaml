@@ -30,11 +30,11 @@ written:
   label: Probably between about 900 and 400 BCE
   short: "Most scholars think that these chapters join several older tellings. The prophet Hosea, in the 700s BCE, already knew some of them. He tells how Jacob held his brother’s heel at birth, how he wrestled, and how he worked for a wife."
   settings:
-    - { voice: scholars, title: "In the northern kingdom (about 900–720 BCE)", text: "Bethel, Peniel and Shechem were all towns of the northern kingdom, which called itself Israel. A story in which Jacob names these places, and gets that very name, would have been their own story.", cites: ["1kgs|1 Kgs 12:25-29", "hosea|Hos 12:3-4", friedman-1987] }
+    - { voice: scholars, title: "In the northern kingdom (about 900–720 BCE)", text: "Bethel, Peniel and Shechem were all towns of the northern kingdom, which called itself Israel. A story in which Jacob names these places, and gets that very name, would have been their own story.", cites: ["1kgs|1 Kgs 12:25-29", "hosea|Hos 12:3-4", "friedman-1987|pp. 61–67"] }
     - { voice: scholars, title: "After the exile (after about 539 BCE)", text: "Jews were coming home from exile in Babylon, to a land with foreign neighbors all around. A story of a man who comes home after twenty years, with a new name and the same God, would have spoken to them.", cites: [schmid-2021, "gen|Gen 35:9-15"] }
     - { voice: jewish, title: "With Moses (about 1300 BCE)", text: "In Jewish tradition Moses wrote it, as he wrote all of Genesis.", cites: ["talmud-bavli|Bava Batra 14b"] }
   clues:
-    - { title: He gets the new name twice, text: "The wrestler names him Israel at the Jabbok River. Three chapters later God names him Israel at Bethel, as if for the first time. Many scholars see two tellings, side by side. The second sounds like the priests who wrote other parts of the Torah.", cites: ["gen|Gen 32:27-28", "gen|Gen 35:9-10", friedman-1987] }
+    - { title: He gets the new name twice, text: "The wrestler names him Israel at the Jabbok River. Three chapters later God names him Israel at Bethel, as if for the first time. Many scholars see two tellings, side by side. The second sounds like the priests who wrote other parts of the Torah.", cites: ["gen|Gen 32:27-28", "gen|Gen 35:9-10", "friedman-1987|pp. 22–28", "friedman-1987|pp. 246–249"] }
     - { title: Joseph’s name is explained twice, text: "Rachel says that God has taken away her shame, and in the next line that the LORD should add another son. Both play on the sound of Joseph (יוֹסֵף, Yosef). One line says “God” and the other “the LORD.”", cites: ["gen|Gen 30:23-24"] }
     - { title: Hosea tells it differently, text: "In Hosea’s poem the one he fights is an angel, and there is weeping in it. Genesis has a man, and no tears. So more than one version was known.", cites: ["hosea|Hos 12:3-4", "gen|Gen 32:24-30"] }
   caution: "Hosea shows that parts of the story were known by the 700s BCE. He does not show that these chapters were already written as we have them."
@@ -50,7 +50,7 @@ timeline:
   written:
     - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote down the family’s history with the rest of the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
     - { title: "Hosea knows the story", from: -755, to: -722, when: "About 750–720 BCE", voice: torah, text: "The prophet Hosea reminds his listeners how Jacob fought an angel, fled to Aram, and kept sheep for a wife.", cites: ["hosea|Hos 12:3-4", "hosea|Hos 12:12"] }
-    - { title: "The tellings are joined", from: -700, to: -400, when: "Between about 700 and 400 BCE", voice: scholars, guess: true, text: "The older stories are put together, and lines like those of the priests are added. Scholars disagree about the order and the dates.", cites: [friedman-1987, schmid-2021] }
+    - { title: "The tellings are joined", from: -700, to: -400, when: "Between about 700 and 400 BCE", voice: scholars, guess: true, text: "The older stories are put together, and lines like those of the priests are added. Scholars disagree about the order and the dates.", cites: ["friedman-1987|pp. 85–88", "friedman-1987|pp. 225–231", schmid-2021] }
 cast:
   - id: neighbors
     voice: neighbors
@@ -673,7 +673,7 @@ retellings:
     title: How twelve tribes became brothers
     same: "Scholars work with the same seven chapters."
     different: "They see stories from several places, joined together. Bethel, Peniel, Shechem and a northern grave for Rachel point to the northern kingdom. The two namings of Israel point to two writers. Nobody can show that the family existed, or that it did not."
-    cites: [friedman-1987, finkelstein-silberman-2001, "gen|Gen 32:27-28", "gen|Gen 35:9-10"]
+    cites: ["friedman-1987|pp. 61–67", finkelstein-silberman-2001, "gen|Gen 32:27-28", "gen|Gen 35:9-10"]
 remember:
   - "Jacob, who fooled his father in the dark, is fooled in the dark himself: he marries Leah before Rachel."
   - "The twelve tribes trace themselves to four mothers. Bilhah and Zilpah were given no choice."

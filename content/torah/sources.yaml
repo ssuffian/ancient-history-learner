@@ -882,6 +882,11 @@ about:
     about: "Lectures by Gershom Scholem, who taught at the Hebrew University of Jerusalem and began the modern study of Jewish mysticism. Two of them are about the Zohar."
   patai-1967:
     about: "A book by Raphael Patai, a scholar of Jewish folklore born in Hungary. It argues that a female figure stayed beside God all through Jewish history."
+  # Fork B: stories
+  hiebert-2026:
+    about: "An interview with Theodore Hiebert, a professor of the Old Testament at McCormick Theological Seminary in Chicago, about his book on the Tower of Babel. A church in New York published it in 2026."
+  calvin-genesis:
+    about: "Notes on every chapter of Genesis by John Calvin, a leader of the Protestant churches in Geneva. He published them in Latin in 1554."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7334,3 +7339,65 @@ passages:
     lines:
       - { text: "A short treatise which was accounted by some of the Fathers as next to Holy Scripture. It was rediscovered in 1873 by Bryennios, Greek Orthodox metropolitan of Nicomedia …" }
       - { text: "On this ground therefore the Didache must be set either in the first century or else in some backwater of church life." }
+  # Fork B: stories
+  "bible-odyssey|The Tower of Babel":
+    note: "By Jan Christian Gertz, a professor of Old Testament at Heidelberg University in Germany. Scholars connect the tower with Etemenanki, the temple tower of Babylon. The usual reading is that the tower stands for human pride, but the story ends with the scattering of one people into many, which Israelites lived through in and after the exile. He thinks that it was probably written after the exile."
+    link: "https://www.bibleodyssey.org/articles/the-tower-of-babel/"
+  "hiebert-2026|on Babel":
+    note: "Hiebert says that the reading of pride and punishment has to be read into the story’s details. In the story the people want to keep their one culture after the flood, and God wants a new world with many cultures. For him it is “not about pride or divine punishment.”"
+    link: "https://trinitychurchnyc.org/stories-news/reclaiming-babel-diversity-and-gods-original-design"
+  "jewish-encyclopedia|Kenites":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). A short extract."
+    link: "https://jewishencyclopedia.com/articles/9279-kenites"
+    lines:
+      - { text: "According to the critical interpretation of the Biblical data, the Kenites were a clan settled on the southern border of Judah, originally more advanced in arts than the Hebrews, and from whom the latter learned much. … Their eponymous ancestor was Cain (Kain) …" }
+      - { text: "The Kenites, then, were a nomadic tribe, more advanced in the arts of life than Israel." }
+  "bible-odyssey|Mark of Cain":
+    note: "By Eva Mroczek, a scholar of early Jewish writing, then at Indiana University. Nothing in the Bible ties the mark to skin color. From the 1700s to the 1900s many people said that it was black skin. The idea was used to justify the slave trade, and some American churches used it to keep Black people apart and out of leadership."
+    link: "https://www.bibleodyssey.org/articles/mark-of-cain/"
+  "thetorah|The Edomites: A History of the People Behind Jacob’s Brother Esau":
+    note: "By Zachary Thomas, an archaeologist. Edom began among herders whom the Egyptians called Shasu, and grew into a kingdom that mined copper south of the Dead Sea. Assyrian lists name it among those who paid tribute. Its towns on the high ground east of the valley, such as Bozrah, were founded late, from about the 700s BCE."
+    link: "https://www.thetorah.com/article/the-edomites-a-history-of-the-people-behind-jacobs-brother-esau"
+  "thetorah|Did Israel Always Have Twelve Tribes?":
+    note: "By Andrew Tobolowsky, a scholar of religion at William & Mary in Virginia. The Song of Deborah, which many scholars call the oldest list of tribes, leaves out Judah, Simeon, Levi and Gad, and counts Gilead and Machir as tribes. He argues that the list of twelve was drawn up in Judah, after the northern kingdom fell."
+    link: "https://www.thetorah.com/article/did-israel-always-have-twelve-tribes"
+  "thetorah|Where Was Rachel Buried?":
+    note: "By Aaron Demsky, a professor emeritus of biblical history at Bar-Ilan University in Israel. The tomb shown today is near Bethlehem, in Judah. He argues that Genesis, read with 1 Samuel 10:2 and Jeremiah, points to a place farther north, in the land of Benjamin. He notes that other scholars think that several tribes had their own traditions about the tomb."
+    link: "https://www.thetorah.com/article/where-was-rachel-buried"
+  "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?":
+    note: "By Shirly Ben-Dor Evian, a scholar of ancient Egypt, then at the University of Lausanne in Switzerland. Scholars have dated the story’s Egyptian details anywhere from about 1550 BCE to after 664 BCE. Donald Redford found that many fit best after 1000 BCE, such as the name Potiphar. Since 1975 some have read it as a story for Jews living abroad, like Daniel and Esther, and she asks whether Jews in Egypt wrote it under the Persian kings."
+    link: "https://www.thetorah.com/article/was-the-joseph-story-written-in-egypt-during-the-persian-period"
+  "thetorah|We Were Slaves to the Hyksos in Egypt":
+    note: "By Joseph Weinstein, a researcher of ancient history. From about 1683 to 1535 BCE Egypt was divided. The Hyksos, foreign kings, ruled the Nile Delta from their capital, Avaris, and most people of the Delta were West Semitic, the wider group to which Israel belonged. King Ahmose from the south took Avaris and drove the Hyksos out."
+    link: "https://www.thetorah.com/article/we-were-slaves-to-the-hyksos-in-egypt"
+  "thetorah|Our Mummified Patriarchs: Jacob and Joseph":
+    note: "By Rachel P. Kreiter, a historian of Egyptian art. Genesis gives forty days for the embalming and seventy days of mourning. This fits Egyptian practice: about forty days to dry the body with salts, then about thirty days of oils and other treatment."
+    link: "https://www.thetorah.com/article/our-mummified-patriarchs-jacob-and-joseph"
+  "calvin-genesis|on Genesis 37":
+    edition: "Translation: John King, 1847–1850 (public domain). A short extract."
+    link: "https://www.ccel.org/ccel/calvin/calcom02.xv.i.html"
+    lines:
+      - { text: "Besides, in the person of Joseph, a lively image of Christ is presented, as will more fully appear from the context." }
+  "thetorah|Joseph and Asenath":
+    note: "By Patricia D. Ahearne-Kroll, a scholar of ancient Judaism. The story was written in Greek, and most scholars date it between about 100 BCE and 100 CE. Aseneth lives at the top of her father’s tower. An angel visits her and she eats from a miraculous honeycomb. The story explains how Joseph could marry her."
+    link: "https://www.thetorah.com/article/joseph-and-asenath"
+  "bible-odyssey|Joseph and His Clothing":
+    note: "By Victor H. Matthews, a professor of religious studies at Missouri State University. Joseph’s coat was a special cloak with long sleeves, and “coat of many colors” is a misreading."
+    link: "https://www.bibleodyssey.org/articles/joseph-and-his-clothing/"
+  "septuagint|Gen 37:3":
+    edition: "Translation: L. C. L. Brenton, 1851 (public domain), from the Codex Vaticanus, the oldest nearly complete Greek Bible."
+    link: "https://ebible.org/eng-Brenton/GEN37.htm"
+    lines:
+      - { n: "37:3", text: "And Jacob loved Joseph more than all his sons, because he was to him the son of old age; and he made for him a coat of many colours." }
+  "thetorah|The Significance of Hittite Treaties for Torah and Orthodox Judaism":
+    note: "By Yitzhaq Feder, a lecturer at the University of Haifa in Israel. In 1954 George Mendenhall compared the Bible’s covenants with the treaties of Hittite kings, which begin with the history between the two sides and end with blessings and curses. He took this as a sign that the covenant is old. Later scholars found closer links between Deuteronomy and Assyrian treaties of the 600s BCE."
+    link: "https://www.thetorah.com/article/significance-of-hittite-treaties-for-torah-judaism"
+  "thetorah|The Golden Calf: Bull-El Worship":
+    note: "By Rami Arav, an archaeologist at the University of Nebraska at Omaha. A small bronze bull was found at an open-air shrine of the 1100s BCE in the hills of Samaria, now called the Bull Site. He argues that the site was Israelite, and that northern Israel worshipped its God in the form of a bull."
+    link: "https://www.thetorah.com/article/the-golden-calf-bull-el-worship"
+  "thetorah|Reading the Golden Calves of Sinai and Northern Israel in Context":
+    note: "By Frederick E. Greenspahn, a scholar of Judaic studies at Florida Atlantic University. Israel’s temples may have shown only the animals on which God was thought to stand: cherubs in Jerusalem, calves at Dan and Bethel. The writers of Kings, who were from the south, did not allow the northern calves that excuse."
+    link: "https://www.thetorah.com/article/reading-the-golden-calves-of-sinai-and-northern-israel-in-context"
+  "thetorah|Nehushtan, the Copper Serpent: Its Origins and Fate":
+    note: "By Richard Lederman, who taught Bible and religion at Georgetown University. The Book of Kings implies that people honored a copper snake before King Hezekiah destroyed it. He reads the story in Numbers as a tale told to explain where that snake came from."
+    link: "https://www.thetorah.com/article/nehushtan-the-copper-serpent-its-origins-and-fate"

@@ -25,7 +25,7 @@ history:
   status: setting
   label: No outside evidence for the family
   text: "Nothing outside the Bible mentions Jacob, his wives or his sons. A people called Israel is another matter: an Egyptian king names them on a stone of about 1208 BCE. Many scholars think that the twelve tribes came first, and that the story of one father and twelve brothers explained how they belonged together."
-  cites: [finkelstein-silberman-2001, "merneptah-stele"]
+  cites: ["finkelstein-silberman-2001|chapter 1, on the three ancestors", "merneptah-stele"]
 written:
   label: Probably between about 900 and 400 BCE
   short: "Most scholars think that these chapters join several older tellings. The prophet Hosea, in the 700s BCE, already knew some of them. He tells how Jacob held his brother’s heel at birth, how he wrestled, and how he worked for a wife."
@@ -37,6 +37,7 @@ written:
     - { title: He gets the new name twice, text: "The wrestler names him Israel at the Jabbok River. Three chapters later God names him Israel at Bethel, as if for the first time. Many scholars see two tellings, side by side. The second sounds like the priests who wrote other parts of the Torah.", cites: ["gen|Gen 32:27-28", "gen|Gen 35:9-10", "friedman-1987|pp. 22–28", "friedman-1987|pp. 246–249"] }
     - { title: Joseph’s name is explained twice, text: "Rachel says that God has taken away her shame, and in the next line that the LORD should add another son. Both play on the sound of Joseph (יוֹסֵף, Yosef). One line says “God” and the other “the LORD.”", cites: ["gen|Gen 30:23-24"] }
     - { title: Hosea tells it differently, text: "In Hosea’s poem the one he fights is an angel, and there is weeping in it. Genesis has a man, and no tears. So more than one version was known.", cites: ["hosea|Hos 12:3-4", "gen|Gen 32:24-30"] }
+    - { title: The border with Laban, text: "Jacob and his uncle Laban, whom Genesis calls an Aramean, pile up stones as a border between them. The archaeologist Israel Finkelstein and the writer Neil Asher Silberman read this as the border between Israel and the Aramean kingdom of Damascus in the 800s and 700s BCE. No text names the Arameans before about 1100 BCE.", cites: ["gen|Gen 31:17-55", "finkelstein-silberman-2001|chapter 1, on the family tree of nations"] }
   caution: "Hosea shows that parts of the story were known by the 700s BCE. He does not show that these chapters were already written as we have them."
 meanwhile:
   - { who: Babylon, text: "King Hammurabi’s laws, from about 1750 BCE, have rules for things that happen in this story. They cover hired shepherds, a wife who gives her servant to her husband, and what the servant’s sons inherit.", cites: ["hammurabi-laws|144–147", "hammurabi-laws|170–171", "hammurabi-laws|261–267"] }
@@ -46,7 +47,7 @@ timeline:
   band: { from: -900, to: -400, label: Genesis 29–35 is probably being written }
   set:
     - { title: "The Bible’s own count", from: -1576, to: -1553, when: "About 1576–1553 BCE", voice: torah, text: "Years 2185 to 2208 on the traditional count, if the ages in Genesis are simply added up.", cites: ["gen|Gen 47:9", "gen|Gen 31:41"] }
-    - { title: "The world the stories picture", from: -2000, to: -1200, when: "Somewhere between 2000 and 1200 BCE", voice: scholars, guess: true, cites: [finkelstein-silberman-2001] }
+    - { title: "The world the stories picture", from: -2000, to: -1200, when: "Somewhere between 2000 and 1200 BCE", voice: scholars, guess: true, cites: ["finkelstein-silberman-2001|chapter 1, on camels and other late details"] }
   written:
     - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition Moses wrote down the family’s history with the rest of the Torah.", cites: ["talmud-bavli|Bava Batra 14b"] }
     - { title: "Hosea knows the story", from: -755, to: -722, when: "About 750–720 BCE", voice: torah, text: "The prophet Hosea reminds his listeners how Jacob fought an angel, fled to Aram, and kept sheep for a wife.", cites: ["hosea|Hos 12:3-4", "hosea|Hos 12:12"] }
@@ -646,7 +647,7 @@ debates:
     short: "The Bible says yes: each of Jacob’s twelve sons was the father of one tribe of Israel. Many scholars think that the tribes came first. Separate groups in the hills of Canaan slowly joined together. Then they told a story in which their founders were brothers, to say that they were now one people."
     sides:
       - { voice: jewish, teller: rabbis, title: "Yes", text: "Tradition takes the family as history. Leah and Rachel are still named in blessings as the two who built the house of Israel, in the words of the Book of Ruth.", cites: ["ruth|Ruth 4:11", "gen|Gen 35:22-26"] }
-      - { voice: scholars, teller: scholars, title: "The tribes came first", text: "Groups in the hills of Canaan joined together over time. Making their founders into brothers said that they were one people. The lists of tribes in the Bible do not all match, which fits this.", cites: [finkelstein-silberman-2001, "judg|Judg 5:14-18"] }
+      - { voice: scholars, teller: scholars, title: "The tribes came first", text: "Groups in the hills of Canaan joined together over time. Making their founders into brothers said that they were one people. The lists of tribes in the Bible do not all match, which fits this.", cites: ["finkelstein-silberman-2001|chapter 1, on the three ancestors", "judg|Judg 5:14-18"] }
 retellings:
   - voice: jewish
     title: The mothers’ story
@@ -673,7 +674,7 @@ retellings:
     title: How twelve tribes became brothers
     same: "Scholars work with the same seven chapters."
     different: "They see stories from several places, joined together. Bethel, Peniel, Shechem and a northern grave for Rachel point to the northern kingdom. The two namings of Israel point to two writers. Nobody can show that the family existed, or that it did not."
-    cites: ["friedman-1987|pp. 61–67", finkelstein-silberman-2001, "gen|Gen 32:27-28", "gen|Gen 35:9-10"]
+    cites: ["friedman-1987|pp. 61–67", "finkelstein-silberman-2001|chapter 1, on the three ancestors", "gen|Gen 32:27-28", "gen|Gen 35:9-10"]
 remember:
   - "Jacob, who fooled his father in the dark, is fooled in the dark himself: he marries Leah before Rachel."
   - "The twelve tribes trace themselves to four mothers. Bilhah and Zilpah were given no choice."

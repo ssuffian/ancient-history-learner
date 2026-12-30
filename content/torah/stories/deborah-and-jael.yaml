@@ -33,7 +33,7 @@ written:
   short: "The Bible has this story twice. Chapter 4 tells it in prose. Chapter 5 is a poem, the Song of Deborah, and many scholars think it is one of the oldest things in the whole Bible."
   settings:
     - { voice: scholars, title: "Among the tribes (about 1150–1050 BCE)", text: "The poem calls the tribes by name, praises those who came and shames those who stayed away. This would fit a time with no king, when nobody could order a tribe to fight.", cites: [cross-1973, "judg|Judg 5:14-18"] }
-    - { voice: scholars, title: "In a long history of Israel (about 700–550 BCE)", text: "Writers in Jerusalem joined old stories of local heroes into the Book of Judges. Each one follows a pattern: Israel does wrong, an enemy comes, the people cry out, and God sends someone.", cites: [finkelstein-silberman-2001, "judg|Judg 2:11-19"] }
+    - { voice: scholars, title: "In a long history of Israel (about 700–550 BCE)", text: "Writers in Jerusalem joined old stories of local heroes into the Book of Judges. Each one follows a pattern: Israel does wrong, an enemy comes, the people cry out, and God sends someone.", cites: ["finkelstein-silberman-2001|chapter 4, on the Book of Judges", "judg|Judg 2:11-19"] }
     - { voice: jewish, title: "Samuel wrote the book", text: "In Jewish tradition the prophet Samuel wrote the Book of Judges. He lived at the very end of that time, and chose the first king.", cites: ["talmud-bavli|Bava Batra 14b"] }
   clues:
     - { title: The Hebrew is hard, old words, text: "The Hebrew of the poem is very difficult. Translators often say that they are guessing. Its short, repeating lines are like those of much older poems from Syria.", cites: [cross-1973] }
@@ -43,11 +43,11 @@ timeline:
   line: "A poem that may be more than three thousand years old, with a prose story in front of it."
   band: { from: -700, to: -550, label: Judges is probably being put together }
   set:
-    - { title: "The time of the judges", from: -1200, to: -1030, when: "About 1200–1030 BCE", voice: scholars, guess: true, text: "Israel is a group of tribes in the hills. The first king comes at the end of this time.", cites: [finkelstein-silberman-2001] }
+    - { title: "The time of the judges", from: -1200, to: -1030, when: "About 1200–1030 BCE", voice: scholars, guess: true, text: "Israel is a group of tribes in the hills. The first king comes at the end of this time.", cites: ["finkelstein-silberman-2001|chapter 4, on the hill villages"] }
   written:
     - { title: "The Song of Deborah", from: -1150, to: -1050, when: "Perhaps about 1100 BCE", voice: scholars, guess: true, text: "Many scholars think that the poem was sung long before anyone wrote the prose chapter.", cites: [cross-1973] }
     - { title: "Judges, by tradition", from: -1050, to: -1010, when: "About 1030 BCE", voice: jewish, guess: true, text: "The Talmud, the great collection of the rabbis’ teaching, says that Samuel wrote the book.", cites: ["talmud-bavli|Bava Batra 14b"] }
-    - { title: "The Book of Judges", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Stories of local heroes are joined into one book.", cites: [finkelstein-silberman-2001] }
+    - { title: "The Book of Judges", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Stories of local heroes are joined into one book.", cites: ["finkelstein-silberman-2001|chapter 4, on the Book of Judges"] }
 cast:
   - id: neighbors
     voice: neighbors

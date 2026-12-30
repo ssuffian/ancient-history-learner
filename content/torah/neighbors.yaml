@@ -8,7 +8,7 @@
     - { voice: torah, title: Kin to Canaan, text: "Genesis lists Egypt (Mizraim) as a grandson of Noah, through his son Ham, and a brother of Canaan. Hagar and Joseph’s wife are Egyptian. Israel is told not to hate Egyptians, “because you were a stranger in his land.”", cites: ["gen|Gen 10:6", "gen|Gen 16:1", "gen|Gen 41:45", "deut|Deut 23:7"] }
     - { voice: neighbors, title: Egypt mentions Israel once, text: "King Merneptah’s monument of about 1208 BCE claims that Israel is destroyed. It is the oldest known mention of Israel.", cites: [merneptah-stele] }
     - { voice: islamic, title: Pharaoh the tyrant, text: "In the Qur’an Pharaoh is the model of a ruler who sets himself up against God. His wife is a model of faith.", cites: ["quran|Q 28:4", "quran|Q 66:11"] }
-    - { voice: scholars, title: Ruler of Canaan, text: "For much of the period when the Exodus is usually placed, Egypt controlled Canaan through local kings and its own soldiers.", cites: [finkelstein-silberman-2001] }
+    - { voice: scholars, title: Ruler of Canaan, text: "For much of the period when the Exodus is usually placed, Egypt controlled Canaan through local kings and its own soldiers.", cites: ["finkelstein-silberman-2001|chapter 3, on Egyptian rule in Canaan"] }
 - id: canaanites
   name: Canaanites
   where: The land promised to Abraham
@@ -19,7 +19,7 @@
   says:
     - { voice: torah, title: Grandchildren of Noah, text: "They are traced to Canaan, son of Ham, whom Noah curses. Their land runs from Sidon to Gaza.", cites: ["gen|Gen 9:25", "gen|Gen 10:15-19"] }
     - { voice: neighbors, title: Their gods, text: "Tablets from Ugarit, on the coast to the north, tell stories of El, the father of the gods, and Baal, the god of storms.", cites: ["ugaritic-texts|KTU 1.4"] }
-    - { voice: scholars, title: Closer than the Torah suggests, text: "Early Israelite villages look very like Canaanite ones, and Hebrew is a Canaanite language. Many scholars think most early Israelites came from within Canaan.", cites: [finkelstein-silberman-2001, dever-2003] }
+    - { voice: scholars, title: Closer than the Torah suggests, text: "Early Israelite villages look very like Canaanite ones, and Hebrew is a Canaanite language. Many scholars think most early Israelites came from within Canaan.", cites: ["finkelstein-silberman-2001|chapter 4, on the hill villages", dever-2003] }
 - id: mesopotamians
   name: Peoples of Mesopotamia
   where: Between the Tigris and Euphrates, in modern Iraq and Syria
@@ -84,4 +84,4 @@
   entity: amalekites
   says:
     - { voice: torah, title: The lasting enemy, text: "Amalek is a grandson of Esau. His people attack Israel on the way to Sinai, and the Torah makes them the lasting example of an enemy.", cites: ["gen|Gen 36:12", "exod|Exod 17:8-16"] }
-    - { voice: scholars, title: No trace yet, text: "No find or inscription has been firmly linked to them.", cites: [finkelstein-silberman-2001] }
+    - { voice: scholars, title: No trace yet, text: "No find or inscription has been firmly linked to them.", cites: ["jewish-encyclopedia|Amalek", "wikipedia|Amalek"] }

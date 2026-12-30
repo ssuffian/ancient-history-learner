@@ -19,8 +19,8 @@ torahTime:
 history:
   status: debated
   label: If it happened, about 1020 BCE
-  text: "Nobody has found the Amalekites. No other ancient people mentions them, and no town or object is known to be theirs. In the Bible itself they are fighting again a few chapters later. Historians think that there may have been raids and wars in the south, but not the end of a whole people."
-  cites: [finkelstein-silberman-2001, "1sam|1 Sam 27:8", "1sam|1 Sam 30:1-2"]
+  text: "Nobody has found the Amalekites. No other ancient people mentions them, and no town or object is known to be theirs. In the Bible itself they are fighting again a few chapters later, so the story cannot mean the end of a whole people."
+  cites: ["jewish-encyclopedia|Amalek", "wikipedia|Amalek", "1sam|1 Sam 27:8", "1sam|1 Sam 30:1-2"]
   windows:
     - { label: About 1030 to 1000 BCE, text: "This is the usual guess for Saul’s reign. It is counted back from later kings whose dates are better known.", cites: [finkelstein-silberman-2006, mccarter-1980] }
 written:
@@ -39,7 +39,7 @@ timeline:
   line: "The war is set about 1020 BCE. About 180 years later a neighboring king described the same kind of killing. The story was put into its present form later still."
   band: { from: -700, to: -550, label: 1 Samuel is probably being put together }
   set:
-    - { title: "Saul’s war on the Amalekites", from: -1030, to: -1005, when: "About 1020 BCE", voice: scholars, guess: true, text: "The story is set in Saul’s reign. His years are a guess, and nobody outside the Bible mentions the war.", cites: [mccarter-1980, finkelstein-silberman-2001] }
+    - { title: "Saul’s war on the Amalekites", from: -1030, to: -1005, when: "About 1020 BCE", voice: scholars, guess: true, text: "The story is set in Saul’s reign. His years are a guess, and nobody outside the Bible mentions the war.", cites: [mccarter-1980, "jewish-encyclopedia|Amalek", "wikipedia|Amalek"] }
   written:
     - { title: "Samuel, by tradition", from: -1030, to: -1000, when: "About 1000 BCE", voice: jewish, text: "The Talmud, the great collection of the rabbis’ teaching, names Samuel as the writer.", cites: ["talmud-bavli|Bava Batra 14b"] }
     - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Samuel, Saul and David are joined into one long history.", cites: [mccarter-1980] }

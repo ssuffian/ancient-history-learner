@@ -36,14 +36,14 @@ timeline:
     - { title: "David dies and Solomon is king", from: -975, to: -965, when: "About 970 BCE", voice: scholars, guess: true, text: "The year is worked out from the lengths of later kings’ reigns.", cites: [kings-chart] }
   written:
     - { title: "Kings, by tradition", from: -600, to: -570, when: "About 600–570 BCE", voice: jewish, guess: true, text: "The Talmud, the great collection of the rabbis’ teaching, says that the prophet Jeremiah wrote this book.", cites: ["talmud-bavli|Bava Batra 15a:2"] }
-    - { title: "The books of Kings", from: -620, to: -550, when: "Between about 620 and 550 BCE", voice: scholars, guess: true, text: "Writers in Judah join older stories and lists into one history of the kings.", cites: [finkelstein-silberman-2001, "2kgs|2 Kgs 25:27-30"] }
+    - { title: "The books of Kings", from: -620, to: -550, when: "Between about 620 and 550 BCE", voice: scholars, guess: true, text: "Writers in Judah join older stories and lists into one history of the kings.", cites: ["finkelstein-silberman-2001|introduction, on when the history books were written", "2kgs|2 Kgs 25:27-30"] }
     - { title: "Chronicles tells it again", from: -400, to: -300, when: "About the 4th century BCE", voice: torah, text: "In this book David names Solomon in public, and all his other sons agree.", cites: ["1chr|1 Chr 28:5", "1chr|1 Chr 29:22-24"] }
 written:
   label: Probably between about 620 and 550 BCE
   short: "First Kings is one part of a long history of Israel’s kings. The people who put it together used older stories, and this one may be among the oldest. They kept details that do not make Solomon look good."
   settings:
     - { voice: scholars, title: "At Solomon’s own court (900s BCE)", text: "Many scholars think that a first version was written to answer an accusation: Solomon had taken a throne that was not his, and killed the people in his way. The story explains each death.", cites: [mccarter-1984, knapp-2020] }
-    - { voice: scholars, title: "After Jerusalem was lost (after 586 BCE)", text: "The army of Babylon had destroyed the city, and the last king was a prisoner. People looked back at their kings from the first to the last, and asked what had gone wrong.", cites: ["2kgs|2 Kgs 25:27-30", finkelstein-silberman-2001] }
+    - { voice: scholars, title: "After Jerusalem was lost (after 586 BCE)", text: "The army of Babylon had destroyed the city, and the last king was a prisoner. People looked back at their kings from the first to the last, and asked what had gone wrong.", cites: ["2kgs|2 Kgs 25:27-30", "finkelstein-silberman-2001|chapter 12, on the exile and the last editing"] }
     - { voice: jewish, title: "Jeremiah wrote it (about 600 BCE)", text: "In Jewish tradition the author of Kings is Jeremiah, a prophet who lived through the fall of Jerusalem and had warned the last kings.", cites: ["talmud-bavli|Bava Batra 15a:2"] }
   clues:
     - { title: It goes on where Samuel stops, text: "These two chapters finish the story of David that the books of Samuel tell. Joab, Shimei and Barzillai, three men named here, all come from there. Chapter three then begins a new subject.", cites: ["2sam|2 Sam 16:5-8", "2sam|2 Sam 17:27-29", "1kgs|1 Kgs 2:5-9"] }

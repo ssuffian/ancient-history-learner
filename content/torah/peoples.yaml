@@ -109,9 +109,9 @@
   see: [Philistines, Goliath, Samson and Delilah, Dagon, Ark of the covenant, Gath, Beelzebub]
 - id: israelites
   parts:
-    - { title: Villages in the hills, text: "About 1200 BCE hundreds of small villages appear in the hill country. The houses are plain and much alike. People grew grain and olives and kept sheep and goats. Pig bones are rare. There are no palaces.", cites: [dever-2003, finkelstein-silberman-2001] }
+    - { title: Villages in the hills, text: "About 1200 BCE hundreds of small villages appear in the hill country. The houses are plain and much alike. People grew grain and olives and kept sheep and goats. Pig bones are rare. There are no palaces.", cites: [dever-2003, "finkelstein-silberman-2001|chapter 4, on the hill villages"] }
     - { title: In the Bible, text: "Twelve tribes trace themselves to the twelve sons of Jacob, who is also called Israel. Before there is a king, leaders called judges rise up in times of danger. The Book of Judges ends by saying that everyone did what was right in his own eyes.", cites: ["gen|Gen 35:22-26", "judg|Judg 2:16", "judg|Judg 21:25"] }
-    - { title: Where did they come from?, text: "The Bible tells of an escape from Egypt and a conquest. Many scholars see mostly local people who settled in the hills, perhaps joined by a smaller group with a memory of Egypt. The question is still open.", cites: [dever-2003, finkelstein-silberman-2001] }
+    - { title: Where did they come from?, text: "The Bible tells of an escape from Egypt and a conquest. Many scholars see mostly local people who settled in the hills, perhaps joined by a smaller group with a memory of Egypt. The question is still open.", cites: [dever-2003, "finkelstein-silberman-2001|chapter 4, on the hill villages"] }
   see: [The Exodus, Joshua, Deborah, Gideon’s three hundred, Samson and Delilah, The Merneptah Stele, Shiloh]
 - id: israel
   parts:
@@ -121,7 +121,7 @@
   see: [King David, Solomon, The kingdom splits, Jeroboam, Elijah, Naboth’s vineyard, The ten lost tribes, Samaria]
 - id: judah
   parts:
-    - { title: A small kingdom in the hills, text: "Judah was smaller and poorer than Israel, and at first Jerusalem was not large. After Israel fell the city grew many times over. King Hezekiah’s workers cut a water tunnel through the rock under it, which you can still walk through.", cites: [finkelstein-silberman-2001, "2kgs|2 Kgs 20:20", "siloam-inscription|the meeting of the diggers"] }
+    - { title: A small kingdom in the hills, text: "Judah was smaller and poorer than Israel, and at first Jerusalem was not large. After Assyria destroyed Israel in about 720 BCE, the city grew within a generation from about 1,000 people to about 15,000, by one estimate. King Hezekiah’s workers cut a water tunnel through the rock under it, which you can still walk through.", cites: ["finkelstein-silberman-2001|chapter 9, on the sudden growth of Jerusalem", "2kgs|2 Kgs 20:20", "siloam-inscription|the meeting of the diggers"] }
     - { title: In the Bible, text: "One family rules from David to the end, for about four hundred years. Under King Josiah a “book of the law” is found in the Temple, and he changes the way people worship. Many scholars think that it was a form of Deuteronomy.", cites: ["2kgs|2 Kgs 22:8-13", "2kgs|2 Kgs 23:1-3"] }
     - { title: What became of them, text: "In 586 BCE Babylon burned the city and the Temple. The exiles kept their stories and their God without a king or a land. That is how the people of Judah became the Jews.", cites: ["2kgs|2 Kgs 25:8-11", wikipedia|Kingdom of Judah] }
   see: [King David, Hezekiah, Josiah, King Josiah finds a book, Jeremiah, Temple, Exile, Jerusalem]

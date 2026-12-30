@@ -25,7 +25,7 @@ history:
   status: setting
   label: No Egyptian record of Joseph
   text: "No Egyptian text or tomb names Joseph. People from Canaan did live in Egypt, as slaves and as officials, and for about a century some of them ruled the north. So the setting is real. Some scholars see old memories in the story, while others think that a gifted Jewish writer made it up much later."
-  cites: [kitchen-2003, hoffmeier-1996, finkelstein-silberman-2001, "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"]
+  cites: [kitchen-2003, hoffmeier-1996, "finkelstein-silberman-2001|chapter 2, on Canaanites in Egypt and the Hyksos", "finkelstein-silberman-2001|chapter 2, on the clues to the 600s BCE", "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"]
 written:
   label: Probably between about 900 and 400 BCE
   short: "It is the longest single story in Genesis, and reads almost like a short novel. Scholars argue about whether one person wrote it, or whether two older versions were joined."
@@ -464,7 +464,7 @@ scenes:
           telling:
             - "Josephus, a Jewish historian of the first century CE, already said that the Hyksos were his own ancestors. He quoted Manetho, an Egyptian priest who had written a history of his country in Greek. Josephus wanted to prove that the Jews were an old people."
             - "Few scholars accept this today. The Hyksos were kings who were thrown out, not slaves who escaped. But some think that Egypt’s memory of them, and Canaan’s, helped to shape the stories of Joseph and of Moses."
-          cites: ["gen|Gen 46:34", "against-apion|1.14", finkelstein-silberman-2001]
+          cites: ["gen|Gen 46:34", "against-apion|1.14", "finkelstein-silberman-2001|chapter 2, on Canaanites in Egypt and the Hyksos"]
       - voice: christian
         teller: christian
         title: Seventy or seventy-five?
@@ -495,7 +495,7 @@ scenes:
         title: What would count as evidence?
         theory: Weighing what we have
         text: "Nothing found in Egypt names Joseph. That proves little, since most records are lost, and the Bible does not say which Pharaoh it was. What we do have is a setting. There were slaves from Canaan, foreigners in high office, and shepherds let in at the border. Some scholars say that this is old knowledge. Others answer that all of it was still true centuries later."
-        cites: [hoffmeier-1996, kitchen-2003, finkelstein-silberman-2001]
+        cites: [hoffmeier-1996, kitchen-2003, "finkelstein-silberman-2001|chapter 2, on the clues to the 600s BCE"]
         matters: "“It could have happened” is not the same as “it happened.” Careful scholars on both sides say so."
     brief:
       - { teller: early-jewish, text: "In Jubilees, a Jewish retelling from about 150 BCE, the Nile floods again as soon as the seven years end. Before he dies, Jacob gives all his books and those of his fathers to his son Levi, to keep for his children.", cites: ["jubilees|45:8-12", "jubilees|45:16"] }
@@ -613,7 +613,7 @@ debates:
     short: "Nobody has found any sign of him outside the Bible and later books. No Egyptian text names a Hebrew called Joseph who ruled under a pharaoh. Some experts on Egypt say that the details of the story are true to life there. Others think that it was made up many centuries later. For Muslims, the Qur’an says that it truly happened."
     sides:
       - { voice: scholars, teller: scholars, title: "There may well have been", text: "The price, the slaves with foreign names and the life at court fit the earlier centuries, say Kenneth Kitchen and James Hoffmeier, who study ancient Egypt.", cites: [kitchen-2003, hoffmeier-1996] }
-      - { voice: scholars, teller: scholars, title: "It is a story, and a late one", text: "The names look later than 1000 BCE. The plot is like other tales of a clever Jew at a foreign court.", cites: [finkelstein-silberman-2001, "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"] }
+      - { voice: scholars, teller: scholars, title: "It is a story, and a late one", text: "The Egyptian names in it were most common in the 600s and 500s BCE. The plot is like other tales of a clever Jew at a foreign court.", cites: ["finkelstein-silberman-2001|chapter 2, on the clues to the 600s BCE", "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"] }
       - { voice: islamic, teller: quran, title: "It happened as God told it", text: "“It is no invented story,” says the Qur’an, but a confirmation of what came before it.", cites: ["quran|Q 12:111"] }
   - question: "Was Joseph right to test his brothers?"
     short: "Jewish teachers have mostly defended him, though his family suffered for it. Joseph’s brothers had sold him as a slave. Years later they come to Egypt for food, and he hides who he is and accuses them of crimes. Many say that he needed to see if they had changed. The rabbi Nachmanides said that he was bringing about his early dreams, in which his family bowed down to him, because he believed that they came from God."
@@ -646,7 +646,7 @@ retellings:
     title: A masterpiece that may be two stories
     same: "Scholars admire it as much as anyone."
     different: "They ask if chapter 37 is two versions in one, and why Egypt’s kings have no names. Some hear the two kingdoms in it, Joseph for the north and Judah for the south. Others hear Jews making a life in a foreign land."
-    cites: ["friedman-1987|pp. 61–67", finkelstein-silberman-2001, "gen|Gen 37:21-36"]
+    cites: ["friedman-1987|pp. 61–67", "finkelstein-silberman-2001|chapter 2, on the clues to the 600s BCE", "gen|Gen 37:21-36"]
 remember:
   - "Joseph’s brothers sell him, and years later he saves them from famine and forgives them."
   - "The Qur’an tells his story whole, in one chapter, and calls it the best of narratives."

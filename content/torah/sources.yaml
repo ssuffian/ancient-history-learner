@@ -857,6 +857,23 @@ about:
     about: "Short articles on the Bible by university scholars, published free by the Society of Biblical Literature. Each one is signed."
   livius:
     about: "A free website on the ancient world by Jona Lendering, a Dutch historian. It has articles, and translations of many ancient texts."
+  # Fork C: peoples
+  pact-of-umar:
+    about: "A list of promises that Christians under early Muslim rule are said to have made to the caliph Umar, in return for safety. Later Muslim rulers used it as a model."
+  edict-of-milan:
+    about: "A letter of 313 CE from the Roman emperors Constantine and Licinius, which let Christians and everyone else worship as they chose. A Christian writer of the time, Lactantius, copied it out."
+  theodosian-code:
+    about: "A collection of the laws of the Christian emperors of Rome. Its sixteenth book holds the laws about religion."
+  plutarch-antony:
+    about: "The life of Mark Antony, the Roman general who loved Cleopatra, by the Greek writer Plutarch, about 100 CE."
+  schwartz-2010:
+    about: "A study of the burned bones of children from the urn field at Carthage, in Tunisia, by Jeffrey Schwartz and three others. It is free to read."
+  feldman-2019:
+    about: "A study of DNA from ten people buried at Ashkelon, a Philistine city, by Michal Feldman and others. It came out in the journal Science Advances in 2019 and is free to read."
+  tacitus-annals:
+    about: "A history of Rome under its first emperors, by the Roman senator Tacitus, written about 116 CE."
+  plutarch-pompey:
+    about: "The life of Pompey, the Roman general who took Jerusalem in 63 BCE, by the Greek writer Plutarch, about 100 CE."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7199,3 +7216,171 @@ passages:
   "wikipedia|Ki Tavo":
     note: "Reports wide agreement among scholars that the treaties of the Assyrian king Esarhaddon influenced these curses."
     link: "https://en.wikipedia.org/wiki/Ki_Tavo"
+  # Fork C: peoples
+  "josephus-antiquities|10.9.7":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "10.9.7", text: "[…] on the fifth year after the destruction of Jerusalem, which was the twenty-third of the reign of Nebuchadnezzar, he made an expedition against Celesyria; and when he had possessed himself of it, he made war against the Ammonites and Moabites; and when he had brought all these nations under subjection […]" }
+  "josephus-antiquities|14.1.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "14.1.3", text: "But there was a certain friend of Hyrcanus, an Idumean, called Antipater, who was very rich, and in his nature an active and a seditious man; who was at enmity with Aristobulus, and had differences with him on account of his good-will to Hyrcanus." }
+  "josephus-antiquities|18.5.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "18.5.1", text: "Herod the tetrarch had, married the daughter of Aretas, and had lived with her a great while; but when he was once at Rome, he lodged with Herod, who was his brother indeed, but not by the same mother; for this Herod was the son of the high priest Sireoh’s daughter. However, he fell in love with Herodias, this last Herod’s wife, who was the daughter of Aristobulus their brother, and the sister of Agrippa the Great. This man ventured to talk to her about a marriage between them; which address, when she admitted, an agreement was made for her to change her habitation, and come to him as soon as he should return from Rome: one article of this marriage also was this, that he should divorce Aretas’s daughter." }
+      - { text: "So Aretas made this the first occasion of his enmity between him and Herod, who had also some quarrel with him about their limits at the country of Gamalitis. So they raised armies on both sides, and prepared for war, and sent their generals to fight instead of themselves; and when they had joined battle, all Herod’s army was destroyed" }
+  "josephus-wars|1.8.9":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { n: "1.8.9", text: "[…] Now this Antipater married a wife of an eminent family among the Arabisus, whose name was Cypros, and had four sons born to him by her, Phasaelus and Herod, who was afterwards king, and, besides these, Joseph and Pheroras; and he had a daughter whose name was Salome." }
+  "josephus-wars|4.4.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { n: "4.4.2", text: "[…] so a multitude was suddenly got together, sooner indeed than the time appointed in the proclamation, and every body caught up their arms, in order to maintain the liberty of their metropolis; and twenty thousand of them were put into battle-array, and came to Jerusalem, under four commanders, John, and Jacob the son of Sosas; and besides these were Simon, the son of Cathlas, and Phineas, the son of Clusothus." }
+  "herodotus|1.53":
+    edition: "Translation: G. C. Macaulay, 1890 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2707"
+    lines:
+      - { n: "1.53", text: "[…] the answers of both the Oracles agreed in one, declaring to Croesus that if he should march against the Persians he should destroy a great empire" }
+  "herodotus|1.91":
+    edition: "Translation: G. C. Macaulay, 1890 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2707"
+    lines:
+      - { n: "1.91", text: "[…] for Loxias told him beforehand that if he should march upon the Persians he should destroy a great empire: and he upon hearing this, if he wished to take counsel well, ought to have sent and asked further whether the god meant his own empire or that of Cyrus: but as he did not comprehend that which was uttered and did not ask again, let him pronounce himself to be the cause of that which followed." }
+  "herodotus|3.89":
+    edition: "Translation: G. C. Macaulay, 1890 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2707"
+    lines:
+      - { n: "3.89", text: "Having so done in Persia, he established twenty provinces, which the Persians themselves call satrapies; and having established the provinces and set over them rulers, he appointed tribute to come to him from them according to races […]" }
+  "herodotus|5.25":
+    edition: "Translation: G. C. Macaulay, 1890 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2456"
+    lines:
+      - { n: "5.25", text: "Thus said Dareios, and having appointed Artaphrenes his own brother and the son of his father to be governor of Sardis, he marched away to Susa taking with him Histiaios […]" }
+  "herodotus|5.52":
+    edition: "Translation: G. C. Macaulay, 1890 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2456"
+    lines:
+      - { n: "5.52", text: "As regards this road the truth is as follows.--Everywhere there are royal stages and excellent resting-places, and the whole road runs through country which is inhabited and safe." }
+  "herodotus|8.98":
+    edition: "Translation: G. C. Macaulay, 1890 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2456"
+    lines:
+      - { n: "8.98", text: "[…] Now there is nothing mortal which accomplishes a journey with more speed than these messengers, so skilfully has this been invented by the Persians: for they say that according to the number of days of which the entire journey consists, so many horses and men are set at intervals, each man and horse appointed for a day’s journey. These neither snow nor rain nor heat nor darkness of night prevents from accomplishing each one the task proposed to him, with the very utmost speed." }
+  "assyrian-records|§55":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States). A short extract."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { n: "§55", text: "I besieged and captured Samaria, carrying off 27,290 of the people who dwelt therein. 50 chariots I gathered from among them, I caused others to take their (the deported inhabitants’) portion, I set my officers over them and imposed upon them the tribute of the former king." }
+      - { text: "The tribute of Pir’u (Pharaoh), king of Egypt, Samsi, queen of Arabia, Ithamar, the Sabean,—gold, herbs of the mountain, horses and camels, I received." }
+  "assyrian-records|§80":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States). A short extract."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { n: "§80", text: "I plundered the city of Shinuhtu, Samirina (Samaria) and the whole land of Bit-Humria (Israel) […] I drove out Mita (Midas), king of the land of Muski." }
+  "assyrian-records|§809":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States). A short extract."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { n: "§809", text: "[…] I captured Susa, the great metropolis, the abode of their gods, the place of their (the gods’) revelation. At the command of Assur and Ishtar, I entered into its palaces and dwelt there amidst rejoicing. I opened his treasure-houses, wherein were heaped up the silver, gold, property and goods, which the former kings of Elam […] had gathered and laid up" }
+  "assyrian-records|§820":
+    edition: "Translation: Daniel David Luckenbill, Ancient Records of Assyria and Babylonia, volume 2, 1927 (public domain in the United States). A short extract."
+    link: "https://archive.org/details/ancient_records_assyria2"
+    lines:
+      - { n: "§820", text: "Then that Ammu-ladi, king of Kidri (Kedar), marched forth to attack the kings of Amurru whom Assur, Ishtar and the great gods had made subject to me." }
+  "jewish-encyclopedia|Edom, Idumea":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). By Richard Gottheil and M. Seligsohn. Short extracts."
+    link: "https://jewishencyclopedia.com/articles/5434-edom-idumea"
+    lines:
+      - { text: "After the conquest of Judah by the Babylonians, the Edomites were allowed to settle in southern Palestine. At the same time they were driven by the Nabatæans from Idumea. In southern Palestine they prospered for more than four centuries." }
+      - { text: "Immediately before the siege of Jerusalem 20,000 Idumeans, under the leadership of John, Simeon, Phinehas, and Jacob, appeared before Jerusalem to fight in behalf of the Zealots who were besieged in the Temple […] From this time the Idumeans ceased to be a separate people […]" }
+      - { text: "The name “Edom“ is used by the Talmudists for the Roman empire, and they applied to Rome every passage of the Bible referring to Edom or to Esau." }
+  "jewish-encyclopedia|Moab":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). By Joseph Jacobs and Louis H. Gray. Short extracts."
+    link: "https://jewishencyclopedia.com/articles/10898-moab"
+    lines:
+      - { text: "In the Nimrud clay inscription of Tiglath-pileser the Moabite king Salmanu is mentioned as tributary to Assyria." }
+      - { text: "[…] From this time Moab disappears as a nation […]" }
+  "jewish-encyclopedia|Academies in Babylonia":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). By Wilhelm Bacher. Short extracts."
+    link: "https://jewishencyclopedia.com/articles/710-academies-in-babylonia"
+    lines:
+      - { text: "The three centuries in the course of which the Babylonian Talmud was developed in the academies founded by Rab and Samuel were followed by five centuries during which it was zealously preserved, studied, expounded in the schools, and, through their influence, recognized by the whole diaspora." }
+      - { text: "Sura and Pumbedita were considered the only important seats of learning: their heads and sages were the undisputed authorities, whose decisions were sought from all sides and were accepted wherever Jewish communal life existed." }
+  "jewish-encyclopedia|Caphtor":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). By Emil G. Hirsch and W. Max Müller. Short extracts. Müller’s own study, listed below the article, puts Caphtor on the coast of Caria or Lycia, in the southwest of what is now Turkey."
+    link: "https://jewishencyclopedia.com/articles/4003-caphtor"
+    lines:
+      - { text: "Original country of the Philistines before their emigration into Palestine, whence their name […]" }
+      - { text: "The popular identification with Crete rests on Jer. xlvii. 4 […] and on the identification of the Cherethites with the Cretans […] which would, if correct, probably determine the original home of only a part of the Philistines, without necessarily identifying Caphtor itself." }
+  "jewish-encyclopedia|Tribes, Lost Ten":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). By Joseph Jacobs. A short extract. The article goes on to list the many peoples who have been called the lost tribes."
+    link: "https://jewishencyclopedia.com/articles/14506-tribes-lost-ten"
+    lines:
+      - { text: "According to the Bible, Tiglath-pileser or Shalmaneser, after the defeat of Israel, transported the majority of the inhabitants of the Northern Kingdom to Assyria, and placed them in Halah and Habor, on the stream of Gozan, and in the towns of Media." }
+  "jewish-encyclopedia|Exilarch, under the Parthians":
+    edition: "The Jewish Encyclopedia, 1901–1906 (public domain). By Richard Gottheil and Wilhelm Bacher. A short extract."
+    link: "https://jewishencyclopedia.com/articles/5937-exilarch"
+    lines:
+      - { text: "[…] a family that traced its descent from the royal Davidic house. The origin of this dignity is not known. The first historical documents referring to it date from the time when Babylon was part of the Parthian empire, and it was preserved uninterruptedly during the rule of the Sassanids, as well as for several centuries under the Arabs." }
+  "eusebius|4.6":
+    edition: "Translation: Arthur Cushman McGiffert, 1890 (public domain)."
+    link: "https://www.newadvent.org/fathers/250104.htm"
+    lines:
+      - { n: "4.6.3", text: "[…] the whole nation was prohibited from this time on by a decree, and by the commands of Adrian, from ever going up to the country about Jerusalem. For the emperor gave orders that they should not even see from a distance the land of their fathers." }
+  "plutarch-antony|27":
+    edition: "Translation: Bernadotte Perrin, 1920 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html"
+    lines:
+      - { n: "27", text: "[…] Nay, it is said that she knew the speech of many other peoples also, although the kings of Egypt before her had not even made an effort to learn the native language, and some actually gave up their Macedonian dialect." }
+  "plutarch-pompey|39":
+    edition: "Translation: Bernadotte Perrin, 1917 (public domain)."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pompey*.html"
+    lines:
+      - { n: "39", text: "[…] he himself went down into Syria, and since this country had no legitimate kings, he declared it to be a province and possession of the Roman people; he also subdued Judaea, and made a prisoner of Aristobulus the king." }
+  "cassius-dio|51.17":
+    edition: "Translation: Earnest Cary, 1914–1927 (public domain). Short extracts. The chapters before these tell how Antony and Cleopatra lost the war and killed themselves."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/51*.html"
+    lines:
+      - { n: "51.17", text: "Afterwards he made Egypt tributary and gave it in charge of Cornelius Gallus. […] Thus was Egypt enslaved." }
+  "edict-of-milan|Lactantius 48":
+    edition: "Translation: University of Pennsylvania, Translations and Reprints from the Original Sources of European History, vol. 4, 1897 (public domain). A short extract."
+    link: "https://sourcebooks.fordham.edu/source/edict-milan.asp"
+    lines:
+      - { text: "When I, Constantine Augustus, as well as I Licinius Augustus fortunately met near Mediolanum (Milan), and were considering everything that pertained to the public welfare and security, we thought -, among other things which we saw would be for the good of many, those regulations pertaining to the reverence of the Divinity ought certainly to be made first, so that we might grant to the Christians and others full authority to observe that religion which each preferred […]" }
+  "theodosian-code|16.1.2":
+    note: "A law of the emperor Theodosius. It orders all the peoples under his rule to keep the faith that the apostle Peter gave to the Romans, as the bishops of Rome and Alexandria now teach it: one God who is Father, Son and Holy Spirit. Those who follow it may be called Catholic Christians. The law calls everyone else “foolish madmen” and heretics, and says that their meeting places may not be called churches. Our summary of the translation by Henry Bettenson, 1943."
+    link: "https://sourcebooks.fordham.edu/source/theodcodeXVI.asp"
+  "tacitus-annals|15.44":
+    note: "Tacitus, a Roman historian, tells how the emperor Nero blamed the Christians for the great fire of Rome and had many of them killed with great cruelty. He adds that “Christus, the founder of the name,” had been put to death under Pontius Pilate when Tiberius was emperor. Our summary of the translation by John Jackson, 1937."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Annals/15B*.html"
+  "diodorus|17.72":
+    note: "At a feast in Persepolis, a woman from Athens named Thaïs says that Alexander should burn the palaces, to pay the Persians back for the Greek temples they had destroyed. The drunken guests take torches, and the palace burns. Our summary of the translation by C. Bradford Welles, 1963."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17D*.html"
+  "diodorus|20.14":
+    note: "An enemy army stood before Carthage. Diodorus says that the people thought that they had angered their god by buying other people’s children to offer in place of their own. They then sacrificed two hundred children of the best families. He describes “a bronze image of Cronus” with sloping hands, from which each child rolled into a pit of fire. Diodorus was a Greek who wrote in the first century BCE, long after. Our summary of the translation by Russel M. Geer, 1954."
+    link: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/20A*.html"
+  "pact-of-umar|the terms":
+    note: "A letter in which the Christians of a conquered city promise things to the caliph Umar in return for safety. They will build no new churches or monasteries, will not show crosses or pray loudly, will not ride on saddles or carry swords, and will not dress like Muslims. The page says that the letter is “supposed” to be the peace that Umar, who died in 644, gave to the Christians of Syria, and that later rulers followed its pattern. Our summary of the translation at Fordham University’s Medieval Sourcebook."
+    link: "https://sourcebooks.fordham.edu/source/pact-umar.asp"
+  "schwartz-2010|abstract":
+    note: "By Jeffrey H. Schwartz, an anthropologist at the University of Pittsburgh, and others. They studied the burned bones of 540 children from 348 urns at Carthage. Most had died between a few months before birth and five or six months after it. That is what one would expect from natural deaths in an ancient city. They conclude that the field was a cemetery for those who died shortly before or after birth, whatever the cause, though people may sometimes have been sacrificed."
+    link: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009177"
+  "feldman-2019|abstract":
+    note: "By Michal Feldman and others. They read DNA from ten people buried at Ashkelon, a Philistine city on the coast. The people of the early Iron Age, when the Philistines appear, had some ancestry from Europe that people there did not have before. In the later Iron Age it could no longer be found. The team concludes that people did arrive from the west, but left no lasting mark in the DNA."
+    link: "https://www.science.org/doi/10.1126/sciadv.aax0061"
+  "bible-odyssey|The Philistines and Their Cities":
+    note: "By Aren M. Maeir, an archaeologist at Bar-Ilan University in Israel, who leads the dig at the Philistine city of Gath. Scholars once thought that the Philistines came in one wave from the Aegean Sea. He says that their origins were mixed: parts of the Aegean, Cyprus, southern Turkey and perhaps the Balkans, together with local Canaanites. Their earliest pottery is Greek in style but made locally. Most Philistine sites show a taste for pig and dog meat, unlike their neighbors."
+    link: "https://www.bibleodyssey.org/articles/the-philistines-and-their-cities/"
+  "israelite-samaritans|Population":
+    note: "A count by the community itself. On 1 January 2009 there were 382 Samaritans in Holon and 341 on Mount Gerizim, by Nablus. In 1954 there had been 313 in all."
+    link: "https://www.israelite-samaritans.com/history/population/"
+  "israelite-samaritans|About Israelite Samaritans":
+    note: "The community describes itself. The families in Holon also have homes on Mount Gerizim, and the two groups keep the main festivals together. At Passover they sacrifice the Passover lamb."
+    link: "https://www.israelite-samaritans.com/about-israelite-samaritans/"

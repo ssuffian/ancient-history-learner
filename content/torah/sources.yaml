@@ -4117,6 +4117,11 @@ passages:
     link: "https://www.gutenberg.org/ebooks/2850"
     lines:
       - { text: "And thus was the holy house burnt down, without Caesar's approbation." }
+  "josephus-wars|6.4.8":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "Now the number of years that passed from its first foundation, which was laid by King Solomon, till this its destruction, which happened in the second year of the reign of Vespasian, are collected to be one thousand, one hundred, and thirty: besides seven months, and fifteen days." }
   "josephus-wars|6.5.2":
     edition: "Translation: William Whiston, 1737 (public domain)."
     link: "https://www.gutenberg.org/ebooks/2850"

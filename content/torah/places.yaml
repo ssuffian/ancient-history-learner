@@ -134,3 +134,7 @@
 - { id: deir-alla, name: Deir Alla, voice: neighbors, lat: 32.197, lng: 35.621, note: "A mound in the Jordan Valley, in today’s Jordan. A wall here carried a story about Balaam, written in about 800 BCE.", cites: ["deir-alla-inscription|the vision"] }
 - { id: dan-town, name: Dan, lat: 33.249, lng: 35.652, note: "A town in the far north of Israel. King Jeroboam set up the other golden calf here.", cites: ["1kgs|1 Kgs 12:28-29"] }
 - { id: timna, name: Timna, voice: neighbors, lat: 29.788, lng: 34.989, note: "Ancient copper mines in the desert north of the Red Sea. A copper snake with a gilded head was found in a shrine here.", cites: ["jewish-virtual-library|Timna"] }
+# The Return
+- { id: susa, name: Susa, voice: torah, lat: 32.190, lng: 48.258, note: "A capital of the Persian kings, in the southwest of today’s Iran. Nehemiah serves the king here, and the Book of Esther is set here too.", cites: ["neh|Neh 1:1-4", "esth|Esth 1:2"] }
+- { id: elephantine, name: Elephantine, voice: neighbors, lat: 24.085, lng: 32.886, note: "An island in the river Nile at Aswan, in the far south of Egypt. Jewish soldiers of the Persian army lived here in the 400s BCE and had their own temple.", cites: ["elephantine-papyri|Letter to the governor of Judah"] }
+- { id: mount-gerizim, name: Mount Gerizim, voice: neighbors, lat: 32.200, lng: 35.273, note: "The mountain above Shechem, today’s Nablus. It is the holy place of the Samaritans, who had a temple here from the 400s BCE until about 110 BCE.", cites: ["deut|Deut 11:29", "gudme-2020|sections 2–5"] }

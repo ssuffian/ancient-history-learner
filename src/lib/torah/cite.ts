@@ -19,6 +19,7 @@ export const HEBREW: Record<string, string> = {
   neh: "Nehemiah",
   ezra: "Ezra", hosea: "Hosea", amos: "Amos", micah: "Micah", dan: "Daniel",
   mal: "Malachi", job: "Job", prov: "Proverbs", eccl: "Ecclesiastes",
+  hag: "Haggai",
 };
 /** Books read from English translations. 1 Maccabees is in some Christian Bibles, so it comes from the same place. */
 export const NEW_TESTAMENT: Record<string, string> = {
@@ -28,6 +29,7 @@ export const NEW_TESTAMENT: Record<string, string> = {
   sirach: "Sirach",
   "2-maccabees": "2 Maccabees", philippians: "Philippians", colossians: "Colossians",
   "2corinthians": "2 Corinthians", "1timothy": "1 Timothy", "1john": "1 John", wisdom: "Wisdom",
+  "1-esdras": "1 Esdras", "2-esdras": "2 Esdras",
 };
 const TALMUD = "talmud-bavli";
 
@@ -60,6 +62,7 @@ const RENUMBERED: Record<string, [number, number, number, number, number][]> = {
   jonah: [[1, 17, 17, 2, -16], [2, 1, 10, 2, 1]],
   job: [[41, 1, 8, 40, 24], [41, 9, 34, 41, -8]],
   eccl: [[5, 1, 1, 4, 16], [5, 2, 20, 5, -1]],
+  neh: [[4, 1, 6, 3, 32], [4, 7, 23, 4, -6], [9, 38, 38, 10, -37], [10, 1, 39, 10, 1]],
 };
 
 export function hebrewVerses(book: string, chapter: number, verse: number): [number, number] {
@@ -207,6 +210,9 @@ const SHORT: Record<string, string> = {
   "two-brothers": "The Tale of Two Brothers", "famine-stela": "Famine Stela", "tertullian-jews": "Tertullian, Against the Jews", "rashbam": "Rashbam",
   "maimonides-guide": "Maimonides, Guide for the Perplexed", "baal-haturim": "Baal HaTurim on", "avot-de-rabbi-natan": "Avot de-Rabbi Natan", "netziv": "The Netziv on", "lekach-tov": "Lekach Tov on",
   "epistle-of-barnabas": "Epistle of Barnabas", "deir-alla-inscription": "Deir Alla inscription,", "kubban-stela": "Kubban Stela,",
+  // The Return.
+  "finkelstein-2018": "Finkelstein, Hasmonean Realities,", "gudme-2020": "Gudme, on the temple on Mount Gerizim", "livius-cyrus-cylinder": "Livius, on the Cyrus Cylinder",
+  "jerome-helvidius": "Jerome, Against Helvidius", "tanwir-al-miqbas": "Tanwir al-Miqbas,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

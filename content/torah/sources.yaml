@@ -735,6 +735,26 @@ about:
     about: "A letter from the Christians of Smyrna, now Izmir in Turkey, on how their bishop Polycarp was killed. From the 100s CE."
   colossians:
     about: "An early Christian letter in Paul’s name, to a church in what is now Turkey. Scholars do not agree on whether Paul wrote it."
+  "philo-abraham":
+    about: "A book about Abraham’s life by Philo, a Jewish thinker in the Egyptian city of Alexandria, who died about 50 CE. He wrote in Greek and looked for lessons in the stories."
+  "philo-confusion":
+    about: "A book about the tower of Babel by Philo, a Jewish thinker in the Egyptian city of Alexandria, who died about 50 CE. It begins by answering people who made fun of the story."
+  "enmerkar":
+    about: "A Sumerian poem from southern Iraq, copied on clay in about 1800 BCE. King Enmerkar of the city of Uruk demands treasure from a far-off land named Aratta."
+  "etemenanki-inscriptions":
+    about: "Texts that two kings of Babylon, Nabopolassar and his son Nebuchadnezzar, had written on clay about 625 to 562 BCE. They tell how they rebuilt the city’s great temple tower."
+  "ovid-metamorphoses":
+    about: "A long poem of Greek and Roman myths by the Roman poet Ovid, finished about 8 CE."
+  "george-2007":
+    about: "An article on the temple tower of Babylon, by the British scholar Andrew George. He read all the clay tablets that mention it."
+  "greenstein-2020":
+    about: "An article by the Bible scholar Edward Greenstein on the tower of Babel as a story about language."
+  "vanstiphout-2003":
+    about: "A translation of four Sumerian poems about the kings of Uruk, by the scholar Herman Vanstiphout."
+  "otey-2024":
+    about: "An article by Melvin Otey, an American law professor and student of theology, on how ancient readers understood the sin of Sodom. It appeared in Themelios, an evangelical journal."
+  "airburst-retraction-2025":
+    about: "A notice from the journal Scientific Reports. In April 2025 it withdrew a paper of 2021, which said that a blast from space had destroyed Tall el-Hammam, a ruined town in Jordan that some call Sodom."
 
 passages:
 
@@ -4755,3 +4775,301 @@ passages:
   "wikipedia|Isnad":
     note: "Explains the chain of names in front of a report. Says that most modern scholars doubt how much can be traced back to Muhammad himself, and that one scholar, Josef Horovitz, linked the custom to the chains of the rabbis."
     link: "https://en.wikipedia.org/wiki/Isnad"
+  "josephus-antiquities|1.4.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Now the plain in which they first dwelt was called Shinar. God also commanded them to send colonies abroad, for the thorough peopling of the earth, that they might not raise seditions among themselves, but might cultivate a great part of the earth, and enjoy its fruits after a plentiful manner. But they were so ill instructed that they did not obey God; for which reason they fell into calamities, and were made sensible, by experience, of what sin they had been guilty […]" }
+      - { text: "they, imagining the prosperity they enjoyed was not derived from the favor of God, but supposing that their own power was the proper cause of the plentiful condition they were in, did not obey him. Nay, they added to this their disobedience to the Divine will, the suspicion that they were therefore ordered to send out separate colonies, that, being divided asunder, they might the more easily be Oppressed." }
+  "josephus-antiquities|1.4.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Now it was Nimrod who excited them to such an affront and contempt of God. He was the grandson of Ham, the son of Noah, a bold man, and of great strength of hand. He persuaded them not to ascribe it to God, as if it was through his means they were happy, but to believe that it was their own courage which procured that happiness. He also gradually changed the government into tyranny, seeing no other way of turning men from the fear of God, but to bring them into a constant dependence on his power. He also said he would be revenged on God, if he should have a mind to drown the world again; for that he would build a tower too high for the waters to be able to reach! and that he would avenge himself on God for destroying their forefathers!" }
+  "josephus-antiquities|1.4.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Now the multitude were very ready to follow the determination of Nimrod, and to esteem it a piece of cowardice to submit to God; and they built a tower, neither sparing any pains, nor being in any degree negligent about the work: and, by reason of the multitude of hands employed in it, it grew very high, sooner than any one could expect; but the thickness of it was so great, and it was so strongly built, that thereby its great height seemed, upon the view, to be less than it really was. It was built of burnt brick, cemented together with mortar, made of bitumen, that it might not be liable to admit water." }
+      - { text: "When God saw that they acted so madly, he did not resolve to destroy them utterly, since they were not grown wiser by the destruction of the former sinners; but he caused a tumult among them, by producing in them divers languages, and causing that, through the multitude of those languages, they should not be able to understand one another. The place wherein they built the tower is now called Babylon, because of the confusion of that language which they readily understood before; for the Hebrews mean by the word Babel, confusion." }
+      - { text: "The Sibyl also makes mention of this tower, and of the confusion of the language, when she says thus: “When all men were of one language, some of them built a high tower, as if they would thereby ascend up to heaven, but the gods sent storms of wind and overthrew the tower, and gave every one his peculiar language; and for this reason it was that the city was called Babylon.”" }
+  "josephus-antiquities|1.11.1":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "About this time the Sodomites grew proud, on account of their riches and great wealth; they became unjust towards men, and impious towards God, insomuch that they did not call to mind the advantages they received from him: they hated strangers, and abused themselves with Sodomitical practices. God was therefore much displeased at them, and determined to punish them for their pride, and to overthrow their city, and to lay waste their country, until there should neither plant nor fruit grow out of it." }
+  "josephus-antiquities|1.11.2":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "When God had thus resolved concerning the Sodomites, Abraham, as he sat by the oak of Mambre, at the door of his tent, saw three angels; and thinking them to be strangers, he rose up, and saluted them, and desired they would accept of an entertainment, and abide with him; to which, when they agreed, he ordered cakes of meal to be made presently; and when he had slain a calf, he roasted it, and brought it to them, as they sat under the oak. Now they made a show of eating; and besides, they asked him about his wife Sarah, where she was; and when he said she was within, they said they would come again hereafter, and find her become a mother. Upon which the woman laughed, and said that it was impossible she should bear children, since she was ninety years of age, and her husband was a hundred. Then they concealed themselves no longer, but declared that they were angels of God; and that one of them was sent to inform them about the child, and two of the overthrow of Sodom." }
+  "josephus-antiquities|1.11.3":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "When Abraham heard this, he was grieved for the Sodomites; and he rose up, and besought God for them, and entreated him that he would not destroy the righteous with the wicked. And when God had replied that there was no good man among the Sodomites; for if there were but ten such man among them, he would not punish any of them for their sins, Abraham held his peace. And the angels came to the city of the Sodomites, and Lot entreated them to accept of a lodging with him; for he was a very generous and hospitable man, and one that had learned to imitate the goodness of Abraham. Now when the Sodomites saw the young men to be of beautiful countenances, and this to an extraordinary degree, and that they took up their lodgings with Lot, they resolved themselves to enjoy these beautiful boys by force and violence; and when Lot exhorted them to sobriety, and not to offer any thing immodest to the strangers, but to have regard to their lodging in his house; and promised that if their inclinations could not be governed, he would expose his daughters to their lust, instead of these strangers; neither thus were they made ashamed." }
+  "josephus-antiquities|1.11.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "But God was much displeased at their impudent behavior, so that he both smote those men with blindness, and condemned the Sodomites to universal destruction. But Lot, upon God’s informing him of the future destruction of the Sodomites, went away, taking with him his wife and daughters, who were two, and still virgins; for those that were betrothed to them were above the thoughts of going, and deemed that Lot’s words were trifling. God then cast a thunderbolt upon the city, and set it on fire, with its inhabitants; and laid waste the country with the like burning, as I formerly said when I wrote the Jewish War. But Lot’s wife continually turning back to view the city as she went from it, and being too nicely inquisitive what would become of it, although God had forbidden her so to do, was changed into a pillar of salt; for I have seen it, and it remains at this day. Now he and his daughters fled to a certain small place, encompassed with the fire, and settled in it: it is to this day called Zoar, for that is the word which the Hebrews use for a small thing. There it was that he lived a miserable life, on account of his having no company, and his want of provisions." }
+  "josephus-antiquities|1.11.5":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "But his daughters, thinking that all mankind were destroyed, approached to their father, though taking care not to be perceived. This they did, that human kind might not utterly fail: and they bare sons; the son of the elder was named Moab, Which denotes one derived from his father; the younger bare Ammon, which name denotes one derived from a kinsman. The former of whom was the father of the Moabites, which is even still a great nation; the latter was the father of the Ammonites; and both of them are inhabitants of Celesyria." }
+  "josephus-wars|4.8.4":
+    edition: "Translation: William Whiston, 1737 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/2850"
+    lines:
+      - { text: "The country of Sodom borders upon it. It was of old a most happy land, both for the fruits it bore and the riches of its cities, although it be now all burnt up. It is related how, for the impiety of its inhabitants, it was burnt by lightning; in consequence of which there are still the remainders of that Divine fire, and the traces [or shadows] of the five cities are still to be seen, as well as the ashes growing in their fruits; which fruits have a color as if they were fit to be eaten, but if you pluck them with your hands, they dissolve into smoke and ashes. And thus what is related of this land of Sodom hath these marks of credibility which our very sight affords us." }
+  "jubilees|10:18-21":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/10.htm"
+    lines:
+      - { n: "10:18", text: "and he called his name Reu; for he said: ‘Behold the children of men have become evil through the wicked purpose of building for themselves a city and a tower in the land of Shinar.’" }
+      - { n: "10:19", text: "For they departed from the land of Ararat eastward to Shinar; for in his days they built the city and the tower, saying, ‘Go to, let us ascend thereby into heaven.’" }
+      - { n: "10:20", text: "And they began to build, and in the fourth week they made brick with fire, and the bricks served them for stone, and the clay with which they cemented them together was asphalt which comes out of the sea, and out of the fountains of water in the land of Shinar." }
+      - { n: "10:21", text: "And they built it: forty and three years [1645-1688 A.M.] were they building it; its breadth was 203 bricks, and the height (of a brick) was the third of one; its height amounted to 5433 cubits and 2 palms, and (the extent of one wall was) thirteen stades (and of the other thirty stades)." }
+  "jubilees|10:22-26":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/10.htm"
+    lines:
+      - { n: "10:22", text: "And the Lord our God said unto us: Behold, they are one people, and (this) they begin to do, and now nothing will be withholden from them. Go to, let us go down and confound their language, that they may not understand one another’s speech, and they may be dispersed into cities and nations, and one purpose will no longer abide with them till the day of judgment.’" }
+      - { n: "10:23", text: "And the Lord descended, and we descended with him to see the city and the tower which the children of men had built." }
+      - { n: "10:24", text: "And he confounded their language, and they no longer understood one another’s speech, and they ceased then to build the city and the tower." }
+      - { n: "10:25", text: "For this reason the whole land of Shinar is called Babel, because the Lord did there confound all the language of the children of men, and from thence they were dispersed into their cities, each according to his language and his nation." }
+      - { n: "10:26", text: "And the Lord sent a mighty wind against the tower and overthrew it upon the earth, and behold it was between Asshur and Babylon in the land of Shinar, and they called its name ‘Overthrow’." }
+  "jubilees|16:5-9":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/16.htm"
+    lines:
+      - { n: "16:5", text: "And in this month the Lord executed his judgments on Sodom, and Gomorrah, and Zeboim, and all the region of the Jordan, and He burned them with fire and brimstone, and destroyed them until this day, even as [lo] I have declared unto thee all their works, that they are wicked and sinners exceedingly, and that they defile themselves and commit fornication in their flesh, and work uncleanness on the earth." }
+      - { n: "16:6", text: "And, in like manner, God will execute judgment on the places where they have done according to the uncleanness of the Sodomites, like unto the judgment of Sodom." }
+      - { n: "16:7", text: "But Lot we saved; for God remembered Abraham, and sent him out from the midst of the overthrow." }
+      - { n: "16:8", text: "And he and his daughters committed sin upon the earth, such as had not been on the earth since the days of Adam till his time; for the man lay with his daughters." }
+      - { n: "16:9", text: "And, behold, it was commanded and engraven concerning all his seed, on the heavenly tablets, to remove them and root them out, and to execute judgment upon them like the judgment of Sodom, and to leave no seed of the man on earth on the day of condemnation." }
+  "jubilees|20:5-6":
+    edition: "Translation: R. H. Charles, 1913 (public domain)."
+    link: "https://pseudepigrapha.com/jubilees/20.htm"
+    lines:
+      - { n: "20:5", text: "And he told them of the judgment of the giants, and the judgment of the Sodomites, how they had been judged on account of their wickedness, and had died on account of their fornication, and uncleanness, and mutual corruption through fornication." }
+      - { n: "20:6", text: "‘And guard yourselves from all fornication and uncleanness, And from all pollution of sin, Lest ye make our name a curse, And your whole life a hissing, And all your sons to be destroyed by the sword, And ye become accursed like Sodom, And all your remnant as the sons of Gomorrah." }
+  "pseudo-philo|6:1-2":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "6:1", text: "they said every man to his neighbour: Behold, it will come to pass that we shall be scattered every man from his brother, and in the latter days we shall be fighting one against another. Now, therefore, come and let us build for ourselves a tower, the head whereof shall reach unto heaven, and we shall make us a name and a renown upon the earth." }
+      - { n: "6:2", text: "And they said everyone to his neighbour: Let us take bricks (lit. stones), and let us, each one, write our names upon the bricks and burn them with fire" }
+  "pseudo-philo|6:3-5":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "6:3", text: "And they took every man their bricks, saving 12 men, which would not take them, and these are their names: Abraham, Nachor, Loth, Ruge, Tenute, Zaba, Armodath, Iobab, Esar, Abimahel, Saba, Auphin." }
+      - { n: "6:4", text: "And the people of the land laid hands on them and brought them before their princes and said: These are the men that have transgressed our counsels and will not walk in our ways. And the princes said unto them: Wherefore would ye not set every man your bricks with the people of the land? And they answered and said: We will not set bricks with you, neither will we be joined with your desire. One Lord know we, and him do we worship. And if ye should cast us into the fire with your bricks, we will not consent to you." }
+      - { n: "6:5", text: "And the princes were wroth and said: As they have said, so do unto them, and if they consent not to set bricks with you, ye shall burn them with fire together with your bricks." }
+  "pseudo-philo|6:6-11":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "6:6", text: "Then answered Jectan which was the first prince of the captains: Not so, but there shall be given them a space of 7 days. And it shall be, if they repent of their evil counsels, and will set bricks along with us, they shall live; but if not, let them be burned according to your word. But he sought how he might save them out of the hands of the people; for he was of their tribe, and he served God." }
+      - { n: "6:9", text: "Be of good courage and fear not, for ye shall not die. For God in whom ye trust is mighty, and therefore be ye stablished in him, for he will deliver you and save you." }
+      - { n: "6:10", text: "And there answered him 11 of the men saying: Thy servants have found favour in thy sight, in that we are set free out of the hands of these proud men." }
+      - { n: "6:11", text: "But Abram only kept silence, and the prince said unto him: Wherefore answerest thou not me, Abram, servant of God? Abram answered and said: Lo, I flee away to-day into the hill country, and if I escape the fire, wild beasts will come out of the mountains and devour us. Or our victuals will fail and we shall die of hunger; and we shall be found fleeing from the people of the land and shall fall in our sins. And now, as he liveth in whom I trust, I will not remove from my place wherein they have put me: and if there be any sin of mine so that I be indeed burned, the will of God be done." }
+  "pseudo-philo|6:16-18":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "6:16", text: "And they took him and built a furnace and kindled it with fire, and put bricks burned with fire into the furnace. Then Jectan the prince being amazed (lit. melted) in his mind took Abram and put him with the bricks into the furnace of fire." }
+      - { n: "6:17", text: "But God stirred up a great earthquake, and the fire gushed forth of the furnace and brake out into flames and sparks of fire and consumed all them that stood round about in sight of the furnace; and all they that were burned in that day were 83,500. But upon Abram was there not any the least hurt by the burning of the fire." }
+      - { n: "6:18", text: "And Abram arose out of the furnace, and the fiery furnace fell down, and Abram was saved. And he went unto the 11 men that were hid in the hill country and told them all that had befallen him, and they came down with him out of the hill country rejoicing in the name of the Lord" }
+  "pseudo-philo|7:1-5":
+    edition: "Translation: M. R. James, 1917 (public domain)."
+    link: "https://archive.org/details/biblicalantiquit00pseurich"
+    lines:
+      - { n: "7:1", text: "And it came to pass after these things, that the people of the land turned not from their evil thoughts: and they came together again unto their princes and said: The people shall not be overcome for ever: and now let us come together and build us a city and a tower which shall never be removed." }
+      - { n: "7:2", text: "And when they had begun to build, God saw the city and the tower which the children of men were building, and he said: Behold, this is one people and their speech is one, and this which they have begun to build the earth will not sustain, neither will the heaven suffer it, beholding it: and it shall be, if they be not now hindered, that they shall dare all things that they shall take in mind to do." }
+      - { n: "7:3", text: "I will divide their speech, and scatter them over all countries, that they may not know every man his brother, neither every man understand the speech of his neighbour. And I will deliver them to the rocks, and they shall build themselves tabernacles of stubble and straw, and shall dig themselves caves and shall live therein like beasts of the field, and thus shall they continue before my face for ever, that they may never devise such things." }
+      - { n: "7:4", text: "And before all of them will I choose my servant Abram, and I will bring him out from their land, and lead him into the land which mine eye hath looked upon from the beginning" }
+      - { n: "7:5", text: "God divided their speech, and changed their likeness." }
+      - { n: "7:5", text: "it came to pass that when the builders commanded their helpers to bring bricks they brought water, and if they asked for water, the others brought them straw. And so their counsel was broken and they ceased building the city: and God scattered them thence over the face of all the earth." }
+  "philo-abraham|133-135":
+    edition: "Translation: C. D. Yonge, 1854–1855 (public domain)."
+    link: "http://www.earlychristianwritings.com/yonge/book22.html"
+    lines:
+      - { n: "133", text: "The country of the Sodomites was a district of the land of Canaan, which the Syrians afterwards called Palestine, a country full of innumerable iniquities, and especially of gluttony and debauchery, and all the great and numerous pleasures of other kinds which have been built up by men as a fortress, on which account it had been already condemned by the Judge of the whole world." }
+      - { n: "134", text: "And the cause of its excessive and immoderate intemperance was the unlimited abundance of supplies of all kinds which its inhabitants enjoyed. For the land was one with a deep soil, and well watered, and as such produced abundant crops of every kind of fruit every year." }
+      - { n: "135", text: "As men, being unable to bear discreetly a satiety of these things, get restive like cattle, and become stiff-necked, and discard the laws of nature, pursuing a great and intemperate indulgence of gluttony, and drinking, and unlawful connections; for not only did they go mad after women, and defile the marriage bed of others, but also those who were men lusted after one another, doing unseemly things, and not regarding or respecting their common nature" }
+  "philo-abraham|137":
+    edition: "Translation: C. D. Yonge, 1854–1855 (public domain)."
+    link: "http://www.earlychristianwritings.com/yonge/book22.html"
+    lines:
+      - { n: "137", text: "But God, having taken pity on mankind, as being a Saviour and full of love for mankind, increased, as far as possible, the natural desire of men and women for a connexion together, for the sake of producing children, and detesting the unnatural and unlawful commerce of the people of Sodom, he extinguished it, and destroyed those who were inclined to these things" }
+  "philo-confusion|2-6":
+    edition: "Translation: C. D. Yonge, 1854–1855 (public domain)."
+    link: "http://www.earlychristianwritings.com/yonge/book15.html"
+    lines:
+      - { n: "2", text: "For, behold, the books which you call the sacred scriptures do also contain fables, at which you are accustomed to laugh, when you hear others relating to them.”" }
+      - { n: "4", text: "Certainly, this one fable resembles that which is composed about the Aloadae, who the greatest and most glorious of all poets, Homer, says, had in contemplation to heap the three loftiest mountains on one another, and to build them into one mass, hoping that by this means there would be a road for them, as they were desirous to mount up to heaven, and that by these mountains it would be easy for them to be raised to the height of the sky." }
+      - { n: "6", text: "And there is also another story akin to this, related by the deviser of fables, concerning the sameness of language existing among animals: for they say that formerly, all the animals in the world, whether land animals, or aquatic ones, or winged ones, had but one language" }
+  "pirkei-de-rabbi-eliezer|24, the bricks":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain)."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.24.6"
+    lines:
+      - { text: "Rabbi Phineas said: There were no stones there where-with to build the city and the tower. What did they do? They baked bricks and burnt them like a builder (would do), until they built it seven mils high, and it had ascents on its east and west. (The labourers) who took up the bricks went up on the eastern (ascent), and those who descended went down on the western (descent). If a man fell and died they paid no heed to him, but if a brick fell they sat down and wept, and said: Woe is us! when will another one come in its stead?" }
+      - { text: "And Abraham, son of Terah, passed by, and saw them building the city and the tower, and he cursed them in the name of his God, as it is said, “Swallow up, O Lord, divide their language” (Ps. 55:10). But they rejected his words, like a stone cast upon the ground." }
+  "pirkei-de-rabbi-eliezer|24, seventy languages":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain)."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.24.10"
+    lines:
+      - { text: "Rabbi Simeon said: The Holy One, blessed be He, called to the seventy angels, who surround the throne of His glory, and He said to them: Come, let us descend and let us confuse the seventy nations and the seventy languages." }
+      - { text: "And they wished to speak one to another in the language of his fellow-countryman, but one did not understand the language of his fellow. What did they do? Every one took his sword, and they fought one another to destroy (each other), and half the world fell there by the sword, and thence the Lord scattered them upon the face of all the earth." }
+  "pirkei-de-rabbi-eliezer|25, Lot’s daughter":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain)."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.25.8"
+    lines:
+      - { text: "Rabbi Nathaniel said: The men of Sodom had no consideration for the honour of their Owner by (not) distributing food to the wayfarer and the stranger, but they (even) fenced in all the trees on top above their fruit so that they should not be seized; (not) even by the bird of heaven." }
+      - { text: "Rabbi Jehudah said: They made a proclamation in Sodom (saying): Everyone who strengthens the hand of the poor or the needy with a loaf of bread shall be burnt by fire. Peleṭith, daughter of Lot, was wedded to one of the magnates of Sodom. She saw a certain very poor man in the street of the city, and her soul was grieved on his account, as it is said, “Was not my soul grieved for the needy?” (Job 30:25). What did she do? Every day when she went out to draw water she put in her bucket all sorts of provisions from her home, and she fed that poor man. The men of Sodom said: How does this poor man live? When they ascertained the facts, they brought her forth to be burnt with fire. She said: Sovereign of all worlds! Maintain my right and my cause (at the hands of) the men of Sodom. And her cry ascended before the Throne of Glory." }
+  "pirkei-de-rabbi-eliezer|25, Lot’s wife":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain)."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.25.11"
+    lines:
+      - { text: "What did Lot do? Just as Moses gave his life for the people, so Lot gave up his two daughters instead of the two angels" }
+      - { text: "The pity of ’Edith the wife of Lot was stirred for her daughters, who were married in Sodom, and she looked back behind her to see if they were coming after her or not. And she saw behind the Shekhinah, and she became a pillar of salt." }
+  "augustine-city-of-god|16.6":
+    edition: "Translation: Marcus Dods, 1871 (public domain)."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { text: "And were there any difficulty in applying to the angels the words, Come, and let us go down and confound their speech, we might refer the plural to the Trinity, as if the Father were addressing the Son and the Holy Spirit" }
+      - { text: "but it rather belongs to the angels to approach God by holy movements, that is, by pious thoughts" }
+  "augustine-city-of-god|16.4":
+    edition: "Translation: Marcus Dods, 1871 (public domain)."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { text: "though these nations are said to have been dispersed according to their languages, yet the narrator recurs to that time when all had but one language, and explains how it came to pass that a diversity of languages was introduced." }
+      - { text: "And so this giant is to be recognized as a hunter against the Lord. And what is meant by the term hunter but deceiver, oppressor, and destroyer" }
+      - { text: "This city, which was called Confusion, is the same as Babylon, whose wonderful construction Gentile history also notices. For Babylon means Confusion." }
+      - { text: "The safe and true way to heaven is made by humility, which lifts up the heart to the Lord, not against Him" }
+      - { text: "As the tongue is the instrument of domination, in it pride was punished; so that man, who would not understand God when He issued His commands, should be misunderstood when he himself gave orders." }
+  "augustine-city-of-god|16.11":
+    edition: "Translation: Marcus Dods, 1871 (public domain)."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { text: "there was still the house of Heber in which the primitive language of the race survived." }
+      - { text: "his family preserved that language which is not unreasonably believed to have been the common language of the race, it was on this account thenceforth named Hebrew." }
+  "augustine-city-of-god|16.30":
+    edition: "Translation: Marcus Dods, 1871 (public domain)."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { text: "For what is meant by the angels forbidding those who were delivered to look back, but that we are not to look back in heart to the old life which, being regenerated through grace, we have put off, if we think to escape the last judgment? Lot’s wife, indeed, when she looked back, remained, and, being turned into salt, furnished to believing men a condiment by which to savor somewhat the warning to be drawn from that example." }
+  "1-clement|11":
+    edition: "Translation: Alexander Roberts and James Donaldson, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/1010.htm"
+    lines:
+      - { text: "On account of his hospitality and godliness, Lot was saved out of Sodom when all the country round was punished by means of fire and brimstone, the Lord thus making it manifest that He does not forsake those that hope in Him, but gives up such as depart from Him to punishment and torture." }
+      - { text: "who are of a double mind, and who distrust the power of God, bring down judgment on themselves and become a sign to all succeeding generations." }
+  "ovid-metamorphoses|8.626-724":
+    edition: "Translation: Brookes More, 1922 (public domain)."
+    link: "https://www.theoi.com/Text/OvidMetamorphoses8.html"
+    lines:
+      - { text: "visited by mighty Jupiter, together with his nimble-witted son, who first had laid aside his rod and Wings. As weary travelers over all the land they wandered, begging for their food and bed; and of a thousand houses, all the doors were bolted and no word of kindness given—so wicked were the people of that land." }
+      - { text: "as they observed the wine spontaneous well, increasing when it should diminish" }
+      - { text: "At once the deities forbade their zeal, and said, ‘A righteous punishment shall fall severe upon this wicked neighborhood; but by the might of our divinity, no evil shall befall this humble home; but you must come, and follow as we climb the summit of this mountain" }
+      - { text: "they paused to view their little home once more; and as they turned their eyes, they saw the fields around their own engulfed in a morass, although their own remained" }
+      - { text: "Baucis saw Philemon, her old husband, and he, too, saw Baucis, as their bodies put forth leaves" }
+  "etemenanki-inscriptions|Nabopolassar":
+    edition: "Translation: Frauke Weiershäuser and Jamie Novotny, Royal Inscriptions of Babylonia online (Creative Commons BY-SA 3.0)."
+    link: "https://oracc.museum.upenn.edu/ribo/babylon7/Q005365"
+    lines:
+      - { text: "the god Marduk — the lord — commanded me to firmly secure its foundation on the surface (lit. “breast”) of the netherworld (and) to have its summit rival the heavens." }
+      - { text: "I had (them) make mud bricks without number (and) mold baked bricks like countless drops of rain. I had the Araḫtu River carry refined (and) crude bitumen like a raging flood." }
+      - { text: "I bowed (my) neck to the god Marduk, my lord, rolled up (my) garment, the ceremonial attire of my royal majesty, and carried mud bricks and mud on my head." }
+  "etemenanki-inscriptions|Nebuchadnezzar":
+    edition: "Translation: Frauke Weiershäuser and Jamie Novotny, Royal Inscriptions of Babylonia online (Creative Commons BY-SA 3.0)."
+    link: "https://oracc.museum.upenn.edu/ribo/babylon7/Q005498"
+    lines:
+      - { text: "whose four walls he had raised thirty cubits on the outside using bitumen and baked brick, but whose superstructure he had not raised up (to its summit), I set to work raising the superstructure of Etemenanki to have (its summit) rival the heavens." }
+      - { text: "all of the lands, everywhere, (and) every single inhabited settlement from the Upper Sea to the Lower Sea […]" }
+      - { text: "I imposed (the carrying of) basket(s) on the workmen of the gods Šamaš and Marduk in order to build Etemenanki." }
+  "enmerkar|lines 134–155":
+    edition: "Translation: The Electronic Text Corpus of Sumerian Literature, Oxford, 1998–2006. A short extract."
+    link: "https://etcsl.orinst.ox.ac.uk/section1/tr1823.htm"
+    lines:
+      - { text: "On that day when there is no snake, when there is no scorpion, when there is no hyena, when there is no lion, when there is neither dog nor wolf, when there is thus neither fear nor trembling, man has no rival!" }
+      - { text: "the whole universe, the well-guarded people -- may they all address Enlil together in a single language!" }
+      - { text: "shall change the speech in their mouths, as many as he had placed there, and so the speech of mankind is truly one." }
+  "tabari|Vol. 2, p. 18":
+    note: "Reports, in the name of Ibn Abbas, a companion of Muhammad, that people in Babylon turned to idols in Nimrod’s time. They spoke Syriac in the evening, and by morning God had confused their languages. Shem’s children had 18 languages, Ham’s 18 and Japheth’s 36. The translation, by William M. Brinner (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume02"
+  "tabari|Vol. 2, pp. 107–108":
+    note: "Reports that Nimrod rose toward heaven in a chest carried by eagles that were chasing meat. When that failed he built a tower. God took hold of its foundations and it fell. From fright people began to speak in 73 languages. Until then they had only Syriac, and so the place was called Babel. The translation, by William M. Brinner (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume02"
+  "tabari|Vol. 2, pp. 112–116":
+    note: "Collects reports on what the people of Lot did. Some say that they held up travelers on the road, some that they mocked and hurt them, and some that men had sex with men in their public meetings. Al-Tabari prefers a report from Muhammad: they stopped passersby and mocked them. The translation, by William M. Brinner (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume02"
+  "tabari|Vol. 2, pp. 117–120":
+    note: "Reports that God told the angels to wait until Lot had borne witness four times against his town. In another report they meet his daughter drawing water. Lot’s wife tells the town about the guests. Gabriel lifts the land on his wing until heaven hears the roosters and the dogs, and turns it over. The wife says “O my people!” and a stone kills her. The translation, by William M. Brinner (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume02"
+  "ibn-kathir|on Q 16:26":
+    note: "Reports that some take this verse to be about Nimrod, who built the tower, and others about Nebuchadnezzar. He thinks it is a comparison, for all who plan against God."
+    link: "https://quran.com/16:26/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 28:38":
+    note: "Says that Pharaoh told his minister Haman to bake bricks for a high tower. He wanted to show his people that Moses was lying about a God in heaven."
+    link: "https://quran.com/28:38/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 11:74":
+    note: "Reports the bargaining as a talk between Abraham and the angels. Would you destroy a town with three hundred believers? They say no, and he goes down step by step to one. Then he says that Lot is there."
+    link: "https://quran.com/11:74/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 11:78":
+    note: "Explains “my daughters” as the women of Lot’s people, because a prophet is like a father to his people. He was telling them to marry women."
+    link: "https://quran.com/11:78/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 11:81":
+    note: "Gives two views of Lot’s wife. Most say that she never left the town. Others say that she left with him, turned when she heard the crash, and was killed by a stone."
+    link: "https://quran.com/11:81/tafsirs/en-tafisr-ibn-kathir"
+  "wikipedia|Tower of Babel":
+    note: "Summarizes the study of the story. Reports Theodore Hiebert’s view that the change of languages explains the variety of cultures and is not a punishment for pride, and Ellen van Wolde’s view that the builders had no plan against God. Says that most scholars link the tower with Etemenanki in Babylon."
+    link: "https://en.wikipedia.org/wiki/Tower_of_Babel"
+  "wikipedia|Etemenanki":
+    note: "Gives the history of Babylon’s temple tower, and the debate on its height: about 91 meters in a Babylonian tablet, and perhaps 66 meters in a modern study."
+    link: "https://en.wikipedia.org/wiki/Etemenanki"
+  "wikipedia|Sodom and Gomorrah":
+    note: "Summarizes the study of the story, and the places where people have looked for the city. Reports the view of Rabbi Basil Herring that the Torah condemns homosexuality here, and that of Jay Michaelson and of the Anglican Communion’s website that the story is about violence and not about love. Says that churches used the story for centuries to justify laws against sex between men, and that people were executed under them."
+    link: "https://en.wikipedia.org/wiki/Sodom_and_Gomorrah"
+  "wikipedia|Bab edh-Dhra":
+    note: "Describes a walled town near the Dead Sea, first dug by Paul Lapp in the 1960s. It ended in about 2350 BCE. Reports the proposal that it is Sodom, and the doubts about it."
+    link: "https://en.wikipedia.org/wiki/Bab_edh-Dhra"
+  "wikipedia|Tell el-Hammam":
+    note: "Describes a large ruined town northeast of the Dead Sea, dug by Steven Collins since 2005. He says that it is Sodom. Reports that most archaeologists do not accept this."
+    link: "https://en.wikipedia.org/wiki/Tell_el-Hammam"
+  "wikipedia|Lot’s wife":
+    note: "Says that a pillar on Mount Sodom, a hill of salt beside the Dead Sea, is called Lot’s wife, and that another is shown to visitors in Jordan."
+    link: "https://en.wikipedia.org/wiki/Lot%27s_wife"
+  "wikipedia|Ammon":
+    note: "Says that the story of Lot’s daughters is now usually read as a mocking story against the Moabites and Ammonites, and that this has been doubted."
+    link: "https://en.wikipedia.org/wiki/Ammon"
+  "wikipedia|Lot’s daughters":
+    note: "Summarizes what Jewish, Christian and modern writers have said about the daughters. Says that the Qur’an does not mention the story of the cave."
+    link: "https://en.wikipedia.org/wiki/Lot%27s_daughters"
+  "wikipedia|Lot in Islam":
+    note: "Summarizes the Qur’an’s story of Lut. Says that it is traditionally taken to condemn both rape and homosexuality."
+    link: "https://en.wikipedia.org/wiki/Lot_in_Islam"
+  "wikipedia|LGBTQ people and Islam":
+    note: "Says that Muslim legal scholars condemned sex between men, and that some modern scholars, such as Scott Kugle, have reread the Qur’an’s verses about the people of Lot."
+    link: "https://en.wikipedia.org/wiki/LGBTQ_people_and_Islam"
+  "wikipedia|Trinity (Andrei Rublev)":
+    note: "Describes the painting, made in Russia in the early 1400s, which shows Abraham’s three visitors as angels."
+    link: "https://en.wikipedia.org/wiki/Trinity_(Andrei_Rublev)"
+  "airburst-retraction-2025|the notice":
+    note: "The journal withdrew the 2021 paper because its data did not support its claims well enough. The editors “no longer have confidence that the conclusions presented are reliable.” Eleven of the authors disagree."
+    link: "https://www.nature.com/articles/s41598-025-99265-5"
+  "greenstein-2020|The Tower of Babel":
+    note: "Reads the story as being about language. Notes that the builders’ words for brick and stone, and for tar and mortar, sound alike in Hebrew, and that the text never says the tower was destroyed. Reads the Sumerian poem as a story of how one language became many."
+    link: "https://www.thetorah.com/article/language-is-baffling-the-story-of-the-tower-of-babel"
+  "vanstiphout-2003|the spell of Nudimmud":
+    note: "Translates the spell as a promise about the future, when all lands will speak to the god Enlil in one language. Says that reading it as a story about the past “is not impossible,” but fits the poem less well."
+    link: "https://www.sbl-site.org/wp-content/uploads/2024/11/Vanstiphout.pdf"
+  "george-2007|the tower’s history":
+    note: "Says that the tower lay in ruins after Sennacherib’s attack on Babylon in 689 BCE, and took nearly a century to rebuild, from about 680 to 590 BCE. Doubts that it ever reached the ideal height of 90 meters. Calls it the building generally thought to have inspired the story in Genesis."
+    link: "https://eprints.soas.ac.uk/3858/"
+  "otey-2024|the ancient readings":
+    note: "Argues that reading Sodom’s sin as sex between men is old: it is in Philo and Josephus. Also reports the views it argues against: that the crime was a failure of hospitality, or rape, or, in Jude, sex with angels."
+    link: "https://www.thegospelcoalition.org/themelios/article/the-ancient-pedigree-of-homosexuality-as-the-sin-of-sodom/"

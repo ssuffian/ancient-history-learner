@@ -278,10 +278,17 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     need(kb.entities, n.entity, `neighbor "${n.id}" entity`);
     for (const s of n.stories) need(stories, s, `neighbor "${n.id}" story`);
   }
+  for (const s of t.stories) if (s.status === "ready") need(new Set(t.questions.map((q) => q.id)), s.partOf?.question, `story "${s.id}" bigger question`);
   for (const q of t.questions) {
     need(kb.stories, q.essay, `question "${q.id}" essay`);
     for (const s of q.stories) need(stories, s, `question "${q.id}" story`);
-    if (q.family) need(new Set(t.stories.filter((s) => s.status === "ready" && s.family).map((s) => s.id)), q.family, `question "${q.id}" picture of the gods`);
+    need(stories, q.longer, `question "${q.id}" longer story`);
+    for (const { title, more } of q.steps) {
+      if (!more) continue;
+      const s = t.stories.find((x) => x.id === more.story);
+      if (s?.status !== "ready" || !(more.scene ? s.scenes.some((x) => x.title === more.scene) : s.family))
+        err(`question "${q.id}" step "${title}" leads to a part that "${more.story}" does not have`);
+    }
     for (const r of q.related) need(new Set(t.questions.map((x) => x.id)), r, `question "${q.id}" related`);
     for (const p of q.positions) if (p.voice === "neighbors" && !p.from) err(`question "${q.id}" does not say which neighbor`);
   }

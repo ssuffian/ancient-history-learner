@@ -23,12 +23,24 @@ describe("questions that tell a history", { timeout: 20_000 }, () => {
     expect(screen.getByRole("heading", { name: step })).toBeTruthy();
     expect(hrefs()).toContain(next);
   });
-  it("shows the family of gods in the story and with the question about one God", async () => {
-    for (const page of [await QuestionPage({ params: Promise.resolve({ slug: "one-god" }) }), await StoryPage({ params: Promise.resolve({ slug: "how-el-became-god" }) })]) {
-      render(page);
-      const part = screen.getByRole("region", { name: "The family of gods" });
-      expect(within(part).getByRole("img", { name: /El, the father, and Asherah, the mother/ })).toBeTruthy();
-      expect([...part.querySelectorAll("dt")].map((d) => d.textContent!.split(",")[0])).toEqual(["El", "Asherah", "Baal", "Anat", "Yam", "Mot"]);
+  it("draws the family of gods in the story", async () => {
+    render(await StoryPage({ params: Promise.resolve({ slug: "how-el-became-god" }) }));
+    const part = screen.getByRole("region", { name: "The family of gods" });
+    expect(within(part).getByRole("img", { name: /El, the father, and Asherah, the mother/ })).toBeTruthy();
+    expect([...part.querySelectorAll("dt")].map((d) => d.textContent!.split(",")[0])).toEqual(["El", "Asherah", "Baal", "Anat", "Yam", "Mot"]);
+    expect(screen.getByText(/This is the longer story/).querySelector("a")!.getAttribute("href")).toBe("/questions/one-god");
+  });
+  it("leads from the short answer to the parts of the story that tell it in full", async () => {
+    render(await QuestionPage({ params: Promise.resolve({ slug: "one-god" }) }));
+    expect(screen.queryByRole("heading", { name: "The family of gods" })).toBeNull();
+    expect(screen.getByRole("link", { name: /Read more: the longer story/ }).getAttribute("href")).toBe("/stories/how-el-became-god");
+    const parts = hrefs().filter((h) => h!.includes("#")) as string[];
+    expect(parts).toContain("/stories/how-el-became-god#gods");
+    cleanup();
+    for (const h of parts.filter((x) => x.startsWith("/stories/"))) {
+      const [slug, id] = h.slice(9).split("#");
+      render(await StoryPage({ params: Promise.resolve({ slug }) }));
+      expect(document.getElementById(id), h).toBeTruthy();
       cleanup();
     }
   });

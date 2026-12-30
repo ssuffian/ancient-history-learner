@@ -1,5 +1,5 @@
 id: how-el-became-god
-title: How El Became God
+title: How People Came to Believe in One God
 order: 110
 group: later
 status: ready
@@ -103,6 +103,7 @@ cast:
       - { title: "Ugarit is found", from: 1928, to: 1929, when: "1928–1929", text: "A farmer’s plow hits a tomb in Syria. Soon the tablets come to light, and El speaks again.", cites: ["ugaritic-texts|KTU 1.4"] }
       - { title: "The Religion of Israel", from: 1937, to: 1960, when: "1937–1960", text: "Yehezkel Kaufmann argues that Israel’s faith in one God goes back to Moses.", cites: [kaufmann-1960] }
       - { title: "The Early History of God", from: 1990, to: 2002, when: "1990–2002", text: "Mark S. Smith argues that Israel’s religion grew out of the older religion of Canaan.", cites: ["smith-2002|pp. 6–9"] }
+partOf: { question: one-god, text: "This is the longer story, from the gods of Canaan to the exile in Babylon. The short version goes on to the Qur’an:" }
 family:
   title: "The family of gods"
   intro: "People in Canaan did not worship one god. They told of a whole family, with a father, a mother and quarreling children. The names below come from clay tablets found at Ugarit, a city on the coast of Syria that was destroyed about 1190 BCE. The blue lines show what became of each one in the Bible."

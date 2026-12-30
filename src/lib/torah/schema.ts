@@ -175,6 +175,8 @@ export const ReadyStory = z.object({
     rows: z.array(z.object({ label: z.string(), cells: z.array(Sourced) })).min(1),
   }).optional(),
   family: GodsFamily.optional(),
+  /** The question that this story is the long version of, and what to say about it. */
+  partOf: z.object({ question: z.string(), text: z.string() }).optional(),
   /** One other telling, from start to finish. It opens from its teller's row. */
   fuller: z.object({
     teller: z.string(), voice: VoiceEnum, from: From, title: z.string(), intro: z.string(),
@@ -296,9 +298,13 @@ export const Question = z.object({
   stories: z.array(z.string()).default([]),
   essay: z.string().optional(),
   /** What happened, in order, when the answer is a history. */
-  steps: z.array(z.object({ when: z.string(), title: z.string(), text: z.string(), cites: Cites })).default([]),
-  /** A story whose picture of the gods also belongs here. */
-  family: z.string().optional(),
+  steps: z.array(z.object({
+    when: z.string(), title: z.string(), text: z.string(), cites: Cites,
+    /** Where a story tells this step in full: the title of one of its scenes, or its picture of the gods. */
+    more: z.object({ story: z.string(), scene: z.string().optional() }).optional(),
+  })).default([]),
+  /** The story that is the long version of this answer. */
+  longer: z.string().optional(),
   /** Ids of questions that follow on from this one. */
   related: z.array(z.string()).default([]),
   positions: z.array(z.object({ voice: VoiceEnum, from: From, title: z.string(), text: z.string(), cites: Cites })).min(2),

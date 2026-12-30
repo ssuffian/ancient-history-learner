@@ -46,6 +46,12 @@ export function StoryView({ story, places, sources, works = [], before, after, e
           <p className="eyebrow">{story.reference}</p>
           <h1 className="font-display text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl">{story.title}</h1>
           <p className="max-w-2xl font-prose text-xl leading-relaxed text-foreground/85">{story.line}</p>
+          {story.partOf && (
+            <p className="max-w-2xl leading-relaxed">
+              {story.partOf.text}{" "}
+              {questions.filter((q) => q.id === story.partOf!.question).map((q) => <Link key={q.id} href={`/questions/${q.id}`} className="font-semibold text-lapis underline underline-offset-2">{q.question}</Link>)}
+            </p>
+          )}
         </div>
         <VoiceSwitch text={textOf(story)} />
       </header>

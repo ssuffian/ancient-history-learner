@@ -51,9 +51,9 @@ export function YearDates({ built, items }: { built: string; items: YearItem[] }
 
   return (
     <div className="space-y-4">
-      <p className="text-[0.95rem] leading-relaxed text-foreground/80">The bar is the coming year, and the black line is today. {many ? "Each colored mark is a day or a week when this story comes up." : "The colored mark is when this story comes up."}</p>
       <p aria-hidden className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
         {[...new Set(rows.map((r) => r.kind))].map((k) => <span key={k} className="inline-flex items-center gap-1.5"><span className="h-3 w-2 rounded-sm" style={{ background: color(k) }} />{KIND[k]}</span>)}
+        <span className="inline-flex items-center gap-1.5"><span className="h-4 w-0.5 bg-foreground" />Today</span>
       </p>
       {first.next && <p>{many && "Next: "}{link(first)}<span className="sr-only">, {KIND[first.kind]}</span>, {when(first)}{first.next.who && <span className="block text-sm text-foreground/70">{first.next.who}.</span>}</p>}
       {many ? (

@@ -28,6 +28,8 @@ describe("a story's dates in the coming year", () => {
     expect(document.querySelectorAll("summary .min-w-2")).toHaveLength(7);
     expect(document.body.textContent).toContain("Next: Shemot");
     expect(screen.getByText("Show all 7 dates")).toBeTruthy();
+    expect(screen.getByText("Today")).toBeTruthy();
+    expect(document.body.textContent).not.toContain("black line");
   });
   it("moves on to next year once a holiday is over, and keeps its mark inside the bar", async () => {
     expect(await show("the-hammer", "2026-12-29")).toEqual([]);

@@ -1,0 +1,16 @@
+# How each religion reads its scripture through the year (/calendar#cycles).
+- faith: jewish
+  title: Jews
+  line: "The whole Torah, a part each week, in one year."
+  text: "The Torah is divided into 54 parts. One is read aloud in synagogue each Saturday, and sometimes two. In the fall, on the holiday of Simchat Torah, Jews read the last part and start again. A shorter reading from the Prophets goes with each part. Some synagogues spread the Torah over three years."
+  cites: ["wikipedia|Weekly Torah portion", "wikipedia|Triennial cycle"]
+- faith: christian
+  title: Christians
+  line: "It depends on the church. Many follow a plan of three years."
+  text: "Catholic churches and many Protestant ones have a list of readings for each Sunday. One year mostly follows the Gospel of Matthew, the next Mark, and the next Luke. The Gospel of John is read around Easter and at other special times. Orthodox churches use a list that takes one year. In others, such as many Baptist churches, the preacher usually chooses."
+  cites: ["vanderbilt-lectionary|About the readings", "wikipedia|Lectionary", "baptist-news|Lectionary helps some Baptist preachers"]
+- faith: islamic
+  title: Muslims
+  line: "No set part each week, but often the whole Qur’an in one month."
+  text: "At the main prayer on Friday there is a sermon with verses from the Qur’an. We know of no yearly list of verses that mosques share. In some countries, such as Turkey and Egypt, the government sends out the sermon. The time for reading it all is Ramadan, the month of fasting. The Qur’an is divided into 30 parts, so one a day is enough to finish it. In many mosques a part is read aloud each night. Ramadan comes 10 to 12 days earlier each year."
+  cites: ["wikipedia|Khutbah", "wikipedia|Juzʼ", "wikipedia|Tarawih", "wikipedia|Ramadan"]

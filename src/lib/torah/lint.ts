@@ -17,6 +17,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     for (const n of name) yield { owner: "authors (the name of God)", cites: n.cites };
     for (const x of [...clues, ...examples, ...views]) yield { owner: `authors "${x.title}"`, cites: x.cites };
   }
+  for (const c of t.cycles ?? []) yield { owner: `cycle "${c.title}"`, cites: c.cites };
   if (t.josephus) for (const x of Object.values(t.josephus).flat()) yield { owner: `josephus "${x.title}"`, cites: x.cites };
   for (const n of t.names) {
     yield { owner: `name "${n.id}"`, cites: n.torah.cites };

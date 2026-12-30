@@ -94,7 +94,7 @@
     - { title: "The brothers meet", text: "Jacob expects an attack. Esau runs to him, hugs him, and they both weep.", cites: ["gen|Gen 33:1-11"] }
     - { title: "Dinah", text: "Jacob’s daughter is taken by a prince of Shechem. Her brothers trick the town and kill its men. Dinah never speaks.", cites: ["gen|Gen 34:25-31"] }
   matters: "Israel means something like “he struggles with God.” A people is named for wrestling and not for obeying."
-  ask: { q: "Who was the stranger who wrestled with Jacob?", text: "The Bible gives more than one answer. A stranger wrestles with Jacob all night. Genesis calls him “a man,” and Jacob says that he has seen God. The prophet Hosea calls him an angel. The rabbis said that he was the guardian angel of Jacob’s brother, Esau.", cites: ["gen|Gen 32:24-30", "hosea|Hos 12:3-4", "rashi|Genesis 32:25"] }
+  ask: { q: "Who was the stranger who wrestled with Jacob?", text: "The Hebrew Bible gives more than one answer. A stranger wrestles with Jacob all night. Genesis calls him “a man,” and Jacob says that he has seen God. The prophet Hosea calls him an angel. The rabbis said that he was the guardian angel of Jacob’s brother, Esau.", cites: ["gen|Gen 32:24-30", "hosea|Hos 12:3-4", "rashi|Genesis 32:25"] }
 - id: vayeshev
   name: "Vayeshev"
   hebrew: "וישב"
@@ -322,7 +322,7 @@
     - { title: "The priest looks", text: "A mark on the skin is shown to a priest. He does not treat it. He decides what it is, and may wait a week.", cites: ["lev|Lev 13:1-6"] }
     - { title: "Outside the camp", text: "A person with the disease lives alone outside and calls out, “Unclean.”", cites: ["lev|Lev 13:45-46"] }
   matters: "“Unclean” here does not mean dirty or bad. Birth, sickness and death all make a person unclean for a while. These are the edges of life, where people feel helpless."
-  ask: { q: "Was the skin disease in the Bible leprosy?", text: "Probably not. This reading describes a skin disease that makes a person unfit to come near God’s tent. The Hebrew word for it, tzaraat (צָרַעַת), also covers mold on clothes and houses. Old translations called it “leprosy,” which is now the name of a different illness.", cites: ["lev|Lev 13:45-52", "wikipedia|Tzaraath"] }
+  ask: { q: "Was the skin disease in the Torah leprosy?", text: "Probably not. This reading describes a skin disease that makes a person unfit to come near God’s tent. The Hebrew word for it, tzaraat (צָרַעַת), also covers mold on clothes and houses. Old translations called it “leprosy,” which is now the name of a different illness.", cites: ["lev|Lev 13:45-52", "wikipedia|Tzaraath"] }
 - id: metzora
   name: "Metzora"
   hebrew: "מצרע"
@@ -417,7 +417,7 @@
     - { title: "The jealous husband", text: "A wife suspected of cheating drinks water with ink and dust in it. If nothing happens, she is cleared.", cites: ["num|Num 5:16-22"] }
     - { title: "The nazirite", text: "A man or woman can take a vow for a time: no wine, no haircut, no contact with the dead.", cites: ["num|Num 6:1-8"] }
     - { title: "The priests’ blessing", text: "“The LORD bless thee, and keep thee.” Three short lines. Words very close to them were scratched on two tiny rolls of silver about 600 BCE, which were found in a tomb in Jerusalem in 1979.", cites: ["num|Num 6:22-27", "ketef-hinnom|the blessing"] }
-  matters: "Two tiny silver scrolls with words very close to this blessing were found in a tomb in Jerusalem. They date from about 600 BCE and are the oldest known writing that matches words in the Bible."
+  matters: "Two tiny silver scrolls with words very close to this blessing were found in a tomb in Jerusalem. They date from about 600 BCE and are the oldest known writing that matches words in the Hebrew Bible."
   ask: { q: "Was the test for a wife accused of cheating cruel or kind?", text: "Readers see both in it. A husband who suspects his wife may bring her to a priest, who makes her drink bitter water. It shames her on suspicion alone. But the husband may not punish her himself, and the drink is only water, dust and ink. The Mishnah, the first book of the rabbis’ law, says that Rabbi Yohanan ben Zakkai ended the practice in the first century CE.", cites: ["num|Num 5:11-24", "mishnah|Sotah 9:9"] }
 - id: behaalotcha
   name: "Beha’alotcha"
@@ -502,7 +502,7 @@
     - { title: "War on Midian", text: "Israel attacks Midian. Moses is angry that the women were spared. It is one of the hardest chapters in the Torah.", cites: ["num|Num 31:7-18"] }
     - { title: "East of the river", text: "The tribes of Reuben and Gad want to settle east of the Jordan River, outside the promised land. Moses agrees, if they fight beside the others first.", cites: ["num|Num 32:16-23"] }
   matters: "Moses’ own wife and father-in-law were Midianites, and Jethro helped Israel. The Torah does not comment on that when it tells of this war."
-  ask: { q: "How can people read the order to kill the Midianites?", text: "There is no easy way. In this reading Moses orders Israel to kill the people of Midian, even boys and most of the women. Many scholars doubt that it happened as told. The Bible says that not one soldier of Israel died, and Midian is strong again in the Book of Judges. That makes it less likely as history, but the order is still in the text.", cites: ["num|Num 31:1-7", "num|Num 31:15-18", "num|Num 31:49", "judg|Judg 6:1-6", "wikipedia|Numbers 31"] }
+  ask: { q: "How can people read the order to kill the Midianites?", text: "There is no easy way. In this reading Moses orders Israel to kill the people of Midian, even boys and most of the women. Many scholars doubt that it happened as told. The Book of Numbers says that not one soldier of Israel died, and Midian is strong again in the Book of Judges. That makes it less likely as history, but the order is still in the text.", cites: ["num|Num 31:1-7", "num|Num 31:15-18", "num|Num 31:49", "judg|Judg 6:1-6", "wikipedia|Numbers 31"] }
 - id: masei
   name: "Masei"
   hebrew: "מסעי"

@@ -37,7 +37,7 @@ describe("the people on the places map", () => {
     fireEvent.click(await screen.findByRole("button", { name: /^Moab/ }));
     fireEvent.click(screen.getByRole("button", { name: "Read more: Moab" }));
     const box = within(screen.getByRole("dialog", { name: "Moab" }));
-    expect(box.getByRole("heading", { name: "In the Bible" })).toBeTruthy();
+    expect(box.getByRole("heading", { name: "In the stories" })).toBeTruthy();
     expect(box.getByText("Ruth and Naomi").closest("details")!.textContent).toMatch(/Moab/);
     expect(box.getByRole("link", { name: /related to Israel/ }).getAttribute("href")).toBe("/neighbors#moabites");
   });

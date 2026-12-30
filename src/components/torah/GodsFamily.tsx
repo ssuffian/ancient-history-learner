@@ -64,7 +64,7 @@ export function GodsFamily({ family, sources }: { family: Family; sources: Sourc
           <div key={g.id} className="space-y-1.5 border-t border-[var(--limestone-line)] pt-3">
             <dt className="font-display text-lg font-semibold leading-snug">{g.name}, <span className="font-normal">{g.role}</span></dt>
             <dd className="leading-relaxed"><Words text={g.text} /></dd>
-            <dd className="leading-relaxed"><strong className="text-sm">In the Bible: </strong><Words text={g.bible} /></dd>
+            <dd className="leading-relaxed"><strong className="text-sm">In the Hebrew Bible: </strong><Words text={g.bible} /></dd>
             <dd><Cites cites={g.cites} sources={sources} /></dd>
           </div>
         ))}

@@ -11,10 +11,22 @@ const part = (name: string) => within(screen.getByRole("region", { name }));
 describe("the home page", () => {
   it("has this week and three more, and the holidays within a month", async () => {
     await at("2026-12-29");
-    const week = part("This week’s reading");
+    const week = part("This week’s readings");
     expect(week.getByRole("heading", { name: "Shemot" })).toBeTruthy();
     expect(week.getAllByRole("listitem").map((x) => x.querySelector("a")!.textContent)).toEqual(["Va’era", "Bo", "Beshalach"]);
     expect(part("Holidays in the next month").getAllByRole("heading", { level: 3 }).map((x) => x.textContent)).toEqual([expect.stringMatching(/Christmas/), expect.stringMatching(/Tu Bi/)]);
+  });
+  it("gives this Sunday’s reading in churches, and says when Muslims read the Qur’an", async () => {
+    await at("2026-12-29");
+    const week = part("This week’s readings");
+    expect(week.getByText("Christians, Sunday, January 3, 2027")).toBeTruthy();
+    expect(week.getByRole("heading", { name: "The Gospel of John" })).toBeTruthy();
+    expect(week.getByText("John 1:1-9, 10-18")).toBeTruthy();
+    expect(week.getByText(/no set part for each week/).textContent).toMatch(/Ramadan, which starts in 6 weeks/);
+  });
+  it("says so during Ramadan", async () => {
+    await at("2027-02-20");
+    expect(part("This week’s readings").getByText(/no set part for each week/).textContent).toMatch(/It is Ramadan now/);
   });
   it("names the next holiday when none is near", async () => {
     await at("2027-06-20");

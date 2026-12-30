@@ -5,7 +5,7 @@
   name: Moses
   group: start
   when: No certain date
-  line: "In the Bible, he leads the people of Israel out of Egypt and receives the Torah at Mount Sinai."
+  line: "In the Book of Exodus, he leads the people of Israel out of Egypt and receives the Torah at Mount Sinai."
   text: "The Torah is the first five books of the Jewish Bible. The rabbis taught that Moses received more than those books. God also taught him how to understand them, they said, and this teaching was passed on by word of mouth. They call it the Oral Torah. This chain is their account of how it reached them. It opens Pirkei Avot, “Chapters of the Fathers,” a short book of rabbis’ sayings from about 200 CE."
   cites: ["mishnah|Avot 1:1", "exod|Exod 24:12"]
   see: [Moses at Mount Sinai]
@@ -26,7 +26,7 @@
   basis: later
   when: Several hundred years
   line: "The leaders after Joshua, and then the prophets, such as Samuel, Isaiah and Jeremiah."
-  text: "Pirkei Avot passes over the whole time of the judges and the kings in a few words, and it gives no names. The Bible does say that some elders lived on after Joshua and remembered what God had done. The list also leaves out the priests, although the Bible makes them teachers of the law."
+  text: "Pirkei Avot passes over the whole time of the judges and the kings in a few words, and it gives no names. The Book of Joshua does say that some elders lived on after Joshua and remembered what God had done. The list also leaves out the priests, although the Torah makes them teachers of the law."
   cites: ["mishnah|Avot 1:1", "josh|Josh 24:31", "lev|Lev 10:8-11"]
   go: [{ label: "Who was in charge in those years: judges, kings and priests", href: "/stories#judges" }]
 - id: great-assembly
@@ -37,7 +37,7 @@
   basis: later
   when: Between about 500 and 300 BCE
   line: "A council of teachers in Jerusalem, after the Jews came back from exile in Babylon."
-  text: "The rabbis say that these men set the words of the main Jewish prayers and decided which books belong in the Bible. Modern scholars do not agree on what it was. Some think that no such council existed. Others think that the name stands for a whole period of time."
+  text: "The rabbis say that these men set the words of the main Jewish prayers and decided which books belong in the Hebrew Bible. Modern scholars do not agree on what it was. Some think that no such council existed. Others think that the name stands for a whole period of time."
   cites: ["mishnah|Avot 1:1", "wikipedia|Great Assembly"]
 - id: simeon-the-just
   name: Simeon the Just
@@ -197,7 +197,7 @@
   basis: later
   when: Lived from 1040 to 1105 CE
   line: "A rabbi in Troyes, in the north of France."
-  text: "His name is short for Rabbi Shlomo Yitzchaki. He wrote notes that explain nearly the whole Talmud, a few words at a time, and more notes on the Bible. They have been printed beside the text ever since there were printed Talmuds. Many Jewish children still learn the Torah with them."
+  text: "His name is short for Rabbi Shlomo Yitzchaki. He wrote notes that explain nearly the whole Talmud, a few words at a time, and more notes on the Hebrew Bible. They have been printed beside the text ever since there were printed Talmuds. Many Jewish children still learn the Torah with them."
   cites: ["wikipedia|Rashi", "rashi|Genesis 1:1"]
 - id: rabbis-today
   name: Rabbis today
@@ -207,5 +207,5 @@
   basis: later
   when: To the present day
   line: "A rabbi is a teacher of Jewish law and life, not a priest."
-  text: "A new rabbi still receives semikhah, the title given by a teacher or a school. The old form was said to go back hand to hand to Moses. It ended in the 300s or 400s CE, so today’s form is a later one with the same name. Jews do not agree on the Oral Torah either. Orthodox Jews hold that God gave it to Moses. Many other Jews see it as the work of the rabbis over time. Karaite Jews do not accept it at all and follow only the Bible."
+  text: "A new rabbi still receives semikhah, the title given by a teacher or a school. The old form was said to go back hand to hand to Moses. It ended in the 300s or 400s CE, so today’s form is a later one with the same name. Jews do not agree on the Oral Torah either. Orthodox Jews hold that God gave it to Moses. Many other Jews see it as the work of the rabbis over time. Karaite Jews do not accept it at all and follow only the Hebrew Bible."
   cites: ["wikipedia|Semikhah", "wikipedia|Karaite Judaism"]

@@ -398,6 +398,12 @@ export const Calendar = z.object({
   others: z.array(z.object({ holiday: z.string(), start: z.iso.date(), end: z.iso.date(), who: z.string().optional() })).default([]),
 });
 export type Calendar = z.infer<typeof Calendar>;
+/** The Gospel read each Sunday in the churches that share the Revised Common Lectionary (sundays.json), with a line of ours on each (gospels.yaml). */
+export const Sundays = z.object({ source: z.string(), link: z.url(), sundays: z.array(z.object({ date: z.iso.date(), reading: z.string().min(1) })) });
+export interface Sunday { date: string; reading: string; line: string }
+/** How a religion reads its scripture through the year (cycles.yaml). */
+export const Cycle = z.object({ faith: z.enum(["jewish", "christian", "islamic"]), title: z.string(), line: z.string(), text: z.string(), cites: Cites });
+export type Cycle = z.infer<typeof Cycle>;
 
 const Year = z.number().int();
 /** Dates a chart bar can carry. `about` names the ends that are estimates. */
@@ -527,6 +533,8 @@ export interface Torah {
   portions: Portion[];
   holidays: Holiday[];
   calendar: Calendar;
+  sundays?: { source: string; link: string; list: Sunday[] };
+  cycles?: Cycle[];
   stories: TorahStory[];
   /** What came after: Joshua to 70 CE. */
   later: LaterPeriod[];

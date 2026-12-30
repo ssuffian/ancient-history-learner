@@ -47,7 +47,7 @@ describe("story timeline", () => {
     const row = screen.getByRole("button", { name: /^David and Goliath/ });
     expect(row.textContent).toMatch(/Takes place: In the reign of King Saul \(about 1030–970 BCE\).*Written:/);
     fireEvent.click(row);
-    expect(screen.queryByText(/Nothing outside the Bible mentions the fight/)).toBeNull();
+    expect(screen.queryByText(/Nothing outside the scriptures mentions the fight/)).toBeNull();
     expect(screen.queryByRole("checkbox")).toBeNull();
     expect(screen.getByRole("button", { name: "Beginnings" })).toBeTruthy();
   });

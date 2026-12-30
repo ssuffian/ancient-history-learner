@@ -4,7 +4,7 @@ import { cache } from "react";
 import * as yaml from "js-yaml";
 import { z } from "zod";
 import {
-  Authors, Josephus, Book, Calendar, Card, Holiday, LaterPeriod, Neighbor, Podcast, Portion, Question, Teller, PeopleMore, Territories, Timeline, TorahName, TorahPerson, TorahPlace, TorahStory, Tradition, Word, Work, Writing, Follower, type Torah,
+  Authors, Cycle, Josephus, Sundays, Book, Calendar, Card, Holiday, LaterPeriod, Neighbor, Podcast, Portion, Question, Teller, PeopleMore, Territories, Timeline, TorahName, TorahPerson, TorahPlace, TorahStory, Tradition, Word, Work, Writing, Follower, type Torah,
 } from "./schema";
 
 async function readList<T extends z.ZodType>(dir: string, file: string, item: T): Promise<z.output<T>[]> {
@@ -37,9 +37,19 @@ async function readHolidays(dir: string): Promise<Holiday[]> {
 }
 
 /** The Torah content layer (content/torah). Read once per request or build worker. */
+/** Each Sunday’s Gospel reading, with our line on it. */
+async function readSundays(dir: string) {
+  const lines = await readOne(dir, "gospels.yaml", z.record(z.string(), z.string()));
+  const { source, link, sundays } = Sundays.parse(JSON.parse(await fs.readFile(path.join(dir, "sundays.json"), "utf8")));
+  return { source, link, list: sundays.map((s) => {
+    if (!lines[s.reading]) throw new Error(`gospels.yaml has no line for ${s.reading}`);
+    return { ...s, line: lines[s.reading] };
+  }) };
+}
+
 export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
-  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus] = await Promise.all([
+  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, sundays] = await Promise.all([
     readStories(dir),
     readList(dir, "later.yaml", LaterPeriod),
     readList(dir, "people.yaml", TorahPerson),
@@ -67,6 +77,8 @@ export const loadTorah = cache(async (root: string = process.cwd()): Promise<Tor
     readList(dir, "companions.yaml", Follower),
     readOne(dir, "authors.yaml", Authors),
     readOne(dir, "josephus.yaml", Josephus),
+    readList(dir, "cycles.yaml", Cycle),
+    readSundays(dir),
   ]);
-  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus };
+  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, sundays };
 });

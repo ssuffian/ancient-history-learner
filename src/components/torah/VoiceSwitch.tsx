@@ -17,7 +17,7 @@ function VoiceInUrl() {
 }
 
 /** “Who’s telling it?” One choice, shared by every Torah page. */
-export function VoiceSwitch({ className, text = "Torah" }: { className?: string; text?: "Torah" | "Bible" | "main story" }) {
+export function VoiceSwitch({ className, text = "Torah" }: { className?: string; text?: "Torah" | "Hebrew Bible" | "main story" }) {
   const voice = useVoice();
   return (
     <div role="group" aria-label="Who’s telling it?" className={cn("space-y-2", className)}>

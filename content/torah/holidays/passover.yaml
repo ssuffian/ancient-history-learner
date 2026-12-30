@@ -13,7 +13,7 @@ season: 4
 line: The night Israel left Egypt, told again at the table each spring.
 story:
   - title: Slaves in Egypt
-    text: The family of Jacob, also called Israel, has grown into a people in Egypt. A new king fears them. He sets masters over them and forces them to build cities for him. The work is hard, and the Bible says it makes their lives bitter. But the more he crushes them, the more they grow in number.
+    text: The family of Jacob, also called Israel, has grown into a people in Egypt. A new king fears them. He sets masters over them and forces them to build cities for him. The work is hard, and the Book of Exodus says it makes their lives bitter. But the more he crushes them, the more they grow in number.
     cites: [exod|Exod 1:8-14]
   - title: A meal with shoes on
     text: God sends Moses to demand that the people go free. The king keeps refusing, and disasters strike Egypt. Before the last one, each family in Israel roasts a lamb. They put its blood on their doorposts. They eat it with flat bread and bitter herbs, dressed for a journey. God says he will pass over every house with the blood.
@@ -33,7 +33,7 @@ changed:
     to: -622
     when: About 622 BCE
     title: A king calls everyone to Jerusalem
-    text: Josiah, a king of Judah, orders the whole people to keep Passover in Jerusalem. The Book of Kings says that no Passover like it had been kept since the time of the judges, long before. So the Bible itself remembers a change here. A meal at home had become a feast at the Temple.
+    text: Josiah, a king of Judah, orders the whole people to keep Passover in Jerusalem. The Book of Kings says that no Passover like it had been kept since the time of the judges, long before. So the book itself remembers a change here. A meal at home had become a feast at the Temple.
     cites: [2kgs|2 Kgs 23:21-23, exod|Exod 12:3-7]
   - from: -419
     to: -419
@@ -89,7 +89,7 @@ around:
     cites: [shalom-passover|Passover in Ethiopia, wikipedia|Haymanot]
   - place: Iraq and Egypt
     who: Karaite Jews, who follow the Hebrew Bible and not the Talmud
-    title: Only what the Bible says
+    title: Only what the Hebrew Bible says
     text: Karaites set the date by looking for ripe barley, as they read the Torah to say. So their Passover can fall on a different day. They keep seven days everywhere. They have their own Haggadah and no Seder plate. Traditionally they drink no wine that night, because wine is fermented.
     cites: [wikipedia|Passover, wikipedia|Karaite Judaism, wikipedia|Haggadah]
   - place: Mount Gerizim, near Nablus

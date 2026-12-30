@@ -12,7 +12,7 @@
 - term: Adam and Eve
   kind: story
   also: [garden of eden, eden, forbidden fruit, tree of knowledge, the apple, the serpent, the snake in the garden, the fall, original sin, adams rib, fig leaf]
-  text: "God puts the first man and woman in a garden and forbids the fruit of one tree. A snake talks the woman into eating it, and the man eats too. They see that they are naked, and God sends them out. The Bible never says that the fruit was an apple."
+  text: "God puts the first man and woman in a garden and forbids the fruit of one tree. A snake talks the woman into eating it, and the man eats too. They see that they are naked, and God sends them out. Genesis never says that the fruit was an apple."
   cites: ["gen|Gen 3:1-7", "gen|Gen 3:22-24"]
   stories: [creation-and-eden]
 - term: Cain and Abel
@@ -245,7 +245,7 @@
 - term: Elijah’s chariot of fire
   kind: story
   also: [chariots of fire, chariot of fire, elijah goes to heaven, swing low sweet chariot, elijahs mantle, pass the mantle, still small voice]
-  text: "The prophet Elijah never dies in the Bible. A chariot of fire comes, and a storm takes him up to heaven. His student Elisha picks up his cloak. That is why people wait for him to come back. Jews set out a cup for him at Passover."
+  text: "The prophet Elijah never dies in the Hebrew Bible. A chariot of fire comes, and a storm takes him up to heaven. His student Elisha picks up his cloak. That is why people wait for him to come back. Jews set out a cup for him at Passover."
   cites: ["2kgs|2 Kgs 2:8-14", "mal|Mal 4:5-6"]
   stories: [fire-on-carmel]
   when: { group: divided-kingdom, set: { from: -855, to: -840, guess: true, label: "About 850 BCE" }, wrote: kings }
@@ -264,7 +264,7 @@
 - term: The ten lost tribes
   kind: story
   also: [lost tribes, lost tribes of israel, ten lost tribes, fall of samaria, fall of israel]
-  text: "Assyria, an empire in northern Iraq, conquers the northern kingdom of Israel in about 722 BCE and moves many of its people away. The Bible does not tell what became of them. Ever since, people all over the world have been said to be the lost tribes. The archaeologist Israel Finkelstein thinks that only about one person in five was taken, and that many fled south to Judah."
+  text: "Assyria, an empire in northern Iraq, conquers the northern kingdom of Israel in about 722 BCE and moves many of its people away. The Hebrew Bible does not tell what became of them. Ever since, people all over the world have been said to be the lost tribes. The archaeologist Israel Finkelstein thinks that only about one person in five was taken, and that many fled south to Judah."
   cites: ["2kgs|2 Kgs 17:5-6", "wikipedia|Ten Lost Tribes"]
   when: { group: divided-kingdom, set: { from: -722, to: -720, label: "722 to 720 BCE" }, wrote: kings }
 - term: King Josiah finds a book
@@ -381,7 +381,7 @@
 - term: Salome and John the Baptist
   kind: story
   also: [john the baptist, salome, head on a platter, dance of the seven veils, herodias]
-  text: "John is a Jewish preacher who washes people in the Jordan River as a sign that they will change. Jesus comes to him too. John says that the ruler Herod Antipas had no right to marry his brother’s wife. Her daughter dances for Herod, and asks for John’s head on a plate. The Bible does not name her. Josephus, a Jewish historian, calls her Salome."
+  text: "John is a Jewish preacher who washes people in the Jordan River as a sign that they will change. Jesus comes to him too. John says that the ruler Herod Antipas had no right to marry his brother’s wife. Her daughter dances for Herod, and asks for John’s head on a plate. The New Testament does not name her. Josephus, a Jewish historian, calls her Salome."
   cites: ["mark|Mark 1:4-9", "mark|Mark 6:17-28", "josephus-antiquities|18.5.4"]
 - term: Hillel and the man on one foot
   kind: story
@@ -473,31 +473,31 @@
 - term: Nothing new under the sun
   kind: saying
   also: [nothing new under the sun, vanity of vanities, all is vanity, ecclesiastes, kohelet, chasing the wind]
-  text: "From Ecclesiastes, a book in the Bible by someone who has tried everything and asks what it was for. Its Hebrew name is Kohelet. By tradition King Solomon wrote it. Most scholars think it is hundreds of years later. Many Jews read it at the feast of Sukkot."
+  text: "From Ecclesiastes, a book in the Hebrew Bible by someone who has tried everything and asks what it was for. Its Hebrew name is Kohelet. By tradition King Solomon wrote it. Most scholars think it is hundreds of years later. Many Jews read it at the feast of Sukkot."
   cites: ["eccl|Eccl 1:1-9", "wikipedia|Ecclesiastes"]
 - term: A time for everything
   kind: saying
   also: [a time to be born and a time to die, to everything there is a season, turn turn turn, a time to every purpose, a time to weep, a season for everything]
-  text: "A poem in Ecclesiastes, a book of the Bible: a time to be born and a time to die, a time for war and a time for peace. It is often read at funerals. The song “Turn! Turn! Turn!” uses its words."
+  text: "A poem in Ecclesiastes, a book of the Hebrew Bible: a time to be born and a time to die, a time for war and a time for peace. It is often read at funerals. The song “Turn! Turn! Turn!” uses its words."
   cites: ["eccl|Eccl 3:1-8"]
 - term: Fly in the ointment
   kind: saying
-  text: "One small thing that spoils something good. It comes from Ecclesiastes, a book of the Bible: dead flies make a perfumer’s oil stink."
+  text: "One small thing that spoils something good. It comes from Ecclesiastes, a book of the Hebrew Bible: dead flies make a perfumer’s oil stink."
   cites: ["eccl|Eccl 10:1"]
 - term: Pride goes before a fall
   kind: saying
   also: [pride comes before the fall, pride goeth before destruction, spare the rod, spare the rod spoil the child, book of proverbs, proverbs]
-  text: "From Proverbs, a collection of wise sayings in the Bible. The full line is: “Pride goes before destruction, and a proud spirit before a fall.” “Spare the rod” comes from the same book."
+  text: "From Proverbs, a collection of wise sayings in the Hebrew Bible. The full line is: “Pride goes before destruction, and a proud spirit before a fall.” “Spare the rod” comes from the same book."
   cites: ["prov|Prov 16:18", "prov|Prov 13:24"]
 - term: By the skin of my teeth
   kind: saying
   also: [skin of my teeth, skin of your teeth]
-  text: "Only just. Job says it, a man in the Bible who has lost almost everything. Teeth have no skin, so nobody is quite sure what he meant."
+  text: "Only just. Job says it, a man in the Hebrew Bible who has lost almost everything. Teeth have no skin, so nobody is quite sure what he meant."
   cites: ["job|Job 19:20"]
 - term: How the mighty have fallen
   kind: saying
   also: [how are the mighty fallen]
-  text: "Today people say it when someone powerful is brought low, often with a smile. In the Bible it is a cry of grief. David sings it for King Saul and his friend Jonathan, who died in battle."
+  text: "Today people say it when someone powerful is brought low, often with a smile. In the Book of Samuel it is a cry of grief. David sings it for King Saul and his friend Jonathan, who died in battle."
   cites: ["2sam|2 Sam 1:19-27"]
   stories: [the-fall-of-the-house-of-saul]
 - term: A leopard cannot change its spots
@@ -518,7 +518,7 @@
 - term: Dust to dust
   kind: saying
   also: [ashes to ashes, for dust you are, dust thou art, to dust you shall return]
-  text: "God says it to Adam as he leaves the garden: you were made from the ground, and will go back to it. “Ashes to ashes, dust to dust” is not in the Bible. It comes from the English church’s burial service."
+  text: "God says it to Adam as he leaves the garden: you were made from the ground, and will go back to it. “Ashes to ashes, dust to dust” is not in the Jewish or the Christian Bible. It comes from the English church’s burial service."
   cites: ["gen|Gen 3:19", "wikipedia|Ashes to ashes"]
 - term: The olive branch
   questions: [is-the-flood-older]
@@ -557,13 +557,13 @@
 - term: Lilith
   kind: being
   also: [lilit, adams first wife, first wife of adam, lilith fair]
-  text: "A female demon in Jewish legend. She is not in the story of Adam and Eve. The Bible has the word once, in a list of wild creatures. The Talmud warns of a night demon with long hair. A medieval book, the Alphabet of Ben Sira, first tells that she was Adam’s first wife, and left because she would not lie beneath him. Some feminists have made her a hero."
+  text: "A female demon in Jewish legend. She is not in the story of Adam and Eve. The Hebrew Bible has the word once, in a list of wild creatures. The Talmud warns of a night demon with long hair. A medieval book, the Alphabet of Ben Sira, first tells that she was Adam’s first wife, and left because she would not lie beneath him. Some feminists have made her a hero."
   cites: ["isa|Isa 34:14", "talmud-bavli|Shabbat 151b:10", "wikipedia|Lilith"]
 - term: Leviathan
   questions: [one-god]
   kind: being
   also: [livyatan, sea monster, leviathon, hobbes leviathan]
-  text: "A giant sea monster in the Bible. Tablets from Ugarit, an old city in Syria, tell of a twisting sea snake with almost the same name, which the storm god Baal kills. One psalm says that God crushed its heads. Another says that God made it to play in the sea. The rabbis say that good people will eat it at a great feast at the end of time."
+  text: "A giant sea monster in the Hebrew Bible. Tablets from Ugarit, an old city in Syria, tell of a twisting sea snake with almost the same name, which the storm god Baal kills. One psalm says that God crushed its heads. Another says that God made it to play in the sea. The rabbis say that good people will eat it at a great feast at the end of time."
   cites: ["ps|Ps 74:13-14", "ps|Ps 104:25-26", "job|Job 41:1-8", "talmud-bavli|Bava Batra 75a:1"]
 - term: Behemoth
   kind: being
@@ -619,7 +619,7 @@
 - term: Monotheism
   kind: idea
   also: [monotheism, one god, belief in one god, evolution of monotheism, polytheism, monolatry, henotheism, many gods, first monotheists]
-  text: "The belief that there is only one God. Judaism, Christianity and Islam all teach it. The Bible’s story begins with one God. Many historians think that Israel came to the idea in steps: first many gods, then worship of only one, and then the belief that no others exist."
+  text: "The belief that there is only one God. Judaism, Christianity and Islam all teach it. The Hebrew Bible’s story begins with one God. Many historians think that Israel came to the idea in steps: first many gods, then worship of only one, and then the belief that no others exist."
   cites: ["isa|Isa 45:5", "quran|Q 112:1-4", "smith-2002|pp. 195–198"]
   questions: [one-god]
 - term: Constantine
@@ -729,7 +729,7 @@
 - term: Hell in Judaism
   kind: idea
   also: [gehenna, gehinnom, sheol, jewish hell, do jews believe in hell, afterlife, do jews believe in heaven, olam haba, world to come]
-  text: "The Bible mostly speaks of Sheol, a dim place where all the dead go. Later the rabbis taught of a world to come, and of Gehinnom, where souls are cleaned for up to twelve months. The name comes from a valley beside Jerusalem where the Bible says that children were burned. Jews still hold different views."
+  text: "The Hebrew Bible mostly speaks of Sheol, a dim place where all the dead go. Later the rabbis taught of a world to come, and of Gehinnom, where souls are cleaned for up to twelve months. The name comes from a valley beside Jerusalem where the Book of Jeremiah says that children were burned. Jews still hold different views."
   cites: ["ps|Ps 88:3-6", "jer|Jer 7:31-32", "mishnah|Eduyot 2:10", "mishnah|Sanhedrin 10:1"]
 - term: Amen
   kind: idea
@@ -758,7 +758,7 @@
   questions: [is-the-flood-older]
   kind: person
   also: [methusela, oldest man in the bible, old as methuselah, 969 years]
-  text: "The person who lives longest in the Bible: 969 years. He is Noah’s grandfather. By the Torah’s own numbers he dies in the year of the flood. “As old as Methuselah” still means very old. Older king lists from Iraq give their kings reigns of thousands of years."
+  text: "The person who lives longest in the Hebrew Bible: 969 years. He is Noah’s grandfather. By the Torah’s own numbers he dies in the year of the flood. “As old as Methuselah” still means very old. Older king lists from Iraq give their kings reigns of thousands of years."
   cites: ["gen|Gen 5:25-27", "sumerian-king-list"]
   stories: [the-flood]
 - term: Melchizedek
@@ -774,12 +774,12 @@
 - term: Miriam
   kind: person
   also: [miriam the prophet, song of miriam, sister of moses]
-  text: "The sister of Moses and Aaron, and the first woman whom the Bible calls a prophet. She leads the women in song after Israel crosses the sea. Later she asks whether God has spoken only through Moses, and is struck with a skin disease. Phyllis Trible, a Bible scholar who taught at Union Theological Seminary in New York, argues that the long song at the sea was first Miriam’s. The prophet Micah, she adds, remembers her as the equal of her brothers."
+  text: "The sister of Moses and Aaron, and the first woman whom the Hebrew Bible calls a prophet. She leads the women in song after Israel crosses the sea. Later she asks whether God has spoken only through Moses, and is struck with a skin disease. Phyllis Trible, a Bible scholar who taught at Union Theological Seminary in New York, argues that the long song at the sea was first Miriam’s. The prophet Micah, she adds, remembers her as the equal of her brothers."
   cites: ["exod|Exod 15:20-21", "num|Num 12:1-15", "micah|Mic 6:4", "jwa|Miriam: Bible"]
 - term: Mary Magdalene
   kind: person
   also: [magdalene, mary of magdala]
-  text: "A follower of Jesus from the town of Magdala. All four Gospels place her at his empty tomb, and in John she is the first to see him alive. The Bible never says that she was a prostitute. A pope joined her with another woman’s story in 591."
+  text: "A follower of Jesus from the town of Magdala. All four Gospels place her at his empty tomb, and in John she is the first to see him alive. The New Testament never says that she was a prostitute. A pope joined her with another woman’s story in 591."
   cites: ["john|John 20:11-18", "luke|Luke 8:1-3", "wikipedia|Mary Magdalene"]
 - term: Judas
   kind: person
@@ -805,7 +805,7 @@
 - term: The Queen of Heaven
   kind: being
   also: [queen of heaven, cakes for the queen of heaven]
-  text: "A goddess whom some people of Judah, the kingdom around Jerusalem, honored with cakes and wine. The prophet Jeremiah tells them to stop. The women answer that life was better when they did it. The Bible does not give her name. Scholars often guess Ishtar, the great goddess of Babylonia, or Astarte, a goddess of Canaan. Catholics use the same title for Mary, the mother of Jesus."
+  text: "A goddess whom some people of Judah, the kingdom around Jerusalem, honored with cakes and wine. The prophet Jeremiah tells them to stop. The women answer that life was better when they did it. The Book of Jeremiah does not give her name. Scholars often guess Ishtar, the great goddess of Babylonia, or Astarte, a goddess of Canaan. Catholics use the same title for Mary, the mother of Jesus."
   cites: ["jer|Jer 44:15-19", "wikipedia|Queen of Heaven (antiquity)"]
   stories: [how-el-became-god]
   questions: [did-god-have-a-wife]

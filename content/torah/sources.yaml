@@ -885,6 +885,10 @@ about:
     about: "A free encyclopedia of Jewish women, from the Bible to today. Each article is signed by the scholar who wrote it."
   catholic-encyclopedia:
     about: "An encyclopedia by Catholic scholars, printed in New York from 1907 to 1912. Each article is signed. Some of its history has been revised since."
+  vanderbilt-lectionary:
+    about: "The list of Bible readings that many Protestant churches share, put online by the library of Vanderbilt University in Tennessee."
+  baptist-news:
+    about: "A news service in the United States run by Baptists, one of the large families of Protestant churches."
   bible-odyssey:
     about: "Short articles on the Bible by university scholars, published free by the Society of Biblical Literature. Each one is signed."
   livius:
@@ -4672,6 +4676,24 @@ passages:
   "wikipedia|Eid al-Fitr":
     note: "Tells the report that Muhammad set up two feasts in Medina, and describes the prayer and the gift to the poor."
     link: "https://en.wikipedia.org/wiki/Eid_al-Fitr"
+  "wikipedia|Weekly Torah portion":
+    note: "Explains the 54 parts of the Torah and how they fill the weeks of a year."
+    link: "https://en.wikipedia.org/wiki/Weekly_Torah_portion"
+  "wikipedia|Lectionary":
+    note: "Compares the lists of readings that churches use: three years for Catholics and many Protestants, one year for Orthodox churches."
+    link: "https://en.wikipedia.org/wiki/Lectionary"
+  "wikipedia|Khutbah":
+    note: "Describes the Friday sermon in the mosque, and the countries where the government sends it out."
+    link: "https://en.wikipedia.org/wiki/Khutbah"
+  "wikipedia|Juzʼ":
+    note: "Explains the 30 parts of the Qur’an, and how they help people to read it in a month."
+    link: "https://en.wikipedia.org/wiki/Juz%27"
+  "vanderbilt-lectionary|About the readings":
+    note: "Explains the list that many Protestant churches share, and which Gospel belongs to each year."
+    link: "https://lectionary.library.vanderbilt.edu/faq/"
+  "baptist-news|Lectionary helps some Baptist preachers":
+    note: "A report from 2007. Some Baptist pastors use a list of readings, and say why."
+    link: "https://baptistnews.com/article/lectionaryhelpssomebaptistpreachersfeedtheirflocksabalanceddiet/"
   "wikipedia|Tarawih":
     note: "Describes the Sunni night prayers of Ramadan, how Umar organized them, and why Shia Muslims do not say them as a group."
     link: "https://en.wikipedia.org/wiki/Tarawih"

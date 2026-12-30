@@ -39,13 +39,13 @@ written:
     - { title: A chapter that does not belong, text: "Joseph is sold, and then the story leaves him for a whole chapter about Judah and Tamar. The end of chapter 37 is repeated when the story comes back to him.", cites: ["gen|Gen 37:36", "gen|Gen 38:1", "gen|Gen 39:1"] }
   caution: "A late writer can know old stories, and an old story can be given new names. None of these clues dates the whole of it."
 meanwhile:
-  - { who: Egypt, text: "Papyri list people with names like those in the Bible who worked in Egyptian houses in the 1700s BCE. From about 1650 BCE kings from the east, the Hyksos, ruled the north from a city called Avaris.", cites: ["wikipedia|Papyrus Brooklyn 35.1446", "thetorah|We Were Slaves to the Hyksos in Egypt"] }
+  - { who: Egypt, text: "Papyri list people with names like those in the Hebrew Bible who worked in Egyptian houses in the 1700s BCE. From about 1650 BCE kings from the east, the Hyksos, ruled the north from a city called Avaris.", cites: ["wikipedia|Papyrus Brooklyn 35.1446", "thetorah|We Were Slaves to the Hyksos in Egypt"] }
   - { who: Babylon, text: "In the laws of King Hammurabi, from about 1750 BCE, a slave’s death is paid for with a third of a mina of silver. That is twenty shekels.", cites: ["hammurabi-laws|252"] }
 timeline:
   line: "The story of Joseph is set in an Egypt of long ago, whose kings are not named. As we read it, it took shape centuries later, and Jews, Christians and Muslims went on telling it."
   band: { from: -900, to: -400, label: Genesis 37–50 is probably being written }
   set:
-    - { title: "The Bible’s own count", from: -1545, to: -1523, when: "About 1545–1523 BCE", voice: torah, text: "Years 2216 to 2238 on the traditional count, from the sale to the move.", cites: ["gen|Gen 41:46", "gen|Gen 47:9"] }
+    - { title: "The count in Genesis", from: -1545, to: -1523, when: "About 1545–1523 BCE", voice: torah, text: "Years 2216 to 2238 on the traditional count, from the sale to the move.", cites: ["gen|Gen 41:46", "gen|Gen 47:9"] }
     - { title: "When Canaanites ruled the north of Egypt", from: -1650, to: -1550, when: "About 1650–1550 BCE", voice: scholars, guess: true, text: "Some readers have put Joseph here, under kings from his own part of the world. It is a guess.", cites: ["thetorah|We Were Slaves to the Hyksos in Egypt"] }
   written:
     - { title: "With Moses, by tradition", from: -1310, to: -1270, when: "About 1300 BCE", voice: jewish, text: "In Jewish tradition it is one of the parts of the Torah that Moses wrote down.", cites: ["talmud-bavli|Bava Batra 14b"] }
@@ -146,7 +146,7 @@ scenes:
         teller: scholars
         title: What was the coat?
         theory: A word nobody can translate for certain
-        text: "The Hebrew for Joseph’s coat is ketonet passim (כְּתֹנֶת פַּסִּים). The first word means a long shirt, and the second is a puzzle. The old Greek translation took it as “many-colored,” and so do many English Bibles. Others think that it means a robe that reached the hands and feet. Only one other person in the Bible wears one: Tamar, a daughter of King David."
+        text: "The Hebrew for Joseph’s coat is ketonet passim (כְּתֹנֶת פַּסִּים). The first word means a long shirt, and the second is a puzzle. The old Greek translation took it as “many-colored,” and so do many English Bibles. Others think that it means a robe that reached the hands and feet. Only one other person in the Hebrew Bible wears one: Tamar, a daughter of King David."
         cites: ["gen|Gen 37:3", "2sam|2 Sam 13:18-19", "bible-odyssey|Joseph and His Clothing", "septuagint|Gen 37:3"]
         matters: "Her verse says that kings’ daughters dressed like that. So it was a prince’s robe, whatever its color, and no use for work."
         more:
@@ -168,7 +168,7 @@ scenes:
         teller: neighbors
         title: The price of a slave
         works: [hammurabi-laws]
-        text: "In the laws of King Hammurabi of Babylon, from about 1750 BCE, the owner of a slave killed by an ox is paid a third of a mina of silver. That is twenty shekels, the price paid for Joseph. An Egyptian list from the 1700s BCE names some ninety-five servants of one household. Close to half have names from Canaan and nearby, and a few are like names in the Bible."
+        text: "In the laws of King Hammurabi of Babylon, from about 1750 BCE, the owner of a slave killed by an ox is paid a third of a mina of silver. That is twenty shekels, the price paid for Joseph. An Egyptian list from the 1700s BCE names some ninety-five servants of one household. Close to half have names from Canaan and nearby, and a few are like names in the Hebrew Bible."
         cites: ["hammurabi-laws|252", "wikipedia|Papyrus Brooklyn 35.1446"]
         matters: "So a young man from Canaan could well be a slave in Egypt. But the price alone cannot date the story, because the Torah still values a boy of his age at twenty shekels."
       - voice: jewish
@@ -468,7 +468,7 @@ scenes:
       - voice: christian
         teller: christian
         title: "Did seventy or seventy-five people go to Egypt?"
-        text: "Genesis counts seventy people who go down to Egypt. In the New Testament Stephen, the first Christian to be killed for his faith, says seventy-five. He is not being careless. He is using the old Greek translation of the Bible, as most early Christians did. It adds five more descendants of Joseph, and so counts seventy-five. Augustine, a bishop in North Africa, already had to explain it around 420 CE."
+        text: "Genesis counts seventy people who go down to Egypt. In the New Testament Stephen, the first Christian to be killed for his faith, says seventy-five. He is not being careless. He is using the old Greek translation of the Hebrew Bible, as most early Christians did. It adds five more descendants of Joseph, and so counts seventy-five. Augustine, a bishop in North Africa, already had to explain it around 420 CE."
         cites: ["acts|Acts 7:14", "gen|Gen 46:26-27", "augustine-city-of-god|16.40"]
         matters: "A small difference like this shows that the story was read in more than one form in the first century."
       - voice: jewish
@@ -494,7 +494,7 @@ scenes:
         teller: scholars
         title: "Is there evidence for Joseph in Egypt?"
         theory: Weighing what we have
-        text: "Nothing found in Egypt names Joseph. That proves little, since most records are lost, and the Bible does not say which Pharaoh it was. What we do have is a setting. There were slaves from Canaan, foreigners in high office, and shepherds let in at the border. Some scholars say that this is old knowledge. Others answer that all of it was still true centuries later."
+        text: "Nothing found in Egypt names Joseph. That proves little, since most records are lost, and Genesis does not say which Pharaoh it was. What we do have is a setting. There were slaves from Canaan, foreigners in high office, and shepherds let in at the border. Some scholars say that this is old knowledge. Others answer that all of it was still true centuries later."
         cites: [hoffmeier-1996, kitchen-2003, "finkelstein-silberman-2001|chapter 2, on the clues to the 600s BCE"]
         matters: "“It could have happened” is not the same as “it happened.” Careful scholars on both sides say so."
     brief:
@@ -610,7 +610,7 @@ debates:
       - { voice: jewish, teller: rabbis, title: "One story, with several sales", text: "Joseph passed from hand to hand, says the midrash, the rabbis’ retelling. There were four bills of sale, or five.", cites: ["genesis-rabbah|84:22"] }
       - { voice: jewish, teller: rabbis, title: "The Midianites, says Rashbam", text: "Rashbam, a rabbi in France in the 1100s, says that the brothers were eating and did not see it. They caused it, and so Joseph could say that they had sold him.", cites: ["rashbam|on Genesis 37:28"] }
   - question: "Was there a Joseph?"
-    short: "Nobody has found any sign of him outside the Bible and later books. No Egyptian text names a Hebrew called Joseph who ruled under a pharaoh. Some experts on Egypt say that the details of the story are true to life there. Others think that it was made up many centuries later. For Muslims, the Qur’an says that it truly happened."
+    short: "Nobody has found any sign of him outside the Book of Genesis and later books. No Egyptian text names a Hebrew called Joseph who ruled under a pharaoh. Some experts on Egypt say that the details of the story are true to life there. Others think that it was made up many centuries later. For Muslims, the Qur’an says that it truly happened."
     sides:
       - { voice: scholars, teller: scholars, title: "There may well have been", text: "The price, the slaves with foreign names and the life at court fit the earlier centuries, say Kenneth Kitchen and James Hoffmeier, who study ancient Egypt.", cites: [kitchen-2003, hoffmeier-1996] }
       - { voice: scholars, teller: scholars, title: "It is a story, and a late one", text: "The Egyptian names in it were most common in the 600s and 500s BCE. The plot is like other tales of a clever Jew at a foreign court.", cites: ["finkelstein-silberman-2001|chapter 2, on the clues to the 600s BCE", "thetorah|Was the Joseph Story Written in Egypt During the Persian Period?"] }

@@ -45,7 +45,7 @@ changed:
     to: 1350
     when: About 650–1350 CE
     title: Isaac or Ishmael?
-    text: The Qur’an does not name the son. Historians say that many of the earliest Muslim teachers thought it was Isaac, as in the Bible. Others said Ishmael. Slowly Ishmael won, and today nearly all Muslims name him. The feast is then about the father and son who also built the Kaaba.
+    text: The Qur’an does not name the son. Historians say that many of the earliest Muslim teachers thought it was Isaac, as in Genesis. Others said Ishmael. Slowly Ishmael won, and today nearly all Muslims name him. The feast is then about the father and son who also built the Kaaba.
     cites: [quran|Q 37:100-102, ynet-2026|Isaac or Ishmael?]
   - from: 930
     to: 952
@@ -94,7 +94,7 @@ around:
     cites: [wikipedia|Druze, druze-council|Al-Adha holiday, druze-worldwide|Eid al-Adha]
 disputed:
   - claim: The Qur’an says that the son was Ishmael
-    text: 'It gives no name. Most Muslims say Ishmael, and they have a reason: the birth of Isaac is announced after the story is over. Historians say that many early Muslim teachers thought it was Isaac. The Bible names Isaac. No evidence outside these texts can settle the question.'
+    text: 'It gives no name. Most Muslims say Ishmael, and they have a reason: the birth of Isaac is announced after the story is over. Historians say that many early Muslim teachers thought it was Isaac. Genesis names Isaac. No evidence outside these texts can settle the question.'
     cites: [quran|Q 37:100-113, ynet-2026|Isaac or Ishmael?, gen|Gen 22:1-2]
   - claim: Muslims worship the Kaaba or its black stone
     text: 'Muslims say that they worship God alone, and that the Kaaba shows them where to turn. One report makes the point. Umar, the second leader after Muhammad, kissed the stone and said: I know you are only a stone. You can do no good and no harm. I kiss you because I saw Muhammad do it.'

@@ -1,5 +1,5 @@
 import { HEBREW, hebrewVerses, type Cite } from "./cite";
-import type { Calendar, Holiday, Torah } from "./schema";
+import type { Calendar, Holiday, Sunday, Torah } from "./schema";
 
 type At = [chapter: number, verse: number];
 export interface Range { book: string; from: At; to: At }
@@ -91,6 +91,8 @@ export function thisWeek(calendar: Calendar, day: string) {
   const sabbath = addDays(day, 6 - new Date(at(day)).getUTCDay());
   return { sabbath, week: calendar.weeks.find((w) => w.date === sabbath), holiday: calendar.holidays.find((h) => h.start <= sabbath && sabbath <= h.end) };
 }
+/** The coming Sunday’s Gospel reading, or today’s. */
+export const nextSunday = (list: Sunday[], day: string) => list.find((s) => s.date >= day && daysBetween(day, s.date) < 7);
 export const weeksAfter = (calendar: Calendar, day: string, count: number) => calendar.weeks.filter((w) => w.date > day).slice(0, count);
 export type HolidayDate = Calendar["others"][number];
 /** Every holiday that is not over yet, of all three religions, in order. */

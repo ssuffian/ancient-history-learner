@@ -37,7 +37,7 @@ books:
     cites: ["josephus-wars|preface 1", "against-apion|1.9", "jewish-encyclopedia|Josephus, Flavius, the Jewish War"]
   - title: Jewish Antiquities
     when: "Finished in 93 or 94 CE"
-    text: "The history of the Jews in twenty books, from the creation of the world to the eve of the revolt. The first half retells the Hebrew Bible for Greek and Roman readers. This is the book that we quote most in our Bible stories."
+    text: "The history of the Jews in twenty books, from the creation of the world to the eve of the revolt. The first half retells the Hebrew Bible for Greek and Roman readers. This is the book that we quote most in our stories."
     cites: ["josephus-antiquities|preface 3", "josephus-antiquities|20.12.1"]
   - title: Life
     when: "Soon after 94 CE"
@@ -57,8 +57,8 @@ only:
   - title: King Herod’s Temple
     text: "Herod was king of Judea for the Romans when Jesus was born, according to the Gospel of Matthew. Josephus describes how he rebuilt the Temple, with a thousand wagons for the stone. Most of what we know about Herod’s life comes from Josephus."
     cites: ["josephus-antiquities|15.11.1", "josephus-antiquities|15.11.2", "matthew|Matt 2:1"]
-  - title: Stories that the Bible does not have
-    text: "In the Bible we hear almost nothing about Moses as a child in Egypt. Josephus says that the king puts his crown on the little boy’s head, and Moses throws it down and steps on it. The rabbis tell stories like this too, but in books written much later."
+  - title: Stories that the Hebrew Bible does not have
+    text: "In the Book of Exodus we hear almost nothing about Moses as a child in Egypt. Josephus says that the king puts his crown on the little boy’s head, and Moses throws it down and steps on it. The rabbis tell stories like this too, but in books written much later."
     cites: ["josephus-antiquities|2.9.7"]
 jesus:
   - title: James, the brother of Jesus
@@ -80,8 +80,8 @@ trust:
   - title: He had himself to defend
     text: "Many Jews saw him as a traitor, and he tells his own story twice. In The Jewish War he is sent to Galilee as a commander. In his Life, written about twenty years later, he is sent to talk rebels into laying down their weapons. Both may be partly true, but they do not sound the same."
     cites: ["josephus-wars|2.20.4", "josephus-life|7"]
-  - title: He changes the Bible, and says that he does not
-    text: "He promises to add nothing and take nothing away. Yet when Moses comes down from Mount Sinai, the golden calf is missing. In the Bible the people make this idol while Moses is gone. Perhaps Josephus did not want Roman readers to laugh at the Jews."
+  - title: He changes the Hebrew Bible, and says that he does not
+    text: "He promises to add nothing and take nothing away. Yet when Moses comes down from Mount Sinai, the golden calf is missing. In the Book of Exodus the people make this idol while Moses is gone. Perhaps Josephus did not want Roman readers to laugh at the Jews."
     cites: ["josephus-antiquities|preface 3", "josephus-antiquities|3.5.7-8", "exod|Exod 32:1-6"]
   - title: His numbers are too big
     text: "He says that 1,100,000 people died in the siege of Jerusalem. Most historians think that the city could not have held so many."

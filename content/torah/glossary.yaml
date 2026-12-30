@@ -22,13 +22,13 @@
 - { term: "Coracle", match: ["coracle", "coracles"], text: "A small round boat, like a big basket, covered with skin or pitch." }
 - { term: "Ugarit", text: "A trading city on the coast of Syria, destroyed in about 1190 BCE. Its clay tablets tell stories of El and Baal." }
 - { term: "El", hebrew: "אֵל", text: "The father of the gods in the stories of Ugarit and Canaan. It is also a Hebrew word for God." }
-- { term: "Baal", hebrew: "בַּעַל", text: "The storm god of Canaan. The Bible often attacks his worship." }
+- { term: "Baal", hebrew: "בַּעַל", text: "The storm god of Canaan. The Hebrew Bible often attacks his worship." }
 - { term: "Canaan", hebrew: "כְּנַעַן", match: ["Canaanite", "Canaanites"], text: "The land that is now Israel, the Palestinian territories and Lebanon, and its people before and beside Israel. In Genesis, Canaan is also the name of Noah’s grandson.", page: "/peoples/canaanites" }
 - { term: "Megiddo", text: "An ancient city in what is now northern Israel." }
 - { term: "Shuruppak", match: ["Shuruppak", "Shurippak"], text: "A very old city in southern Iraq. In the Babylonian stories it is the flood hero’s home." }
 - { term: "Urartu", hebrew: "אֲרָרָט", text: "A kingdom around Lake Van, in what is now eastern Turkey, strong from about 850 to 600 BCE. In Hebrew it is Ararat.", page: "/places#about=urartu" }
 - { term: "Genesis Rabbah", hebrew: "בראשית רבה", text: "A collection in which rabbis comment on Genesis line by line. It was put together in about the 400s CE." }
-- { term: "Midrash", hebrew: "מִדְרָשׁ", match: ["midrash"], text: "The rabbis’ way of reading the Bible closely: they ask questions of the text and answer with stories. Also a book of such readings." }
+- { term: "Midrash", hebrew: "מִדְרָשׁ", match: ["midrash"], text: "The rabbis’ way of reading the Hebrew Bible closely: they ask questions of the text and answer with stories. Also a book of such readings." }
 - { term: "Talmud", hebrew: "תַּלְמוּד", text: "The great record of rabbinic debate about law and stories. The main one was put together in Babylonia by about 500 to 600 CE.", page: "/rabbis#rav-ashi" }
 - { term: "Rashi", hebrew: "רש״י", text: "Rabbi Shlomo Yitzchaki of Troyes, France (1040–1105). His short notes are printed beside the Torah in most Jewish editions.", page: "/rabbis#rashi" }
 - { term: "Onkelos", hebrew: "אונקלוס", text: "The best-known translation of the Torah into Aramaic, made for Jews who no longer spoke Hebrew every day." }
@@ -38,7 +38,7 @@
 - { term: "Book of Jubilees", match: ["Book of Jubilees", "Jubilees"], text: "A Jewish retelling of Genesis from the 100s BCE, full of exact dates. It is not in the Jewish Bible." }
 - { term: "Dead Sea Scrolls", text: "Hundreds of Jewish scrolls from about 250 BCE to 70 CE, found in caves near the Dead Sea from 1947 on. They include the oldest copies of most books of the Hebrew Bible." }
 - { term: "Book of Giants", text: "A Jewish story about the giants before the flood. Pieces of it were found among the Dead Sea Scrolls." }
-- { term: "Josephus", text: "A Jewish historian who wrote in Rome from about 75 to 95 CE. He retold the Bible for Greek and Roman readers.", page: "/josephus" }
+- { term: "Josephus", text: "A Jewish historian who wrote in Rome from about 75 to 95 CE. He retold the Hebrew Bible for Greek and Roman readers.", page: "/josephus" }
 - { term: "Covenant", hebrew: "בְּרִית", match: ["covenant"], text: "A solemn agreement or promise that binds both sides. God makes one with Noah, with Abraham, and with Israel at Sinai." }
 - { term: "Clean animals", match: ["clean animals", "clean birds"], text: "Animals fit for sacrifice, and later for eating. It has nothing to do with dirt." }
 - { term: "Exile", hebrew: "גָּלוּת", match: ["exile", "exiles"], text: "The years after 586 BCE, when Babylon destroyed Jerusalem and took many of its people away. Persia let them go home from 539 BCE.", page: "/when-where/exile" }
@@ -62,7 +62,7 @@
 - { term: "Utu, or Shamash", match: ["Utu", "Shamash"], text: "The sun god of ancient Iraq, and the god of justice. Utu is his Sumerian name and Shamash his Babylonian one. Sippar was his city." }
 - { term: "Marduk", match: ["Marduk"], text: "The god of the city of Babylon. As Babylon grew powerful, he became king of the gods." }
 - { term: "Igigi", match: ["Igigi", "Igigi-gods"], text: "The lesser gods in the old stories of Iraq. They did the hard work until humans were made to do it." }
-- { term: "Asherah", hebrew: "אֲשֵׁרָה", text: "A great goddess of Ugarit and Canaan, and the wife of El. The Bible condemns her worship." }
+- { term: "Asherah", hebrew: "אֲשֵׁרָה", text: "A great goddess of Ugarit and Canaan, and the wife of El. The Hebrew Bible condemns her worship." }
 - { term: "Chemosh", hebrew: "כְּמוֹשׁ", text: "The chief god of Moab, Israel’s neighbor east of the Dead Sea." }
 - { term: "Cronus", match: ["Cronus", "Cronos"], text: "In Greek stories, the father of Zeus. Berossus uses the name for the Babylonian god Ea, so that Greek readers would understand." }
 - { term: "Harut and Marut", match: ["Harut", "Harut and Marut"], text: "Two angels in Babylon, named once in the Qur’an, who taught people magic but warned them first." }
@@ -84,7 +84,7 @@
 - { term: "Yam", hebrew: "יָם", match: ["Yam"], text: "The god of the sea in the stories of Ugarit, and Baal’s rival. The word simply means “sea,” in Hebrew too." }
 - { term: "Inana, or Ishtar", match: ["Inana"], text: "The great goddess of love and war in Sumer. Babylonians called her Ishtar." }
 - { term: "Shasu", match: ["Shasu"], text: "The Egyptian name for herders who moved with their animals in the dry lands around Canaan." }
-- { term: "Artapanus", match: ["Artapanus"], text: "A Jew in Egypt who retold the Bible in Greek, about 250 to 100 BCE." }
+- { term: "Artapanus", match: ["Artapanus"], text: "A Jew in Egypt who retold the Torah’s stories in Greek, about 250 to 100 BCE." }
 - { term: "Manetho", match: ["Manetho"], text: "An Egyptian priest who wrote a history of his country in Greek, about 280 BCE." }
 - { term: "Musa", match: ["Musa"], text: "The name of Moses in Arabic. In the Qur’an he is a great prophet.", page: "/people/moses" }
 - { term: "Harun", match: ["Harun"], text: "The name of Aaron in Arabic.", page: "/tree/aaron" }
@@ -96,7 +96,7 @@
 - { term: "Akedah", hebrew: "עֲקֵדָה", match: ["Akedah"], text: "“Binding.” The Hebrew name for the story of Abraham and Isaac in Genesis 22.", page: "/stories/the-binding-of-isaac" }
 - { term: "El Shaddai", hebrew: "אֵל שַׁדַּי", match: ["El Shaddai"], text: "An old name for God in Genesis and Exodus, usually translated “God Almighty.” Nobody is sure what Shaddai means." }
 - { term: "Phoenicia", match: ["Phoenicia", "Phoenician", "Phoenicians"], text: "The coast of what is now Lebanon, and its seafaring people. They were Canaanites, and their language was close to Hebrew.", page: "/places#about=phoenicia" }
-- { term: "Moab", hebrew: "מוֹאָב", match: ["Moab"], text: "A kingdom east of the Dead Sea, in what is now Jordan. The Bible says its people came from Abraham’s nephew Lot.", page: "/places#about=moab" }
+- { term: "Moab", hebrew: "מוֹאָב", match: ["Moab"], text: "A kingdom east of the Dead Sea, in what is now Jordan. Genesis says its people came from Abraham’s nephew Lot.", page: "/places#about=moab" }
 - { term: "Samaritans", match: ["Samaritan", "Samaritans"], text: "A people who keep the Torah and whose holy mountain is Gerizim, near today’s Nablus. A few hundred live there and near Tel Aviv.", page: "/places#about=samaritans" }
 - { term: "E", match: ["E"], text: "Scholars’ letter for a writer they find in the Torah who says “God,” Elohim, and not the LORD. Many scholars doubt that E was a separate book.", page: "/authors" }
 - { term: "Artemis", match: ["Artemis"], text: "The Greek goddess of hunting and wild animals." }
@@ -106,8 +106,8 @@
 - { term: "Nineveh", match: ["Nineveh"], text: "The last capital of Assyria, across the river from modern Mosul in northern Iraq. It was destroyed in 612 BCE. Its royal library of clay tablets was dug up in the 1800s." }
 - { term: "Uruk", match: ["Uruk"], text: "One of the first cities in the world, in southern Iraq. In the poem, Gilgamesh is its king." }
 - { term: "Kish", match: ["Kish"], text: "An old city in Iraq, near Babylon." }
-- { term: "Josiah", match: ["Josiah"], text: "A king of Judah in the late 600s BCE. The Bible says he closed every place of worship except the Temple in Jerusalem." }
-- { term: "Solomon", match: ["Solomon"], text: "In the Bible, King David’s son. He builds the first Temple in Jerusalem, in the 900s BCE." }
+- { term: "Josiah", match: ["Josiah"], text: "A king of Judah in the late 600s BCE. The Book of Kings says he closed every place of worship except the Temple in Jerusalem." }
+- { term: "Solomon", match: ["Solomon"], text: "In the Hebrew Bible, King David’s son. He builds the first Temple in Jerusalem, in the 900s BCE." }
 - { term: "Paul", match: ["Paul"], text: "A Jewish teacher who came to believe in Jesus and spread the faith to people who were not Jews. His letters, from about 50 to 60 CE, are the oldest writings in the New Testament.", page: "/followers#paul" }
 - { term: "Herod", match: ["Herod"], text: "King of Judea for Rome when Jesus was born. He died in 4 BCE.", page: "/people/herod" }
 - { term: "Ramesses II", match: ["Ramesses II"], text: "One of Egypt’s most powerful kings, from 1279 to 1213 BCE. He put up more statues and buildings than almost any other." }
@@ -128,7 +128,7 @@
 - { term: "Alexander the Great", match: ["Alexander the Great"], text: "A Greek-speaking king from Macedonia who conquered the lands from Egypt to India. He died in 323 BCE." }
 - { term: "Hermes", match: ["Hermes"], text: "The Greek messenger god. Greeks thought he was the same as Thoth, Egypt’s god of writing." }
 - { term: "Thoth", match: ["Thoth"], text: "The Egyptian god of writing and wisdom." }
-- { term: "Temple", match: ["Temple"], text: "The center of Israel’s worship in Jerusalem, where animals were sacrificed. By the Bible’s account Solomon built the first one. Babylon destroyed it in 586 BCE. A second one stood until Rome destroyed it in 70 CE.", page: "/stories/the-temple-falls" }
+- { term: "Temple", match: ["Temple"], text: "The center of Israel’s worship in Jerusalem, where animals were sacrificed. By the Hebrew Bible’s account Solomon built the first one. Babylon destroyed it in 586 BCE. A second one stood until Rome destroyed it in 70 CE.", page: "/stories/the-temple-falls" }
 - { term: "Sabbath", match: ["Sabbath"], text: "The seventh day of the week, a day of rest. It runs from Friday evening to Saturday evening.", page: "/holidays/shabbat" }
 - { term: "Aaron", match: ["Aaron"], text: "The brother of Moses, who speaks for him to Pharaoh. He becomes Israel’s first high priest.", page: "/tree/aaron" }
 - { term: "Miriam", match: ["Miriam"], text: "The sister of Moses and Aaron. The Torah calls her a prophet.", page: "/tree/miriam" }
@@ -237,7 +237,7 @@
 - { term: "Abiathar", match: ["Abiathar"], text: "A priest of King David, from the family of Eli. King Solomon sent him away." }
 - { term: "Ish-bosheth", match: ["Ish-bosheth"], text: "A son of Saul who was king of the northern tribes for a short time after his father’s death." }
 - { term: "Elijah", match: ["Elijah"], text: "A prophet in the northern kingdom in the 800s BCE, and the great opponent of King Ahab and Queen Jezebel." }
-- { term: "Ahab", match: ["Ahab"], text: "King of the northern kingdom of Israel, about 874–853 BCE. He was powerful, and the Bible judges him harshly." }
+- { term: "Ahab", match: ["Ahab"], text: "King of the northern kingdom of Israel, about 874–853 BCE. He was powerful, and the Book of Kings judges him harshly." }
 - { term: "Jezebel", match: ["Jezebel"], text: "A princess from Phoenicia who married King Ahab of Israel and promoted the worship of Baal." }
 - { term: "Omri", match: ["Omri"], text: "King of the northern kingdom of Israel in the early 800s BCE, and the father of Ahab. He founded Samaria." }
 - { term: "Jehu", match: ["Jehu"], text: "An army officer who killed the family of Ahab and became king of Israel, about 841 BCE." }
@@ -262,7 +262,7 @@
 - { term: "Flavians", match: ["Flavian", "Flavians"], text: "The family of the Roman emperor Vespasian and his sons, Titus and Domitian." }
 - { term: "Tacitus", match: ["Tacitus"], text: "A Roman historian who wrote about 100 CE." }
 - { term: "Parthians", match: ["Parthian", "Parthians"], text: "The people of an empire based in Iran, and Rome’s great rival in the east." }
-- { term: "Dagon", match: ["Dagon"], text: "The chief god of the Philistines in the Bible. He was also worshipped in Syria." }
+- { term: "Dagon", match: ["Dagon"], text: "The chief god of the Philistines in the Hebrew Bible. He was also worshipped in Syria." }
 - { term: "Aten", match: ["Aten"], text: "The disk of the sun, worshipped as the only god by King Akhenaten of Egypt." }
 - { term: "Amun", match: ["Amun"], text: "The chief god of Egypt in the time of its empire." }
 - { term: "Arameans", match: ["Aramean", "Arameans"], text: "The people of ancient Syria, with a capital at Damascus. Their language was Aramaic." }
@@ -272,7 +272,7 @@
 - { term: "Sisera", match: ["Sisera"], text: "The general with nine hundred iron chariots, in the Book of Judges.", page: "/stories/deborah-and-jael" }
 - { term: "Origen", match: ["Origen"], text: "A Christian teacher from Egypt, who died about 254 CE. He looked for hidden meanings in every part of the Bible." }
 - { term: "Ambrose", match: ["Ambrose"], text: "The bishop of Milan, in Italy, in the late 300s CE. He was one of the most important teachers of the western Church." }
-- { term: "Pseudo-Philo", match: ["Pseudo-Philo"], text: "The name given to an unknown Jewish writer who retold the Bible from Adam to King Saul. He probably wrote between about 1 and 150 CE." }
+- { term: "Pseudo-Philo", match: ["Pseudo-Philo"], text: "The name given to an unknown Jewish writer who retold the Hebrew Bible from Adam to King Saul. He probably wrote between about 1 and 150 CE." }
 - { term: "Mesha", match: ["Mesha"], text: "A king of Moab, east of the Dead Sea, about 840 BCE. He fought against Israel and left an inscription about it." }
 - { term: "Michal", match: ["Michal"], text: "The younger daughter of King Saul, and David’s first wife. She helped him escape from her father." }
 - { term: "Doeg", match: ["Doeg"], text: "An official of King Saul from Edom, southeast of Israel. He told Saul that the priest Ahimelech had helped David." }
@@ -286,8 +286,8 @@
 - { term: "Asahel", match: ["Asahel"], text: "A brother of Joab, David’s commander. He was a very fast runner, and died chasing Abner.", page: "/tree/asahel" }
 - { term: "Eshbaal", match: ["Eshbaal"], text: "Probably the real name of the son of Saul who is called Ish-bosheth in the books of Samuel.", page: "/people/ish-bosheth" }
 - { term: "Zedekiah", match: ["Zedekiah"], text: "The last king of Judah, 597–586 BCE. The king of Babylon put him on the throne, and he rebelled.", page: "/timeline#zedekiah" }
-- { term: "Jehoiachin", match: ["Jehoiachin"], text: "A young king of Judah who gave himself up to Babylon in 597 BCE. The Bible also calls him Jeconiah.", page: "/timeline#jehoiachin" }
-- { term: "Rabshakeh", match: ["Rabshakeh"], text: "The title of a high officer of the king of Assyria. The Bible uses it like a name.", page: "/stories/sennacherib-at-the-gates" }
+- { term: "Jehoiachin", match: ["Jehoiachin"], text: "A young king of Judah who gave himself up to Babylon in 597 BCE. The Hebrew Bible also calls him Jeconiah.", page: "/timeline#jehoiachin" }
+- { term: "Rabshakeh", match: ["Rabshakeh"], text: "The title of a high officer of the king of Assyria. The Hebrew Bible uses it like a name.", page: "/stories/sennacherib-at-the-gates" }
 - { term: "Nebuzaradan", match: ["Nebuzaradan"], text: "The Babylonian commander who burned Jerusalem and the Temple." }
 - { term: "Herodotus", match: ["Herodotus"], text: "A Greek writer of about 430 BCE, who traveled in Egypt and wrote down what he was told there." }
 - { term: "Lamentations", match: ["Lamentations"], text: "A short book of the Hebrew Bible: five poems of mourning for Jerusalem after the Babylonians destroyed it." }
@@ -297,8 +297,8 @@
 - { term: "Shimei", match: ["Shimei"], hebrew: "שִׁמְעִי", text: "A man from the family of King Saul. He cursed David and threw stones at him.", page: "/stories/the-succession" }
 - { term: "Obadiah", match: ["Obadiah"], hebrew: "עֹבַדְיָהוּ", text: "The man in charge of King Ahab’s house. He hid a hundred prophets. The rabbis say that he is also the prophet Obadiah.", page: "/stories/fire-on-carmel" }
 - { term: "Elisha", match: ["Elisha"], hebrew: "אֱלִישָׁע", text: "The prophet who took over from Elijah, in the 800s BCE." }
-- { term: "Hiel", match: ["Hiel"], hebrew: "חִיאֵל", text: "In the Bible, the man who built Jericho again in the time of King Ahab, and lost his sons." }
-- { term: "Dura-Europos", match: ["Dura-Europos"], text: "A Roman border town in Syria, destroyed about 256 CE. The walls of its synagogue were covered with painted Bible scenes." }
+- { term: "Hiel", match: ["Hiel"], hebrew: "חִיאֵל", text: "In the Book of Kings, the man who built Jericho again in the time of King Ahab, and lost his sons." }
+- { term: "Dura-Europos", match: ["Dura-Europos"], text: "A Roman border town in Syria, destroyed about 256 CE. The walls of its synagogue were covered with painted scenes from the Hebrew Bible." }
 - { term: "Shalmaneser", match: ["Shalmaneser"], text: "Shalmaneser III, king of Assyria in the middle of the 800s BCE. He fought Ahab of Israel in 853 BCE." }
 - { term: "Judah Maccabee", match: ["Judah Maccabee"], text: "The leader of the Jewish fighters against King Antiochus the Fourth in the 160s BCE. Greek books call him Judas Maccabeus." }
 - { term: "Mattathias", match: ["Mattathias"], text: "An old priest from the village of Modin. He and his five sons began the revolt against King Antiochus the Fourth.", page: "/stories/the-hammer" }
@@ -328,8 +328,8 @@
 - { term: "Nimrod", match: ["Nimrod"], text: "A hunter and king in Genesis, whose kingdom begins at Babel. Later Jewish, Christian and Muslim books make him a tyrant who built the tower.", page: "/stories/babel" }
 - { term: "Etemenanki", match: ["Etemenanki"], text: "The great stepped tower of Babylon, built of brick for the god Marduk. Most scholars think that it lies behind the story of the Tower of Babel.", page: "/stories/babel" }
 - { term: "Enmerkar", match: ["Enmerkar"], text: "A king of the city of Uruk in Sumerian poems, which are among the oldest in the world." }
-- { term: "Philo", match: ["Philo of Alexandria"], text: "A Jewish thinker in Egypt, who lived at the same time as Jesus and explained the Bible in Greek." }
-- { term: "Pirkei de-Rabbi Eliezer", match: ["Pirkei de-Rabbi Eliezer"], text: "A Jewish book that retells the Bible’s stories with many additions, from about the 700s CE." }
+- { term: "Philo", match: ["Philo of Alexandria"], text: "A Jewish thinker in Egypt, who lived at the same time as Jesus and explained the Hebrew Bible in Greek." }
+- { term: "Pirkei de-Rabbi Eliezer", match: ["Pirkei de-Rabbi Eliezer"], text: "A Jewish book that retells the Hebrew Bible’s stories with many additions, from about the 700s CE." }
 - { term: "Lut", match: ["Lut"], text: "The name of Lot in the Qur’an. There he is a prophet, sent to warn his town.", page: "/tree/lot" }
 - { term: "Ezekiel", match: ["Ezekiel"], text: "A prophet who lived among the captives from Judah in Babylon, from about 593 BCE." }
 - { term: "Ovid", match: ["Ovid"], text: "A Roman poet, who retold Greek and Roman myths in a long poem of about 8 CE." }
@@ -340,16 +340,16 @@
 - { term: "Nachmanides", match: ["Nachmanides"], text: "A rabbi in Spain who wrote comments on the Torah, and died in 1270 CE. He is also called Ramban." }
 - { term: "Nuzi", match: ["Nuzi"], text: "An ancient town in northern Iraq. Thousands of clay tablets about family life and property were found there, from about 1400 BCE." }
 - { term: "Apollodorus", match: ["Apollodorus"], text: "The name given to the writer of a Greek handbook of myths, from about the 1st or 2nd century CE." }
-- { term: "Ibn Ezra", match: ["Ibn Ezra"], text: "Abraham ibn Ezra, a Jewish poet and Bible commentator from Spain, 1089–1167. He paid close attention to grammar and to hard questions in the text." }
+- { term: "Ibn Ezra", match: ["Ibn Ezra"], text: "Abraham ibn Ezra, a Jewish poet and commentator on the Hebrew Bible, from Spain, 1089–1167. He paid close attention to grammar and to hard questions in the text." }
 - { term: "Spinoza", match: ["Spinoza"], text: "Baruch Spinoza, a philosopher from the Jewish community of Amsterdam, 1632–1677. He was one of the first to argue openly that Moses did not write the Torah." }
-- { term: "Pisgah", match: ["Pisgah"], text: "A name in the Bible for the mountain, or the ridge, from which Moses sees the promised land. It is used beside the name Mount Nebo." }
+- { term: "Pisgah", match: ["Pisgah"], text: "A name in the Torah for the mountain, or the ridge, from which Moses sees the promised land. It is used beside the name Mount Nebo." }
 - { term: "Yusuf", match: ["Yusuf"], text: "Joseph’s name in the Qur’an, where he is a prophet.", page: "/people/joseph" }
 - { term: "Potiphar", match: ["Potiphar"], text: "The Egyptian officer who buys Joseph as a slave.", page: "/stories/joseph" }
 - { term: "Justin", match: ["Justin"], text: "A Christian teacher in Rome, killed for his faith about 165 CE. He wrote down a long debate with a Jew named Trypho." }
 - { term: "Seir", match: ["Seir"], text: "The hill country southeast of the Dead Sea, where Esau’s people lived." }
 - { term: "Korah", match: ["Korah"], text: "A Levite and a cousin of Moses, who led a revolt against him in the desert.", page: "/tree/korah" }
 - { term: "Qarun", match: ["Qarun"], text: "The Qur’an’s name for Korah. There he is a very rich man, and is swallowed by the earth for his pride.", page: "/tree/korah" }
-- { term: "Al-Samiri", match: ["al-Samiri", "Al-Samiri"], text: "The man who makes the golden calf in the Qur’an. The Bible does not mention him.", page: "/stories/sinai-and-the-calf" }
+- { term: "Al-Samiri", match: ["al-Samiri", "Al-Samiri"], text: "The man who makes the golden calf in the Qur’an. The Jewish and Christian Bibles do not mention him.", page: "/stories/sinai-and-the-calf" }
 - { term: "Caleb", match: ["Caleb"], text: "One of the twelve spies, from the tribe of Judah. He and Joshua trusted that Israel could enter the land.", page: "/stories/the-wilderness" }
 - { term: "Hur", match: ["Hur"], text: "A helper of Moses, left in charge of the camp with Aaron. The Torah does not say what became of him." }
 - { term: "Kadesh", match: ["Kadesh"], text: "A desert oasis south of the land of Israel, where the people camp for much of the forty years." }

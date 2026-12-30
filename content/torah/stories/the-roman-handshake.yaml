@@ -12,7 +12,7 @@ who:
   - { name: Pompey, role: "The Roman general whom both brothers ask for help." }
   - { name: Herod, role: "A strong man from Idumea, the land south of Judea. Rome makes him king of the Jews." }
   - { name: Mariamne, role: "A princess from the Maccabee family. She marries Herod." }
-  - { person: esau, name: Esau, role: "Jacob’s twin brother in Genesis. The Bible makes him the forefather of Edom, the old name of Idumea. The rabbis also used his name for Rome." }
+  - { person: esau, name: Esau, role: "Jacob’s twin brother in Genesis. The book makes him the forefather of Edom, the old name of Idumea. The rabbis also used his name for Rome." }
 places: [rome, jerusalem, damascus, jericho]
 torahTime:
   label: After the last stories of the Hebrew Bible

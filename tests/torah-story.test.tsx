@@ -50,7 +50,7 @@ describe.each(WRITTEN)("story page: %s", (id) => {
   it("shows the Torah’s count and history’s date under separate headings, and explains each date once", () => {
     const story = open(id);
     const set = openRow("When it is set");
-    const count = within(set).getByText(/^By (the (Torah|Bible)’s own|its first tellers’) count$/).parentElement!;
+    const count = within(set).getByText(/^By (the (Torah|Hebrew Bible)’s own|its first tellers’) count$/).parentElement!;
     const history = within(set).getByText("By history").parentElement!;
     expect(count).not.toBe(history);
     expect(within(count).getByText(story.torahTime.label)).toBeTruthy();

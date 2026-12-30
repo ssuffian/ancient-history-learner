@@ -34,7 +34,7 @@ dates:
     to: -930
     about: [from, to]
     shows: king
-    text: "The Bible gives him 40 years as king. No record from his own time names him."
+    text: "The Book of Kings gives him 40 years as king. No record from his own time names him."
     cites: ["1kgs|1 Kgs 11:42", kings-chart]
   - id: rehoboam
     from: -930
@@ -182,7 +182,7 @@ gaps:
     claim: true
     label: "Claimed: the heads of the exile come from King Jehoiachin"
     title: "Between King Jehoiachin and Huna"
-    text: "The heads of the exile said they came from Jehoiachin, the king taken to Babylon. A Jewish chronicle from about 800 CE fills this gap with names. Many are copied from the Bible. The office is certain only from the 100s CE."
+    text: "The heads of the exile said they came from Jehoiachin, the king taken to Babylon. A Jewish chronicle from about 800 CE fills this gap with names. Many are copied from the Hebrew Bible. The office is certain only from the 100s CE."
     cites: ["jewish-encyclopedia|Exilarch", "1chr|1 Chr 3:17-24"]
   - id: huna-bostanai
     from: huna-exilarch

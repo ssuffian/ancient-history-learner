@@ -33,13 +33,13 @@ changed:
     to: -400
     when: By about 400 BCE
     title: A holy day without a name
-    text: Two lists in the Torah mention the day. The other lists of festivals in the Torah leave it out. The Bible’s year begins in spring. When Ezra reads to the people on this date, the Book of Nehemiah says nothing about a horn or a new year. Some scholars wonder whether the writer knew the festival at all.
+    text: Two lists in the Torah mention the day. The other lists of festivals in the Torah leave it out. The Torah’s year begins in spring. When Ezra reads to the people on this date, the Book of Nehemiah says nothing about a horn or a new year. Some scholars wonder whether the writer knew the festival at all.
     cites: [lev|Lev 23:23-25, neh|Neh 8:1-10, thetorah-rosh-hashanah|Farber and Brettler]
   - from: 1
     to: 100
     when: The first century CE
     title: Trumpets, and a judgment
-    text: Philo, a Jewish thinker in Egypt, calls it the Trumpet Feast and says the trumpet is blown in the Temple. Another Jewish book, probably from just after the Temple fell in 70 CE, retells the Bible’s stories. In it God uses this day to decide who will be born and who will die. Two scholars call it the oldest text to describe the holiday as Jews know it.
+    text: Philo, a Jewish thinker in Egypt, calls it the Trumpet Feast and says the trumpet is blown in the Temple. Another Jewish book, probably from just after the Temple fell in 70 CE, retells the Hebrew Bible’s stories. In it God uses this day to decide who will be born and who will die. Two scholars call it the oldest text to describe the holiday as Jews know it.
     cites: [thetorah-rosh-hashanah|Farber and Brettler]
   - from: 70
     to: 200
@@ -93,9 +93,9 @@ around:
     text: In Ethiopia the day was called Berhan Saraka, “the Rising Light.” It lasted one day, as the Torah says. The people said they had forgotten how to make and blow the horn, so they beat drums and cymbals. The prayers still spoke of the horn, and of Isaac bound on the altar.
     cites: [nacoej-ethiopian-holidays|Rosh Hashana]
   - place: Egypt
-    who: Karaite Jews, who follow the written Bible and not the Talmud
+    who: Karaite Jews, who follow the written Hebrew Bible and not the Talmud
     title: Not a new year
-    text: Karaites keep the Bible’s name, Yom Teruah, the day of shouting or blasts. For them the year begins in spring. They keep one day, because the Torah gives one. They do not blow the horn, because the Temple and its altar no longer stand. It is a joyful day of prayer, rest and visits.
+    text: Karaites keep the Torah’s name, Yom Teruah, the day of shouting or blasts. For them the year begins in spring. They keep one day, because the Torah gives one. They do not blow the horn, because the Temple and its altar no longer stand. It is a joyful day of prayer, rest and visits.
     cites: [karaites-org|Yom Teruah, wikipedia|Rosh Hashanah]
   - place: Germany and North America
     who: Reform Jews, a liberal branch that began in Germany in the 1800s
@@ -104,7 +104,7 @@ around:
     cites: [wikipedia|Rosh Hashanah, wikipedia|Yom Kippur]
 disputed:
   - claim: The Torah calls this day the new year.
-    text: It does not. The Torah counts its months from spring and calls this the first day of the seventh month. The words “rosh hashanah” appear once in the Bible, in the Book of Ezekiel. There they do not name this festival. The rabbis’ books are the first to call it a new year by that name.
+    text: It does not. The Torah counts its months from spring and calls this the first day of the seventh month. The words “rosh hashanah” appear once in the Hebrew Bible, in the Book of Ezekiel. There they do not name this festival. The rabbis’ books are the first to call it a new year by that name.
     cites: [exod|Exod 12:1-2, lev|Lev 23:23-25, thetorah-rosh-hashanah|Farber and Brettler]
   - claim: The holiday was copied from the Babylonian new year.
     text: The Babylonians also had a new year with creation, a god made king, and a judgment. Some scholars see a direct influence. Others think the ideas were shared across the region. The Torah’s own short law mentions none of them. So a link is possible, but nobody can show how or when it happened.

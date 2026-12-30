@@ -40,7 +40,7 @@ export function HolidayCalendar({ built, calendar, holidays }: { built: string; 
               </button>
             ))}
           </div>
-          <p className="flex flex-wrap gap-x-5 gap-y-1">Or go to: <a href="#names" className={LINK}>Find a holiday by name</a> <a href="#all" className={LINK}>All the weekly readings</a></p>
+          <p className="flex flex-wrap gap-x-5 gap-y-1">Or go to: <a href="#names" className={LINK}>Find a holiday by name</a> <a href="#all" className={LINK}>All the Torah readings</a></p>
           <p className="max-w-2xl leading-relaxed text-foreground/80">Jewish and Muslim holidays begin at sundown, the evening before the first colored day. Muslim months begin when the new moon is seen, so those dates can move by a day. <Link href="/holidays/shabbat" className={LINK}>Shabbat</Link>, the Jewish day of rest, comes every week, from Friday evening to Saturday night, so it is not marked.</p>
         </div>
         <ol className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">

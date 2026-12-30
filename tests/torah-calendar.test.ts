@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from "vitest";
-import { addDays, daysBetween, holidaysFrom, inDays, overlaps, parseRange, readWhen, related, startsOn, thisWeek, today, weeksAfter } from "@/lib/torah/calendar";
+import { addDays, daysBetween, holidaysFrom, inDays, nextSunday, overlaps, parseRange, readWhen, related, startsOn, thisWeek, today, weeksAfter } from "@/lib/torah/calendar";
 import { inTorah } from "@/lib/torah/book";
 import { loadTorah } from "@/lib/torah/load";
 import type { Torah } from "@/lib/torah/schema";
@@ -76,5 +76,24 @@ describe("dates", () => {
     expect(daysBetween("2027-03-13", "2027-03-15")).toBe(2);
     expect(inDays(1)).toBe("tomorrow");
     expect(today(new Date(2027, 0, 2, 23, 30))).toBe("2027-01-02");
+  });
+});
+
+describe("the Sunday readings", () => {
+  it("has one for every Sunday, in order, each with a line", () => {
+    const { list } = torah.sundays!;
+    expect(list.length).toBeGreaterThan(150);
+    list.forEach((s, i) => {
+      expect(new Date(`${s.date}T00:00:00Z`).getUTCDay(), s.date).toBe(0);
+      if (i > 0) expect(daysBetween(list[i - 1].date, s.date)).toBe(7);
+      expect(s.reading).toMatch(/^(Matthew|Mark|Luke|John) \d/);
+      expect(s.line.split(" ").length, s.reading).toBeLessThanOrEqual(40);
+    });
+  });
+  it("gives today’s on a Sunday, the next one on other days, and none past the end", () => {
+    const { list } = torah.sundays!;
+    expect(nextSunday(list, "2027-03-28")?.reading).toBe("John 20:1-18");
+    expect(nextSunday(list, "2027-03-22")?.date).toBe("2027-03-28");
+    expect(nextSunday(list, "2035-01-01")).toBeUndefined();
   });
 });

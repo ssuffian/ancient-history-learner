@@ -18,6 +18,7 @@ export default async function Home() {
       <HomeNow
         built={built}
         calendar={{ ...calendar, weeks: soon(calendar.weeks, (w) => w.date), holidays: soon(calendar.holidays, (h) => h.end), others: soon(calendar.others, (h) => h.end) }}
+        sundays={soon(torah.sundays?.list ?? [], (s) => s.date)}
         portions={torah.portions.map(({ id, name, hebrew, means, reading, line }) => ({
           id, name, hebrew, means, reading, line,
           stories: related(torah, reading).stories.map((x) => ({ id: x.id, title: x.title, ready: x.status === "ready" })),

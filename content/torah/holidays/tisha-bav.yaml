@@ -88,9 +88,9 @@ around:
     text: Ethiopian Jews had their own calendar and did not know the rabbis’ one. Priests and devout elders fasted by day for the first nine days of Tammuz. They fasted again for the first seventeen days of Av, in memory of the destruction of Jerusalem.
     cites: [nacoej-ethiopian-holidays|Fasts]
   - place: Egypt
-    who: Karaite Jews, who follow the written Bible and not the Talmud
+    who: Karaite Jews, who follow the written Hebrew Bible and not the Talmud
     title: The 7th and the 10th
-    text: The Bible never says the 9th. It gives the 7th of the month in Kings and the 10th in Jeremiah, so Karaites fast on both. They also keep the 9th of Tammuz for the broken wall, as Jeremiah says. From the start of Tammuz to the 10th of Av they eat no meat and hold no weddings.
+    text: The Hebrew Bible never says the 9th. It gives the 7th of the month in Kings and the 10th in Jeremiah, so Karaites fast on both. They also keep the 9th of Tammuz for the broken wall, as Jeremiah says. From the start of Tammuz to the 10th of Av they eat no meat and hold no weddings.
     cites: [karaites-org|Days of fasting, 2kgs|2 Kgs 25:8-9, jer|Jer 52:6-7, jer|Jer 52:12-13]
   - place: Germany and North America
     who: Reform, Conservative and other non-Orthodox Jews
@@ -99,7 +99,7 @@ around:
     cites: [wikipedia|Tisha B'Av]
 disputed:
   - claim: Both Temples were destroyed on the 9th of Av.
-    text: The Bible gives the 7th and the 10th for the first Temple. Josephus gives the 10th for the second. The Talmud knows about the two Bible dates. It explains that the enemy came in on the 7th, lit the fire late on the 9th, and the Temple burned through the 10th. The 9th is the day tradition chose.
+    text: The Hebrew Bible gives the 7th and the 10th for the first Temple. Josephus gives the 10th for the second. The Talmud knows about the two dates for the first Temple. It explains that the enemy came in on the 7th, lit the fire late on the 9th, and the Temple burned through the 10th. The 9th is the day tradition chose.
     cites: [2kgs|2 Kgs 25:8-9, jer|Jer 52:12-13, josephus-wars|6.4.5, talmud-bavli|Taanit 29a:8-10]
   - claim: Spain expelled its Jews on the 9th of Av.
     text: It was very close. The king and queen gave Jews until 31 July 1492 to become Christians or leave. That was the 7th of Av. The last Jews are remembered as leaving on 2 August, which was the 9th. Leaders of the exiles saw a meaning in the timing, and the two have been joined ever since.
@@ -110,7 +110,7 @@ asks:
     text: This is an old question. When the second Temple was being built, people asked whether to go on fasting. Zechariah answered that what matters is how you treat each other. Today some Jews say the city is no longer in ruins, so the day has lost its reason. Others say the Temple is still gone, or that the day now holds many other griefs. The rabbis taught that whoever mourns for Jerusalem will share in its joy. What should a people never forget?
     cites: [zech|Zech 7:3-10, talmud-bavli|Taanit 30b:4, wikipedia|Tisha B'Av]
   - q: Were both Temples destroyed on the same day?
-    text: The Bible gives the 7th and the 10th of Av for the first. The rabbis settled on the 9th, and added other disasters to it, starting with the night Israel wept over the spies’ report.
+    text: The Hebrew Bible gives the 7th and the 10th of Av for the first. The rabbis settled on the 9th, and added other disasters to it, starting with the night Israel wept over the spies’ report.
     cites: [num|Num 14:1-4]
 tells: ["by-the-rivers-of-babylon","the-temple-falls"]
 stories: ["the-flood"]

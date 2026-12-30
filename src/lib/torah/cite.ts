@@ -212,6 +212,7 @@ const SHORT: Record<string, string> = {
   "hiebert-2026": "Hiebert,", "calvin-genesis": "Calvin, Commentary on Genesis,",
   "frontline-jesus": "PBS Frontline, From Jesus to Christ,",
   "council-of-nicaea": "Council of Nicaea,", "council-of-ephesus": "Council of Ephesus,", catechism: "Catechism of the Catholic Church,", "lactantius-persecutors": "Lactantius, On the Deaths of the Persecutors", "theodosian-code": "Theodosian Code", "magness-masada": "Magness, on Masada", "shah-kazemi-ali": "Shah-Kazemi, on Ali",
+  "pact-of-umar": "Pact of Umar,", "edict-of-milan": "Edict of Milan,", "plutarch-antony": "Plutarch, Life of Antony", "plutarch-pompey": "Plutarch, Life of Pompey", "tacitus-annals": "Tacitus, Annals", "schwartz-2010": "Schwartz and others, on the children of Carthage,", "feldman-2019": "Feldman and others, on Philistine DNA,",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

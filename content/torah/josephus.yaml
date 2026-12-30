@@ -5,7 +5,7 @@ life:
   - when: "37 or 38 CE"
     title: A priest’s son
     text: "He is born in Jerusalem, about seven years after the death of Jesus. His Hebrew name is Yosef ben Matityahu, Joseph son of Matthias. His father is a priest of the Temple. By his own account, leading men come to ask him about the law when he is fourteen. As a teenager he lives for three years with a hermit in the desert."
-    cites: ["josephus-life|1", "josephus-life|2", "wikipedia|Josephus"]
+    cites: ["josephus-life|1", "josephus-life|2", "jewish-encyclopedia|Josephus, Flavius"]
   - when: "About 64 CE"
     title: A shipwreck on the way to Rome
     text: "He sails to Rome to ask for the release of some Jewish priests held there. The ship sinks with about 600 people on board. He swims all night, and is one of 80 who are picked up. In Rome he meets Poppaea, the wife of the emperor Nero, and she gets the priests freed."
@@ -28,13 +28,13 @@ life:
     cites: ["josephus-wars|6.2.1", "josephus-life|75"]
   - when: "From 71 CE"
     title: A writer in Rome
-    text: "Vespasian gives him rooms in his own old house, Roman citizenship and money every year. Josephus takes the family name of the emperors, Flavius. He writes in Rome for the rest of his life, and dies about 100 CE. Nobody recorded where or how."
-    cites: ["josephus-life|76", "wikipedia|Josephus"]
+    text: "Vespasian gives him rooms in his own old house, Roman citizenship and money every year. Josephus takes the family name of the emperors, Flavius. He writes in Rome for the rest of his life, and dies some time after 100 CE. Nobody recorded when or how."
+    cites: ["josephus-life|76", "jewish-encyclopedia|Josephus, Flavius"]
 books:
   - title: The Jewish War
     when: "About 75–79 CE"
     text: "How the revolt began, how Jerusalem fell, and what came after. He first wrote it in his own language, and that version is lost. Helpers in Rome worked with him on the Greek. He gave copies to Vespasian and Titus, the two generals who had won."
-    cites: ["josephus-wars|preface 1", "against-apion|1.9", "wikipedia|The Jewish War"]
+    cites: ["josephus-wars|preface 1", "against-apion|1.9", "jewish-encyclopedia|Josephus, Flavius, the Jewish War"]
   - title: Jewish Antiquities
     when: "Finished in 93 or 94 CE"
     text: "The history of the Jews in twenty books, from the creation of the world to the eve of the revolt. The first half retells the Hebrew Bible for Greek and Roman readers. This is the book that we quote most in our Bible stories."
@@ -53,7 +53,7 @@ only:
     cites: ["josephus-wars|6.4.5"]
   - title: Masada
     text: "Masada is a fortress by the Dead Sea, where rebels held out after Jerusalem fell. Josephus says that 960 people there chose to die rather than be slaves. No other ancient writer tells this. He was not there. He says that two women hid with five children, and lived."
-    cites: ["josephus-wars|7.9.1", "wikipedia|Masada"]
+    cites: ["josephus-wars|7.9.1", "magness-masada"]
   - title: King Herod’s Temple
     text: "Herod was king of Judea for the Romans when Jesus was born, according to the Gospel of Matthew. Josephus describes how he rebuilt the Temple, with a thousand wagons for the stone. Most of what we know about Herod’s life comes from Josephus."
     cites: ["josephus-antiquities|15.11.1", "josephus-antiquities|15.11.2", "matthew|Matt 2:1"]
@@ -87,15 +87,15 @@ trust:
     text: "He says that 1,100,000 people died in the siege of Jerusalem. Most historians think that the city could not have held so many."
     cites: ["josephus-wars|6.9.3", "tacitus-histories|5.13"]
   - title: The ground often agrees with him
-    text: "At Yodfat, where he was captured, archaeologists found a Roman ramp, dozens of arrowheads, and the bones of about thirty people in a water tank. At Masada they found the Roman camps and ramp. They have not found proof that 960 people killed themselves there."
-    cites: ["jewish-virtual-library|Yodefat", "wikipedia|Masada"]
+    text: "At Yodfat, where he was captured, archaeologists found a Roman ramp, dozens of arrowheads, and the bones of about thirty people in a water tank. At Masada the Roman camps and ramp have been dug too. Jodi Magness, an American archaeologist who dug in them, says that digging cannot show whether 960 people killed themselves there."
+    cites: ["jewish-virtual-library|Yodefat", "magness-masada"]
 after:
   - title: Christians kept his books
-    text: "They read him because he describes the world of Jesus. They also saw the fall of the Temple as something that Jesus had foretold. The oldest Greek copies we have were made by Christian monks, about a thousand years after his death."
-    cites: ["wikipedia|Josephus on Jesus", "mark|Mark 13:1-2"]
+    text: "They read him because he describes the world of Jesus. They also saw the fall of the Temple as something that Jesus had foretold. The church kept his books and honored him almost as one of its own early teachers."
+    cites: ["jewish-encyclopedia|Josephus, Flavius, and the church", "mark|Mark 13:1-2"]
   - title: The rabbis hardly mention him
     text: "The rabbis, the teachers who rebuilt Jewish life after the war, almost never name him. But they tell a story very like his. In the Talmud, the great record of their teaching, it is the rabbi Yohanan ben Zakkai who leaves Jerusalem and greets Vespasian as emperor."
-    cites: ["wikipedia|The Jewish War", "talmud-bavli|Gittin 56a:15-18"]
+    cites: ["jewish-encyclopedia|Josephus, Flavius, and the church", "talmud-bavli|Gittin 56a:15-18"]
   - title: Jews read him again
-    text: "In the 900s a Jew in Italy retold this history in Hebrew, in a book called Josippon. For a long time many Jews thought of Josephus himself as a traitor. In the 1900s many came to see him more kindly, as a man who had saved the story of his people."
-    cites: ["wikipedia|The Jewish War"]
+    text: "Probably in the 900s, a Jew in southern Italy retold this history in Hebrew, in a book called Josippon. Jews of the Middle Ages read it widely and trusted it. Josephus himself has been judged both ways: as a man who went over to the enemy, and as a man who defended his people in writing."
+    cites: ["jewish-encyclopedia|Joseph ben Gorion", "jewish-encyclopedia|Josephus, Flavius, and the church"]

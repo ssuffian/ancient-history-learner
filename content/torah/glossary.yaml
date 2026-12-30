@@ -3,7 +3,7 @@
 - { term: "Cubit", hebrew: "אַמָּה", match: ["cubit", "cubits"], text: "An old measure of length: from the elbow to the tip of the middle finger, about 45 centimeters or 18 inches." }
 - { term: "Nephilim", hebrew: "נְפִלִים", text: "Giants, or mighty beings, in Genesis 6 and Numbers 13. The Hebrew word may mean “the fallen ones,” but nobody is sure." }
 - { term: "Sons of God", hebrew: "בְּנֵי הָאֱלֹהִים", match: ["sons of God"], text: "Bene ha-elohim in Hebrew. Genesis does not explain who they are. Readers have said angels, lesser gods, powerful men, or the family of Seth." }
-- { term: "Chamas", hebrew: "חָמָס", match: ["chamas"], text: "A biblical Hebrew word for violence, or for wronging people by force. It has nothing to do with the modern group Hamas, whose name is made from the first letters of its Arabic title." }
+- { term: "Chamas", hebrew: "חָמָס", match: ["chamas"], text: "A biblical Hebrew word for violence, or for wronging people by force." }
 - { term: "Atrahasis", match: ["Atrahasis", "Atra-hasis"], text: "The hero of a Babylonian flood poem, and the name of the poem. It means “very wise.” The best copy was made about 1640 BCE." }
 - { term: "Gilgamesh", match: ["Gilgamesh", "Gilgamish"], text: "A king of Uruk in southern Iraq, and the hero of the most famous poem of the ancient Near East. The poem includes a flood story." }
 - { term: "Uta-napishti", match: ["Uta-napishti", "Utnapishtim", "Uta-Napishtim"], text: "The man who survives the flood in the Epic of Gilgamesh. He plays the part Noah plays in Genesis. Also spelled Utnapishtim." }

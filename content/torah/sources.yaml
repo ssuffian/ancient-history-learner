@@ -821,13 +821,8 @@ about:
     about: "A long text carved on a rock near Aswan in Egypt, about 200 BCE. It tells of seven bad years under King Djoser, more than two thousand years earlier."
   "tertullian-jews":
     about: "A book of argument by Tertullian, a Christian writer in North Africa, about 200 CE. It reads people in the Hebrew Bible as signs of Christ."
-  "nachmanides":
-    about: "Notes on the Torah by Moses ben Nachman, a rabbi in Spain in the 1200s. He is also called Nachmanides, or Ramban."
   "rashbam":
     about: "Notes on the Torah by Samuel ben Meir, a rabbi in France in the 1100s and a grandson of Rashi. He looks for the plain meaning."
-  "ibn-ezra":
-    about: "Notes on the Bible by Abraham ibn Ezra, a Jewish scholar and poet from Spain, in the 1100s. He pays close attention to grammar."
-
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -6546,16 +6541,16 @@ passages:
   "ibn-kathir|on Q 12:99-100":
     note: "Some said that Joseph’s mother had died and that this was his aunt. Al-Tabari held that nothing proves his mother’s death, and Ibn Kathir agrees with him."
     link: "https://quran.com/12:99/tafsirs/en-tafisr-ibn-kathir"
-  "nachmanides|on Genesis 34:13":
+  "nachmanides|Genesis 34:13":
     note: "Asks how the sons of Jacob could spill innocent blood. Disagrees with Maimonides. Jacob cursed their anger, he says, because they had killed men who had done him no wrong."
     link: "https://www.sefaria.org/Ramban_on_Genesis.34.13"
-  "nachmanides|on Genesis 42:9":
+  "nachmanides|Genesis 42:9":
     note: "Says that Joseph waited because his dreams had to be fulfilled in order, first with all eleven brothers and then with his father. Otherwise it would have been a great sin to cause his father such grief."
     link: "https://www.sefaria.org/Ramban_on_Genesis.42.9"
   "rashbam|on Genesis 37:28":
     note: "Says that the brothers had sat down to eat at some distance. Midianites came by, pulled Joseph out and sold him to the Ishmaelites, and the brothers did not know. They still count as having sold him, because they caused it."
     link: "https://www.sefaria.org/Rashbam_on_Genesis.37.28"
-  "ibn-ezra|on Genesis 37:28":
+  "ibn-ezra|Genesis 37:28":
     note: "Says that Midianites and Ishmaelites are the same people here, and compares Judges 8:24, where the kings of Midian are called Ishmaelites."
     link: "https://www.sefaria.org/Ibn_Ezra_on_Genesis.37.28"
   "mishneh-torah|Kings and Wars 9:14":

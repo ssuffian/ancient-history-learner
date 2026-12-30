@@ -88,7 +88,7 @@ cast:
     entries:
       - { title: "Genesis Rabbah", from: 400, to: 500, when: "About 400–500 CE", text: "Never treat one child differently from the others.", cites: ["genesis-rabbah|84:8"] }
       - { title: "The Talmud", from: 450, to: 600, when: "About 500–600 CE", text: "He sees his father’s face at the window.", cites: ["talmud-bavli|Sotah 36b:11-13"] }
-      - { title: "Nachmanides", from: 1194, to: 1270, when: "1194–1270 CE", text: "He asks why Joseph never wrote home.", cites: ["nachmanides|on Genesis 42:9"] }
+      - { title: "Nachmanides", from: 1194, to: 1270, when: "1194–1270 CE", text: "He asks why Joseph never wrote home.", cites: ["nachmanides|Genesis 42:9"] }
   - id: quran
     voice: islamic
     name: "The Qur’an and its readers"
@@ -224,7 +224,7 @@ scenes:
             - "Scholars often call the first version J and the second E. J is the writer who says “the LORD,” and cares about Judah. E is a second storyteller, who usually says “God.” The letters stand for lost books that nobody has seen."
             - "Rabbis saw the difficulty long before. Rashbam, a rabbi in France in the 1100s, read it as one story: the Midianites pulled Joseph out while the brothers sat eating some way off, and the brothers did not know. Ibn Ezra, a scholar from Spain in the same century, said that Midianites and Ishmaelites were two names for the same people."
             - "Joseph himself says it two ways. He tells his brothers, “whom ye sold into Egypt.” But in prison he says, “I was stolen away.”"
-          cites: ["rashbam|on Genesis 37:28", "ibn-ezra|on Genesis 37:28", "gen|Gen 40:15", "gen|Gen 45:4", "judg|Judg 8:24"]
+          cites: ["rashbam|on Genesis 37:28", "ibn-ezra|Genesis 37:28", "gen|Gen 40:15", "gen|Gen 45:4", "judg|Judg 8:24"]
   - title: Judah and Tamar
     text: "The story leaves Joseph. Judah’s eldest son has died, and by custom the next son must marry the widow, Tamar. He dies too. Judah sends her home and never gives her the third. So she covers her face and sits by the road. Judah takes her for a prostitute and leaves his seal and staff as a pledge. When she is pregnant he orders her burned. She sends him his things."
     place: hebron
@@ -379,7 +379,7 @@ scenes:
         teller: rabbis
         title: Why did he not write home?
         text: "Nachmanides, a rabbi in Spain in the 1200s, is troubled. Hebron is about six days’ travel from Egypt. Joseph has been a ruler there for years. Why let his father grieve? His answer is the dreams. Joseph believed that they came from God. All eleven brothers had to bow to him first, and then his father. So he had to bring Benjamin."
-        cites: ["nachmanides|on Genesis 42:9", "gen|Gen 42:9"]
+        cites: ["nachmanides|Genesis 42:9", "gen|Gen 42:9"]
         matters: "It is an honest question, and not everyone has liked the answer. It makes Joseph serve his dream, at his father’s cost."
       - voice: islamic
         teller: quran
@@ -619,7 +619,7 @@ debates:
     short: "He frightens them, and his father suffers for it. Readers have asked why."
     sides:
       - { voice: jewish, teller: early-jewish, title: "He had to know", text: "He could not trust them with Benjamin until he had seen them choose.", cites: ["josephus-antiquities|2.6.10", "jubilees|42:13-25"] }
-      - { voice: jewish, teller: rabbis, title: "The dreams had to come true", text: "Nachmanides says that everything he did was to bring about what God had shown him, each thing at its time.", cites: ["nachmanides|on Genesis 42:9"] }
+      - { voice: jewish, teller: rabbis, title: "The dreams had to come true", text: "Nachmanides says that everything he did was to bring about what God had shown him, each thing at its time.", cites: ["nachmanides|Genesis 42:9"] }
 retellings:
   - voice: jewish
     title: The family that learns to speak

@@ -87,7 +87,7 @@ cast:
     entries:
       - { title: "Genesis Rabbah", from: 400, to: 500, when: "About 400–500 CE", text: "All night he calls her Rachel, and she answers.", cites: ["genesis-rabbah|70:19"] }
       - { title: "The Talmud", from: 450, to: 600, when: "About 500–600 CE", text: "Rachel gives her sister the secret signs.", cites: ["talmud-bavli|Megillah 13b:4-5"] }
-      - { title: "Rashi and Nachmanides", from: 1040, to: 1270, when: "About 1040–1270 CE", text: "One explains the dots over Esau’s kiss. The other says that the killing at Shechem was wrong.", cites: ["rashi|Genesis 33:4", "nachmanides|on Genesis 34:13"] }
+      - { title: "Rashi and Nachmanides", from: 1040, to: 1270, when: "About 1040–1270 CE", text: "One explains the dots over Esau’s kiss. The other says that the killing at Shechem was wrong.", cites: ["rashi|Genesis 33:4", "nachmanides|Genesis 34:13"] }
   - id: quran
     voice: islamic
     name: "The Qur’an and Ibn Kathir"
@@ -495,7 +495,7 @@ scenes:
             - "Maimonides, the great Jewish teacher of the 1100s, thought that the whole town deserved to die. They knew what the prince had done, and did not judge him."
             - "Nachmanides, a rabbi in Spain in the next century, disagreed. It was not the brothers’ business to judge them, he wrote. The men of the town had done them no harm and had trusted their word. That is why Jacob cursed their anger."
             - "Another tradition says that Dinah had a daughter, whom an angel carried to Egypt. She was Asenath, who married Joseph."
-          cites: ["mishneh-torah|Kings and Wars 9:14", "nachmanides|on Genesis 34:13", "gen|Gen 49:5-7", "pirkei-de-rabbi-eliezer|38"]
+          cites: ["mishneh-torah|Kings and Wars 9:14", "nachmanides|Genesis 34:13", "gen|Gen 49:5-7", "pirkei-de-rabbi-eliezer|38"]
       - voice: scholars
         teller: scholars
         title: Two versions, and a silence
@@ -611,7 +611,7 @@ compare:
         - { text: "Jacob is angry and afraid. His sons have the last word.", cites: ["gen|Gen 34:30-31"] }
         - { text: "A good deed, rewarded in heaven.", cites: ["jubilees|30:18-23"] }
         - { text: "Jacob blames his sons severely.", cites: ["josephus-antiquities|1.21.1-2"] }
-        - { text: "They disagree. Nachmanides says that it was wrong.", cites: ["nachmanides|on Genesis 34:13", "mishneh-torah|Kings and Wars 9:14"] }
+        - { text: "They disagree. Nachmanides says that it was wrong.", cites: ["nachmanides|Genesis 34:13", "mishneh-torah|Kings and Wars 9:14"] }
 fuller:
   teller: early-jewish
   voice: jewish
@@ -641,7 +641,7 @@ debates:
     sides:
       - { voice: jewish, teller: early-jewish, title: "Yes, says Jubilees", text: "It was counted to them as a good deed, and earned Levi the priesthood.", cites: ["jubilees|30:18-23"] }
       - { voice: jewish, teller: rabbis, title: "Yes, by law, says Maimonides", text: "A town must judge its criminals. Shechem’s people saw a crime, did nothing, and so were guilty too.", cites: ["mishneh-torah|Kings and Wars 9:14"] }
-      - { voice: jewish, teller: rabbis, title: "No, says Nachmanides", text: "They killed men who had trusted them, and who had done them no harm. Jacob’s curse is the judgment.", cites: ["nachmanides|on Genesis 34:13", "gen|Gen 49:5-7"] }
+      - { voice: jewish, teller: rabbis, title: "No, says Nachmanides", text: "They killed men who had trusted them, and who had done them no harm. Jacob’s curse is the judgment.", cites: ["nachmanides|Genesis 34:13", "gen|Gen 49:5-7"] }
   - question: "Did twelve brothers become twelve tribes?"
     short: "The Bible says so. Many scholars think it was the other way round."
     sides:

@@ -49,6 +49,18 @@ The question itself must also make sense in a list, away from its story. Not “
 
 Every fact in the answer needs a source in its `cites`, one that you have read.
 
+## Short version and long version
+
+When two pages answer the same question, make one the short version and the other its "Read more". Do not explain the same thing twice.
+
+1. **Give them the same title.** The short one is a question, the long one a statement: "How did people come to believe in one God?" and "How People Came to Believe in One God".
+2. **Put "Read more" right under the short answer.** Each step or view of the short version can also have its own "Read more" to the exact part that tells it in full.
+3. **Keep the short version short.** One to three sentences for each step. Quotations, arguments, pictures and names of scholars belong in the long version.
+4. **Link back, and say what differs.** At the top of the long version, say that it is the longer one, and say if one covers something that the other does not.
+5. **Before you add a question, look for it in the stories.** If a story's `debates` already asks it, use the same words for the question, and link the two.
+
+In the files: `longer` on a question, `more` on a step, and `partOf` on a story.
+
 ## Leave out
 
 - Jokes, winks and wordplay that you must already know the story to get.

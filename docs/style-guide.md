@@ -92,3 +92,7 @@ Every fact in the answer needs a source in its `cites`, one that you have read.
 2. `npm run check:style`
 3. `npm run fetch:passages`, then `npm run lint:kb` and `npm test`
 4. Look at the page at phone width, and open every "Read more".
+
+## Keep the religions level
+
+No religion is the main line with the others as a before or an after. Name a time by its date (“After 70 CE”), not by one religion’s book (“After the Bible”). “The Bible” means different books to Jews and to Christians, so where it matters say “the Jewish Bible” or “the New Testament”. Do not say “the Old Testament” in our own voice. The Qur’an is a scripture of its own, not a retelling of someone else’s.

@@ -49,9 +49,13 @@ describe("one line of stories, Creation to 70 CE", () => {
   });
 
   it("says who was in charge in every period, even one with no story, and goes on to the rabbis", () => {
-    const { container } = render(<StoryPath groups={storyLine(data.torah, data.kb)} />);
-    for (const p of data.torah.later) expect(container.querySelector(`[id="${p.period}"]`)?.textContent, p.period).toContain(p.led);
-    expect(container.querySelector("#return-and-second-temple")!.querySelector("ol")).toBeNull();
+    // No period is without a story now, so empty one here to check that it is still shown.
+    const empty = "return-and-second-temple";
+    const torah = { ...data.torah, later: data.torah.later.map((p) => (p.period === empty ? { ...p, stories: [] } : p)) };
+    const { container } = render(<StoryPath groups={storyLine(torah, data.kb)} />);
+    for (const p of torah.later) expect(container.querySelector(`[id="${p.period}"]`)?.textContent, p.period).toContain(p.led);
+    expect(container.querySelector(`#${empty}`)!.querySelector("ol")).toBeNull();
+    expect(container.querySelector("#exile")!.querySelector("ol")).not.toBeNull();
     expect(screen.getByRole("link", { name: "Meet the rabbis" }).getAttribute("href")).toBe("/rabbis#part-temple");
     expect(data.torah.rabbis!.flatMap((r) => r.go).map((g) => g.href)).toContain("/stories#judges");
   });

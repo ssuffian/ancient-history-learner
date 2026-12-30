@@ -321,6 +321,7 @@
   also: [rebuilding jerusalem, walls of jerusalem, sanballat, ezra reads the torah]
   text: "Nehemiah, a Jew who serves wine to the king of Persia, gets leave to rebuild Jerusalem’s wall. Half of his people work while the other half stand guard with spears. Then Ezra, a priest, reads the Torah aloud to everyone, and they weep."
   cites: ["neh|Neh 2:1-8", "neh|Neh 8:1-9"]
+  stories: [the-return]
   when: { group: return-and-second-temple, set: { from: -445, to: -432, label: "445 to about 432 BCE" }, wrote: ezra-nehemiah }
 - term: Job
   kind: story

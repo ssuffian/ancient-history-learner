@@ -846,6 +846,23 @@ about:
     about: "Notes on the Torah by Naftali Zvi Yehuda Berlin, called the Netziv, who led a famous Jewish school in what is now Belarus in the 1800s."
   "lekach-tov":
     about: "A Jewish commentary on the Torah from about 1100, by Tobiah ben Eliezer, who lived in the Balkans."
+  # The Return
+  hag:
+    about: "A short book of the Hebrew Bible. The prophet Haggai tells the people who came back from Babylon to finish the Temple, in 520 BCE."
+  "1-esdras":
+    about: "A Greek version of the story told in the Book of Ezra, probably from the 100s BCE. It adds a contest between three guards of King Darius. Orthodox Christian Bibles include it."
+  "2-esdras":
+    about: "A Jewish book of visions, written in Ezra’s name after the Romans burned the second Temple in 70 CE. Christians kept it, and some scholars call it 4 Ezra."
+  "finkelstein-2018":
+    about: "An Israeli archaeologist argues that Jerusalem under Persian rule was a very small town. He estimates its people from the size of its ruins."
+  "gudme-2020":
+    about: "A scholar looks at what was dug up on Mount Gerizim, the Samaritans’ holy mountain, and asks what its first temple looked like."
+  "livius-cyrus-cylinder":
+    about: "A page of Livius, a website on the ancient world, that explains what the Cyrus Cylinder says and what people have wrongly found in it."
+  "jerome-helvidius":
+    about: "An essay by Jerome, the Christian scholar who translated the Bible into Latin. He wrote it in Rome in the late 300s CE."
+  "tanwir-al-miqbas":
+    about: "An old Muslim commentary on the Qur’an. It is passed down under the name of Ibn Abbas, a cousin of Muhammad."
 passages:
 
   "atrahasis|Tablet I, the strike":
@@ -7188,3 +7205,153 @@ passages:
   "wikipedia|Ki Tavo":
     note: "Reports wide agreement among scholars that the treaties of the Assyrian king Esarhaddon influenced these curses."
     link: "https://en.wikipedia.org/wiki/Ki_Tavo"
+  # The Return
+  "josephus-antiquities|11.3.1":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.3.1", text: "[…] Now it so fell out, that about this time Zorobabel, who had been made governor of the Jews that had been in captivity, came to Darius, from Jerusalem; for there had been an old friendship between him and the king. He was also, with two others, thought worthy to be guard of the king’s body; and obtained that honor which he hoped for." }
+  "josephus-antiquities|11.3.2":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.3.2", text: "[…] he asked the first of them, “Whether wine was not the strongest?”—the second, “Whether kings were not such?”—and the third, “Whether women were not such? or whether truth was not the strongest of all?”" }
+  "josephus-antiquities|11.3.8":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.3.8", text: "So the king was pleased with what he had said, and arose and kissed him; and wrote to the toparchs and governors, and enjoined them to conduct Zorobabel and those that were going with him to build the temple." }
+      - { text: "[…] He also enjoined the Idumeans and Samaritans, and the inhabitants of Celesyria, to restore those villages which they had taken from the Jews; and that, besides all this, fifty talents should be given them for the building of the temple." }
+  "josephus-antiquities|11.3.10":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.3.10", text: "[…] but the sum of those that went up, above the age of twelve years, of the tribes of Judah and Benjamin, was four hundred and sixty-two myriads and eight thousand […]" }
+      - { text: "By this means therefore the priests and the Levites, and a certain part of the entire people of the Jews that were in Babylon, came and dwelt in Jerusalem; but the rest of the multitude returned every one to their own countries." }
+  "josephus-antiquities|11.4.3":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.4.3", text: "[…] they came to Zorobabel and to Jeshua, and to the heads of the families, and desired that they would give them leave to build the temple with them, and to be partners with them in building it; for they said, “We worship their God, and especially pray to him, and are desirous of their religious settlement, and this ever since Shalmanezer, the king of Assyria, transplanted us out of Cuthah and Media to this place.”" }
+      - { text: "When they said thus, Zorobabel and Jeshua the high priest, and the heads of the families of the Israelites, replied to them, that it was impossible for them to permit them to be their partners, whilst they [only] had been appointed to build that temple at first by Cyrus, and now by Darius, although it was indeed lawful for them to come and worship there if they pleased, and that they could allow them nothing but that in common with them, which was common to them with all other men, to come to their temple and worship God there." }
+  "josephus-antiquities|11.5.1":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.5.1", text: "Upon the death of Darius, Xerxes his son took the kingdom […] Moreover, there was now in Babylon a righteous man, and one that enjoyed a great reputation among the multitude. He was the principal priest of the people, and his name was Esdras. He was very skillful in the laws of Moses, and was well acquainted with king Xerxes." }
+  "josephus-antiquities|11.5.4":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.5.4", text: "[…] and found a great many of the posterity of Jeshua the high priest, and of the priests and Levites, and Israelites, who had a greater regard to the observation of the law than to their natural affection, and immediately cast out their wives, and the children which were born of them." }
+  "josephus-antiquities|11.5.5":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.5.5", text: "[…] they went up to the open part of the temple, to the gate which looked eastward, and desired of Esdras that the laws of Moses might be read to them. Accordingly, he stood in the midst of the multitude and read them; and this he did from morning to noon." }
+      - { text: "[…] So it came to pass, that after he had obtained this reputation among the people, he died an old man, and was buried in a magnificent manner at Jerusalem." }
+  "josephus-antiquities|11.5.6":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.5.6", text: "Now there was one of those Jews that had been carried captive who was cup-bearer to king Xerxes; his name was Nehemiah. As this man was walking before Susa, the metropolis of the Persians, he heard some strangers that were entering the city, after a long journey, speaking to one another in the Hebrew tongue; so he went to them, and asked them whence they came." }
+  "josephus-antiquities|11.5.8":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.5.8", text: "[…] They also slew many of the Jews, and sought how they might destroy Nehemiah himself, by hiring some of the foreigners to kill him. […] he only set a number of men about him as a guard to his body […]" }
+      - { text: "He also appointed that their shields should lie very near them; and he placed trumpeters at every five hundred feet, and charged them, that if their enemies appeared, they should give notice of it to the people […]" }
+      - { text: "And this trouble he underwent for two years and four months; for in so long a time was the wall built, in the twenty-eighth year of the reign of Xerxes, in the ninth month." }
+  "josephus-antiquities|11.8.2":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.8.2", text: "But the elders of Jerusalem being very uneasy that the brother of Jaddua the high priest, though married to a foreigner, should be a partner with him in the high priesthood, quarreled with him […] so they commanded Manasseh to divorce his wife, or not to approach the altar […]" }
+      - { text: "[…] He also told him further, that he would build him a temple like that at Jerusalem, upon Mount Gerizzim, which is the highest of all the mountains that are in Samaria; and he promised that he would do this with the approbation of Darius the king." }
+  "josephus-antiquities|11.8.4":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.8.4", text: "[…] Whereupon Alexander gave Sanballat leave so to do, who used the utmost diligence, and built the temple, and made Manasseh the priest, and deemed it a great reward that his daughter’s children should have that dignity […]" }
+      - { text: "Now Alexander, when he had taken Gaza, made haste to go up to Jerusalem; and Jaddua the high priest, when he heard that, was in an agony, and under terror, as not knowing how he should meet the Macedonians […]" }
+  "josephus-antiquities|11.8.6":
+    edition: "Translation: William Whiston, 1737 (public domain). A short extract."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { n: "11.8.6", text: "[…] for such is the disposition of the Samaritans, as we have already elsewhere declared, that when the Jews are in adversity, they deny that they are of kin to them, and then they confess the truth; but when they perceive that some good fortune hath befallen them, they immediately pretend to have communion with them, saying that they belong to them, and derive their genealogy from the posterity of Joseph, Ephraim, and Manasseh." }
+  "elephantine-papyri|Letter to the governor of Judah":
+    edition: "Translation: A. Cowley, Aramaic Papyri of the Fifth Century B.C., 1923, no. 30 (public domain). Cowley writes Bigvai for Bagohi, Yeb for Elephantine and Ya’u for the name of God. He dates the letter to 408 BCE; later books say 407. A short extract."
+    link: "https://archive.org/details/aramaicpapyrioff00ahikuoft"
+    lines:
+      - { text: "To our lord Bigvai, governor of Judaea, your servants Yedoniah and his colleagues, the priests who are in Yeb the fortress." }
+      - { text: "[…] In the month of Tammuz in the 14th year of Darius the king, when Arsames departed and went to the king, the priests of the god Khnub, who is in the fortress of Yeb, (were) in league with Waidrang who was governor here, saying: The temple of Ya’u the God, which is in the fortress of Yeb let them remove from there." }
+      - { text: "[…] They came to the fortress of Yeb with their weapons, they entered that temple, they destroyed it to the ground, and the pillars of stone which were there they broke. […] and the roof of cedar wood, all of it with the rest of the furniture and other things which were there, all of it they burnt with fire, and the basons of gold and silver and everything that was in that temple, all of it, they took and made their own." }
+      - { text: "Already in the days of the kings of Egypt our fathers had built that temple in the fortress of Yeb, and when Cambyses came into Egypt he found that temple built […]" }
+      - { text: "[…] we sent a letter to your lordship and to Johanan the high priest and his colleagues the priests who are in Jerusalem, and to Ostanes the brother of ‘Anani, and the nobles of the Jews. They have not sent any letter to us." }
+      - { text: "[…] neither meal-offering, incense, nor sacrifice do they offer in that temple." }
+      - { text: "[…] Also the whole matter we have set forth in a letter in our name to Delaiah and Shelemiah the sons of Sanballat governor of Samaria. Also of all this which was done to us Arsames knew nothing. On the 20th of Marheshwan the 17th year of Darius the king." }
+  "elephantine-papyri|The governors’ answer":
+    edition: "Translation: A. Cowley, Aramaic Papyri of the Fifth Century B.C., 1923, no. 32 (public domain)."
+    link: "https://archive.org/details/aramaicpapyrioff00ahikuoft"
+    lines:
+      - { text: "Memorandum from Bigvai and Delaiah. They said to me: Let it be an instruction to you in Egypt to say to Arsames about the altar-house of the God of Heaven, which was built in the fortress of Yeb formerly, before Cambyses, which Waidrang, that reprobate, destroyed in the 14th year of Darius the king, to rebuild it in its place as it was before, and they may offer the meal-offering and incense upon that altar as formerly was done." }
+  "israelite-samaritans|History":
+    note: "The Samaritan community tells its own history. Joshua set the tent of Moses on Mount Gerizim, and all Israel worshipped there for 260 years. Then the priest Eli rebelled against the high priest Uzi and left for Shiloh, where he made a new tent. David later brought that one to Jerusalem. In 722 BCE Assyria exiled only “the elite of the population,” and brought in some foreign officials. In 538 BCE Persia let the exiles of Judah return, and more came later with Ezra. Leaders in Samaria and Judah tried to live in peace, and even to allow marriages between their priestly families, but “between 428 and 424 BCE, the faction of Ezra and Nehemiah blocked rapprochement.” Each side has had its own version of the Torah ever since. Samaritans hold only the five books of Moses, in the old Hebrew script. Jews, the page says, added nineteen more books and later changed to the Aramaic script. The page also says that the Jewish Torah has Mount Ebal where the Samaritan one has Mount Gerizim."
+    link: "https://www.israelite-samaritans.com/history/"
+  "tabari|vol. 4, pp. 64–65":
+    note: "Al-Tabari tells that God took pity on the Israelites and brought them back to Jerusalem and the Temple, where they prospered more than before. But they had no scripture, because the Torah had been burned. Ezra, one of the returned captives, wept for it day and night in the wilderness. A man came and told him to fast, wash and return the next day. The man was an angel. He gave Ezra a vessel of water to drink, and the Torah came into his mind. Ezra wrote it down for the Children of Israel, and they loved it as they had never loved anything. He stayed with them until he died. In the course of time, al-Tabari says, the Israelites came to consider Ezra the son of God. The translation, by Moshe Perlmann (1987), is not free to copy here."
+    link: "https://archive.org/details/tabarivolume04"
+  "tanwir-al-miqbas|on Q 9:30":
+    note: "The commentary explains “the Jews” in this verse as “the Jews of Medina,” and “the Christians” as the Christians of Najran, a town in southern Arabia. The translation is not free to copy here."
+    link: "https://www.altafsir.com/Tafasir.asp?tMadhNo=0&tTafsirNo=73&tSoraNo=9&tAyahNo=30&tDisplay=yes&UserProfile=0&LanguageId=2"
+  "irenaeus|3.21.2":
+    edition: "Translation: Alexander Roberts and James Donaldson, 1885 (public domain). A short extract."
+    link: "https://www.newadvent.org/fathers/0103321.htm"
+    lines:
+      - { text: "[…] during the captivity of the people under Nebuchadnezzar, the Scriptures had been corrupted, and when, after seventy years, the Jews had returned to their own land, then, in the times of Artaxerxes king of the Persians, [God] inspired Esdras the priest, of the tribe of Levi, to recast all the words of the former prophets, and to re-establish with the people the Mosaic legislation." }
+  "jerome-helvidius|7":
+    edition: "Translation: W. H. Fremantle, 1893 (public domain). A short extract. The Pentateuch is the Torah."
+    link: "https://www.newadvent.org/fathers/3007.htm"
+    lines:
+      - { text: "We must certainly understand by this day the time of the composition of the history, whether you prefer the view that Moses was the author of the Pentateuch or that Ezra re-edited it. In either case I make no objection." }
+  "augustine-city-of-god|18.36":
+    edition: "Translation: Marcus Dods and others, 1871 (public domain). A short extract. Esdras is Ezra."
+    link: "https://www.newadvent.org/fathers/120118.htm"
+    lines:
+      - { n: "18.36", text: "[…] unless, perhaps, Esdras is to be understood as prophesying of Christ in that passage where, on a question having arisen among certain young men as to what is the strongest thing, when one had said kings, another wine, the third women, who for the most part rule kings, yet that same third youth demonstrated that the truth is victorious over all. For by consulting the Gospel we learn that Christ is the Truth." }
+  "augustine-city-of-god|18.48":
+    edition: "Translation: Marcus Dods and others, 1871 (public domain). A short extract."
+    link: "https://www.newadvent.org/fathers/120118.htm"
+    lines:
+      - { n: "18.48", text: "This house of God is more glorious than that first one which was constructed of wood and stone, metals and other precious things. Therefore the prophecy of Haggai was not fulfilled in the rebuilding of that temple. For it can never be shown to have had so much glory after it was rebuilt as it had in the time of Solomon […]" }
+      - { text: "But this house which pertains to the new testament is just as much more glorious as the living stones, even believing, renewed men, of which it is constructed are better." }
+  "spinoza-1670|chapter 8, on Ezra":
+    edition: "Translation: R. H. M. Elwes, 1883 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/990"
+    lines:
+      - { n: "8.102", text: "But Scripture does not testify of any except of Ezra (Ezra vii:10), that he “prepared his heart to seek the law of the Lord, and to set it forth, and further that he was a ready scribe in the law of Moses.”" }
+      - { n: "8.103", text: "Therefore, I can not find anyone, save Ezra, to whom to attribute the sacred books." }
+  "finkelstein-2018|pp. 12–13":
+    note: "Finkelstein writes that a century of digging on the ridge of old Jerusalem has not found a single house or proper floor from the Persian period. He works out that the settlement covered about 20 to 25 dunams, which is 2 to 2.5 hectares, and held 400 to 500 people, about a hundred of them grown men. He reports that Charles Carter and Oded Lipschits put the whole province of Judah at no more than 20,000 to 30,000 people. The book is free to read at the link, but is in copyright."
+    link: "https://www.sbl-site.org/wp-content/uploads/2024/12/9780884143079_txt.pdf"
+  "finkelstein-2018|pp. 21–26":
+    note: "Finkelstein reports that the archaeologist Eilat Mazar dated a tower on the eastern slope of old Jerusalem to the Persian period, because of what lay under it. He answers that those finds show only that the tower is later than about 500 BCE, and he prefers a date centuries later, under the Jewish rulers who followed the Maccabees. He concludes that there is no archaeological evidence for any building or repair of city walls in the Persian period, and that so small a town could not have done such a work. The book is in copyright."
+    link: "https://www.sbl-site.org/wp-content/uploads/2024/12/9780884143079_txt.pdf"
+  "finkelstein-2018|pp. 29–50":
+    note: "Finkelstein studies the places named in the list of those who returned. He says that the number in the list does not fit the small population of Persian Judah. He reports other views: that the list is a true record of the first return, that it adds up several groups who came before Nehemiah’s time, and, from Oded Lipschits, that it was put together from several counts of the people made under Persian rule. The book is in copyright."
+    link: "https://www.sbl-site.org/wp-content/uploads/2024/12/9780884143079_txt.pdf"
+  "finkelstein-2018|pp. 58–59":
+    note: "Finkelstein adds up the built-up area of all known sites and estimates about 12,000 people for the whole Persian province of Judah, with Jerusalem. That is about half the figure of Carter and Lipschits. He says that this speaks against the idea of great waves of people returning. The book is in copyright."
+    link: "https://www.sbl-site.org/wp-content/uploads/2024/12/9780884143079_txt.pdf"
+  "gudme-2020|sections 2–5":
+    note: "Gudme reports that Yitzhak Magen’s dig on Mount Gerizim dates the first holy place there to the 400s BCE, under Persian rule. She says that this “definitively rebuts” the date given by Josephus, who put its founding under Alexander the Great. The Persian remains are a small square enclosure of field stones, with no certain trace of a temple building. A Jewish ruler, John Hyrcanus, destroyed the city and its holy place in 111–110 BCE, and she writes that scholars’ date for the break between Jews and Samaritans is moving closer and closer to that event. The article is free to read."
+    link: "https://www.mdpi.com/2077-1444/11/2/73"
+  "livius-cyrus-cylinder|introduction":
+    note: "The page says that the cylinder was found in 1879 and is in the British Museum. People once thought that it confirmed the Bible’s report that Cyrus let the Jews go home, but that is not in the text, which is about lands east of the river Tigris. It is written in the manner of earlier Babylonian and Assyrian kings, and the page finds no evidence that Cyrus began a new policy of tolerance."
+    link: "https://www.livius.org/sources/content/cyrus-cylinder/"
+  "thetorah|The Making of the Biblical Prohibition of Intermarriage":
+    note: "By Eve Levavi Feinstein. Deuteronomy forbids marriage with the seven peoples of Canaan, and bars Ammonites and Moabites from the community. Ezra’s book joins these laws with ideas from Leviticus and widens them to all “peoples of the lands,” several of which no longer existed. It calls the returned exiles a “holy seed.” The charge against the others is unnamed “abominations,” not the worship of other gods. The “peoples of the land” may be people settled in Samaria by Assyria, Judeans who were never exiled, or non-Israelite neighbors, and the book seems to mean all who are outside the community of the exiles."
+    link: "https://www.thetorah.com/article/the-making-of-the-biblical-prohibition-of-intermarriage"
+  "thetorah|The Origins of Torah Study":
+    note: "By Jacob L. Wright. He calls Nehemiah 8 the earliest picture of the Torah being read and studied as Jews do today: aloud, to everyone, with explanation, and probably with translation into Aramaic. The gathering on the second day is “the first description of Torah study as we now know it.” A note points out that the Day of Atonement is missing from the chapter."
+    link: "https://www.thetorah.com/article/the-origins-of-torah-study"

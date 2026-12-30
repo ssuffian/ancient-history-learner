@@ -9,7 +9,7 @@ import { torahPageData } from "@/lib/torah/page-data";
 
 export const metadata: Metadata = {
   title: "Places",
-  description: "A map of the peoples and powers of the Bible’s world, from 2000 BCE to 650 CE. Move through time, and tap a spot to see who was there.",
+  description: "A map of the peoples and powers of the Near East, from 2000 BCE to 650 CE. Move through time, and tap a spot to see who was there.",
 };
 
 const H2 = "font-display text-2xl font-semibold tracking-tight";

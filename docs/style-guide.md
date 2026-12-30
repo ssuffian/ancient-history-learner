@@ -122,4 +122,4 @@ Do not be kitschy. A heading says what the part is about, in words that make sen
 
 ## Keep the religions level
 
-No religion is the main line with the others as a before or an after. Name a time by its date (“After 70 CE”), not by one religion’s book (“After the Bible”). “The Bible” means different books to Jews and to Christians, so where it matters say “the Jewish Bible” or “the New Testament”. Do not say “the Old Testament” in our own voice. The Qur’an is a scripture of its own, not a retelling of someone else’s.
+No religion is the main line with the others as a before or an after. Do not call this a site about “the stories of the Bible”: they are stories that Jews, Christians and Muslims tell. Name a time by its date (“After 70 CE”), not by one religion’s book (“After the Bible”). “The Bible” means different books to Jews and to Christians, so where it matters say “the Jewish Bible” or “the New Testament”. Do not say “the Old Testament” in our own voice. The Qur’an is a scripture of its own, not a retelling of someone else’s.

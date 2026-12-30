@@ -17,12 +17,12 @@ export async function WhenWhereFor({ id }: { id?: string }) {
   const periods = [...kb.eras.values()].map(({ era }) => era).sort((a, b) => a.order - b.order);
   const period = id && kb.eras.has(id) ? periodData(torah, kb, graph, id) : undefined;
   if (!id) return (
-    <TorahPage title="Periods" intro="The history behind the Bible, in ten parts, from Abraham’s time to the year 70, when Rome destroyed the Temple in Jerusalem. Open one to see what happened, who was around, and a map." tab={TAB} filter={false}>
+    <TorahPage title="Periods" intro="The history behind the stories, in ten parts, from Abraham’s time to the year 70, when Rome destroyed the Temple in Jerusalem. Open one to see what happened, who was around, and a map." tab={TAB} filter={false}>
       <PeriodList periods={periods} />
     </TorahPage>
   );
   if (period) return (
-    <TorahPage title="Periods" intro="The history behind the Bible, one part at a time: what happened, who was around, and where." tab={TAB} filter={false}>
+    <TorahPage title="Periods" intro="The history behind the stories, one part at a time: what happened, who was around, and where." tab={TAB} filter={false}>
       <WhenWhereNav periods={periods} period={period.id} />
       <PeriodView period={period} essay={period.body && <Prose source={period.body} />} />
     </TorahPage>

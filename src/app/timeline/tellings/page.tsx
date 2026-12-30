@@ -5,7 +5,7 @@ import { WhoTellsIt } from "@/components/torah/WhoTellsIt";
 import { torahPageData } from "@/lib/torah/page-data";
 import { toldStories } from "@/lib/torah/tellings";
 
-export const metadata: Metadata = { title: "Who tells it", description: "Which Jewish, Christian and Muslim writings tell each story of the Bible, and what each one says." };
+export const metadata: Metadata = { title: "Who tells it", description: "Which Jewish, Christian and Muslim writings tell each story, and what each one says." };
 
 const link = "text-lapis underline underline-offset-2";
 
@@ -13,7 +13,7 @@ export default async function TellingsPage() {
   const { torah, kb, sources } = await torahPageData();
   const { groups, cards } = toldStories(torah, kb);
   return (
-    <TorahPage title="Who tells it" intro="For two thousand years people have told the stories of the Bible again, and changed them. See which writings tell each story, and what each one says." tab="/timeline/tellings" filter={false}>
+    <TorahPage title="Who tells it" intro="For two thousand years people have told these stories again, and changed them. See which writings tell each story, and what each one says." tab="/timeline/tellings" filter={false}>
       <WhoTellsIt groups={groups} writings={torah.writings!} sources={sources} />
       <section aria-labelledby="what" className="max-w-2xl space-y-4 border-t border-[var(--limestone-line)] pt-8 leading-relaxed text-foreground/85">
         <h2 id="what" className="font-display text-2xl font-semibold tracking-tight text-foreground">What is not in the table</h2>

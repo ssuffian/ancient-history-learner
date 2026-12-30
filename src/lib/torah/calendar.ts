@@ -61,7 +61,8 @@ export function yearItems(torah: Torah, story: string, day: string): YearItem[] 
       // The last portion has no Sabbath of its own.
       ? coming.filter((d) => d.holiday === "simchat-torah").map(({ start, end }) => ({ start, end, who: "Read on the holiday of Simchat Torah" }))
       : torah.calendar.weeks.filter((w) => w.date >= day && w.portions.includes(p.id)).map((w) => ({ start: w.date, end: w.date })) })),
-    ...holidays.map((h) => ({ name: h.name, href: `/holidays/${h.id}`, kind: h.faith, dates: coming.filter((d) => d.holiday === h.id).map(({ start, end, who }) => ({ start, end, who })) })),
+    // The Sabbath comes every week, so it is not a date in the year.
+    ...holidays.filter((h) => h.id !== "shabbat").map((h) => ({ name: h.name, href: `/holidays/${h.id}`, kind: h.faith, dates: coming.filter((d) => d.holiday === h.id).map(({ start, end, who }) => ({ start, end, who })) })),
   ];
 }
 

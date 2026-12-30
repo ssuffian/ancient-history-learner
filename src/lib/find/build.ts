@@ -105,7 +105,8 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
   // Stories, questions and readings keep their own entry, even when a name is shared.
   const told = new Set([...cards.values()].map((c) => c.tells));
   for (const s of torah.stories) {
-    if (s.status === "ready") add({ kind: "Story", name: s.title, text: s.line, href: `/stories/${s.id}`, weight: 70 }, true);
+    // A card with the story's own name answers for it, and opens it.
+    if (s.status === "ready") add({ kind: "Story", name: s.title, text: s.line, href: `/stories/${s.id}`, weight: 70 }, !cards.has(s.title));
     else if (!told.has(s.id)) add({ kind: "Story", name: s.title, text: `${s.line} It is in ${s.reference}. We have not written this one yet.`, weight: 20 }, true);
   }
   for (const { era } of kb.eras.values()) add({ kind: "Period", name: era.title, text: era.hook, href: `/when-where/${era.id}`, weight: 11 }, true);

@@ -98,7 +98,7 @@ describe("How are they related?", () => {
 describe("when and where", () => {
   it("falls back to the first written story", () => {
     render(<WhenWhereView data={when} storyId="nothing" />);
-    expect(screen.getByRole("heading", { name: /^Where: The Flood/ })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: /^Where: Creation and Eden/ })).toBeTruthy();
   });
 
   it("gives no BCE year in the summary of a story history cannot date", () => {

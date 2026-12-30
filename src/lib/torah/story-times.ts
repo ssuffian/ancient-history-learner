@@ -17,7 +17,7 @@ export interface StoryTime {
 }
 export interface StoryTimeGroup { id: string; label: string; note?: string; stories: StoryTime[] }
 
-export const FIRST = -3800, LAST = 2000;
+export const FIRST = -4100, LAST = 2000;
 /** The first two thousand years and the last eighteen hundred are squeezed, to leave room where most stories are. */
 const STOPS = [[FIRST, 0], [-1800, 14], [200, 88], [LAST, 100]] as const;
 export function place(year: number): number {

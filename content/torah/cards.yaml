@@ -8,29 +8,25 @@
   also: [creation, in the beginning, let there be light, genesis 1, six days, god made the world, creation story]
   text: "God makes the world in six days by speaking. Light comes first, and people come last. On the seventh day God rests, and that is why Jews keep the Sabbath. A second account follows in the next chapter, and tells things in another order."
   cites: ["gen|Gen 1:1-5", "gen|Gen 2:1-7"]
-  tells: creation-and-eden
-  when: { group: beginnings, set: { from: -3761, to: -3761, label: "Year 1. The Jewish calendar still counts from here" }, wrote: torah }
+  stories: [creation-and-eden]
 - term: Adam and Eve
   kind: story
   also: [garden of eden, eden, forbidden fruit, tree of knowledge, the apple, the serpent, the snake in the garden, the fall, original sin, adams rib, fig leaf]
   text: "God puts the first man and woman in a garden and forbids the fruit of one tree. A snake talks the woman into eating it, and the man eats too. They see that they are naked, and God sends them out. The Bible never says that the fruit was an apple."
   cites: ["gen|Gen 3:1-7", "gen|Gen 3:22-24"]
-  tells: creation-and-eden
-  when: { group: beginnings, set: { from: -3761, to: -3761, label: "Year 1 from Adam" }, wrote: torah }
+  stories: [creation-and-eden]
 - term: Cain and Abel
   kind: story
   also: [my brothers keeper, am i my brothers keeper, mark of cain, first murder, raising cain]
   text: "Two sons of Adam and Eve bring gifts to God. God likes Abel’s and not Cain’s. Cain kills his brother. When God asks where Abel is, he says: “Am I my brother’s keeper?” God sends him away to wander, but puts a mark on him so that nobody will kill him."
   cites: ["gen|Gen 4:3-10", "gen|Gen 4:13-15"]
-  tells: cain-and-abel
-  when: { group: beginnings, set: { from: -3750, to: -3631, label: "Before year 130 from Adam, when his brother Seth is born" }, wrote: torah }
+  stories: [cain-and-abel]
 - term: The Tower of Babel
   kind: story
   also: [babel, tower of babel, babble, confusion of tongues, why people speak different languages]
   text: "All people speak one language. They start to build a city and a tower that will reach the sky. God mixes up their speech so that they cannot understand each other, and they scatter over the earth. Babel is the Hebrew name for Babylon, a city famous for its temple towers."
   cites: ["gen|Gen 11:1-9"]
-  tells: babel
-  when: { group: beginnings, set: { from: -2004, to: -1765, guess: true, label: "In the days of Peleg, years 1757 to 1996 from Adam" }, wrote: torah }
+  stories: [babel]
 - term: Nimrod
   kind: person
   text: "A mighty hunter and king in Genesis, who rules Babel and other cities in what is now Iraq. In later Jewish and Muslim stories he is the cruel king who throws young Abraham into a furnace. Genesis does not tell that."
@@ -48,23 +44,20 @@
   also: [lech lecha, lekh lekha, abrahams call, promised land, father abraham, abraham smashes the idols, broken idols]
   text: "God tells Abraham, a man from what is now Iraq, to leave his land and his father’s house and go to a country God will show him. God promises to make him a great nation. The well-known story that he first smashed his father’s idols is not in the Torah. The rabbis tell it, and so does the Qur’an."
   cites: ["gen|Gen 12:1-7", "genesis-rabbah|38:13", "quran|Q 21:57-68"]
-  tells: abrahams-call
-  when: { group: family, set: { from: -1738, to: -1738, label: "Year 2023 from Adam" }, wrote: torah }
+  stories: [abrahams-call]
 - term: Hagar and Ishmael
   questions: [which-son]
   kind: story
   also: [ishmael sent away, hagar in the desert, zamzam, well of zamzam]
   text: "Sarah cannot have a child, so her servant Hagar has a son with Abraham: Ishmael. After Sarah has her own son, Hagar and Ishmael are sent into the desert. The water runs out, and God shows Hagar a well. Muslims tell that this was at Mecca. Pilgrims there still run between two hills, as she did."
   cites: ["gen|Gen 21:9-19", "quran|Q 14:37", "bukhari|3364"]
-  tells: abrahams-call
-  when: { group: family, set: { from: -1713, to: -1710, guess: true, label: "Soon after year 2048 from Adam, when Isaac is born" }, wrote: torah }
+  stories: [abrahams-call]
 - term: Sodom and Gomorrah
   kind: story
   also: [sodom, gomorrah, fire and brimstone, sodom and gomorah, abraham argues with god, abraham bargains]
   text: "God tells Abraham that he will destroy two wicked cities. Abraham argues: would you kill the good with the bad? God agrees to spare them for ten good people, but there are not ten. A mob attacks the guests of Lot, Abraham’s nephew. Lot’s family is led out, and fire falls. The prophet Ezekiel says that Sodom’s sin was to be rich and not help the poor."
   cites: ["gen|Gen 18:23-32", "gen|Gen 19:4-11", "ezek|Ezek 16:49"]
-  tells: sodom
-  when: { group: family, set: { from: -1714, to: -1714, label: "Year 2047 from Adam" }, wrote: torah }
+  stories: [sodom]
 - term: Lot’s wife
   kind: story
   also: [pillar of salt, turned to salt, dont look back, lots wife]
@@ -75,28 +68,25 @@
   also: [birthright, bowl of lentils, mess of pottage, bowl of stew, stolen blessing, jacob tricks isaac, twins in the bible]
   text: "Twin brothers, and Esau is the older by a moment. He comes home hungry and sells Jacob his rights as firstborn for a bowl of lentils. Later their father Isaac is blind and wants to bless Esau. Their mother dresses Jacob in goat skins to feel like his hairy brother, and he takes the blessing. Then he has to run."
   cites: ["gen|Gen 25:29-34", "gen|Gen 27:15-29"]
-  tells: jacob-and-esau
-  when: { group: family, set: { from: -1638, to: -1590, guess: true, label: "About years 2123 to 2171 from Adam" }, wrote: torah }
+  stories: [jacob-and-esau]
 - term: Jacob’s ladder
   kind: story
   also: [ladder to heaven, stairway to heaven, jacobs dream, bethel dream]
   text: "Jacob is running from his brother and sleeps on the ground with a stone for a pillow. He dreams of a stairway to heaven, with angels going up and down. God promises to go with him. He names the place Bethel, “house of God.”"
   cites: ["gen|Gen 28:10-19"]
-  tells: jacob-and-esau
+  stories: [jacob-and-esau]
 - term: Jacob wrestles the angel
   kind: story
   also: [wrestled an angel, wrestling with god, wrestled with god, jacob becomes israel, why israel is called israel, israel means, peniel]
   text: "Jacob is alone at night, and a man wrestles with him until dawn. The man hurts his hip, but Jacob will not let go without a blessing. He gets a new name, Israel, which the text explains as “one who struggles with God.” Genesis says “a man.” The prophet Hosea calls him an angel."
   cites: ["gen|Gen 32:24-30", "hosea|Hos 12:3-4"]
-  tells: jacob-leah-and-rachel
-  when: { group: family, set: { from: -1556, to: -1556, label: "About year 2205 from Adam" }, wrote: torah }
+  stories: [jacob-leah-and-rachel]
 - term: Jacob, Leah and Rachel
   kind: story
   also: [leah and rachel, rachel and leah, wrong bride, married the wrong sister, twelve tribes, 12 tribes, twelve sons, the matriarchs]
   text: "Jacob works seven years for his uncle Laban to marry Rachel. On the wedding night Laban gives him her older sister Leah instead. He works seven more years for Rachel. The two sisters and their two servants have twelve sons, and the twelve tribes of Israel take their names from Jacob’s family."
   cites: ["gen|Gen 29:16-30", "gen|Gen 35:22-26"]
-  tells: jacob-leah-and-rachel
-  when: { group: family, set: { from: -1576, to: -1562, guess: true, label: "About years 2185 to 2199 from Adam" }, wrote: torah }
+  stories: [jacob-leah-and-rachel]
 - term: Dinah
   kind: story
   also: [red tent, the red tent, rape of dinah, shechem and dinah]
@@ -112,8 +102,7 @@
   also: [coat of many colors, coat of many colours, technicolor dreamcoat, amazing technicolor dreamcoat, joseph sold into slavery, joseph in egypt, pharaohs dreams, seven fat cows, seven lean years, josephs brothers]
   text: "Jacob gives his favorite son Joseph a special coat. His jealous brothers sell him to traders, and he becomes a slave in Egypt. He can explain dreams, and warns Pharaoh of seven years of hunger. Pharaoh puts him in charge. When his brothers come for food, he forgives them, and the family moves to Egypt."
   cites: ["gen|Gen 37:3-8", "gen|Gen 41:25-41", "gen|Gen 45:3-8"]
-  tells: joseph
-  when: { group: family, set: { from: -1545, to: -1523, label: "Years 2216 to 2238 from Adam" }, wrote: torah }
+  stories: [joseph]
 - term: Potiphar’s wife
   kind: story
   also: [potiphar, yusuf and zulaikha, zulaikha, joseph and potiphars wife]
@@ -178,8 +167,7 @@
   also: [moses dies, moses never enters the promised land, why moses could not enter, moses hits the rock, water from the rock, mount nebo view]
   text: "Moses sees the promised land from a mountain, and dies there at 120. He may not enter. Earlier God told him to speak to a rock to bring out water, and he hit it instead. Nobody knows where his grave is, the Torah says."
   cites: ["deut|Deut 34:1-7", "num|Num 20:7-12"]
-  tells: death-of-moses
-  when: { group: wilderness, set: { from: -1273, to: -1273, label: "Year 2488 from Adam" }, wrote: torah }
+  stories: [death-of-moses]
 - term: Scapegoat
   kind: saying
   also: [the scapegoat, goat for azazel, azazels goat]

@@ -120,7 +120,7 @@ asks:
   - q: How is the seventh month the new year?
     text: The Torah counts months from spring, when Israel left Egypt. The rabbis debated whether the world was made in the autumn or the spring. The year number goes up in the autumn.
     cites: [exod|Exod 12:1-2]
-tells: ["Hagar and Ishmael","the-binding-of-isaac"]
+tells: ["abrahams-call","the-binding-of-isaac"]
 stories: []
 portions:
   - vayera

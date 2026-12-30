@@ -201,6 +201,7 @@ const SHORT: Record<string, string> = {
   "assumption-of-moses": "Testament of Moses", "philo-moses": "Philo, On the Life of Moses", "sifrei-deuteronomy": "Sifrei Deuteronomy",
   egeria: "Egeria, Pilgrimage:", "clement-stromata": "Clement of Alexandria, Stromata", livy: "Livy, History of Rome",
   muslim: "Sahih Muslim", "spinoza-1670": "Spinoza, Theologico-Political Treatise,", "driver-1895": "Driver, Deuteronomy,",
+  "two-brothers": "The Tale of Two Brothers", "famine-stela": "Famine Stela", "tertullian-jews": "Tertullian, Against the Jews", "nachmanides": "Nachmanides", "rashbam": "Rashbam", "ibn-ezra": "Ibn Ezra",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

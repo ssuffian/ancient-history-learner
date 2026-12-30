@@ -815,6 +815,18 @@ about:
     about: "A book on religion and freedom by Baruch Spinoza, a philosopher in the Netherlands. It argues that Moses did not write the Torah."
   driver-1895:
     about: "A detailed commentary on Deuteronomy by S. R. Driver, a professor of Hebrew at Oxford. It explains each verse and which writer he thought it came from."
+  "two-brothers":
+    about: "The Tale of Two Brothers, an Egyptian story on a papyrus of about 1190 BCE. A married woman falsely accuses her husband’s young brother."
+  "famine-stela":
+    about: "A long text carved on a rock near Aswan in Egypt, about 200 BCE. It tells of seven bad years under King Djoser, more than two thousand years earlier."
+  "tertullian-jews":
+    about: "A book of argument by Tertullian, a Christian writer in North Africa, about 200 CE. It reads people in the Hebrew Bible as signs of Christ."
+  "nachmanides":
+    about: "Notes on the Torah by Moses ben Nachman, a rabbi in Spain in the 1200s. He is also called Nachmanides, or Ramban."
+  "rashbam":
+    about: "Notes on the Torah by Samuel ben Meir, a rabbi in France in the 1100s and a grandson of Rashi. He looks for the plain meaning."
+  "ibn-ezra":
+    about: "Notes on the Bible by Abraham ibn Ezra, a Jewish scholar and poet from Spain, in the 1100s. He pays close attention to grammar."
 
 passages:
 
@@ -5738,6 +5750,294 @@ passages:
     lines:
       - { n: "146", text: "If a man has espoused a votary, and she has given a maid to her husband and she has borne children, afterwards that maid has made herself equal with her mistress, because she has borne children her mistress shall not sell her for money, she shall put a mark upon her and count her among the maidservants." }
       - { n: "147", text: "If she has not borne children her mistress may sell her for money." }
+  "jubilees|28:1-10":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/28.htm"
+    lines:
+      - { text: "and Jacob was angry with Laban, and said unto him: 'Why hast thou dealt thus with me? Did not I serve thee for Rachel and not for Leah? Why hast thou wronged me? Take thy daughter, and I will go; for thou hast done evil to me.' For Jacob loved Rachel more than Leah; for Leah's eyes were weak, but her form was very handsome; but Rachel had beautiful eyes and a beautiful and very handsome form." }
+      - { text: "And Laban said to Jacob: 'It is not so done in our country, to give the younger before the elder.' And it is not right to do this; for thus it is ordained and written in the heavenly tablets, that no one should give his younger daughter before the elder; but the elder, one gives first and after her the younger -and the man who does so, they set down guilt against him in heaven, and none is righteous that does this thing, for this deed is evil before the Lord." }
+  "jubilees|28:11-24":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/28.htm"
+    lines:
+      - { text: "And the Lord opened the womb of Leah, and she conceived and bare Jacob a son, and he called his name Reuben, on the fourteenth day of the ninth month, in the first year of the third week." }
+      - { text: "And on account of all this Rachel envied Leah, for she did not bear, and she said to Jacob: 'Give me children'" }
+      - { text: "and bare two (children), a son and a daughter, and she called the name of the son Zabulon, and the name of the daughter Dinah, in the seventh of the seventh month, in the sixth year of the fourth week." }
+  "jubilees|29:1-8":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/29.htm"
+    lines:
+      - { text: "and Jacob hid his intention from Laban and told him not." }
+      - { text: "And Laban pursued after him and overtook Jacob in the mountain of Gilead in the third month, on the thirteenth thereof. And the Lord did not suffer him to injure Jacob; for he appeared to him in a dream by night. And Laban spake to Jacob." }
+      - { text: "Jacob made a feast for Laban, and for all who came with him, and Jacob sware to Laban that day, and Laban also to Jacob, that neither should cross the mountain of Gilead to the other with evil purpose." }
+  "jubilees|29:13":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/29.htm"
+    lines:
+      - { text: "And he passed over the Jabbok in the ninth month, on the eleventh thereof. And on that day Esau, his brother, came to him, and he was reconciled to him, and departed from him unto the land of Seir, but Jacob dwelt in tents." }
+  "jubilees|29:14-20":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/29.htm"
+    lines:
+      - { text: "And he sent to his father Isaac of all his substance, clothing, and food, and meat, and drink, and milk, and butter, and cheese, and some dates of the valley. And to his mother Rebecca also four times a year, between the times of the months, between ploughing and reaping, and between autumn and the rain (season) and between winter and spring, to the tower of Abraham." }
+  "jubilees|30:1-6":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/30.htm"
+    lines:
+      - { text: "And there they carried off Dinah, the daughter of Jacob, into the house of Shechem, the son of Hamor, the Hivite, the prince of the land, and he lay with her and defiled her, and she was a little girl, a child of twelve years." }
+      - { text: "And Simeon and Levi came unexpectedly to Shechem and executed judgment on all the men of Shechem, and slew all the men whom they found in it, and left not a single one remaining in it: they slew all in torments because they had dishonoured their sister Dinah." }
+      - { text: "And the Lord delivered them into the hands of the sons of Jacob that they might exterminate them with the sword and execute judgment upon them, and that it might not thus again be done in Israel that a virgin of Israel should be defiled." }
+  "jubilees|30:7-17":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/30.htm"
+    lines:
+      - { text: "And if there is any man who wishes in Israel to give his daughter or his sister to any man who is of the seed of the Gentiles he shall surely die, and they shall stone him with stones;" }
+      - { text: "For thus has it been ordained and written in the heavenly tablets regarding all the seed of Israel" }
+  "jubilees|30:18-23":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/30.htm"
+    lines:
+      - { text: "And the seed of Levi was chosen for the priesthood, and to be Levites, that they might minister before the Lord, as we, continually, and that Levi and his sons may be blessed for ever; for he was zealous to execute righteousness and judgment and vengeance on all those who arose against Israel." }
+      - { text: "And on the day when the sons of Jacob slew Shechem a writing was recorded in their favour in heaven that they had executed righteousness and uprightness and vengeance on the sinners, and it was written for a blessing." }
+  "jubilees|31:1-3":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/31.htm"
+    lines:
+      - { text: "And they gave up the strange gods and that which was in their ears and which was on their necks and the idols which Rachel stole from Laban her father she gave wholly to Jacob. And he burnt and brake them to pieces and destroyed them, and hid them under an oak which is in the land of Shechem." }
+  "jubilees|31:4-22":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/31.htm"
+    lines:
+      - { text: "And Rebecca came forth from the tower to the front of it to kiss Jacob and embrace him; for her spirit had revived when she heard: 'Behold Jacob thy son has come'; and she kissed him. And she saw his two sons, and she recognised them, and said unto him: 'Are these thy sons, my son?' and she embraced them and kissed them, and blessed them, saying: 'In you shall the seed of Abraham become illustrious, and ye shall prove a blessing on the earth.'" }
+      - { text: "And the darkness left the eyes of Isaac, and he saw the two sons of Jacob, Levi, and Judah, and he said: 'Are these thy sons, my son? for they are like thee.'" }
+      - { text: "and he took Levi by his right hand and Judah by his left." }
+      - { text: "A prince shalt thou be, thou and one of thy sons" }
+  "jubilees|32:16-26":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/32.htm"
+    lines:
+      - { text: "And on the following night, on the twenty-second day of this month, Jacob resolved to build that place, and to surround the court with a wall, and to sanctify it and make it holy for ever, for himself and his children after him. And the Lord appeared to him by night and blessed him and said unto him: 'Thy name shall not be called Jacob, but Israel shall they name thy name.'" }
+      - { text: "and behold an angel descended from heaven with seven tablets in his hands, and he gave them to Jacob, and he read them and knew all that was written therein which would befall him and his sons throughout all the ages." }
+      - { text: "'Do not build this place, and do not make it an eternal sanctuary, and do not dwell here; for this is not the place." }
+  "jubilees|32:33-34":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/32.htm"
+    lines:
+      - { text: "And Rachel died there and she was buried in the land of Ephrath, the same is Bethlehem, and Jacob built a pillar on the grave of Rachel, on the road above her grave." }
+  "jubilees|33:1-9":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/33.htm"
+    lines:
+      - { text: "And Reuben saw Bilhah, Rachel's maid, the concubine of his father, bathing in water in a secret place, and he loved her. And he hid himself at night, and he entered the house of Bilhah [at night], and he found her sleeping alone on a bed in her house. And he lay with her, and she awoke and saw, and behold Reuben was lying with her in the bed, and she uncovered the border of her covering and seized him, and cried out, and discovered that it was Reuben. And she was ashamed because of him, and released her hand from him, and he fled. And she lamented because of this thing exceedingly, and did not tell it to any one." }
+      - { text: "she said unto him: 'I am not clean for thee, for I have been defiled as regards thee; for Reuben has defiled me, and has lain with me in the night, and I was asleep, and did not discover until he uncovered my skirt and slept with me.'" }
+      - { text: "And Jacob did not approach her again because Reuben had defiled her." }
+  "jubilees|33:10-20":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/33.htm"
+    lines:
+      - { text: "For this reason it is written and ordained on the heavenly tablets that a man should not lie with his father's wife, and should not uncover his father's skirt, for this is unclean" }
+      - { text: "And do thou, Moses, command the children of Israel that they observe this word" }
+  "jubilees|34:10":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/34.htm"
+    lines:
+      - { text: "he sent Joseph to learn about the welfare of his brothers from his house to the land of Shechem, and he found them in the land of Dothan." }
+  "jubilees|34:11-12":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/34.htm"
+    lines:
+      - { text: "And they dealt treacherously with him, and formed a plot against him to slay him, but changing their minds, they sold him to Ishmaelite merchants, and they brought him down into Egypt, and they sold him to Potiphar, the eunuch of Pharaoh, the chief of the cooks, priest of the city of 'Elew." }
+  "jubilees|34:13-17":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/34.htm"
+    lines:
+      - { text: "And the sons of Jacob slaughtered a kid, and dipped the coat of Joseph in the blood, and sent (it) to Jacob their father on the tenth of the seventh month. And he mourned all that night, for they had brought it to him in the evening, and he became feverish with mourning for his death, and he said: 'An evil beast hath devoured Joseph'; and all the members of his house [mourned with him that day" }
+      - { text: "And on that day Bilhah heard that Joseph had perished, and she died mourning him, and she was living in Qafratef, and Dinah also, his daughter, died after Joseph had perished. And there came these three mournings upon Israel in one month. And they buried Bilhah over against the tomb of Rachel, and Dinah also. his daughter, they buried there." }
+  "jubilees|34:18-19":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/34.htm"
+    lines:
+      - { text: "For this reason it is ordained for the children of Israel that they should afflict themselves on the tenth of the seventh month -on the day that the news which made him weep for Joseph came to Jacob his father- that they should make atonement for themselves thereon with a young goat on the tenth of the seventh month, once a year, for their sins; for they had grieved the affection of their father regarding Joseph his son. And this day has been ordained that they should grieve thereon for their sins, and for all their transgressions and for all their errors, so that they might cleanse themselves on that day once a year." }
+  "jubilees|39:5-13":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/39.htm"
+    lines:
+      - { text: "But he did not surrender his soul, and he remembered the Lord and the words which Jacob, his father, used to read from amongst the words of Abraham, that no man should commit fornication with a woman who has a husband" }
+      - { text: "And she besought him for a year, but he refused and would not listen." }
+  "jubilees|40:1-4":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/40.htm"
+    lines:
+      - { text: "And then the chief butler remembered Joseph and spake of him to the king, and he brought him forth from the prison, and he to]d his two dreams before him. And he said before Pharaoh that his two dreams were one" }
+  "jubilees|40:5-13":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/40.htm"
+    lines:
+      - { text: "and gave Joseph to wife the daughter of Potiphar, the daughter of the priest of Heliopolis, the chief cook. And on the day that Joseph stood before Pharaoh he was thirty years old" }
+  "jubilees|41:1-7":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/41.htm"
+    lines:
+      - { text: "Judah took for his first-born Er, a wife from the daughters of Aram, named Tamar. But he hated, and did not lie with her, because his mother was of the daughters of Canaan, and he wished to take him a wife of the kinsfolk of his mother, but Judah, his father, would not permit him." }
+      - { text: "And he grew up; but Bedsu'el, the wife of Judah, did not permit her son Shelah to marry." }
+  "jubilees|41:8-18":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/41.htm"
+    lines:
+      - { text: "And as Judah was going along he found her, and thought her to be an harlot" }
+      - { text: "that she sent to her father-in-law the ring and the necklace, and the staff, saying: 'Discern whose are these, for by him am I with child.' And Judah acknowledged, and said: 'Tamar is more righteous than I am." }
+  "jubilees|41:23-28":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/41.htm"
+    lines:
+      - { text: "And Judah acknowledged that the deed which he had done was evil, for he had lain with his daughter-in-law, and he esteemed it hateful in his eyes, and he acknowledged that he had transgressed and gone astray, for he had uncovered the skirt of his son, and he began to lament and to supplicate before the Lord because of his transgression. And we told him in a dream that it was forgiven him because he supplicated earnestly, and lamented, and did not again commit it." }
+  "jubilees|42:13-25":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/42.htm"
+    lines:
+      - { text: "but the portion of Benjamin was seven times larger than that of any of theirs." }
+      - { text: "And Joseph devised a plan whereby he might learn their thoughts as to whether thoughts of peace prevailed amongst them, and he said to the steward who was over his house: 'Fill all their sacks with food, and return their money unto them into their vessels, and my cup, the silver cup out of which I drink, put it in the sack of the youngest" }
+  "jubilees|43:14-24":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/43.htm"
+    lines:
+      - { text: "And they went up and told their father that Joseph was alive, and was measuring out corn to all the nations of the earth, and that he was ruler over all the land of Egypt. And their father did not believe it, for he was beside himself in his mind; but when he saw the wagons which Joseph had sent, the life of his spirit revived, and he said: 'It is enough for me if Joseph lives; I will go down and see him before I die.'" }
+  "jubilees|45:8-12":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/45.htm"
+    lines:
+      - { text: "and Joseph acquired all the land of Egypt for Pharaoh in return for food, and he got possession of the people and their cattle and everything for Pharaoh." }
+      - { text: "but now it overflowed and the Egyptians sowed the land, and it bore much corn that year. And this was the first year of the fourth week of the forty-fifth jubilee. And Joseph took of the corn of the harvest the fifth part for the king and left four parts for them for food and for seed, and Joseph made it an ordinance for the land of Egypt until this day." }
+  "jubilees|45:16":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/45.htm"
+    lines:
+      - { text: "And he gave all his books and the books of his fathers to Levi his son that he might preserve them and renew them for his children until this day." }
+  "jubilees|46:6-11":
+    edition: "Translation: R. H. Charles, 1913 (public domain). Extracts."
+    link: "https://pseudepigrapha.com/jubilees/46.htm"
+    lines:
+      - { text: "And he commanded the children of Israel before he died that they should carry his bones with them when they went forth from the land of Egypt. And he made them swear regarding his bones, for he knew that the Egyptians would not again bring forth and bury him in the land of Canaan, for Makamaron, king of Canaan, while dwelling in the land of Assyria, fought in the valley with the king of Egypt and slew him there" }
+      - { text: "and the gates of Egypt were closed, and none went out and none came into Egypt." }
+  "josephus-antiquities|1.19.4-5":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "But Jacob was quite overcome, not so much by their kindred, nor by that affection which might arise thence, as by his love to the damsel, and his surprise at her beauty, which was so flourishing, as few of the women of that age could vie with." }
+      - { text: "Upon this the damsel, at the mention of Rebeka, as usually happens to young persons, wept, and that out of the kindness she had for her father, and embraced Jacob, she having learned an account of Rebeka from her father, and knew that her parents loved to hear her named; and when she had saluted him, she said that \"he brought the most desirable and greatest pleasures to her father, with all their family, who was always mentioning his mother, and always thinking of her, and her alone;" }
+  "josephus-antiquities|1.19.6":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "but still he inquired of him the occasion of his coming, and why he left his aged mother and father, when they wanted to be taken care of by him; and that he would afford him all the assistance he wanted. Then Jacob gave him an account of the whole occasion of his journey, and told him, \"that Isaac had two sons that were twins, himself and Esau; who, because he failed of his father's prayers, which by his mother's wisdom were put up for him, sought to kill him" }
+      - { text: "and that this was the occasion of his coming hither, as his mother had commanded him to do" }
+  "josephus-antiquities|1.19.7":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "And Jacob, accepting of his terms, after the time was over, he made the wedding-feast; and when it was night, without Jacob's perceiving it, he put his other daughter into bed to him, who was both elder than Rachel, and of no comely countenance: Jacob lay with her that night, as being both in drink and in the dark." }
+      - { text: "who asked pardon for that necessity which forced him to do what he did; for he did not give him Lea out of any ill design, but as overcome by another greater necessity" }
+  "josephus-antiquities|1.19.8":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Now each of these had handmaids, by their father's donation. Zilpha was handmaid to Lea, and Bilha to Rachel; by no means slaves, but however subject to their mistresses." }
+      - { text: "But Rachel, fearing lest the fruitfulness of her sister should make herself enjoy a lesser share of Jacob's affections, put to bed to him her handmaid Bilha; by whom Jacob had Dan" }
+      - { text: "brought apples of mandrakes to his mother. When Rachel saw them, she desired that she would give her the apples, for she longed to eat them" }
+  "josephus-antiquities|1.19.9-11":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "But the reason why Rachel took the images of the gods, although Jacob had taught her to despise such worship of those gods, was this, That in case they were pursued, and taken by her father, she might have recourse to these images, in order to obtain his pardon." }
+      - { text: "and by carrying home those sacred paternal images which were worshipped by my forefathers, and have been honored with the like worship which they paid them by myself." }
+      - { text: "Rachel, being informed of it, put those images into that camel's saddle on which she rode, and sat upon it; and said, that her natural purgation hindered her rising up" }
+  "josephus-antiquities|1.20.1":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "He therefore distributed his company into parts; some he sent before the rest, and the others he ordered to come close behind, that so, if the first were overpowered when his brother attacked them, they might have those that followed as a refuge to fly unto." }
+      - { text: "Those who were sent went at certain intervals of space asunder, that, by following thick, one after another, they might appear to be more numerous" }
+  "josephus-antiquities|1.20.2":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Jacob was left behind; and meeting with an angel, he wrestled with him, the angel beginning the struggle: but he prevailed over the angel, who used a voice, and spake to him in words, exhorting him to be pleased with what had happened to him, and not to suppose that his victory was a small one, but that he had overcome a divine angel, and to esteem the victory as a sign of great blessings that should come to him, and that his offspring should never fall, and that no man should be too hard for his power. He also commanded him to be called Israel, which in the Hebrew tongue signifies one that struggled with the divine angel." }
+      - { text: "Now when he felt pain, by this struggling, upon his broad sinew, he abstained from eating that sinew himself afterward; and for his sake it is still not eaten by us." }
+  "josephus-antiquities|1.20.3":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "When Jacob understood that his brother was near, he ordered his wives to go before, each by herself, with the handmaids, that they might see the actions of the men as they were fighting, if Esau were so disposed." }
+      - { text: "He then went up to his brother Esau, and bowed down to him, who had no evil design upon him, but saluted him; and asked him about the company of the children and of the women" }
+  "josephus-antiquities|1.21.1-2":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Dina, who was the only daughter of Jacob, went into the city to see the finery of the women of that country. But when Shechem, the son of Hamor the king, saw her, he defiled her by violence" }
+      - { text: "they fell upon the watch when they were asleep, and, coming into the city, slew all the males as also the king, and his son, with them; but spared the women. And when they had done this without their father's consent, they brought away their sister." }
+      - { text: "Now while Jacob was astonished at the greatness of this act, and was severely blaming his sons for it, God stood by him, and bid him be of good courage" }
+  "josephus-antiquities|2.2.2-4":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "but they prayed that no part of what they suspected to be its meaning might come to pass; and they bare a still greater hatred to him on that account." }
+      - { text: "Now Jacob was pleased with the dream: for, considering the prediction in his mind, and shrewdly and wisely guessing at its meaning, he rejoiced at the great things thereby signified, because it declared the future happiness of his son" }
+  "josephus-antiquities|2.3.1-4":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "so Reubel took the lad and tied him to a cord, and let him down gently into the pit, for it had no water at all in it; who, when he had done this, went his way to seek for such pasturage as was fit for feeding his flocks." }
+      - { text: "But Judas, being one of Jacob's sons also, seeing some Arabians, of the posterity of Ismael, carrying spices and Syrian wares out of the land of Gilead to the Egyptians, after Rubel was gone, advised his brethren to draw Joseph out of the pit, and sell him to the Arabians; for if he should die among strangers a great way off, they should be freed from this barbarous action. This, therefore, was resolved on; so they drew Joseph up out of the pit, and sold him to the merchants for twenty pounds" }
+  "josephus-antiquities|2.4.1-5":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "When, therefore, there was a public festival coming on, in which it was the custom for women to come to the public solemnity; she pretended to her husband that she was sick, as contriving an opportunity for solitude and leisure, that she might entreat Joseph again." }
+  "josephus-antiquities|2.5.1":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Now Joseph, commending all his affairs to God, did not betake himself to make his defense, nor to give an account of the exact circumstances of the fact, but silently underwent the bonds and the distress he was in" }
+  "josephus-antiquities|2.6.2-7":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "for he was afraid that they had ventured on the like wicked enterprise against him that they had done to himself, and had taken him off also." }
+  "josephus-antiquities|2.6.8":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "since it is indeed a right thing to do well to those who are in distress for want of food, but still a more glorious thing to save those who deserve to be punished" }
+      - { text: "All his brethren also fell down before him, weeping and delivering themselves up to destruction for the preservation of the life of Benjamin." }
+  "josephus-antiquities|2.6.10":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "Indeed, I did all this to try your love to your brother; so I believe you were not wicked by nature in what you did in my case, but that all has happened according to God's will, who has hereby procured our enjoyment of what good things we have; and, if he continue in a favorable disposition, of what we hope for hereafter." }
+      - { text: "and do rather return you my thanks, that you have concurred with the intentions of God to bring things to their present state." }
+  "josephus-antiquities|2.7.1":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "he did not think any thing he was told to be incredible, considering the greatness of the works of God, and his kindness to him, although that kindness had, for some late times, been intermitted; so he immediately and zealously set out upon his journey to him." }
+  "josephus-antiquities|2.7.7":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/2848"
+    lines:
+      - { text: "But when this misery ceased, and the river overflowed the ground, and the ground brought forth its fruits plentifully, Joseph came to every city, and gathered the people thereto belonging together, and gave them back entirely the land which, by their own consent, the king might have possessed alone, and alone enjoyed the fruits of it." }
+  "hammurabi-laws|130":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { text: "130. If a man has forced the wife of a man who has not known the male and is dwelling in the house of her father, and has lain in her bosom and one has caught him, that man shall be killed, the woman herself shall go free." }
+  "hammurabi-laws|144–147":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { text: "144. If a man has espoused a votary, and that votary has given a maid to her husband and has brought up children, that man has set his face to take a concubine, one shall not countenance that man, he shall not take a concubine." }
+      - { text: "145. If a man has espoused a votary, and she has not granted him children and he has set his face to take a concubine, that man shall take a concubine, he shall cause her to enter into his house. That concubine he shall not put on an equality with the wife." }
+      - { text: "146. If a man has espoused a votary, and she has given a maid to her husband and she has borne children, afterwards that maid has made herself equal with her mistress, because she has borne children her mistress shall not sell her for money, she shall put a mark upon her and count her among the maidservants." }
+      - { text: "147. If she has not borne children her mistress may sell her for money." }
   "hammurabi-laws|170–171":
     edition: "Translation: C. H. W. Johns, 1903 (public domain)."
     link: "https://www.gutenberg.org/ebooks/17150"
@@ -6149,3 +6449,115 @@ passages:
     lines:
       - { text: "Moses was circulating in the city and exerting himself three days and three nights to find Joseph’s coffin, as they were not able to depart from Egypt without Joseph." }
       - { text: "Israel were bearing the gold and the silver that they took from Egypt, and Moses was bearing Joseph’s coffin. The Holy One blessed be He said to him: ‘Moses, you say that you performed a minor action; as you live, this kindness that you performed is great, and you did not pay attention to the silver and the gold. I, too, will perform this kindness for you, and I will tend to you.’" }
+      - { text: "170. If a man his wife has borne him sons, and his maidservant has borne him sons, the father in his lifetime has said to the sons which the maidservant has borne him 'my sons,' has numbered them with the sons of his wife, after the father has gone to his fate, the sons of the wife and the sons of the maidservant shall share equally in the goods of the father's house; the sons that are sons of the wife at the sharing shall choose and take." }
+      - { text: "171. And if the father in his lifetime, to the sons which the maidservant bore him, has not said 'my sons,' after the father has gone to his fate the sons of the maid shall not share with the sons of the wife in the goods of the father's house, one shall assign the maidservant and her sons freedom; the sons of the wife shall have no claim on the sons of the maidservant for servitude, the wife shall take her marriage portion and the settlement which her husband gave her and wrote in a deed for her and shall dwell in the dwelling of her husband, as long as lives she shall enjoy, for money she shall not give, after her they are her sons' forsooth." }
+  "hammurabi-laws|252":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { text: "252. If a gentleman's servant, he shall pay one-third of a mina of silver." }
+  "hammurabi-laws|261–267":
+    edition: "Translation: C. H. W. Johns, 1903 (public domain)."
+    link: "https://www.gutenberg.org/ebooks/17150"
+    lines:
+      - { text: "261. If a man has hired a herdsman for the cows or a shepherd for the sheep, he shall give him eight GUR of corn per annum." }
+      - { text: "263. If he has caused an ox or sheep which was given him to be lost, ox for ox, sheep for sheep, he shall render to their owner." }
+      - { text: "264. If a herdsman who has had cows or sheep given him to shepherd, has received his hire, whatever was agreed, and his heart was contented, has diminished the cows, diminished the sheep, lessened the offspring, he shall give offspring and produce according to the tenour of his bonds." }
+      - { text: "265. If a shepherd to whom cows and sheep have been given him to breed, has falsified and changed their price, or has sold them, one shall put him to account, and he shall render cows and sheep to their owner tenfold what he has stolen." }
+      - { text: "266. If in a sheepfold a stroke of God has taken place or a lion has killed, the shepherd shall purge himself before God, and the accident to the fold the owner of the fold shall face it." }
+      - { text: "267. If a shepherd has been careless and in a sheepfold caused a loss to take place, the shepherd shall make good the fault of the loss which he has caused to be in the fold and shall pay cows or sheep and shall give to their owner." }
+  "justin-trypho|125":
+    edition: "Translation: Ante-Nicene Fathers, vol. 1, 1885 (public domain). Extracts."
+    link: "https://www.ccel.org/ccel/schaff/anf01.viii.iv.cxxv.html"
+    lines:
+      - { text: "Accordingly the name Israel signifies this, A man who overcomes power; for Isra is a man overcoming, and El is power. And that Christ would act so when He became man was foretold by the mystery of Jacob's wrestling with Him who appeared to him, in that He ministered to the will of the Father, yet nevertheless is God, in that He is the first-begotten of all creatures." }
+      - { text: "But since our Christ was to be numbed, i.e., by pain and experience of suffering, He made a previous intimation of this by touching Jacob's thigh, and causing it to shrink." }
+  "justin-trypho|134":
+    edition: "Translation: Ante-Nicene Fathers, vol. 1, 1885 (public domain). Extracts."
+    link: "https://www.ccel.org/ccel/schaff/anf01.viii.iv.cxxxiv.html"
+    lines:
+      - { text: "The marriages of Jacob were types of that which Christ was about to accomplish." }
+      - { text: "Now Leah is your people and synagogue; but Rachel is our Church. And for these, and for the servants in both, Christ even now serves. For while Noah gave to the two sons the seed of the third as servants, now on the other hand Christ has come to restore both the free sons and the servants among them, conferring the same honour on all of them who keep His commandments; even as the children of the free women and the children of the bond women born to Jacob were all sons, and equal in dignity." }
+      - { text: "Jacob served Laban for speckled and many-spotted sheep; and Christ served, even to the slavery of the cross, for the various and many-formed races of mankind, acquiring them by the blood and mystery of the cross." }
+      - { text: "Leah was weak-eyed; for the eyes of your souls are excessively weak. Rachel stole the gods of Laban, and has hid them to this day; and we have lost our paternal and material gods." }
+  "augustine-city-of-god|16.38":
+    edition: "Translation: Marcus Dods and others, 1871 (public domain). Extracts."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { text: "Jacob went on to Mesopotamia to take a wife from thence. And the divine Scripture points out how, without unlawfully desiring any of them, he came to have four women, of whom he begot twelve sons and one daughter; for he had come to take only one. But when one was falsely given him in place of the other, he did not send her away after unwittingly using her in the night, lest he should seem to have put her to shame" }
+      - { text: "We do not read that Jacob sought any but one, or that he used many, except for the purpose of begetting offspring, saving conjugal rights; and he would not have done this, had not his wives, who had legitimate power over their own husband's body, urged him to do it." }
+  "augustine-city-of-god|16.39":
+    edition: "Translation: Marcus Dods and others, 1871 (public domain). Extracts."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { text: "Now this name was given him by the angel who wrestled with him on the way back from Mesopotamia, and who was most evidently a type of Christ" }
+      - { text: "doubtless with his own consent, that the mystery might be represented, it signified Christ's passion, in which the Jews are seen overcoming Him." }
+      - { text: "For Israel means seeing God, which will at last be the reward of all the saints. The angel also touched him on the breadth of the thigh when he was overcoming him, and in that way made him lame. So that Jacob was at one and the same time blessed and lame: blessed in those among that people who believed in Christ, and lame in the unbelieving." }
+  "augustine-city-of-god|16.40":
+    edition: "Translation: Marcus Dods and others, 1871 (public domain). Extracts."
+    link: "https://www.newadvent.org/fathers/120116.htm"
+    lines:
+      - { text: "Seventy-five men are reported to have entered Egypt along with Jacob" }
+      - { text: "But doubtless, when the Scripture mentions Jacob's entrance into Egypt with seventy-five souls, it does not mean one day, or one year, but that whole time as long as Joseph lived, who was the cause of his entrance." }
+  "tertullian-jews|10":
+    edition: "Translation: Ante-Nicene Fathers, vol. 3, 1885 (public domain). An extract."
+    link: "https://www.newadvent.org/fathers/0308.htm"
+    lines:
+      - { text: "Joseph, again, himself was made a figure of Christ in this point alone (to name no more, not to delay my own course), that he suffered persecution at the hands of his brethren, and was sold into Egypt, on account of the favour of God; just as Christ was sold by Israel — (and therefore,) according to the flesh, by His brethren Romans 9:5 — when He is betrayed by Judas." }
+  "against-apion|1.14":
+    edition: "Translation: William Whiston, 1737 (public domain). Extracts. Josephus is quoting Manetho."
+    link: "https://www.gutenberg.org/ebooks/2849"
+    lines:
+      - { text: "At length they made one of themselves king, whose name was Salatis; he also lived at Memphis, and made both the upper and lower regions pay tribute, and left garrisons in places that were the most proper for them." }
+      - { text: "This whole nation was styled Hycsos, that is, Shepherd-kings: for the first syllable Hyc, according to the sacred dialect, denotes a king, as is Sos a shepherd" }
+      - { text: "they came to a composition with them, that they should leave Egypt, and go, without any harm to be done to them, whithersoever they would" }
+  "pirkei-de-rabbi-eliezer|38":
+    edition: "Translation: Gerald Friedlander, 1916 (public domain), from Sefaria. An extract."
+    link: "https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.38"
+    lines:
+      - { text: "He wrote the Holy Name upon a golden plate, and suspended it about her neck and sent her away. She went her way. Everything is revealed before the Holy One, blessed be He, and Michael the angel descended and took her, and brought her down to Egypt to the house of Potiphera; because Asenath was destined to become the wife of Joseph." }
+  "two-brothers|the false accusation":
+    edition: "Translation: F. Ll. Griffith, in W. M. Flinders Petrie, Egyptian Tales, second series, 1895 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/7413"
+    lines:
+      - { text: "Once there were two brethren, of one mother and one father; Anpu was the name of the elder, and Bata was the name of the younger. Now, as for Anpu he had a house, and he had a wife." }
+      - { text: "And she arose and came to him, and conversed with him, saying, \"Come, stay with me, and it shall be well for thee, and I will make for thee beautiful garments.\" Then the youth became like a panther of the south with fury at the evil speech which she had made to him; and she feared greatly. And he spake unto her, saying, \"Behold thou art to me as a mother, thy husband is to me as a father, for he who is elder than I has brought me up. What is this wickedness that thou hast said to me?" }
+      - { text: "she became like one who is evilly beaten, desiring to say to her husband, \"It is thy younger brother who has done this wrong.\"" }
+      - { text: "And the elder brother became as a panther of the south; he sharpened his knife; he took it in his hand; he stood behind the door of his stable to slay his younger brother as he came in the evening to bring his cattle into the stable." }
+      - { text: "Then the younger brother cried out unto Ra Harakhti, saying, \"My good Lord! Thou art he who divides the evil from the good.\" And Ra stood and heard all his cry; and Ra made a wide water between him and his elder brother, and it was full of crocodiles" }
+  "famine-stela|the seven years":
+    edition: "Translation: E. A. Wallis Budge, Legends of the Gods, 1912 (public domain). Extracts."
+    link: "https://www.gutenberg.org/ebooks/9411"
+    lines:
+      - { text: "My heart is grievously afflicted by reason of the exceedingly great evil [which hath happened] because Hapi (i.e., the Nile) hath not come forth in my time to the [proper] height for seven years. Grain is very scarce, vegetables are lacking altogether, every kind of thing which men eat for their food hath ceased, and every man [now] plundereth \"his neighbour. Men wish to walk, but are unable to move, the child waileth, the young man draggeth his limbs along, and the hearts of the aged folk are crushed with despair" }
+      - { text: "when] the storehouses which should contain supplies are opened, there cometh forth therefrom nothing but wind." }
+  "ibn-kathir|on Q 3:93":
+    note: "Tells that Israel fell ill and promised God to give up his best food and drink, camel meat and camel milk, if he was healed. Says that marrying two sisters was allowed in Jacob’s time and forbidden later, in the Torah."
+    link: "https://quran.com/3:93/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 12:20":
+    note: "Says that Joseph’s own brothers sold him, for twenty coins, and that each of them took two."
+    link: "https://quran.com/12:20/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 12:24":
+    note: "Lists what earlier Muslims thought Joseph had seen, his father’s image among them. Quotes al-Tabari: there is no clear proof, so it should be left vague, as God left it."
+    link: "https://quran.com/12:24/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 12:30":
+    note: "Tells how the women cut their hands, and quotes a report that Joseph had been given half of all beauty."
+    link: "https://quran.com/12:30/tafsirs/en-tafisr-ibn-kathir"
+  "ibn-kathir|on Q 12:99-100":
+    note: "Some said that Joseph’s mother had died and that this was his aunt. Al-Tabari held that nothing proves his mother’s death, and Ibn Kathir agrees with him."
+    link: "https://quran.com/12:99/tafsirs/en-tafisr-ibn-kathir"
+  "nachmanides|on Genesis 34:13":
+    note: "Asks how the sons of Jacob could spill innocent blood. Disagrees with Maimonides. Jacob cursed their anger, he says, because they had killed men who had done him no wrong."
+    link: "https://www.sefaria.org/Ramban_on_Genesis.34.13"
+  "nachmanides|on Genesis 42:9":
+    note: "Says that Joseph waited because his dreams had to be fulfilled in order, first with all eleven brothers and then with his father. Otherwise it would have been a great sin to cause his father such grief."
+    link: "https://www.sefaria.org/Ramban_on_Genesis.42.9"
+  "rashbam|on Genesis 37:28":
+    note: "Says that the brothers had sat down to eat at some distance. Midianites came by, pulled Joseph out and sold him to the Ishmaelites, and the brothers did not know. They still count as having sold him, because they caused it."
+    link: "https://www.sefaria.org/Rashbam_on_Genesis.37.28"
+  "ibn-ezra|on Genesis 37:28":
+    note: "Says that Midianites and Ishmaelites are the same people here, and compares Judges 8:24, where the kings of Midian are called Ishmaelites."
+    link: "https://www.sefaria.org/Ibn_Ezra_on_Genesis.37.28"
+  "mishneh-torah|Kings and Wars 9:14":
+    note: "Says that every city must have judges. Shechem had committed a robbery, and the people of his town saw it, knew it, and did not judge him."
+    link: "https://www.sefaria.org/Mishneh_Torah%2C_Kings_and_Wars.9.14"

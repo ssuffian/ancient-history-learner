@@ -132,16 +132,16 @@ describe("the story map", () => {
 
   it("hides other tellers’ parts and places when the Torah is read alone", () => {
     show();
-    expect(screen.getByText("Too much noise")).toBeTruthy();
+    expect(screen.getByText("The gods want to stop human noise")).toBeTruthy();
     act(() => setVoice("torah"));
-    expect(screen.queryByText("Too much noise")).toBeNull();
+    expect(screen.queryByText("The gods want to stop human noise")).toBeNull();
     expect(screen.getByRole("img").getAttribute("aria-label")).not.toMatch(/Nippur|Judi/);
   });
 
   it("opens on what the card does not say, then Genesis and the sources", () => {
     show();
     fireEvent.click(screen.getByRole("button", { name: /^Read more: what the angels taught/ }));
-    const box = screen.getByRole("dialog", { name: "Angels and giants" });
+    const box = screen.getByRole("dialog", { name: "Rebel angels father giants" });
     for (const h of ["what the angels taught, and how God answered", "Compare Genesis", "Read the sources"]) expect(within(box).getByRole("heading", { name: h })).toBeTruthy();
     expect(within(box).getByText("1 Enoch 10:1-8")).toBeTruthy();
   });

@@ -54,12 +54,12 @@ describe("the tellers of the Flood", () => {
     render(<Scenes story={flood} places={flood.places.map((id) => data.torah.places.find((p) => p.id === id)!)} sources={data.sources} works={data.torah.works} />);
     expect(screen.queryByText("Neighbors’ stories")).toBeNull();
     expect(screen.getAllByText("Babylonia: Atrahasis").length).toBeGreaterThan(1);
-    const lost = screen.getByRole("heading", { name: "A piece of something older" }).closest("li")!;
+    const lost = screen.getByRole("heading", { name: "Perhaps part of a longer, lost story" }).closest("li")!;
     expect(lost.textContent).toMatch(/Theory: an older story, now lost/);
   });
 
   it("says what the older stories are", () => {
-    const account = flood.scenes[0].accounts.find((a) => a.title === "A piece of something older")!;
+    const account = flood.scenes[0].accounts.find((a) => a.title === "Perhaps part of a longer, lost story")!;
     render(<AccountMore account={account} book="Genesis" sources={data.sources} works={data.torah.works} />);
     fireEvent.click(screen.getByRole("button", { name: /Read more/ }));
     const box = screen.getByRole("dialog", { name: account.title });

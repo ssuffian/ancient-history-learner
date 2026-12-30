@@ -911,6 +911,79 @@ about:
     about: "A short essay by Jodi Magness, an archaeologist at the University of North Carolina, who dug in the Roman siege camps at Masada in 1995. She says that Josephus gives the only ancient account of the deaths there, that many scholars now doubt it, and that digging cannot settle the question."
   shah-kazemi-ali:
     about: "An encyclopedia article on Ali by Reza Shah-Kazemi, a scholar at the Institute of Ismaili Studies in London. It says that Ali was Muhammad’s cousin, grew up in his house and married his daughter Fatima, and that Shia Muslims hold that Muhammad named him to lead. He was caliph from 656 to 661, fought three battles against other Muslims, and was attacked at morning prayers in Kufa."
+  # Sources that had no line about them
+  hag:
+    about: "A short book of the Jewish Bible. Haggai was a prophet in Jerusalem in 520 BCE, who told the Jews back from exile in Babylon to rebuild the Temple."
+  nah:
+    about: "A short book of the Jewish Bible. The prophet Nahum sings of the fall of Nineveh, the capital of Assyria, which was destroyed in 612 BCE."
+  zeph:
+    about: "A short book of the Jewish Bible. It says that Zephaniah was a prophet in Judah in the days of King Josiah, in the late 600s BCE, and it warns of a day of God’s anger."
+  arrian:
+    about: "The fullest history we have of the wars of Alexander the Great. Arrian, a Greek who served Rome, wrote it in the 100s CE from two accounts by men who had marched with Alexander. Those accounts are lost."
+  jerome-daniel:
+    about: "Notes on the Book of Daniel by Jerome, a Christian scholar who lived in Bethlehem and translated the Bible into Latin. He wrote them about 407 CE."
+  macrobius-saturnalia:
+    about: "A book of table talk in Latin by Macrobius, a Roman writer of the early 400s CE. It collects old jokes and sayings, among them one of the emperor Augustus about King Herod."
+  plutarch-pompey:
+    about: "The life of the Roman general Pompey, who took Jerusalem in 63 BCE. Plutarch, a Greek writer, wrote it about 100 CE, as one of his many lives of famous Greeks and Romans."
+  tacitus-annals:
+    about: "A history of Rome under its first emperors by Tacitus, a Roman senator, written about 116 CE. In telling of the great fire of Rome it names “Christus,” put to death under Pontius Pilate."
+  fall-of-nineveh-chronicle:
+    about: "A clay tablet from Babylon, now in the British Museum. It lists, year by year from 616 to 609 BCE, the wars of the Babylonian king Nabopolassar, and tells how Nineveh, the capital of Assyria, fell in 612 BCE."
+  black-obelisk:
+    about: "A black stone pillar of Shalmaneser III, king of Assyria in the 800s BCE, now in the British Museum. Its carvings show kings bringing him gifts. One of them is Jehu, king of Israel, in 841 BCE."
+  shalmaneser-iii-obelisk-caption:
+    about: "The line of writing above one carving on the Black Obelisk, a stone pillar of Shalmaneser III, king of Assyria. It lists what Jehu, king of Israel, paid him in 841 BCE."
+  sargon-ii-khorsabad:
+    about: "Writing from the palace of Sargon II, king of Assyria in the late 700s BCE, at Khorsabad in what is now Iraq. In it he says that he took Samaria, the capital of Israel, and carried off 27,290 of its people."
+  shalmaneser-iii-assur-statue:
+    about: "Writing on a statue of Shalmaneser III, king of Assyria in the 800s BCE, from the city of Ashur in what is now Iraq. It tells how Hazael took the throne of Damascus."
+  bubastite-portal:
+    about: "A gate in the great temple of Karnak, in Egypt. On the wall beside it Pharaoh Shoshenq I listed about 150 places in and near Canaan from his war of about 925 BCE. Jerusalem is not among the names that can be read."
+  kadesh-inscriptions:
+    about: "The story of one battle, as Ramesses II, king of Egypt, had it carved on the walls of five temples. He fought the Hittites at Kadesh, in Syria, about 1274 BCE. It is the king’s own account, and makes him the hero."
+  magen-gerizim:
+    about: "A report by Yitzhak Magen, the Israeli archaeologist who dug on Mount Gerizim, the holy mountain of the Samaritans. He describes the walled holy place that he found there."
+  mazar-1990:
+    about: "A textbook on the archaeology of the land of Israel, from the earliest times to the fall of Jerusalem in 586 BCE. Amihai Mazar, an archaeologist at the Hebrew University of Jerusalem, published it in 1990."
+  maeir-2016:
+    about: "A chapter of 2016 by Aren Maeir, an archaeologist at Bar-Ilan University in Israel, who leads the dig at Gath. He asks how to tell from the ground where the Arameans, the people of ancient Syria, had been."
+  armstrong-area-g-arrowheads:
+    about: "An article on the arrowheads found in a burned part of Jerusalem, from the Babylonian attack of 586 BCE. It is from the Armstrong Institute of Biblical Archaeology, in Jerusalem."
+  ellicott-genesis:
+    about: "Notes on the Bible for English readers, edited in the 1800s by Charles Ellicott, a bishop in the Church of England. We use its note on Genesis 23:1."
+  ashkelon-3-aja-review:
+    about: "A review, from 2013, of the report on the dig at Ashkelon, a Philistine port, in the 600s BCE. It is by Christine Thompson, in the American Journal of Archaeology."
+  rollston-2021-jerubbaal:
+    about: "The first report of a name written on a broken pot found at Khirbet al-Ra‘i, in southern Israel. The writers, led by Christopher Rollston, read it as Jerubbaal, a name that the Book of Judges also has. Published in 2021."
+  aldred-1988:
+    about: "A life of Akhenaten, the king of Egypt who about 1350 BCE worshipped only the disk of the sun. Cyril Aldred, a British scholar of ancient Egypt, published it in 1988."
+  ussishkin-2015:
+    about: "An article of 2015 by David Ussishkin of Tel Aviv University, who led the dig at Lachish, a city of Judah. He sets out what was found there of the attack by Sennacherib, king of Assyria, in 701 BCE."
+  alfoldy-1995:
+    about: "An article in German, from 1995, by Géza Alföldy, a historian of Rome. He worked out the lost words of the inscription that marked the building of the Colosseum in Rome."
+  parker-2009:
+    about: "An essay by Jared Parker on the old custom of “cutting” a covenant. Brigham Young University, in the United States, published it in 2009."
+  zorn-mizpah:
+    about: "An article by Jeffrey Zorn, an archaeologist at Cornell University in the United States, on where the Mizpah of the Bible was."
+  beck-2005:
+    about: "An article of 2005 by John Beck, in the journal of a society of evangelical scholars. He asks why the Book of Joshua tells the crossing of the Jordan with so much going back and forth."
+  national-geographic-ramses:
+    about: "A magazine article on Ramesses II, who ruled Egypt in the 1200s BCE, by Kristin Baird Rattini for National Geographic."
+  sapir-hen-2013:
+    about: "A study of pig bones from many digs, published in 2013 by Lidar Sapir-Hen, Israel Finkelstein and two others. It asks who ate pork in ancient Israel and Judah, and when."
+  livius-babylon:
+    about: "An article on the city of Babylon at Livius.org, a free website on the ancient world by the Dutch historian Jona Lendering."
+  goodman-2007:
+    about: "A history of how Rome and the Jews came to war, by Martin Goodman, a historian at the University of Oxford. Published in 2007."
+  feldman-2019:
+    about: "A study of DNA from people buried at Ashkelon, a Philistine city, published in 2019 by Michal Feldman and others. It asks where the first Philistines came from."
+  hess-2025:
+    about: "An article of 2025 by Richard Hess, a Bible scholar at Denver Seminary in the United States, on new evidence for the goddess Asherah."
+  ilan-shelamziyyon:
+    about: "An article on Shelamziyyon Alexandra, a queen of Judea in the first century BCE, by the historian Tal Ilan. It is in a free encyclopedia of Jewish women."
+  kim-2008:
+    about: "A book of 2008 by Uriah Kim, a Bible scholar in the United States, on who belongs and who is loyal in the stories of King David."
 passages:
 
   "atrahasis|Tablet I, the strike":

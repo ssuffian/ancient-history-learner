@@ -846,6 +846,17 @@ about:
     about: "Notes on the Torah by Naftali Zvi Yehuda Berlin, called the Netziv, who led a famous Jewish school in what is now Belarus in the 1800s."
   "lekach-tov":
     about: "A Jewish commentary on the Torah from about 1100, by Tobiah ben Eliezer, who lived in the Balkans."
+  # Reference works that several pages cite, each article by a named scholar.
+  jwa:
+    about: "A free encyclopedia of Jewish women, from the Bible to today. Each article is signed by the scholar who wrote it."
+  catholic-encyclopedia:
+    about: "An encyclopedia by Catholic scholars, printed in New York from 1907 to 1912. Each article is signed. Some of its history has been revised since."
+  encyclopaedia-iranica:
+    about: "A large encyclopedia of Iran and its neighbors, written by specialists and free to read. Each article is signed."
+  bible-odyssey:
+    about: "Short articles on the Bible by university scholars, published free by the Society of Biblical Literature. Each one is signed."
+  livius:
+    about: "A free website on the ancient world by Jona Lendering, a Dutch historian. It has articles, and translations of many ancient texts."
 passages:
 
   "atrahasis|Tablet I, the strike":

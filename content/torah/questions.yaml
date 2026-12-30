@@ -27,7 +27,7 @@
   stories: [the-flood]
   positions:
     - { voice: torah, title: Told as the start of everyone’s story, text: "Genesis presents the flood as the history of all peoples, long before there was an Israel.", cites: ["gen|Gen 9:18-19"] }
-    - { voice: neighbors, from: Babylonia, title: The older copies, text: "A copy of Atrahasis, a Babylonian poem, was written in about the 1600s BCE. It has the warning, the boat, the animals and the sacrifice. The version in Gilgamesh, another Babylonian poem, adds the birds and the mountain.", cites: ["atrahasis|Tablet III", "gilgamesh|Tablet XI"] }
+    - { voice: neighbors, from: Babylonia, title: The older copies, text: "A copy of Atrahasis, a Babylonian poem, dates from the 1600s BCE. It has the warning, the boat, the animals and the sacrifice. The version in Gilgamesh, another Babylonian poem, adds the birds and the mountain.", cites: ["atrahasis|Tablet III", "gilgamesh|Tablet XI"] }
     - { voice: scholars, title: "Same plot, new meaning", text: "The details are too close to be chance. What changes is the reason. Many gods annoyed by noise become one God grieved by violence, and the ending becomes a promise.", cites: [finkel-2014, "gen|Gen 6:11-13", "gen|Gen 9:11"] }
     - { voice: islamic, title: "One true event, retold", text: "The Qur’an says that God revealed this story to Muhammad, and that he and his people had not known it before.", cites: ["quran|Q 11:49"] }
 - id: how-did-el-become-god

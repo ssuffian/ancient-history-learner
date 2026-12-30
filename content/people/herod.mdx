@@ -8,9 +8,9 @@ aka:
   - Herod I
   - Hordos
 summary: >-
-  Herod ruled Judea for Rome from 37 to 4 BCE. He was the greatest builder in
-  ancient Jewish history, and he rebuilt the temple in Jerusalem on a huge
-  scale. He also had his wife and three of his sons put to death.
+  Herod ruled Judea for Rome from 37 to 4 BCE. He is known for his huge
+  building projects, above all the new temple in Jerusalem. He also had his
+  wife and three of his sons put to death.
 externalIds:
   wikidata: Q51672
 claims:
@@ -28,6 +28,8 @@ claims:
         locus: 'Ant. 14.381-389'
       - sourceId: josephus-wars
         locus: 'War 1.282-285'
+      - sourceId: josephus-antiquities
+        locus: 'Ant. 14.158'
     assertedBy: project
   - id: herod-builder
     statement: >-
@@ -56,19 +58,25 @@ claims:
       - sourceId: josephus-antiquities
         locus: 'Ant. 15.222-236'
       - sourceId: josephus-antiquities
-        locus: 'Ant. 17.182-187'
+        locus: 'Ant. 17.182-191'
+      - sourceId: josephus-antiquities
+        locus: 'Ant. 15.53-56, 173-178'
+      - sourceId: josephus-antiquities
+        locus: 'Ant. 16.394'
     assertedBy: project
   - id: herod-augustus-pig-quip
     statement: >-
       The Roman emperor Augustus is said to have joked that it was better to
       be the pig of King Herod than his son. In Greek the words for pig and
-      son sound alike, and a king who kept Jewish law would not kill a pig.
-      The joke is recorded only by a Roman writer about four hundred years
-      later, so it cannot be confirmed.
+      son sound alike. The point seems to be that a king who kept Jewish law
+      would not kill a pig. The joke is recorded only by Macrobius, a Roman
+      writer about four hundred years later, so it cannot be confirmed.
     provenance: extra-biblical
     certainty: traditional
     citations:
       - sourceId: goodman-2007
+      - sourceId: macrobius-saturnalia
+        locus: 'Sat. 2.4.11'
     relatedClaims:
       - relation: refines
         claim: herod-family-executions
@@ -85,9 +93,33 @@ claims:
     tradition: academic
     citations:
       - sourceId: josephus-antiquities
-        locus: 'Ant. 17.167-192'
+        locus: 'Ant. 17.167-192, 213'
       - sourceId: goodman-2007
     assertedBy: 'scholar:goodman-2007'
+  - id: herod-talmud-temple
+    statement: >-
+      The Talmud, the great collection of rabbinic teaching, tells how Herod
+      killed many rabbis and then rebuilt the temple. Yet it also praises his
+      work. It says that whoever has not seen Herod’s building has never seen
+      a beautiful building.
+    provenance: extra-biblical
+    certainty: traditional
+    tradition: jewish
+    citations:
+      - sourceId: talmud-bavli
+        locus: 'b. Bava Batra 3b-4a'
+    assertedBy: 'tradition:jewish'
+  - id: herod-bethlehem-children
+    statement: >-
+      The Gospel of Matthew says that King Herod ordered the baby boys of
+      Bethlehem killed, because he had heard that a new king was born there.
+      No other ancient source from that time mentions this.
+    provenance: biblical
+    certainty: textual
+    citations:
+      - sourceId: matthew
+        locus: 'Matt 2:1-18'
+    assertedBy: biblical
 relationships:
   - to: mariamne
     type: marriage
@@ -107,6 +139,8 @@ relationships:
             locus: 'Ant. 14.465-467'
           - sourceId: josephus-antiquities
             locus: 'Ant. 15.222-239'
+          - sourceId: josephus-antiquities
+            locus: 'Ant. 16.394'
         assertedBy: project
   - to: romans
     type: alliance
@@ -117,8 +151,8 @@ relationships:
           King Herod of Judea kept his throne through every change of power in
           Rome. He first served Mark Antony. When Octavian, later called
           Augustus, defeated Antony at Actium in 31 BCE, Herod went to
-          Octavian and won his trust. He gave Rome order, taxes and loyalty,
-          and Rome let him rule at home as he wished.
+          Octavian and won his trust. He stayed loyal to Rome, and Rome let
+          him rule at home.
         provenance: extra-biblical
         certainty: textual
         citations:
@@ -141,6 +175,10 @@ relationships:
         citations:
           - sourceId: josephus-wars
             locus: 'War 5.156-247'
+          - sourceId: josephus-antiquities
+            locus: 'Ant. 15.268'
+          - sourceId: josephus-wars
+            locus: 'War 1.401'
         assertedBy: project
 ---
 ### How he became king
@@ -149,7 +187,7 @@ Herod was not from the old royal family. His family came from Idumea, the region
 
 His father, Antipater, was the chief adviser to the last rulers of the Hasmonean family, the dynasty of the Maccabees. By then Rome controlled the region. In 40 BCE the Roman senate named Herod king. Three years later he captured Jerusalem with Roman soldiers.
 
-He kept the throne for thirty-three years. His patron Mark Antony lost a civil war to Octavian, the future emperor Augustus. Herod went to see Octavian in person and was confirmed as king.
+He kept the throne for about thirty-three years. His patron Mark Antony lost a civil war to Octavian, the future emperor Augustus. Herod went to see Octavian in person and was confirmed as king.
 
 ### The builder
 
@@ -165,7 +203,7 @@ The Talmud, the great collection of rabbinic teaching, has little good to say ab
 
 Herod married Mariamne, a Hasmonean princess. Josephus says that he loved her and also suspected her. He had her brother drowned, and later he had Mariamne herself executed. Near the end of his life he executed three of his sons for plotting against him.
 
-The Gospel of Matthew says that Herod ordered the baby boys of Bethlehem killed, because he had heard that a new king was born there. No other ancient source mentions this.
+The Gospel of Matthew says that Herod ordered the baby boys of Bethlehem killed, because he had heard that a new king was born there. No other source from that time mentions this.
 
 ### His death
 

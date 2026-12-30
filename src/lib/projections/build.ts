@@ -6,6 +6,7 @@
  * time (static generation). Given the same inputs they always produce the same
  * output (deterministic ordering throughout).
  */
+import { passageHref } from "../passage-href";
 import type { KnowledgeBase } from "../content";
 import type { DerivedVia, Graph } from "../graph";
 import type { Claim, Entity } from "../schema";
@@ -104,7 +105,7 @@ function mapClaim(kb: KnowledgeBase, claim: Claim): ProfileClaim {
         sourceId: c.sourceId,
         locus: c.locus,
         reference: src?.reference,
-        url: src?.url,
+        url: passageHref(c.sourceId, c.locus) ?? src?.url,
       };
     }),
     relatedClaims: claim.relatedClaims.map((r) => ({ relation: r.relation, claim: r.claim })),

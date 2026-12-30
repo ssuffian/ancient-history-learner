@@ -33,7 +33,7 @@ written:
   clues:
     - { title: A word to the reader, text: "In the middle of Jesus’s speech about fleeing, Mark adds: “let the reader understand.” He seems to expect his readers to know what is meant.", cites: ["mark|Mark 13:14"] }
     - { title: Luke says it more clearly, text: "Luke’s Gospel is later. In the same speech it has Jerusalem “surrounded by armies.” Luke may have known how the siege went.", cites: ["luke|Luke 21:20-24"] }
-  caution: "Nobody knows the exact year. Jesus may well have warned about the Temple long before the war. Josephus tells of another man who gave the same warning in those years."
+  caution: "Nobody knows the exact year. Jesus may well have warned about the Temple long before the war. Josephus tells of another man who began to give such a warning four years before the war."
 timeline:
   line: "Most of what we read was written within thirty years of the fire. The Talmud, the Qur’an and the Muslim writers came centuries later."
   band: { from: 65, to: 75, label: Mark is written }

@@ -70,7 +70,7 @@ about:
     link: "https://yalebooks.yale.edu/book/9780300152647/the-composition-of-the-pentateuch/"
   schmid-2021:
     about: "A critical answer, from Zurich, to scholars who defend the four documents."
-    link: "https://www.divlaw.uzh.ch/dam/jcr:e5504a99-6c03-4f12-97c9-a36421fc1ad7/Schmid2021_Neo_Documentarian_Manifesto.pdf"
+    link: "https://web.archive.org/web/20260721102505/https://www.divlaw.uzh.ch/dam/jcr:e5504a99-6c03-4f12-97c9-a36421fc1ad7/Schmid2021_Neo_Documentarian_Manifesto.pdf"
     linkText: "Read the article (PDF)"
   wenham-1978:
     about: "An article arguing that the flood story is one careful, mirror-shaped composition."
@@ -637,6 +637,8 @@ about:
     about: "A short article by a historian who teaches Christian ministers about anti-Jewish ideas in church services."
   "nostra-aetate":
     about: "The Catholic Church’s statement on other religions, which rejects blaming Jews for the death of Jesus."
+  "celano-first-life":
+    about: "The earliest life of Francis of Assisi, by a member of his own order."
   "bede-reckoning":
     about: "A book about calendars by an English monk, and the only old text that names the goddess Eostre."
   "ismaili-gnosis":
@@ -3986,7 +3988,7 @@ passages:
     link: "https://islamanswers.co.uk/question/what-is-masjid-qibly-some-think-it-is-the-actual-masjid-al-aqsa/"
   "eutychius|Umar and Sophronius":
     note: "Eutychius was a Christian leader in Egypt who wrote in Arabic. Umar asks Sophronius, the head of the Christians of Jerusalem, for a place to build a house of prayer. Sophronius shows him the rock where the Temple stood. The Romans had left it in ruins and buried in dirt, because Jesus had said that not one stone would be left on another. Umar fills his cloak with the dirt and throws it into the valley. The Muslims copy him until the rock can be seen. Our summary, from the English translation in F. E. Peters, Jerusalem (1985), on the page linked here."
-    link: "https://avande1.sites.luc.edu/jerusalem/sources/eutychius.htm"
+    link: "https://web.archive.org/web/20260916033430/https://avande1.sites.luc.edu/jerusalem/sources/eutychius.htm"
   "tacitus-histories|5.4":
     edition: "Translation: Alfred John Church and William Jackson Brodribb, 1876 (public domain)."
     link: "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5"
@@ -4133,6 +4135,9 @@ passages:
   "wikipedia|Fasika":
     note: "Describes the 55-day fast, the night service and the link to Isaac."
     link: "https://en.wikipedia.org/wiki/Fasika"
+  "celano-first-life|Christmas at Greccio":
+    note: "About three years before his death, Francis asks a friend named John to prepare a manger in the village of Greccio. He wants people to see how poor the child of Bethlehem was. Hay is brought, and an ox and a donkey are led in. The villagers come with candles and torches, and Francis sings the Gospel and preaches. Our summary, from the English translation linked here."
+    link: "https://sourcebooks.web.fordham.edu/source/stfran-lives.asp"
   "bede-reckoning|15":
     note: "Bede says that April was named after a goddess, Eostre, and that the English kept the name for the Christian feast."
     link: "https://tertullian.org/rpearse/bede_on_eostre.htm"

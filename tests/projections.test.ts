@@ -246,7 +246,7 @@ describe("buildProfile", () => {
     expect(rel.direction).toBe("out");
     const cite = davidP.claims[0].citations[0];
     expect(cite.reference).toBe("1 Samuel");
-    expect(cite.url).toBe("https://example.com/1sam");
+    expect(cite.url).toBe("https://ebible.org/engwebu/1SA16.htm");
     // mini-timeline ascending by from
     expect(davidP.miniTimeline.map((e) => e.id)).toEqual(["event-early", "event-late"]);
     // source resolved from cited claim

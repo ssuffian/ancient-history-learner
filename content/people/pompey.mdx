@@ -26,7 +26,9 @@ claims:
     certainty: textual
     citations:
       - sourceId: josephus-antiquities
-        locus: 'Ant. 14.29-40'
+        locus: 'Ant. 14.34-46'
+      - sourceId: plutarch-pompey
+        locus: "Pompey 39"
     assertedBy: project
   - id: pompey-siege-63
     statement: >-
@@ -47,11 +49,11 @@ claims:
   - id: pompey-holy-of-holies
     statement: >-
       Pompey went into the Holy of Holies, the inner room of the Temple that
-      only the high priest entered, on one day a year. Josephus says he
-      touched nothing, left the Temple’s money alone and ordered worship to
-      start again the next day. The Roman historian Tacitus says that Pompey
-      “entered the temple by right of conquest” and found “the sanctuary
-      empty,” with no image of a god.
+      only the high priest entered, on one day a year. Josephus says he touched
+      nothing, left the Temple’s money alone and ordered worship to start again
+      the next day. The Roman historian Tacitus says that Pompey was the first
+      Roman to enter the Temple “by right of conquest.” After that, he says,
+      people knew that “the place was empty,” with no image of a god.
     provenance: extra-biblical
     certainty: textual
     citations:
@@ -61,6 +63,8 @@ claims:
         locus: 'War 1.152-153'
       - sourceId: tacitus-histories
         locus: 'Hist. 5.9'
+      - sourceId: lev
+        locus: "Lev 16:2, 34"
     assertedBy: project
   - id: pompey-client-settlement
     statement: >-
@@ -73,7 +77,21 @@ claims:
     certainty: textual
     citations:
       - sourceId: josephus-antiquities
-        locus: 'Ant. 14.73-76'
+        locus: 'Ant. 14.73-78'
+      - sourceId: josephus-antiquities
+        locus: "Ant. 20.244"
+    assertedBy: project
+  - id: pompey-psalms-of-solomon
+    statement: >-
+      The Psalms of Solomon, Jewish poems from the years after 63 BCE, tell of
+      a proud conqueror who is killed in Egypt and left unburied. They call
+      this God’s punishment. Most scholars think the conqueror is Pompey, who
+      was murdered in Egypt in 48 BCE.
+    provenance: extra-biblical
+    certainty: textual
+    citations:
+      - sourceId: psalms-of-solomon
+        locus: "Ps. Sol. 2"
     assertedBy: project
 relationships:
   - to: aristobulus-ii
@@ -82,14 +100,17 @@ relationships:
     claims:
       - id: pompey-aristobulus-conflict
         statement: >-
-          Pompey arrested Aristobulus II before Jerusalem fell. Afterward he
-          took him to Rome. In 61 BCE Aristobulus was made to walk in
-          Pompey’s triumph, the parade that honored a victorious general.
+          Pompey was already holding Aristobulus II as a prisoner when the
+          siege began. Afterward he took him to Rome. In 61 BCE Aristobulus was
+          made to walk in Pompey’s triumph, the parade that honored a
+          victorious general.
         provenance: extra-biblical
         certainty: textual
         citations:
           - sourceId: josephus-antiquities
-            locus: 'Ant. 14.79'
+            locus: 'Ant. 14.57-79'
+          - sourceId: plutarch-pompey
+            locus: "Pompey 45"
         assertedBy: project
   - to: romans
     type: alliance
@@ -106,6 +127,8 @@ relationships:
         citations:
           - sourceId: josephus-antiquities
             locus: 'Ant. 14.74-79'
+          - sourceId: plutarch-pompey
+            locus: "Pompey 30"
         assertedBy: project
 ---
 ### How Rome came to Judea
@@ -118,7 +141,7 @@ At the same time the Roman general Pompey was in Syria with his army. He had jus
 
 ### The siege of Jerusalem
 
-Pompey chose Hyrcanus. The supporters of Hyrcanus opened the city gates to him, but those of Aristobulus shut themselves on the Temple hill. The siege lasted three months.
+Pompey chose Hyrcanus. Those who favored peace opened the city gates to him, but those of Aristobulus shut themselves on the Temple hill. The siege lasted three months.
 
 The account comes from Josephus, a Jewish historian who wrote about 94 CE. He says the defenders would fight on the Sabbath only if attacked. So the Romans used each Sabbath to pile up their ramps without fighting. When they broke in, the priests went on with the offerings and were killed at the altar.
 

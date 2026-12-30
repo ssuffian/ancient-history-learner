@@ -117,7 +117,8 @@ export default async function SourcesPage() {
             The site holds{" "}
             <strong className="text-foreground">{p.totalClaims.toLocaleString()}</strong>{" "}
             claims. Here is one of them. Every claim is shown this way, with the statement
-            first and the details about its source below it:
+            first and the details about its source below it. When a claim cites a passage from
+            the Bible, the Talmud or the Qur’an, you can tap it to read that passage:
           </p>
         </div>
         {featured ? <ExampleClaim ex={featured} /> : null}
@@ -188,10 +189,9 @@ export default async function SourcesPage() {
             “Academic.” These views do not
             always agree. We do not blend them into one answer. We keep each view as its
             own claim and link the claims to each other. One claim can{" "}
-            <span className="text-bronze">contradict</span> another,{" "}
+            <span className="text-bronze">disagree</span> with another,{" "}
             <span className="text-bronze">support</span> it, or{" "}
-            <span className="text-bronze">refine</span> it, which means that it adds detail
-            or a limit. You can see the disagreement and judge it yourself. The numbers
+            <span className="text-bronze">add</span> detail or a limit to it. You can see the disagreement and judge it yourself. The numbers
             below show how many claims belong to each tradition.
           </p>
         </div>
@@ -240,6 +240,15 @@ export default async function SourcesPage() {
           archaeological digs, the work of modern scholars, and ancient Jewish, Christian,
           Islamic, Greek and Roman writings. Every source that the site cites is in the
           list below.
+        </p>
+        <p className="font-prose text-lg leading-relaxed text-foreground/80">
+          English Bibles differ in wording, because each is a different translation of the
+          Hebrew, Aramaic or Greek. The pages about people, places, nations, events and gods quote the{" "}
+          <Lnk href="https://ebible.org/engwebu/">World English Bible Updated</Lnk>, a modern
+          translation that anyone may copy. When you tap a verse in a story or on a holiday page,
+          the words come from two other free translations. The Hebrew Bible, which Christians
+          call the Old Testament, is in the Jewish Publication Society’s translation of 1917.
+          The New Testament is in the World English Bible.
         </p>
         <div className="space-y-8">
           {p.sources.groups.map((group) => (
@@ -293,7 +302,7 @@ export default async function SourcesPage() {
             <Lnk href="https://www.wikidata.org/">Wikidata</Lnk>,{" "}
             <Lnk href="http://oracc.org/">Oracc</Lnk>,{" "}
             <Lnk href="https://cdli.mpiwg-berlin.mpg.de/">CDLI</Lnk>, and{" "}
-            <Lnk href="https://snapdrgn.net/">SNAP:DRGN</Lnk>. You can follow these links to
+            <Lnk href="https://web.archive.org/web/20261206125629/https://snapdrgn.net/">SNAP:DRGN</Lnk>. You can follow these links to
             see what other scholars have recorded.
           </p>
         </div>

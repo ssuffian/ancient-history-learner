@@ -104,6 +104,7 @@ export function citeHref(sourceId: string, locus?: string): string | undefined {
 const SHORT: Record<string, string> = {
   // Pages read for the holidays.
   "bede-reckoning": "Bede, The Reckoning of Time,",
+  "celano-first-life": "Thomas of Celano, Life of Francis,",
   "beneimikra": "Bene Mikra,",
   "blue-thread-hanukkah": "A Blue Thread, on Karaites and Hanukkah",
   "cojs": "Center for Online Judaic Studies,",

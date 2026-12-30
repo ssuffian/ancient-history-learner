@@ -100,8 +100,8 @@
   basis: bible
   when: The first century CE. He died about 80 to 90 CE
   line: "The teacher who started again after the Romans burned the Temple in 70 CE."
-  text: "The Talmud says that his students carried him out of Jerusalem in a coffin while the Romans surrounded it. He asked the Roman general to spare the town of Yavneh, near the coast, and its teachers. There the rabbis learned to live as Jews without a Temple. The Talmud calls him the youngest of Hillel’s eighty students. He would have been very old by then, so some of this may be legend."
-  cites: ["mishnah|Avot 2:8", "talmud-bavli|Sukkah 28a:5", "talmud-bavli|Gittin 56a:15-18", "talmud-bavli|Gittin 56b:1-6"]
+  text: "The Talmud says that his students carried him out of Jerusalem in a coffin while the Romans surrounded it. He asked the Roman general, Vespasian, for three things. The first was the town of Yavneh, near the coast, and its teachers. The second was the lives of the family of Gamaliel, who were leaders among the Jews. The third was doctors for Rabbi Zadok, who was weak from years of fasting in the hope that Jerusalem would be saved. He did not ask for Jerusalem itself. The Talmud says he feared that if he asked for so much, he would get nothing. In Yavneh the rabbis learned to live as Jews without a Temple. The Talmud calls him the youngest of Hillel’s eighty students. He would have been very old by then, so some of this may be legend."
+  cites: ["mishnah|Avot 2:8", "talmud-bavli|Sukkah 28a:5", "talmud-bavli|Gittin 56a:13", "talmud-bavli|Gittin 56a:15-18", "talmud-bavli|Gittin 56b:1-6"]
   go: [{ label: "The story of the Temple’s fall", href: "/stories/the-temple-falls" }]
 - id: eliezer-and-joshua
   name: Eliezer and Joshua

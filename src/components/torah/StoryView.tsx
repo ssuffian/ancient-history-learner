@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Podcast, ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
+import type { YearItem } from "@/lib/torah/calendar";
 import type { LineStop } from "@/lib/torah/line";
 import type { StrandRun } from "@/lib/torah/strands";
 import { Cites, type SourceNames } from "./Cites";
@@ -13,6 +14,7 @@ import { StoryNeighbors } from "./StoryNeighbors";
 import { StoryTimeline } from "./StoryTimeline";
 import { VoiceGroup } from "./VoiceGroup";
 import { VoiceMark } from "./VoiceMark";
+import { YearDates } from "./YearDates";
 import { VoiceSwitch } from "./VoiceSwitch";
 import { Words } from "./Words";
 
@@ -20,7 +22,7 @@ const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
   <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
 );
 
-export function StoryView({ story, places, sources, works = [], before, after, essay, runs, read, podcasts = [] }: {
+export function StoryView({ story, places, sources, works = [], before, after, essay, runs, year, podcasts = [] }: {
   story: ReadyStory;
   places: TorahPlace[];
   sources: SourceNames;
@@ -29,8 +31,8 @@ export function StoryView({ story, places, sources, works = [], before, after, e
   after?: LineStop;
   essay?: ReactNode;
   podcasts?: Podcast[];
-  /** The weekly portions and holidays when this story is read. */
-  read?: { portions: { id: string; name: string }[]; holidays: { id: string; name: string }[] };
+  /** The weekly readings and holidays that take up this story, with their dates. */
+  year?: { built: string; items: YearItem[] };
   /** The text cut into its accounts, for a story that has `strands`. */
   runs?: StrandRun[];
 }) {
@@ -59,12 +61,10 @@ export function StoryView({ story, places, sources, works = [], before, after, e
             ))}
           </dl>
         </div>
-        {read && read.portions.length + read.holidays.length > 0 && (
+        {year && year.items.length > 0 && (
           <div className="space-y-3">
-            <h2 className="font-display text-xl font-semibold">Read aloud each year</h2>
-            <p className="flex flex-wrap gap-x-4 gap-y-1">
-              {[...read.portions.map((x) => ({ ...x, href: `/calendar/${x.id}` })), ...read.holidays.map((x) => ({ ...x, href: `/holidays/${x.id}` }))].map((x) => <Link key={x.id} href={x.href} className="text-lapis underline underline-offset-2">{x.name}</Link>)}
-            </p>
+            <h2 className="font-display text-xl font-semibold">When it comes up each year</h2>
+            <YearDates {...year} />
           </div>
         )}
       </section>

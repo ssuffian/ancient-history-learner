@@ -1,7 +1,9 @@
 import Link from "next/link";
 import type { StrandRun } from "@/lib/torah/strands";
+import { debateId } from "@/lib/torah/part";
 import type { ReadyStory } from "@/lib/torah/schema";
 import { Cites, type SourceNames } from "./Cites";
+import { OpenFromHash } from "./OpenFromHash";
 import { Positions } from "./Positions";
 import { ShownFor } from "./ShownFor";
 import { StrandReader } from "./StrandReader";
@@ -147,20 +149,26 @@ export function FullerBody({ fuller, sources }: { fuller: NonNullable<ReadyStory
 }
 
 /** Arguments still going on, each with its sides. */
-export function Debates({ debates, sources }: { debates: ReadyStory["debates"]; sources: SourceNames }) {
+export function Debates({ debates, sources, short = {} }: {
+  debates: ReadyStory["debates"]; sources: SourceNames;
+  /** The page with the short version of a debate, by its question. */
+  short?: Record<string, string>;
+}) {
   return (
     <ShownFor voices={debates.flatMap((d) => d.sides.map((s) => s.voice))}>
       <section aria-labelledby="debates" className="space-y-4">
         <h2 id="debates" className={H2}>Still being argued</h2>
+        <OpenFromHash />
         <div className={`divide-y divide-[var(--limestone-line)] border-y ${LINE}`}>
-          {debates.map((d) => (
+          {debates.map((d, i) => (
             <ShownFor key={d.question} voices={d.sides.map((s) => s.voice)}>
-              <details className="py-4">
+              <details id={debateId(i)} className="scroll-mt-6 py-4">
                 <summary className="cursor-pointer">
                   <h3 className="inline font-display text-lg font-semibold">{d.question}</h3>
                   <span className="mt-1 block max-w-2xl pl-4 leading-relaxed text-foreground/85">{d.short}</span>
                 </summary>
                 <div className="pt-5"><Positions items={d.sides} sources={sources} /></div>
+                {short[d.question] && <p className="pt-5"><Link href={short[d.question]} className="text-lapis underline underline-offset-2">The short version of this answer</Link></p>}
               </details>
             </ShownFor>
           ))}

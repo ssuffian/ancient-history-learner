@@ -7,6 +7,7 @@ import { TorahPage } from "@/components/torah/TorahPage";
 import { Words } from "@/components/torah/Words";
 import { getEntries } from "@/lib/find/build";
 import { loadTorah } from "@/lib/torah/load";
+import { partOf } from "@/lib/torah/part";
 import { torahPageData } from "@/lib/torah/page-data";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -26,17 +27,11 @@ export default async function QuestionPage({ params }: Props) {
   const { torah, sources } = await torahPageData();
   const q = torah.questions.find((x) => x.id === slug);
   if (!q) notFound();
-  const longer = torah.stories.find((s) => s.id === q.longer);
-  /** The part of a story that tells a step in full: its address and its name. */
-  const partOf = ({ story, scene }: { story: string; scene?: string }) => {
-    const s = torah.stories.find((x) => x.id === story);
-    if (s?.status !== "ready") return undefined;
-    return scene ? { href: `/stories/${story}#step-${s.scenes.findIndex((x) => x.title === scene) + 1}`, name: scene } : { href: `/stories/${story}#gods`, name: "a picture of the gods" };
-  };
+  const longer = q.longer && (q.longer.debate ? { ...partOf(torah.stories, q.longer)!, name: "the longer answer" } : { href: `/stories/${q.longer.story}`, name: "the longer story" });
   // Cards and glossary words that lead here from the search page.
   const background = (await getEntries()).filter((e) => e.text && !e.kind.startsWith("Question") && e.more?.some((m) => m.href === `/questions/${q.id}`)).slice(0, 5);
   return (
-    <TorahPage title={q.question} intro={q.short} more={longer && <p><Link href={`/stories/${longer.id}`} className="text-lg font-semibold text-lapis underline underline-offset-2">Read more: the longer story →</Link></p>}>
+    <TorahPage title={q.question} intro={q.short} more={longer && <p><Link href={longer.href} className="text-lg font-semibold text-lapis underline underline-offset-2">Read more: {longer.name} →</Link></p>}>
       <p><span className="eyebrow block">How settled</span><span className="inline-block text-lg font-semibold first-letter:uppercase">{q.settled}</span></p>
       {q.steps.length > 0 && (
         <section aria-labelledby="steps" className="space-y-6">
@@ -48,7 +43,7 @@ export default async function QuestionPage({ params }: Props) {
                 <p className="text-sm font-semibold text-foreground/75">{s.when}</p>
                 <h3 className="font-display text-lg font-semibold leading-snug">{s.title}</h3>
                 <p className="font-prose text-lg leading-relaxed"><Words text={s.text} /></p>
-                {[s.more && partOf(s.more)].map((m) => m && <p key={m.href}><Link href={m.href} className="font-semibold text-lapis underline underline-offset-2">Read more: {m.name}</Link></p>)}
+                {[s.more && partOf(torah.stories, s.more)].map((m) => m && <p key={m.href}><Link href={m.href} className="font-semibold text-lapis underline underline-offset-2">Read more: {m.name}</Link></p>)}
                 <Cites cites={s.cites} sources={sources} />
               </li>
             ))}

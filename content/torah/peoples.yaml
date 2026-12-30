@@ -2,7 +2,7 @@
 # parts: who they were, where the Bible or the Qur'an meets them, and what became of them. see: names of cards on this site.
 - id: sumer
   parts:
-    - { title: Cities, gods and clay, text: "Each city, such as Ur or Uruk, had its own god and its own ruler. Scribes pressed a reed into wet clay to keep lists of grain and sheep. In time they wrote down songs, laws and stories too.", cites: [wikipedia|Sumer] }
+    - { title: "Cities, gods and clay", text: "Each city, such as Ur or Uruk, had its own god and its own ruler. Scribes pressed a reed into wet clay to keep lists of grain and sheep. In time they wrote down songs, laws and stories too.", cites: [wikipedia|Sumer] }
     - { title: In the Bible, text: "The Bible never clearly names Sumer, but it knows its cities. Erech, in the list of King Nimrod’s cities, is Uruk. Abraham’s family sets out from Ur. The Bible calls the whole region Shinar.", cites: ["gen|Gen 10:8-10", "gen|Gen 11:31"] }
     - { title: What became of them, text: "The last great kings of Ur fell about 2000 BCE. People stopped speaking Sumerian at home, but schools and temples in Babylon went on using it for many centuries, much as churches later used Latin.", cites: [wikipedia|Sumer] }
   see: [Sumerian, Cuneiform, Ziusudra, Gilgamesh, Ur, Nimrod]
@@ -40,7 +40,7 @@
   see: [Nubia, Miriam, Hezekiah, Sennacherib]
 - id: canaanites
   parts:
-    - { title: Small cities, big ideas, text: "Canaan was a land of small walled cities, each with its king. People prayed to El, Baal and Asherah. People who spoke languages of this family made the first alphabet, which most alphabets today come from.", cites: ["ugaritic-texts|KTU 1.4", wikipedia|Canaan, wikipedia|History of the alphabet] }
+    - { title: "Small cities, big ideas", text: "Canaan was a land of small walled cities, each with its king. People prayed to El, Baal and Asherah. People who spoke languages of this family made the first alphabet, which most alphabets today come from.", cites: ["ugaritic-texts|KTU 1.4", wikipedia|Canaan, wikipedia|History of the alphabet] }
     - { title: In the Bible, text: "The Book of Joshua says that Joshua took the whole land. The next book, Judges, lists many towns where the Canaanites stayed and lived beside Israel. The Bible keeps both pictures.", cites: ["josh|Josh 11:23", "judg|Judg 1:27-33"] }
     - { title: What became of them, text: "They were not wiped out. On the coast they became the people whom the Greeks called Phoenicians. In the hills, many scholars think, some became Israelites. Hebrew itself is a Canaanite language.", cites: [dever-2003, wikipedia|Canaan] }
   see: [Canaan, Baal, El, Asherah, The curse of Ham, Rahab, The tablets of Ugarit]
@@ -91,13 +91,13 @@
   see: [Philistines]
 - id: greeks
   parts:
-    - { title: Many cities, one language, text: "Athens, Sparta and the rest had their own laws and often fought each other. They shared a language, their gods, and the poems of Homer. They learned the alphabet from the Phoenicians, and added letters for vowels.", cites: [wikipedia|Ancient Greece, wikipedia|Greek alphabet] }
+    - { title: "Many cities, one language", text: "Athens, Sparta and the rest had their own laws and often fought each other. They shared a language, their gods, and the poems of Homer. They learned the alphabet from the Phoenicians, and added letters for vowels.", cites: [wikipedia|Ancient Greece, wikipedia|Greek alphabet] }
     - { title: In the Bible, text: "Genesis knows them as Javan, a grandson of Noah. In the New Testament, Paul speaks to thinkers in Athens about an altar “to an unknown god.” The whole New Testament was written in Greek.", cites: ["gen|Gen 10:2", "acts|Acts 17:16-34"] }
     - { title: Why they matter here, text: "After Alexander, Greek became the shared language from Egypt to Iran. Jews had to decide how Greek they wanted to be. Some wrote and prayed in Greek. Others fought against Greek ways.", cites: ["1-maccabees|1 Macc 1:11-15", wikipedia|Hellenistic Judaism] }
   see: [The Iliad, The Odyssey, Trojan War, Zeus, The stories of Iphigenia, Hellenistic, The Greek Bible (Septuagint), Paul]
 - id: phoenicia
   parts:
-    - { title: Purple, wood and ships, text: "They sold cedar wood, glass, and a costly purple dye made from sea snails. Their ships reached Spain. They were never one country, only a string of cities, each with its own king.", cites: [wikipedia|Phoenicia] }
+    - { title: "Purple, wood and ships", text: "They sold cedar wood, glass, and a costly purple dye made from sea snails. Their ships reached Spain. They were never one country, only a string of cities, each with its own king.", cites: [wikipedia|Phoenicia] }
     - { title: In the Bible, text: "Hiram, king of Tyre, is a friend of David and Solomon and sends wood for the Temple. Jezebel, a princess of Sidon, marries Israel’s King Ahab and brings the worship of Baal with her.", cites: ["1kgs|1 Kgs 5:1-10", "1kgs|1 Kgs 16:31-32"] }
     - { title: What became of them, text: "Alexander took Tyre in 332 BCE by building a road through the sea to the island city. Their daughter city Carthage lived on in Africa.", cites: [wikipedia|Siege of Tyre (332 BC), wikipedia|Phoenicia] }
   see: [Phoenicia, Jezebel, Ahab, Sidon, Baal, Philo of Byblos, Solomon]
@@ -115,7 +115,7 @@
   see: [The Exodus, Joshua, Deborah, Gideon’s three hundred, Samson and Delilah, The Merneptah Stele, Shiloh]
 - id: israel
   parts:
-    - { title: The bigger, richer kingdom, text: "The northern kingdom had better farmland and busier roads than Judah. King Omri built its capital, Samaria. Assyrian scribes went on calling the kingdom “the house of Omri” long after his family was gone.", cites: ["1kgs|1 Kgs 16:23-24", "assyrian-records|§80"] }
+    - { title: "The bigger, richer kingdom", text: "The northern kingdom had better farmland and busier roads than Judah. King Omri built its capital, Samaria. Assyrian scribes went on calling the kingdom “the house of Omri” long after his family was gone.", cites: ["1kgs|1 Kgs 16:23-24", "assyrian-records|§80"] }
     - { title: In the Bible, text: "The Book of Kings was written from Judah’s side, and it judges nearly every northern king to be bad. The first of them, Jeroboam, sets up golden calves so that people need not go to Jerusalem. The prophets Elijah, Elisha, Amos and Hosea all speak here.", cites: ["1kgs|1 Kgs 12:26-30", "amos|Amos 7:10-13"] }
     - { title: What became of them, text: "In 722 BCE Assyria took Samaria and sent many people far away. Its king Sargon wrote that he carried off 27,290 of them and put his own officers over the rest. Those who were taken are the “ten lost tribes” of legend.", cites: ["2kgs|2 Kgs 17:5-6", "assyrian-records|§55", "jewish-encyclopedia|Tribes, Lost Ten"] }
   see: [King David, Solomon, The kingdom splits, Jeroboam, Elijah, Naboth’s vineyard, The ten lost tribes, Samaria]
@@ -179,7 +179,7 @@
   neighbor: amalekites
 - id: midianites
   parts:
-    - { title: Tents, sheep and copper, text: "Fine painted pots from northwest Arabia are often linked with them. Some were found at the copper mines of Timna, in the far south of Israel. A small shrine there held a copper snake with a gilded head.", cites: [wikipedia|Midian] }
+    - { title: "Tents, sheep and copper", text: "Fine painted pots from northwest Arabia are often linked with them. Some were found at the copper mines of Timna, in the far south of Israel. A small shrine there held a copper snake with a gilded head.", cites: [wikipedia|Midian] }
     - { title: In the Bible, text: "They come from Abraham and his later wife Keturah. Traders from Midian pull Joseph out of the pit. Moses marries into the family of their priest, Jethro. But later they are an enemy, and Gideon beats them with three hundred men, jars and torches.", cites: ["gen|Gen 25:1-2", "gen|Gen 37:28", "exod|Exod 18:1-12", "judg|Judg 7:19-22"] }
     - { title: In the Qur’an, text: "The prophet Shu‘ayb is sent to Midian and tells its people to use honest weights. Many Muslims think that he is the Jethro of the Bible.", cites: ["quran|Q 7:85", wikipedia|Midian] }
   see: [Midian, Jethro, Zipporah, Keturah, Gideon’s three hundred, The bronze serpent]
@@ -222,7 +222,7 @@
   see: [Persia, Cyrus, The Cyrus Cylinder, Ezra, Nehemiah rebuilds the wall, Esther saves her people, Second Isaiah]
 - id: macedon
   parts:
-    - { title: Ten years, half the known world, text: "Alexander became king at twenty. His teacher had been the thinker Aristotle. He never lost a major battle. He founded cities as he went, and many were called Alexandria.", cites: [wikipedia|Alexander the Great] }
+    - { title: "Ten years, half the known world", text: "Alexander became king at twenty. His teacher had been the thinker Aristotle. He never lost a major battle. He founded cities as he went, and many were called Alexandria.", cites: [wikipedia|Alexander the Great] }
     - { title: In the Bible, text: "The First Book of Maccabees opens with him. In the Book of Daniel he is a goat from the west with one great horn, which breaks when he is strongest.", cites: ["1-maccabees|1 Macc 1:1-9", "dan|Dan 8:5-8", "dan|Dan 8:21"] }
     - { title: Did he visit Jerusalem?, text: "Josephus tells how Alexander came to Jerusalem and bowed to the name of God on the high priest’s forehead. Most historians think that this is a legend.", cites: ["josephus-antiquities|11.8.5"] }
   see: [Alexander the Great, Aristotle, Hellenistic]
@@ -259,7 +259,7 @@
   see: [Herod, Salome and John the Baptist, Edom]
 - id: anatolia
   parts:
-    - { title: Pontus, Galatia and others, text: "Pontus, on the Black Sea, fought Rome three times under King Mithridates. Galatia was settled by Celts, who came all the way from Europe. Pergamon was famous for its library.", cites: [wikipedia|Kingdom of Pontus, wikipedia|Galatia, wikipedia|Pergamon] }
+    - { title: "Pontus, Galatia and others", text: "Pontus, on the Black Sea, fought Rome three times under King Mithridates. Galatia was settled by Celts, who came all the way from Europe. Pergamon was famous for its library.", cites: [wikipedia|Kingdom of Pontus, wikipedia|Galatia, wikipedia|Pergamon] }
     - { title: In the New Testament, text: "Paul was born in this part of the world, at Tarsus. His letter to the Galatians went to churches here. The Book of Revelation is addressed to seven churches near the west coast.", cites: ["acts|Acts 22:3", "galatians|Gal 1:1-2", "revelation|Rev 1:11"] }
     - { title: Jews here too, text: "Jews had lived in these lands for a long time. The Book of Acts names people from Cappadocia, Pontus and Asia among the Jews in Jerusalem.", cites: ["acts|Acts 2:9-10"] }
   see: [Paul, Gospel, Saint Peter]
@@ -277,7 +277,7 @@
   see: [Moloch, Phoenicia, Tertullian]
 - id: rome
   parts:
-    - { title: Friend first, ruler later, text: "Judah Maccabee sent to Rome for help against the Greek kings. A hundred years later, in 63 BCE, the Roman general Pompey walked into the holiest room of the Temple. From then on Rome had the last word in Judea.", cites: ["1-maccabees|1 Macc 8:17-20", "josephus-antiquities|14.4.4"] }
+    - { title: "Friend first, ruler later", text: "Judah Maccabee sent to Rome for help against the Greek kings. A hundred years later, in 63 BCE, the Roman general Pompey walked into the holiest room of the Temple. From then on Rome had the last word in Judea.", cites: ["1-maccabees|1 Macc 8:17-20", "josephus-antiquities|14.4.4"] }
     - { title: Two revolts, text: "Jews rose against Rome in 66 CE. In 70 the Romans burned the Temple. A second revolt, led by Bar Kokhba, ended in 135 with terrible loss of life. Jews were then banned from Jerusalem and the land around it.", cites: ["josephus-wars|6.252-253", "cassius-dio|69.12-14", "eusebius|4.6"] }
     - { title: From cross to empire, text: "Roman soldiers crucified Jesus, and emperors at times killed his followers. In 313 the emperors Constantine and Licinius let Christians, and everyone else, worship as they chose. Theodosius, who was emperor from 379 to 395, ordered all his peoples to follow the faith of the bishops of Rome and Alexandria.", cites: ["matthew|Matt 27:27-35", "tacitus-annals|15.44", "edict-of-milan|Lactantius 48", "theodosian-code|16.1.2"] }
   see: [Pompey, Titus, Masada, Bar Kokhba, The death of Jesus, Paul, Josephus, Tisha B’Av]

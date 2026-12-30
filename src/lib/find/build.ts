@@ -1,3 +1,4 @@
+import { debateId } from "@/lib/torah/part";
 import { cache } from "react";
 import type { KnowledgeBase } from "../content";
 import type { Graph } from "../graph";
@@ -19,7 +20,8 @@ export const readyStories = (torah: Torah) => torah.stories.filter((s): s is Rea
 export function questionList(torah: Torah) {
   return {
     full: torah.questions.map((q) => ({ q: q.question, text: q.short, href: `/questions/${q.id}`, about: "" })),
-    stories: readyStories(torah).flatMap((s) => s.debates.map((d) => ({ q: d.question, text: d.short, href: `/stories/${s.id}#debates`, about: s.title }))),
+    // A debate that is the long version of a full question is reached from there.
+    stories: readyStories(torah).flatMap((s) => s.debates.flatMap((d, i) => torah.questions.some((q) => q.longer?.story === s.id && q.longer.debate === d.question) ? [] : [{ q: d.question, text: d.short, href: `/stories/${s.id}#${debateId(i)}`, about: s.title }])),
     table: [
       ...torah.holidays.flatMap((h) => h.asks.map((a) => ({ q: a.q, text: a.text, href: `/holidays/${h.id}#ask`, about: h.name }))),
       ...torah.portions.map((p) => ({ q: p.ask.q, text: p.ask.text, href: `/calendar/${p.id}#ask`, about: p.name })),

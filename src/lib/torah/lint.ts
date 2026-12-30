@@ -1,3 +1,4 @@
+import { partOf } from "./part";
 import type { KnowledgeBase } from "../content";
 import type { LintIssue } from "../linter";
 import { citeKey, type Cite } from "./cite";
@@ -282,13 +283,13 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   for (const q of t.questions) {
     need(kb.stories, q.essay, `question "${q.id}" essay`);
     for (const s of q.stories) need(stories, s, `question "${q.id}" story`);
-    need(stories, q.longer, `question "${q.id}" longer story`);
-    for (const { title, more } of q.steps) {
-      if (!more) continue;
-      const s = t.stories.find((x) => x.id === more.story);
-      if (s?.status !== "ready" || !(more.scene ? s.scenes.some((x) => x.title === more.scene) : s.family))
-        err(`question "${q.id}" step "${title}" leads to a part that "${more.story}" does not have`);
+    if (q.longer) {
+      need(stories, q.longer.story, `question "${q.id}" longer story`);
+      if (q.longer.debate && !partOf(t.stories, q.longer)) err(`question "${q.id}" leads to a debate that "${q.longer.story}" does not have`);
+      if (q.longer.debate && q.longer.debate !== q.question) err(`question "${q.id}" and its long version ask it in different words`);
     }
+    for (const { title, more } of q.steps)
+      if (more && !partOf(t.stories, more)) err(`question "${q.id}" step "${title}" leads to a part that "${more.story}" does not have`);
     for (const r of q.related) need(new Set(t.questions.map((x) => x.id)), r, `question "${q.id}" related`);
     for (const p of q.positions) if (p.voice === "neighbors" && !p.from) err(`question "${q.id}" does not say which neighbor`);
   }

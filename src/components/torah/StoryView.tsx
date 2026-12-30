@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import type { Podcast, ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
+import type { Podcast, Question, ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
 import type { YearItem } from "@/lib/torah/calendar";
 import type { LineStop } from "@/lib/torah/line";
 import type { StrandRun } from "@/lib/torah/strands";
@@ -32,7 +32,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
   after?: LineStop;
   essay?: ReactNode;
   /** Questions with a page of their own that this story is part of. */
-  questions?: { id: string; question: string; short: string }[];
+  questions?: Pick<Question, "id" | "question" | "short" | "longer">[];
   podcasts?: Podcast[];
   /** The weekly readings and holidays that take up this story, with their dates. */
   year?: { built: string; items: YearItem[] };
@@ -118,7 +118,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
 
       {story.strands && runs && <TwoAccounts book={bookOf(story)} strands={story.strands} runs={runs} sources={sources} />}
 
-      {story.debates.length > 0 && <Debates debates={story.debates} sources={sources} />}
+      {story.debates.length > 0 && <Debates debates={story.debates} sources={sources} short={Object.fromEntries(questions.filter((q) => q.longer?.debate && q.longer.story === story.id).map((q) => [q.question, `/questions/${q.id}`]))} />}
 
       <div className="grid gap-12 lg:grid-cols-2">
         <section aria-labelledby="remember" className="space-y-4">

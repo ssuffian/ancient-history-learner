@@ -12,6 +12,10 @@ const Cites = z.array(z.string().transform(parseCite)).default([]);
 const From = z.string().optional();
 const Sourced = z.object({ text: z.string(), cites: Cites });
 
+/** A part of a story to read more in: one scene or one debate by its title, or without either its picture of the gods. */
+export const StoryPart = z.object({ story: z.string(), scene: z.string().optional(), debate: z.string().optional() });
+export type StoryPart = z.infer<typeof StoryPart>;
+
 export const TorahPerson = z.object({
   id: z.string(),
   name: z.string(),
@@ -185,7 +189,7 @@ export const ReadyStory = z.object({
   }).optional(),
   debates: z.array(z.object({
     question: z.string(), short: z.string(),
-    sides: z.array(z.object({ voice: VoiceEnum, title: z.string(), text: z.string(), cites: Cites })).min(2),
+    sides: z.array(z.object({ voice: VoiceEnum, from: From, title: z.string(), text: z.string(), cites: Cites })).min(2),
   })).default([]),
   remember: z.array(z.string()).length(3),
   check: z.array(z.object({ q: z.string(), a: z.string() })).length(3),
@@ -300,11 +304,11 @@ export const Question = z.object({
   /** What happened, in order, when the answer is a history. */
   steps: z.array(z.object({
     when: z.string(), title: z.string(), text: z.string(), cites: Cites,
-    /** Where a story tells this step in full: the title of one of its scenes, or its picture of the gods. */
-    more: z.object({ story: z.string(), scene: z.string().optional() }).optional(),
+    /** Where a story tells this step in full. */
+    more: StoryPart.optional(),
   })).default([]),
-  /** The story that is the long version of this answer. */
-  longer: z.string().optional(),
+  /** The long version of this answer: a whole story, or one of its debates, which then asks the question in the same words. */
+  longer: z.object({ story: z.string(), debate: z.string().optional() }).optional(),
   /** Ids of questions that follow on from this one. */
   related: z.array(z.string()).default([]),
   positions: z.array(z.object({ voice: VoiceEnum, from: From, title: z.string(), text: z.string(), cites: Cites })).min(2),

@@ -59,7 +59,22 @@ When two pages answer the same question, make one the short version and the othe
 4. **Link back, and say what differs.** At the top of the long version, say that it is the longer one, and say if one covers something that the other does not.
 5. **Before you add a question, look for it in the stories.** If a story's `debates` already asks it, use the same words for the question, and link the two.
 
-In the files: `longer` on a question, `more` on a step, and `partOf` on a story.
+In the files: `longer` on a question, `more` on a step, and `partOf` on a story. A debate that is the long version asks the question in exactly the same words.
+
+## Plain headings
+
+Do not be kitschy. A heading says what the part is about, in words that make sense to someone who has not read it yet. It is not a slogan, a riddle, a teaser or a moral.
+
+| Kitschy | Plain |
+|---|---|
+| It happened, and it is still happening | Remember it as your own story |
+| The event everything rests on | Yes, and it was huge |
+| Egypt is silent | No Egyptian record |
+| Same plot, new meaning | The same events for a different reason |
+
+- Test it alone, in a list. If a reader cannot guess what the part says, rewrite it.
+- For a view in a debate, the heading is the answer itself: "No, it was added later".
+- The same goes for the text. End on a fact, not on a line that tries to sound deep.
 
 ## Leave out
 

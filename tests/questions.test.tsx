@@ -3,6 +3,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen, within } from "@testing-library/react";
 import QuestionPage from "@/app/questions/[slug]/page";
 import StoryPage from "@/app/stories/[slug]/page";
+import { partOf } from "@/lib/torah/part";
 import { loadTorah } from "@/lib/torah/load";
 import { questionList } from "@/lib/find/build";
 import { questionsAbout } from "@/lib/torah/questions-about";
@@ -30,19 +31,28 @@ describe("questions that tell a history", { timeout: 20_000 }, () => {
     expect([...part.querySelectorAll("dt")].map((d) => d.textContent!.split(",")[0])).toEqual(["El", "Asherah", "Baal", "Anat", "Yam", "Mot"]);
     expect(screen.getByText(/This is the longer story/).querySelector("a")!.getAttribute("href")).toBe("/questions/one-god");
   });
-  it("leads from the short answer to the parts of the story that tell it in full", async () => {
+  it("leads from the one God question to its longer story", async () => {
     render(await QuestionPage({ params: Promise.resolve({ slug: "one-god" }) }));
     expect(screen.queryByRole("heading", { name: "The family of gods" })).toBeNull();
     expect(screen.getByRole("link", { name: /Read more: the longer story/ }).getAttribute("href")).toBe("/stories/how-el-became-god");
-    const parts = hrefs().filter((h) => h!.includes("#")) as string[];
-    expect(parts).toContain("/stories/how-el-became-god#gods");
+    expect(hrefs()).toContain("/stories/how-el-became-god#gods");
+  });
+  it.each(["which-son", "was-there-an-exodus", "is-the-flood-older"])("leads from %s to the same question in its story, and back", async (slug) => {
+    render(await QuestionPage({ params: Promise.resolve({ slug }) }));
+    const question = screen.getByRole("heading", { level: 1 }).textContent!;
+    const [page, id] = screen.getByRole("link", { name: /Read more: the longer answer/ }).getAttribute("href")!.split("#");
     cleanup();
-    for (const h of parts.filter((x) => x.startsWith("/stories/"))) {
-      const [slug, id] = h.slice(9).split("#");
-      render(await StoryPage({ params: Promise.resolve({ slug }) }));
-      expect(document.getElementById(id), h).toBeTruthy();
-      cleanup();
-    }
+    render(await StoryPage({ params: Promise.resolve({ slug: page.replace("/stories/", "") }) }));
+    const debate = document.getElementById(id) as HTMLDetailsElement;
+    expect(debate.querySelector("summary h3")!.textContent).toBe(question);
+    expect(debate.querySelector(`a[href="/questions/${slug}"]`)).toBeTruthy();
+    cleanup();
+    const list = questionList(await loadTorah());
+    expect([...list.full, ...list.stories].filter((q) => q.q === question)).toHaveLength(1);
+  });
+  it("has every part that a Read more leads to", async () => {
+    const torah = await loadTorah();
+    for (const q of torah.questions) for (const s of q.steps) if (s.more) expect(partOf(torah.stories, s.more), `${q.id}: ${s.title}`).toBeTruthy();
   });
   it("leaves the steps out where there is no history to tell", async () => {
     render(await QuestionPage({ params: Promise.resolve({ slug: "which-son" }) }));

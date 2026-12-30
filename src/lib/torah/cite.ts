@@ -30,6 +30,7 @@ export const NEW_TESTAMENT: Record<string, string> = {
   "2-maccabees": "2 Maccabees", philippians: "Philippians", colossians: "Colossians",
   "2corinthians": "2 Corinthians", "1timothy": "1 Timothy", "1john": "1 John", wisdom: "Wisdom",
   "1-esdras": "1 Esdras", "2-esdras": "2 Esdras",
+  "1thessalonians": "1 Thessalonians",
 };
 const TALMUD = "talmud-bavli";
 
@@ -213,6 +214,10 @@ const SHORT: Record<string, string> = {
   // The Return.
   "finkelstein-2018": "Finkelstein, Hasmonean Realities,", "gudme-2020": "Gudme, on the temple on Mount Gerizim", "livius-cyrus-cylinder": "Livius, on the Cyrus Cylinder",
   "jerome-helvidius": "Jerome, Against Helvidius", "tanwir-al-miqbas": "Tanwir al-Miqbas,",
+  // The Last Week of Jesus
+  "tacitus-annals": "Tacitus, Annals", "philo-embassy": "Philo, Embassy to Gaius", "vatican-notes-1985": "Vatican, Notes on Jews and Judaism, 1985,",
+  "klawans-2001": "Klawans, Was Jesus’ Last Supper a Seder?", "frontline-jesus": "Frontline, From Jesus to Christ: scholars on the arrest and execution", "fatoohi-2023": "Fatoohi, The Non-Crucifixion Verse,",
+  "caiaphas-ossuary": "Bone box of Joseph son of Caiaphas", "yehohanan-heel": "Heel bone of the crucified man Yehohanan",
 };
 
 export function citeLabel(sourceId: string, locus?: string, reference?: string): string {

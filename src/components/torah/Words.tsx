@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { createContext, useContext, useMemo, useState, type ReactNode } from "react";
 import type { Word } from "@/lib/torah/schema";
 import { splitWords } from "@/lib/torah/glossary";
+import { SaveButton } from "@/components/study/SaveButton";
 import { Modal } from "./Modal";
 
 const Glossary = createContext<Word[]>([]);
@@ -29,7 +30,7 @@ function Tap({ word, children }: { word: Word; children: string }) {
       <button type="button" aria-haspopup="dialog" onClick={() => setOpen(true)} className="inline text-left underline decoration-foreground/50 decoration-dotted decoration-1 underline-offset-4 hover:decoration-solid">
         {children}
       </button>
-      {open && <Modal title={word.term} onClose={() => setOpen(false)}><div className="space-y-2 text-foreground">{word.hebrew && <p lang="he" dir="rtl" className="text-left font-serif text-3xl">{word.hebrew}</p>}<p className="font-prose text-lg leading-relaxed"><Hebrew text={word.text} /></p>{more && <p><Link href={more.href} onClick={() => setOpen(false)} className="text-lapis underline underline-offset-2">Read more: {more.label}</Link></p>}</div></Modal>}
+      {open && <Modal title={word.term} onClose={() => setOpen(false)}><div className="space-y-2 text-foreground">{word.hebrew && <p lang="he" dir="rtl" className="text-left font-serif text-3xl">{word.hebrew}</p>}<p className="font-prose text-lg leading-relaxed"><Hebrew text={word.text} /></p>{more && <p><Link href={more.href} onClick={() => setOpen(false)} className="text-lapis underline underline-offset-2">Read more: {more.label}</Link></p>}<SaveButton wide item={{ href: `/search?q=${encodeURIComponent(word.term)}`, kind: "Word", title: word.term, text: word.text }} /></div></Modal>}
     </>
   );
 }

@@ -35,6 +35,7 @@ export default async function Home() {
             <p><To href="/places">Places</To> is a map of who lived where, and when. It also has Israel’s <To href="/neighbors">neighbors</To>, such as Egypt and Moab. The <To href="/calendar">Calendar</To> shows when each holiday comes, and what Jews read from the Torah each week. Open a holiday to learn the story behind it and how people keep it. <To href="/rabbis">Teachers and followers</To> shows how three religions passed on what they teach, from person to person. It has the Jewish <To href="/rabbis">rabbis</To>, the <To href="/followers">followers of Jesus</To>, and the <To href="/companions">companions of Muhammad</To>, the prophet of Islam.</p>
             <p><To href="/customs">Rules and customs</To> compares what Jews, Christians and Muslims do. It starts with <To href="/customs/food">food and drink</To>.</p>
             <p><To href="/questions">Questions</To> takes up things that people still argue about, and gives each side. The <To href="/glossary">Glossary</To> explains words, <To href="/names">what people’s names mean</To>, <To href="/tellers">who tells these stories</To>, and <To href="/authors">who wrote the Torah</To>.</p>
+            <p>To keep something, tap the bookmark beside it. <To href="/study">Study</To> lists what you saved. There you can sort it into groups, add notes, and save it all as a PDF.</p>
           </div>
         </details>
       </section>

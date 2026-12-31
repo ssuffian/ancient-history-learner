@@ -9,6 +9,7 @@ import { Podcasts } from "@/components/torah/Podcasts";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { podcastsFor, related, today } from "@/lib/torah/calendar";
 import { loadTorah } from "@/lib/torah/load";
+import { citeNames } from "@/lib/torah/cite";
 import { torahPageData } from "@/lib/torah/page-data";
 
 type Props = { params: Promise<{ id: string }> };
@@ -45,7 +46,7 @@ export default async function ReadingPage({ params }: Props) {
   const i = torah.portions.indexOf(r);
 
   return (
-    <TorahPage title={r.name} intro={r.line} filter={false}>
+    <TorahPage title={r.name} intro={r.line} filter={false} save={{ kind: "Torah reading", text: [r.line, ...r.parts.map((p) => `${p.title}. ${p.text}`)].join("\n\n"), sources: citeNames(r.parts.flatMap((p) => p.cites), sources) }}>
       <dl className="grid gap-x-8 gap-y-5 border-y border-[var(--limestone-line)] py-6 sm:grid-cols-3">
         <div><dt className="eyebrow">The name</dt><dd><span lang="he" dir="rtl" className="text-xl">{r.hebrew}</span><br />“{r.means}”</dd></div>
         <div>

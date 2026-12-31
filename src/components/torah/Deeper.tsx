@@ -2,6 +2,9 @@ import Link from "next/link";
 import type { StrandRun } from "@/lib/torah/strands";
 import { debateId } from "@/lib/torah/part";
 import type { ReadyStory } from "@/lib/torah/schema";
+import { SaveButton } from "@/components/study/SaveButton";
+import { viewText } from "@/lib/torah/voices";
+import { citeNames } from "@/lib/torah/cite";
 import { Cites, type SourceNames } from "./Cites";
 import { OpenFromHash } from "./OpenFromHash";
 import { Positions } from "./Positions";
@@ -149,8 +152,8 @@ export function FullerBody({ fuller, sources }: { fuller: NonNullable<ReadyStory
 }
 
 /** Arguments still going on, each with its sides. */
-export function Debates({ debates, sources, short = {} }: {
-  debates: ReadyStory["debates"]; sources: SourceNames;
+export function Debates({ story, debates, sources, short = {} }: {
+  story: string; debates: ReadyStory["debates"]; sources: SourceNames;
   /** The page with the short version of a debate, by its question. */
   short?: Record<string, string>;
 }) {
@@ -167,6 +170,7 @@ export function Debates({ debates, sources, short = {} }: {
                   <h3 className="inline font-display text-lg font-semibold">{d.question}</h3>
                   <span className="mt-1 block max-w-2xl pl-4 leading-relaxed text-foreground/85">{d.short}</span>
                 </summary>
+                <SaveButton wide className="pt-4 pl-4" item={{ href: `#${debateId(i)}`, kind: "Question", title: d.question, from: story, text: [d.short, ...d.sides.map(viewText)].join("\n\n"), sources: citeNames(d.sides.flatMap((s) => s.cites), sources) }} />
                 <div className="pt-5"><Positions items={d.sides} sources={sources} /></div>
                 {short[d.question] && <p className="pt-5"><Link href={short[d.question]} className="text-lapis underline underline-offset-2">The short version of this answer</Link></p>}
               </details>

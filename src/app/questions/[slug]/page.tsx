@@ -7,6 +7,8 @@ import { TorahPage } from "@/components/torah/TorahPage";
 import { getEntries } from "@/lib/find/build";
 import { loadTorah } from "@/lib/torah/load";
 import { partOf } from "@/lib/torah/part";
+import { citeNames } from "@/lib/torah/cite";
+import { viewText } from "@/lib/torah/voices";
 import { torahPageData } from "@/lib/torah/page-data";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -30,12 +32,12 @@ export default async function QuestionPage({ params }: Props) {
   // Cards and glossary words that lead here from the search page.
   const background = (await getEntries()).filter((e) => e.text && !e.kind.startsWith("Question") && e.more?.some((m) => m.href === `/questions/${q.id}`)).slice(0, 5);
   return (
-    <TorahPage title={q.question} intro={q.short} more={longer && <p><Link href={longer.href} className="text-lg font-semibold text-lapis underline underline-offset-2">Read more: {longer.name} →</Link></p>}>
+    <TorahPage title={q.question} intro={q.short} save={{ kind: "Question", text: [q.short, ...q.positions.map(viewText)].join("\n\n"), sources: citeNames(q.positions.flatMap((p) => p.cites), sources) }} more={longer && <p><Link href={longer.href} className="text-lg font-semibold text-lapis underline underline-offset-2">Read more: {longer.name} →</Link></p>}>
       <p><span className="eyebrow block">How settled</span><span className="inline-block text-lg font-semibold first-letter:uppercase">{q.settled}</span></p>
       {q.steps.length > 0 && (
         <section aria-labelledby="steps" className="space-y-6">
           <h2 id="steps" className="font-display text-2xl font-semibold tracking-tight">How it happened, step by step</h2>
-          <Steps items={q.steps} stories={torah.stories} sources={sources} />
+          <Steps of={q.question} items={q.steps} stories={torah.stories} sources={sources} />
         </section>
       )}
       <section aria-labelledby="answers" className="space-y-6">

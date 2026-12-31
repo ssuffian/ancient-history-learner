@@ -9,6 +9,7 @@ import { Steps } from "@/components/torah/Steps";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { Words } from "@/components/torah/Words";
 import { loadTorah } from "@/lib/torah/load";
+import { citeNames } from "@/lib/torah/cite";
 import { torahPageData } from "@/lib/torah/page-data";
 import { FAITH_PEOPLE } from "@/lib/torah/voices";
 import type { Custom } from "@/lib/torah/schema";
@@ -46,7 +47,7 @@ export default async function CustomPage({ params }: Props) {
   const c = torah.customs?.find((x) => x.id === id);
   if (!c) notFound();
   return (
-    <TorahPage title={c.title} intro={c.short} filter={false}>
+    <TorahPage title={c.title} intro={c.short} filter={false} save={{ kind: "Rules and customs", text: [c.short, ...c.rows.map((r) => `${r.ask} ${FAITH_PEOPLE.map((f) => `${f.label}: ${r[f.id].answer.replace(/[.?!]$/, "")}.`).join(" ")}`)].join("\n\n"), sources: citeNames(c.rows.flatMap((r) => FAITH_PEOPLE.flatMap((f) => r[f.id].cites)), sources) }}>
       <Part id="compare" title="The three compared"><SideBySide rows={c.rows} sources={sources} /></Part>
       {c.shared.length > 0 && (
         <Part id="shared" title="What they share">
@@ -62,7 +63,7 @@ export default async function CustomPage({ params }: Props) {
         </Part>
       )}
       <Part id="differ" title="Where people of the same religion differ" note="The answers above are the usual rule. Not everyone follows it."><Positions items={people(c.differ)} sources={sources} all /></Part>
-      <Part id="history" title="Where the rules come from"><Steps items={c.steps} stories={torah.stories} sources={sources} /></Part>
+      <Part id="history" title="Where the rules come from"><Steps of={c.title} items={c.steps} stories={torah.stories} sources={sources} /></Part>
       <Part id="why" title="Why these rules?" note="Reasons that people have given."><Positions items={people(c.why)} sources={sources} all /></Part>
       <p className="border-t border-[var(--limestone-line)] pt-6 text-sm"><Link href="/customs" className="text-lapis underline underline-offset-2">All rules and customs</Link></p>
     </TorahPage>

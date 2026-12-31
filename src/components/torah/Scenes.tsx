@@ -4,9 +4,11 @@ import { useEffect, useRef, useState } from "react";
 import { MapPin } from "lucide-react";
 import type { ReadyStory, TorahPlace, Work } from "@/lib/torah/schema";
 import { bookOf, sceneText } from "@/lib/torah/book";
+import { citeNames } from "@/lib/torah/cite";
 import { shows } from "@/lib/torah/voices";
 import { useVoice } from "@/lib/torah/voice-store";
 import { cn } from "@/lib/utils";
+import { SaveButton } from "@/components/study/SaveButton";
 import { AccountMore } from "./AccountMore";
 import { Cites, type SourceNames } from "./Cites";
 import { NearEastMap } from "./NearEastMap";
@@ -85,7 +87,10 @@ export function Scenes({ story, places, sources, works = [] }: { story: ReadySto
             <span aria-hidden className="pt-0.5 font-display text-2xl leading-none text-bronze">{i + 1}</span>
             <div className="space-y-6">
               <div data-scene={i} className="space-y-2">
-                <h3 className="font-display text-xl font-semibold tracking-tight">{s.title}</h3>
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="font-display text-xl font-semibold tracking-tight">{s.title}</h3>
+                  <SaveButton className="-mt-1" item={{ href: `/stories/${story.id}#step-${i + 1}`, kind: `Step ${i + 1}`, title: s.title, from: story.title, text: s.text, sources: citeNames(s.cites, sources) }} />
+                </div>
                 {story.cast.length > 0 && <VoiceMark {...sceneText(story, s.cites)} />}
                 <p className="font-prose text-lg leading-relaxed"><Words text={s.text} /></p>
                 <Pin id={s.place} at={{ scene: i }} />
@@ -96,13 +101,16 @@ export function Scenes({ story, places, sources, works = [] }: { story: ReadySto
                   {visible[i].map((a) => {
                     const n = s.accounts.indexOf(a);
                     return (
-                      <li key={a.title} data-scene={i} data-account={n} className={cn("space-y-1.5 border-l-2 pl-4", a.theory && "border-dashed")} style={{ borderColor: `var(--voice-${a.voice})` }}>
+                      <li key={a.title} id={`step-${i + 1}-${n + 1}`} data-scene={i} data-account={n} className={cn("scroll-mt-6 space-y-1.5 border-l-2 pl-4", a.theory && "border-dashed")} style={{ borderColor: `var(--voice-${a.voice})` }}>
                         <div className="flex flex-wrap items-center gap-x-4">
                           <VoiceMark voice={a.voice} from={from(a)} />
                           <Pin id={a.place} at={{ scene: i, account: n }} />
                         </div>
                         {a.theory && <p className="text-sm text-foreground/70"><strong className="font-semibold">Theory:</strong> {a.theory.toLowerCase()}</p>}
-                        <h4 className="font-semibold">{a.title}</h4>
+                        <div className="flex items-start justify-between gap-2">
+                          <h4 className="font-semibold">{a.title}</h4>
+                          <SaveButton className="-mt-1.5" item={{ href: `/stories/${story.id}#step-${i + 1}-${n + 1}`, kind: from(a) ?? "Another telling", title: a.title, from: story.title, text: [a.theory && `This is a theory: ${a.theory.toLowerCase()}.`, a.text, a.matters && `Why it matters: ${a.matters}`].filter(Boolean).join("\n\n"), sources: citeNames(a.cites, sources) }} />
+                        </div>
                         <p className="leading-relaxed text-foreground/85"><Words text={a.text} /></p>
                         {a.matters && <p className="leading-relaxed text-foreground/85"><strong className="font-semibold text-foreground">Why it matters: </strong><Words text={a.matters} /></p>}
                         <AccountMore account={a} book={bookOf(story)} from={from(a)} sources={sources} works={works} />

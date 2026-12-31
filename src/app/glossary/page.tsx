@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { Hebrew } from "@/components/torah/Words";
+import { SaveButton } from "@/components/study/SaveButton";
 import { searchLink } from "@/lib/find/build";
 import { loadTorah } from "@/lib/torah/load";
 
@@ -18,7 +19,7 @@ export default async function GlossaryPage() {
       <dl className="max-w-3xl divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
         {words.map((w) => (
           <div key={w.term} className="grid gap-x-8 gap-y-1 py-4 sm:grid-cols-[12rem_minmax(0,1fr)]">
-            <dt className="font-display text-lg font-semibold">{w.term}{w.hebrew && <span lang="he" dir="rtl" className="block text-left font-serif text-xl font-normal">{w.hebrew}</span>}</dt>
+            <dt className="font-display text-lg font-semibold">{w.term}<SaveButton className="ml-1 align-middle" item={{ href: searchLink(w.term), kind: "Word", title: w.term, text: w.text }} />{w.hebrew && <span lang="he" dir="rtl" className="block text-left font-serif text-xl font-normal">{w.hebrew}</span>}</dt>
             <dd className="leading-relaxed text-foreground/85"><Hebrew text={w.text} /></dd>
           </div>
         ))}

@@ -17,6 +17,7 @@ export const SECTIONS: Section[] = [
   { label: "Glossary", href: "/glossary", tabsLabel: "Words, names, tellers or authors", also: ["/josephus"], tabs: [
     { label: "Words", href: "/glossary" }, { label: "Names", href: "/names" }, { label: "Who tells the stories", href: "/tellers" }, { label: "Who wrote the Torah", href: "/authors" },
   ] },
+  { label: "Study", href: "/study" },
 ];
 
 const under = (path: string, href: string) => path === href || path.startsWith(`${href}/`);

@@ -10,6 +10,8 @@ import type { ChartData } from "@/lib/torah/chart-data";
 import { FAITHS, type Faith } from "@/lib/torah/voices";
 import { cn } from "@/lib/utils";
 import { Cites } from "./Cites";
+import { SaveButton } from "@/components/study/SaveButton";
+import { citeNames } from "@/lib/torah/cite";
 import { PillRow } from "./PillRow";
 import { Words } from "./Words";
 
@@ -434,6 +436,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
           )}
           <Cites cites={person.cites} sources={sources} />
           {person.href && <Link href={person.href} className={cn(link, "inline-block text-sm")}>More about {person.short}</Link>}
+          <SaveButton wide item={{ href: `/timeline#${person.id}`, kind: "Person", title: person.name, text: [`${person.when}.`, person.note].filter(Boolean).join("\n\n"), sources: citeNames(person.cites, sources) }} />
         </Panel>
       )}
       {gap && (

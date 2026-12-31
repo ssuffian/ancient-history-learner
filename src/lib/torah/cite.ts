@@ -1,5 +1,8 @@
 export interface Cite { sourceId: string; locus?: string }
 
+/** The citations in words, each once. */
+export const citeNames = (cites: Cite[], sources: Record<string, string>) => [...new Set(cites.map((c) => citeLabel(c.sourceId, c.locus, sources[c.sourceId])))];
+
 export function parseCite(raw: string): Cite {
   const i = raw.indexOf("|");
   return i < 0 ? { sourceId: raw.trim() } : { sourceId: raw.slice(0, i).trim(), locus: raw.slice(i + 1).trim() };

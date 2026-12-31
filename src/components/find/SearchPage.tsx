@@ -6,6 +6,7 @@ import { useMemo, useState, type FormEvent } from "react";
 import { Search } from "lucide-react";
 import { find, findScenes } from "@/lib/find/match";
 import type { Entry } from "@/lib/find/types";
+import { SaveButton } from "@/components/study/SaveButton";
 import { PassageLink } from "@/components/torah/PassageLink";
 import { Hebrew } from "@/components/torah/Words";
 import { useEntries, useScenes } from "./use-find";
@@ -30,6 +31,7 @@ function Answer({ entry: e, top }: { entry: Entry; top: boolean }) {
         <p className="text-sm text-foreground/70">{e.kind}</p>
         <h2 className={`font-display font-semibold leading-tight ${top ? "text-3xl" : "text-xl"}`}>
           {e.href ? <Link href={e.href} className="text-lapis hover:underline">{e.name}</Link> : e.name}
+          {e.text && <SaveButton className="ml-1 align-middle" item={{ href: e.href ?? `/search?q=${encodeURIComponent(e.name)}`, kind: e.kind, title: e.name, text: e.text, sources: e.cites?.map((c) => c.label) }} />}
           {e.hebrew && <span lang="he" dir="rtl" className="ml-3 font-serif text-xl font-normal text-foreground/80">{e.hebrew}</span>}
         </h2>
       </div>

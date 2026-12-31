@@ -10,6 +10,7 @@ import { Words } from "@/components/torah/Words";
 import { searchLink } from "@/lib/find/build";
 import { podcastsFor, today } from "@/lib/torah/calendar";
 import { loadTorah } from "@/lib/torah/load";
+import { citeNames } from "@/lib/torah/cite";
 import { torahPageData } from "@/lib/torah/page-data";
 
 type Props = { params: Promise<{ id: string }> };
@@ -59,7 +60,7 @@ export default async function HolidayPage({ params }: Props) {
   const followed = torah.followers?.some((f) => f.holidays.includes(id));
 
   return (
-    <TorahPage title={h.name} intro={h.line} filter={false}>
+    <TorahPage title={h.name} intro={h.line} filter={false} save={{ kind: "Holiday", text: [h.line, `When: ${h.when}.`, ...h.story.map((p) => p.text)].join("\n\n"), sources: citeNames(h.story.flatMap((p) => p.cites), sources) }}>
       <dl className={`grid gap-x-8 gap-y-5 border-y ${LINE} py-6 sm:grid-cols-3`}>
         <div><dt className="eyebrow">The name</dt><dd><span dir="auto" className="text-xl">{h.hebrew}</span><br />{h.means}</dd></div>
         <div><dt className="eyebrow">{h.season ? "Every year" : "Every week"}</dt><dd>{h.when}</dd></div>

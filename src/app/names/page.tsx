@@ -5,6 +5,8 @@ import { Cites } from "@/components/torah/Cites";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { VoiceGroup, VoiceNote } from "@/components/torah/VoiceGroup";
 import { VoiceMark } from "@/components/torah/VoiceMark";
+import { SaveButton } from "@/components/study/SaveButton";
+import { citeNames } from "@/lib/torah/cite";
 import { torahPageData } from "@/lib/torah/page-data";
 
 export const metadata: Metadata = { title: "Names", description: "What the names in the Torah mean, and who gets a new one." };
@@ -35,6 +37,7 @@ export default async function NamesPage() {
                     {n.person ? <Link href={`/tree/${n.person}`} className="text-lapis hover:underline">{n.name}</Link> : n.name}
                   </h3>
                   <p className="text-sm text-foreground/70">{n.say}</p>
+                  <SaveButton className="-ml-2" item={{ href: `#${n.id}`, kind: "Name", title: n.name, text: n.torah.text, sources: citeNames(n.torah.cites, sources) }} />
                   {n.former && <p className="text-sm text-foreground/70">Before: {n.former}</p>}
                 </div>
                 <div className="max-w-2xl space-y-4">

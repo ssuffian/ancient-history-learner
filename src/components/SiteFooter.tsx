@@ -5,7 +5,7 @@ const link = "underline underline-offset-2 hover:no-underline";
 /** On every page: where all of it comes from. Dark in both themes, so that it is plainly the end of the page. */
 export function SiteFooter() {
   return (
-    <footer className="mt-10 bg-[var(--basalt)] text-[var(--limestone)]">
+    <footer className="print:hidden mt-10 bg-[var(--basalt)] text-[var(--limestone)]">
       <div className="mx-auto flex max-w-6xl flex-wrap items-baseline justify-between gap-x-10 gap-y-4 px-4 py-8">
         <Link href="/" className="font-display text-lg font-semibold tracking-tight">Canaan Academy</Link>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 text-sm">

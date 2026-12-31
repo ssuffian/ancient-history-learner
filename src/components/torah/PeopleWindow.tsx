@@ -3,6 +3,8 @@
 import Link from "next/link";
 import type { PeopleAbout } from "@/lib/find/build";
 import type { Territory } from "@/lib/torah/schema";
+import { SaveButton } from "@/components/study/SaveButton";
+import { citeNames } from "@/lib/torah/cite";
 import { Cites, type SourceNames } from "./Cites";
 import { Modal } from "./Modal";
 import { Words } from "./Words";
@@ -20,6 +22,7 @@ export function PeopleWindow({ land, about, titles, sources, onClose, onShow }: 
     <Modal title={land.name} onClose={onClose}>
       <div className="space-y-6">
         <p className="font-prose text-xl leading-relaxed"><Words text={land.text} /></p>
+        <SaveButton wide item={{ href: `/places#about=${land.id}`, kind: "On the map", title: land.name, text: [land.text, ...about.parts.map((p) => `${p.title}. ${p.text}`)].join("\n\n"), sources: citeNames([...land.cites, ...about.parts.flatMap((p) => p.cites)], sources) }} />
         {about.parts.map((p) => (
           <section key={p.title} className="space-y-1.5">
             <h3 className={H3}>{p.title}</h3>

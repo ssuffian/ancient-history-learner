@@ -116,7 +116,7 @@ describe("SiteHeader", () => {
   it("links the main pages, in reading order", () => {
     render(<SiteHeader />);
     const hrefs = [...document.querySelectorAll("nav a")].map((a) => a.getAttribute("href"));
-    expect(hrefs).toEqual(["/stories", "/timeline", "/places", "/calendar", "/rabbis", "/customs", "/questions", "/glossary"]);
+    expect(hrefs).toEqual(["/stories", "/timeline", "/places", "/calendar", "/rabbis", "/customs", "/questions", "/glossary", "/study"]);
   });
 });
 

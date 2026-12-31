@@ -3,6 +3,8 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import type { Follower } from "@/lib/torah/schema";
 import { cn } from "@/lib/utils";
+import { SaveButton } from "@/components/study/SaveButton";
+import { citeNames } from "@/lib/torah/cite";
 import { Cites, type SourceNames } from "./Cites";
 import { Words } from "./Words";
 
@@ -30,6 +32,7 @@ export function Person({ p, links, sources, color = CHRISTIAN, jump = "not in th
         <p className="max-w-2xl leading-relaxed"><Words text={p.text} /></p>
         {links.length > 0 && <p className="text-sm">See also: {links.map((l, i) => <span key={l.href}>{i > 0 && ", "}<Link href={l.href} className="text-lapis underline underline-offset-2">{l.label}</Link></span>)}</p>}
         <Cites cites={p.cites} sources={sources} />
+        <SaveButton wide item={{ href: `#${p.id}`, kind: "Person", title: p.title ?? p.name, text: `${p.line} ${p.when}.\n\n${p.text}`, sources: citeNames(p.cites, sources) }} />
       </div>
     </details>
   );

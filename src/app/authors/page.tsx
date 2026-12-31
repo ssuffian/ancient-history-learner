@@ -16,7 +16,7 @@ export default async function AuthorsPage() {
   const called = new Map(writers.map((w) => [w.id, w]));
   const story = new Map(torah.stories.filter((s) => s.status === "ready").map((s) => [s.id, s.title]));
   return (
-    <TorahPage title="Who wrote the Torah?" intro="The Torah is the first five books of the Jewish Bible, from Genesis to Deuteronomy. Jewish and Christian tradition says that Moses wrote it. Most scholars today think that several writers did, over hundreds of years." tab="/authors" filter={false}>
+    <TorahPage title="Who wrote the Torah?" intro="The Torah is the first five books of the Jewish Bible, from Genesis to Deuteronomy. Jewish and Christian tradition says that Moses wrote it. Most scholars today think that several writers did, over hundreds of years." tab="/authors" filter={false} save={{ kind: "Question" }}>
       <section aria-labelledby="two" className="max-w-2xl space-y-3 leading-relaxed">
         <h2 id="two" className={h2}>Are there only two writers?</h2>
         <p>No. On our page about <Link href="/stories/the-flood" className={link}>the flood</Link> you meet two: the one who calls God “the LORD,” and the priests. Those are the two that scholars find in that story. Across all five books, the best-known answer is four main writers, whom scholars call J, E, D and P. There are also older pieces that they copied, and editors who joined everything together.</p>

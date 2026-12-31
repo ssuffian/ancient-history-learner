@@ -26,7 +26,7 @@ export default async function JosephusPage() {
     </ul>
   );
   return (
-    <TorahPage title="Josephus" intro="Josephus was a Jewish priest who fought against Rome, surrendered, and then wrote the history of his people in Rome. He lived from about 37 to 100 CE. Much of what we know about Judea, the land around Jerusalem, in the time of Jesus comes only from him." filter={false}>
+    <TorahPage title="Josephus" intro="Josephus was a Jewish priest who fought against Rome, surrendered, and then wrote the history of his people in Rome. He lived from about 37 to 100 CE. Much of what we know about Judea, the land around Jerusalem, in the time of Jesus comes only from him." filter={false} save={{ kind: "Person" }}>
       <section aria-labelledby="life" className="space-y-6">
         <div className="max-w-2xl space-y-2">
           <h2 id="life" className={h2}>His life</h2>

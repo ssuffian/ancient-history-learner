@@ -4,6 +4,7 @@ import type { Podcast, Question, ReadyStory, TorahPlace, Work } from "@/lib/tora
 import type { YearItem } from "@/lib/torah/calendar";
 import type { LineStop } from "@/lib/torah/line";
 import type { StrandRun } from "@/lib/torah/strands";
+import { SaveButton } from "@/components/study/SaveButton";
 import { Cites, type SourceNames } from "./Cites";
 import { bookOf, textOf } from "@/lib/torah/book";
 import { Compare, Debates, TwoAccounts, Written } from "./Deeper";
@@ -52,6 +53,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
               {questions.filter((q) => q.id === story.partOf!.question).map((q) => <Link key={q.id} href={`/questions/${q.id}`} className="font-semibold text-lapis underline underline-offset-2">{q.question}</Link>)}
             </p>
           )}
+          <SaveButton wide item={{ href: `/stories/${story.id}`, kind: "Story", title: story.title, text: [story.line, ...story.remember].join("\n\n"), sources: [story.reference] }} />
         </div>
         <VoiceSwitch text={textOf(story)} />
       </header>
@@ -118,7 +120,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
 
       {story.strands && runs && <TwoAccounts book={bookOf(story)} strands={story.strands} runs={runs} sources={sources} />}
 
-      {story.debates.length > 0 && <Debates debates={story.debates} sources={sources} short={Object.fromEntries(questions.filter((q) => q.longer?.debate && q.longer.story === story.id).map((q) => [q.question, `/questions/${q.id}`]))} />}
+      {story.debates.length > 0 && <Debates story={story.title} debates={story.debates} sources={sources} short={Object.fromEntries(questions.filter((q) => q.longer?.debate && q.longer.story === story.id).map((q) => [q.question, `/questions/${q.id}`]))} />}
 
       <div className="grid gap-12 lg:grid-cols-2">
         <section aria-labelledby="remember" className="space-y-4">

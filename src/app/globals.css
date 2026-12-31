@@ -172,6 +172,23 @@
 }
 }
 
+/* Paper is white with dark ink, also for a reader whose screen is dark. */
+@page { margin: 18mm 17mm 20mm; @bottom-center { content: counter(page); font: 9pt sans-serif; color: #55524a; } }
+@media print {
+  :root {
+    color-scheme: light;
+    --background: #fff;
+    --foreground: #1c1b18;
+    --card: #fff;
+    --card-foreground: #1c1b18;
+    --lapis: #2d4fa2;
+    --limestone-line: #cfccc0;
+  }
+  /* The study report has a title of its own. */
+  main:has(> #report) { padding: 0; }
+  main:has(> #report) > header { display: none; }
+}
+
 @layer base {
   * {
     @apply border-border;

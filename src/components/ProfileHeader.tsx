@@ -1,9 +1,11 @@
 import type { ReactNode } from "react";
 import type { Profile } from "@/lib/projections/types";
 import { externalIdToIri, type ExternalIdKind } from "@/lib/ontology/context";
+import { SaveButton } from "@/components/study/SaveButton";
 import { PageHeader } from "./PageHeader";
 import { EraChips } from "./EraChip";
 
+const KIND: Record<string, string> = { person: "Person", people: "People", place: "Place", event: "Event", deity: "God" };
 const AUTHORITY_LABEL: Record<string, string> = {
   pleiades: "Pleiades",
   wikidata: "Wikidata",
@@ -69,6 +71,7 @@ export function ProfileHeader({
         <>
           {meta}
           <EraChips eras={profile.eras} />
+          <SaveButton wide item={{ href: "", kind: KIND[profile.type] ?? "Page", title: profile.name, text: profile.tagline || profile.summary }} />
           <ExternalIdChips externalIds={profile.externalIds} />
         </>
       }

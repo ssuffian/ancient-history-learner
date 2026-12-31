@@ -11,6 +11,9 @@ export const VOICE_LABEL: Record<Voice, string> = {
   scholars: "Scholars",
 };
 
+/** One view in plain text, with whose it is: "Scholars: Two stories in one. The text …" */
+export const viewText = (v: { voice: Voice; from?: string; title: string; text: string }) => `${v.from ?? VOICE_LABEL[v.voice]}: ${v.title}${/[.?!”]$/.test(v.title) ? "" : "."} ${v.text}`;
+
 export const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "Everyone" },
   { id: "torah", label: "Torah alone" },

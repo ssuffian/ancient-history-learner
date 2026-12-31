@@ -15,8 +15,8 @@ describe("teachers and followers", () => {
     path.now = `${href}/`;
     render(<><SiteHeader />{await Page()}</>);
     expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Teachers and followers");
-    const tabs = within(screen.getByRole("navigation", { name: "Which religion’s teachers" })).getAllByRole("link");
-    expect(tabs.map((a) => a.getAttribute("href"))).toEqual(["/rabbis", "/followers", "/companions"]);
+    const tabs = within(screen.getByRole("navigation", { name: "Teachers of each religion, and its branches" })).getAllByRole("link");
+    expect(tabs.map((a) => a.getAttribute("href"))).toEqual(["/rabbis", "/followers", "/companions", "/branches"]);
     expect(tabs.filter((a) => a.getAttribute("aria-current")).map((a) => a.textContent)).toEqual([label]);
     expect(screen.getByRole("link", { name: "Teachers and followers" }).getAttribute("aria-current")).toBe("page");
   });

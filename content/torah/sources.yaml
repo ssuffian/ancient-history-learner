@@ -8373,6 +8373,159 @@ passages:
   "jewish-encyclopedia|Mohammed":
     note: "Retells Muhammad’s life from the Muslim books. Says that the Arabs of Medina knew of one God from the Jewish tribes there, that the Jews were included in his treaty with the town, and that relations were friendly for a year. Calls the charges against two Jewish tribes pretexts. Its judgment of Muhammad is harsh."
     link: "https://www.jewishencyclopedia.com/articles/10918-mohammed"
+  "wikipedia|Second Temple Judaism":
+    note: "Describes Judaism from about 516 BCE to 70 CE, with its several groups, and says that Christianity began as one of them."
+    link: "https://en.wikipedia.org/wiki/Second_Temple_Judaism"
+  "wikipedia|Samaritans":
+    note: "Says that they follow the Torah alone and hold Mount Gerizim holy, that most scholars see a slow parting from the Jews, and that there were about 900 of them in 2024."
+    link: "https://en.wikipedia.org/wiki/Samaritans"
+  "wikipedia|Essenes":
+    note: "Says that the group probably began among priests who thought the high priest had no right to his office, and gives the count of about 4,000 from Josephus and Philo."
+    link: "https://en.wikipedia.org/wiki/Essenes"
+  "wikipedia|Sadducees":
+    note: "Says that they were linked with the Temple and the upper class, and disappeared some time after 70 CE."
+    link: "https://en.wikipedia.org/wiki/Sadducees"
+  "wikipedia|Pharisees":
+    note: "Says that their beliefs became the base of rabbinic Judaism, and compares them with the Sadducees."
+    link: "https://en.wikipedia.org/wiki/Pharisees"
+  "wikipedia|Rabbinic Judaism":
+    note: "Tells how it grew after 70 CE out of the Pharisees’ teaching, with a written and an oral Torah."
+    link: "https://en.wikipedia.org/wiki/Rabbinic_Judaism"
+  "wikipedia|Jewish religious movements":
+    note: "Lists the Jewish movements of today and of the past, and when they began."
+    link: "https://en.wikipedia.org/wiki/Jewish_religious_movements"
+  "wikipedia|Hasidic Judaism":
+    note: "Tells how the movement began in the 1700s in what is now Ukraine, and gives a count of about 130,000 households in 2016."
+    link: "https://en.wikipedia.org/wiki/Hasidic_Judaism"
+  "wikipedia|Reform Judaism":
+    note: "Tells how the movement began in Germany, what it changed, and that it claims at least 1.8 million people."
+    link: "https://en.wikipedia.org/wiki/Reform_Judaism"
+  "wikipedia|Orthodox Judaism":
+    note: "Says what Orthodox Jews believe, how the movement formed against reform in the 1800s, and how many belong."
+    link: "https://en.wikipedia.org/wiki/Orthodox_Judaism"
+  "wikipedia|Conservative Judaism":
+    note: "Tells of Zecharias Frankel, who left a meeting of reformers in 1845, and of the school founded in New York in 1886."
+    link: "https://en.wikipedia.org/wiki/Conservative_Judaism"
+  "wikipedia|Reconstructionist Judaism":
+    note: "Tells of Mordecai Kaplan and his view of Judaism as a civilization, and of the break of 1955."
+    link: "https://en.wikipedia.org/wiki/Reconstructionist_Judaism"
+  "wikipedia|Jewish Christianity":
+    note: "Describes the first followers of Jesus as Jews who kept the Torah."
+    link: "https://en.wikipedia.org/wiki/Jewish_Christianity"
+  "wikipedia|Church of the East":
+    note: "Tells how the church in the Persian Empire declared itself independent in 424 and would not condemn Nestorius, and how it spread to India and China."
+    link: "https://en.wikipedia.org/wiki/Church_of_the_East"
+  "wikipedia|Assyrian Church of the East":
+    note: "Says that it continues the Church of the East, uses Syriac, and has an estimated 413,000 members."
+    link: "https://en.wikipedia.org/wiki/Assyrian_Church_of_the_East"
+  "wikipedia|Oriental Orthodox Churches":
+    note: "Lists the churches that did not accept the Council of Chalcedon in 451, and counts about 72 million members."
+    link: "https://en.wikipedia.org/wiki/Oriental_Orthodox_Churches"
+  "wikipedia|Council of Chalcedon":
+    note: "Tells what the meeting of 451 decided about the two natures of Jesus."
+    link: "https://en.wikipedia.org/wiki/Council_of_Chalcedon"
+  "wikipedia|East–West Schism":
+    note: "Tells how the eastern and western churches grew apart, what they argued about, and that the judgments of 1054 were withdrawn in 1965."
+    link: "https://en.wikipedia.org/wiki/East%E2%80%93West_Schism"
+  "wikipedia|Eastern Orthodox Church":
+    note: "Describes a family of self-governing churches with no single head, and estimates about 220 million members."
+    link: "https://en.wikipedia.org/wiki/Eastern_Orthodox_Church"
+  "wikipedia|Clerical marriage":
+    note: "Says which churches let married men become priests, and which let their clergy marry."
+    link: "https://en.wikipedia.org/wiki/Clerical_marriage"
+  "wikipedia|Catholic Church":
+    note: "Says what Catholics teach about the pope and tradition, and counts between 1.28 and 1.41 billion baptized members."
+    link: "https://en.wikipedia.org/wiki/Catholic_Church"
+  "wikipedia|Lutheranism":
+    note: "Tells how it began with Martin Luther, dates the break with Rome to 1521, and counts about 90 million Lutherans."
+    link: "https://en.wikipedia.org/wiki/Lutheranism"
+  "wikipedia|Reformation":
+    note: "Tells the history of the movement from 1517, with Luther, Zwingli, Calvin and the Church of England."
+    link: "https://en.wikipedia.org/wiki/Reformation"
+  "wikipedia|Reformed Christianity":
+    note: "Tells of Zwingli in Zurich and Calvin, the quarrel with Luther over the bread and wine, and churches led by elders."
+    link: "https://en.wikipedia.org/wiki/Reformed_Christianity"
+  "wikipedia|Anabaptism":
+    note: "Says that they baptize only people who ask for it, that they were persecuted, and that Mennonites and Amish come from them."
+    link: "https://en.wikipedia.org/wiki/Anabaptism"
+  "wikipedia|Mennonites":
+    note: "Describes the Mennonites and their refusal to fight."
+    link: "https://en.wikipedia.org/wiki/Mennonites"
+  "wikipedia|Anglicanism":
+    note: "Tells how Parliament put the king in the pope’s place in 1534, and counts about 110 million members."
+    link: "https://en.wikipedia.org/wiki/Anglicanism"
+  "wikipedia|Baptists":
+    note: "Says that the first Baptist church was founded in 1609 by English exiles in Amsterdam."
+    link: "https://en.wikipedia.org/wiki/Baptists"
+  "wikipedia|Methodism":
+    note: "Tells of John Wesley, his outdoor preaching, and the break with the Church of England after his death. Counts about 50 million members."
+    link: "https://en.wikipedia.org/wiki/Methodism"
+  "wikipedia|Pentecostalism":
+    note: "Tells of Charles Parham, William Seymour and the meetings in Los Angeles, and counts 279 million members."
+    link: "https://en.wikipedia.org/wiki/Pentecostalism"
+  "wikipedia|William J. Seymour":
+    note: "Tells the life of the preacher, born to parents who had been freed from slavery."
+    link: "https://en.wikipedia.org/wiki/William_J._Seymour"
+  "wikipedia|The Church of Jesus Christ of Latter-day Saints":
+    note: "Tells how Joseph Smith founded the church in 1830, what it teaches, and that it counts more than 17.8 million members."
+    link: "https://en.wikipedia.org/wiki/The_Church_of_Jesus_Christ_of_Latter-day_Saints"
+  "wikipedia|Millerism":
+    note: "Tells of William Miller, a Baptist preacher who expected Jesus to return in 1844."
+    link: "https://en.wikipedia.org/wiki/Millerism"
+  "wikipedia|Jehovah's Witnesses":
+    note: "Tells how the group began with Charles Taze Russell in 1870 and took its name in 1931. Counts about 9.2 million members."
+    link: "https://en.wikipedia.org/wiki/Jehovah%27s_Witnesses"
+  "wikipedia|Islamic schools and branches":
+    note: "Lists the branches and schools of Islam."
+    link: "https://en.wikipedia.org/wiki/Islamic_schools_and_branches"
+  "wikipedia|Battle of Karbala":
+    note: "Tells how Husayn was killed in 680, and what his death came to mean."
+    link: "https://en.wikipedia.org/wiki/Battle_of_Karbala"
+  "wikipedia|Madhhab":
+    note: "Describes the schools of Muslim law. Says that the four Sunni schools accept one another."
+    link: "https://en.wikipedia.org/wiki/Madhhab"
+  "wikipedia|Ibadism":
+    note: "Tells how the Ibadis grew out of a moderate group in Basra, that they reject the name Kharijite, and that there are about 3 million, who make up 45 percent of the people of Oman."
+    link: "https://en.wikipedia.org/wiki/Ibadism"
+  "wikipedia|Kharijites":
+    note: "Tells how some of Ali’s men left him in 657, and how nearly all their groups later disappeared."
+    link: "https://en.wikipedia.org/wiki/Kharijites"
+  "wikipedia|Zaydism":
+    note: "Says that they follow Zayd ibn Ali, are close to the Sunnis, and live mostly in northwestern Yemen."
+    link: "https://en.wikipedia.org/wiki/Zaydism"
+  "wikipedia|Zayd ibn Ali":
+    note: "Tells of his revolt in 740 and his death."
+    link: "https://en.wikipedia.org/wiki/Zayd_ibn_Ali"
+  "wikipedia|Ismailism":
+    note: "Tells how the group formed in 765 over who followed Ja’far al-Sadiq, and that the largest part follows the Aga Khan."
+    link: "https://en.wikipedia.org/wiki/Ismailism"
+  "wikipedia|Ahmadiyya":
+    note: "Tells of the founder, what Ahmadis believe about prophets, and why other Muslims reject them. Estimates 15 to 20 million."
+    link: "https://en.wikipedia.org/wiki/Ahmadiyya"
+  "wikipedia|Baháʼí Faith":
+    note: "Tells of the Bab and Baha’u’llah, what Baha’is believe, and counts 7 to 8 million."
+    link: "https://en.wikipedia.org/wiki/Bah%C3%A1%CA%BC%C3%AD_Faith"
+  "wikipedia|Ashkenazi Jews":
+    note: "Describes the Jews whose families come from Germany and Eastern Europe."
+    link: "https://en.wikipedia.org/wiki/Ashkenazi_Jews"
+  "wikipedia|Sephardic Jews":
+    note: "Describes the Jews whose families were expelled from Spain in 1492 and from Portugal soon after."
+    link: "https://en.wikipedia.org/wiki/Sephardic_Jews"
+  "wikipedia|Haredi Judaism":
+    note: "Describes the strictest part of Orthodox Judaism, and counts about 2.1 million people in 2020."
+    link: "https://en.wikipedia.org/wiki/Haredi_Judaism"
+  "wikipedia|Evangelicalism":
+    note: "Describes a movement that runs through many Protestant churches."
+    link: "https://en.wikipedia.org/wiki/Evangelicalism"
+  "wikipedia|Eastern Catholic Churches":
+    note: "Describes 23 churches with eastern customs that accept the pope."
+    link: "https://en.wikipedia.org/wiki/Eastern_Catholic_Churches"
+  "wikipedia|Sufism":
+    note: "Describes it as a spiritual discipline, and says that most Sufis are Sunni."
+    link: "https://en.wikipedia.org/wiki/Sufism"
+  "wikipedia|Salafi movement":
+    note: "Describes a movement of the late 1800s and after that looks back to the first three generations of Muslims."
+    link: "https://en.wikipedia.org/wiki/Salafi_movement"
   "wikipedia|Constitution of Medina":
     note: "Sums up what scholars say of the document: that it is widely accepted as real, that one scholar saw eight papers in it but most now treat it as one, that the three best-known Jewish tribes are not named, that some early Muslim historians, al-Tabari among them, left it out, and that it has been called the world’s first constitution."
     link: "https://en.wikipedia.org/wiki/Constitution_of_Medina"

@@ -9,8 +9,8 @@ export const SECTIONS: Section[] = [
   ] },
   { label: "Places", href: "/places", tabsLabel: "Map or neighbors", tabs: [{ label: "Map", href: "/places" }, { label: "Neighbors", href: "/neighbors" }] },
   { label: "Calendar", href: "/calendar", also: ["/holidays"] },
-  { label: "Teachers and followers", href: "/rabbis", tabsLabel: "Which religion’s teachers", tabs: [
-    { label: "Rabbis", href: "/rabbis" }, { label: "Followers of Jesus", href: "/followers" }, { label: "Muhammad’s companions", href: "/companions" },
+  { label: "Teachers and followers", href: "/rabbis", tabsLabel: "Teachers of each religion, and its branches", tabs: [
+    { label: "Rabbis", href: "/rabbis" }, { label: "Followers of Jesus", href: "/followers" }, { label: "Muhammad’s companions", href: "/companions" }, { label: "Branches", href: "/branches" },
   ] },
   { label: "Rules and customs", href: "/customs" },
   { label: "Questions", href: "/questions" },

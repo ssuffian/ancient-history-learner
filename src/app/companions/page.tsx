@@ -64,6 +64,7 @@ export default async function CompanionsPage() {
             </div>
           ))}
         </div>
+        <p><Link href="/branches#shia" className={LINK}>See how these two divided further</Link>, on the chart of branches.</p>
       </section>
 
       <section aria-labelledby="words" className="max-w-3xl space-y-5">

@@ -22,6 +22,7 @@ function* citations(t: Torah): Generator<{ owner: string; cites: Cite[] }> {
     for (const x of c.rows) for (const f of ["jewish", "christian", "islamic"] as const) yield { owner: `custom "${c.id}" (${x.ask}, ${f})`, cites: x[f].cites };
     for (const x of [...c.shared, ...c.steps, ...c.differ, ...c.why]) yield { owner: `custom "${c.id}" (${x.title})`, cites: x.cites };
   }
+  for (const g of [...(t.branches?.groups ?? []).map((g) => ({ title: g.name, cites: g.cites })), ...(t.branches?.others ?? [])]) yield { owner: `branch "${g.title}"`, cites: g.cites };
   if (t.josephus) for (const x of Object.values(t.josephus).flat()) yield { owner: `josephus "${x.title}"`, cites: x.cites };
   for (const n of t.names) {
     yield { owner: `name "${n.id}"`, cites: n.torah.cites };
@@ -289,6 +290,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
     for (const s of c.steps) if (s.more && !partOf(t.stories, s.more)) err(`custom "${c.id}" step "${s.title}" leads to a part that "${s.more.story}" does not have`);
     for (const x of c.cards) if (!t.cards?.some((k) => k.term === x)) err(`custom "${c.id}" names a card that does not exist: ${x}`);
   }
+  for (const g of t.branches?.groups ?? []) need(new Set(t.branches!.groups.map((x) => x.id)), g.parent, `branch "${g.id}" parent`);
   for (const q of t.questions) {
     need(kb.stories, q.essay, `question "${q.id}" essay`);
     for (const s of q.stories) need(stories, s, `question "${q.id}" story`);

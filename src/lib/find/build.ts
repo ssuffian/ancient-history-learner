@@ -93,6 +93,7 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
     add({ kind: "Rules and customs", name: c.title, also: c.also, text: c.short, rank: RANK.card, cites: c.steps[0].cites, href: `/customs/${c.id}`, weight: 48 }, true);
     for (const k of c.cards) (things.get(plain(k))!.more ??= []).push({ label: `${c.title}: three religions compared`, href: `/customs/${c.id}` });
   }
+  for (const g of torah.branches?.groups ?? []) add({ kind: "Branch", name: g.name, match: g.short ? [g.short] : [], text: g.split, rank: RANK.note, cites: g.cites, link: { label: "On the chart of branches", href: `/branches#${g.id}` }, weight: 30 });
   for (const t of torah.traditions ?? []) {
     const card = cards.get(t.story);
     const e = add({ kind: "Tradition", name: t.name, also: t.also, text: `${t.text} When: ${t.when}.`, rank: RANK.card, cites: t.cites, stories: storyLinks([t.story]), link: card && { label: `The story: ${card.term}`, href: searchLink(card.term) }, weight: 46 });

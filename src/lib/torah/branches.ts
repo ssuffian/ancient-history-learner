@@ -1,0 +1,22 @@
+import type { SplitGroup } from "./schema";
+
+/** The chart of splits: one row for each group, and a line from each group to the one it came out of. */
+export const FROM = -1000;
+export const PX = 0.95;
+export const ROW = 34;
+export const PAD = 20;
+/** Room for the names of the youngest groups, to the right of today. */
+export const TAIL = 190;
+export const xOf = (year: number) => PAD + (year - FROM) * PX;
+
+/**
+ * The order of the rows. A group's branches stand above and below it, the oldest farthest away.
+ * So the line down to a branch passes only groups that had not begun yet, and never crosses a bar.
+ */
+export function rows(groups: SplitGroup[]): SplitGroup[] {
+  const lay = (g: SplitGroup): SplitGroup[] => {
+    const from = (side: SplitGroup["side"]) => groups.filter((x) => x.parent === g.id && x.side === side).sort((a, b) => a.from - b.from);
+    return [...from("above").flatMap(lay), g, ...from("below").reverse().flatMap(lay)];
+  };
+  return groups.filter((g) => !g.parent).flatMap(lay);
+}

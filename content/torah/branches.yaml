@@ -1,0 +1,545 @@
+# The branches of the three religions, for the chart at /branches.
+# A group starts at `from` and is drawn until `to`, or until today. `parent` is the group it came out of.
+# `side` says on which side of the parent it is drawn. `slow: true`: it parted over many years, so the line is dashed.
+groups:
+  - id: ancient-israel
+    name: "Ancient Israel"
+    faith: shared
+    from: -1000
+    about: true
+    to: -440
+    when: "Until about the 400s BCE"
+    split: "This is where Judaism and the Samaritan religion both begin. Christianity later grows out of Judaism. The people of Israel and Judah, two small kingdoms, worshipped the God whom the Hebrew Bible calls the LORD. Many of them worshipped other gods too."
+    now: "In 586 BCE the Babylonians burned the Temple in Jerusalem and took many people away. The Second Temple was finished about 516 BCE."
+    cites: ["wikipedia|Second Temple Judaism", "wikipedia|Samaritans"]
+    links: [{ label: "How did people come to believe in one God?", href: /questions/one-god }]
+
+  - id: samaritans
+    name: "Samaritans"
+    faith: beside
+    parent: ancient-israel
+    side: above
+    slow: true
+    from: -450
+    about: true
+    when: "From about the 400s BCE to today"
+    split: "Samaritans say that they are the old Israelites of the north, and that the Jews moved God’s holy place to Jerusalem. The Hebrew Bible says that their ancestors were foreigners who were settled there. Most scholars think that the two groups slowly grew apart over several hundred years."
+    now: "Their Bible is the Torah alone. Their holy place is Mount Gerizim, near Nablus, where they still offer the Passover lamb each year. They do not count themselves as Jews."
+    size: "About 900 people, near Nablus and in Holon, a city near Tel Aviv."
+    cites: ["wikipedia|Samaritans", "2kgs|2 Kgs 17:24-28"]
+
+  - id: second-temple
+    name: "Judaism in the time of the Second Temple"
+    short: "Second Temple Judaism"
+    faith: shared
+    parent: ancient-israel
+    side: below
+    from: -516
+    to: 70
+    when: "About 516 BCE to 70 CE"
+    split: "Jews rebuilt the Temple in Jerusalem after the exile in Babylon. In these centuries Judaism held several groups. They shared the Temple and the Torah, and disagreed about how to follow it."
+    now: "Rome destroyed the Temple in 70 CE. Two of the groups lived on and became what we know as Judaism and Christianity."
+    cites: ["wikipedia|Second Temple Judaism"]
+    links: [{ label: "The story: the Temple falls", href: /stories/the-temple-falls }, { label: "How did Rome shape the three religions?", href: /questions/rome-and-three-religions }]
+
+  - id: essenes
+    name: "Essenes"
+    faith: jewish
+    parent: second-temple
+    side: above
+    from: -150
+    about: true
+    to: 70
+    when: "About the 100s BCE to the 1st century CE"
+    split: "The Essenes probably began as priests who thought that the high priest in Jerusalem had no right to his office. They lived in groups of their own, with strict rules about purity."
+    now: "They disappear from history after the war with Rome. Many scholars think that they owned the Dead Sea Scrolls, Jewish writings found in caves in 1947."
+    size: "About 4,000, say two Jewish writers of the time, Philo and Josephus."
+    cites: ["wikipedia|Essenes", "josephus-antiquities|18.1.5"]
+
+  - id: sadducees
+    name: "Sadducees"
+    faith: jewish
+    parent: second-temple
+    side: above
+    from: -140
+    about: true
+    to: 70
+    when: "About the 100s BCE to 70 CE"
+    split: "The Sadducees were mostly priests and rich families who ran the Temple. They followed the written Torah, and rejected the extra teachings that the Pharisees said had been passed down. They did not believe that the dead will rise."
+    now: "They lost their place when Rome destroyed the Temple, and died out soon after."
+    cites: ["wikipedia|Sadducees", "josephus-antiquities|18.1.4"]
+
+  - id: pharisees
+    name: "Pharisees"
+    faith: jewish
+    parent: second-temple
+    side: above
+    from: -130
+    about: true
+    to: 70
+    when: "About the 100s BCE to 70 CE"
+    split: "The Pharisees taught that Moses received more than the written Torah. God also gave him teachings that were passed on by word of mouth. They believed that the dead will rise."
+    now: "After the Temple was destroyed, their way of reading the Torah became the base of the Judaism of the rabbis."
+    size: "About 6,000 before the war with Rome, says Josephus."
+    cites: ["wikipedia|Pharisees", "josephus-antiquities|18.1.3"]
+    links: [{ label: "The chain of the rabbis", href: /rabbis }]
+
+  - id: rabbinic
+    name: "The Judaism of the rabbis"
+    short: "Rabbinic Judaism"
+    faith: jewish
+    parent: pharisees
+    side: below
+    slow: true
+    from: 70
+    about: true
+    to: 1845
+    when: "From 70 CE. It is the root of almost all Judaism today."
+    split: "With the Temple gone, Jews could no longer bring offerings. Teachers called rabbis built a Judaism around study, prayer and the rules of daily life. They wrote down the teachings that had been passed on by word of mouth, first in the Mishnah and then in the Talmud."
+    now: "For more than a thousand years almost all Jews lived by it. In the 1700s and 1800s it divided into the movements of today. All of them come from the rabbis, but they differ on how far their rules still bind people."
+    cites: ["wikipedia|Rabbinic Judaism", "wikipedia|Jewish religious movements"]
+    links: [{ label: "The chain of the rabbis", href: /rabbis }]
+
+  - id: beta-israel
+    name: "Ethiopian Jews (Beta Israel)"
+    short: "Ethiopian Jews"
+    faith: jewish
+    from: 1400
+    about: true
+    when: "Known under a name of their own from the 1400s. How they began is debated."
+    split: "Beta Israel means “House of Israel.” Their own tradition says that they came from ancient Israel. Some scholars think that they grew out of Ethiopian Christians who took up the laws of the Torah between the 1300s and the 1500s. They lived far from other Jews and did not have the Talmud, so we draw no line to another group."
+    now: "They read the Torah in Ge’ez, an old Ethiopian language, and are led by priests. Most moved to Israel in the late 1900s, and many there now also follow the rabbis’ rules."
+    cites: ["wikipedia|Beta Israel", "wikipedia|Haymanot"]
+
+  - id: karaites
+    name: "Karaites"
+    faith: jewish
+    parent: rabbinic
+    side: above
+    slow: true
+    from: 800
+    about: true
+    when: "From about the 700s and 800s to today"
+    split: "Karaites follow the Hebrew Bible alone. They say that the rabbis’ teachings were made by people and did not come from God. The rabbis answered that nobody can keep the Torah without them. Anan ben David, a Jewish leader in Babylonia, is often named as a founder."
+    now: "Karaites work out the law from the text itself. For example, the Torah tells people to tie its words on their hands, and Karaites read this as a figure of speech."
+    size: "Perhaps 30,000 to 50,000, most of them in Israel. At one time they may have been a tenth of all Jews."
+    cites: ["wikipedia|Karaite Judaism"]
+
+  - id: hasidic
+    name: "Hasidic Jews"
+    faith: jewish
+    parent: rabbinic
+    side: above
+    from: 1740
+    about: true
+    when: "From the 1700s to today"
+    split: "A teacher in what is now Ukraine, called the Baal Shem Tov, taught that every Jew can be close to God through joy, prayer and daily life, and not only through study. Many rabbis opposed the movement at first."
+    now: "Each group follows its own leader, called a rebbe, and the post usually stays in his family. Hasidic Jews now count as part of Orthodox Judaism."
+    size: "About 130,000 households in 2016, which is about 5 percent of Jews. Most live in Israel and the United States."
+    cites: ["wikipedia|Hasidic Judaism"]
+
+  - id: reform
+    name: "Reform Jews"
+    faith: jewish
+    parent: rabbinic
+    side: below
+    from: 1810
+    about: true
+    when: "From the early 1800s to today"
+    split: "In Germany some Jews wanted a Judaism that fitted modern life. They prayed in German as well as Hebrew, and taught that Judaism has always changed and should go on changing. Their opponents said that God’s law may not be changed."
+    now: "Each person decides which of the old rules to keep. Men and women have the same roles."
+    size: "At least 1.8 million people, by the movement’s own count. It is the second largest Jewish movement."
+    cites: ["wikipedia|Reform Judaism"]
+
+  - id: orthodox-jews
+    name: "Orthodox Jews"
+    faith: jewish
+    parent: rabbinic
+    side: above
+    from: 1810
+    about: true
+    when: "Under this name from the early 1800s to today"
+    split: "When other Jews began to change the old ways, some rabbis organized to defend them. Orthodox Jews say that they did not split off. In their view they kept Judaism as it was, and the others left. Historians point out that the movement itself is also modern."
+    now: "They believe that God gave both the written Torah and the teachings passed on with it. So they keep the whole of Jewish law, such as the rules of the Sabbath and of food."
+    size: "More than 2 million who keep the rules, and at least as many who say that they belong."
+    cites: ["wikipedia|Orthodox Judaism"]
+
+  - id: conservative
+    name: "Conservative Jews"
+    faith: jewish
+    parent: rabbinic
+    side: below
+    slow: true
+    from: 1845
+    about: true
+    when: "From the middle of the 1800s to today"
+    split: "Zecharias Frankel, a rabbi in Germany, thought that Reform went too far, and walked out of one of its meetings in 1845. He taught that Jewish law binds people but has always developed. Followers of this view founded a school for rabbis in New York in 1886."
+    now: "They keep Jewish law, and their rabbis can change how it is applied. The name means that they conserve tradition. It does not refer to politics. Outside North America the movement is called Masorti."
+    size: "About 1.1 million people, most of them in North America."
+    cites: ["wikipedia|Conservative Judaism"]
+
+  - id: reconstructionist
+    name: "Reconstructionist Jews"
+    faith: jewish
+    parent: conservative
+    side: below
+    slow: true
+    from: 1955
+    when: "From the 1920s, and a separate movement since 1955"
+    split: "Mordecai Kaplan, a Conservative rabbi in New York, taught that Judaism is the whole way of life of a people, and not only a religion. His followers left the Conservative movement in 1955."
+    now: "Communities decide together which customs to keep. They do not see Jewish law as binding."
+    cites: ["wikipedia|Reconstructionist Judaism"]
+
+  - id: early-christians
+    name: "The first Christians"
+    faith: christian
+    parent: second-temple
+    side: below
+    slow: true
+    from: 30
+    about: true
+    to: 451
+    when: "From about 30 CE"
+    split: "The first followers of Jesus were Jews who believed that he was the Messiah, the king whom God had promised. Then many non-Jews joined, and did not keep the whole Torah. Christianity and Judaism became two religions slowly, over about three hundred years."
+    now: "In 325 a meeting of bishops, church leaders, wrote a statement of what Christians believe about Jesus. Most churches still use the longer form that came later. In the 400s Christians divided over how Jesus can be both God and a human being."
+    cites: ["wikipedia|Split of Christianity and Judaism", "wikipedia|Jewish Christianity"]
+    links: [{ label: "The followers of Jesus", href: /followers }, { label: "Food and drink", href: /customs/food }]
+
+  - id: church-of-the-east
+    name: "Church of the East"
+    faith: christian
+    parent: early-christians
+    side: above
+    slow: true
+    from: 424
+    when: "From 424 to today"
+    split: "This was the church of the Christians in the Persian Empire, outside Rome’s borders. In 424 it declared that it did not answer to the bishops of the Roman Empire. In 431 the bishops of the Roman Empire condemned the teacher Nestorius. He taught that Mary should not be called the mother of God. The Church of the East refused to condemn him."
+    now: "Its missionaries reached India and China in the Middle Ages. Its largest direct heir is the Assyrian Church of the East, which prays in Syriac, a language close to the one Jesus spoke."
+    size: "About 400,000 in the Assyrian Church, from Iraq to the United States and Australia."
+    cites: ["wikipedia|Church of the East", "wikipedia|Assyrian Church of the East"]
+
+  - id: oriental-orthodox
+    name: "Oriental Orthodox churches"
+    faith: christian
+    parent: early-christians
+    side: above
+    from: 451
+    when: "From 451 to today"
+    split: "In 451 a meeting of bishops at Chalcedon, now part of Istanbul, declared that Jesus has two natures, one of God and one of a human being. Many Christians in Egypt, Syria and Armenia said that in him the two are united in one nature. The two sides began to talk again in the 1900s, but are still separate."
+    now: "These are the Coptic church in Egypt, and the Ethiopian, Eritrean, Armenian, Syriac and Indian churches. “Oriental” is an old word for “eastern.” They are not the same as the Eastern Orthodox churches."
+    size: "About 72 million people."
+    cites: ["wikipedia|Oriental Orthodox Churches", "wikipedia|Council of Chalcedon"]
+
+  - id: imperial-church
+    name: "The church of the Roman Empire"
+    short: "Church of the Roman Empire"
+    faith: christian
+    parent: early-christians
+    side: below
+    from: 451
+    to: 1054
+    when: "451 to about 1054"
+    split: "These are the churches that accepted the decision of 451. The two chief cities were Rome in the west, where people prayed in Latin, and Constantinople in the east, where they prayed in Greek."
+    now: "The two halves slowly grew apart, and became the Catholic Church and the Eastern Orthodox Church."
+    cites: ["wikipedia|East–West Schism", "wikipedia|Council of Chalcedon"]
+
+  - id: eastern-orthodox
+    name: "Eastern Orthodox Church"
+    faith: christian
+    parent: imperial-church
+    side: above
+    slow: true
+    from: 1054
+    about: true
+    when: "Separate from Rome since about 1054"
+    split: "The pope, the bishop of Rome, claimed to rule over all the churches. The eastern bishops honored him as the first among equals, and no more. The west had also added words to the shared statement of faith. In 1054 leaders of each side cut off the other. The break became lasting over the next centuries. Each side says that it is the church that Jesus founded."
+    now: "It is a family of churches, such as the Greek, Russian and Serbian, with no single head. Paintings of Jesus and the saints, called icons, are part of its worship. Married men can become priests."
+    size: "About 220 million people, most of them in Eastern Europe."
+    cites: ["wikipedia|Eastern Orthodox Church", "wikipedia|East–West Schism", "wikipedia|Clerical marriage"]
+
+  - id: catholic
+    name: "Catholic Church"
+    faith: christian
+    parent: imperial-church
+    side: below
+    slow: true
+    from: 1054
+    about: true
+    when: "Separate from the eastern churches since about 1054"
+    split: "Catholics believe that Jesus put his disciple Peter in charge, and that each pope takes Peter’s place. So in their view the eastern bishops should have accepted the pope. In 1965 the pope and the head bishop in Constantinople took back the judgments of 1054, but the two churches are still separate."
+    now: "The pope in Rome leads the whole church. Catholics hold that the Bible and the church’s own teaching together show what God wants."
+    size: "About 1.3 to 1.4 billion people. It is the largest Christian church."
+    cites: ["wikipedia|Catholic Church", "wikipedia|East–West Schism"]
+    links: [{ label: "Peter and the popes", href: /followers#peter }]
+
+  - id: lutheran
+    name: "Lutherans"
+    faith: christian
+    parent: catholic
+    side: above
+    from: 1521
+    when: "From 1517 to 1521, to today"
+    split: "In 1517 Martin Luther, a German friar, attacked the sale of indulgences. The church said that these papers could shorten a soul’s punishment after death. He taught that God saves people through faith alone, and that the Bible stands above the pope. The pope expelled him in 1521. Churches that began in this movement are called Protestant."
+    now: "Lutheran churches keep much of the old order of worship. Their pastors can marry."
+    size: "About 80 to 90 million, many of them in Germany, Scandinavia and Africa."
+    cites: ["wikipedia|Lutheranism", "wikipedia|Reformation", "wikipedia|Clerical marriage"]
+
+  - id: reformed
+    name: "Reformed and Presbyterian churches"
+    short: "Reformed churches"
+    faith: christian
+    parent: catholic
+    side: below
+    from: 1523
+    about: true
+    when: "From the 1520s to today"
+    split: "Huldrych Zwingli in Zurich, and later John Calvin in Geneva, led a second Protestant movement. They broke with Rome as Luther did. They also differed from Luther about the bread and wine of the Lord’s Supper. He said that Jesus’ body is truly in them, and Zwingli saw them as signs."
+    now: "Worship is simple, and centers on the reading and teaching of the Bible. Presbyterian churches are led by elected elders."
+    cites: ["wikipedia|Reformed Christianity"]
+
+  - id: anabaptist
+    name: "Mennonites and Amish"
+    faith: christian
+    parent: reformed
+    side: below
+    from: 1525
+    when: "From 1525 to today"
+    split: "Some of Zwingli’s followers in Zurich thought that he did not go far enough. They baptized adults only, because a baby cannot choose to believe. Catholics and Protestants both persecuted them. Their opponents called them Anabaptists, “those who baptize again.”"
+    now: "Many of them refuse to fight in wars. The Amish live apart, and accept only some modern machines."
+    cites: ["wikipedia|Anabaptism", "wikipedia|Mennonites"]
+
+  - id: anglican
+    name: "Anglicans"
+    faith: christian
+    parent: catholic
+    side: above
+    from: 1534
+    when: "From 1534 to today"
+    split: "The pope would not end the marriage of King Henry VIII of England. In 1534 Parliament made the king the head of the English church in place of the pope. Under his children the church took up many Protestant ideas and kept its bishops."
+    now: "It holds both Catholic and Protestant ways of worship. In the United States its members are called Episcopalians."
+    size: "About 110 million people, many of them in Africa."
+    cites: ["wikipedia|Anglicanism", "wikipedia|Reformation"]
+
+  - id: baptist
+    name: "Baptists"
+    faith: christian
+    parent: anglican
+    side: above
+    from: 1609
+    when: "From 1609 to today"
+    split: "A group of English Christians who had left the Church of England fled to Amsterdam. They decided that only people who believe should be baptized, and founded their own church in 1609."
+    now: "People are baptized by going fully under water. Each local church governs itself."
+    cites: ["wikipedia|Baptists"]
+
+  - id: methodist
+    name: "Methodists"
+    faith: christian
+    parent: anglican
+    side: above
+    slow: true
+    from: 1784
+    about: true
+    when: "From the 1700s to today"
+    split: "John Wesley, a priest of the Church of England, preached outdoors and set up small groups to pray and study. He did not want a new church. In 1784 he ordained preachers for America himself, and after his death Methodists became a separate church."
+    now: "Methodists stress that faith must show in how a person lives."
+    size: "About 50 million people."
+    cites: ["wikipedia|Methodism"]
+
+  - id: pentecostal
+    name: "Pentecostals"
+    faith: christian
+    parent: methodist
+    side: above
+    slow: true
+    from: 1901
+    when: "From 1901 to today"
+    split: "The movement began in the United States among churches that had come out of Methodism. Charles Parham, a preacher in Kansas, taught that people filled with the Holy Spirit speak in unknown languages, as the disciples of Jesus do in the Book of Acts. William Seymour, whose parents had been freed from slavery, led the meetings in Los Angeles that spread it around the world."
+    now: "Worship is lively, with healing and speaking in tongues. There are many separate churches."
+    size: "About 280 million people. Related groups inside other churches add several hundred million more."
+    cites: ["wikipedia|Pentecostalism", "wikipedia|William J. Seymour", "acts|Acts 2:1-13"]
+
+  - id: latter-day-saints
+    name: "Latter-day Saints (Mormons)"
+    short: "Latter-day Saints"
+    faith: christian
+    from: 1830
+    when: "From 1830 to today"
+    split: "Joseph Smith founded this church in New York State. He said that the true church had been lost and that God restored it through him. So it does not see itself as a branch of any other church, and we draw no line. Many other churches do not accept it as Christian. Its members say that they are."
+    now: "Besides the Bible they read the Book of Mormon, which Smith said he translated from gold plates."
+    size: "More than 17 million, by the church’s own count."
+    cites: ["wikipedia|The Church of Jesus Christ of Latter-day Saints", "doctrine-and-covenants|Section 89"]
+
+  - id: adventist
+    name: "Seventh-day Adventists"
+    faith: christian
+    from: 1863
+    when: "From 1863 to today"
+    split: "William Miller, an American Baptist preacher, worked out that Jesus would return in 1844. When that did not happen, some of his followers studied the Bible again and came to keep the Sabbath on Saturday. They came from several churches, so we draw no line to one."
+    now: "They rest on Saturday, and expect Jesus to return soon. Many do not eat meat, and the church forbids pork."
+    size: "More than 24 million baptized members."
+    cites: ["wikipedia|Seventh-day Adventist Church", "wikipedia|Millerism"]
+    links: [{ label: "Food and drink", href: /customs/food }]
+
+  - id: jehovahs-witnesses
+    name: "Jehovah’s Witnesses"
+    faith: christian
+    from: 1870
+    about: true
+    when: "From the 1870s to today. The name dates from 1931."
+    split: "They began as a Bible study group led by Charles Taze Russell in Pittsburgh. He rejected the belief that God is Father, Son and Holy Spirit in one. The group did not come out of one church, so we draw no line."
+    now: "They use the name Jehovah for God, go from door to door to teach, and refuse to serve in armies or to accept blood."
+    size: "About 9 million people."
+    cites: ["wikipedia|Jehovah's Witnesses"]
+
+  - id: first-muslims
+    name: "The first Muslims"
+    faith: islamic
+    from: 610
+    to: 661
+    when: "610 to 661"
+    split: "Islam began in Arabia, when Muhammad started to preach that there is one God. The Qur’an honors Abraham, Moses and Jesus, and Muslims believe that all of them taught the same religion. Muhammad met Jews and Christians, but Islam did not split off from their communities, so we draw no line."
+    now: "Muhammad died in 632, and Muslims disagreed about who should lead. The fourth leader was Ali, his cousin and son-in-law. A civil war broke out while Ali ruled, and he was killed in 661."
+    cites: ["wikipedia|Succession to Muhammad", "wikipedia|Islamic schools and branches"]
+    links: [{ label: "Muhammad’s companions", href: /companions }, { label: "The story: Muhammad’s call", href: /stories/muhammads-call }]
+
+  - id: shia
+    name: "Shia Muslims"
+    faith: islamic
+    parent: first-muslims
+    side: above
+    slow: true
+    from: 661
+    about: true
+    to: 765
+    when: "From the 600s. Today they are in several branches."
+    split: "Shia Muslims believe that Muhammad chose Ali to follow him, and that the right leaders, called imams, come from Muhammad’s family. In 680 the army of the ruling caliph killed Ali’s son Husayn at Karbala in Iraq. This made the split much deeper."
+    now: "All Shia mourn for Husayn. They later divided over which of Ali’s descendants was the imam. The three main branches today are the Twelvers, the Ismailis and the Zaydis."
+    size: "About 10 to 13 percent of Muslims."
+    cites: ["wikipedia|Shia Islam", "wikipedia|Battle of Karbala"]
+    links: [{ label: "Who should lead after Muhammad?", href: /companions#lead }, { label: "Ashura", href: /holidays/ashura }]
+
+  - id: sunni
+    name: "Sunni Muslims"
+    faith: islamic
+    parent: first-muslims
+    side: below
+    slow: true
+    from: 661
+    about: true
+    when: "From the 600s to today"
+    split: "Sunni Muslims believe that Muhammad did not name anyone to follow him, and that his companions rightly chose Abu Bakr. The name comes from sunna, Muhammad’s example. It came into use as a name for the group only later."
+    now: "Sunnis follow the Qur’an and the reports of what Muhammad said and did. They have four schools of law, the Hanafi, Maliki, Shafi’i and Hanbali. These accept one another, so we do not draw them as branches."
+    size: "About 85 to 90 percent of Muslims."
+    cites: ["wikipedia|Sunni Islam", "wikipedia|Madhhab"]
+    links: [{ label: "Who should lead after Muhammad?", href: /companions#lead }, { label: "Food and drink", href: /customs/food }]
+
+  - id: ibadi
+    name: "Ibadi Muslims"
+    faith: islamic
+    parent: first-muslims
+    side: below
+    slow: true
+    from: 657
+    about: true
+    when: "From the late 600s to today"
+    split: "In 657 some of Ali’s own men left him, because he agreed to let judges settle the war. They said that only God can judge. They are called the Kharijites, “those who went out,” and some of them fought all other Muslims. The Ibadis go back to a peaceful group from that time. They reject the name Kharijite."
+    now: "They hold that any good Muslim can lead, whatever family he comes from. Almost half the people of Oman are Ibadi, and there are small groups in North and East Africa."
+    size: "About 3 million people."
+    cites: ["wikipedia|Ibadism", "wikipedia|Kharijites"]
+
+  - id: zaydi
+    name: "Zaydis"
+    faith: islamic
+    parent: shia
+    side: above
+    from: 740
+    when: "From 740 to today"
+    split: "Zayd, a grandson of Husayn, led a revolt against the caliph in 740 and was killed. Most early Shia had followed his brother instead. Zayd’s followers count him as an imam. They have taught that people should rise up against an unjust ruler."
+    now: "Of all the Shia they are the closest to Sunni Muslims in law."
+    size: "Most live in the north of Yemen."
+    cites: ["wikipedia|Zaydism", "wikipedia|Zayd ibn Ali"]
+
+  - id: ismaili
+    name: "Ismailis"
+    faith: islamic
+    parent: shia
+    side: above
+    from: 765
+    when: "From 765 to today"
+    split: "The sixth imam, Ja’far al-Sadiq, died in 765. Ismailis hold that the next imam was his older son Isma’il, or Isma’il’s son. Isma’il died before his father."
+    now: "They look for a hidden meaning in the Qur’an as well as the plain one. The largest group follows the Aga Khan, whom they see as the living imam."
+    cites: ["wikipedia|Ismailism"]
+    links: [{ label: "The Aga Khans on the timeline", href: /timeline#rahim-aga-khan }]
+
+  - id: twelver
+    name: "Twelvers"
+    faith: islamic
+    parent: shia
+    side: below
+    from: 765
+    when: "From 765 to today"
+    split: "Twelvers hold that Ja’far’s younger son Musa was the next imam. They count twelve imams in all. They believe that the last one did not die. God has hidden him since the 800s, and he will return to bring justice."
+    now: "Until he returns, learned teachers guide the community. The most respected of them have the title ayatollah."
+    size: "About 170 to 220 million people. They are most of the people of Iran, Iraq and Azerbaijan."
+    cites: ["wikipedia|Twelver Shi'ism", "wikipedia|Muhammad al-Mahdi"]
+
+  - id: ahmadi
+    name: "Ahmadi Muslims"
+    faith: islamic
+    parent: sunni
+    side: below
+    from: 1889
+    when: "From 1889 to today"
+    split: "Mirza Ghulam Ahmad, a Muslim teacher in India, said that he was the leader whom Muslims expect at the end of time. His followers call him a prophet who came after Muhammad, below him and without a new law. Most other Muslims believe that no prophet can come after Muhammad, and do not accept Ahmadis as Muslims. Ahmadis say that they are."
+    now: "They are led by a caliph of their own. They have been persecuted in several countries."
+    size: "About 15 to 20 million, by one estimate."
+    cites: ["wikipedia|Ahmadiyya"]
+
+  - id: druze
+    name: "Druze"
+    faith: beside
+    parent: ismaili
+    side: above
+    from: 1017
+    about: true
+    when: "From about 1017 to today"
+    split: "The Druze faith began among Ismaili Muslims in Cairo in the early 1000s, and became a religion of its own. Its members do not see themselves as Muslims. They have taken no new members since the 1040s."
+    now: "Druze believe in one God, and that after death a soul is born again in a new person. They keep many of their teachings secret, even from some of their own members."
+    size: "Between 800,000 and a million, mostly in Lebanon, Syria and Israel."
+    cites: ["wikipedia|Druze"]
+
+  - id: bahai
+    name: "Baha’i Faith"
+    faith: beside
+    parent: twelver
+    side: below
+    from: 1863
+    when: "From 1844 and 1863 to today"
+    split: "In 1844 a merchant in Iran, called the Bab, said that he brought a new message from God. He was put to death in 1850. In 1863 one of his followers, Baha’u’llah, said that he was the messenger whom the Bab had promised. It is a religion of its own, and not a branch of Islam."
+    now: "Baha’is believe that God sent the founders of all the great religions, one after another, and that all people are one."
+    size: "About 7 to 8 million people, in most countries of the world."
+    cites: ["wikipedia|Baháʼí Faith"]
+
+# Names that people hear beside the ones above, and that are not splits.
+others:
+  - title: "Ashkenazi and Sephardi Jews"
+    text: "These names say where a Jewish family comes from. Ashkenazi Jews come from Germany and Eastern Europe. Sephardi Jews come from Spain and Portugal, which expelled them in the 1490s. They differ in food, in tunes and in how they say Hebrew. They accept each other’s Judaism."
+    cites: ["wikipedia|Ashkenazi Jews", "wikipedia|Sephardic Jews"]
+  - title: "Haredi Jews"
+    text: "Haredi, sometimes called ultra-Orthodox, means the strictest part of Orthodox Judaism. Hasidic Jews belong to it, and so do others. There are about 2 million Haredi Jews."
+    cites: ["wikipedia|Haredi Judaism"]
+  - title: "Evangelicals"
+    text: "This is a movement in many Protestant churches, and not one church. Evangelicals stress a personal turning to Jesus, the truth of the Bible, and telling others."
+    cites: ["wikipedia|Evangelicalism"]
+  - title: "Eastern Catholics"
+    text: "These churches look like the Orthodox ones, with the same prayers and married priests. But they accept the pope, so they are part of the Catholic Church. There are 23 of them."
+    cites: ["wikipedia|Eastern Catholic Churches"]
+  - title: "Sufis"
+    text: "Sufism is a way to seek closeness to God, through prayer, poetry and teachers. Most Sufis are Sunni Muslims, and some are Shia."
+    cites: ["wikipedia|Sufism"]
+  - title: "The four Sunni schools of law"
+    text: "The Hanafi, Maliki, Shafi’i and Hanbali schools give different answers on some points, such as which seafood is allowed. Each accepts the others as good Muslims."
+    cites: ["wikipedia|Madhhab"]
+  - title: "Salafis"
+    text: "Salafis are Sunni Muslims who want to live as the first three generations of Muslims did. The movement took shape in the 1800s. They reject many later customs."
+    cites: ["wikipedia|Salafi movement"]

@@ -430,6 +430,26 @@ export const Custom = z.object({
 });
 export type Custom = z.infer<typeof Custom>;
 
+/** One group on the chart of branches (branches.yaml). */
+export const SplitGroup = z.object({
+  id: z.string(), name: z.string(),
+  /** The name on the bar, when the full one is long. */
+  short: z.string().optional(),
+  /** `shared`: before the religions parted. `beside`: a religion of its own that grew out of one of the three. */
+  faith: z.enum(["shared", "jewish", "christian", "islamic", "beside"]),
+  parent: z.string().optional(), side: z.enum(["above", "below"]).default("below"),
+  /** It grew apart over many years. */
+  slow: z.boolean().default(false),
+  from: z.number().int(), to: z.number().int().optional(),
+  /** The start is an estimate. */
+  about: z.boolean().default(false),
+  when: z.string(), split: z.string(), now: z.string(), size: z.string().optional(),
+  cites: Cites, links: z.array(z.object({ label: z.string(), href: z.string().startsWith("/") })).default([]),
+});
+export type SplitGroup = z.infer<typeof SplitGroup>;
+export const Branches = z.object({ groups: z.array(SplitGroup).min(1), others: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).default([]) });
+export type Branches = z.infer<typeof Branches>;
+
 const Year = z.number().int();
 /** Dates a chart bar can carry. `about` names the ends that are estimates. */
 const span = {
@@ -561,6 +581,7 @@ export interface Torah {
   sundays?: { source: string; link: string; list: Sunday[] };
   cycles?: Cycle[];
   customs?: Custom[];
+  branches?: Branches;
   stories: TorahStory[];
   /** What came after: Joshua to 70 CE. */
   later: LaterPeriod[];

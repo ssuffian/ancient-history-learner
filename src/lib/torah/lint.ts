@@ -288,7 +288,7 @@ export function lintTorah(t: Torah, kb: KnowledgeBase): LintIssue[] {
   for (const s of t.stories) if (s.status === "ready") need(new Set(t.questions.map((q) => q.id)), s.partOf?.question, `story "${s.id}" bigger question`);
   for (const c of t.customs ?? []) {
     for (const s of c.steps) if (s.more && !partOf(t.stories, s.more)) err(`custom "${c.id}" step "${s.title}" leads to a part that "${s.more.story}" does not have`);
-    for (const x of c.cards) if (!t.cards?.some((k) => k.term === x)) err(`custom "${c.id}" names a card that does not exist: ${x}`);
+    for (const x of c.cards) if (!t.cards?.some((k) => k.term === x) && !t.glossary.some((w) => w.term === x) && !t.traditions?.some((k) => k.name === x)) err(`custom "${c.id}" names a card that does not exist: ${x}`);
   }
   for (const g of t.branches?.groups ?? []) need(new Set(t.branches!.groups.map((x) => x.id)), g.parent, `branch "${g.id}" parent`);
   for (const q of t.questions) {

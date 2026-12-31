@@ -86,7 +86,8 @@ describe("Hebrew words", () => {
   });
 });
 
-describe("where a glossary word leads", () => {
+// Builds every entry from all the content: over a second alone, and much more on a busy computer.
+describe("where a glossary word leads", { timeout: 20_000 }, () => {
   const words = async () => withPages(data.torah.glossary, buildEntries(data.torah, data.kb, await getGraph()));
 
   it("goes on to the page about it", async () => {

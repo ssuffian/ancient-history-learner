@@ -13,6 +13,7 @@ export function SiteFooter() {
           <Link href="/how-sure" className={link}>How sure we are</Link>
           <Link href="/tellers" className={link}>Who tells the stories</Link>
         </nav>
+        <p className="max-w-3xl basis-full text-sm leading-relaxed">Most of the text on this site was written by AI. It simplifies, and it can contain mistakes. Follow the links to the sources to check what it says.</p>
       </div>
     </footer>
   );

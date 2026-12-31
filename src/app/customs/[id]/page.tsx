@@ -6,6 +6,7 @@ import { Cites } from "@/components/torah/Cites";
 import { Positions } from "@/components/torah/Positions";
 import { SideBySide } from "@/components/torah/SideBySide";
 import { Steps } from "@/components/torah/Steps";
+import { Simplified } from "@/components/torah/Simplified";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { Words } from "@/components/torah/Words";
 import { loadTorah } from "@/lib/torah/load";
@@ -48,6 +49,7 @@ export default async function CustomPage({ params }: Props) {
   if (!c) notFound();
   return (
     <TorahPage title={c.title} intro={c.short} filter={false} save={{ kind: "Rules and customs", text: [c.short, ...c.rows.map((r) => `${r.ask} ${FAITH_PEOPLE.map((f) => `${f.label}: ${r[f.id].answer.replace(/[.?!]$/, "")}.`).join(" ")}`)].join("\n\n"), sources: citeNames(c.rows.flatMap((r) => FAITH_PEOPLE.flatMap((f) => r[f.id].cites)), sources) }}>
+      <Simplified where="under each answer" />
       <Part id="compare" title="The three compared"><SideBySide rows={c.rows} sources={sources} /></Part>
       {c.shared.length > 0 && (
         <Part id="shared" title="What they share">

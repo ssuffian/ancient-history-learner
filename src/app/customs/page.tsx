@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Simplified } from "@/components/torah/Simplified";
 import { TorahPage } from "@/components/torah/TorahPage";
 import { VoiceMark } from "@/components/torah/VoiceMark";
 import { loadTorah } from "@/lib/torah/load";
@@ -11,6 +12,7 @@ export default async function CustomsPage() {
   const { customs = [] } = await loadTorah();
   return (
     <TorahPage title="Rules and customs" intro="What Jews, Christians and Muslims do, side by side. Each page also tells where the rules come from, and where people of the same religion disagree." filter={false}>
+      <Simplified where="on each page" />
       <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">
         {customs.map((c) => (
           <li key={c.id} className="space-y-4 py-6">

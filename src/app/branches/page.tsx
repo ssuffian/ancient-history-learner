@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BranchChart } from "@/components/torah/BranchChart";
 import { Cites } from "@/components/torah/Cites";
+import { Simplified } from "@/components/torah/Simplified";
 import { SplitText } from "@/components/torah/SplitText";
 import { TeachersPage } from "@/components/torah/TeachersPage";
 import { Words } from "@/components/torah/Words";
@@ -23,10 +24,7 @@ export default async function BranchesPage() {
   const list = rows(groups);
   return (
     <TeachersPage on="/branches" title="Branches" intro="How Judaism, Christianity and Islam divided into the groups of today. Judaism and Christianity both grew out of the Judaism of the Second Temple. Islam began later, in Arabia.">
-      <aside aria-label="About this page" className="max-w-2xl space-y-2 rounded-sm border-l-4 border-[var(--bronze)] bg-[color-mix(in_srgb,var(--bronze)_10%,var(--background))] px-4 py-3">
-        <p className="leading-relaxed"><strong className="font-semibold">This page is a simplification, and most of it was summarized by AI.</strong> It makes generalizations and assumptions. A few sentences cannot describe what millions of people believe, and members of a group may describe it differently.</p>
-        <p className="leading-relaxed">The AI worked mostly from Wikipedia, and it can make mistakes. Follow the links under each group to check what it says.</p>
-      </aside>
+      <Simplified where="under each group" />
       <p className="max-w-2xl leading-relaxed">Each bar is a group, and time runs from left to right. A line leads from each group to the one it came out of. Tap a bar to read what the split was about, and what the group is like today.</p>
       <BranchChart groups={groups} sources={sources} thisYear={new Date().getFullYear()} />
 

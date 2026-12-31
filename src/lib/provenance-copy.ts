@@ -24,9 +24,9 @@ export const FULL_KEY_LABEL = "What the labels mean →";
  */
 export const PROVENANCE_COPY: Record<ProvenanceValue, string> = {
   biblical:
-    "The Bible says so. The statement comes from the text itself.",
+    "The Jewish or Christian Bible says so. The statement comes from the text itself.",
   "extra-biblical":
-    "An old text outside the Bible says so.",
+    "An old text outside the scriptures says so.",
   archaeology:
     "Something dug up or still standing shows it: a building, an object or an inscription.",
   scholarly:

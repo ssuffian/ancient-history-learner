@@ -55,7 +55,7 @@ export default async function PlacesPage() {
         <h2 id="how" className={`${H2} text-foreground`}>How sure is this map?</h2>
         <p>Not very, in places. The ancient world had few border lines. A king claimed land that he could not always control, and several peoples often shared one place. So the colors here lie on top of each other.</p>
         <p>Before about 700 BCE the borders move in steps of 50 to 100 years, so a change may show a little early or late. We changed the dates or borders of Israel, Judah, the Philistines, the Hyksos and Alexander’s empire where the collection did not fit the known history.</p>
-        <p>The kingdom of David and Solomon is drawn large, as the Bible describes it. Many archaeologists think that it was much smaller.</p>
+        <p>The kingdom of David and Solomon is drawn large, as the Hebrew Bible describes it. Many archaeologists think that it was much smaller.</p>
         <p>The borders of the kingdoms come from Cliopatria, an open collection made by historians, used under its <a className={link} href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> license. We simplified the lines, joined some kingdoms under one name, and left out many that are far from these stories. The peoples are our own drawings. The idea comes from <a className={link} href="https://native-land.ca">Native Land</a>, a map of Indigenous peoples around the world.</p>
         <Cites cites={[{ sourceId: "cliopatria-2025" }]} sources={sources} />
       </section>

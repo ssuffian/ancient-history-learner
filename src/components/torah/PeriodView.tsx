@@ -6,9 +6,9 @@ import { years, type Period } from "@/lib/torah/line";
 import { NearEastMap } from "./NearEastMap";
 
 const DATES: Record<string, string> = {
-  traditional: "These dates follow tradition. Nothing outside the Bible fixes them.",
+  traditional: "These dates follow tradition. Nothing outside the scriptures fixes them.",
   debated: "Scholars disagree about these dates.",
-  anchored: "Records from outside the Bible fix these dates.",
+  anchored: "Records from outside the scriptures fix these dates.",
 };
 const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
   <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>

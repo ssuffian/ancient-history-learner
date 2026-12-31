@@ -305,7 +305,7 @@ export function TimelineChart({ data }: { data: ChartData }) {
           <div className="relative" style={{ width: plan.width, height }}>
             {/* The two counts */}
             <div className={cn("absolute inset-y-0 left-0", PAPER)} style={{ width: seamX }}>
-              <p className="sticky left-0 inline-block px-3 pt-2 text-sm font-semibold">Years from Adam, by the Bible’s own numbers</p>
+              <p className="sticky left-0 inline-block px-3 pt-2 text-sm font-semibold">Years from Adam, by the Hebrew Bible’s own numbers</p>
             </div>
             <div className="absolute inset-y-0" style={{ left: historyX, right: 0 }}>
               <p className="sticky left-0 inline-block px-3 pt-2 text-sm font-semibold">Years BCE and CE, by historians</p>

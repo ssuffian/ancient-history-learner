@@ -69,7 +69,7 @@ export function storyTimes(torah: Torah, kb: KnowledgeBase): StoryTimeGroup[] {
     const early = set.from !== undefined && ["beginnings", "family", "egypt", "wilderness"].includes(c.when!.group);
     return {
       id: c.id, title: c.term, line: c.text, cites: c.cites, setLabel: counted ? `${set.label} (${years(set.from!, set.to!)})` : set.label, setCites: set.cites,
-      setText: early ? `By the traditional Jewish count from Adam, that is ${years(set.from!, set.to!)}. Nothing outside the Bible dates this story.` : undefined,
+      setText: early ? `By the traditional Jewish count from Adam, that is ${years(set.from!, set.to!)}. Nothing outside the scriptures dates this story.` : undefined,
       set: set.from === undefined ? [] : [{ from: set.from, to: set.to!, label: set.label, guess: set.guess, cites: [] }],
       wroteLabel: b.label, wrote: { from: b.from, to: b.to, label: b.name, guess: true, text: b.text, cites: b.cites }, wroteMore: [],
       kept: kept(c.term),

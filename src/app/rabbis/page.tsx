@@ -14,7 +14,7 @@ export default async function RabbisPage() {
       <div className="max-w-2xl space-y-3 leading-relaxed">
         <p>The words above each name say what links that person to the one before. Tap a name to read more.</p>
         <ul aria-label="Key" className="space-y-2 text-sm">
-          <li className="flex items-center gap-3"><span aria-hidden className="ml-4 h-7 w-5 shrink-0 border-l-2 border-[var(--voice-jewish)]" />The Bible or the rabbis’ writings name both the teacher and the student.</li>
+          <li className="flex items-center gap-3"><span aria-hidden className="ml-4 h-7 w-5 shrink-0 border-l-2 border-[var(--voice-jewish)]" />The Hebrew Bible or the rabbis’ writings name both the teacher and the student.</li>
           <li className="flex items-center gap-3"><span aria-hidden className="ml-4 h-7 w-5 shrink-0 border-l-2 border-dashed border-[var(--voice-jewish)]" />A jump in the chain: it passes over many years, or people with no names.</li>
         </ul>
       </div>

@@ -67,6 +67,7 @@ export default async function CustomPage({ params }: Props) {
       <Part id="differ" title="Where people of the same religion differ" note="The answers above are the usual rule. Not everyone follows it."><Positions items={people(c.differ)} sources={sources} all /></Part>
       <Part id="history" title="Where the rules come from"><Steps of={c.title} items={c.steps} stories={torah.stories} sources={sources} /></Part>
       <Part id="why" title="Why these rules?" note="Reasons that people have given."><Positions items={people(c.why)} sources={sources} all /></Part>
+      {c.links.length > 0 && <Part id="more" title="Read more">{c.links.map((l) => <p key={l.href}><Link href={l.href} className="text-lapis underline underline-offset-2">{l.label}</Link></p>)}</Part>}
       <p className="border-t border-[var(--limestone-line)] pt-6 text-sm"><Link href="/customs" className="text-lapis underline underline-offset-2">All rules and customs</Link></p>
     </TorahPage>
   );

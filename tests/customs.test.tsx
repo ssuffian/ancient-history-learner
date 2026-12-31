@@ -2,6 +2,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen, within } from "@testing-library/react";
 import CustomPage from "@/app/customs/[id]/page";
+import HolidayPage from "@/app/holidays/[id]/page";
 import CustomsPage from "@/app/customs/page";
 import { getEntries } from "@/lib/find/build";
 import { loadTorah } from "@/lib/torah/load";
@@ -38,6 +39,13 @@ describe("rules and customs", { timeout: 20_000 }, () => {
       const n = c.short.split(/\s+/).length;
       expect(n >= 25 && n <= 80, `${c.id}: ${n} words`).toBe(true);
     }
+  });
+  it("leads from the weekly holy day to the page of the Sabbath, and back", async () => {
+    await open("holy-day");
+    expect(screen.getByRole("link", { name: /The Jewish Sabbath/ }).getAttribute("href")).toBe("/holidays/shabbat");
+    cleanup();
+    render(await HolidayPage({ params: Promise.resolve({ id: "shabbat" }) }));
+    expect(screen.getByRole("link", { name: "The weekly holy day" }).getAttribute("href")).toBe("/customs/holy-day");
   });
   it("is found from the cards for kosher and halal", async () => {
     const entries = await getEntries();

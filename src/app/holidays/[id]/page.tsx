@@ -51,6 +51,7 @@ export default async function HolidayPage({ params }: Props) {
     const later = kb.stories.get(s)!.story;
     return { title: later.title, line: later.hook, href: `/stories/${s}` };
   });
+  const compared = (torah.customs ?? []).filter((c) => c.links.some((l) => l.href === `/holidays/${id}`));
   const portions = h.portions.map((p) => torah.portions.find((x) => x.id === p)!);
   const questions = torah.questions.filter((q) => h.questions.includes(q.id));
   const alike = torah.holidays.filter((x) => x.faith === h.faith);
@@ -161,6 +162,7 @@ export default async function HolidayPage({ params }: Props) {
             {stories.length > 0 && <Row label="Stories">{stories.map((s) => <span key={s.href} className="w-full"><Link href={s.href} className={`${LINK} font-medium`}>{s.title}</Link>{s.line && `. ${s.line}`}</span>)}</Row>}
             {customs.length > 0 && <Row label="Customs">{customs.map((t) => <span key={t.id} className="w-full"><span className="font-medium">{t.name}</span>. {t.text}</span>)}</Row>}
             {questions.length > 0 && <Row label="Open questions">{questions.map((q) => <Link key={q.id} href={`/questions/${q.id}`} className={LINK}>{q.question}</Link>)}</Row>}
+            {compared.length > 0 && <Row label="Three religions compared">{compared.map((c) => <Link key={c.id} href={`/customs/${c.id}`} className={LINK}>{c.title}</Link>)}</Row>}
             {portions.length > 0 && <Row label="Weekly portions">{portions.map((p) => <Link key={p.id} href={`/calendar/${p.id}`} className={LINK}>{p.name}</Link>)}</Row>}
           </dl>
         </section>

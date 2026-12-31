@@ -184,7 +184,7 @@ const SHORT: Record<string, string> = {
   protevangelium: "Protevangelium of James", "assyrian-records": "Records of the kings of Assyria,",
   "marduk-prophecy": "Marduk Prophecy", "hittite-prayers": "Hittite tablets,", "kiriath-jearim-2025": "Report of the dig at Kiriath-jearim",
   "augustine-psalms": "Augustine, on", "merneptah-karnak": "Merneptah’s Karnak inscription", "medinet-habu": "Temple of Ramesses III", "ekron-inscription": "Ekron inscription", "exum-michal": "Exum, on Michal",
-  odyssey: "Odyssey", "gilgamesh-netherworld": "Gilgamesh, Enkidu and the Netherworld,", "ben-sira": "Ben Sira", "justin-trypho": "Justin, Dialogue with Trypho", "tertullian-soul": "Tertullian, On the Soul",
+  odyssey: "Odyssey", "gilgamesh-netherworld": "Gilgamesh, Enkidu and the Netherworld,", "ben-sira": "Ben Sira", "justin-trypho": "Justin, Dialogue with Trypho", "justin-apology": "Justin, First Apology", "tertullian-soul": "Tertullian, On the Soul",
   "belly-myther": "The “Belly-Myther” of Endor,", "leviticus-rabbah": "Leviticus Rabbah", semachot: "Tractate Semachot", "shulchan-arukh": "Shulchan Arukh,",
   "hoffner-1967": "Hoffner, on the word “ob”", "rowe-1927": "Rowe’s report on Beth-shan, 1927", "mazar-2012": "Mazar, on the wall of Beth-shan",
   herodotus: "Herodotus, Histories", "byron-sennacherib": "Byron, The Destruction of Sennacherib,", "siloam-inscription": "Siloam inscription,", "lachish-reliefs": "Lachish carvings,", "cyrus-cylinder": "Cyrus Cylinder,",

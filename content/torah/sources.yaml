@@ -443,6 +443,8 @@ about:
     about: "A poem in Sumerian, the oldest written language of Iraq, from copies of about 1800 BCE. King Gilgamesh speaks with the ghost of his friend."
   "ben-sira":
     about: "A book of advice by a Jewish teacher in Jerusalem, from about 180 BCE. It is in Catholic and Orthodox Bibles, but not in the Jewish one."
+  "justin-apology":
+    about: "A Christian teacher in Rome explains to the emperor what Christians believe and what they do. About 155 CE."
   "justin-trypho":
     about: "A Christian teacher in Rome writes out a long argument with a Jew named Trypho. About 155 to 160 CE."
   "tertullian-soul":
@@ -8553,6 +8555,66 @@ passages:
   "wikipedia|Unitarian Universalism":
     note: "Tells how the Unitarians and the Universalists joined in 1961, and says that members share no single creed."
     link: "https://en.wikipedia.org/wiki/Unitarian_Universalism"
+  "wikipedia|Friday prayer":
+    note: "Describes the sermon and the prayer, says who is excused, and sets out how the schools of law differ on whether it is a duty."
+    link: "https://en.wikipedia.org/wiki/Friday_prayer"
+  "wikipedia|Friday":
+    note: "Gives the names of the day in many languages, among them the Arabic name, which comes from a word for gathering."
+    link: "https://en.wikipedia.org/wiki/Friday"
+  "wikipedia|Sabbath in Christianity":
+    note: "Tells how Christians came to keep Sunday, quotes Constantine’s order of 321, and describes the Puritans, the Ethiopian Church and the churches that keep Saturday."
+    link: "https://en.wikipedia.org/wiki/Sabbath_in_Christianity"
+  "wikipedia|Sabbath":
+    note: "Sets out the ideas about a link with the special days of Babylon, and says that the origin is debated."
+    link: "https://en.wikipedia.org/wiki/Sabbath"
+  "wikipedia|Havdalah":
+    note: "Describes the ceremony with wine, spices and a candle that ends the Sabbath."
+    link: "https://en.wikipedia.org/wiki/Havdalah"
+  "wikipedia|Driving on Shabbat":
+    note: "Sets out the Orthodox and other Jewish views on driving, and says that all allow it to save a life."
+    link: "https://en.wikipedia.org/wiki/Driving_on_Shabbat"
+  "wikipedia|Workweek and weekend":
+    note: "Lists the days off in different countries, and tells of the New England mill that gave two days off in 1908."
+    link: "https://en.wikipedia.org/wiki/Workweek_and_weekend"
+  "catechism|2175":
+    note: "Says that for Christians the keeping of Sunday takes the place of the Sabbath. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P7O.HTM"
+  "catechism|2180":
+    note: "Says that Catholics must take part in Mass on Sundays, and that Mass on the evening before also counts. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P7O.HTM"
+  "catechism|2181":
+    note: "Says that Catholics must go unless they have a serious reason, such as illness or the care of infants. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P7O.HTM"
+  "catechism|2185":
+    note: "Says to avoid work that hinders worship, joy and rest on Sunday. Family needs or important service to others can excuse people. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P7O.HTM"
+  "catechism|2186":
+    note: "Speaks of Sunday as a day for good works, for the sick and the old, and for family. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P7O.HTM"
+  "bukhari|876":
+    note: "Muhammad says that God guided the Muslims to Friday, that the Jews’ day is the next day, and that the Christians’ is the day after that."
+    link: "https://sunnah.com/bukhari:876"
+  "bukhari|883":
+    note: "Muhammad tells people to wash on Friday, put on oil or perfume, go to the prayer and listen in silence to the sermon."
+    link: "https://sunnah.com/bukhari:883"
+  "bukhari|935":
+    note: "Muhammad says that there is a short time on Friday when God gives what a praying Muslim asks for."
+    link: "https://sunnah.com/bukhari:935"
+  "muslim|854":
+    note: "Muhammad calls Friday the best day. Adam was created on it, entered Paradise on it and left it on that day, and the last hour will come on a Friday."
+    link: "https://sunnah.com/muslim:854a"
+  "pew-jews-2021|Marking the Sabbath":
+    note: "Says that 20 percent of Jews in the United States often mark the Sabbath in a way that is meaningful to them, and 19 percent sometimes do."
+    link: "https://www.pewresearch.org/religion/2021/05/11/jewish-practices-and-customs/"
+  "pew-muslims-2017|Going to the mosque":
+    note: "Says that about four in ten Muslims in the United States go to a mosque at least weekly, among them 25 percent who go once a week for the Friday prayer."
+    link: "https://www.pewresearch.org/religion/2017/07/26/religious-beliefs-and-practices/"
+  "justin-apology|67":
+    edition: "Translation: Ante-Nicene Fathers, vol. 1, 1885 (public domain)."
+    link: "https://www.newadvent.org/fathers/0126.htm"
+    lines:
+      - { text: "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things. Then we all rise together and pray, and, as we before said, when our prayer is ended, bread and wine and water are brought […]" }
+      - { text: "But Sunday is the day on which we all hold our common assembly, because it is the first day on which God, having wrought a change in the darkness and matter, made the world; and Jesus Christ our Saviour on the same day rose from the dead." }
   "wikipedia|Constitution of Medina":
     note: "Sums up what scholars say of the document: that it is widely accepted as real, that one scholar saw eight papers in it but most now treat it as one, that the three best-known Jewish tribes are not named, that some early Muslim historians, al-Tabari among them, left it out, and that it has been called the world’s first constitution."
     link: "https://en.wikipedia.org/wiki/Constitution_of_Medina"

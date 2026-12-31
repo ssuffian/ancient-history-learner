@@ -427,6 +427,8 @@ export const Custom = z.object({
   differ: z.array(FaithView).min(3),
   /** Reasons that have been given for the rules. */
   why: z.array(FaithView).min(2),
+  /** Pages here that tell more. */
+  links: z.array(z.object({ label: z.string(), href: z.string().startsWith("/") })).default([]),
 });
 export type Custom = z.infer<typeof Custom>;
 

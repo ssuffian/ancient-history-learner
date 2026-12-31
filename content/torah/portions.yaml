@@ -549,7 +549,7 @@
     - { title: "Not by bread alone", text: "The desert was hard on purpose, to teach that “man doth not live by bread only.”", cites: ["deut|Deut 8:2-10"] }
     - { title: "My own power", text: "When you have houses and silver, do not say, “My power and the might of my hand hath gotten me this wealth.”", cites: ["deut|Deut 8:11-18"] }
     - { title: "What God wants", text: "Respect God, love, serve. And love the stranger, because God does.", cites: ["deut|Deut 10:12-19"] }
-  matters: "Moses worries more about comfort than about hunger. Hungry people pray. Full people forget. The blessing after meals comes from this portion."
+  matters: "Moses worries more about comfort than about hunger. He expects people who have plenty to forget God. The blessing after meals comes from this portion."
   ask: { q: "Does Israel get the land because it is good?", text: "No. Moses tells the people plainly that they have not earned the land by being good. God is giving it to them because the nations there are wicked, and because of his promise to Abraham, Isaac and Jacob. Moses even calls them stubborn. They kept these words in their own holy book.", cites: ["deut|Deut 9:4-7"] }
 - id: reeh
   name: "Re’eh"
@@ -570,7 +570,7 @@
   reading: "Deuteronomy 16:18-21:9"
   line: "Courts, kings, and limits on both."
   parts:
-    - { title: "Justice, justice", text: "“Justice, justice shalt thou follow.” No bribes, and no favorites.", cites: ["deut|Deut 16:18-20"] }
+    - { title: "Justice, justice", text: "“Justice, justice shalt thou follow.” Judges may not take bribes or favor anyone.", cites: ["deut|Deut 16:18-20"] }
     - { title: "The king", text: "He may not have too many horses, wives or too much gold. He must write out his own copy of the law and read it every day.", cites: ["deut|Deut 17:14-20"] }
     - { title: "Trees in war", text: "When you surround a city, do not cut down its fruit trees.", cites: ["deut|Deut 20:19-20"] }
   matters: "Kings elsewhere made the law. Here the king is under it. That is an unusual idea for the ancient world."

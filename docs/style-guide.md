@@ -75,6 +75,7 @@ Do not be kitschy. A heading says what the part is about, in words that make sen
 - Test it alone, in a list. If a reader cannot guess what the part says, rewrite it.
 - For a view in a debate, the heading is the answer itself: "No, it was added later".
 - The same goes for the text. End on a fact, not on a line that tries to sound deep.
+- No quips or punchy fragments, such as “So no cheeseburgers.” State the rule and where it comes from: “The Torah forbids cooking a young goat in its mother’s milk. The rabbis applied this to all meat and all milk products.”
 
 ## Leave out
 

@@ -294,6 +294,13 @@ export const Tradition = z.object({
 export type Tradition = z.infer<typeof Tradition>;
 
 export const SETTLED = ["widely agreed", "debated", "cannot be known", "a matter of faith"] as const;
+/** One step of a history. */
+export const Step = z.object({
+  when: z.string(), title: z.string(), text: z.string(), cites: Cites,
+  /** Where a story tells this step in full. */
+  more: StoryPart.optional(),
+});
+export type Step = z.infer<typeof Step>;
 export const Question = z.object({
   id: z.string(),
   question: z.string(),
@@ -302,11 +309,7 @@ export const Question = z.object({
   stories: z.array(z.string()).default([]),
   essay: z.string().optional(),
   /** What happened, in order, when the answer is a history. */
-  steps: z.array(z.object({
-    when: z.string(), title: z.string(), text: z.string(), cites: Cites,
-    /** Where a story tells this step in full. */
-    more: StoryPart.optional(),
-  })).default([]),
+  steps: z.array(Step).default([]),
   /** The long version of this answer: a whole story, or one of its debates, which then asks the question in the same words. */
   longer: z.object({ story: z.string(), debate: z.string().optional() }).optional(),
   /** Ids of questions that follow on from this one. */
@@ -404,6 +407,28 @@ export interface Sunday { date: string; reading: string; line: string }
 /** How a religion reads its scripture through the year (cycles.yaml). */
 export const Cycle = z.object({ faith: z.enum(["jewish", "christian", "islamic"]), title: z.string(), line: z.string(), text: z.string(), cites: Cites });
 export type Cycle = z.infer<typeof Cycle>;
+
+const Say = z.object({ answer: z.string(), text: z.string(), cites: Cites });
+const FaithView = z.object({ voice: z.enum(["jewish", "christian", "islamic", "scholars"]), title: z.string(), text: z.string(), cites: Cites });
+/** One topic of “Rules and customs”: what each religion does, side by side (customs.yaml). */
+export const Custom = z.object({
+  id: z.string(), title: z.string(),
+  /** What else people type to find it. */
+  also: z.array(z.string()).default([]),
+  /** Cards that lead here from the search. */
+  cards: z.array(z.string()).default([]),
+  short: z.string(),
+  /** One line for each religion, for the list of topics. */
+  lines: z.object({ jewish: z.string(), christian: z.string(), islamic: z.string() }),
+  rows: z.array(z.object({ ask: z.string(), jewish: Say, christian: Say, islamic: Say })).min(3),
+  shared: z.array(z.object({ title: z.string(), text: z.string(), cites: Cites })).default([]),
+  steps: z.array(Step).min(1),
+  /** Where the members of one religion disagree. */
+  differ: z.array(FaithView).min(3),
+  /** Reasons that have been given for the rules. */
+  why: z.array(FaithView).min(2),
+});
+export type Custom = z.infer<typeof Custom>;
 
 const Year = z.number().int();
 /** Dates a chart bar can carry. `about` names the ends that are estimates. */
@@ -535,6 +560,7 @@ export interface Torah {
   calendar: Calendar;
   sundays?: { source: string; link: string; list: Sunday[] };
   cycles?: Cycle[];
+  customs?: Custom[];
   stories: TorahStory[];
   /** What came after: Joshua to 70 CE. */
   later: LaterPeriod[];

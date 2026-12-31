@@ -887,6 +887,16 @@ about:
     about: "An encyclopedia by Catholic scholars, printed in New York from 1907 to 1912. Each article is signed. Some of its history has been revised since."
   vanderbilt-lectionary:
     about: "The list of Bible readings that many Protestant churches share, put online by the library of Vanderbilt University in Tennessee."
+  islamqa:
+    about: "A website that gathers answers by Muslim scholars to questions about daily life, sorted by school of law."
+  usccb:
+    about: "The bishops who lead the Catholic Church in the United States. Their website explains the rules of the church."
+  pew-jews-2021:
+    about: "A survey of Jews in the United States, done in 2019 and 2020 by the Pew Research Center, which studies religion and public opinion."
+  pew-muslims-2017:
+    about: "A survey of Muslims in the United States, done in 2017 by the Pew Research Center, which studies religion and public opinion."
+  doctrine-and-covenants:
+    about: "A book of scripture of the Latter-day Saints, often called Mormons. Most of it is made up of messages that Joseph Smith, who founded the church, said he received from God."
   baptist-news:
     about: "A news service in the United States run by Baptists, one of the large families of Protestant churches."
   bible-odyssey:
@@ -4691,6 +4701,75 @@ passages:
   "vanderbilt-lectionary|About the readings":
     note: "Explains the list that many Protestant churches share, and which Gospel belongs to each year."
     link: "https://lectionary.library.vanderbilt.edu/faq/"
+  "islamqa|Seafood in the four schools":
+    note: "A Muslim scholar compares the four Sunni schools of law. Two allow all sea animals, and a third allows all but eel. The Hanafi school allows only fish."
+    link: "https://islamqa.org/hanafi/albalagh/22478/sea-food-in-the-four-madhahib/"
+  "usccb|Fast and abstinence":
+    note: "Says that Catholics eat no meat on Ash Wednesday, Good Friday and the Fridays in Lent, from age 14."
+    link: "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence"
+  "pew-jews-2021|Keeping kosher":
+    note: "Gives the share of Jews in the United States who keep kosher at home: 17 percent of all, 95 percent of Orthodox, 24 percent of Conservative and 5 percent of Reform Jews."
+    link: "https://www.pewresearch.org/religion/2021/05/11/jewish-practices-and-customs/"
+  "pew-muslims-2017|Halal food":
+    note: "Says that 48 percent of Muslims in the United States call eating halal food essential to what being Muslim means to them."
+    link: "https://www.pewresearch.org/short-reads/2017/09/01/strong-religious-beliefs-are-only-one-part-of-muslim-american-identity/"
+  "doctrine-and-covenants|89:5-7":
+    note: "Part of the “Word of Wisdom,” which Latter-day Saints date to 1833. It says that wine and strong drink are not good, except wine in worship."
+    link: "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/89?lang=eng"
+  "my-jewish-learning|Kashrut and Reform Judaism":
+    note: "A statement by Reform rabbis from 1979. It quotes the Reform declaration of 1885 against the food laws, and says that each person should now study them and choose."
+    link: "https://www.myjewishlearning.com/article/kashrut-reform-judaism/"
+  "maimonides-guide|3:48":
+    note: "Maimonides argues that the foods the Torah forbids are unhealthy. Of the pig he says that its habits and its food are very dirty."
+    link: "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_3.48"
+  "bukhari|5498":
+    note: "Muhammad is asked about killing animals without a knife. He allows anything that makes the blood flow, if God’s name is said over it, except teeth and claws."
+    link: "https://sunnah.com/bukhari:5498"
+  "wikipedia|Christian dietary laws":
+    note: "Compares the food rules of the churches: Acts 15, meatless Fridays, the Adventists’ list, and the prayer said over animals in Ethiopia."
+    link: "https://en.wikipedia.org/wiki/Christian_dietary_laws"
+  "wikipedia|Biblical law in Seventh-day Adventism":
+    note: "Says that Adventists are encouraged not to eat meat that Leviticus calls unclean, such as pork and shellfish."
+    link: "https://en.wikipedia.org/wiki/Biblical_law_in_Seventh-day_Adventism"
+  "wikipedia|Seventh-day Adventist Church":
+    note: "Says that the church began in the 1860s and has told members to avoid pork, shellfish and other animals forbidden in Leviticus."
+    link: "https://en.wikipedia.org/wiki/Seventh-day_Adventist_Church"
+  "wikipedia|Ethiopian cuisine":
+    note: "Says that Ethiopian Orthodox Christians avoid pork for reasons of both culture and religion."
+    link: "https://en.wikipedia.org/wiki/Ethiopian_cuisine"
+  "wikipedia|Comparison of Islamic and Jewish dietary laws":
+    note: "Sets the two systems side by side: animals, seafood, alcohol, meat with milk, slaughter and dishes."
+    link: "https://en.wikipedia.org/wiki/Comparison_of_Islamic_and_Jewish_dietary_laws"
+  "wikipedia|Kosher wine":
+    note: "Explains why wine must be made by Jews to be kosher, and how boiled wine is treated."
+    link: "https://en.wikipedia.org/wiki/Kosher_wine"
+  "wikipedia|Christian views on alcohol":
+    note: "Follows what churches have taught about drinking, and lists those that teach members not to."
+    link: "https://en.wikipedia.org/wiki/Christian_views_on_alcohol"
+  "wikipedia|Khamr":
+    note: "Explains the Arabic word for strong drink, how the schools of Muslim law define it, and the belief that the ban came in steps."
+    link: "https://en.wikipedia.org/wiki/Khamr"
+  "wikipedia|Shechita":
+    note: "Describes how an animal is killed by Jewish law, the knife, and what makes the cut invalid."
+    link: "https://en.wikipedia.org/wiki/Shechita"
+  "wikipedia|Dhabihah":
+    note: "Describes how an animal is killed by Muslim law, the words said, and the argument about stunning."
+    link: "https://en.wikipedia.org/wiki/Dhabihah"
+  "wikipedia|Kashrut":
+    note: "Describes the Jewish food laws as they are kept today, with the soaking and salting of meat."
+    link: "https://en.wikipedia.org/wiki/Kashrut"
+  "wikipedia|Council of Jerusalem":
+    note: "Discusses the decision in Acts 15. Western churches stopped applying the rule about blood, while Greek churches kept it in their books."
+    link: "https://en.wikipedia.org/wiki/Council_of_Jerusalem"
+  "wikipedia|Fasting and abstinence in the Ethiopian Orthodox Tewahedo Church":
+    note: "Lists the fasts of the Ethiopian church. People keep about 180 days a year without meat, milk or eggs."
+    link: "https://en.wikipedia.org/wiki/Fasting_and_abstinence_in_the_Ethiopian_Orthodox_Tewahedo_Church"
+  "wikipedia|Purity and Danger":
+    note: "Sums up Mary Douglas’s book of 1966 on what people call unclean, and says that she gave up her first explanation in 2002."
+    link: "https://en.wikipedia.org/wiki/Purity_and_Danger"
+  "wikipedia|Religious restrictions on the consumption of pork":
+    note: "Describes who avoids pork, and Marvin Harris’s idea that pigs did not suit the dry Middle East."
+    link: "https://en.wikipedia.org/wiki/Religious_restrictions_on_the_consumption_of_pork"
   "baptist-news|Lectionary helps some Baptist preachers":
     note: "A report from 2007. Some Baptist pastors use a list of readings, and say why."
     link: "https://baptistnews.com/article/lectionaryhelpssomebaptistpreachersfeedtheirflocksabalanceddiet/"

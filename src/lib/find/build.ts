@@ -89,6 +89,10 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
   const cards = new Map((torah.cards ?? []).map((c) => [c.term, c]));
   for (const c of cards.values()) add({ kind: CARD_KIND[c.kind], name: c.term, also: c.also, text: c.text, rank: RANK.card, cites: c.cites, stories: storyLinks(c.stories), link: c.when && { label: "On the story timeline", href: `/timeline/stories#${c.id}` }, weight: 50 })
     .more = [...(things.get(plain(c.term))!.more ?? []), ...c.questions.map((id) => ({ label: torah.questions.find((q) => q.id === id)!.question, href: `/questions/${id}` }))];
+  for (const c of torah.customs ?? []) {
+    add({ kind: "Rules and customs", name: c.title, also: c.also, text: c.short, rank: RANK.card, cites: c.steps[0].cites, href: `/customs/${c.id}`, weight: 48 }, true);
+    for (const k of c.cards) (things.get(plain(k))!.more ??= []).push({ label: `${c.title}: three religions compared`, href: `/customs/${c.id}` });
+  }
   for (const t of torah.traditions ?? []) {
     const card = cards.get(t.story);
     const e = add({ kind: "Tradition", name: t.name, also: t.also, text: `${t.text} When: ${t.when}.`, rank: RANK.card, cites: t.cites, stories: storyLinks([t.story]), link: card && { label: `The story: ${card.term}`, href: searchLink(card.term) }, weight: 46 });

@@ -1,0 +1,46 @@
+// @vitest-environment jsdom
+import { afterEach, describe, expect, it } from "vitest";
+import { cleanup, render, screen, within } from "@testing-library/react";
+import CustomPage from "@/app/customs/[id]/page";
+import CustomsPage from "@/app/customs/page";
+import { getEntries } from "@/lib/find/build";
+import { loadTorah } from "@/lib/torah/load";
+import { setVoice } from "@/lib/torah/voice-store";
+
+afterEach(() => { cleanup(); setVoice("all"); });
+const open = async (id: string) => render(await CustomPage({ params: Promise.resolve({ id }) }));
+
+describe("rules and customs", { timeout: 20_000 }, () => {
+  it("lists each topic with a line for each religion", async () => {
+    render(await CustomsPage());
+    const food = screen.getByRole("heading", { name: "Food and drink" }).closest("li")!;
+    expect(food.querySelectorAll("dd")).toHaveLength(3);
+    expect(within(food).getByRole("link", { name: "Food and drink" }).getAttribute("href")).toBe("/customs/food");
+  });
+  it("answers every question for all three religions", async () => {
+    await open("food");
+    const rows = (await loadTorah()).customs!.find((c) => c.id === "food")!.rows;
+    for (const r of rows) {
+      const row = screen.getByRole("heading", { name: r.ask }).closest("li")!;
+      for (const who of ["Jews", "Christians", "Muslims"]) expect(within(row).getByText(who)).toBeTruthy();
+    }
+  });
+  it("hides nothing when a voice was chosen on another page", async () => {
+    setVoice("jewish");
+    await open("food");
+    expect(screen.getByRole("heading", { name: "Where Muslims differ" })).toBeTruthy();
+    expect(screen.queryByText(/Nothing here yet/)).toBeNull();
+  });
+  it("gives a source for every answer, and keeps the short answer short", async () => {
+    for (const c of (await loadTorah()).customs!) {
+      const all = [...c.rows.flatMap((r) => [r.jewish, r.christian, r.islamic]), ...c.shared, ...c.steps, ...c.differ, ...c.why];
+      expect(all.filter((x) => x.cites.length === 0)).toEqual([]);
+      const n = c.short.split(/\s+/).length;
+      expect(n >= 25 && n <= 80, `${c.id}: ${n} words`).toBe(true);
+    }
+  });
+  it("is found from the cards for kosher and halal", async () => {
+    const entries = await getEntries();
+    for (const name of ["Kosher", "Halal"]) expect(entries.find((e) => e.name === name)?.more?.map((m) => m.href)).toContain("/customs/food");
+  });
+});

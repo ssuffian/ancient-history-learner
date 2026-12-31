@@ -26,3 +26,5 @@ export const shows = (filter: Filter, voice: Voice) => filter === "all" || voice
 /** The three religions, as filters on the timelines. */
 export type Faith = Extract<Voice, "jewish" | "christian" | "islamic">;
 export const FAITHS: { id: Faith; label: string }[] = [{ id: "jewish", label: "Jewish" }, { id: "christian", label: "Christian" }, { id: "islamic", label: "Muslim" }];
+/** The people of each religion, for pages about what they do. */
+export const FAITH_PEOPLE: { id: Faith; label: string }[] = [{ id: "jewish", label: "Jews" }, { id: "christian", label: "Christians" }, { id: "islamic", label: "Muslims" }];

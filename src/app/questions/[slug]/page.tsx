@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Cites } from "@/components/torah/Cites";
 import { Positions } from "@/components/torah/Positions";
+import { Steps } from "@/components/torah/Steps";
 import { TorahPage } from "@/components/torah/TorahPage";
-import { Words } from "@/components/torah/Words";
 import { getEntries } from "@/lib/find/build";
 import { loadTorah } from "@/lib/torah/load";
 import { partOf } from "@/lib/torah/part";
@@ -36,18 +35,7 @@ export default async function QuestionPage({ params }: Props) {
       {q.steps.length > 0 && (
         <section aria-labelledby="steps" className="space-y-6">
           <h2 id="steps" className="font-display text-2xl font-semibold tracking-tight">How it happened, step by step</h2>
-          <ol className="max-w-3xl border-l-2 border-[var(--limestone-line)]">
-            {q.steps.map((s) => (
-              <li key={s.title} className="relative space-y-1.5 pb-8 pl-6 last:pb-0">
-                <span aria-hidden className="absolute -left-[7px] top-1.5 size-3 rounded-full bg-bronze" />
-                <p className="text-sm font-semibold text-foreground/75">{s.when}</p>
-                <h3 className="font-display text-lg font-semibold leading-snug">{s.title}</h3>
-                <p className="font-prose text-lg leading-relaxed"><Words text={s.text} /></p>
-                {[s.more && partOf(torah.stories, s.more)].map((m) => m && <p key={m.href}><Link href={m.href} className="font-semibold text-lapis underline underline-offset-2">Read more: {m.name}</Link></p>)}
-                <Cites cites={s.cites} sources={sources} />
-              </li>
-            ))}
-          </ol>
+          <Steps items={q.steps} stories={torah.stories} sources={sources} />
         </section>
       )}
       <section aria-labelledby="answers" className="space-y-6">

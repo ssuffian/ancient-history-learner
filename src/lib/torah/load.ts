@@ -4,7 +4,7 @@ import { cache } from "react";
 import * as yaml from "js-yaml";
 import { z } from "zod";
 import {
-  Authors, Cycle, Josephus, Sundays, Book, Calendar, Card, Holiday, LaterPeriod, Neighbor, Podcast, Portion, Question, Teller, PeopleMore, Territories, Timeline, TorahName, TorahPerson, TorahPlace, TorahStory, Tradition, Word, Work, Writing, Follower, type Torah,
+  Authors, Custom, Cycle, Josephus, Sundays, Book, Calendar, Card, Holiday, LaterPeriod, Neighbor, Podcast, Portion, Question, Teller, PeopleMore, Territories, Timeline, TorahName, TorahPerson, TorahPlace, TorahStory, Tradition, Word, Work, Writing, Follower, type Torah,
 } from "./schema";
 
 async function readList<T extends z.ZodType>(dir: string, file: string, item: T): Promise<z.output<T>[]> {
@@ -49,7 +49,7 @@ async function readSundays(dir: string) {
 
 export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
-  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, sundays] = await Promise.all([
+  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, customs, sundays] = await Promise.all([
     readStories(dir),
     readList(dir, "later.yaml", LaterPeriod),
     readList(dir, "people.yaml", TorahPerson),
@@ -78,7 +78,8 @@ export const loadTorah = cache(async (root: string = process.cwd()): Promise<Tor
     readOne(dir, "authors.yaml", Authors),
     readOne(dir, "josephus.yaml", Josephus),
     readList(dir, "cycles.yaml", Cycle),
+    readList(dir, "customs.yaml", Custom),
     readSundays(dir),
   ]);
-  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, sundays };
+  return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, customs, sundays };
 });

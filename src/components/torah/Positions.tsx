@@ -6,13 +6,15 @@ import { VoiceMark } from "./VoiceMark";
 import { Words } from "./Words";
 
 /** What each voice says, each with its sources. */
-export function Positions({ items, sources }: {
+export function Positions({ items, sources, all }: {
   items: { voice: Voice; from?: string; title: string; text: string; cites: Cite[] }[];
   sources: SourceNames;
+  /** Shows every voice, whatever is chosen in “Who’s telling it?”. */
+  all?: boolean;
 }) {
   return (
     <VoiceGroup
-      className="space-y-6"
+      className="space-y-6" all={all}
       entries={items.map((p) => ({
         key: `${p.voice}-${p.title}`, voice: p.voice,
         node: (

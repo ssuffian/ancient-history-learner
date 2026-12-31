@@ -3189,6 +3189,23 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1corinthians|1 Cor 10:25-27": {
+  "lines": [
+   {
+    "n": "10:25",
+    "text": "Whatever is sold in the butcher shop, eat, asking no question for the sake of conscience,"
+   },
+   {
+    "n": "10:26",
+    "text": "for “the earth is the Lord’s, and its fullness.”"
+   },
+   {
+    "n": "10:27",
+    "text": "But if one of those who don’t believe invites you to a meal, and you are inclined to go, eat whatever is set before you, asking no questions for the sake of conscience."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1corinthians|1 Cor 10:4-5": {
   "lines": [
    {
@@ -3254,6 +3271,19 @@
     "n": "11:24",
     "text": "When he had given thanks, he broke it, and said, “Take, eat. This is my body, which is broken for you. Do this in memory of me.”"
    },
+   {
+    "n": "11:25",
+    "text": "In the same way he also took the cup, after supper, saying, “This cup is the new covenant in my blood. Do this, as often as you drink, in memory of me.”"
+   },
+   {
+    "n": "11:26",
+    "text": "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1corinthians|1 Cor 11:25-26": {
+  "lines": [
    {
     "n": "11:25",
     "text": "In the same way he also took the cup, after supper, saying, “This cup is the new covenant in my blood. Do this, as often as you drink, in memory of me.”"
@@ -12354,6 +12384,23 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1timothy|1 Tim 4:3-5": {
+  "lines": [
+   {
+    "n": "4:3",
+    "text": "forbidding marriage and commanding to abstain from foods which God created to be received with thanksgiving by those who believe and know the truth."
+   },
+   {
+    "n": "4:4",
+    "text": "For every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving."
+   },
+   {
+    "n": "4:5",
+    "text": "For it is sanctified through the word of God and prayer."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "2-esdras|2 Esd 14:21-22": {
   "lines": [
    {
@@ -12985,6 +13032,23 @@
    {
     "n": "6:11",
     "text": "And others, that had run together into the caves near by to keep the seventh day secretly, being betrayed to Philip were all burned together, because they scrupled to defend themselves, from regard to the honor of that most solemn day."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "2-maccabees|2 Macc 6:18-20": {
+  "lines": [
+   {
+    "n": "6:18",
+    "text": "Eleazar, one of the principal scribes, a man already well stricken in years, and of a noble countenance, was compelled to open his mouth to eat swine’s flesh."
+   },
+   {
+    "n": "6:19",
+    "text": "But he, welcoming death with renown rather than life with pollution, advanced of his own accord to the instrument of torture, but first spat forth the flesh,"
+   },
+   {
+    "n": "6:20",
+    "text": "coming forward as men ought to come that are resolute to repel such things as not even for the natural love of life is it lawful to taste."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -18474,6 +18538,43 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "acts|Acts 10:9-16": {
+  "lines": [
+   {
+    "n": "10:9",
+    "text": "Now on the next day as they were on their journey, and got close to the city, Peter went up on the housetop to pray at about noon."
+   },
+   {
+    "n": "10:10",
+    "text": "He became hungry and desired to eat, but while they were preparing, he fell into a trance."
+   },
+   {
+    "n": "10:11",
+    "text": "He saw heaven opened and a certain container descending to him, like a great sheet let down by four corners on the earth,"
+   },
+   {
+    "n": "10:12",
+    "text": "in which were all kinds of four-footed animals of the earth, wild animals, reptiles, and birds of the sky."
+   },
+   {
+    "n": "10:13",
+    "text": "A voice came to him, “Rise, Peter, kill and eat!”"
+   },
+   {
+    "n": "10:14",
+    "text": "But Peter said, “Not so, Lord; for I have never eaten anything that is common or unclean.”"
+   },
+   {
+    "n": "10:15",
+    "text": "A voice came to him again the second time, “What God has cleansed, you must not call unclean.”"
+   },
+   {
+    "n": "10:16",
+    "text": "This was done three times, and immediately the vessel was received up into heaven."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "acts|Acts 12:1-2": {
   "lines": [
    {
@@ -20654,6 +20755,41 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 14:3-8": {
+  "lines": [
+   {
+    "n": "14:3",
+    "text": "Thou shalt not eat any abominable thing.",
+    "original": "לֹ֥א תֹאכַ֖ל כׇּל־תּוֹעֵבָֽה׃"
+   },
+   {
+    "n": "14:4",
+    "text": "These are the beasts which ye may eat: the ox, the sheep, and the goat,",
+    "original": "זֹ֥את הַבְּהֵמָ֖ה אֲשֶׁ֣ר תֹּאכֵ֑לוּ שׁ֕וֹר שֵׂ֥ה כְשָׂבִ֖ים וְשֵׂ֥ה עִזִּֽים׃"
+   },
+   {
+    "n": "14:5",
+    "text": "the hart, and the gazelle, and the roebuck, and the wild goat, and the pygarg, and the antelope, and the mountain-sheep.",
+    "original": "אַיָּ֥ל וּצְבִ֖י וְיַחְמ֑וּר וְאַקּ֥וֹ וְדִישֹׁ֖ן וּתְא֥וֹ וָזָֽמֶר׃"
+   },
+   {
+    "n": "14:6",
+    "text": "And every beast that parteth the hoof, and hath the hoof wholly cloven in two, and cheweth the cud, among the beasts, that ye may eat.",
+    "original": "וְכׇל־בְּהֵמָ֞ה מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ שְׁתֵּ֣י פְרָס֔וֹת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃"
+   },
+   {
+    "n": "14:7",
+    "text": "Nevertheless these ye shall not eat of them that only chew the cud, or of them that only have the hoof cloven: the camel, and the hare, and the rock-badger, because they chew the cud but part not the hoof, they are unclean unto you;",
+    "original": "אַ֣ךְ אֶת־זֶ֞ה לֹ֤א תֹֽאכְלוּ֙ מִמַּֽעֲלֵ֣י הַגֵּרָ֔ה וּמִמַּפְרִיסֵ֥י הַפַּרְסָ֖ה הַשְּׁסוּעָ֑ה אֶֽת־הַ֠גָּמָ֠ל וְאֶת־הָאַרְנֶ֨בֶת וְאֶת־הַשָּׁפָ֜ן כִּֽי־מַעֲלֵ֧ה גֵרָ֣ה הֵ֗מָּה וּפַרְסָה֙ לֹ֣א הִפְרִ֔יסוּ טְמֵאִ֥ים הֵ֖ם לָכֶֽם׃"
+   },
+   {
+    "n": "14:8",
+    "text": "and the swine, because he parteth the hoof but cheweth not the cud, he is unclean unto you; of their flesh ye shall not eat, and their carcasses ye shall not touch.",
+    "original": "וְאֶת־הַ֠חֲזִ֠יר כִּֽי־מַפְרִ֨יס פַּרְסָ֥ה הוּא֙ וְלֹ֣א גֵרָ֔ה טָמֵ֥א ה֖וּא לָכֶ֑ם מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וּבְנִבְלָתָ֖ם לֹ֥א תִגָּֽעוּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 15:4-11": {
   "lines": [
    {
@@ -22714,6 +22850,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 8:10": {
+  "lines": [
+   {
+    "n": "8:10",
+    "text": "And thou shalt eat and be satisfied, and bless the LORD thy God for the good land which He hath given thee.",
+    "original": "וְאָכַלְתָּ֖ וְשָׂבָ֑עְתָּ וּבֵֽרַכְתָּ֙ אֶת־יְהֹוָ֣ה אֱלֹהֶ֔יךָ עַל־הָאָ֥רֶץ הַטֹּבָ֖ה אֲשֶׁ֥ר נָֽתַן־לָֽךְ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 8:11-18": {
   "lines": [
    {
@@ -24275,6 +24421,41 @@
     "n": "12:12",
     "text": "For I will go through the land of Egypt in that night, and will smite all the first-born in the land of Egypt, both man and beast; and against all the gods of Egypt I will execute judgments: I am the LORD.",
     "original": "וְעָבַרְתִּ֣י בְאֶֽרֶץ־מִצְרַ֘יִם֮ בַּלַּ֣יְלָה הַזֶּה֒ וְהִכֵּיתִ֤י כׇל־בְּכוֹר֙ בְּאֶ֣רֶץ מִצְרַ֔יִם מֵאָדָ֖ם וְעַד־בְּהֵמָ֑ה וּבְכׇל־אֱלֹהֵ֥י מִצְרַ֛יִם אֶֽעֱשֶׂ֥ה שְׁפָטִ֖ים אֲנִ֥י יְהֹוָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "exod|Exod 12:15-20": {
+  "lines": [
+   {
+    "n": "12:15",
+    "text": "Seven days shall ye eat unleavened bread; howbeit the first day ye shall put away leaven out of your houses; for whosoever eateth leavened bread from the first day until the seventh day, that soul shall be cut off from Israel.",
+    "original": "שִׁבְעַ֤ת יָמִים֙ מַצּ֣וֹת תֹּאכֵ֔לוּ אַ֚ךְ בַּיּ֣וֹם הָרִאשׁ֔וֹן תַּשְׁבִּ֥יתוּ שְּׂאֹ֖ר מִבָּתֵּיכֶ֑ם כִּ֣י׀ כׇּל־אֹכֵ֣ל חָמֵ֗ץ וְנִכְרְתָ֞ה הַנֶּ֤פֶשׁ הַהִוא֙ מִיִּשְׂרָאֵ֔ל מִיּ֥וֹם הָרִאשֹׁ֖ן עַד־י֥וֹם הַשְּׁבִעִֽי׃"
+   },
+   {
+    "n": "12:16",
+    "text": "And in the first day there shall be to you a holy convocation, and in the seventh day a holy convocation; no manner of work shall be done in them, save that which every man must eat, that only may be done by you.",
+    "original": "וּבַיּ֤וֹם הָרִאשׁוֹן֙ מִקְרָא־קֹ֔דֶשׁ וּבַיּוֹם֙ הַשְּׁבִיעִ֔י מִקְרָא־קֹ֖דֶשׁ יִהְיֶ֣ה לָכֶ֑ם כׇּל־מְלָאכָה֙ לֹא־יֵעָשֶׂ֣ה בָהֶ֔ם אַ֚ךְ אֲשֶׁ֣ר יֵאָכֵ֣ל לְכׇל־נֶ֔פֶשׁ ה֥וּא לְבַדּ֖וֹ יֵעָשֶׂ֥ה לָכֶֽם׃"
+   },
+   {
+    "n": "12:17",
+    "text": "And ye shall observe the feast of unleavened bread; for in this selfsame day have I brought your hosts out of the land of Egypt; therefore shall ye observe this day throughout your generations by an ordinance for ever.",
+    "original": "וּשְׁמַרְתֶּם֮ אֶת־הַמַּצּוֹת֒ כִּ֗י בְּעֶ֙צֶם֙ הַיּ֣וֹם הַזֶּ֔ה הוֹצֵ֥אתִי אֶת־צִבְאוֹתֵיכֶ֖ם מֵאֶ֣רֶץ מִצְרָ֑יִם וּשְׁמַרְתֶּ֞ם אֶת־הַיּ֥וֹם הַזֶּ֛ה לְדֹרֹתֵיכֶ֖ם חֻקַּ֥ת עוֹלָֽם׃"
+   },
+   {
+    "n": "12:18",
+    "text": "In the first month, on the fourteenth day of the month at even, ye shall eat unleavened bread, until the one and twentieth day of the month at even.",
+    "original": "בָּרִאשֹׁ֡ן בְּאַרְבָּעָה֩ עָשָׂ֨ר י֤וֹם לַחֹ֙דֶשׁ֙ בָּעֶ֔רֶב תֹּאכְל֖וּ מַצֹּ֑ת עַ֠ד י֣וֹם הָאֶחָ֧ד וְעֶשְׂרִ֛ים לַחֹ֖דֶשׁ בָּעָֽרֶב׃"
+   },
+   {
+    "n": "12:19",
+    "text": "Seven days shall there be no leaven found in your houses; for whosoever eateth that which is leavened, that soul shall be cut off from the congregation of Israel, whether he be a sojourner, or one that is born in the land.",
+    "original": "שִׁבְעַ֣ת יָמִ֔ים שְׂאֹ֕ר לֹ֥א יִמָּצֵ֖א בְּבָתֵּיכֶ֑ם כִּ֣י׀ כׇּל־אֹכֵ֣ל מַחְמֶ֗צֶת וְנִכְרְתָ֞ה הַנֶּ֤פֶשׁ הַהִוא֙ מֵעֲדַ֣ת יִשְׂרָאֵ֔ל בַּגֵּ֖ר וּבְאֶזְרַ֥ח הָאָֽרֶץ׃"
+   },
+   {
+    "n": "12:20",
+    "text": "Ye shall eat nothing leavened; in all your habitations shall ye eat unleavened bread.’",
+    "original": "כׇּל־מַחְמֶ֖צֶת לֹ֣א תֹאכֵ֑לוּ בְּכֹל֙ מוֹשְׁבֹ֣תֵיכֶ֔ם תֹּאכְל֖וּ מַצּֽוֹת׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -28910,6 +29091,16 @@
     "n": "34:22",
     "text": "And thou shalt observe the feast of weeks, even of the first-fruits of wheat harvest, and the feast of ingathering at the turn of the year.",
     "original": "וְחַ֤ג שָׁבֻעֹת֙ תַּעֲשֶׂ֣ה לְךָ֔ בִּכּוּרֵ֖י קְצִ֣יר חִטִּ֑ים וְחַג֙ הָֽאָסִ֔יף תְּקוּפַ֖ת הַשָּׁנָֽה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "exod|Exod 34:26": {
+  "lines": [
+   {
+    "n": "34:26",
+    "text": "The choicest first-fruits of thy land thou shalt bring unto the house of the LORD thy God. Thou shalt not seethe a kid in its mother’s milk.’",
+    "original": "רֵאשִׁ֗ית בִּכּוּרֵי֙ אַדְמָ֣תְךָ֔ תָּבִ֕יא בֵּ֖ית יְהֹוָ֣ה אֱלֹהֶ֑יךָ לֹא־תְבַשֵּׁ֥ל גְּדִ֖י בַּחֲלֵ֥ב אִמּֽוֹ׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -59570,6 +59761,96 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "lev|Lev 11:2-8": {
+  "lines": [
+   {
+    "n": "11:2",
+    "text": "Speak unto the children of Israel, saying: These are the living things which ye may eat among all the beasts that are on the earth.",
+    "original": "דַּבְּר֛וּ אֶל־בְּנֵ֥י יִשְׂרָאֵ֖ל לֵאמֹ֑ר זֹ֤את הַֽחַיָּה֙ אֲשֶׁ֣ר תֹּאכְל֔וּ מִכׇּל־הַבְּהֵמָ֖ה אֲשֶׁ֥ר עַל־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "11:3",
+    "text": "Whatsoever parteth the hoof, and is wholly cloven-footed, and cheweth the cud, among the beasts, that may ye eat.",
+    "original": "כֹּ֣ל׀ מַפְרֶ֣סֶת פַּרְסָ֗ה וְשֹׁסַ֤עַת שֶׁ֙סַע֙ פְּרָסֹ֔ת מַעֲלַ֥ת גֵּרָ֖ה בַּבְּהֵמָ֑ה אֹתָ֖הּ תֹּאכֵֽלוּ׃"
+   },
+   {
+    "n": "11:4",
+    "text": "Nevertheless these shall ye not eat of them that only chew the cud, or of them that only part the hoof: the camel, because he cheweth the cud but parteth not the hoof, he is unclean unto you.",
+    "original": "אַ֤ךְ אֶת־זֶה֙ לֹ֣א תֹֽאכְל֔וּ מִֽמַּעֲלֵי֙ הַגֵּרָ֔ה וּמִמַּפְרִסֵ֖י הַפַּרְסָ֑ה אֶֽת־הַ֠גָּמָ֠ל כִּֽי־מַעֲלֵ֨ה גֵרָ֜ה ה֗וּא וּפַרְסָה֙ אֵינֶ֣נּוּ מַפְרִ֔יס טָמֵ֥א ה֖וּא לָכֶֽם׃"
+   },
+   {
+    "n": "11:5",
+    "text": "And the rock-badger, because he cheweth the cud but parteth not the hoof, he is unclean unto you.",
+    "original": "וְאֶת־הַשָּׁפָ֗ן כִּֽי־מַעֲלֵ֤ה גֵרָה֙ ה֔וּא וּפַרְסָ֖ה לֹ֣א יַפְרִ֑יס טָמֵ֥א ה֖וּא לָכֶֽם׃"
+   },
+   {
+    "n": "11:6",
+    "text": "And the hare, because she cheweth the cud but parteth not the hoof, she is unclean unto you.",
+    "original": "וְאֶת־הָאַרְנֶ֗בֶת כִּֽי־מַעֲלַ֤ת גֵּרָה֙ הִ֔וא וּפַרְסָ֖ה לֹ֣א הִפְרִ֑יסָה טְמֵאָ֥ה הִ֖וא לָכֶֽם׃"
+   },
+   {
+    "n": "11:7",
+    "text": "And the swine, because he parteth the hoof, and is cloven-footed, but cheweth not the cud, he is unclean unto you.",
+    "original": "וְאֶת־הַ֠חֲזִ֠יר כִּֽי־מַפְרִ֨יס פַּרְסָ֜ה ה֗וּא וְשֹׁסַ֥ע שֶׁ֙סַע֙ פַּרְסָ֔ה וְה֖וּא גֵּרָ֣ה לֹֽא־יִגָּ֑ר טָמֵ֥א ה֖וּא לָכֶֽם׃"
+   },
+   {
+    "n": "11:8",
+    "text": "Of their flesh ye shall not eat, and their carcasses ye shall not touch; they are unclean unto you.",
+    "original": "מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וּבְנִבְלָתָ֖ם לֹ֣א תִגָּ֑עוּ טְמֵאִ֥ים הֵ֖ם לָכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "lev|Lev 11:44-47": {
+  "lines": [
+   {
+    "n": "11:44",
+    "text": "For I am the LORD your God; sanctify yourselves therefore, and be ye holy; for I am holy; neither shall ye defile yourselves with any manner of swarming thing that moveth upon the earth.",
+    "original": "כִּ֣י אֲנִ֣י יְהֹוָה֮ אֱלֹֽהֵיכֶם֒ וְהִתְקַדִּשְׁתֶּם֙ וִהְיִיתֶ֣ם קְדֹשִׁ֔ים כִּ֥י קָד֖וֹשׁ אָ֑נִי וְלֹ֤א תְטַמְּאוּ֙ אֶת־נַפְשֹׁ֣תֵיכֶ֔ם בְּכׇל־הַשֶּׁ֖רֶץ הָרֹמֵ֥שׂ עַל־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "11:45",
+    "text": "For I am the LORD that brought you up out of the land of Egypt, to be your God; ye shall therefore be holy, for I am holy.",
+    "original": "כִּ֣י׀ אֲנִ֣י יְהֹוָ֗ה הַֽמַּעֲלֶ֤ה אֶתְכֶם֙ מֵאֶ֣רֶץ מִצְרַ֔יִם לִהְיֹ֥ת לָכֶ֖ם לֵאלֹהִ֑ים וִהְיִיתֶ֣ם קְדֹשִׁ֔ים כִּ֥י קָד֖וֹשׁ אָֽנִי׃"
+   },
+   {
+    "n": "11:46",
+    "text": "This is the law of the beast, and of the fowl, and of every living creature that moveth in the waters, and of every creature that swarmeth upon the earth;",
+    "original": "זֹ֣את תּוֹרַ֤ת הַבְּהֵמָה֙ וְהָע֔וֹף וְכֹל֙ נֶ֣פֶשׁ הַֽחַיָּ֔ה הָרֹמֶ֖שֶׂת בַּמָּ֑יִם וּלְכׇל־נֶ֖פֶשׁ הַשֹּׁרֶ֥צֶת עַל־הָאָֽרֶץ׃"
+   },
+   {
+    "n": "11:47",
+    "text": "to make a difference between the unclean and the clean, and between the living thing that may be eaten and the living thing that may not be eaten.",
+    "original": "לְהַבְדִּ֕יל בֵּ֥ין הַטָּמֵ֖א וּבֵ֣ין הַטָּהֹ֑ר וּבֵ֤ין הַֽחַיָּה֙ הַֽנֶּאֱכֶ֔לֶת וּבֵין֙ הַֽחַיָּ֔ה אֲשֶׁ֖ר לֹ֥א תֵאָכֵֽל׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "lev|Lev 11:9-12": {
+  "lines": [
+   {
+    "n": "11:9",
+    "text": "These may ye eat of all that are in the waters: whatsoever hath fins and scales in the waters, in the seas, and in the rivers, them may ye eat.",
+    "original": "אֶת־זֶה֙ תֹּֽאכְל֔וּ מִכֹּ֖ל אֲשֶׁ֣ר בַּמָּ֑יִם כֹּ֣ל אֲשֶׁר־לוֹ֩ סְנַפִּ֨יר וְקַשְׂקֶ֜שֶׂת בַּמַּ֗יִם בַּיַּמִּ֛ים וּבַנְּחָלִ֖ים אֹתָ֥ם תֹּאכֵֽלוּ׃"
+   },
+   {
+    "n": "11:10",
+    "text": "And all that have not fins and scales in the seas, and in the rivers, of all that swarm in the waters, and of all the living creatures that are in the waters, they are a detestable thing unto you,",
+    "original": "וְכֹל֩ אֲשֶׁ֨ר אֵֽין־ל֜וֹ סְנַפִּ֣יר וְקַשְׂקֶ֗שֶׂת בַּיַּמִּים֙ וּבַנְּחָלִ֔ים מִכֹּל֙ שֶׁ֣רֶץ הַמַּ֔יִם וּמִכֹּ֛ל נֶ֥פֶשׁ הַחַיָּ֖ה אֲשֶׁ֣ר בַּמָּ֑יִם שֶׁ֥קֶץ הֵ֖ם לָכֶֽם׃"
+   },
+   {
+    "n": "11:11",
+    "text": "and they shall be a detestable thing unto you; ye shall not eat of their flesh, and their carcasses ye shall have in detestation.",
+    "original": "וְשֶׁ֖קֶץ יִהְי֣וּ לָכֶ֑ם מִבְּשָׂרָם֙ לֹ֣א תֹאכֵ֔לוּ וְאֶת־נִבְלָתָ֖ם תְּשַׁקֵּֽצוּ׃"
+   },
+   {
+    "n": "11:12",
+    "text": "Whatsoever hath no fins nor scales in the waters, that is a detestable thing unto you.",
+    "original": "כֹּ֣ל אֲשֶׁ֥ר אֵֽין־ל֛וֹ סְנַפִּ֥יר וְקַשְׂקֶ֖שֶׂת בַּמָּ֑יִם שֶׁ֥קֶץ ה֖וּא לָכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "lev|Lev 12:1-8": {
   "lines": [
    {
@@ -63643,6 +63924,51 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 7:14-23": {
+  "lines": [
+   {
+    "n": "7:14",
+    "text": "He called all the multitude to himself, and said to them, “Hear me, all of you, and understand."
+   },
+   {
+    "n": "7:15",
+    "text": "There is nothing from outside of the man, that going into him can defile him; but the things which proceed out of the man are those that defile the man."
+   },
+   {
+    "n": "7:16",
+    "text": "If anyone has ears to hear, let him hear!”"
+   },
+   {
+    "n": "7:17",
+    "text": "When he had entered into a house away from the multitude, his disciples asked him about the parable."
+   },
+   {
+    "n": "7:18",
+    "text": "He said to them, “Are you also without understanding? Don’t you perceive that whatever goes into the man from outside can’t defile him,"
+   },
+   {
+    "n": "7:19",
+    "text": "because it doesn’t go into his heart, but into his stomach, then into the latrine, thus purifying all foods?”"
+   },
+   {
+    "n": "7:20",
+    "text": "He said, “That which proceeds out of the man, that defiles the man."
+   },
+   {
+    "n": "7:21",
+    "text": "For from within, out of the hearts of men, proceed evil thoughts, adulteries, sexual sins, murders, thefts,"
+   },
+   {
+    "n": "7:22",
+    "text": "covetings, wickedness, deceit, lustful desires, an evil eye, blasphemy, pride, and foolishness."
+   },
+   {
+    "n": "7:23",
+    "text": "All these evil things come from within, and defile the man.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 8:27-29": {
   "lines": [
    {
@@ -64036,6 +64362,55 @@
    {
     "n": "12:42",
     "text": "The queen of the south will rise up in the judgment with this generation, and will condemn it, for she came from the ends of the earth to hear the wisdom of Solomon; and behold, someone greater than Solomon is here."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 15:10-20": {
+  "lines": [
+   {
+    "n": "15:10",
+    "text": "He summoned the multitude, and said to them, “Hear, and understand."
+   },
+   {
+    "n": "15:11",
+    "text": "That which enters into the mouth doesn’t defile the man; but that which proceeds out of the mouth, this defiles the man.”"
+   },
+   {
+    "n": "15:12",
+    "text": "Then the disciples came, and said to him, “Do you know that the Pharisees were offended, when they heard this saying?”"
+   },
+   {
+    "n": "15:13",
+    "text": "But he answered, “Every plant which my heavenly Father didn’t plant will be uprooted."
+   },
+   {
+    "n": "15:14",
+    "text": "Leave them alone. They are blind guides of the blind. If the blind guide the blind, both will fall into a pit.”"
+   },
+   {
+    "n": "15:15",
+    "text": "Peter answered him, “Explain the parable to us.”"
+   },
+   {
+    "n": "15:16",
+    "text": "So Jesus said, “Do you also still not understand?"
+   },
+   {
+    "n": "15:17",
+    "text": "Don’t you understand that whatever goes into the mouth passes into the belly, and then out of the body?"
+   },
+   {
+    "n": "15:18",
+    "text": "But the things which proceed out of the mouth come out of the heart, and they defile the man."
+   },
+   {
+    "n": "15:19",
+    "text": "For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies."
+   },
+   {
+    "n": "15:20",
+    "text": "These are the things which defile the man; but to eat with unwashed hands doesn’t defile the man.”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -65147,6 +65522,15 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "mishnah|Avodah Zarah 2:3": {
+  "lines": [
+   {
+    "text": "This mishna discusses the halakhic status of various items that belong to gentiles. These are items that belong to gentiles and are prohibited to Jews, and their prohibition is that of an item from which deriving benefit is prohibited: Wine, and vinegar belonging to gentiles that was originally wine, and Hadrianic earthenware, and hides with a tear opposite the heart. Rabban Shimon ben Gamliel says: A hide is prohibited only when the tear around its heart is circular, but if it is elongated it is permitted, as gentiles will sacrifice a heart only when it has been removed by a circular laceration. Meat that enters the house of idol worship is permitted, and meat that exits this house is prohibited, because it is considered as offerings to the dead, i.e., to idols; this is the statement of Rabbi Akiva. With regard to those going to a festival of idolatry [tarput], it is prohibited to engage in business with them. And with regard to those who are coming from it, it is permitted to engage in business with them.",
+    "original": "אֵלּוּ דְּבָרִים שֶׁל גּוֹיִם אֲסוּרִין, וְאִסּוּרָן אִסּוּר הֲנָאָה: הַיַּיִן, וְהַחֹמֶץ שֶׁל גּוֹיִם שֶׁהָיָה מִתְּחִלָּתוֹ יַיִן, וְחֶרֶס הַדְרִיָּנִי, וְעוֹרוֹת לְבוּבִין. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: בִּזְמַן שֶׁהַקֶּרַע שֶׁלּוֹ עָגֹל — אָסוּר, מָשׁוּךְ — מֻתָּר. בָּשָׂר הַנִּכְנָס לַעֲבוֹדָה זָרָה — מֻתָּר; וְהַיּוֹצֵא — אָסוּר, מִפְּנֵי שֶׁהוּא כְּזִבְחֵי מֵתִים; דִּבְרֵי רַבִּי עֲקִיבָא. הַהוֹלְכִין לַתַּרְפּוּת — אָסוּר לָשֵׂאת וְלָתֵת עִמָּהֶם; וְהַבָּאִין — מֻתָּרִין."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "mishnah|Avodah Zarah 3:7": {
   "lines": [
    {
@@ -65314,6 +65698,24 @@
    {
     "text": "Yosei ben Yo’ezer says not to place one’s hands on offerings before slaughtering them on a Festival because this is considered performing labor with an animal on a Festival. His colleague, Yosef ben Yoḥanan, says to place them; Yehoshua ben Peraḥya says not to place them; Nitai HaArbeli says to place them; Yehuda ben Tabbai says not to place them; Shimon ben Shataḥ says to place them; Shemaya says to place them; Avtalyon says not to place them. Hillel and Menaḥem did not disagree with regard to this issue. Menaḥem departed from his post, and Shammai entered in his stead. Shammai says not to place them; Hillel says to place them. The first members of each pair served as Nasi, and their counterparts served as deputy Nasi.",
     "original": "יוֹסֵי בֶּן יוֹעֶזֶר אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. יוֹסֵי בֶּן יוֹחָנָן אוֹמֵר: לִסְמוֹךְ. יְהוֹשֻׁעַ בֶּן פְּרַחְיָה אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. נִתַּאי הָאַרְבֵּלִי אוֹמֵר: לִסְמוֹךְ. יְהוּדָה בֶּן טַבַּאי אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. שִׁמְעוֹן בֶּן שָׁטָח אוֹמֵר: לִסְמוֹךְ. שְׁמַעְיָה אוֹמֵר: לִסְמוֹךְ. אַבְטַלְיוֹן אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. הִלֵּל וּמְנַחֵם לֹא נֶחְלְקוּ. יָצָא מְנַחֵם, נִכְנַס שַׁמַּאי. שַׁמַּאי אוֹמֵר: שֶׁלֹּא לִסְמוֹךְ. הִלֵּל אוֹמֵר: לִסְמוֹךְ. הָרִאשׁוֹנִים הָיוּ נְשִׂיאִים, וּשְׁנִיִּים לָהֶם אֲבוֹת בֵּית דִּין."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Chullin 1:1": {
+  "lines": [
+   {
+    "text": "Everyone slaughters an animal, i.e., can perform halakhically valid slaughter, and their slaughter is valid, except for a deaf-mute, an imbecile, and a minor, lest they ruin their slaughter because they lack competence. And for all of them, when they slaughtered an animal and others see and supervise them, their slaughter is valid. Slaughter performed by a gentile renders the animal an unslaughtered carcass, and the carcass imparts ritual impurity through carrying. In the case of one who slaughters an animal at night, and likewise in the case of the blind person who slaughters an animal, his slaughter is valid. In the case of one who slaughters an animal on Shabbat or on Yom Kippur, although he is liable to receive the death penalty, his slaughter is valid.",
+    "original": "הַכֹּל שׁוֹחֲטִין, וּשְׁחִיטָתָן כְּשֵׁרָה, חוּץ מֵחֵרֵשׁ, שׁוֹטֶה וְקָטָן, שֶׁמָּא יְקַלְקְלוּ בִּשְׁחִיטָתָן. וְכֻלָּן שֶׁשָּׁחֲטוּ וַאֲחֵרִים רוֹאִין אוֹתָן — שְׁחִיטָתָן כְּשֵׁרָה. שְׁחִיטַת נָכְרִי — נְבֵלָה, וּמְטַמְּאָה בְּמַשָּׂא. הַשּׁוֹחֵט בַּלַּיְלָה, וְכֵן הַסּוּמָא שֶׁשָּׁחַט — שְׁחִיטָתוֹ כְּשֵׁרָה. הַשּׁוֹחֵט בַּשַּׁבָּת, וּבְיוֹם הַכִּפּוּרִים, אַף עַל פִּי שֶׁמִּתְחַיֵּב בְּנַפְשׁוֹ — שְׁחִיטָתוֹ כְּשֵׁרָה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Chullin 8:1": {
+  "lines": [
+   {
+    "text": "It is prohibited to cook any meat of domesticated and undomesticated animals and birds in milk, except for the meat of fish and grasshoppers, whose halakhic status is not that of meat. And likewise, the Sages issued a decree that it is prohibited to place any meat together with milk products, e.g., cheese, on one table. The reason for this prohibition is that one might come to eat them after they absorb substances from each other. This prohibition applies to all types of meat, except for the meat of fish and grasshoppers. And one who takes a vow that meat is prohibited to him is permitted to eat the meat of fish and grasshoppers. The meat of birds may be placed with cheese on one table but may not be eaten together with it; this is the statement of Beit Shammai. And Beit Hillel say: It may neither be placed on one table nor be eaten with cheese. Rabbi Yosei said: This is one of the disputes involving leniencies of Beit Shammai and stringencies of Beit Hillel. The mishna elaborates: With regard to which table are these halakhot stated? It is with regard to a table upon which one eats. But on a table upon which one prepares the cooked food, one may place this meat alongside that cheese or vice versa, and need not be concerned that perhaps they will be mixed and one will come to eat them together.",
+    "original": "כָּל הַבָּשָׂר אָסוּר לְבַשֵּׁל בְּחָלָב, חוּץ מִבְּשַׂר דָּגִים וַחֲגָבִים. וְאָסוּר לְהַעֲלוֹתוֹ עִם הַגְּבִינָה עַל הַשֻּׁלְחָן, חוּץ מִבְּשַׂר דָּגִים וַחֲגָבִים. הַנּוֹדֵר מִן הַבָּשָׂר — מֻתָּר בִּבְשַׂר דָּגִים וַחֲגָבִים. הָעוֹף עוֹלֶה עִם הַגְּבִינָה עַל הַשֻּׁלְחָן, וְאֵינוֹ נֶאֱכָל; דִּבְרֵי בֵּית שַׁמַּאי. וּבֵית הִלֵּל אוֹמְרִים: לֹא עוֹלֶה, וְלֹא נֶאֱכָל. אָמַר רַבִּי יוֹסֵי: זוֹ מִקֻּלֵּי בֵּית שַׁמַּאי, וּמֵחֻמְרֵי בֵּית הִלֵּל. בְּאֵיזֶה שֻׁלְחָן אָמְרוּ? בְּשֻׁלְחָן שֶׁאוֹכֵל עָלָיו; אֲבָל בְּשֻׁלְחָן שֶׁסּוֹדֵר עָלָיו אֶת הַתַּבְשִׁיל — נוֹתֵן זֶה בְּצַד זֶה, וְאֵינוֹ חוֹשֵׁשׁ."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -65692,6 +66094,15 @@
    {
     "text": "On Yom Kippur, the day on which there is a mitzva by Torah law to afflict oneself, it is prohibited to engage in eating and in drinking, and in bathing, and in smearing oil on one’s body, and in wearing shoes, and in conjugal relations. However, the king, in deference to his eminence, and a new bride within thirty days of her marriage, who wishes to look especially attractive at the beginning of her relationship with her husband, may wash their faces on Yom Kippur. A woman after childbirth, who is suffering, may wear shoes because going barefoot causes her pain. This is the statement of Rabbi Eliezer. The Rabbis prohibit these activities for a king, a new bride, and a woman after childbirth.",
     "original": "יוֹם הַכִּפּוּרִים אָסוּר בַּאֲכִילָה וּבִשְׁתִיָּה וּבִרְחִיצָה וּבְסִיכָה וּבִנְעִילַת הַסַּנְדָּל וּבְתַשְׁמִישׁ הַמִּטָּה. וְהַמֶּלֶךְ וְהַכַּלָּה יִרְחֲצוּ אֶת פְּנֵיהֶם, וְהַחַיָּה תִּנְעֹל אֶת הַסַּנְדָּל; דִּבְרֵי רַבִּי אֱלִיעֶזֶר, וַחֲכָמִים אוֹסְרִין."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Yoma 8:6": {
+  "lines": [
+   {
+    "text": "In the case of one who is seized with the life-threatening illness bulmos, causing him unbearable hunger pangs and impaired vision, one may feed him even impure foods on Yom Kippur or any other day until his eyes recover, as the return of his sight indicates that he is recovering. In the case of one whom a mad dog bit, one may not feed him from the lobe of the dog’s liver. This was thought to be a remedy for the bite, but the Rabbis deem it ineffective. And Rabbi Matya ben Ḥarash permits feeding it to him, as he deems it effective. And furthermore, Rabbi Matya ben Ḥarash said: With regard to one who suffers pain in his throat, one may place medicine inside his mouth on Shabbat, although administering a remedy is prohibited on Shabbat. This is because there is uncertainty whether or not it is a life-threatening situation for him, as it is difficult to ascertain the severity of internal pain. And a case of uncertainty concerning a life-threatening situation overrides Shabbat.",
+    "original": "מִי שֶׁאֲחָזוֹ בֻּלְמוֹס — מַאֲכִילִין אוֹתוֹ אֲפִלּוּ דְּבָרִים טְמֵאִים עַד שֶׁיֵּאוֹרוּ עֵינָיו. מִי שֶׁנְּשָׁכוֹ כֶּלֶב שׁוֹטֶה — אֵין מַאֲכִילִין אוֹתוֹ מֵחֲצַר כָּבֵד שֶׁלּוֹ; וְרַבִּי מַתְיָא בֶּן חָרָשׁ מַתִּיר. וְעוֹד אָמַר רַבִּי מַתְיָא בֶּן חָרָשׁ: הַחוֹשֵׁשׁ בִּגְרוֹנוֹ — מַטִּילִין לוֹ סַם בְּתוֹךְ פִּיו בַּשַּׁבָּת, מִפְּנֵי שֶׁהוּא סְפֵק נְפָשׁוֹת, וְכָל סְפֵק נְפָשׁוֹת דּוֹחֶה אֶת הַשַּׁבָּת."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -73485,6 +73896,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 16:115": {
+  "lines": [
+   {
+    "n": "16:115",
+    "text": "He hath forbidden for you only carrion and blood and swineflesh and that which hath been immolated in the name of any other than Allah; but he who is driven thereto, neither craving nor transgressing, lo! then Allah is Forgiving, Merciful.",
+    "original": "إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ وَٱلدَّمَ وَلَحْمَ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ ۖ فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍۢ وَلَا عَادٍۢ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 16:26": {
   "lines": [
    {
@@ -74020,6 +74441,36 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:168": {
+  "lines": [
+   {
+    "n": "2:168",
+    "text": "O mankind! Eat of that which is lawful and wholesome in the earth, and follow not the footsteps of the devil. Lo! he is an open enemy for you.",
+    "original": "يَٰٓأَيُّهَا ٱلنَّاسُ كُلُوا۟ مِمَّا فِى ٱلْأَرْضِ حَلَٰلًۭا طَيِّبًۭا وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَٰنِ ۚ إِنَّهُۥ لَكُمْ عَدُوٌّۭ مُّبِينٌ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:172": {
+  "lines": [
+   {
+    "n": "2:172",
+    "text": "O ye who believe! Eat of the good things wherewith We have provided you, and render thanks to Allah if it is (indeed) He Whom ye worship.",
+    "original": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَٰتِ مَا رَزَقْنَٰكُمْ وَٱشْكُرُوا۟ لِلَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:173": {
+  "lines": [
+   {
+    "n": "2:173",
+    "text": "He hath forbidden you only carrion, and blood, and swineflesh, and that which hath been immolated to (the name of) any other than Allah. But he who is driven by necessity, neither craving nor transgressing, it is no sin for him. Lo! Allah is Forgiving, Merciful.",
+    "original": "إِنَّمَا حَرَّمَ عَلَيْكُمُ ٱلْمَيْتَةَ وَٱلدَّمَ وَلَحْمَ ٱلْخِنزِيرِ وَمَآ أُهِلَّ بِهِۦ لِغَيْرِ ٱللَّهِ ۖ فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍۢ وَلَا عَادٍۢ فَلَآ إِثْمَ عَلَيْهِ ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 2:183": {
   "lines": [
    {
@@ -74075,6 +74526,26 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:185-187": {
+  "lines": [
+   {
+    "n": "2:185",
+    "text": "The month of Ramadan in which was revealed the Qur'an, a guidance for mankind, and clear proofs of the guidance, and the Criterion (of right and wrong). And whosoever of you is present, let him fast the month, and whosoever of you is sick or on a journey, (let him fast the same) number of other days. Allah desireth for you ease; He desireth not hardship for you; and (He desireth) that ye should complete the period, and that ye should magnify Allah for having guided you, and that peradventure ye may be thankful.",
+    "original": "شَهْرُ رَمَضَانَ ٱلَّذِىٓ أُنزِلَ فِيهِ ٱلْقُرْءَانُ هُدًۭى لِّلنَّاسِ وَبَيِّنَٰتٍۢ مِّنَ ٱلْهُدَىٰ وَٱلْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ ۗ يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ"
+   },
+   {
+    "n": "2:186",
+    "text": "And when My servants question thee concerning Me, then surely I am nigh. I answer the prayer of the suppliant when he crieth unto Me. So let them hear My call and let them trust in Me, in order that they may be led aright.",
+    "original": "وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ ۖ فَلْيَسْتَجِيبُوا۟ لِى وَلْيُؤْمِنُوا۟ بِى لَعَلَّهُمْ يَرْشُدُونَ"
+   },
+   {
+    "n": "2:187",
+    "text": "It is made lawful for you to go in unto your wives on the night of the fast. They are raiment for you and ye are raiment for them. Allah is Aware that ye were deceiving yourselves in this respect and He hath turned in mercy toward you and relieved you. So hold intercourse with them and seek that which Allah hath ordained for you, and eat and drink until the white thread becometh distinct to you from the black thread of the dawn. Then strictly observe the fast till nightfall and touch them not, but be at your devotions in the mosques. These are the limits imposed by Allah, so approach them not. Thus Allah expoundeth His revelation to mankind that they may ward off (evil).",
+    "original": "أُحِلَّ لَكُمْ لَيْلَةَ ٱلصِّيَامِ ٱلرَّفَثُ إِلَىٰ نِسَآئِكُمْ ۚ هُنَّ لِبَاسٌۭ لَّكُمْ وَأَنتُمْ لِبَاسٌۭ لَّهُنَّ ۗ عَلِمَ ٱللَّهُ أَنَّكُمْ كُنتُمْ تَخْتَانُونَ أَنفُسَكُمْ فَتَابَ عَلَيْكُمْ وَعَفَا عَنكُمْ ۖ فَٱلْـَٰٔنَ بَٰشِرُوهُنَّ وَٱبْتَغُوا۟ مَا كَتَبَ ٱللَّهُ لَكُمْ ۚ وَكُلُوا۟ وَٱشْرَبُوا۟ حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ ۚ وَلَا تُبَٰشِرُوهُنَّ وَأَنتُمْ عَٰكِفُونَ فِى ٱلْمَسَٰجِدِ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَقْرَبُوهَا ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ ءَايَٰتِهِۦ لِلنَّاسِ لَعَلَّهُمْ يَتَّقُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 2:187": {
   "lines": [
    {
@@ -74101,6 +74572,16 @@
     "n": "2:213",
     "text": "Mankind were one community, and Allah sent (unto them) prophets as bearers of good tidings and as warners, and revealed therewith the Scripture with the truth that it might judge between mankind concerning that wherein they differed. And only those unto whom (the Scripture) was given differed concerning it, after clear proofs had come unto them, through hatred one of another. And Allah by His Will guided those who believe unto the truth of that concerning which they differed. Allah guideth whom He will unto a straight path.",
     "original": "كَانَ ٱلنَّاسُ أُمَّةًۭ وَٰحِدَةًۭ فَبَعَثَ ٱللَّهُ ٱلنَّبِيِّۦنَ مُبَشِّرِينَ وَمُنذِرِينَ وَأَنزَلَ مَعَهُمُ ٱلْكِتَٰبَ بِٱلْحَقِّ لِيَحْكُمَ بَيْنَ ٱلنَّاسِ فِيمَا ٱخْتَلَفُوا۟ فِيهِ ۚ وَمَا ٱخْتَلَفَ فِيهِ إِلَّا ٱلَّذِينَ أُوتُوهُ مِنۢ بَعْدِ مَا جَآءَتْهُمُ ٱلْبَيِّنَٰتُ بَغْيًۢا بَيْنَهُمْ ۖ فَهَدَى ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ لِمَا ٱخْتَلَفُوا۟ فِيهِ مِنَ ٱلْحَقِّ بِإِذْنِهِۦ ۗ وَٱللَّهُ يَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:219": {
+  "lines": [
+   {
+    "n": "2:219",
+    "text": "They question thee about strong drink and games of chance. Say: In both is great sin, and (some) utility for men; but the sin of them is greater than their usefulness. And they ask thee what they ought to spend. Say: that which is superfluous. Thus Allah maketh plain to you (His) revelations, that haply ye may reflect.",
+    "original": "۞ يَسْـَٔلُونَكَ عَنِ ٱلْخَمْرِ وَٱلْمَيْسِرِ ۖ قُلْ فِيهِمَآ إِثْمٌۭ كَبِيرٌۭ وَمَنَٰفِعُ لِلنَّاسِ وَإِثْمُهُمَآ أَكْبَرُ مِن نَّفْعِهِمَا ۗ وَيَسْـَٔلُونَكَ مَاذَا يُنفِقُونَ قُلِ ٱلْعَفْوَ ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمُ ٱلْءَايَٰتِ لَعَلَّكُمْ تَتَفَكَّرُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -77105,6 +77586,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 4:43": {
+  "lines": [
+   {
+    "n": "4:43",
+    "text": "O ye who believe! Draw not near unto prayer when ye are drunken, till ye know that which ye utter, nor when ye are polluted, save when journeying upon the road, till ye have bathed. And if ye be ill, or on a journey, or one of you cometh from the closet, or ye have touched women, and ye find not water, then go to high clean soil and rub your faces and your hands (therewith). Lo! Allah is Benign, Forgiving.",
+    "original": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقْرَبُوا۟ ٱلصَّلَوٰةَ وَأَنتُمْ سُكَٰرَىٰ حَتَّىٰ تَعْلَمُوا۟ مَا تَقُولُونَ وَلَا جُنُبًا إِلَّا عَابِرِى سَبِيلٍ حَتَّىٰ تَغْتَسِلُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌۭ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءًۭ فَتَيَمَّمُوا۟ صَعِيدًۭا طَيِّبًۭا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُمْ ۗ إِنَّ ٱللَّهَ كَانَ عَفُوًّا غَفُورًا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 40:36-37": {
   "lines": [
    {
@@ -77420,6 +77911,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 5:3": {
+  "lines": [
+   {
+    "n": "5:3",
+    "text": "Forbidden unto you (for food) are carrion and blood and swineflesh, and that which hath been dedicated unto any other than Allah, and the strangled, and the dead through beating, and the dead through falling from a height, and that which hath been killed by (the goring of) horns, and the devoured of wild beasts, saving that which ye make lawful (by the death-stroke), and that which hath been immolated unto idols. And (forbidden is it) that ye swear by the divining arrows. This is an abomination. This day are those who disbelieve in despair of (ever harming) your religion; so fear them not, fear Me! This day have I perfected your religion for you and completed My favour unto you, and have chosen for you as religion al-Islam. Whoso is forced by hunger, not by will, to sin: (for him) lo! Allah is Forgiving, Merciful.",
+    "original": "حُرِّمَتْ عَلَيْكُمُ ٱلْمَيْتَةُ وَٱلدَّمُ وَلَحْمُ ٱلْخِنزِيرِ وَمَآ أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ وَٱلْمُنْخَنِقَةُ وَٱلْمَوْقُوذَةُ وَٱلْمُتَرَدِّيَةُ وَٱلنَّطِيحَةُ وَمَآ أَكَلَ ٱلسَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى ٱلنُّصُبِ وَأَن تَسْتَقْسِمُوا۟ بِٱلْأَزْلَٰمِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ ٱلْيَوْمَ يَئِسَ ٱلَّذِينَ كَفَرُوا۟ مِن دِينِكُمْ فَلَا تَخْشَوْهُمْ وَٱخْشَوْنِ ۚ ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَٰمَ دِينًۭا ۚ فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍۢ لِّإِثْمٍۢ ۙ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 5:30-32": {
   "lines": [
    {
@@ -77491,6 +77992,41 @@
     "n": "5:48",
     "text": "And unto thee have We revealed the Scripture with the truth, confirming whatever Scripture was before it, and a watcher over it. So judge between them by that which Allah hath revealed, and follow not their desires away from the truth which hath come unto thee. For each We have appointed a divine law and a traced-out way. Had Allah willed He could have made you one community. But that He may try you by that which He hath given you (He hath made you as ye are). So vie one with another in good works. Unto Allah ye will all return, and He will then inform you of that wherein ye differ.",
     "original": "وَأَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ مِنَ ٱلْكِتَٰبِ وَمُهَيْمِنًا عَلَيْهِ ۖ فَٱحْكُم بَيْنَهُم بِمَآ أَنزَلَ ٱللَّهُ ۖ وَلَا تَتَّبِعْ أَهْوَآءَهُمْ عَمَّا جَآءَكَ مِنَ ٱلْحَقِّ ۚ لِكُلٍّۢ جَعَلْنَا مِنكُمْ شِرْعَةًۭ وَمِنْهَاجًۭا ۚ وَلَوْ شَآءَ ٱللَّهُ لَجَعَلَكُمْ أُمَّةًۭ وَٰحِدَةًۭ وَلَٰكِن لِّيَبْلُوَكُمْ فِى مَآ ءَاتَىٰكُمْ ۖ فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ ۚ إِلَى ٱللَّهِ مَرْجِعُكُمْ جَمِيعًۭا فَيُنَبِّئُكُم بِمَا كُنتُمْ فِيهِ تَخْتَلِفُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 5:5": {
+  "lines": [
+   {
+    "n": "5:5",
+    "text": "This day are (all) good things made lawful for you. The food of those who have received the Scripture is lawful for you, and your food is lawful for them. And so are the virtuous women of the believers and the virtuous women of those who received the Scripture before you (lawful for you) when ye give them their marriage portions and live with them in honour, not in fornication, nor taking them as secret concubines. Whoso denieth the faith, his work is vain and he will be among the losers in the Hereafter.",
+    "original": "ٱلْيَوْمَ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ ۖ وَطَعَامُ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ حِلٌّۭ لَّكُمْ وَطَعَامُكُمْ حِلٌّۭ لَّهُمْ ۖ وَٱلْمُحْصَنَٰتُ مِنَ ٱلْمُؤْمِنَٰتِ وَٱلْمُحْصَنَٰتُ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ مِن قَبْلِكُمْ إِذَآ ءَاتَيْتُمُوهُنَّ أُجُورَهُنَّ مُحْصِنِينَ غَيْرَ مُسَٰفِحِينَ وَلَا مُتَّخِذِىٓ أَخْدَانٍۢ ۗ وَمَن يَكْفُرْ بِٱلْإِيمَٰنِ فَقَدْ حَبِطَ عَمَلُهُۥ وَهُوَ فِى ٱلْءَاخِرَةِ مِنَ ٱلْخَٰسِرِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 5:90-91": {
+  "lines": [
+   {
+    "n": "5:90",
+    "text": "O ye who believe! Strong drink and games of chance and idols and divining arrows are only an infamy of Satan's handiwork. Leave it aside in order that ye may succeed.",
+    "original": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّمَا ٱلْخَمْرُ وَٱلْمَيْسِرُ وَٱلْأَنصَابُ وَٱلْأَزْلَٰمُ رِجْسٌۭ مِّنْ عَمَلِ ٱلشَّيْطَٰنِ فَٱجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ"
+   },
+   {
+    "n": "5:91",
+    "text": "Satan seeketh only to cast among you enmity and hatred by means of strong drink and games of chance, and to turn you from remembrance of Allah and from (His) worship. Will ye then have done?",
+    "original": "إِنَّمَا يُرِيدُ ٱلشَّيْطَٰنُ أَن يُوقِعَ بَيْنَكُمُ ٱلْعَدَٰوَةَ وَٱلْبَغْضَآءَ فِى ٱلْخَمْرِ وَٱلْمَيْسِرِ وَيَصُدَّكُمْ عَن ذِكْرِ ٱللَّهِ وَعَنِ ٱلصَّلَوٰةِ ۖ فَهَلْ أَنتُم مُّنتَهُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 5:96": {
+  "lines": [
+   {
+    "n": "5:96",
+    "text": "To hunt and to eat the fish of the sea is made lawful for you, a provision for you and for seafarers; but to hunt on land is forbidden you so long as ye are on the pilgrimage. Be mindful of your duty to Allah, unto Whom ye will be gathered.",
+    "original": "أُحِلَّ لَكُمْ صَيْدُ ٱلْبَحْرِ وَطَعَامُهُۥ مَتَٰعًۭا لَّكُمْ وَلِلسَّيَّارَةِ ۖ وَحُرِّمَ عَلَيْكُمْ صَيْدُ ٱلْبَرِّ مَا دُمْتُمْ حُرُمًۭا ۗ وَٱتَّقُوا۟ ٱللَّهَ ٱلَّذِىٓ إِلَيْهِ تُحْشَرُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -77666,6 +78202,36 @@
     "n": "6:101",
     "text": "The Originator of the heavens and the earth! How can He have a child, when there is for Him no consort, when He created all things and is Aware of all things?",
     "original": "بَدِيعُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ أَنَّىٰ يَكُونُ لَهُۥ وَلَدٌۭ وَلَمْ تَكُن لَّهُۥ صَٰحِبَةٌۭ ۖ وَخَلَقَ كُلَّ شَىْءٍۢ ۖ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌۭ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 6:118": {
+  "lines": [
+   {
+    "n": "6:118",
+    "text": "Eat of that over which the name of Allah hath been mentioned, if ye are believers in His revelations.",
+    "original": "فَكُلُوا۟ مِمَّا ذُكِرَ ٱسْمُ ٱللَّهِ عَلَيْهِ إِن كُنتُم بِـَٔايَٰتِهِۦ مُؤْمِنِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 6:145": {
+  "lines": [
+   {
+    "n": "6:145",
+    "text": "Say: I find not in that which is revealed unto me aught prohibited to an eater that he eat thereof, except it be carrion, or blood poured forth, or swineflesh - for that verily is foul - or the abomination which was immolated to the name of other than Allah. But whoso is compelled (thereto), neither craving nor transgressing, (for him) lo! thy Lord is Forgiving, Merciful.",
+    "original": "قُل لَّآ أَجِدُ فِى مَآ أُوحِىَ إِلَىَّ مُحَرَّمًا عَلَىٰ طَاعِمٍۢ يَطْعَمُهُۥٓ إِلَّآ أَن يَكُونَ مَيْتَةً أَوْ دَمًۭا مَّسْفُوحًا أَوْ لَحْمَ خِنزِيرٍۢ فَإِنَّهُۥ رِجْسٌ أَوْ فِسْقًا أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ ۚ فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍۢ وَلَا عَادٍۢ فَإِنَّ رَبَّكَ غَفُورٌۭ رَّحِيمٌۭ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 6:146": {
+  "lines": [
+   {
+    "n": "6:146",
+    "text": "Unto those who are Jews We forbade every animal with claws. And of the oxen and the sheep forbade We unto them the fat thereof save that upon the backs or the entrails, or that which is mixed with the bone. That we awarded them for their rebellion. And lo! we verily are truthful.",
+    "original": "وَعَلَى ٱلَّذِينَ هَادُوا۟ حَرَّمْنَا كُلَّ ذِى ظُفُرٍۢ ۖ وَمِنَ ٱلْبَقَرِ وَٱلْغَنَمِ حَرَّمْنَا عَلَيْهِمْ شُحُومَهُمَآ إِلَّا مَا حَمَلَتْ ظُهُورُهُمَآ أَوِ ٱلْحَوَايَآ أَوْ مَا ٱخْتَلَطَ بِعَظْمٍۢ ۚ ذَٰلِكَ جَزَيْنَٰهُم بِبَغْيِهِمْ ۖ وَإِنَّا لَصَٰدِقُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -80795,6 +81361,19 @@
    {
     "n": "11:29",
     "text": "For the gifts and the calling of God are irrevocable."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "romans|Rom 14:2-3": {
+  "lines": [
+   {
+    "n": "14:2",
+    "text": "One man has faith to eat all things, but he who is weak eats only vegetables."
+   },
+   {
+    "n": "14:3",
+    "text": "Don’t let him who eats despise him who doesn’t eat. Don’t let him who doesn’t eat judge him who eats, for God has accepted him."
    }
   ],
   "edition": "World English Bible (public domain)."

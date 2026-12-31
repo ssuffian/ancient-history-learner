@@ -139,6 +139,7 @@ const SHORT: Record<string, string> = {
   "karaites-org": "Karaite Jews of America,",
   "moment-tu-bishvat": "Moment Magazine,",
   "my-jewish-learning": "My Jewish Learning,",
+  islamqa: "IslamQA.org,", usccb: "U.S. Catholic bishops,", "pew-jews-2021": "Pew survey of 2020,", "pew-muslims-2017": "Pew survey of 2017,", "doctrine-and-covenants": "Doctrine and Covenants",
   "nacoej-ethiopian-holidays": "NACOEJ, Holidays of the Ethiopian Jews,",
   "nostra-aetate": "Nostra Aetate, 1965",
   "ono-college": "Ono Academic College,",

@@ -665,6 +665,11 @@
   also: [kashrut, kashrus, treif, trayf, pork, milk and meat, separate milk and meat, shellfish, keeping kosher]
   text: "Fit to eat by Jewish law. The Torah allows animals that chew their food twice and have split hooves, and fish with fins and scales. So pork and shellfish are out. “Do not cook a young goat in its mother’s milk” became the rule to keep milk and meat apart. When most Jews began to keep these rules is argued. Yonatan Adler, an Israeli archaeologist, notes that people in Jerusalem still ate catfish, which has no scales, under Persian rule, which ended in 332 BCE. He finds the first clear signs of the rules in the 100s BCE. The older view is that Jews took on the Torah’s laws in the 400s BCE."
   cites: ["lev|Lev 11:2-12", "exod|Exod 23:19", "deut|Deut 14:21", "adler-2022|pp. 46–49", "adler-2022|pp. 10–12"]
+- term: Halal
+  kind: idea
+  also: [halal food, halal meat, haram, zabiha, dhabihah, muslim food rules, muslim diet]
+  text: "Allowed by Muslim law. The word is Arabic and is used most often for food. The Qur’an forbids pork, blood, animals found dead, and meat offered to any god but God. It also forbids strong drink. Animals are killed with a quick cut across the throat, in God’s name. The opposite of halal is haram, which means forbidden."
+  cites: ["quran|Q 5:3", "quran|Q 5:90-91", "wikipedia|Dhabihah"]
 - term: Mezuzah
   kind: idea
   also: [mezuza, thing on the doorpost, box on the door, tefillin, phylacteries, teffilin]

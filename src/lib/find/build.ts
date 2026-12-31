@@ -91,7 +91,6 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
     .more = [...(things.get(plain(c.term))!.more ?? []), ...c.questions.map((id) => ({ label: torah.questions.find((q) => q.id === id)!.question, href: `/questions/${id}` }))];
   for (const c of torah.customs ?? []) {
     add({ kind: "Rules and customs", name: c.title, also: c.also, text: c.short, rank: RANK.card, cites: c.steps[0].cites, href: `/customs/${c.id}`, weight: 48 }, true);
-    for (const k of c.cards) (things.get(plain(k))!.more ??= []).push({ label: `${c.title}: three religions compared`, href: `/customs/${c.id}` });
   }
   for (const g of torah.branches?.groups ?? []) add({ kind: "Branch", name: g.name, match: g.short ? [g.short] : [], text: g.split, rank: RANK.note, cites: g.cites, link: { label: "On the chart of branches", href: `/branches#${g.id}` }, weight: 30 });
   for (const t of torah.traditions ?? []) {
@@ -99,6 +98,7 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
     const e = add({ kind: "Tradition", name: t.name, also: t.also, text: `${t.text} When: ${t.when}.`, rank: RANK.card, cites: t.cites, stories: storyLinks([t.story]), link: card && { label: `The story: ${card.term}`, href: searchLink(card.term) }, weight: 46 });
     if (e.kind === "Word") e.kind = "Holiday";
   }
+  for (const c of torah.customs ?? []) for (const k of c.cards) (things.get(plain(k))!.more ??= []).push({ label: `${c.title}: three religions compared`, href: `/customs/${c.id}` });
   for (const f of torah.rabbis ?? []) if (!["moses", "joshua"].includes(f.id)) add({ kind: "Person", name: f.title ?? f.name, match: [f.name, ...f.also], text: `${f.line} ${f.text}`, rank: RANK.word, cites: f.cites, link: { label: "The chain of the rabbis", href: `/rabbis#${f.id}` }, weight: 40 });
   for (const f of torah.companions ?? []) if (f.id !== "muhammad") add({ kind: "Person", name: f.title ?? f.name, match: [f.name, ...f.also], text: `${f.line} ${f.text}`, rank: RANK.word, cites: f.cites, link: { label: "Muhammad’s companions", href: `/companions#${f.id}` }, weight: 42 });
   for (const f of torah.followers ?? []) if (f.id !== "jesus") add({ kind: "Person", name: f.title ?? f.name, match: [f.name, ...f.also].filter((x) => x !== "James" && x !== "John"), text: `${f.line} ${f.text}`, rank: RANK.word, cites: f.cites, link: { label: "The followers of Jesus", href: `/followers#${f.id}` }, weight: 44 });

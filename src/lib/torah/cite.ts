@@ -211,7 +211,7 @@ const SHORT: Record<string, string> = {
   apollodorus: "Apollodorus, Library", "papyrus-anastasi-vi": "Papyrus Anastasi VI,", nachmanides: "Nachmanides on", "ibn-ezra": "Ibn Ezra on", "ben-yosef-2019": "Ben-Yosef and others, on copper and Edom",
   "assumption-of-moses": "Testament of Moses", "philo-moses": "Philo, On the Life of Moses", "sifrei-deuteronomy": "Sifrei Deuteronomy",
   egeria: "Egeria, Pilgrimage:", "clement-stromata": "Clement of Alexandria, Stromata", livy: "Livy, History of Rome",
-  muslim: "Sahih Muslim", "spinoza-1670": "Spinoza, Theologico-Political Treatise,", "driver-1895": "Driver, Deuteronomy,", "skinner-1910": "Skinner, Genesis,",
+  muslim: "Sahih Muslim", "abu-dawud": "Sunan Abi Dawud", "spinoza-1670": "Spinoza, Theologico-Political Treatise,", "driver-1895": "Driver, Deuteronomy,", "skinner-1910": "Skinner, Genesis,",
   "two-brothers": "The Tale of Two Brothers", "famine-stela": "Famine Stela", "tertullian-jews": "Tertullian, Against the Jews", "rashbam": "Rashbam",
   "maimonides-guide": "Maimonides, Guide for the Perplexed", "baal-haturim": "Baal HaTurim on", "avot-de-rabbi-natan": "Avot de-Rabbi Natan", "netziv": "The Netziv on", "lekach-tov": "Lekach Tov on",
   "epistle-of-barnabas": "Epistle of Barnabas", "deir-alla-inscription": "Deir Alla inscription,", "kubban-stela": "Kubban Stela,",

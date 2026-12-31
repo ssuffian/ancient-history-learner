@@ -53,6 +53,12 @@ describe("rules and customs", { timeout: 20_000 }, () => {
     const e = (await getEntries()).find((x) => x.name === "Daily prayer")!;
     for (const word of ["salah", "amidah", "lord’s prayer"]) expect(e.also).toContain(word);
   });
+  it("compares birth, marriage and death, and is found by the names people know", async () => {
+    await open("life-events");
+    expect(screen.getByRole("heading", { name: "Burying or burning the body" })).toBeTruthy();
+    const e = (await getEntries()).find((x) => x.name === "Birth, marriage and death")!;
+    for (const word of ["bris", "baptism", "bar mitzvah", "sitting shiva", "nikah"]) expect(e.also).toContain(word);
+  });
   it("is found from the cards for kosher and halal", async () => {
     const entries = await getEntries();
     for (const name of ["Kosher", "Halal"]) expect(entries.find((e) => e.name === name)?.more?.map((m) => m.href)).toContain("/customs/food");

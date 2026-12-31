@@ -12393,6 +12393,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1thessalonians|1 Thess 4:13-14": {
+  "lines": [
+   {
+    "n": "4:13",
+    "text": "But we don’t want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don’t grieve like the rest, who have no hope."
+   },
+   {
+    "n": "4:14",
+    "text": "For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1timothy|1 Tim 2:11-15": {
   "lines": [
    {
@@ -19019,6 +19032,27 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "acts|Acts 2:38-41": {
+  "lines": [
+   {
+    "n": "2:38",
+    "text": "Peter said to them, “Repent, and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit."
+   },
+   {
+    "n": "2:39",
+    "text": "For the promise is to you, and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”"
+   },
+   {
+    "n": "2:40",
+    "text": "With many other words he testified, and exhorted them, saying, “Save yourselves from this crooked generation!”"
+   },
+   {
+    "n": "2:41",
+    "text": "Then those who gladly received his word were baptized. There were added that day about three thousand souls."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "acts|Acts 2:4-11": {
   "lines": [
    {
@@ -21522,6 +21556,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "deut|Deut 24:1": {
+  "lines": [
+   {
+    "n": "24:1",
+    "text": "When a man taketh a wife, and marrieth her, then it cometh to pass, if she find no favour in his eyes, because he hath found some unseemly thing in her, that he writeth her a bill of divorcement, and giveth it in her hand, and sendeth her out of his house,",
+    "original": "כִּֽי־יִקַּ֥ח אִ֛ישׁ אִשָּׁ֖ה וּבְעָלָ֑הּ וְהָיָ֞ה אִם־לֹ֧א תִמְצָא־חֵ֣ן בְּעֵינָ֗יו כִּי־מָ֤צָא בָהּ֙ עֶרְוַ֣ת דָּבָ֔ר וְכָ֨תַב לָ֜הּ סֵ֤פֶר כְּרִיתֻת֙ וְנָתַ֣ן בְּיָדָ֔הּ וְשִׁלְּחָ֖הּ מִבֵּיתֽוֹ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "deut|Deut 24:15": {
   "lines": [
    {
@@ -22884,6 +22928,21 @@
     "text": "and when the LORD thy God shall deliver them up before thee, and thou shalt smite them; then thou shalt utterly destroy them; thou shalt make no covenant with them, nor show mercy unto them;",
     "original": "וּנְתָנָ֞ם יְהֹוָ֧ה אֱלֹהֶ֛יךָ לְפָנֶ֖יךָ וְהִכִּיתָ֑ם הַחֲרֵ֤ם תַּחֲרִים֙ אֹתָ֔ם לֹא־תִכְרֹ֥ת לָהֶ֛ם בְּרִ֖ית וְלֹ֥א תְחׇנֵּֽם׃"
    },
+   {
+    "n": "7:3",
+    "text": "neither shalt thou make marriages with them: thy daughter thou shalt not give unto his son, nor his daughter shalt thou take unto thy son.",
+    "original": "וְלֹ֥א תִתְחַתֵּ֖ן בָּ֑ם בִּתְּךָ֙ לֹא־תִתֵּ֣ן לִבְנ֔וֹ וּבִתּ֖וֹ לֹא־תִקַּ֥ח לִבְנֶֽךָ׃"
+   },
+   {
+    "n": "7:4",
+    "text": "For he will turn away thy son from following Me, that they may serve other gods; so will the anger of the LORD be kindled against you, and He will destroy thee quickly.",
+    "original": "כִּֽי־יָסִ֤יר אֶת־בִּנְךָ֙ מֵֽאַחֲרַ֔י וְעָבְד֖וּ אֱלֹהִ֣ים אֲחֵרִ֑ים וְחָרָ֤ה אַף־יְהֹוָה֙ בָּכֶ֔ם וְהִשְׁמִידְךָ֖ מַהֵֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "deut|Deut 7:3-4": {
+  "lines": [
    {
     "n": "7:3",
     "text": "neither shalt thou make marriages with them: thy daughter thou shalt not give unto his son, nor his daughter shalt thou take unto thy son.",
@@ -40432,6 +40491,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "gen|Gen 29:28": {
+  "lines": [
+   {
+    "n": "29:28",
+    "text": "And Jacob did so, and fulfilled her week; and he gave him Rachel his daughter to wife.",
+    "original": "וַיַּ֤עַשׂ יַעֲקֹב֙ כֵּ֔ן וַיְמַלֵּ֖א שְׁבֻ֣עַ זֹ֑את וַיִּתֶּן־ל֛וֹ אֶת־רָחֵ֥ל בִּתּ֖וֹ ל֥וֹ לְאִשָּֽׁה׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "gen|Gen 29:31-35": {
   "lines": [
    {
@@ -48648,6 +48717,16 @@
     "n": "50:26",
     "text": "So Joseph died, being a hundred and ten years old. And they embalmed him, and he was put in a coffin in Egypt.",
     "original": "וַיָּ֣מׇת יוֹסֵ֔ף בֶּן־מֵאָ֥ה וָעֶ֖שֶׂר שָׁנִ֑ים וַיַּחַנְט֣וּ אֹת֔וֹ וַיִּ֥ישֶׂם בָּאָר֖וֹן בְּמִצְרָֽיִם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 50:10": {
+  "lines": [
+   {
+    "n": "50:10",
+    "text": "And they came to the threshing-floor of Atad, which is beyond the Jordan, and there they wailed with a very great and sore wailing; and he made a mourning for his father seven days.",
+    "original": "וַיָּבֹ֜אוּ עַד־גֹּ֣רֶן הָאָטָ֗ד אֲשֶׁר֙ בְּעֵ֣בֶר הַיַּרְדֵּ֔ן וַיִּ֨סְפְּדוּ־שָׁ֔ם מִסְפֵּ֛ד גָּד֥וֹל וְכָבֵ֖ד מְאֹ֑ד וַיַּ֧עַשׂ לְאָבִ֛יו אֵ֖בֶל שִׁבְעַ֥ת יָמִֽים׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -64614,6 +64693,39 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 19:3-9": {
+  "lines": [
+   {
+    "n": "19:3",
+    "text": "Pharisees came to him, testing him, and saying, “Is it lawful for a man to divorce his wife for any reason?”"
+   },
+   {
+    "n": "19:4",
+    "text": "He answered, “Haven’t you read that he who made them from the beginning made them male and female,"
+   },
+   {
+    "n": "19:5",
+    "text": "and said, ‘For this cause a man shall leave his father and mother, and shall be joined to his wife; and the two shall become one flesh?’"
+   },
+   {
+    "n": "19:6",
+    "text": "So that they are no more two, but one flesh. What therefore God has joined together, don’t let man tear apart.”"
+   },
+   {
+    "n": "19:7",
+    "text": "They asked him, “Why then did Moses command us to give her a bill of divorce, and divorce her?”"
+   },
+   {
+    "n": "19:8",
+    "text": "He said to them, “Moses, because of the hardness of your hearts, allowed you to divorce your wives, but from the beginning it has not been so."
+   },
+   {
+    "n": "19:9",
+    "text": "I tell you that whoever divorces his wife, except for sexual immorality, and marries another, commits adultery; and he who marries her when she is divorced commits adultery.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 2:1": {
   "lines": [
    {
@@ -65415,6 +65527,31 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 3:13-17": {
+  "lines": [
+   {
+    "n": "3:13",
+    "text": "Then Jesus came from Galilee to the Jordan to John, to be baptized by him."
+   },
+   {
+    "n": "3:14",
+    "text": "But John would have hindered him, saying, “I need to be baptized by you, and you come to me?”"
+   },
+   {
+    "n": "3:15",
+    "text": "But Jesus, answering, said to him, “Allow it now, for this is the fitting way for us to fulfill all righteousness.” Then he allowed him."
+   },
+   {
+    "n": "3:16",
+    "text": "Jesus, when he was baptized, went up directly from the water: and behold, the heavens were opened to him. He saw the Spirit of God descending as a dove, and coming on him."
+   },
+   {
+    "n": "3:17",
+    "text": "Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 4:1-4": {
   "lines": [
    {
@@ -66139,6 +66276,15 @@
    {
     "text": "How does the court intimidate the witnesses in giving testimony for cases of capital law? They would bring the witnesses in and intimidate them by saying to them: Perhaps what you say in your testimony is based on conjecture, or perhaps it is based on a rumor, perhaps it is testimony based on hearsay, e.g., you heard a witness testify to this in a different court, or perhaps it is based on the statement of a trusted person. Perhaps you do not know that ultimately we examine you with inquiry and interrogation, and if you are lying, your lie will be discovered. The court tells them: You should know that cases of capital law are not like cases of monetary law. In cases of monetary law, a person who testifies falsely, causing money to be given to the wrong party, can give the money to the proper owner and his sin is atoned for. In cases of capital law, if one testifies falsely, the blood of the accused and the blood of his offspring that he did not merit to produce are ascribed to the witness’s testimony until eternity. The proof for this is as we found with Cain, who killed his brother, as it is stated concerning him: “The voice of your brother’s blood [demei] cries out to Me from the ground” (Genesis 4:10). The verse does not state: Your brother’s blood [dam], in the singular, but rather: “Your brother’s blood [demei],” in the plural. This serves to teach that the loss of both his brother’s blood and the blood of his brother’s offspring are ascribed to Cain. The mishna notes: Alternatively, the phrase “your brother’s blood [demei],” written in the plural, teaches that that his blood was not gathered in one place but was splattered on the trees and on the stones. The court tells the witnesses: Therefore, Adam the first man was created alone, to teach you that with regard to anyone who destroys one soul from the Jewish people, i.e., kills one Jew, the verse ascribes him blame as if he destroyed an entire world, as Adam was one person, from whom the population of an entire world came forth. And conversely, anyone who sustains one soul from the Jewish people, the verse ascribes him credit as if he sustained an entire world. The mishna cites another reason Adam the first man was created alone: And this was done due to the importance of maintaining peace among people, so that one person will not say to another: My father, i.e., progenitor, is greater than your father. And it was also so that the heretics who believe in multiple gods will not say: There are many authorities in Heaven, and each created a different person. And this serves to tell of the greatness of the Holy One, Blessed be He, as when a person stamps several coins with one seal, they are all similar to each other. But the supreme King of kings, the Holy One, Blessed be He, stamped all people with the seal of Adam the first man, as all of them are his offspring, and not one of them is similar to another. Therefore, since all humanity descends from one person, each and every person is obligated to say: The world was created for me, as one person can be the source of all humanity, and recognize the significance of his actions. The court says to the witnesses: And perhaps you will say: Why would we want this trouble? Perhaps it would be better not to testify at all. But be aware, as is it not already stated: “And he being a witness, whether he has seen or known, if he does not utter it, then he shall bear his iniquity” (Leviticus 5:1)? It is a transgression not to testify when one can do so. And perhaps you will say: Why would we want to be responsible for the blood of this person? But be aware, as is it not already stated: “When the wicked perish, there is song” (Proverbs 11:10)?",
     "original": "כֵּיצַד מְאַיְּמִין אֶת הָעֵדִים עַל עֵדֵי נְפָשׁוֹת? הָיוּ מַכְנִיסִין אוֹתָן וּמְאַיְּמִין עֲלֵיהֶן: שֶׁמָּא תֹּאמְרוּ מֵאֹמֶד, וּמִשְּׁמוּעָה, עֵד מִפִּי עֵד, וּמִפִּי אָדָם נֶאֱמָן שָׁמַעְנוּ; אוֹ: שֶׁמָּא אִי אַתֶּם יוֹדְעִין שֶׁסּוֹפֵנוּ לִבְדּוֹק אֶתְכֶם בִּדְרִישָׁה וּבַחֲקִירָה; הֱווּ יוֹדְעִין שֶׁלֹּא כְּדִינֵי מָמוֹנוֹת דִּינֵי נְפָשׁוֹת: דִּינֵי מָמוֹנוֹת — אָדָם נוֹתֵן מָמוֹן וּמִתְכַּפֵּר לוֹ; דִּינֵי נְפָשׁוֹת — דָּמוֹ וְדַם זַרְעִיּוֹתָיו תְּלוּיִן בּוֹ עַד סוֹף הָעוֹלָם, שֶׁכֵּן מָצִינוּ בְּקַיִן שֶׁהָרַג אֶת אָחִיו, שֶׁנֶּאֱמַר (בראשית ד, י): \"דְּמֵי אָחִיךָ צֹעֲקִים\"; אֵינוֹ אוֹמֵר: דַּם אָחִיךָ, אֶלָּא \"דְּמֵי אָחִיךָ\" — דָּמוֹ וְדַם זַרְעִיּוֹתָיו. דָּבָר אַחֵר: \"דְּמֵי אָחִיךָ\", שֶׁהָיָה דָּמוֹ מֻשְׁלָךְ עַל הָעֵצִים וְעַל הָאֲבָנִים. לְפִיכָךְ נִבְרָא אָדָם יְחִידִי, לְלַמְּדָךְ, שֶׁכָּל הַמְאַבֵּד נֶפֶשׁ אַחַת מִיִּשְׂרָאֵל, מַעֲלֶה עָלָיו הַכָּתוּב, כְּאִלּוּ אִבֵּד עוֹלָם מָלֵא; וְכָל הַמְקַיֵּם נֶפֶשׁ אַחַת מִיִּשְׂרָאֵל, מַעֲלֶה עָלָיו הַכָּתוּב, כְּאִלּוּ קִיֵּם עוֹלָם מָלֵא. וּמִפְּנֵי שְׁלוֹם הַבְּרִיּוֹת, שֶׁלֹּא יֹאמַר אָדָם לַחֲבֵרוֹ: אַבָּא גָּדוֹל מֵאָבִיךָ. וְשֶׁלֹּא יְהוּ מִינִין אוֹמְרִים: הַרְבֵּה רְשׁוּיוֹת בַּשָּׁמַיִם. וּלְהַגִּיד גְּדֻלָּתוֹ שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא: שֶׁאָדָם טוֹבֵעַ כַּמָּה מַטְבְּעוֹת בְּחוֹתָם אֶחָד, וְכֻלָּן דּוֹמִין זֶה לָזֶה; וּמֶלֶךְ מַלְכֵי הַמְּלָכִים הַקָּדוֹשׁ בָּרוּךְ הוּא טָבַע כָּל אָדָם בְּחוֹתָמוֹ שֶׁל אָדָם הָרִאשׁוֹן, וְאֵין אֶחָד מֵהֶן דּוֹמֶה לַחֲבֵרוֹ. לְפִיכָךְ כָּל אֶחָד וְאֶחָד חַיָּב לוֹמַר: בִּשְׁבִילִי נִבְרָא הָעוֹלָם. וְשֶׁמָּא תֹּאמְרוּ: מַה לָּנוּ וְלַצָּרָה הַזֹּאת? וַהֲלֹא כְּבָר נֶאֱמַר (ויקרא ה, א): \"וְהוּא עֵד אוֹ רָאָה אוֹ יָדָע, אִם־לוֹא יַגִּיד\" וְגוֹמֵר. וְשֶׁמָּא תֹּאמְרוּ: מַה לָּנוּ לָחוּב בְּדָמוֹ שֶׁל זֶה? וַהֲלֹא כְּבָר נֶאֱמַר (משלי יא, י): \"וּבַאֲבֹד רְשָׁעִים רִנָּה\"."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Sanhedrin 6:5": {
+  "lines": [
+   {
+    "text": "Rabbi Meir said: The phrase “for he that is hung is a curse [kilelat] of God” should be understood as follows: When a man suffers in the wake of his sin, what expression does the Divine Presence use? I am distressed [kallani] about My head, I am distressed about My arm, meaning, I, too, suffer when the wicked are punished. From here it is derived: If God suffers such distress over the blood of the wicked that is spilled, even though they justly deserved their punishment, it can be inferred a fortiori that He suffers distress over the blood of the righteous. And the Sages said not only this, that an executed transgressor must be buried on the same day that he is killed, but they said that anyone who leaves his deceased relative overnight with-out burying him transgresses a prohibition. But if he left the deceased overnight for the sake of the deceased’s honor, e.g., to bring a coffin or shrouds for his burial, he does not transgress the prohibition against leaving him unburied overnight. After the executed transgressor is taken down he is buried, and they would not bury him in his ancestral burial plot. Rather, two graveyards were established for the burial of those executed by the court: One for those who were killed by decapitation or strangled, and one for those who were stoned or burned.",
+    "original": "אָמַר רַבִּי מֵאִיר: בְּשָׁעָה שֶׁאָדָם מִצְטָעֵר, שְׁכִינָה מָה הַלָּשׁוֹן אוֹמֶרֶת? כִּבְיָכוֹל: קַלַּנִי מֵרֹאשִׁי, קַלַּנִי מִזְּרוֹעִי. אִם כֵּן הַמָּקוֹם מִצְטָעֵר עַל דָּמָם שֶׁל רְשָׁעִים שֶׁנִּשְׁפַּךְ, קַל וָחֹמֶר עַל דָּמָן שֶׁל צַדִּיקִים. וְלֹא זוֹ בִּלְבַד, אֶלָּא כָּל הַמֵּלִין אֶת מֵתוֹ — עוֹבֵר בְּלֹא תַעֲשֶׂה. הֱלִינוֹ לִכְבוֹדוֹ, לְהָבִיא לוֹ אָרוֹן וְתַכְרִיכִים — אֵינוֹ עוֹבֵר עָלָיו. וְלֹא הָיוּ קוֹבְרִין אוֹתוֹ בְּקִבְרוֹת אֲבוֹתָיו, אֶלָּא שְׁנֵי בָּתֵּי קְבָרוֹת הָיוּ מְתֻקָּנִין לְבֵית דִּין, אֶחָד לַנֶּהֱרָגִין וְלַנֶּחְנָקִין, וְאֶחָד לַנִּסְקָלִין וְלַנִּשְׂרָפִין."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -74696,6 +74842,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:156": {
+  "lines": [
+   {
+    "n": "2:156",
+    "text": "Who say, when a misfortune striketh them: Lo! we are Allah's and lo! unto Him we are returning.",
+    "original": "ٱلَّذِينَ إِذَآ أَصَٰبَتْهُم مُّصِيبَةٌۭ قَالُوٓا۟ إِنَّا لِلَّهِ وَإِنَّآ إِلَيْهِ رَٰجِعُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 2:158": {
   "lines": [
    {
@@ -74847,6 +75003,31 @@
     "n": "2:219",
     "text": "They question thee about strong drink and games of chance. Say: In both is great sin, and (some) utility for men; but the sin of them is greater than their usefulness. And they ask thee what they ought to spend. Say: that which is superfluous. Thus Allah maketh plain to you (His) revelations, that haply ye may reflect.",
     "original": "۞ يَسْـَٔلُونَكَ عَنِ ٱلْخَمْرِ وَٱلْمَيْسِرِ ۖ قُلْ فِيهِمَآ إِثْمٌۭ كَبِيرٌۭ وَمَنَٰفِعُ لِلنَّاسِ وَإِثْمُهُمَآ أَكْبَرُ مِن نَّفْعِهِمَا ۗ وَيَسْـَٔلُونَكَ مَاذَا يُنفِقُونَ قُلِ ٱلْعَفْوَ ۗ كَذَٰلِكَ يُبَيِّنُ ٱللَّهُ لَكُمُ ٱلْءَايَٰتِ لَعَلَّكُمْ تَتَفَكَّرُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:228-229": {
+  "lines": [
+   {
+    "n": "2:228",
+    "text": "Women who are divorced shall wait, keeping themselves apart, three (monthly) courses. And it is not lawful for them that they should conceal that which Allah hath created in their wombs if they are believers in Allah and the Last Day. And their husbands would do better to take them back in that case if they desire a reconciliation. And they (women) have rights similar to those (of men) over them in kindness, and men are a degree above them. Allah is Mighty, Wise.",
+    "original": "وَٱلْمُطَلَّقَٰتُ يَتَرَبَّصْنَ بِأَنفُسِهِنَّ ثَلَٰثَةَ قُرُوٓءٍۢ ۚ وَلَا يَحِلُّ لَهُنَّ أَن يَكْتُمْنَ مَا خَلَقَ ٱللَّهُ فِىٓ أَرْحَامِهِنَّ إِن كُنَّ يُؤْمِنَّ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۚ وَبُعُولَتُهُنَّ أَحَقُّ بِرَدِّهِنَّ فِى ذَٰلِكَ إِنْ أَرَادُوٓا۟ إِصْلَٰحًۭا ۚ وَلَهُنَّ مِثْلُ ٱلَّذِى عَلَيْهِنَّ بِٱلْمَعْرُوفِ ۚ وَلِلرِّجَالِ عَلَيْهِنَّ دَرَجَةٌۭ ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ"
+   },
+   {
+    "n": "2:229",
+    "text": "Divorce must be pronounced twice and then (a woman) must be retained in honour or released in kindness. And it is not lawful for you that ye take from women aught of that which ye have given them; except (in the case) when both fear that they may not be able to keep within the limits (imposed by) Allah. And if ye fear that they may not be able to keep the limits of Allah, in that case it is no sin for either of them if the woman ransom herself. These are the limits (imposed by) Allah. Transgress them not. For whoso transgresseth Allah's limits: such are wrong-doers.",
+    "original": "ٱلطَّلَٰقُ مَرَّتَانِ ۖ فَإِمْسَاكٌۢ بِمَعْرُوفٍ أَوْ تَسْرِيحٌۢ بِإِحْسَٰنٍۢ ۗ وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا۟ مِمَّآ ءَاتَيْتُمُوهُنَّ شَيْـًٔا إِلَّآ أَن يَخَافَآ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ ۖ فَإِنْ خِفْتُمْ أَلَّا يُقِيمَا حُدُودَ ٱللَّهِ فَلَا جُنَاحَ عَلَيْهِمَا فِيمَا ٱفْتَدَتْ بِهِۦ ۗ تِلْكَ حُدُودُ ٱللَّهِ فَلَا تَعْتَدُوهَا ۚ وَمَن يَتَعَدَّ حُدُودَ ٱللَّهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:234": {
+  "lines": [
+   {
+    "n": "2:234",
+    "text": "Such of you as die and leave behind them wives, they (the wives) shall wait, keeping themselves apart, four months and ten days. And when they reach the term (prescribed for them) then there is no sin for you in aught that they may do with themselves in decency. Allah is informed of what ye do.",
+    "original": "وَٱلَّذِينَ يُتَوَفَّوْنَ مِنكُمْ وَيَذَرُونَ أَزْوَٰجًۭا يَتَرَبَّصْنَ بِأَنفُسِهِنَّ أَرْبَعَةَ أَشْهُرٍۢ وَعَشْرًۭا ۖ فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيْكُمْ فِيمَا فَعَلْنَ فِىٓ أَنفُسِهِنَّ بِٱلْمَعْرُوفِ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -75417,6 +75598,16 @@
     "n": "20:40",
     "text": "When thy sister went and said: Shall I show you one who will nurse him? and we restored thee to thy mother that her eyes might be refreshed and might not sorrow. And thou didst kill a man and We delivered thee from great distress, and tried thee with a heavy trial. And thou didst tarry years among the folk of Midian. Then camest thou (hither) by (My) providence, O Moses,",
     "original": "إِذْ تَمْشِىٓ أُخْتُكَ فَتَقُولُ هَلْ أَدُلُّكُمْ عَلَىٰ مَن يَكْفُلُهُۥ ۖ فَرَجَعْنَٰكَ إِلَىٰٓ أُمِّكَ كَىْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ ۚ وَقَتَلْتَ نَفْسًۭا فَنَجَّيْنَٰكَ مِنَ ٱلْغَمِّ وَفَتَنَّٰكَ فُتُونًۭا ۚ فَلَبِثْتَ سِنِينَ فِىٓ أَهْلِ مَدْيَنَ ثُمَّ جِئْتَ عَلَىٰ قَدَرٍۢ يَٰمُوسَىٰ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 20:55": {
+  "lines": [
+   {
+    "n": "20:55",
+    "text": "Thereof We created you, and thereunto We return you, and thence We bring you forth a second time.",
+    "original": "۞ مِنْهَا خَلَقْنَٰكُمْ وَفِيهَا نُعِيدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً أُخْرَىٰ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -77126,6 +77317,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 30:21": {
+  "lines": [
+   {
+    "n": "30:21",
+    "text": "And of His signs is this: He created for you helpmeets from yourselves that ye might find rest in them, and He ordained between you love and mercy. Lo! herein indeed are portents for folk who reflect.",
+    "original": "وَمِنْ ءَايَٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًۭا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةًۭ وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَءَايَٰتٍۢ لِّقَوْمٍۢ يَتَفَكَّرُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 30:22": {
   "lines": [
    {
@@ -77877,6 +78078,26 @@
     "n": "4:23",
     "text": "Forbidden unto you are your mothers, and your daughters, and your sisters, and your father's sisters, and your mother's sisters, and your brother's daughters and your sister's daughters, and your foster-mothers, and your foster-sisters, and your mothers-in-law, and your step-daughters who are under your protection (born) of your women unto whom ye have gone in - but if ye have not gone in unto them, then it is no sin for you (to marry their daughters) - and the wives of your sons who (spring) from your own loins. And (it is forbidden unto you) that ye should have two sisters together, except what hath already happened (of that nature) in the past. Lo! Allah is ever Forgiving, Merciful.",
     "original": "حُرِّمَتْ عَلَيْكُمْ أُمَّهَٰتُكُمْ وَبَنَاتُكُمْ وَأَخَوَٰتُكُمْ وَعَمَّٰتُكُمْ وَخَٰلَٰتُكُمْ وَبَنَاتُ ٱلْأَخِ وَبَنَاتُ ٱلْأُخْتِ وَأُمَّهَٰتُكُمُ ٱلَّٰتِىٓ أَرْضَعْنَكُمْ وَأَخَوَٰتُكُم مِّنَ ٱلرَّضَٰعَةِ وَأُمَّهَٰتُ نِسَآئِكُمْ وَرَبَٰٓئِبُكُمُ ٱلَّٰتِى فِى حُجُورِكُم مِّن نِّسَآئِكُمُ ٱلَّٰتِى دَخَلْتُم بِهِنَّ فَإِن لَّمْ تَكُونُوا۟ دَخَلْتُم بِهِنَّ فَلَا جُنَاحَ عَلَيْكُمْ وَحَلَٰٓئِلُ أَبْنَآئِكُمُ ٱلَّذِينَ مِنْ أَصْلَٰبِكُمْ وَأَن تَجْمَعُوا۟ بَيْنَ ٱلْأُخْتَيْنِ إِلَّا مَا قَدْ سَلَفَ ۗ إِنَّ ٱللَّهَ كَانَ غَفُورًۭا رَّحِيمًۭا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 4:3": {
+  "lines": [
+   {
+    "n": "4:3",
+    "text": "And if ye fear that ye will not deal fairly by the orphans, marry of the women, who seem good to you, two or three or four; and if ye fear that ye cannot do justice (to so many) then one (only) or (the captives) that your right hands possess. Thus it is more likely that ye will not do injustice.",
+    "original": "وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا۟ فِى ٱلْيَتَٰمَىٰ فَٱنكِحُوا۟ مَا طَابَ لَكُم مِّنَ ٱلنِّسَآءِ مَثْنَىٰ وَثُلَٰثَ وَرُبَٰعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا۟ فَوَٰحِدَةً أَوْ مَا مَلَكَتْ أَيْمَٰنُكُمْ ۚ ذَٰلِكَ أَدْنَىٰٓ أَلَّا تَعُولُوا۟"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 4:4": {
+  "lines": [
+   {
+    "n": "4:4",
+    "text": "And give unto the women (whom ye marry) free gift of their marriage portions; but if they of their own accord remit unto you a part thereof, then ye are welcome to absorb it (in your wealth).",
+    "original": "وَءَاتُوا۟ ٱلنِّسَآءَ صَدُقَٰتِهِنَّ نِحْلَةًۭ ۚ فَإِن طِبْنَ لَكُمْ عَن شَىْءٍۢ مِّنْهُ نَفْسًۭا فَكُلُوهُ هَنِيٓـًۭٔا مَّرِيٓـًۭٔا"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -79522,6 +79743,36 @@
     "n": "8:30",
     "text": "And when those who disbelieve plot against thee (O Muhammad) to wound thee fatally, or to kill thee or to drive thee forth; they plot, but Allah (also) plotteth; and Allah is the best of plotters.",
     "original": "وَإِذْ يَمْكُرُ بِكَ ٱلَّذِينَ كَفَرُوا۟ لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ ۚ وَيَمْكُرُونَ وَيَمْكُرُ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَٰكِرِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 80:18-22": {
+  "lines": [
+   {
+    "n": "80:18",
+    "text": "From what thing doth He create him?",
+    "original": "مِنْ أَىِّ شَىْءٍ خَلَقَهُۥ"
+   },
+   {
+    "n": "80:19",
+    "text": "From a drop of seed. He createth him and proportioneth him,",
+    "original": "مِن نُّطْفَةٍ خَلَقَهُۥ فَقَدَّرَهُۥ"
+   },
+   {
+    "n": "80:20",
+    "text": "Then maketh the way easy for him,",
+    "original": "ثُمَّ ٱلسَّبِيلَ يَسَّرَهُۥ"
+   },
+   {
+    "n": "80:21",
+    "text": "Then causeth him to die, and burieth him;",
+    "original": "ثُمَّ أَمَاتَهُۥ فَأَقْبَرَهُۥ"
+   },
+   {
+    "n": "80:22",
+    "text": "Then, when He will, He bringeth him again to life.",
+    "original": "ثُمَّ إِذَا شَآءَ أَنشَرَهُۥ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -81813,6 +82064,19 @@
    {
     "n": "5:19",
     "text": "For as through the one man’s disobedience many were made sinners, even so through the obedience of the one, many will be made righteous."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "romans|Rom 6:3-4": {
+  "lines": [
+   {
+    "n": "6:3",
+    "text": "Or don’t you know that all we who were baptized into Christ Jesus were baptized into his death?"
+   },
+   {
+    "n": "6:4",
+    "text": "We were buried therefore with him through baptism into death, that just as Christ was raised from the dead through the glory of the Father, so we also might walk in newness of life."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -84939,6 +85203,15 @@
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
  },
+ "talmud-bavli|Moed Katan 27b:4": {
+  "lines": [
+   {
+    "text": "Likewise, at first taking the dead out for burial was more difficult for the relatives than the actual death, because it was customary to bury the dead in expensive shrouds, which the poor could not afford. The problem grew to the point that relatives would sometimes abandon the corpse and run away. This lasted until Rabban Gamliel came and acted with frivolity, meaning that he waived his dignity, by leaving instructions that he be taken out for burial in linen garments. And the people adopted this practice after him and had themselves taken out for burial in linen garments. Rav Pappa said: And nowadays, everyone follows the practice of taking out the dead for burial even in plain hemp garments [tzerada] that cost only a dinar.",
+    "original": "בָּרִאשׁוֹנָה הָיְתָה הוֹצָאַת הַמֵּת קָשָׁה לִקְרוֹבָיו יוֹתֵר מִמִּיתָתוֹ, עַד שֶׁהָיוּ קְרוֹבָיו מַנִּיחִין אוֹתוֹ וּבוֹרְחִין. עַד שֶׁבָּא רַבָּן גַּמְלִיאֵל וְנָהַג קַלּוּת רֹאשׁ בְּעַצְמוֹ, וְיָצָא בִּכְלֵי פִשְׁתָּן, וְנָהֲגוּ הָעָם אַחֲרָיו לָצֵאת בִּכְלֵי פִשְׁתָּן. אָמַר רַב פָּפָּא: וְהָאִידָּנָא נְהוּג עָלְמָא אֲפִילּוּ בְּצַרְדָּא בַּר זוּזָא."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
  "talmud-bavli|Moed Katan 28a:3": {
   "lines": [
    {
@@ -86728,6 +87001,15 @@
    {
     "text": "Rav Amram, son of Rabbi Shimon bar Abba, said that Rabbi Shimon bar Abba said that Rabbi Ḥanina said: Jerusalem was destroyed only because the people did not rebuke one another, as it is stated: “Her ministers were like stags that found no pasture, and they walked without strength before their pursuer” (Lamentations 1:6). Just as this stag turns its head toward the other’s tail when it grazes, and each one feeds on its own, so too, the Jewish people in that generation lowered their faces to the ground and did not rebuke one another. Rabbi Yehuda said: Jerusalem was destroyed only because they disparaged the Torah scholars in it, as it is stated: “And they mocked the messengers of God and disdained His words and taunted His prophets, until the wrath of God arose against His people, until it could not be healed” (II Chronicles 36:16). What is the meaning of: Until it could not be healed? Rav Yehuda said that Rav said: It means that anyone who disparages Torah scholars cannot be healed from his wound.",
     "original": "אָמַר רַב עַמְרָם בְּרֵיהּ דְּרַבִּי שִׁמְעוֹן בַּר אַבָּא, אָמַר רַבִּי שִׁמְעוֹן בַּר אַבָּא, אָמַר רַבִּי חֲנִינָא: לֹא חָרְבָה יְרוּשָׁלַיִם אֶלָּא בִּשְׁבִיל שֶׁלֹּא הוֹכִיחוּ זֶה אֶת זֶה, שֶׁנֶּאֱמַר: ״הָיוּ שָׂרֶיהָ כְּאַיָּלִים לֹא מָצְאוּ מִרְעֶה״. מָה אַיִל זֶה, רֹאשׁוֹ שֶׁל זֶה בְּצַד זְנָבוֹ שֶׁל זֶה, אַף יִשְׂרָאֵל שֶׁבְּאוֹתוֹ הַדּוֹר כָּבְשׁוּ פְּנֵיהֶם בַּקַּרְקַע וְלֹא הוֹכִיחוּ זֶה אֶת זֶה. אָמַר רַבִּי יְהוּדָה: לֹא חָרְבָה יְרוּשָׁלַיִם אֶלָּא בִּשְׁבִיל שֶׁבִּיזּוּ בָּהּ תַּלְמִידֵי חֲכָמִים, שֶׁנֶּאֱמַר: ״וַיִּהְיוּ מַלְעִיבִים בְּמַלְאֲכֵי הָאֱלֹהִים וּבוֹזִים דְּבָרָיו וּמִתַּעְתְּעִים בִּנְבִיאָיו עַד עֲלוֹת חֲמַת ה׳ בְּעַמּוֹ עַד [לְ]אֵין מַרְפֵּא״. מַאי ״עַד לְאֵין מַרְפֵּא״? אָמַר רַב יְהוּדָה אָמַר רַב: כׇּל הַמְבַזֶּה תַּלְמִידֵי חֲכָמִים אֵין לוֹ רְפוּאָה לְמַכָּתוֹ."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Shabbat 137b:6": {
+  "lines": [
+   {
+    "text": "We learned in the mishna: If he circumcised a child but did not uncover the area of the circumcision, it is as if he did not circumcise him. The Sages taught in a Tosefta that one who circumcises a child recites: Who has made us holy through His commandments, and commanded us concerning circumcision. The father of the circumcised child recites: Who has made us holy through His commandments, and commanded us to bring him into the covenant of Abraham, our father. Those standing there recite: Just as he has entered into the covenant, so may he enter into Torah, marriage, and good deeds.",
+    "original": "מָל וְלֹא פָּרַע. תָּנוּ רַבָּנַן, הַמָּל אוֹמֵר: ״אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ עַל הַמִּילָה״. אֲבִי הַבֵּן אוֹמֵר: ״אֲשֶׁר קִדְּשָׁנוּ בְּמִצְוֹתָיו וְצִוָּנוּ לְהַכְנִיסוֹ בִּבְרִיתוֹ שֶׁל אַבְרָהָם אָבִינוּ״. הָעוֹמְדִים אוֹמְרִים: ״כְּשֵׁם שֶׁנִּכְנַס לַבְּרִית, כָּךְ יִכָּנֵס לְתוֹרָה לְחוּפָּה וּלְמַעֲשִׂים טוֹבִים״."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

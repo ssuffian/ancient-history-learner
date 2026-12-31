@@ -817,6 +817,8 @@ about:
     about: "A history of Rome from its beginnings, written in Latin by Livy, who lived at the time of the emperor Augustus."
   muslim:
     about: "One of the two most trusted Sunni collections of hadith, reports of what Muhammad said and did. Muslim ibn al-Hajjaj put it together in the 800s CE."
+  abu-dawud:
+    about: "One of the six main Sunni collections of hadith, reports of what Muhammad said and did. Abu Dawud put it together in the 800s CE."
   spinoza-1670:
     about: "A book on religion and freedom by Baruch Spinoza, a philosopher in the Netherlands. It argues that Moses did not write the Torah."
   driver-1895:
@@ -8705,6 +8707,165 @@ passages:
   "pew-muslims-2017|Daily prayer":
     note: "In the survey, 42 percent said that they pray all five prayers every day, and 17 percent said that they pray some of them daily."
     link: "https://www.pewresearch.org/short-reads/2017/09/01/strong-religious-beliefs-are-only-one-part-of-muslim-american-identity/"
+  "wikipedia|Brit milah":
+    note: "Describes the ceremony on the eighth day, when the child is named, and what scholars think about how the custom began."
+    link: "https://en.wikipedia.org/wiki/Brit_milah"
+  "wikipedia|Zeved habat":
+    note: "Describes the naming of Jewish girls, in the synagogue or at home, and the new ceremonies made since the 1970s."
+    link: "https://en.wikipedia.org/wiki/Zeved_habat"
+  "wikipedia|Baptism":
+    note: "Describes the ways of baptizing, the churches that do not baptize, and the Jewish washing that it grew from."
+    link: "https://en.wikipedia.org/wiki/Baptism"
+  "wikipedia|Infant baptism":
+    note: "Says which churches baptize babies and which do not, and how the custom spread from the late 100s to the 400s."
+    link: "https://en.wikipedia.org/wiki/Infant_baptism"
+  "wikipedia|Aqiqah":
+    note: "Describes the animal killed for a new baby, the shaving of the head, and the giving of a name."
+    link: "https://en.wikipedia.org/wiki/Aqiqah"
+  "wikipedia|Religion and circumcision":
+    note: "Compares what religions say about circumcision, with the churches of Egypt, Ethiopia and Eritrea that still practice it."
+    link: "https://en.wikipedia.org/wiki/Religion_and_circumcision"
+  "wikipedia|Khitan (circumcision)":
+    note: "Says that the Qur’an does not mention circumcision, that reports about Muhammad do, and that the age and the strength of the rule differ."
+    link: "https://en.wikipedia.org/wiki/Khitan_(circumcision)"
+  "wikipedia|Circumcision":
+    note: "Tells the history of the custom, with the carving in the tomb of Ankhmahor at Saqqara."
+    link: "https://en.wikipedia.org/wiki/Circumcision"
+  "wikipedia|Bar and bat mitzvah":
+    note: "Describes the ages, the ceremony and the party, and how the custom grew, with Judith Kaplan’s ceremony in 1922."
+    link: "https://en.wikipedia.org/wiki/Bar_and_bat_mitzvah"
+  "wikipedia|Confirmation":
+    note: "Compares how churches confirm people, and at what age."
+    link: "https://en.wikipedia.org/wiki/Confirmation"
+  "wikipedia|Chrismation":
+    note: "Describes the rite in which Orthodox churches put holy oil on a person, usually a baby, straight after baptism."
+    link: "https://en.wikipedia.org/wiki/Chrismation"
+  "wikipedia|Baligh":
+    note: "Describes when Islamic law counts a person as grown, and what duties begin then."
+    link: "https://en.wikipedia.org/wiki/Baligh"
+  "wikipedia|Jewish wedding":
+    note: "Describes the canopy, the ring, the contract, the seven blessings and the breaking of the glass."
+    link: "https://en.wikipedia.org/wiki/Jewish_wedding"
+  "wikipedia|Ketubah":
+    note: "Describes the Jewish marriage contract, which protects the wife if her husband dies or divorces her."
+    link: "https://en.wikipedia.org/wiki/Ketubah"
+  "wikipedia|Christian views on marriage":
+    note: "Compares what churches teach about marriage, including marriage to people of other churches, and men with several wives."
+    link: "https://en.wikipedia.org/wiki/Christian_views_on_marriage"
+  "wikipedia|Marriage in Islam":
+    note: "Describes the contract, the witnesses, the gift, the feast, and the role of the bride’s guardian in the schools of law."
+    link: "https://en.wikipedia.org/wiki/Marriage_in_Islam"
+  "wikipedia|Wedding":
+    note: "Compares weddings in many cultures. It says that a Muslim wedding needs no religious leader, though one often leads."
+    link: "https://en.wikipedia.org/wiki/Wedding"
+  "wikipedia|Polygamy in Judaism":
+    note: "Tells how having several wives was allowed but rare, how Rabbi Gershom banned it, and where it lasted longer."
+    link: "https://en.wikipedia.org/wiki/Polygamy_in_Judaism"
+  "wikipedia|Polygyny in Islam":
+    note: "Sets out the rule of up to four wives, and says that most Muslims see it as allowed but unusual."
+    link: "https://en.wikipedia.org/wiki/Polygyny_in_Islam"
+  "wikipedia|Interfaith marriage in Judaism":
+    note: "Compares Orthodox, Conservative and Reform views, and gives the figures from the survey of 2020."
+    link: "https://en.wikipedia.org/wiki/Interfaith_marriage_in_Judaism"
+  "wikipedia|Interfaith marriage in Islam":
+    note: "Describes the traditional rules for men and women, the scholars who disagree, and the law in Tunisia."
+    link: "https://en.wikipedia.org/wiki/Interfaith_marriage_in_Islam"
+  "wikipedia|Get (divorce document)":
+    note: "Describes the Jewish divorce paper, the courts, and women whose husbands refuse to give it."
+    link: "https://en.wikipedia.org/wiki/Get_(divorce_document)"
+  "wikipedia|Christian views on divorce":
+    note: "Compares Catholic, Orthodox and Protestant rules on divorce and new marriage."
+    link: "https://en.wikipedia.org/wiki/Christian_views_on_divorce"
+  "wikipedia|Divorce in Islam":
+    note: "Describes divorce by the husband, by agreement, and by a judge, and the waiting time."
+    link: "https://en.wikipedia.org/wiki/Divorce_in_Islam"
+  "wikipedia|Bereavement in Judaism":
+    note: "Describes Jewish burial, the washing of the body, the tearing of clothes, and the times of mourning."
+    link: "https://en.wikipedia.org/wiki/Bereavement_in_Judaism"
+  "wikipedia|Christian burial":
+    note: "Tells the history of Christian burial, the wake, and the change of view about cremation."
+    link: "https://en.wikipedia.org/wiki/Christian_burial"
+  "wikipedia|Islamic funeral":
+    note: "Describes the washing, the white cloth, the funeral prayer, the burial and the days of mourning."
+    link: "https://en.wikipedia.org/wiki/Islamic_funeral"
+  "wikipedia|Chevra kadisha":
+    note: "Describes the group of volunteers that washes and dresses the dead for a Jewish burial."
+    link: "https://en.wikipedia.org/wiki/Chevra_kadisha"
+  "wikipedia|Funeral":
+    note: "Compares funerals in many religions and cultures."
+    link: "https://en.wikipedia.org/wiki/Funeral"
+  "wikipedia|Shiva (Judaism)":
+    note: "Describes the seven days in which a Jewish family mourns at home and friends visit."
+    link: "https://en.wikipedia.org/wiki/Shiva_(Judaism)"
+  "wikipedia|Kaddish":
+    note: "Describes the prayer, and says that it is said for eleven months after a parent dies."
+    link: "https://en.wikipedia.org/wiki/Kaddish"
+  "wikipedia|Mahr":
+    note: "Describes the gift from the groom to the bride, and the bride price that Arabs paid before Islam."
+    link: "https://en.wikipedia.org/wiki/Mahr"
+  "wikipedia|Gershom ben Judah":
+    note: "Tells of the rabbi of Mainz, who lived about 1000 CE, and lists the rules that he made."
+    link: "https://en.wikipedia.org/wiki/Gershom_ben_Judah"
+  "wikipedia|Marriage in the Catholic Church":
+    note: "Tells how marriage by agreement alone gave way to marriage in front of a priest and witnesses."
+    link: "https://en.wikipedia.org/wiki/Marriage_in_the_Catholic_Church"
+  "wikipedia|Cremation":
+    note: "Tells the history of burning the dead, with the end of the Catholic ban in 1963."
+    link: "https://en.wikipedia.org/wiki/Cremation"
+  "bukhari|5889":
+    note: "Muhammad names five customs that belong to human nature. Circumcision is the first."
+    link: "https://sunnah.com/bukhari:5889"
+  "bukhari|2664":
+    note: "Ibn Umar was let into the army at fifteen, and not at fourteen. A later ruler took fifteen as the age between a child and a grown man."
+    link: "https://sunnah.com/bukhari:2664"
+  "bukhari|5153":
+    note: "Muhammad asks a newly married man what gift he gave his wife, and tells him to give a feast, even with one sheep."
+    link: "https://sunnah.com/bukhari:5153"
+  "bukhari|5273":
+    note: "A woman asks to leave her husband. Muhammad asks whether she will give back the garden that was his gift, and she agrees."
+    link: "https://sunnah.com/bukhari:5273"
+  "bukhari|1315":
+    note: "Muhammad tells people to hurry with the burial of the dead."
+    link: "https://sunnah.com/bukhari:1315"
+  "bukhari|1264":
+    note: "Aisha says that Muhammad was wrapped in three white cloths, without a shirt or a turban."
+    link: "https://sunnah.com/bukhari:1264"
+  "bukhari|1280":
+    note: "Muhammad says that a woman should not mourn for more than three days, except for her husband. For him she mourns four months and ten days."
+    link: "https://sunnah.com/bukhari:1280"
+  "bukhari|5136":
+    note: "Muhammad says that a woman must be asked before she is given in marriage."
+    link: "https://sunnah.com/bukhari:5136"
+  "abu-dawud|2838":
+    note: "Muhammad says that a boy’s animal is offered on the seventh day, and his head is shaved and he is given a name."
+    link: "https://sunnah.com/abudawud:2838"
+  "abu-dawud|5105":
+    note: "Abu Rafi says that he saw Muhammad speak the call to prayer in the ear of his newborn grandson Hasan."
+    link: "https://sunnah.com/abudawud:5105"
+  "abu-dawud|2178":
+    note: "Muhammad says that of all the things that are allowed, God dislikes divorce the most."
+    link: "https://sunnah.com/abudawud:2178"
+  "abu-dawud|2085":
+    note: "Muhammad says that there is no marriage without a guardian."
+    link: "https://sunnah.com/abudawud:2085"
+  "catechism|1623":
+    note: "Says that in the Latin church the couple give the sacrament to each other, and that in the Eastern rites the priest or bishop crowns them. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P52.HTM"
+  "catechism|1629":
+    note: "Says that a church court can rule that a marriage never existed. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P53.HTM"
+  "catechism|1635":
+    note: "Says that a Catholic needs permission to marry another Christian, and a special release to marry someone who is not baptized. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P53.HTM"
+  "catechism|2382":
+    note: "Says that a marriage between two baptized people ends only with death. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P87.HTM"
+  "catechism|2301":
+    note: "Says that the church permits cremation, unless it is meant to deny that the dead will rise. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P80.HTM"
+  "catechism|1252":
+    note: "Says that babies have been baptized since at least the second century, and perhaps from the start, when whole households were baptized. Our summary."
+    link: "https://www.vatican.va/archive/ENG0015/__P3K.HTM"
   "wikipedia|Constitution of Medina":
     note: "Sums up what scholars say of the document: that it is widely accepted as real, that one scholar saw eight papers in it but most now treat it as one, that the three best-known Jewish tribes are not named, that some early Muslim historians, al-Tabari among them, left it out, and that it has been called the world’s first constitution."
     link: "https://en.wikipedia.org/wiki/Constitution_of_Medina"

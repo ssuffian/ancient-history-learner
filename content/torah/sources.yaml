@@ -4398,7 +4398,7 @@ passages:
     note: "A long report about Hagar. Abraham leaves her and the baby Ishmael in an empty valley, with some dates and a little water. When the water is gone, she runs seven times between two hills to look for help. An angel digs, and the spring called Zamzam comes up."
     link: "https://sunnah.com/bukhari:3364"
   "bukhari|349":
-    note: "Muhammad tells how the angel Gabriel took him up through the heavens. At each gate a guard asks who is there. He meets Adam and other prophets."
+    note: "Muhammad tells how the angel Gabriel took him up through the heavens. At each gate a guard asks who is there. He meets Adam and other prophets. God orders fifty prayers a day, and Moses sends Muhammad back to ask for fewer, until there are five."
     link: "https://sunnah.com/bukhari:349"
   "bukhari|3356":
     note: "A one-line report: Abraham was circumcised at the age of eighty."
@@ -7860,7 +7860,7 @@ passages:
     edition: "Translation: Roberts and Donaldson, 1886 (public domain)."
     link: "https://www.earlychristianwritings.com/text/didache-roberts.html"
     lines:
-      - { n: "8", text: "But let not your fasts be with the hypocrites, for they fast on the second and fifth day of the week. Rather, fast on the fourth day and the Preparation (Friday). Do not pray like the hypocrites, but rather as the Lord commanded in His Gospel …" }
+      - { n: "8", text: "But let not your fasts be with the hypocrites, for they fast on the second and fifth day of the week. Rather, fast on the fourth day and the Preparation (Friday). Do not pray like the hypocrites, but rather as the Lord commanded in His Gospel … Thrice in the day thus pray." }
   "catholic-encyclopedia|Didache":
     edition: "By John Chapman, 1908 (public domain). A short extract."
     link: "https://www.newadvent.org/cathen/04779a.htm"
@@ -8618,6 +8618,93 @@ passages:
   "wikipedia|Week":
     note: "Describes the special days of the month in Babylon, and sets out what scholars think about where the week of seven days came from."
     link: "https://en.wikipedia.org/wiki/Week"
+  "wikipedia|Jewish prayer":
+    note: "Describes the three daily prayers, their languages, who must say them, and how they came about."
+    link: "https://en.wikipedia.org/wiki/Jewish_prayer"
+  "wikipedia|Amidah":
+    note: "Describes the prayer, when it is said, where people bow, and what the Talmud says about Gamaliel and its wording."
+    link: "https://en.wikipedia.org/wiki/Amidah"
+  "wikipedia|Liturgy of the Hours":
+    note: "Describes the daily prayers of the Catholic Church, who must say them, and the translations made after 1971."
+    link: "https://en.wikipedia.org/wiki/Liturgy_of_the_Hours"
+  "wikipedia|Agpeya":
+    note: "Describes the Coptic book of prayers for seven times of the day, and says that people wash, take off their shoes, face east and bow to the ground."
+    link: "https://en.wikipedia.org/wiki/Agpeya"
+  "wikipedia|Christian prayer":
+    note: "Describes the Lord’s Prayer, prayer at set hours, prayer before meals, and prayer in one’s own words."
+    link: "https://en.wikipedia.org/wiki/Christian_prayer"
+  "wikipedia|Salah":
+    note: "Describes the five prayers, their movements, the groups that join prayers or say three, and older customs that they resemble."
+    link: "https://en.wikipedia.org/wiki/Salah"
+  "wikipedia|Direction of prayer":
+    note: "Compares the directions in which Jews, Christians and Muslims pray."
+    link: "https://en.wikipedia.org/wiki/Direction_of_prayer"
+  "wikipedia|Qibla":
+    note: "Describes the direction toward the Kaaba, the mark in the wall of a mosque, and the earlier direction toward Jerusalem."
+    link: "https://en.wikipedia.org/wiki/Qibla"
+  "wikipedia|Al-Fatiha":
+    note: "Describes the first chapter of the Qur’an, its seven verses, and its place in the daily prayers."
+    link: "https://en.wikipedia.org/wiki/Al-Fatiha"
+  "wikipedia|Sacred language":
+    note: "Compares the languages that religions use for worship, among them Hebrew, Latin and Arabic."
+    link: "https://en.wikipedia.org/wiki/Sacred_language"
+  "wikipedia|Kneeling":
+    note: "Describes when Christians, Jews and Muslims kneel to pray."
+    link: "https://en.wikipedia.org/wiki/Kneeling"
+  "wikipedia|Rakat":
+    note: "Describes the set of movements that is repeated in each Muslim prayer."
+    link: "https://en.wikipedia.org/wiki/Rakat"
+  "wikipedia|Handwashing in Judaism":
+    note: "Describes when Jews wash their hands, and the washing before prayer."
+    link: "https://en.wikipedia.org/wiki/Handwashing_in_Judaism"
+  "wikipedia|Ablution in Christianity":
+    note: "Describes washing before prayer among early Christians and in some churches today."
+    link: "https://en.wikipedia.org/wiki/Ablution_in_Christianity"
+  "wikipedia|Wudu":
+    note: "Describes the order of washing before Muslim prayer, and the use of sand or earth when there is no water."
+    link: "https://en.wikipedia.org/wiki/Wudu"
+  "wikipedia|Kippah":
+    note: "Describes the cap, who wears it, and how customs differ between Jewish groups."
+    link: "https://en.wikipedia.org/wiki/Kippah"
+  "wikipedia|Tallit":
+    note: "Describes the shawl with fringes, when it is worn, and by whom."
+    link: "https://en.wikipedia.org/wiki/Tallit"
+  "wikipedia|Tefillin":
+    note: "Describes the two leather boxes, what is in them, and who wears them."
+    link: "https://en.wikipedia.org/wiki/Tefillin"
+  "wikipedia|Christian head covering":
+    note: "Tells how Christian women have covered their heads for prayer, where they still do, and where the custom became less common."
+    link: "https://en.wikipedia.org/wiki/Christian_head_covering"
+  "wikipedia|Intimate parts in Islam":
+    note: "Sets out what Muslim law asks women and men to cover, in prayer and at other times."
+    link: "https://en.wikipedia.org/wiki/Intimate_parts_in_Islam"
+  "wikipedia|Mosque":
+    note: "Describes the parts of a mosque and its rules, such as taking off shoes."
+    link: "https://en.wikipedia.org/wiki/Mosque"
+  "wikipedia|Prayer rug":
+    note: "Describes the small rugs that Muslims, and some Christians, use for prayer."
+    link: "https://en.wikipedia.org/wiki/Prayer_rug"
+  "wikipedia|Minyan":
+    note: "Describes the group of ten, and when Reform and Conservative Jews began to count women."
+    link: "https://en.wikipedia.org/wiki/Minyan"
+  "wikipedia|Book of Daniel":
+    note: "Says when the book is set, and why historians think that it was written in the 100s BCE."
+    link: "https://en.wikipedia.org/wiki/Book_of_Daniel"
+  "wikipedia|Canonical hours":
+    note: "Tells how Christian prayer at set hours grew, from the first handbooks to Benedict."
+    link: "https://en.wikipedia.org/wiki/Canonical_hours"
+  "bukhari|645":
+    note: "Muhammad says that prayer in a group is twenty-seven times better than prayer alone."
+    link: "https://sunnah.com/bukhari:645"
+  "bukhari|335":
+    note: "Muhammad lists what God gave him alone. One thing is that the whole earth is a place to pray."
+    link: "https://sunnah.com/bukhari:335"
+  "bukhari|8":
+    note: "Muhammad names the five things on which Islam is built. Prayer is the second."
+    link: "https://sunnah.com/bukhari:8"
+  "pew-muslims-2017|Daily prayer":
+    note: "In the survey, 42 percent said that they pray all five prayers every day, and 17 percent said that they pray some of them daily."
+    link: "https://www.pewresearch.org/short-reads/2017/09/01/strong-religious-beliefs-are-only-one-part-of-muslim-american-identity/"
   "wikipedia|Constitution of Medina":
     note: "Sums up what scholars say of the document: that it is widely accepted as real, that one scholar saw eight papers in it but most now treat it as one, that the three best-known Jewish tribes are not named, that some early Muslim historians, al-Tabari among them, left it out, and that it has been called the world’s first constitution."
     link: "https://en.wikipedia.org/wiki/Constitution_of_Medina"

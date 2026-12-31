@@ -47,6 +47,12 @@ describe("rules and customs", { timeout: 20_000 }, () => {
     render(await HolidayPage({ params: Promise.resolve({ id: "shabbat" }) }));
     expect(screen.getByRole("link", { name: "The weekly holy day" }).getAttribute("href")).toBe("/customs/holy-day");
   });
+  it("compares daily prayer, and is found by the names people know", async () => {
+    await open("daily-prayer");
+    expect(screen.getByRole("heading", { name: "Which way people face" })).toBeTruthy();
+    const e = (await getEntries()).find((x) => x.name === "Daily prayer")!;
+    for (const word of ["salah", "amidah", "lord’s prayer"]) expect(e.also).toContain(word);
+  });
   it("is found from the cards for kosher and halal", async () => {
     const entries = await getEntries();
     for (const name of ["Kosher", "Halal"]) expect(entries.find((e) => e.name === name)?.more?.map((m) => m.href)).toContain("/customs/food");

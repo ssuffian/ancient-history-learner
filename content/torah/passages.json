@@ -3295,6 +3295,27 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1corinthians|1 Cor 11:4-7": {
+  "lines": [
+   {
+    "n": "11:4",
+    "text": "Every man praying or prophesying, having his head covered, dishonors his head."
+   },
+   {
+    "n": "11:5",
+    "text": "But every woman praying or prophesying with her head uncovered dishonors her head. For it is one and the same thing as if she were shaved."
+   },
+   {
+    "n": "11:6",
+    "text": "For if a woman is not covered, let her hair also be cut off. But if it is shameful for a woman to have her hair cut off or be shaved, let her be covered."
+   },
+   {
+    "n": "11:7",
+    "text": "For a man indeed ought not to have his head covered, because he is the image and glory of God, but the woman is the glory of the man."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1corinthians|1 Cor 15:21-22": {
   "lines": [
    {
@@ -65499,6 +65520,44 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 6:5-6": {
+  "lines": [
+   {
+    "n": "6:5",
+    "text": "“When you pray, you shall not be as the hypocrites, for they love to stand and pray in the synagogues and in the corners of the streets, that they may be seen by men. Most certainly, I tell you, they have received their reward."
+   },
+   {
+    "n": "6:6",
+    "text": "But you, when you pray, enter into your inner room, and having shut your door, pray to your Father who is in secret, and your Father who sees in secret will reward you openly."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "matthew|Matt 6:9-13": {
+  "lines": [
+   {
+    "n": "6:9",
+    "text": "Pray like this: ‘Our Father in heaven, may your name be kept holy."
+   },
+   {
+    "n": "6:10",
+    "text": "Let your Kingdom come. Let your will be done, as in heaven, so on earth."
+   },
+   {
+    "n": "6:11",
+    "text": "Give us today our daily bread."
+   },
+   {
+    "n": "6:12",
+    "text": "Forgive us our debts, as we also forgive our debtors."
+   },
+   {
+    "n": "6:13",
+    "text": "Bring us not into temptation, but deliver us from the evil one. For yours is the Kingdom, the power, and the glory forever. Amen.’"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 9:13": {
   "lines": [
    {
@@ -65786,6 +65845,46 @@
    {
     "text": "In the case of a spark that emerged from under the hammer of a blacksmith and started a fire, causing damage, the blacksmith is liable for the damage caused. In the case of a camel that was laden with flax and was passing through the public domain, and its flax extended into a store and the flax caught fire from a lamp in the store belonging to the storekeeper, and as a result of the burning flax the camel set fire to the building together with all its contents, the owner of the camel is liable. But if the storekeeper placed his lamp outside, thereby causing the flax on the camel to catch fire, and consequently the building was set on fire, the storekeeper is liable. Rabbi Yehuda says: In a case where the lamp placed outside was a Hanukkah lamp, the storekeeper is exempt, since it is a mitzva for a Hanukkah lamp to be placed outside.",
     "original": "גֵּץ שֶׁיָּצָא מִתַּחַת הַפַּטִּישׁ, וְהִזִּיק — חַיָּב. גָּמָל שֶׁהָיָה טָעוּן פִּשְׁתָּן וְעָבַר בִּרְשׁוּת הָרַבִּים, וְנִכְנְסָה פִּשְׁתָּנוֹ לְתוֹךְ הַחֲנוּת, וְדָלְקָה בְּנֵרוֹ שֶׁל חֶנְוָנִי וְהִדְלִיק אֶת הַבִּירָה — בַּעַל הַגָּמָל חַיָּב. הִנִּיחַ חֶנְוָנִי נֵרוֹ מִבַּחוּץ — הַחֶנְוָנִי חַיָּב; רַבִּי יְהוּדָה אוֹמֵר: בְּנֵר חֲנֻכָּה פָּטוּר."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Berakhot 3:3": {
+  "lines": [
+   {
+    "text": "Women, slaves and minors are exempt from the recitation of Shema and from phylacteries, but are obligated in prayer, mezuza and Grace after Meals.",
+    "original": "נָשִׁים, וַעֲבָדִים, וּקְטַנִּים — פְּטוּרִין מִקְּרִיאַת שְׁמַע וּמִן הַתְּפִלִּין; וְחַיָּבִין בַּתְּפִלָּה וּבַמְּזוּזָה וּבְבִרְכַּת הַמָּזוֹן."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Berakhot 4:1": {
+  "lines": [
+   {
+    "text": "This mishna determines the times beyond which the different prayers may not be recited. According to the Rabbis, the morning prayer may be recited until noon. Rabbi Yehuda says: It may be recited only until four hours after sunrise. According to the Rabbis, the afternoon prayer may be recited until the evening. Rabbi Yehuda says: It may be recited only until the midpoint of the afternoon [pelag haminḥa], i.e., the midpoint of the period that begins with the sacrifice of the daily afternoon offering and ends at nightfall, which is the end of the afternoon. The evening prayer may be recited throughout the night and is not fixed to a specific hour. According to the Rabbis, the additional prayer may be recited all day. Rabbi Yehuda says: It may be recited only until seven hours after sunrise.",
+    "original": "תְּפִלַּת הַשַּׁחַר עַד חֲצוֹת; רַבִּי יְהוּדָה אוֹמֵר: עַד אַרְבַּע שָׁעוֹת. תְּפִלַּת הַמִּנְחָה עַד הָעֶרֶב; רַבִּי יְהוּדָה אוֹמֵר: עַד פְּלַג הַמִּנְחָה. תְּפִלַּת הָעֶרֶב אֵין לָהּ קֶבַע. וְשֶׁל מוּסָפִין כָּל הַיּוֹם; רַבִּי יְהוּדָה אוֹמֵר: עַד שֶׁבַע שָׁעוֹת."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Berakhot 4:3": {
+  "lines": [
+   {
+    "text": "The mishna cites a dispute with regard to the obligation to recite the Amida prayer, also known as Shemoneh Esreh, the prayer of eighteen blessings, or simply as tefilla, prayer. Rabban Gamliel says: Each and every day a person recites the prayer of eighteen blessings. Rabbi Yehoshua says: A short prayer is sufficient, and one only recites an abridged version of the prayer of eighteen blessings. Rabbi Akiva says an intermediate opinion: If he is fluent in his prayer, he recites the prayer of eighteen blessings, and if not, he need only recite an abridged version of the prayer of eighteen blessings.",
+    "original": "רַבָּן גַּמְלִיאֵל אוֹמֵר: בְּכָל יוֹם מִתְפַּלֵּל אָדָם שְׁמוֹנֶה עֶשְׂרֵה. רַבִּי יְהוֹשֻׁעַ אוֹמֵר: מֵעֵין שְׁמוֹנֶה עֶשְׂרֵה. רַבִּי עֲקִיבָא אוֹמֵר: אִם שְׁגוּרָה תְּפִלָּתוֹ בְּפִיו, יִתְפַּלֵּל שְׁמוֹנֶה עֶשְׂרֵה; וְאִם לָאו — מֵעֵין שְׁמוֹנֶה עֶשְׂרֵה."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Berakhot 4:5-6": {
+  "lines": [
+   {
+    "text": "While praying, one must face toward the direction of the Holy Temple. One who was riding on a donkey should dismount and pray calmly. If he is unable to dismount, he should turn his face toward the direction of the Temple. If he is unable to turn his face, it is sufficient that he focus his heart opposite the Holy of Holies.",
+    "original": "הָיָה רוֹכֵב עַל הַחֲמוֹר, יֵרֵד; וְאִם אֵינוֹ יָכוֹל לֵירֵד, יַחֲזִיר אֶת פָּנָיו; וְאִם אֵינוֹ יָכוֹל לְהַחֲזִיר אֶת פָּנָיו, יְכַוֵּן אֶת לִבּוֹ כְּנֶגֶד בֵּית קֹדֶשׁ הַקֳּדָשִׁים."
+   },
+   {
+    "text": "Similarly, one who was traveling in a ship or on a wagon or on a raft [asda] and is unable to turn and face in the direction of Jerusalem, should focus his heart opposite the Holy of Holies.",
+    "original": "הָיָה יוֹשֵׁב בִּסְפִינָה, אוֹ בְּקָרוֹן, אוֹ בְּאַסְדָּא — יְכַוֵּן אֶת לִבּוֹ כְּנֶגֶד בֵּית קֹדֶשׁ הַקֳּדָשִׁים."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -71707,6 +71806,16 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "ps|Ps 119:164": {
+  "lines": [
+   {
+    "n": "119:164",
+    "text": "Seven times a day do I praise Thee, because of Thy righteous ordinances.",
+    "original": "שֶׁ֣בַע בַּ֭יּוֹם הִלַּלְתִּ֑יךָ עַ֝֗ל מִשְׁפְּטֵ֥י צִדְקֶֽךָ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "ps|Ps 121:1-2": {
   "lines": [
    {
@@ -72171,6 +72280,46 @@
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "quran|Q 1:1-7": {
+  "lines": [
+   {
+    "n": "1:1",
+    "text": "In the name of Allah, the Beneficent, the Merciful.",
+    "original": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+   },
+   {
+    "n": "1:2",
+    "text": "Praise be to Allah, Lord of the Worlds,",
+    "original": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ"
+   },
+   {
+    "n": "1:3",
+    "text": "The Beneficent, the Merciful.",
+    "original": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
+   },
+   {
+    "n": "1:4",
+    "text": "Master of the Day of Judgment,",
+    "original": "مَٰلِكِ يَوْمِ ٱلدِّينِ"
+   },
+   {
+    "n": "1:5",
+    "text": "Thee (alone) we worship; Thee (alone) we ask for help.",
+    "original": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+   },
+   {
+    "n": "1:6",
+    "text": "Show us the straight path,",
+    "original": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+   },
+   {
+    "n": "1:7",
+    "text": "The path of those whom Thou hast favoured; Not the (path) of those who earn Thine anger nor of those who go astray.",
+    "original": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
  "quran|Q 1:2": {
   "lines": [
@@ -75132,6 +75281,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 20:14": {
+  "lines": [
+   {
+    "n": "20:14",
+    "text": "Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance.",
+    "original": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 20:17-23": {
   "lines": [
    {
@@ -76777,6 +76936,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 29:45": {
+  "lines": [
+   {
+    "n": "29:45",
+    "text": "Recite that which hath been inspired in thee of the Scripture, and establish worship. Lo! worship preserveth from lewdness and iniquity, but verily remembrance of Allah is more important. And Allah knoweth what ye do.",
+    "original": "ٱتْلُ مَآ أُوحِىَ إِلَيْكَ مِنَ ٱلْكِتَٰبِ وَأَقِمِ ٱلصَّلَوٰةَ ۖ إِنَّ ٱلصَّلَوٰةَ تَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ ۗ وَلَذِكْرُ ٱللَّهِ أَكْبَرُ ۗ وَٱللَّهُ يَعْلَمُ مَا تَصْنَعُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 29:48": {
   "lines": [
    {
@@ -77657,6 +77826,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 4:103": {
+  "lines": [
+   {
+    "n": "4:103",
+    "text": "When ye have performed the act of worship, remember Allah, standing, sitting and reclining. And when ye are in safety, observe proper worship. Worship at fixed times hath been enjoined on the believers.",
+    "original": "فَإِذَا قَضَيْتُمُ ٱلصَّلَوٰةَ فَٱذْكُرُوا۟ ٱللَّهَ قِيَٰمًۭا وَقُعُودًۭا وَعَلَىٰ جُنُوبِكُمْ ۚ فَإِذَا ٱطْمَأْنَنتُمْ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ ۚ إِنَّ ٱلصَّلَوٰةَ كَانَتْ عَلَى ٱلْمُؤْمِنِينَ كِتَٰبًۭا مَّوْقُوتًۭا"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 4:157-158": {
   "lines": [
    {
@@ -78118,6 +78297,16 @@
     "n": "5:5",
     "text": "This day are (all) good things made lawful for you. The food of those who have received the Scripture is lawful for you, and your food is lawful for them. And so are the virtuous women of the believers and the virtuous women of those who received the Scripture before you (lawful for you) when ye give them their marriage portions and live with them in honour, not in fornication, nor taking them as secret concubines. Whoso denieth the faith, his work is vain and he will be among the losers in the Hereafter.",
     "original": "ٱلْيَوْمَ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ ۖ وَطَعَامُ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ حِلٌّۭ لَّكُمْ وَطَعَامُكُمْ حِلٌّۭ لَّهُمْ ۖ وَٱلْمُحْصَنَٰتُ مِنَ ٱلْمُؤْمِنَٰتِ وَٱلْمُحْصَنَٰتُ مِنَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ مِن قَبْلِكُمْ إِذَآ ءَاتَيْتُمُوهُنَّ أُجُورَهُنَّ مُحْصِنِينَ غَيْرَ مُسَٰفِحِينَ وَلَا مُتَّخِذِىٓ أَخْدَانٍۢ ۗ وَمَن يَكْفُرْ بِٱلْإِيمَٰنِ فَقَدْ حَبِطَ عَمَلُهُۥ وَهُوَ فِى ٱلْءَاخِرَةِ مِنَ ٱلْخَٰسِرِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 5:6": {
+  "lines": [
+   {
+    "n": "5:6",
+    "text": "O ye who believe! When ye rise up for prayer, wash you faces, and your hands up to the elbows, and lightly rub your heads and (wash) your feet up to the ankles. And if ye are unclean, purify yourselves. And if ye are sick or on a journey, or one of you cometh from the closet, or ye have had contact with women, and ye find not water, then go to clean, high ground and rub your faces and your hands with some of it. Allah would not place a burden on you, but He would purify you and would perfect His grace upon you, that ye may give thanks.",
+    "original": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا قُمْتُمْ إِلَى ٱلصَّلَوٰةِ فَٱغْسِلُوا۟ وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى ٱلْمَرَافِقِ وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ ۚ وَإِن كُنتُمْ جُنُبًۭا فَٱطَّهَّرُوا۟ ۚ وَإِن كُنتُم مَّرْضَىٰٓ أَوْ عَلَىٰ سَفَرٍ أَوْ جَآءَ أَحَدٌۭ مِّنكُم مِّنَ ٱلْغَآئِطِ أَوْ لَٰمَسْتُمُ ٱلنِّسَآءَ فَلَمْ تَجِدُوا۟ مَآءًۭ فَتَيَمَّمُوا۟ صَعِيدًۭا طَيِّبًۭا فَٱمْسَحُوا۟ بِوُجُوهِكُمْ وَأَيْدِيكُم مِّنْهُ ۚ مَا يُرِيدُ ٱللَّهُ لِيَجْعَلَ عَلَيْكُم مِّنْ حَرَجٍۢ وَلَٰكِن يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُۥ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -83031,6 +83220,39 @@
    {
     "text": "The dispute between the Rabbis and Rabbi Yehuda with regard to the times beyond which the different prayers may not be recited is rooted in a profound disagreement, also manifest in a later amoraic dispute. It was stated: Rabbi Yosei, son of Rabbi Ḥanina, said: The practice of praying three times daily is ancient, albeit not in its present form; prayers were instituted by the Patriarchs. However, Rabbi Yehoshua ben Levi said that the prayers were instituted based on the daily offerings sacrificed in the Holy Temple, and the prayers parallel the offerings, in terms of both time and characteristics.",
     "original": "אִיתְּמַר, רַבִּי יוֹסֵי בְּרַבִּי חֲנִינָא אָמַר: תְּפִלּוֹת אָבוֹת תִּקְּנוּם. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי אָמַר: תְּפִלּוֹת כְּנֶגֶד תְּמִידִין תִּקְּנוּם."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "talmud-bavli|Berakhot 26b:4-10": {
+  "lines": [
+   {
+    "text": "The dispute between the Rabbis and Rabbi Yehuda with regard to the times beyond which the different prayers may not be recited is rooted in a profound disagreement, also manifest in a later amoraic dispute. It was stated: Rabbi Yosei, son of Rabbi Ḥanina, said: The practice of praying three times daily is ancient, albeit not in its present form; prayers were instituted by the Patriarchs. However, Rabbi Yehoshua ben Levi said that the prayers were instituted based on the daily offerings sacrificed in the Holy Temple, and the prayers parallel the offerings, in terms of both time and characteristics.",
+    "original": "אִיתְּמַר, רַבִּי יוֹסֵי בְּרַבִּי חֲנִינָא אָמַר: תְּפִלּוֹת אָבוֹת תִּקְּנוּם. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי אָמַר: תְּפִלּוֹת כְּנֶגֶד תְּמִידִין תִּקְּנוּם."
+   },
+   {
+    "text": "The Gemara comments: It was taught in a baraita in accordance with the opinion of Rabbi Yosei, son of Rabbi Ḥanina, and it was taught in a baraita in accordance with the opinion of Rabbi Yehoshua ben Levi. The Gemara elaborates: It was taught in a baraita in accordance with the opinion of Rabbi Yosei, son of Rabbi Ḥanina: Abraham instituted the morning prayer, as it is stated when Abraham came to look out over Sodom the day after he had prayed on its behalf: “And Abraham rose early in the morning to the place where he had stood before the Lord” (Genesis 19:27), and from the context as well as the language utilized in the verse, the verb standing means nothing other than prayer, as this language is used to describe Pinehas’ prayer after the plague, as it is stated: “And Pinehas stood up and prayed and the plague ended” (Psalms 106:30). Clearly, Abraham was accustomed to stand in prayer in the morning.",
+    "original": "תַּנְיָא כְּוָותֵיהּ דְּרַבִּי יוֹסֵי בְּרַבִּי חֲנִינָא, וְתַנְיָא כְּוָותֵיהּ דְּרַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי. תַּנְיָא כְּוָותֵיהּ דְּרַבִּי יוֹסֵי בְּרַבִּי חֲנִינָא: אַבְרָהָם תִּקֵּן תְּפִלַּת שַׁחֲרִית, שֶׁנֶּאֱמַר: ״וַיַּשְׁכֵּם אַבְרָהָם בַּבֹּקֶר אֶל הַמָּקוֹם אֲשֶׁר עָמַד שָׁם״, וְאֵין ״עֲמִידָה״ אֶלָּא תְּפִלָּה, שֶׁנֶּאֱמַר: ״וַיַּעֲמֹד פִּינְחָס וַיְפַלֵּל״."
+   },
+   {
+    "text": "Isaac instituted the afternoon prayer, as it is stated: “And Isaac went out to converse [lasuaḥ] in the field toward evening” (Genesis 24:63), and conversation means nothing other than prayer, as it is stated: “A prayer of the afflicted when he is faint and pours out his complaint [siḥo] before the Lord” (Psalms 102:1). Obviously, Isaac was the first to pray as evening approached, at the time of the afternoon prayer.",
+    "original": "יִצְחָק תִּקֵּן תְּפִלַּת מִנְחָה, שֶׁנֶּאֱמַר ״וַיֵּצֵא יִצְחָק לָשׂוּחַ בַּשָּׂדֶה לִפְנוֹת עָרֶב״, וְאֵין ״שִׂיחָה״ אֶלָּא תְּפִלָּה, שֶׁנֶּאֱמַר ״תְּפִלָּה לְעָנִי כִי יַעֲטֹף וְלִפְנֵי ה׳ יִשְׁפֹּךְ שִׂיחוֹ״."
+   },
+   {
+    "text": "Jacob instituted the evening prayer, as it is stated: “And he encountered [vayifga] the place and he slept there for the sun had set” (Genesis 28:11). The word encounter means nothing other than prayer, as it is stated when God spoke to Jeremiah: “And you, do not pray on behalf of this nation and do not raise on their behalf song and prayer, and do not encounter [tifga] Me for I do not hear you” (Jeremiah 7:16). Jacob prayed during the evening, after the sun had set.",
+    "original": "יַעֲקֹב תִּקֵּן תְּפִלַּת עַרְבִית, שֶׁנֶּאֱמַר: ״וַיִּפְגַּע בַּמָּקוֹם וַיָּלֶן שָׁם״, וְאֵין ״פְּגִיעָה״ אֶלָּא תְּפִלָּה, שֶׁנֶּאֱמַר: ״וְאַתָּה אַל תִּתְפַּלֵּל בְּעַד הָעָם הַזֶּה וְאַל תִּשָּׂא בַעֲדָם רִנָּה וּתְפִלָּה וְאַל תִּפְגַּע בִּי״"
+   },
+   {
+    "text": "And it was taught in a baraita in accordance with the opinion of Rabbi Yehoshua ben Levi that the laws of prayer are based on the laws of the daily offerings: Why did the Rabbis say that the morning prayer may be recited until noon? Because, although the daily morning offering is typically brought early in the morning, it may be sacrificed until noon. And Rabbi Yehuda says: My opinion, that the morning prayer may be recited until four hours into the day, is because the daily morning offering is sacrificed until four hours.",
+    "original": "וְתַנְיָא כְּוָותֵיהּ דְּרַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי: מִפְּנֵי מָה אָמְרוּ תְּפִלַּת הַשַּׁחַר עַד חֲצוֹת — שֶׁהֲרֵי תָּמִיד שֶׁל שַׁחַר קָרֵב וְהוֹלֵךְ עַד חֲצוֹת. וְרַבִּי יְהוּדָה אוֹמֵר: עַד אַרְבַּע שָׁעוֹת שֶׁהֲרֵי תָּמִיד שֶׁל שַׁחַר קָרֵב וְהוֹלֵךְ עַד אַרְבַּע שָׁעוֹת."
+   },
+   {
+    "text": "And why did the Rabbis say that the afternoon prayer may be recited until the evening? Because the daily afternoon offering is sacrificed until the evening. Rabbi Yehuda says that the afternoon prayer may be recited only until the midpoint of the afternoon because, according to his opinion, the daily afternoon offering is sacrificed until the midpoint of the afternoon.",
+    "original": "וּמִפְּנֵי מָה אָמְרוּ תְּפִלַּת הַמִּנְחָה עַד הָעֶרֶב — שֶׁהֲרֵי, תָּמִיד שֶׁל בֵּין הָעַרְבַּיִם קָרֵב וְהוֹלֵךְ עַד הָעֶרֶב. רַבִּי יְהוּדָה אוֹמֵר: עַד פְּלַג הַמִּנְחָה, שֶׁהֲרֵי תָּמִיד שֶׁל בֵּין הָעַרְבַּיִם קָרֵב וְהוֹלֵךְ עַד פְּלַג הַמִּנְחָה."
+   },
+   {
+    "text": "And why did they say that the evening prayer is not fixed? Because the burning of the limbs and fats of the offerings that were not consumed by the fire on the altar until the evening. They remained on the altar and were offered continuously throughout the entire night.",
+    "original": "וּמִפְּנֵי מָה אָמְרוּ תְּפִלַּת הָעֶרֶב אֵין לָהּ קֶבַע — שֶׁהֲרֵי אֵבָרִים וּפְדָרִים שֶׁלֹּא נִתְעַכְּלוּ מִבָּעֶרֶב, קְרֵבִים וְהוֹלְכִים כׇּל הַלַּיְלָה."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."

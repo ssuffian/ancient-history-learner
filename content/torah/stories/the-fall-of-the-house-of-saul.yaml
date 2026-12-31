@@ -45,7 +45,7 @@ timeline:
   set:
     - { title: "The death of Saul", from: -1020, to: -990, when: "About 1000 BCE", voice: scholars, guess: true, text: "Historians count back from later kings whose dates are better known.", cites: [finkelstein-silberman-2006] }
   written:
-    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Saul and David are joined into one long history.", cites: [mccarter-1980, finkelstein-silberman-2006] }
+    - { title: "The books of Samuel", from: -700, to: -550, when: "Between about 700 and 550 BCE", voice: scholars, guess: true, text: "Older stories about Saul and David are joined into one long history.", cites: ["mccarter-1980|pp. 12–23", finkelstein-silberman-2006] }
     - { title: "Chronicles tells it again", from: -400, to: -300, when: "About the 4th century BCE", voice: torah, text: "The Book of Chronicles keeps the battle, and leaves out the years after it.", cites: ["1chr|1 Chr 10:1-14"] }
 cast:
   - id: neighbors

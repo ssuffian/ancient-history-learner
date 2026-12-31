@@ -164,7 +164,7 @@
   hebrew: שְׁמוּאֵל
   say: shmoo-EL
   torah: { text: "Hannah names him because “I asked the LORD for him.”", cites: ["1sam|1 Sam 1:20"] }
-  scholars: { text: "The word “asked” fits a different name better: Saul, which means “asked for.” Some scholars think that the birth story was once about Saul, Israel’s first king.", cites: [mccarter-1980] }
+  scholars: { text: "The word “asked” fits a different name better: Saul, which means “asked for.” Some scholars think that the birth story was once about Saul, Israel’s first king.", cites: ["mccarter-1980|pp. 62–65"] }
 - id: solomon
   name: Solomon
   person: solomon

@@ -31,11 +31,13 @@ describe("the branches of the three religions", { timeout: 20_000 }, () => {
   });
   it("shows them all on one chart, and explains one when it is tapped", async () => {
     render(await BranchesPage());
+    expect(screen.getByRole("complementary", { name: "About this page" }).textContent).toMatch(/simplification.*summarized by AI/);
     const chart = screen.getByRole("region", { name: "Chart" });
     expect(within(chart).getAllByRole("link")).toHaveLength((await groups()).length);
     fireEvent.click(within(chart).getByRole("link", { name: /^Anglicans/ }));
     const panel = screen.getByRole("dialog", { name: "Anglicans" });
     expect(panel.textContent).toContain("King Henry VIII");
+    expect(panel.textContent).toContain("written mostly by AI");
     fireEvent.click(within(panel).getByRole("button", { name: "Methodists" }));
     fireEvent.click(within(screen.getByRole("dialog", { name: "Methodists" })).getByRole("button", { name: "Pentecostals" }));
     expect(screen.getByRole("dialog", { name: "Pentecostals" })).toBeTruthy();

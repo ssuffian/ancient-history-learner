@@ -140,11 +140,13 @@ export function BranchChart({ groups, sources, thisYear }: { groups: SplitGroup[
         <li className="flex items-center gap-2"><span aria-hidden className="h-4 border-l-2 border-foreground/70" />Came out of this group</li>
         <li className="flex items-center gap-2"><span aria-hidden className="h-4 border-l-2 border-dashed border-foreground/70" />Grew apart slowly</li>
         <li className="flex items-center gap-2"><span aria-hidden className="h-4 w-8 rounded-[3px]" style={{ background: "linear-gradient(90deg, transparent, var(--foreground))", opacity: 0.5 }} />Start is not exact</li>
+        <li>The years before 200 BCE are drawn closer together.</li>
       </ul>
 
       {open && (
         <Panel title={open.name} onClose={close}>
           <SplitText g={open} sources={sources} />
+          <p className="text-sm text-foreground/75">This is a simplified summary, written mostly by AI.</p>
           {open.parent && others("Came out of", [by.get(open.parent)!])}
           {others("Came out of this group", kids)}
         </Panel>

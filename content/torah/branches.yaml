@@ -308,6 +308,18 @@ groups:
     now: "Many of them refuse to fight in wars. The Amish live apart, and accept only some modern machines."
     cites: ["wikipedia|Anabaptism", "wikipedia|Mennonites"]
 
+  - id: unitarian
+    name: "Unitarians"
+    faith: christian
+    parent: reformed
+    side: below
+    from: 1568
+    about: true
+    when: "From the 1560s to today"
+    split: "Most churches teach that God is Father, Son and Holy Spirit in one. Unitarians teach that God is one person only, and that Jesus is not God. Ferenc Dávid, a Reformed bishop in Transylvania, now in Romania, founded the first Unitarian church. Others came to it on their own in Poland, England and America."
+    now: "In the United States they joined with another church in 1961 and became the Unitarian Universalists. That group has no fixed creed, and it draws on many religions."
+    cites: ["wikipedia|Unitarianism", "wikipedia|Ferenc Dávid", "wikipedia|Unitarian Universalism"]
+
   - id: anglican
     name: "Anglicans"
     faith: christian
@@ -330,6 +342,20 @@ groups:
     split: "A group of English Christians who had left the Church of England fled to Amsterdam. They decided that only people who believe should be baptized, and founded their own church in 1609."
     now: "People are baptized by going fully under water. Each local church governs itself."
     cites: ["wikipedia|Baptists"]
+
+  - id: quakers
+    name: "Quakers (Society of Friends)"
+    short: "Quakers"
+    faith: christian
+    parent: anglican
+    side: above
+    from: 1650
+    about: true
+    when: "From about 1650 to today"
+    split: "George Fox, a young man in England, was unhappy with the teaching of the Church of England. He said that God’s light is in every person, so nobody needs a priest to reach God. He told a judge to quake before God, and so people called his followers Quakers. They call themselves Friends."
+    now: "In some meetings people sit in silence until someone feels moved to speak. Others have a pastor and hymns. Quakers are known for refusing to fight in wars and for their work against slavery."
+    size: "About 380,000 adults in 2017, almost half of them in Africa."
+    cites: ["wikipedia|Quakers"]
 
   - id: methodist
     name: "Methodists"

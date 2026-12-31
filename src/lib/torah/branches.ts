@@ -7,7 +7,9 @@ export const ROW = 34;
 export const PAD = 20;
 /** Room for the names of the youngest groups, to the right of today. */
 export const TAIL = 190;
-export const xOf = (year: number) => PAD + (year - FROM) * PX;
+/** The first centuries hold few groups, so they are drawn closer together. */
+export const DENSE = -200;
+export const xOf = (year: number) => PAD + (Math.min(year, DENSE) - FROM) * PX * 0.38 + Math.max(0, year - DENSE) * PX;
 
 /**
  * The order of the rows. A group's branches stand above and below it, the oldest farthest away.

@@ -23,13 +23,17 @@ export default async function BranchesPage() {
   const list = rows(groups);
   return (
     <TeachersPage on="/branches" title="Branches" intro="How Judaism, Christianity and Islam divided into the groups of today. Judaism and Christianity both grew out of the Judaism of the Second Temple. Islam began later, in Arabia.">
+      <aside aria-label="About this page" className="max-w-2xl space-y-2 rounded-sm border-l-4 border-[var(--bronze)] bg-[color-mix(in_srgb,var(--bronze)_10%,var(--background))] px-4 py-3">
+        <p className="leading-relaxed"><strong className="font-semibold">This page is a simplification, and most of it was summarized by AI.</strong> It makes generalizations and assumptions. A few sentences cannot describe what millions of people believe, and members of a group may describe it differently.</p>
+        <p className="leading-relaxed">The AI worked mostly from Wikipedia, and it can make mistakes. Follow the links under each group to check what it says.</p>
+      </aside>
       <p className="max-w-2xl leading-relaxed">Each bar is a group, and time runs from left to right. A line leads from each group to the one it came out of. Tap a bar to read what the split was about, and what the group is like today.</p>
       <BranchChart groups={groups} sources={sources} thisYear={new Date().getFullYear()} />
 
       <section aria-labelledby="how" className="max-w-2xl space-y-3">
         <h2 id="how" className={H2}>How to read it</h2>
         <p className="leading-relaxed">Most of these groups say that they kept the first faith, and that the others left it. The chart does not decide who is right. It shows when groups parted, as historians tell it.</p>
-        <p className="leading-relaxed">Some groups have no line. Either nobody knows what they came out of, or they began with people from several groups.</p>
+        <p className="leading-relaxed">Some groups have no line. For some, nobody is sure what they came out of. Others began with people from several groups, or did not begin as a split from another group. Tap the group to read why.</p>
         <p className="leading-relaxed">There are thousands of churches and communities. This chart has the largest ones, and small ones that people often ask about.</p>
       </section>
 

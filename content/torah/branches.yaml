@@ -367,7 +367,7 @@ groups:
     split: "Joseph Smith founded this church in New York State. He said that the true church had been lost and that God restored it through him. So it does not see itself as a branch of any other church, and we draw no line. Many other churches do not accept it as Christian. Its members say that they are."
     now: "Besides the Bible they read the Book of Mormon, which Smith said he translated from gold plates."
     size: "More than 17 million, by the church’s own count."
-    cites: ["wikipedia|The Church of Jesus Christ of Latter-day Saints", "doctrine-and-covenants|Section 89"]
+    cites: ["wikipedia|The Church of Jesus Christ of Latter-day Saints"]
 
   - id: adventist
     name: "Seventh-day Adventists"

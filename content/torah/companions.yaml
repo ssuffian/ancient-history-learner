@@ -137,7 +137,7 @@
   when: From 661 to 1924
   line: "A caliph is a leader who comes after Muhammad. These were families of rulers in Damascus, then Baghdad, and at last Istanbul."
   text: "The first of them, Mu‘awiya, had fought Ali. After him the title mostly passed from father to son. Sunni Muslims honor the first four caliphs as “rightly guided,” and see most later ones as ordinary rulers. The new republic of Turkey ended the title in 1924. Today no one person leads Sunni Islam. Scholars and schools of law guide it."
-  cites: ["madelung-1997|p. 326", "wikipedia|Caliphate", "wikipedia|Sunni Islam"]
+  cites: ["madelung-1997|p. 326", "esposito-1998|pp. 36–38", "wikipedia|Caliphate", "wikipedia|Sunni Islam"]
 - id: husayn
   name: Husayn
   title: Hasan and Husayn
@@ -149,7 +149,7 @@
   when: Hasan died about 670, Husayn was killed in 680 CE
   line: "Muhammad’s grandsons, and the second and third imams, or chosen leaders, for Shia Muslims."
   text: "An imam, in Shia Islam, is a leader from Muhammad’s family whom God has chosen. Among Sunnis the word means anyone who leads the prayers. Hasan gave up power in 661 to end a war. Husayn refused to accept the caliph Yazid, and Yazid’s army killed him at Karbala, in Iraq. Shia Muslims mourn him every year on the day called Ashura."
-  cites: ["madelung-1997|pp. 322–323", "wikipedia|Husayn ibn Ali", "wikipedia|Ashura", "tabari|vol. 19, p. 82"]
+  cites: ["madelung-1997|pp. 322–323", "wikipedia|Husayn ibn Ali", "esposito-1998|p. 43", "esposito-1998|pp. 110–111", "tabari|vol. 19, p. 82"]
   holidays: [ashura]
 - id: jafar
   name: Ja‘far al-Sadiq
@@ -161,7 +161,7 @@
   when: Lived about 702 to 765 CE
   line: "The sixth imam, or chosen leader, of Shia Muslims, and a teacher whom Sunni Muslims respect too."
   text: "He taught in Medina. Two founders of Sunni schools of law, Abu Hanifa and Malik, are said to have learned from him. After he died, Shia Muslims disagreed over which son came next. One group became the Ismailis, who still have a living imam, the Aga Khan. The larger group became the Twelvers."
-  cites: ["wikipedia|Ja'far al-Sadiq", "tabari|vol. 39, p. 248", "iis-imamat"]
+  cites: ["esposito-1998|pp. 44–45", "wikipedia|Ja'far al-Sadiq", "tabari|vol. 39, p. 248", "iis-imamat"]
   go: [{ label: "The Aga Khan on the timeline", href: "/timeline#rahim-aga-khan" }]
 - id: twelfth-imam
   name: The twelfth imam
@@ -173,7 +173,7 @@
   when: Said to be hidden since 874 CE
   line: "The last imam, or chosen leader. Most Shia Muslims are waiting for him to return."
   text: "Twelver Shia Muslims, the largest Shia group, believe that the eleventh imam left a young son called Muhammad al-Mahdi. They believe that God hid him, that he is still alive, and that he will come back to bring justice. Until then, senior scholars guide the people. Most people in Iran and many in Iraq are Twelvers. Sunni Muslims do not accept that this imam is in hiding. Many of them also expect a Mahdi, a leader who will come near the end of time."
-  cites: ["wikipedia|Muhammad al-Mahdi", "wikipedia|Twelver Shi'ism", "wikipedia|Succession to Muhammad"]
+  cites: ["esposito-1998|pp. 44–45", "wikipedia|Muhammad al-Mahdi", "wikipedia|Twelver Shi'ism"]
 - id: ibn-umar
   name: Ibn Umar
   title: Abdullah ibn Umar

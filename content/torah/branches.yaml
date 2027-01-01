@@ -425,7 +425,7 @@ groups:
     when: "610 to 661"
     split: "Islam began in Arabia, when Muhammad started to preach that there is one God. The Qur’an honors Abraham, Moses and Jesus, and Muslims believe that all of them taught the same religion. Muhammad met Jews and Christians, but Islam did not split off from their communities, so we draw no line."
     now: "Muhammad died in 632, and Muslims disagreed about who should lead. The fourth leader was Ali, his cousin and son-in-law. A civil war broke out while Ali ruled, and he was killed in 661."
-    cites: ["wikipedia|Succession to Muhammad", "wikipedia|Islamic schools and branches"]
+    cites: ["esposito-1998|pp. 36–38", "wikipedia|Succession to Muhammad"]
     links: [{ label: "Muhammad’s companions", href: /companions }, { label: "The story: Muhammad’s call", href: /stories/muhammads-call }]
 
   - id: shia
@@ -440,8 +440,8 @@ groups:
     when: "From the 600s. Today they are in several branches."
     split: "Shia Muslims believe that Muhammad chose Ali to follow him, and that the right leaders, called imams, come from Muhammad’s family. In 680 the army of the ruling caliph killed Ali’s son Husayn at Karbala in Iraq. This made the split much deeper."
     now: "All Shia mourn for Husayn. They later divided over which of Ali’s descendants was the imam. The three main branches today are the Twelvers, the Ismailis and the Zaydis."
-    size: "About 10 to 13 percent of Muslims."
-    cites: ["madelung-1997|p. 1", "wikipedia|Shia Islam", "wikipedia|Battle of Karbala"]
+    size: "About 10 to 15 percent of Muslims. Estimates differ."
+    cites: ["madelung-1997|p. 1", "wikipedia|Shia Islam", "esposito-1998|p. 43", "esposito-1998|pp. 44–45"]
     links: [{ label: "Who should lead after Muhammad?", href: /companions#lead }, { label: "Ashura", href: /holidays/ashura }]
 
   - id: sunni
@@ -456,7 +456,7 @@ groups:
     split: "Sunni Muslims believe that Muhammad did not name anyone to follow him, and that his companions rightly chose Abu Bakr. The name comes from sunna, Muhammad’s example. It came into use as a name for the group only later."
     now: "Sunnis follow the Qur’an and the reports of what Muhammad said and did. They have four schools of law, the Hanafi, Maliki, Shafi’i and Hanbali. These accept one another, so we do not draw them as branches."
     size: "About 85 to 90 percent of Muslims."
-    cites: ["madelung-1997|p. 1", "wikipedia|Sunni Islam", "wikipedia|Madhhab"]
+    cites: ["madelung-1997|p. 1", "wikipedia|Sunni Islam", "esposito-1998|pp. 36–38", "esposito-1998|pp. 84–85", "wikipedia|Madhhab"]
     links: [{ label: "Who should lead after Muhammad?", href: /companions#lead }, { label: "Food and drink", href: /customs/food }]
 
   - id: ibadi
@@ -471,7 +471,7 @@ groups:
     split: "In 657 some of Ali’s own men left him, because he agreed to let judges settle the war. Some of the same men had first pressed him to agree. They said that only God can judge. They are called the Kharijites, “those who went out,” and some of them fought all other Muslims. The Ibadis go back to a peaceful group from that time. They reject the name Kharijite."
     now: "They hold that any good Muslim can lead, whatever family he comes from. Almost half the people of Oman are Ibadi, and there are small groups in North and East Africa."
     size: "About 3 million people."
-    cites: ["madelung-1997|p. 238", "madelung-1997|p. 253", "wikipedia|Ibadism", "wikipedia|Kharijites"]
+    cites: ["madelung-1997|p. 238", "madelung-1997|p. 253", "esposito-1998|pp. 42–43", "wikipedia|Ibadism", "wikipedia|Kharijites"]
 
   - id: zaydi
     name: "Zaydis"
@@ -481,9 +481,9 @@ groups:
     from: 740
     when: "From 740 to today"
     split: "Zayd, a grandson of Husayn, led a revolt against the caliph in 740 and was killed. Most early Shia had followed his brother instead. Zayd’s followers count him as an imam. They have taught that people should rise up against an unjust ruler."
-    now: "Of all the Shia they are the closest to Sunni Muslims in law."
+    now: "Of all the Shia they are the closest to Sunni Muslims in law. Zaydi imams ruled parts of Yemen, with breaks, from the 890s until the 1960s."
     size: "Most live in the north of Yemen."
-    cites: ["wikipedia|Zaydism", "wikipedia|Zayd ibn Ali"]
+    cites: ["esposito-1998|pp. 44–45", "wikipedia|Zaydism", "wikipedia|Zayd ibn Ali"]
 
   - id: ismaili
     name: "Ismailis"
@@ -494,7 +494,7 @@ groups:
     when: "From 765 to today"
     split: "The sixth imam, Ja’far al-Sadiq, died in 765. Ismailis hold that the next imam was his older son Isma’il, or Isma’il’s son. Isma’il died before his father."
     now: "They look for a hidden meaning in the Qur’an as well as the plain one. The largest group follows the Aga Khan, whom they see as the living imam."
-    cites: ["wikipedia|Ismailism"]
+    cites: ["esposito-1998|pp. 44–45", "esposito-1998|pp. 46–47", "wikipedia|Ismailism"]
     links: [{ label: "The Aga Khans on the timeline", href: /timeline#rahim-aga-khan }]
 
   - id: twelver
@@ -507,7 +507,7 @@ groups:
     split: "Twelvers hold that Ja’far’s younger son Musa was the next imam. They count twelve imams in all. They believe that the last one did not die. God has hidden him since the 800s, and he will return to bring justice."
     now: "Until he returns, learned teachers guide the community. The most respected of them have the title ayatollah."
     size: "About 170 to 220 million people. They are most of the people of Iran, Iraq and Azerbaijan."
-    cites: ["wikipedia|Twelver Shi'ism", "wikipedia|Muhammad al-Mahdi"]
+    cites: ["wikipedia|Twelver Shi'ism", "esposito-1998|pp. 44–45"]
 
   - id: ahmadi
     name: "Ahmadi Muslims"
@@ -517,9 +517,9 @@ groups:
     from: 1889
     when: "From 1889 to today"
     split: "Mirza Ghulam Ahmad, a Muslim teacher in India, said that he was the leader whom Muslims expect at the end of time. His followers call him a prophet who came after Muhammad, below him and without a new law. Most other Muslims believe that no prophet can come after Muhammad, and do not accept Ahmadis as Muslims. Ahmadis say that they are."
-    now: "They are led by a caliph of their own. They have been persecuted in several countries."
+    now: "They are led by a caliph of their own. They have been persecuted in several countries. Pakistan changed its constitution in 1974 to say that they are not Muslims."
     size: "About 15 to 20 million, by one estimate."
-    cites: ["wikipedia|Ahmadiyya"]
+    cites: ["esposito-1998|p. 200", "wikipedia|Ahmadiyya"]
 
   - id: druze
     name: "Druze"
@@ -530,9 +530,9 @@ groups:
     about: true
     when: "From about 1017 to today"
     split: "The Druze faith began among Ismaili Muslims in Cairo in the early 1000s, and became a religion of its own. Its members do not see themselves as Muslims. They have taken no new members since the 1040s."
-    now: "Druze believe in one God, and that after death a soul is born again in a new person. They keep many of their teachings secret, even from some of their own members."
+    now: "Druze believe in one God, and that after death a soul is born again in a new person. They keep many of their teachings secret, even from some of their own members. They do not keep the fast of Ramadan or go on pilgrimage to Mecca, as Muslims do."
     size: "Between 800,000 and a million, mostly in Lebanon, Syria and Israel."
-    cites: ["wikipedia|Druze"]
+    cites: ["esposito-1998|pp. 47–48", "wikipedia|Druze"]
 
   - id: bahai
     name: "Baha’i Faith"
@@ -561,8 +561,8 @@ others:
     text: "These churches look like the Orthodox ones, with the same prayers and married priests. But they accept the pope, so they are part of the Catholic Church. There are 23 of them."
     cites: ["wikipedia|Eastern Catholic Churches"]
   - title: "Sufis"
-    text: "Sufism is a way to seek closeness to God, through prayer, poetry and teachers. Most Sufis are Sunni Muslims, and some are Shia."
-    cites: ["wikipedia|Sufism"]
+    text: "Sufism is a way to seek closeness to God, through prayer, poetry and teachers. Most Sufis are Sunni Muslims, and some are Shia. The early Sufis turned away from riches and lived simply. From the 1100s, Sufis formed orders, which are groups of followers around a teacher."
+    cites: ["esposito-1998|pp. 100–105", "wikipedia|Sufism"]
   - title: "The four Sunni schools of law"
     text: "The Hanafi, Maliki, Shafi’i and Hanbali schools give different answers on some points, such as which seafood is allowed. Each accepts the others as good Muslims."
     cites: ["wikipedia|Madhhab"]

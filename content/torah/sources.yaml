@@ -1058,6 +1058,10 @@ about:
     about: "A history of Judaism from the revolt of the Maccabees to about 200 CE, by Shaye Cohen, an American historian and rabbi. This is the first edition, from 1987."
   "witte-1997":
     about: "A history of Christian teaching and law about marriage in Europe and America, by John Witte, an American professor of law and religion. This is the first edition, from 1997. It does not cover the Orthodox churches."
+  "esposito-1998":
+    about: "An introduction to Islam by John Esposito, an American professor of religion. This is the third edition, from 1998, so its numbers of people are old."
+  "esposito-1982":
+    about: "A study of marriage, divorce and inheritance in Muslim law by John Esposito, an American professor of religion. It mostly follows the Hanafi school, one of the four Sunni schools of law. This is the first edition, from 1982, and some laws have changed since."
   "klein-1979":
     about: "A guide to Jewish law and custom for daily life, by Isaac Klein, an American rabbi. He belonged to the Conservative movement, which keeps Jewish law but allows some changes. It describes what that movement taught in 1979."
   "shoemaker-2022":
@@ -9056,6 +9060,52 @@ passages:
     note: "Witte tells how King Henry the Eighth tried to end his marriage to Catherine of Aragon. In 1533 an English archbishop ruled that the marriage was not valid. In 1534 the pope’s court said that it was. In the same year Parliament made Henry the head of the English church."
   "witte-1997|pp. 159–161":
     note: "Witte says that England turned down the marriage reforms of the other Protestants. Its church courts still let couples live apart but not marry again."
+  "esposito-1998|pp. 36–38":
+    note: "Esposito tells how the first four caliphs, Muhammad’s successors, were chosen. Most Muslims, the Sunnis, believe that he named nobody. Ali’s supporters believed that he had named Ali. Ali was killed in 661."
+  "esposito-1998|pp. 42–43":
+    note: "Esposito describes the Kharijites, who left Ali because he let judges settle the war. They said that only God can decide, and that any good Muslim can lead. The Ibadis are a moderate branch of them."
+  "esposito-1998|p. 43":
+    note: "Esposito says that the death of Husayn at Karbala in 680 led to the division between Sunnis and Shia, and shaped how the Shia see the world."
+  "esposito-1998|pp. 44–45":
+    note: "Esposito explains how the Shia divided over who the next imam was. The Zaydis followed Zayd. After Ja’far died in 765 some followed the family of his son Ismail, and most followed his son Musa. The twelfth imam in that line disappeared in 874."
+  "esposito-1998|pp. 46–47":
+    note: "Esposito follows the history of the Ismailis, from their rule in Egypt to the Aga Khan, whom his followers see as the living imam."
+  "esposito-1998|pp. 47–48":
+    note: "Esposito tells how the Druze began among the Ismailis in the time of the caliph al-Hakim, who ruled from 996 to 1021, and became a separate religion. They keep their teachings secret."
+  "esposito-1998|p. 79":
+    note: "Esposito says that the Qur’an turned people away from strong drink in steps, over several years. First it gave advice, then it said not to pray while drunk, and at last it forbade drinking."
+  "esposito-1998|pp. 84–85":
+    note: "Esposito names the four Sunni schools of law, and says where in the world each one is most common."
+  "esposito-1998|p. 89":
+    note: "Esposito describes the five daily prayers. He covers their times, the washing before them, the movements and the words."
+  "esposito-1998|pp. 89–90":
+    note: "Esposito describes the Friday prayer. People stand in rows behind the leader and face Mecca, and there is a sermon. Only men must come. Friday was not a day of rest in the past."
+  "esposito-1998|p. 91":
+    note: "Esposito gives the Muslim belief that Abraham and his son Ishmael built the Kaaba in Mecca."
+  "esposito-1998|p. 94":
+    note: "Esposito describes a Muslim wedding as a simple agreement before two witnesses, with a family celebration afterward."
+  "esposito-1998|pp. 96–97":
+    note: "Esposito explains divorce in Muslim law. A report of Muhammad says that God dislikes it more than anything else that is allowed. Men could divorce far more easily than women."
+  "esposito-1998|pp. 100–105":
+    note: "Esposito tells the story of the Sufis, from people who gave up riches in the first centuries of Islam to the large orders that began in the 1100s."
+  "esposito-1998|pp. 110–111":
+    note: "Esposito describes what the death of Husayn means to Shia Muslims, and how they remember it each year."
+  "esposito-1998|p. 200":
+    note: "Esposito says that many Muslims in Pakistan objected to the Ahmadis because they call their founder a prophet. In 1974 the constitution was changed to say that they are not Muslims."
+  "esposito-1982|pp. 16–17":
+    note: "Esposito explains what a Muslim marriage needs. One side offers and the other accepts, before two witnesses. No set ceremony is required. In Hanafi law a grown woman can make the contract herself."
+  "esposito-1982|p. 20":
+    note: "Esposito gives the rules of Hanafi law. A man may have up to four wives, and he may marry a Jewish or Christian woman. A woman may have one husband, and he must be a Muslim."
+  "esposito-1982|p. 21":
+    note: "Esposito explains the waiting time before a woman may marry again. It is three monthly periods after a divorce, and four months and ten days after her husband’s death."
+  "esposito-1982|pp. 24–25":
+    note: "Esposito says that before Islam this payment went to the bride’s father. Muslim law gave it to the bride. Part of it is often paid only when the marriage ends."
+  "esposito-1982|pp. 30–32":
+    note: "Esposito explains how a husband can divorce in Hanafi law. He can take his wife back while she waits, but not after the third time, unless she has been married to another man since."
+  "esposito-1982|pp. 33–35":
+    note: "Esposito explains how a wife can leave a marriage. She can agree on it with her husband, often by giving back her gift, or she can go to a judge. Hanafi judges accepted few reasons, and Maliki judges accepted more."
+  "esposito-1982|pp. 92–93":
+    note: "Esposito compares new laws on marriage to more than one wife in Syria, Morocco, Tunisia and other countries."
   "klein-1979|p. 3":
     note: "Klein says that a person should wash the hands and face right after waking, and then go on to the morning prayers."
   "klein-1979|pp. 4–5":

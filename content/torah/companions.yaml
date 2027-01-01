@@ -26,8 +26,8 @@
   basis: bible
   when: Ruled from 632 to 634 CE
   line: "The first caliph, which means the one who comes after."
-  text: "He was with Muhammad when the two hid in a cave on the way from Mecca to Medina in 622. When Muhammad died, some people refused to believe it. Abu Bakr told them: “Whoever worshipped Muhammad, Muhammad is dead. Whoever worshipped God, God is alive and does not die.” That day a group in Medina chose him to lead. He was the father of Aisha, one of Muhammad’s wives."
-  cites: ["bukhari|3653", "bukhari|3668", "wikipedia|Abu Bakr"]
+  text: "He was with Muhammad when the two hid in a cave on the way from Mecca to Medina in 622. When Muhammad died, some people refused to believe it. Abu Bakr told them: “Whoever worshipped Muhammad, Muhammad is dead. Whoever worshipped God, God is alive and does not die.” That same day a group in Medina chose him to lead. Few of Muhammad’s oldest followers were there, and Umar later called the choice hasty, though a good one. He was the father of Aisha, one of Muhammad’s wives."
+  cites: ["bukhari|3653", "bukhari|3668", "madelung-1997|pp. 30–33", "wikipedia|Abu Bakr"]
 - id: umar
   name: Umar
   also: [omar, umar ibn al-khattab, caliph omar]
@@ -37,8 +37,8 @@
   basis: bible
   when: Ruled from 634 to 644 CE
   line: "The second caliph, or leader after Muhammad. His armies took Jerusalem, Syria, Egypt and most of Persia."
-  text: "Jerusalem had been a Christian city, and Jews had been kept out for most of 500 years. Muslim accounts say that Umar came himself to accept its surrender, in about 637. Jews were allowed to live there again. He also started the Muslim calendar, which counts from Muhammad’s move to Medina in 622. An enslaved man from Persia killed him."
-  cites: ["wikipedia|Umar", "musnad-ahmad|261"]
+  text: "Jerusalem had been a Christian city, and Jews had been kept out for most of 500 years. Muslim accounts say that Umar came himself to accept its surrender, in about 637. Jews were allowed to live there again. He also started the Muslim calendar, which counts from Muhammad’s move to Medina in 622. An enslaved man from Persia killed him. He left the choice of the next caliph to a small council of Muhammad’s early followers."
+  cites: ["madelung-1997|pp. 68–71", "madelung-1997|p. 75", "wikipedia|Umar", "musnad-ahmad|261"]
 - id: uthman
   name: Uthman
   also: [uthman ibn affan, othman]
@@ -48,8 +48,8 @@
   basis: bible
   when: Ruled from 644 to 656 CE
   line: "The third caliph, or leader after Muhammad. He sent out one standard text of the Qur’an."
-  text: "Muslims from different places had begun to recite the Qur’an in different ways, and to argue about it. Uthman had one copy made as the model, sent copies to the main cities, and ordered the others burned. Muslims still use the text that carries his name. Rebels who were angry at his rule killed him in his house. War among Muslims followed."
-  cites: ["bukhari|4987", "wikipedia|Uthman"]
+  text: "Muslims from different places had begun to recite the Qur’an in different ways, and to argue about it. Uthman had one copy made as the model, sent copies to the main cities, and ordered the others burned. Muslims still use the text that carries his name. Many were angry that he gave power and money to his own relatives. Rebels killed him in his house while he was reading the Qur’an. War among Muslims followed."
+  cites: ["bukhari|4987", "madelung-1997|p. 80", "madelung-1997|p. 87", "madelung-1997|pp. 138–140", "wikipedia|Uthman"]
 - id: ali
   name: Ali
   also: [imam ali, ali ibn abi talib]
@@ -59,8 +59,8 @@
   basis: bible
   when: Born about 600, killed in 661 CE
   line: "The fourth caliph, or leader after Muhammad, for Sunni Muslims. For Shia Muslims he should have been the first."
-  text: "He married Muhammad’s daughter Fatima. Muhammad is reported to have told him: “You are to me like Aaron was to Moses.” Aaron was the brother who helped Moses lead. Shia Muslims hold that Muhammad named Ali to lead after him. Sunni Muslims honor Ali as the fourth of the “rightly guided” caliphs. He became caliph in 656. Muslims fought one another through his rule. Five years later a man attacked him at morning prayers in Kufa, in Iraq, and he died of his wounds."
-  cites: ["bukhari|3706", "shah-kazemi-ali", "tabari|vol. 17, p. 226"]
+  text: "He married Muhammad’s daughter Fatima. Muhammad is reported to have told him: “You are to me like Aaron was to Moses.” Aaron was the brother who helped Moses lead. Shia Muslims hold that Muhammad named Ali to lead after him. Sunni Muslims honor Ali as the fourth of the “rightly guided” caliphs. By most accounts he waited six months before he accepted Abu Bakr. He became caliph in 656, after Uthman was killed. Muslims fought one another through his rule. Five years later a man attacked him at morning prayers in Kufa, in Iraq, and he died of his wounds."
+  cites: ["bukhari|3706", "madelung-1997|p. 43", "madelung-1997|pp. 141–142", "madelung-1997|pp. 308–309", "shah-kazemi-ali", "tabari|vol. 17, p. 226"]
 - id: fatima
   name: Fatima
   from: muhammad
@@ -69,8 +69,8 @@
   basis: bible
   when: Died in 632 CE, a few months after her father
   line: "Ali’s wife, and the mother of Hasan and Husayn."
-  text: "All the families who say that they come from Muhammad trace it through her. Shia Muslims especially honor her, and compare her to Mary, the mother of Jesus. After her father’s death she and Abu Bakr fell out over land that she said was hers. The two branches still tell that story differently."
-  cites: ["tabari|vol. 39, p. 13", "wikipedia|Fatima"]
+  text: "All the families who say that they come from Muhammad trace it through her. Shia Muslims especially honor her, and compare her to Mary, the mother of Jesus. After her father’s death she asked Abu Bakr for land that her father had held. He refused, and said that prophets leave no inheritance. She did not speak to him about it again. The two branches still tell that story differently."
+  cites: ["tabari|vol. 39, p. 13", "madelung-1997|pp. 50–51", "wikipedia|Fatima"]
   go: [{ label: "Her descendants on the timeline", href: "/timeline#fatima" }]
 - id: aisha
   name: Aisha
@@ -81,8 +81,8 @@
   basis: bible
   when: Died in 678 CE
   line: "One of the most important teachers of the first Muslims."
-  text: "She lived for more than 40 years after Muhammad, and people came to ask her what he had said and done. More than 2,000 reports are credited to her. In 656 she joined an army against Ali, because Uthman’s killers had not been punished. Ali won, and sent her home to Medina. Sunni Muslims call her “the mother of the believers.” Many Shia Muslims blame her for that war."
-  cites: ["bukhari|3", "bukhari|3768", "wikipedia|Aisha"]
+  text: "She lived for more than 40 years after Muhammad, and people came to ask her what he had said and done. More than 2,000 reports are credited to her. She had spoken against the caliph Uthman. But when he was killed in 656, she joined an army against Ali and called for the killers to be punished. Ali won, and sent her home to Medina. Sunni Muslims call her “the mother of the believers.” Many Shia Muslims blame her for that war."
+  cites: ["bukhari|3", "bukhari|3768", "madelung-1997|p. 18", "madelung-1997|pp. 172–176", "wikipedia|Aisha"]
 - id: bilal
   name: Bilal
   also: [bilal ibn rabah, muezzin, call to prayer, adhan]
@@ -137,7 +137,7 @@
   when: From 661 to 1924
   line: "A caliph is a leader who comes after Muhammad. These were families of rulers in Damascus, then Baghdad, and at last Istanbul."
   text: "The first of them, Mu‘awiya, had fought Ali. After him the title mostly passed from father to son. Sunni Muslims honor the first four caliphs as “rightly guided,” and see most later ones as ordinary rulers. The new republic of Turkey ended the title in 1924. Today no one person leads Sunni Islam. Scholars and schools of law guide it."
-  cites: ["wikipedia|Caliphate", "wikipedia|Sunni Islam"]
+  cites: ["madelung-1997|p. 326", "wikipedia|Caliphate", "wikipedia|Sunni Islam"]
 - id: husayn
   name: Husayn
   title: Hasan and Husayn
@@ -146,10 +146,10 @@
   group: shia
   tie: The sons of Ali and Fatima
   basis: bible
-  when: Hasan died in 670, Husayn was killed in 680 CE
+  when: Hasan died about 670, Husayn was killed in 680 CE
   line: "Muhammad’s grandsons, and the second and third imams, or chosen leaders, for Shia Muslims."
-  text: "An imam, in Shia Islam, is a leader from Muhammad’s family whom God has chosen. Among Sunnis the word means anyone who leads the prayers. Hasan gave up power to end a war. Husayn refused to accept the caliph Yazid, and Yazid’s army killed him at Karbala, in Iraq. Shia Muslims mourn him every year on the day called Ashura."
-  cites: ["wikipedia|Husayn ibn Ali", "wikipedia|Ashura", "tabari|vol. 19, p. 82"]
+  text: "An imam, in Shia Islam, is a leader from Muhammad’s family whom God has chosen. Among Sunnis the word means anyone who leads the prayers. Hasan gave up power in 661 to end a war. Husayn refused to accept the caliph Yazid, and Yazid’s army killed him at Karbala, in Iraq. Shia Muslims mourn him every year on the day called Ashura."
+  cites: ["madelung-1997|pp. 322–323", "wikipedia|Husayn ibn Ali", "wikipedia|Ashura", "tabari|vol. 19, p. 82"]
   holidays: [ashura]
 - id: jafar
   name: Ja‘far al-Sadiq

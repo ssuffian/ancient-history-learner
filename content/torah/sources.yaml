@@ -1048,6 +1048,8 @@ about:
     about: "A short article from 2008 by Patricia Crone, a historian of early Islam who doubted much of the traditional story. She sets out what can and cannot be known about Muhammad."
   "ahmed-2017":
     about: "A study of the “satanic verses” by Shahab Ahmed, a historian of Islam. He gathers fifty early versions of the story and asks why the first Muslims believed it and later ones did not. He died in 2015, before he could write the volumes that were to follow."
+  "madelung-1997":
+    about: "A detailed history of the first four caliphs, the leaders after Muhammad, by Wilferd Madelung, a historian of early Islam. He argues that Ali’s claim to lead was serious from the first day, which many earlier historians had doubted."
   "shoemaker-2022":
     about: "A book of 2022 by a historian of religion. He argues that the Qur’an was gathered later than Muslims hold, and that the lives of Muhammad tell us little about his own time."
   "goerke-2012":
@@ -8924,6 +8926,44 @@ passages:
     note: "McCarter finds two meanings in the killing at Nob. In the older story, David saves the priests whom Saul tries to destroy. A later historian, in the days of King Josiah, made it the moment when the old warning to Eli comes true."
   "mccarter-1980|pp. 420–423":
     note: "McCarter thinks that the ghost had no name in the oldest form of this story, and that a writer who honored the prophets made it Samuel. He also reports that most scholars find the chapter out of order: the armies have already reached the north, but in the next chapter they are still in the south."
+  "madelung-1997|p. 1":
+    note: "Madelung sets out the two views. For Sunnis, Abu Bakr was the right leader, though Muhammad had not openly named him. For Shia, Muhammad had named Ali, and Abu Bakr took his place with the help of most of the companions."
+  "madelung-1997|pp. 1–2":
+    note: "Madelung says that most modern historians gave the question little study, because they thought that the conflict between Sunni and Shia began only later. He disagrees."
+  "madelung-1997|p. 18":
+    note: "Three months before he died, Muhammad spoke in public in support of Ali. Madelung thinks that this was not the moment to name him as the next leader. He can only guess why Muhammad left the matter open. On the same page he tells how Aisha criticized Uthman, and then called for revenge when he was killed."
+  "madelung-1997|pp. 30–33":
+    note: "Madelung retells Umar’s own account of the meeting that chose Abu Bakr. Men of Medina had met alone. Umar, Abu Bakr and one friend went to them, and the meeting ended in a struggle. Most of the leading followers from Mecca were not there. Umar later said that it was done in haste and must not be repeated, but that God had kept harm away."
+  "madelung-1997|p. 43":
+    note: "Umar pressed the people of Medina to accept Abu Bakr, and threatened the people gathered in Fatima’s house. An early report says that Ali and his clan held out for six months. Madelung doubts the few reports that force was used on Ali."
+  "madelung-1997|pp. 50–51":
+    note: "Fatima asked Abu Bakr for her father’s land at Fadak and Khaybar. He answered that Muhammad had said that prophets have no heirs. She did not speak to him about it again, and died six months later."
+  "madelung-1997|pp. 68–71":
+    note: "Umar wanted the next caliph to be chosen by a council of Muhammad’s early followers from Mecca. In the end the choice was between Uthman and Ali, and Uthman had the support of the leading families of Mecca."
+  "madelung-1997|p. 75":
+    note: "Umar was killed by Abu Lu’lu’a, a Persian who had been captured in war and enslaved. Madelung thinks that reports calling him a Christian cannot be trusted."
+  "madelung-1997|p. 80":
+    note: "Uthman was a rich merchant who had married two of Muhammad’s daughters, one after the other. He had never led an army."
+  "madelung-1997|p. 87":
+    note: "Within five years of becoming caliph, Uthman had put his relatives in charge of all the major provinces. Open protest grew from about 650. Madelung also says that Uthman gave large gifts, and later mostly to his own family."
+  "madelung-1997|pp. 138–140":
+    note: "Uthman told his defenders to put down their weapons, because he did not want Muslims to shed Muslim blood. Rebels broke in while he was reading the Qur’an and killed him. Madelung blames the disaster on Uthman’s greedy relatives, whom he had favored."
+  "madelung-1997|p. 141":
+    note: "Madelung says that Ali was convinced of his own right to lead from the beginning. He accepted the first three caliphs for the sake of unity."
+  "madelung-1997|pp. 141–142":
+    note: "After Uthman’s murder, people in Medina turned to Ali and swore loyalty to him. The reports of those days are confused. He was not chosen by a council, as Umar had wanted."
+  "madelung-1997|pp. 172–176":
+    note: "Aisha sat in a covered seat on a camel in the middle of the battle, and many men died defending her. Ali won and had her sent home to Medina. Many reports say that she was sorry for it later."
+  "madelung-1997|p. 238":
+    note: "In the war with Mu‘awiya, soldiers from Syria raised copies of the Qur’an on their lances and asked for a judgment by the book. Some of Ali’s own men forced him to accept. Leaders of that group later left him and became Kharijites."
+  "madelung-1997|p. 253":
+    note: "The men who left Ali said that loyalty belongs to God’s book, and not to a person or a family. Madelung thinks that Ali answered by asking people in public what they had heard Muhammad say at the pool of Ghadir Khumm. He translates the word mawla as “patron.”"
+  "madelung-1997|pp. 308–309":
+    note: "Ali was struck with a poisoned sword as he came to morning prayer in the mosque of Kufa, on 17 Ramadan, or 26 January 661. He died two days later. The attacker was a Kharijite who wanted revenge for a battle."
+  "madelung-1997|pp. 322–323":
+    note: "Hasan gave up his claim to Mu‘awiya in 661 to stop the killing. He asked that the next leader be chosen by a council, and that the people be left in peace."
+  "madelung-1997|p. 326":
+    note: "Madelung says that the office of caliph changed under Mu‘awiya. It became a kingship, held by force. Sunni tradition also marks the change: it has Muhammad foretell thirty years of true successors, and then kings."
   "wikipedia|Constitution of Medina":
     note: "Sums up what scholars say of the document: that it is widely accepted as real, that one scholar saw eight papers in it but most now treat it as one, that the three best-known Jewish tribes are not named, that some early Muslim historians, al-Tabari among them, left it out, and that it has been called the world’s first constitution."
     link: "https://en.wikipedia.org/wiki/Constitution_of_Medina"

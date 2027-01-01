@@ -12,11 +12,12 @@ const LINK = "text-lapis underline underline-offset-2";
 const H2 = "scroll-mt-6 font-display text-2xl font-semibold tracking-tight";
 const INK = "border-[var(--voice-islamic)]";
 const wiki = (page: string) => ({ sourceId: "wikipedia", locus: page });
+const madelung = (locus: string) => ({ sourceId: "madelung-1997", locus });
 
 /** Each side’s order of leaders, with a link to the ones on this page. */
 const LEADERS = [
-  { title: "Sunni Muslims", share: "About 85 to 90 percent of Muslims", text: "They believe that Muhammad did not name anyone to follow him, and that his companions rightly chose Abu Bakr.", order: [["Abu Bakr", "abu-bakr"], ["Umar", "umar"], ["Uthman", "uthman"], ["Ali", "ali"]], cites: [wiki("Sunni Islam"), wiki("Succession to Muhammad")] },
-  { title: "Shia Muslims", share: "About 10 to 13 percent of Muslims", text: "They believe that Muhammad named Ali, and that the leader must come from Muhammad’s family. Most hold that the first three caliphs took a place that was Ali’s.", order: [["Ali", "ali"], ["Hasan and Husayn", "husayn"], ["their descendants", "jafar"]], cites: [wiki("Shia Islam"), wiki("Succession to Muhammad")] },
+  { title: "Sunni Muslims", share: "About 85 to 90 percent of Muslims", text: "They believe that Muhammad did not name anyone to follow him, and that his companions rightly chose Abu Bakr.", order: [["Abu Bakr", "abu-bakr"], ["Umar", "umar"], ["Uthman", "uthman"], ["Ali", "ali"]], cites: [madelung("p. 1"), wiki("Sunni Islam"), wiki("Succession to Muhammad")] },
+  { title: "Shia Muslims", share: "About 10 to 13 percent of Muslims", text: "They believe that Muhammad named Ali, and that the leader must come from Muhammad’s family. Most hold that the first three caliphs took a place that was Ali’s.", order: [["Ali", "ali"], ["Hasan and Husayn", "husayn"], ["their descendants", "jafar"]], cites: [madelung("p. 1"), wiki("Shia Islam"), wiki("Succession to Muhammad")] },
 ];
 
 export default async function CompanionsPage() {
@@ -48,7 +49,8 @@ export default async function CompanionsPage() {
         <div className="max-w-2xl space-y-2">
           <h2 id="lead" className={H2}>Who should lead after him?</h2>
           <p className="leading-relaxed">Muhammad died in 632. The leaders who came after him are called caliphs. Muslims disagreed about who should have been first, and this is how the two main branches of Islam began. Both report that he once stopped at a pool called Ghadir Khumm and said: “Whoever has me as his <em>mawla</em>, has Ali as his <em>mawla</em>.” The Arabic word can mean “master,” and it can also mean “friend.” Shia Muslims read it as “master.” Sunni Muslims read it as “friend.”</p>
-          <Cites cites={[wiki("Eid al-Ghadir"), wiki("Succession to Muhammad")]} sources={sources} />
+          <p className="leading-relaxed">Some historians think that the disagreement grew up only later, after Ali’s death. Wilferd Madelung, a historian of early Islam, argues that it began on the day Muhammad died. He thinks that Ali believed from the start that he should lead. He also thinks that Muhammad spoke at the pool to support Ali, but did not name him as the next leader there.</p>
+          <Cites cites={[madelung("pp. 1–2"), madelung("p. 18"), madelung("p. 141"), madelung("p. 253"), wiki("Eid al-Ghadir"), wiki("Succession to Muhammad")]} sources={sources} />
         </div>
         <div className="grid max-w-5xl gap-x-10 gap-y-10 md:grid-cols-2">
           {LEADERS.map((l, i) => (

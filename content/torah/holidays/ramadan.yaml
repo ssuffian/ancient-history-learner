@@ -57,8 +57,8 @@ changed:
     to: 661
     when: 661 CE
     title: A death in the month
-    text: Ali, Muhammad’s cousin and son-in-law, now leads the Muslims. He is struck during morning prayer on 19 Ramadan and dies two days later. For Shia Muslims, who see Ali as Muhammad’s rightful successor, these became days of mourning in the middle of the month.
-    cites: [wikipedia|Ramadan]
+    text: Ali, Muhammad’s cousin and son-in-law, now leads the Muslims. An attacker strikes him at the morning prayer, and he dies two days later. Shia Muslims, who see Ali as Muhammad’s rightful successor, mark the attack on 19 Ramadan and mourn him in the days that follow. The historian Wilferd Madelung dates the attack two days earlier, to 17 Ramadan.
+    cites: ["madelung-1997|pp. 308–309", wikipedia|Ramadan]
   - from: 969
     to: 1171
     when: About 969–1171 CE

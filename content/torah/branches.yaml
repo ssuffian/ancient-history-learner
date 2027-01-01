@@ -441,7 +441,7 @@ groups:
     split: "Shia Muslims believe that Muhammad chose Ali to follow him, and that the right leaders, called imams, come from Muhammad’s family. In 680 the army of the ruling caliph killed Ali’s son Husayn at Karbala in Iraq. This made the split much deeper."
     now: "All Shia mourn for Husayn. They later divided over which of Ali’s descendants was the imam. The three main branches today are the Twelvers, the Ismailis and the Zaydis."
     size: "About 10 to 13 percent of Muslims."
-    cites: ["wikipedia|Shia Islam", "wikipedia|Battle of Karbala"]
+    cites: ["madelung-1997|p. 1", "wikipedia|Shia Islam", "wikipedia|Battle of Karbala"]
     links: [{ label: "Who should lead after Muhammad?", href: /companions#lead }, { label: "Ashura", href: /holidays/ashura }]
 
   - id: sunni
@@ -456,7 +456,7 @@ groups:
     split: "Sunni Muslims believe that Muhammad did not name anyone to follow him, and that his companions rightly chose Abu Bakr. The name comes from sunna, Muhammad’s example. It came into use as a name for the group only later."
     now: "Sunnis follow the Qur’an and the reports of what Muhammad said and did. They have four schools of law, the Hanafi, Maliki, Shafi’i and Hanbali. These accept one another, so we do not draw them as branches."
     size: "About 85 to 90 percent of Muslims."
-    cites: ["wikipedia|Sunni Islam", "wikipedia|Madhhab"]
+    cites: ["madelung-1997|p. 1", "wikipedia|Sunni Islam", "wikipedia|Madhhab"]
     links: [{ label: "Who should lead after Muhammad?", href: /companions#lead }, { label: "Food and drink", href: /customs/food }]
 
   - id: ibadi
@@ -468,10 +468,10 @@ groups:
     from: 657
     about: true
     when: "From the late 600s to today"
-    split: "In 657 some of Ali’s own men left him, because he agreed to let judges settle the war. They said that only God can judge. They are called the Kharijites, “those who went out,” and some of them fought all other Muslims. The Ibadis go back to a peaceful group from that time. They reject the name Kharijite."
+    split: "In 657 some of Ali’s own men left him, because he agreed to let judges settle the war. Some of the same men had first pressed him to agree. They said that only God can judge. They are called the Kharijites, “those who went out,” and some of them fought all other Muslims. The Ibadis go back to a peaceful group from that time. They reject the name Kharijite."
     now: "They hold that any good Muslim can lead, whatever family he comes from. Almost half the people of Oman are Ibadi, and there are small groups in North and East Africa."
     size: "About 3 million people."
-    cites: ["wikipedia|Ibadism", "wikipedia|Kharijites"]
+    cites: ["madelung-1997|p. 238", "madelung-1997|p. 253", "wikipedia|Ibadism", "wikipedia|Kharijites"]
 
   - id: zaydi
     name: "Zaydis"

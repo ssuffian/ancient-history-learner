@@ -80,8 +80,8 @@ changed:
     to: 1900
     when: 1800s
     title: A day for young people
-    text: The early Reform movement, which wanted to fit Judaism to modern life, linked this day to finishing religious school. Teenagers stand before the open ark, where the Torah scrolls are kept. The scene recalls Israel standing at Sinai. Many Reform synagogues in North America still hold this ceremony, called confirmation.
-    cites: [wikipedia|Shavuot]
+    text: The early Reform movement, which wanted to fit Judaism to modern life, linked this day to finishing religious school. The idea came from a Christian ceremony, and the first ones were held in Germany in about 1810. Teenagers stand before the open ark, where the Torah scrolls are kept. The scene recalls Israel standing at Sinai. Many Reform synagogues in North America still hold this ceremony, called confirmation.
+    cites: ["meyer-1988|pp. 39–40", wikipedia|Shavuot]
 around:
   - place: Central and Eastern Europe
     who: Ashkenazi Jews, whose tradition began in the Rhineland

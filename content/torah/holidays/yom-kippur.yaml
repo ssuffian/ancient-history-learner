@@ -67,8 +67,8 @@ changed:
     to: 1961
     when: 1844 to 1961
     title: Taken out, and put back
-    text: In 1844 a meeting of Reform rabbis, from a new liberal branch of Judaism in Germany, advises dropping Kol Nidre. New words are tried in its place. But the old prayer stays popular, partly because people link it with Jews who died for their faith. In 1961 the American Reform prayer book brings back the full old text.
-    cites: [jewish-virtual-library|Kol Nidrei]
+    text: In 1844 a meeting of Reform rabbis, from a new liberal branch of Judaism in Germany, advises dropping Kol Nidre. The prayer cancels vows, and enemies of the Jews had used it to say that a Jew’s promise could not be trusted. New words are tried in its place. But the old prayer stays popular, partly because people link it with Jews who died for their faith. In 1961 the American Reform prayer book brings back the full old text.
+    cites: ["meyer-1988|p. 134", jewish-virtual-library|Kol Nidrei]
   - from: 1948
     to: 2026
     when: Since 1948

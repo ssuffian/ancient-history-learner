@@ -225,10 +225,10 @@ groups:
     side: above
     from: 451
     when: "From 451 to today"
-    split: "In 451 a meeting of bishops at Chalcedon, now part of Istanbul, declared that Jesus has two natures, one of God and one of a human being. Many Christians in Egypt, Syria and Armenia said that in him the two are united in one nature. The two sides began to talk again in the 1900s, but are still separate."
+    split: "In 451 a meeting of bishops at Chalcedon, now part of Istanbul, declared that Jesus has two natures, one of God and one of a human being. Many Christians in Egypt, Syria and Armenia said that in him the two are united in one nature. Egypt and Syria also disliked being ruled from Constantinople, the capital of the empire. Many scholars now think that the two sides used different words for much the same belief. They began to talk again in the 1900s, but are still separate."
     now: "These are the Coptic church in Egypt, and the Ethiopian, Eritrean, Armenian, Syriac and Indian churches. “Oriental” is an old word for “eastern.” They are not the same as the Eastern Orthodox churches."
     size: "About 72 million people."
-    cites: ["wikipedia|Oriental Orthodox Churches", "wikipedia|Council of Chalcedon"]
+    cites: ["wikipedia|Oriental Orthodox Churches", "ware-1969|p. 12", "ware-1969|pp. 34–37", "wikipedia|Council of Chalcedon"]
 
   - id: imperial-church
     name: "The church of the Roman Empire"
@@ -240,8 +240,8 @@ groups:
     to: 1054
     when: "451 to about 1054"
     split: "These are the churches that accepted the decision of 451. The two chief cities were Rome in the west, where people prayed in Latin, and Constantinople in the east, where they prayed in Greek."
-    now: "The two halves slowly grew apart, and became the Catholic Church and the Eastern Orthodox Church."
-    cites: ["wikipedia|East–West Schism", "wikipedia|Council of Chalcedon"]
+    now: "The two halves could no longer read each other’s books. They slowly grew apart, and became the Catholic Church and the Eastern Orthodox Church."
+    cites: ["ware-1969|pp. 56–57", "wikipedia|Council of Chalcedon"]
 
   - id: eastern-orthodox
     name: "Eastern Orthodox Church"
@@ -252,10 +252,10 @@ groups:
     from: 1054
     about: true
     when: "Separate from Rome since about 1054"
-    split: "The pope, the bishop of Rome, claimed to rule over all the churches. The eastern bishops honored him as the first among equals, and no more. The west had also added words to the shared statement of faith. In 1054 leaders of each side cut off the other. The break became lasting over the next centuries. Each side says that it is the church that Jesus founded."
-    now: "It is a family of churches, such as the Greek, Russian and Serbian, with no single head. Paintings of Jesus and the saints, called icons, are part of its worship. Married men can become priests."
+    split: "The pope, the bishop of Rome, claimed to rule over all the churches. The eastern bishops honored him as the first among equals, and no more. The west had also added words to the shared statement of faith. In 1054 leaders of each side cut off the other. Most ordinary Christians hardly noticed. In 1204 soldiers from the west, who had set out on a crusade, robbed Constantinople for three days. After that the break was clear to everyone. Each side says that it is the church that Jesus founded."
+    now: "It is a family of churches, such as the Greek, Russian and Serbian, with no single head. Paintings of Jesus and the saints, called icons, are part of its worship. Married men can become priests, but a man who is already a priest cannot marry. Bishops are chosen from among the monks."
     size: "About 220 million people, most of them in Eastern Europe."
-    cites: ["wikipedia|Eastern Orthodox Church", "wikipedia|East–West Schism", "wikipedia|Clerical marriage"]
+    cites: ["wikipedia|Eastern Orthodox Church", "ware-1969|p. 15", "ware-1969|pp. 35–36", "ware-1969|p. 40", "ware-1969|pp. 57–60", "ware-1969|pp. 66–70", "ware-1969|p. 298"]
 
   - id: catholic
     name: "Catholic Church"
@@ -558,8 +558,8 @@ others:
     text: "This is a movement in many Protestant churches, and not one church. Evangelicals stress a personal turning to Jesus, the truth of the Bible, and telling others."
     cites: ["wikipedia|Evangelicalism"]
   - title: "Eastern Catholics"
-    text: "These churches look like the Orthodox ones, with the same prayers and married priests. But they accept the pope, so they are part of the Catholic Church. There are 23 of them."
-    cites: ["wikipedia|Eastern Catholic Churches"]
+    text: "These churches look like the Orthodox ones, with the same prayers and married priests. But they accept the pope, so they are part of the Catholic Church. One of them began in 1596, when most of the Orthodox bishops in Poland accepted the pope and kept their own customs. There are 23 of these churches today."
+    cites: ["ware-1969|pp. 104–105", "wikipedia|Eastern Catholic Churches"]
   - title: "Sufis"
     text: "Sufism is a way to seek closeness to God, through prayer, poetry and teachers. Most Sufis are Sunni Muslims, and some are Shia. The early Sufis turned away from riches and lived simply. From the 1100s, Sufis formed orders, which are groups of followers around a teacher."
     cites: ["esposito-1998|pp. 100–105", "wikipedia|Sufism"]

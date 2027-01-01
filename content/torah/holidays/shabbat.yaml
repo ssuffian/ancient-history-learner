@@ -49,7 +49,7 @@ changed:
     when: 50–321 CE
     title: Christians choose Sunday
     text: The first Christians were Jews. Early on, Christians also met on Sunday, because they believe that Jesus rose from the dead on that day. In 321 the Roman emperor Constantine made Sunday a day of rest in the cities. Farmers could go on working. Most churches came to see Sunday as the day of worship.
-    cites: [acts|Acts 20:7, wikipedia|Lord's Day]
+    cites: [acts|Acts 20:7, "zerubavel-1985|pp. 20–23", "rordorf-1968|pp. 162–165"]
   - from: 200
     to: 200
     when: About 200 CE
@@ -101,11 +101,11 @@ around:
     cites: [wikipedia|Lord's Day, wikipedia|Shabbat]
 disputed:
   - claim: The Sabbath was copied from Babylon
-    text: The people of Babylon had a day called shapattu, and the names sound alike. But that was the day of the full moon, not every seventh day. They also had unlucky days, when the king avoided certain acts. Nobody has found a weekly day of rest for everyone there. Scholars still disagree about any link.
-    cites: [wikipedia|Shabbat, encyclopedia-of-religion|Shabbat]
+    text: The people of Babylon had a day called shapattu, and the names sound alike. But that was the day of the full moon, not every seventh day. They also had unlucky days, when the king avoided certain acts. Nobody has found a weekly day of rest for everyone there. Scholars still disagree about any link. Eviatar Zerubavel, who wrote a history of the week, thinks that Israel may have taken the number seven from there, but made the unbroken week itself.
+    cites: ["zerubavel-1985|pp. 7–9", "zerubavel-1985|pp. 8–11", "rordorf-1968|pp. 19–24", encyclopedia-of-religion|Shabbat]
   - claim: The emperor Constantine moved the Sabbath to Sunday
-    text: Christians met on Sunday long before him. Justin, a Christian teacher in Rome about 150, describes it. What Constantine did in 321 was to make Sunday a day off by law. The Jewish Sabbath never moved. Some Christians who keep Saturday give Constantine a larger part in the story.
-    cites: [wikipedia|Lord's Day]
+    text: Christians met on Sunday long before him. Justin, a Christian teacher in Rome about 150, describes it. What Constantine did in 321 was to make Sunday a day off by law. He called it the day of the sun, and historians disagree about whether he was thinking of the Christians or of the sun god. The Jewish Sabbath never moved. Some Christians who keep Saturday give Constantine a larger part in the story.
+    cites: [justin-apology|67, "rordorf-1968|pp. 162–165", wikipedia|Lord's Day]
   - claim: The Torah tells Jews to light Sabbath candles
     text: It does not. It only forbids lighting a fire on the day itself. The rabbis asked for a lamp before dark, so that the evening would be bright and peaceful. Some scholars think that the custom grew stronger as an answer to the Karaites, who sat without light.
     cites: [exod|Exod 35:3, mishnah|Shabbat 2:7, encyclopedia-of-religion|Shabbat]

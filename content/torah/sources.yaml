@@ -1064,6 +1064,14 @@ about:
     about: "A study of marriage, divorce and inheritance in Muslim law by John Esposito, an American professor of religion. It mostly follows the Hanafi school, one of the four Sunni schools of law. This is the first edition, from 1982, and some laws have changed since."
   "meyer-1988":
     about: "A history of Reform Judaism from its beginnings in Germany to the 1970s, by Michael Meyer, an American historian of the Jews."
+  "zerubavel-1985":
+    about: "A history of the week, from the Jewish Sabbath to modern times, by Eviatar Zerubavel, an Israeli-American sociologist, a scholar who studies how people live together."
+  "rordorf-1968":
+    about: "A study of how Sunday began, as a day of worship and as a day of rest, by Willy Rordorf, a Swiss scholar of the early church."
+  "rybczynski-1991":
+    about: "A history of days off and the weekend, for general readers, by Witold Rybczynski, a writer and architect."
+  "ware-1969":
+    about: "An introduction to the history and worship of the Orthodox Church, by Timothy Ware, an English scholar who joined it and later became one of its bishops."
   "klein-1979":
     about: "A guide to Jewish law and custom for daily life, by Isaac Klein, an American rabbi. He belonged to the Conservative movement, which keeps Jewish law but allows some changes. It describes what that movement taught in 1979."
   "shoemaker-2022":
@@ -9130,6 +9138,66 @@ passages:
     note: "Meyer says that about three dozen Reform synagogues in America tried Sunday services at some time. Most American Reform synagogues never did."
   "meyer-1988|p. 379":
     note: "Meyer tells how Sally Priesand became a rabbi in 1972. An earlier woman, Regina Jonas, had been made a rabbi privately in Germany."
+  "zerubavel-1985|pp. 7–9":
+    note: "Zerubavel describes the importance of the number seven in Babylon and the unlucky days in an Assyrian calendar of the 600s BCE. He thinks that they may have influenced the Sabbath, but says that they were not a real week."
+  "zerubavel-1985|pp. 8–11":
+    note: "Zerubavel argues that the Jews were the first to have a week of seven days that runs on without regard to the moon."
+  "zerubavel-1985|pp. 12–14":
+    note: "Zerubavel explains the seven planets of ancient stargazers and the day names that come from them. He thinks that this week arose in Alexandria in the 100s BCE."
+  "zerubavel-1985|pp. 17–19":
+    note: "Zerubavel tells how the week of the planets was matched with the Jewish week, and how it came to Rome near the end of the first century BCE."
+  "zerubavel-1985|pp. 20–23":
+    note: "Zerubavel says that the first Christians kept both Saturday and Sunday. The church later gave up the Saturday rest, and a meeting of church leaders in Laodicea in the 360s forbade it. The Ethiopian Church still honors both days."
+  "zerubavel-1985|p. 26":
+    note: "Zerubavel thinks that Muhammad chose Friday partly to set the Muslims apart from Jews and Christians."
+  "zerubavel-1985|pp. 28–34":
+    note: "Zerubavel tells the story of the French week of ten days, from 1793 to 1805."
+  "zerubavel-1985|pp. 35–42":
+    note: "Zerubavel tells how the Soviet Union tried a week of five days and then one of six days, from 1929 to 1940."
+  "rordorf-1968|pp. 18–24":
+    note: "Rordorf thinks that Israel had the week of seven days by the time of its first kings. He goes through the ideas about where it came from and finds none of them proven."
+  "rordorf-1968|pp. 19–24":
+    note: "Rordorf looks at the special days of Babylon, the day of the full moon and the planets. He does not think that the Jewish week came from any of them."
+  "rordorf-1968|pp. 162–165":
+    note: "Rordorf quotes the Sunday law of 321 and asks why Constantine made it. He thinks that the sun god may have mattered more than the Christians."
+  "rybczynski-1991|pp. 70–71":
+    note: "Rybczynski describes the Sunday law of 321 and the reasons that historians have given for it."
+  "rybczynski-1991|pp. 72–74":
+    note: "Rybczynski describes the lively Sundays of the Middle Ages, the strict Sundays of the Puritans, and the Sunday laws of the English colonies in America."
+  "rybczynski-1991|pp. 141–143":
+    note: "Rybczynski describes the mill of 1908, Henry Ford’s decision in 1926, and the spread of the weekend in the 1930s."
+  "ware-1969|p. 12":
+    note: "Ware lists the churches that separated in the 400s and 500s: those of Persia, Armenia, Syria, Egypt, Ethiopia and India."
+  "ware-1969|p. 15":
+    note: "Ware explains that the Orthodox Church is a family of churches that govern themselves. Nobody in it has a place like the pope’s."
+  "ware-1969|pp. 34–37":
+    note: "Ware describes the meeting at Chalcedon in 451 and the churches that did not accept it. He says that politics and language made the split worse."
+  "ware-1969|pp. 35–36":
+    note: "Ware explains that the Orthodox see the pope as the first among equals, and not as the ruler of the other bishops."
+  "ware-1969|p. 40":
+    note: "Ware describes the icons in an Orthodox church and how people honor them."
+  "ware-1969|pp. 56–57":
+    note: "Ware describes how the Greek east and the Latin west lost a common language and became strangers to each other."
+  "ware-1969|pp. 57–60":
+    note: "Ware explains the two main quarrels: the power of the pope, and the words that the west added to the statement of faith."
+  "ware-1969|pp. 66–70":
+    note: "Ware describes the quarrel of 1054 and the robbing of Constantinople in 1204. He thinks that the crusades made the break final."
+  "ware-1969|pp. 104–105":
+    note: "Ware tells how six of the eight Orthodox bishops in Poland accepted the pope in 1596. They kept their own services and their married priests."
+  "ware-1969|pp. 284–285":
+    note: "Ware describes an Orthodox baptism, in which the child is put under the water three times."
+  "ware-1969|pp. 285–286":
+    note: "Ware describes the rite with holy oil that follows baptism, and says that babies then receive communion, the holy bread and wine."
+  "ware-1969|p. 298":
+    note: "Ware explains which Orthodox priests can be married, and why bishops are monks."
+  "ware-1969|p. 301":
+    note: "Ware describes an Orthodox wedding, with its rings, crowns and shared cup of wine."
+  "ware-1969|pp. 301–302":
+    note: "Ware explains that the Orthodox Church allows divorce in some cases. It permits a second or even a third marriage, and forbids a fourth."
+  "ware-1969|pp. 306–307":
+    note: "Ware lists the Orthodox fasts and their rules, and says that many people cannot keep them exactly today."
+  "ware-1969|pp. 310–311":
+    note: "Ware describes the books of morning and evening prayers that Orthodox Christians use at home."
   "klein-1979|p. 3":
     note: "Klein says that a person should wash the hands and face right after waking, and then go on to the morning prayers."
   "klein-1979|pp. 4–5":

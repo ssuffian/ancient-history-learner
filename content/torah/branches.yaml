@@ -188,7 +188,7 @@ groups:
     when: "From the 1920s, and a separate movement since 1955"
     split: "Mordecai Kaplan, a Conservative rabbi in New York, taught that Judaism is the whole way of life of a people, and not only a religion. His followers left the Conservative movement in 1955."
     now: "Communities decide together which customs to keep. They do not see Jewish law as binding."
-    cites: ["wikipedia|Reconstructionist Judaism"]
+    cites: ["mead-1990|p. 128", "wikipedia|Reconstructionist Judaism"]
 
   - id: early-christians
     name: "The first Christians"
@@ -282,7 +282,7 @@ groups:
     split: "In 1517 Martin Luther, a German friar, attacked the sale of indulgences. The church said that these papers could shorten a soul’s punishment after death. He taught that God saves people through faith alone, and that the Bible stands above the pope. The pope expelled him in 1521. Churches that began in this movement are called Protestant."
     now: "Lutheran churches keep much of the old order of worship. Their pastors can marry."
     size: "About 80 to 90 million, many of them in Germany, Scandinavia and Africa."
-    cites: ["wikipedia|Lutheranism", "wikipedia|Reformation", "wikipedia|Clerical marriage"]
+    cites: ["mead-1990|p. 138", "wikipedia|Lutheranism", "wikipedia|Reformation", "wikipedia|Clerical marriage"]
 
   - id: reformed
     name: "Reformed and Presbyterian churches"
@@ -295,7 +295,7 @@ groups:
     when: "From the 1520s to today"
     split: "Huldrych Zwingli in Zurich, and later John Calvin in Geneva, led a second Protestant movement. They broke with Rome as Luther did. They also differed from Luther about the bread and wine of the Lord’s Supper. He said that Jesus’ body is truly in them, and Zwingli saw them as signs."
     now: "Worship is simple, and centers on the reading and teaching of the Bible. Presbyterian churches are led by elected elders."
-    cites: ["wikipedia|Reformed Christianity"]
+    cites: ["mead-1990|pp. 198–199", "mead-1990|p. 210", "wikipedia|Reformed Christianity"]
 
   - id: anabaptist
     name: "Mennonites and Amish"
@@ -304,9 +304,9 @@ groups:
     side: below
     from: 1525
     when: "From 1525 to today"
-    split: "Some of Zwingli’s followers in Zurich thought that he did not go far enough. They baptized adults only, because a baby cannot choose to believe. Catholics and Protestants both persecuted them. Their opponents called them Anabaptists, “those who baptize again.”"
+    split: "Some of Zwingli’s followers in Zurich thought that he did not go far enough. They baptized adults only, because a baby cannot choose to believe. Catholics and Protestants both persecuted them. Their opponents called them Anabaptists, “those who baptize again.” Menno Simons, a Dutch priest who joined them in 1536, gave the Mennonites their name. In 1693 stricter members in Switzerland followed Jacob Amman, and they became the Amish."
     now: "Many of them refuse to fight in wars. The Amish live apart, and accept only some modern machines."
-    cites: ["wikipedia|Anabaptism", "wikipedia|Mennonites"]
+    cites: ["mead-1990|pp. 148–149", "wikipedia|Anabaptism", "wikipedia|Mennonites"]
 
   - id: unitarian
     name: "Unitarians"
@@ -317,8 +317,8 @@ groups:
     about: true
     when: "From the 1560s to today"
     split: "Most churches teach that God is Father, Son and Holy Spirit in one. Unitarians teach that God is one person only, and that Jesus is not God. Ferenc Dávid, a Reformed bishop in Transylvania, now in Romania, founded the first Unitarian church. Others came to it on their own in Poland, England and America."
-    now: "In the United States they joined with another church in 1961 and became the Unitarian Universalists. That group has no fixed creed, and it draws on many religions."
-    cites: ["wikipedia|Unitarianism", "wikipedia|Ferenc Dávid", "wikipedia|Unitarian Universalism"]
+    now: "In the United States they joined in 1961 with the Universalists, who taught that God will save everyone, and became the Unitarian Universalists. That group has no fixed creed, and it draws on many religions."
+    cites: ["mead-1990|pp. 232–235", "wikipedia|Unitarianism", "wikipedia|Ferenc Dávid", "wikipedia|Unitarian Universalism"]
 
   - id: anglican
     name: "Anglicans"
@@ -339,9 +339,9 @@ groups:
     side: above
     from: 1609
     when: "From 1609 to today"
-    split: "A group of English Christians who had left the Church of England fled to Amsterdam. They decided that only people who believe should be baptized, and founded their own church in 1609."
-    now: "People are baptized by going fully under water. Each local church governs itself."
-    cites: ["wikipedia|Baptists"]
+    split: "A group of English Christians who had left the Church of England fled to Amsterdam. Led by John Smyth, they decided that only people who believe should be baptized, and founded their own church in 1609."
+    now: "People are baptized by going fully under water. Each local church governs itself. Baptists in the United States split over slavery in 1845, when those in the South formed the Southern Baptist Convention."
+    cites: ["mead-1990|pp. 34–37", "wikipedia|Baptists"]
 
   - id: quakers
     name: "Quakers (Society of Friends)"
@@ -353,9 +353,9 @@ groups:
     about: true
     when: "From about 1650 to today"
     split: "George Fox, a young man in England, was unhappy with the teaching of the Church of England. He said that God’s light is in every person, so nobody needs a priest to reach God. He told a judge to quake before God, and so people called his followers Quakers. They call themselves Friends."
-    now: "In some meetings people sit in silence until someone feels moved to speak. Others have a pastor and hymns. Quakers are known for refusing to fight in wars and for their work against slavery."
+    now: "In some meetings people sit in silence until someone feels moved to speak. Others have a pastor and hymns. Quakers are known for refusing to fight in wars. They also worked against slavery. By about 1800 American Quakers who bought or sold slaves could not be members."
     size: "About 380,000 adults in 2017, almost half of them in Africa."
-    cites: ["wikipedia|Quakers"]
+    cites: ["mead-1990|pp. 112–114", "wikipedia|Quakers"]
 
   - id: methodist
     name: "Methodists"
@@ -366,10 +366,10 @@ groups:
     from: 1784
     about: true
     when: "From the 1700s to today"
-    split: "John Wesley, a priest of the Church of England, preached outdoors and set up small groups to pray and study. He did not want a new church. In 1784 he ordained preachers for America himself, and after his death Methodists became a separate church."
-    now: "Methodists stress that faith must show in how a person lives."
+    split: "John Wesley, a priest of the Church of England, preached outdoors and set up small groups to pray and study. He did not want a new church. In 1784 he ordained preachers for America himself, and the Methodists there formed their own church. In England they did so after his death in 1791."
+    now: "Methodists stress that faith must show in how a person lives. In the United States they split over slavery in 1844. Several large Black Methodist churches began in the 1800s."
     size: "About 50 million people."
-    cites: ["wikipedia|Methodism"]
+    cites: ["mead-1990|pp. 155–157", "wikipedia|Methodism"]
 
   - id: pentecostal
     name: "Pentecostals"
@@ -382,7 +382,7 @@ groups:
     split: "The movement began in the United States among churches that had come out of Methodism. Charles Parham, a preacher in Kansas, taught that people filled with the Holy Spirit speak in unknown languages, as the disciples of Jesus do in the Book of Acts. William Seymour, whose parents had been freed from slavery, led the meetings in Los Angeles that spread it around the world."
     now: "Worship is lively, with healing and speaking in tongues. There are many separate churches."
     size: "About 280 million people. Related groups inside other churches add several hundred million more."
-    cites: ["wikipedia|Pentecostalism", "wikipedia|William J. Seymour", "acts|Acts 2:1-13"]
+    cites: ["mead-1990|p. 188", "wikipedia|Pentecostalism", "wikipedia|William J. Seymour", "acts|Acts 2:1-13"]
 
   - id: latter-day-saints
     name: "Latter-day Saints (Mormons)"
@@ -391,19 +391,19 @@ groups:
     from: 1830
     when: "From 1830 to today"
     split: "Joseph Smith founded this church in New York State. He said that the true church had been lost and that God restored it through him. So it does not see itself as a branch of any other church, and we draw no line. Many other churches do not accept it as Christian. Its members say that they are."
-    now: "Besides the Bible they read the Book of Mormon, which Smith said he translated from gold plates."
+    now: "A mob killed Smith in 1844. Most members followed Brigham Young to Utah, where the church still has its center. Besides the Bible they read the Book of Mormon, which Smith said he translated from gold plates."
     size: "More than 17 million, by the church’s own count."
-    cites: ["wikipedia|The Church of Jesus Christ of Latter-day Saints"]
+    cites: ["mead-1990|pp. 129–131", "wikipedia|The Church of Jesus Christ of Latter-day Saints"]
 
   - id: adventist
     name: "Seventh-day Adventists"
     faith: christian
     from: 1863
     when: "From 1863 to today"
-    split: "William Miller, an American Baptist preacher, worked out that Jesus would return in 1844. When that did not happen, some of his followers studied the Bible again and came to keep the Sabbath on Saturday. They came from several churches, so we draw no line to one."
+    split: "William Miller, an American Baptist preacher, worked out that Jesus would return in 1844. When that did not happen, some of his followers studied the Bible again and came to keep the Sabbath on Saturday. Ellen White was one of their leaders, and members value her writings highly. They came from several churches, so we draw no line to one."
     now: "They rest on Saturday, and expect Jesus to return soon. Many do not eat meat, and the church forbids pork."
     size: "More than 24 million baptized members."
-    cites: ["wikipedia|Seventh-day Adventist Church", "wikipedia|Millerism"]
+    cites: ["mead-1990|p. 20", "mead-1990|pp. 22–23", "wikipedia|Seventh-day Adventist Church", "wikipedia|Millerism"]
     links: [{ label: "Food and drink", href: /customs/food }]
 
   - id: jehovahs-witnesses
@@ -413,9 +413,9 @@ groups:
     about: true
     when: "From the 1870s to today. The name dates from 1931."
     split: "They began as a Bible study group led by Charles Taze Russell in Pittsburgh. He rejected the belief that God is Father, Son and Holy Spirit in one. The group did not come out of one church, so we draw no line."
-    now: "They use the name Jehovah for God, go from door to door to teach, and refuse to serve in armies or to accept blood."
+    now: "They use the name Jehovah for God, go from door to door to teach, and do not salute flags, and refuse to serve in armies or to accept blood."
     size: "About 9 million people."
-    cites: ["wikipedia|Jehovah's Witnesses"]
+    cites: ["mead-1990|pp. 120–123", "wikipedia|Jehovah's Witnesses"]
 
   - id: first-muslims
     name: "The first Muslims"
@@ -544,7 +544,7 @@ groups:
     split: "In 1844 a merchant in Iran, called the Bab, said that he brought a new message from God. He was put to death in 1850. In 1863 one of his followers, Baha’u’llah, said that he was the messenger whom the Bab had promised. It is a religion of its own, and not a branch of Islam."
     now: "Baha’is believe that God sent the founders of all the great religions, one after another, and that all people are one."
     size: "About 7 to 8 million people, in most countries of the world."
-    cites: ["wikipedia|Baháʼí Faith"]
+    cites: ["mead-1990|pp. 32–34", "wikipedia|Baháʼí Faith"]
 
 # Names that people hear beside the ones above, and that are not splits.
 others:

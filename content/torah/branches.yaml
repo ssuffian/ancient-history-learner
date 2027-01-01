@@ -330,7 +330,7 @@ groups:
     split: "The pope would not end the marriage of King Henry VIII of England. In 1534 Parliament made the king the head of the English church in place of the pope. Under his children the church took up many Protestant ideas and kept its bishops."
     now: "It holds both Catholic and Protestant ways of worship. In the United States its members are called Episcopalians."
     size: "About 110 million people, many of them in Africa."
-    cites: ["wikipedia|Anglicanism", "wikipedia|Reformation"]
+    cites: ["witte-1997|pp. 138–139", "wikipedia|Anglicanism", "wikipedia|Reformation"]
 
   - id: baptist
     name: "Baptists"

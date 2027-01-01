@@ -1086,6 +1086,12 @@ about:
     about: "A history and outline of Muslim law, from 1964. Later scholars have argued with some of its views on how the law began."
   "mcbrien-1995":
     about: "A picture book from 1995 that explains Catholic worship and its signs, by a Catholic priest and scholar."
+  "nemoy-1952":
+    about: "Early Karaite writings in English, with an introduction to their history and law, from 1952. Some of its views on how the movement began are now debated."
+  "mcbrien-encyclopedia-1995":
+    about: "An encyclopedia of the Catholic Church, its history and its customs, from 1995. Many of its authors are Catholic scholars."
+  "anderson-giles-2002":
+    about: "A short history of the Samaritans and their religion, by two scholars, from 2002."
   "klein-1979":
     about: "A guide to Jewish law and custom for daily life, by Isaac Klein, an American rabbi. He belonged to the Conservative movement, which keeps Jewish law but allows some changes. It describes what that movement taught in 1979."
   "shoemaker-2022":
@@ -9276,6 +9282,34 @@ passages:
     note: "McBrien shows a Catholic baptism, in which the priest pours water over the child three times."
   "mcbrien-1995|p. 38":
     note: "McBrien explains that Catholic children first receive communion at about the age of seven."
+  "nemoy-1952|pp. xvi–xviii":
+    note: "Nemoy describes how the Karaite movement began, what its first members believed, and how little we know about Anan ben David."
+  "nemoy-1952|pp. xxiii–xxv":
+    note: "Nemoy compares Karaite law with the law of the rabbis, on food, the calendar, holidays and prayer."
+  "nemoy-1952|pp. 17–18":
+    note: "Nemoy translates Anan ben David’s rule that no lamp may burn in a Jewish home on the Sabbath, even one lit the day before."
+  "mcbrien-encyclopedia-1995|pp. 294–295":
+    note: "Describes the quarrel over Nestorius, the councils of 431 and 451, and the Church of the East."
+  "mcbrien-encyclopedia-1995|pp. 346–347":
+    note: "Tells how confirmation became separate from baptism in the West, and at what age Catholics receive it."
+  "mcbrien-encyclopedia-1995|pp. 378–379":
+    note: "Explains why Christians avoided burning the dead, and how the Catholic rule changed."
+  "mcbrien-encyclopedia-1995|pp. 446–447":
+    note: "Says that the eastern and western churches split slowly, and that both sides share the blame. Also describes the Church of the East."
+  "mcbrien-encyclopedia-1995|pp. 788–789":
+    note: "Describes the daily prayers of the Catholic Church, and how the first Christians prayed through the day."
+  "mcbrien-encyclopedia-1995|p. 820":
+    note: "Explains that Western Catholics could marry just by agreeing to, until a council in the 1500s asked for a priest and witnesses."
+  "mcbrien-encyclopedia-1995|p. 953":
+    note: "Explains the office of the pope and why Rome became so important."
+  "anderson-giles-2002|pp. 10–11":
+    note: "Anderson and Giles retell the Samaritan account of how the people of Israel split in the time of the priest Eli."
+  "anderson-giles-2002|pp. 14–15":
+    note: "Anderson and Giles explain why the story in 2 Kings 17 was probably not about the Samaritans at first."
+  "anderson-giles-2002|pp. 28–30":
+    note: "Anderson and Giles describe how Samaritans and Jews grew apart, and the attack by John Hyrcanus that made the split final."
+  "anderson-giles-2002|pp. 126–127":
+    note: "Anderson and Giles describe the Samaritan holidays, and the Passover offering on Mount Gerizim."
   "klein-1979|p. 3":
     note: "Klein says that a person should wash the hands and face right after waking, and then go on to the morning prayers."
   "klein-1979|pp. 4–5":

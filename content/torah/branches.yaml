@@ -11,7 +11,7 @@ groups:
     when: "Until about the 400s BCE"
     split: "This is where Judaism and the Samaritan religion both begin. Christianity later grows out of Judaism. The people of Israel and Judah, two small kingdoms, worshipped the God whom the Hebrew Bible calls the LORD. Many of them worshipped other gods too."
     now: "In 586 BCE the Babylonians burned the Temple in Jerusalem and took many people away. The Second Temple was finished about 516 BCE."
-    cites: ["wikipedia|Second Temple Judaism", "wikipedia|Samaritans"]
+    cites: ["wikipedia|Second Temple Judaism", "anderson-giles-2002|pp. 28–30"]
     links: [{ label: "How did people come to believe in one God?", href: /questions/one-god }]
 
   - id: samaritans
@@ -23,10 +23,10 @@ groups:
     from: -450
     about: true
     when: "From about the 400s BCE to today"
-    split: "Samaritans say that they are the old Israelites of the north, and that the Jews moved God’s holy place to Jerusalem. The Hebrew Bible says that their ancestors were foreigners who were settled there. Most scholars think that the two groups slowly grew apart over several hundred years."
+    split: "Samaritans say that they are the old Israelites of the north. In their account, a priest named Eli left God’s true holy place, Mount Gerizim, and set up a rival one. They say that the Jews come from the people who went with him. The Hebrew Bible says that their ancestors were foreigners who were settled there. Most scholars think that the two groups slowly grew apart over several hundred years. The break became final in the late 100s BCE, when the Jewish ruler John Hyrcanus attacked the Samaritans and destroyed their temple."
     now: "Their Bible is the Torah alone. Their holy place is Mount Gerizim, near Nablus, where they still offer the Passover lamb each year. They do not count themselves as Jews."
     size: "About 900 people, near Nablus and in Holon, a city near Tel Aviv."
-    cites: ["wikipedia|Samaritans", "2kgs|2 Kgs 17:24-28"]
+    cites: ["anderson-giles-2002|pp. 10–11", "anderson-giles-2002|pp. 14–15", "anderson-giles-2002|pp. 28–30", "anderson-giles-2002|pp. 126–127", "wikipedia|Samaritans", "2kgs|2 Kgs 17:24-28"]
 
   - id: second-temple
     name: "Judaism in the time of the Second Temple"
@@ -120,10 +120,10 @@ groups:
     from: 800
     about: true
     when: "From about the 700s and 800s to today"
-    split: "Karaites follow the Hebrew Bible alone. They say that the rabbis’ teachings were made by people and did not come from God. The rabbis answered that nobody can keep the Torah without them. Anan ben David, a Jewish leader in Babylonia, is often named as a founder."
-    now: "Karaites work out the law from the text itself. For example, the Torah tells people to tie its words on their hands, and Karaites read this as a figure of speech."
+    split: "Karaites follow the Hebrew Bible alone. They say that the rabbis’ teachings were made by people and did not come from God. The rabbis answered that nobody can keep the Torah without them. Anan ben David, a Jewish teacher in Babylonia in the 700s, wrote the oldest Karaite book of law that we have. Few people followed him at the time, but later Karaites honored him as their founder."
+    now: "Karaites work out the law from the text itself. For example, the Torah tells people to tie its words on their hands, and Karaites read this as a figure of speech. The Torah forbids cooking a young goat in its mother’s milk, and they do not widen this to all meat and milk. They begin each month when the new moon is seen, so their holidays can fall on other days."
     size: "Perhaps 30,000 to 50,000, most of them in Israel. At one time they may have been a tenth of all Jews."
-    cites: ["wikipedia|Karaite Judaism"]
+    cites: ["nemoy-1952|pp. xvi–xviii", "nemoy-1952|pp. xxiii–xxv", "wikipedia|Karaite Judaism"]
 
   - id: hasidic
     name: "Hasidic Jews"
@@ -213,10 +213,10 @@ groups:
     slow: true
     from: 424
     when: "From 424 to today"
-    split: "This was the church of the Christians in the Persian Empire, outside Rome’s borders. In 424 it declared that it did not answer to the bishops of the Roman Empire. In 431 the bishops of the Roman Empire condemned the teacher Nestorius. He taught that Mary should not be called the mother of God. The Church of the East refused to condemn him."
+    split: "This was the church of the Christians in the Persian Empire, outside Rome’s borders. In 424 it declared that it did not answer to the bishops of the Roman Empire. In 431 the bishops of the Roman Empire condemned the teacher Nestorius. He did not want to call Mary the mother of God. His opponents said that he split Jesus into two persons, one human and one divine. The Church of the East refused to condemn him."
     now: "Its missionaries reached India and China in the Middle Ages. Its largest direct heir is the Assyrian Church of the East, which prays in Syriac, a language close to the one Jesus spoke."
     size: "About 400,000 in the Assyrian Church, from Iraq to the United States and Australia."
-    cites: ["wikipedia|Church of the East", "wikipedia|Assyrian Church of the East"]
+    cites: ["mcbrien-encyclopedia-1995|pp. 294–295", "mcbrien-encyclopedia-1995|pp. 446–447", "wikipedia|Church of the East", "wikipedia|Assyrian Church of the East"]
 
   - id: oriental-orthodox
     name: "Oriental Orthodox churches"
@@ -228,7 +228,7 @@ groups:
     split: "In 451 a meeting of bishops at Chalcedon, now part of Istanbul, declared that Jesus has two natures, one of God and one of a human being. Many Christians in Egypt, Syria and Armenia said that in him the two are united in one nature. Egypt and Syria also disliked being ruled from Constantinople, the capital of the empire. Many scholars now think that the two sides used different words for much the same belief. They began to talk again in the 1900s, but are still separate."
     now: "These are the Coptic church in Egypt, and the Ethiopian, Eritrean, Armenian, Syriac and Indian churches. “Oriental” is an old word for “eastern.” They are not the same as the Eastern Orthodox churches."
     size: "About 72 million people."
-    cites: ["wikipedia|Oriental Orthodox Churches", "ware-1969|p. 12", "ware-1969|pp. 34–37", "wikipedia|Council of Chalcedon"]
+    cites: ["wikipedia|Oriental Orthodox Churches", "ware-1969|p. 12", "ware-1969|pp. 34–37", "mcbrien-encyclopedia-1995|pp. 294–295", "mcbrien-encyclopedia-1995|pp. 446–447"]
 
   - id: imperial-church
     name: "The church of the Roman Empire"
@@ -241,7 +241,7 @@ groups:
     when: "451 to about 1054"
     split: "These are the churches that accepted the decision of 451. The two chief cities were Rome in the west, where people prayed in Latin, and Constantinople in the east, where they prayed in Greek."
     now: "The two halves could no longer read each other’s books. They slowly grew apart, and became the Catholic Church and the Eastern Orthodox Church."
-    cites: ["ware-1969|pp. 56–57", "wikipedia|Council of Chalcedon"]
+    cites: ["ware-1969|pp. 56–57", "mcbrien-encyclopedia-1995|pp. 294–295"]
 
   - id: eastern-orthodox
     name: "Eastern Orthodox Church"
@@ -266,10 +266,10 @@ groups:
     from: 1054
     about: true
     when: "Separate from the eastern churches since about 1054"
-    split: "Catholics believe that Jesus put his disciple Peter in charge, and that each pope takes Peter’s place. So in their view the eastern bishops should have accepted the pope. In 1965 the pope and the head bishop in Constantinople took back the judgments of 1054, but the two churches are still separate."
+    split: "Catholics believe that Jesus put his disciple Peter in charge, and that each pope takes Peter’s place. So in their view the eastern bishops should have accepted the pope. In 1054 the pope’s messengers and the head bishop in Constantinople each declared that the other side was shut out of the church. But the split came slowly. It was final only after western armies took Constantinople in 1204, and after an agreement to reunite failed in the 1400s. In 1965 the pope and the head bishop in Constantinople took back those judgments, but the two churches are still separate."
     now: "The pope in Rome leads the whole church. Catholics hold that the Bible and the church’s own teaching together show what God wants."
     size: "About 1.3 to 1.4 billion people. It is the largest Christian church."
-    cites: ["wikipedia|Catholic Church", "wikipedia|East–West Schism"]
+    cites: ["mcbrien-encyclopedia-1995|pp. 446–447", "mcbrien-encyclopedia-1995|p. 953", "wikipedia|Catholic Church", "wikipedia|East–West Schism"]
     links: [{ label: "Peter and the popes", href: /followers#peter }]
 
   - id: lutheran

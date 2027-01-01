@@ -29,6 +29,12 @@ describe("the branches of the three religions", { timeout: 20_000 }, () => {
       for (const x of list.slice(Math.min(i, j) + 1, Math.max(i, j))) expect(x.from < g.from && (x.to ?? 3000) > g.from, `${g.id} runs through ${x.id}`).toBe(false);
     });
   });
+  it("keeps the Ethiopian Jews with the other Jewish groups, though no line joins them", async () => {
+    const list = rows(await groups());
+    const i = list.findIndex((g) => g.id === "beta-israel");
+    expect(list[i].parent).toBeUndefined();
+    expect(list[i - 1].faith).toBe("jewish");
+  });
   it("shows them all on one chart, and explains one when it is tapped", async () => {
     render(await BranchesPage());
     expect(screen.getByRole("complementary", { name: "About this page" }).textContent).toMatch(/simplification.*summarized by AI/);

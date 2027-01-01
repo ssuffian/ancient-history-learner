@@ -20,5 +20,11 @@ export function rows(groups: SplitGroup[]): SplitGroup[] {
     const from = (side: SplitGroup["side"]) => groups.filter((x) => x.parent === g.id && x.side === side).sort((a, b) => a.from - b.from);
     return [...from("above").flatMap(lay), g, ...from("below").reverse().flatMap(lay)];
   };
-  return groups.filter((g) => !g.parent).flatMap(lay);
+  const out: SplitGroup[] = [];
+  for (const g of groups.filter((x) => !x.parent)) {
+    // A group with no known parent stands right after the other groups of its religion.
+    const last = out.findLastIndex((x) => x.faith === g.faith);
+    out.splice(last < 0 ? out.length : last + 1, 0, ...lay(g));
+  }
+  return out;
 }

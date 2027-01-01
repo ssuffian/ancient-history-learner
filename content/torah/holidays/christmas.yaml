@@ -35,13 +35,13 @@ changed:
     when: 336 CE
     title: 25 December in Rome
     text: A calendar made in Rome lists the birth of Christ on 25 December. The copy we have is from 354, but historians generally agree that this part was written in 336. It is the earliest firm evidence for the date.
-    cites: [wikipedia|Date of the birth of Jesus]
+    cites: ["bradshaw-2010|p. 94", wikipedia|Date of the birth of Jesus]
   - from: 379
     to: 500
     when: 379 to the 400s
     title: The date moves east
     text: Many eastern Christians mark the birth on 6 January, together with the baptism of Jesus. Now the Roman date spreads to them. It reaches Constantinople, the eastern capital, in 379. Antioch in Syria follows by about 388, and Alexandria in Egypt in the next century. The Armenian church keeps 6 January.
-    cites: [wikipedia|Christmas]
+    cites: ["bradshaw-2010|pp. 96–97", wikipedia|Christmas]
   - from: 567
     to: 567
     when: 567 CE
@@ -87,7 +87,7 @@ around:
     who: Armenian Apostolic Christians
     title: Birth and baptism on one day
     text: The Armenian church never took up 25 December. It keeps an older eastern custom, and celebrates the birth and the baptism of Jesus together on 6 January. Both are times when God is shown to the world. After the service a cross is dipped in water, as Jesus went down into the river Jordan.
-    cites: [wikipedia|Epiphany (holiday), wikipedia|Christmas]
+    cites: ["bradshaw-2010|pp. 96–97", wikipedia|Epiphany (holiday)]
   - place: Ethiopia and Eritrea
     who: Ethiopian and Eritrean Orthodox Christians
     title: The Fast of the Prophets
@@ -100,8 +100,8 @@ around:
     cites: [wikipedia|Christmas]
 disputed:
   - claim: Christmas is a pagan feast with a new name.
-    text: Nobody is sure. 25 December was the Roman date of the winter solstice, and a feast of the sun god fell on it. Some scholars think the church took over that feast. Others say the evidence for the sun feast is no older than for Christmas. They think Christians counted nine months from 25 March, when Mary became pregnant.
-    cites: [wikipedia|Date of the birth of Jesus]
+    text: Nobody is sure. 25 December was the Roman date of the winter solstice, and a feast of the sun god fell on it. Some scholars think the church took over that feast. Others say the evidence for the sun feast is no older than for Christmas. They think Christians counted nine months from 25 March, when Mary became pregnant. Paul Bradshaw, a historian of Christian worship, says that neither idea is proven.
+    cites: ["bradshaw-2010|pp. 94–95", wikipedia|Date of the birth of Jesus]
   - claim: Jesus was born on 25 December in the year 1.
     text: No Gospel gives a day or a season. Matthew sets the birth under King Herod, and most scholars think Herod died in 4 BCE. So Jesus was probably born a few years “before Christ”. The monk who worked out our count of years, about 525 CE, seems to have been slightly off.
     cites: [matthew|Matt 2:1-6, wikipedia|Date of the birth of Jesus]

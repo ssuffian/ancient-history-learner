@@ -34,14 +34,20 @@ changed:
     to: 195
     when: Later 100s
     title: Which day?
-    text: Christians in what is now western Turkey keep the feast on 14 Nisan, the eve of Passover, whatever the day of the week. Rome waits for the Sunday. Two bishops discuss it and part as friends. About 190 Victor, bishop of Rome, tries to cut off the other side. Fellow bishops talk him out of it.
-    cites: [wikipedia|Easter]
+    text: Christians in what is now western Turkey keep the feast on 14 Nisan, the eve of Passover, whatever the day of the week. They remember the death of Jesus. Rome waits for the Sunday. Some scholars now think that the Sunday feast is the newer one, and that Rome began it only about 165. Two bishops discuss it and part as friends. About 190 Victor, bishop of Rome, tries to cut off the other side. Fellow bishops talk him out of it.
+    cites: ["bradshaw-2010|pp. 88–89", wikipedia|Easter]
+  - from: 300
+    to: 400
+    when: The 300s
+    title: Forty days of fasting before Easter
+    text: At first Christians fast for only a day or two before Easter, and some for six days. In Egypt they also fast for forty days after 6 January, as Jesus did in the desert in the Gospels. Later in this century churches in many places put a fast of forty days just before Easter. In English this time is called Lent.
+    cites: ["bradshaw-2010|pp. 91–92", "bradshaw-2010|pp. 97–98"]
   - from: 325
     to: 325
     when: 325 CE
     title: Apart from the Jewish calendar
     text: Until now many Christians have asked their Jewish neighbors when Passover month begins. A great meeting of bishops at Nicaea, in today’s Turkey, ends that. All Christians should keep one date, and work it out for themselves. Some go on using the Jewish date for years, and sermons scold them for it.
-    cites: [wikipedia|First Council of Nicaea]
+    cites: ["bradshaw-hoffman-1999|p. 92", wikipedia|First Council of Nicaea]
   - from: 800
     to: 1500
     when: Middle Ages
@@ -71,7 +77,7 @@ around:
     who: Roman Catholics
     title: New fire and new members
     text: The greatest service of the year is held in the dark, on the Saturday night. A fire is lit outside, and a tall candle is carried in from it. Readings go from the creation to the crossing of the sea and on to Jesus. Then new members are baptized with water. The word “Alleluia” returns after forty days of silence.
-    cites: [wikipedia|Easter Vigil]
+    cites: ["bradshaw-hoffman-1999|p. 173", wikipedia|Easter Vigil]
   - place: Constantinople and Jerusalem
     who: Eastern Orthodox Christians
     title: One light at midnight
@@ -85,8 +91,8 @@ around:
   - place: Armenia and Jerusalem
     who: Armenian Apostolic Christians
     title: The oldest list of readings
-    text: An old Armenian book in Jerusalem holds the earliest known readings for the night before Easter. There are twelve, all from the Hebrew Bible. They include the creation, the binding of Isaac, the first Passover, Jonah and the crossing of the sea. One scholar thinks that later churches built their own lists from this one.
-    cites: [wikipedia|Easter Vigil]
+    text: An old Armenian book in Jerusalem holds the earliest known readings for the night before Easter. There are twelve, all from the Hebrew Bible. They include the creation, the binding of Isaac, the first Passover, Jonah and the crossing of the sea. One scholar thinks that later churches built their own lists from this one. Another thinks that its first three readings go back to Jewish tradition about Passover night.
+    cites: ["bradshaw-hoffman-1999|pp. 89–90", wikipedia|Easter Vigil]
   - place: Germany and Britain
     who: Protestants
     title: Sunrise, or no feast at all

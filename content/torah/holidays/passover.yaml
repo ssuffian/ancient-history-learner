@@ -51,14 +51,14 @@ changed:
     to: 200
     when: 70 to 200 CE
     title: The Seder takes shape
-    text: Rome destroyed the Temple in 70 CE, and the lambs stopped. The rabbis built the night around the table. The Mishnah lists four cups of wine, a child’s questions, flat bread and bitter herbs. It says each person must feel that they left Egypt themselves. This ordered meal is the Seder, which means “order.”
-    cites: [mishnah|Pesachim 10:1, mishnah|Pesachim 10:4-5]
+    text: Rome destroyed the Temple in 70 CE, and the lambs stopped. The rabbis built the night around the table. The Mishnah lists four cups of wine, a child’s questions, flat bread and bitter herbs. It says each person must feel that they left Egypt themselves. This ordered meal is the Seder, which means “order.” Most scholars think that it was modeled on the Greek and Roman banquet, where guests ate and then talked. At first the meal came before the talk. Later it was moved to the end.
+    cites: [mishnah|Pesachim 10:1, mishnah|Pesachim 10:4-5, "bradshaw-hoffman-1999|pp. 9–10", "bradshaw-hoffman-1999|p. 14"]
   - from: 850
     to: 1000
     when: About 850 to 1000 CE
     title: A book for the night
-    text: The words of the Seder were gathered into a text called the Haggadah, “the telling.” One of the earliest examples is in a prayer book from about 850 CE. The oldest full copy that survives is from the 900s. There was never one fixed version. Each community added its own songs and passages.
-    cites: [wikipedia|Haggadah]
+    text: The words of the Seder were gathered into a text called the Haggadah, “the telling.” One of the earliest examples is in a prayer book from about 860 CE. The oldest full copy that survives is from the 900s. There was never one fixed version. Each community added its own songs and passages.
+    cites: ["bradshaw-hoffman-1999|pp. 14–15", wikipedia|Haggadah]
   - from: 1144
     to: 1913
     when: From the Middle Ages
@@ -70,7 +70,7 @@ changed:
     when: 1969 and 1976
     title: New voices at the table
     text: In 1969 a “Freedom Seder” in Washington joined the story of Israel in Egypt to the struggle of Black Americans. In 1976 a group of women in New York held a Seder that put the women of the story back in. Many families now add readings about freedom in their own time.
-    cites: [wikipedia|Passover Seder]
+    cites: ["bradshaw-hoffman-1999|pp. 205–207", wikipedia|Passover Seder]
 around:
   - place: Central and Eastern Europe
     who: Ashkenazi Jews, whose tradition began in the Rhineland

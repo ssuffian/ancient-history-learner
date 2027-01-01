@@ -107,9 +107,9 @@ groups:
     from: 1400
     about: true
     when: "Known under a name of their own from the 1400s. How they began is debated."
-    split: "Beta Israel means “House of Israel.” Their own tradition says that they came from ancient Israel. Some scholars think that they grew out of Ethiopian Christians who took up the laws of the Torah between the 1300s and the 1500s. They lived far from other Jews and did not have the Talmud, so we draw no line to another group."
-    now: "They read the Torah in Ge’ez, an old Ethiopian language, and are led by priests. Most moved to Israel in the late 1900s, and many there now also follow the rabbis’ rules."
-    cites: ["wikipedia|Beta Israel", "wikipedia|Haymanot"]
+    split: "Beta Israel means “House of Israel.” Their best-known tradition says that they came to Ethiopia in the time of King Solomon. Some rabbis have said that they come from Dan, one of the tribes of ancient Israel. The historian Steven Kaplan argues that they became a separate people in Ethiopia, between the 1300s and the 1500s. Monks who had been Christians shaped much of their religion. They lived far from other Jews and did not have the Talmud, so we draw no line to another group."
+    now: "They read the Torah in Ge’ez, an old Ethiopian language, and are led by priests. In 1973 a chief rabbi of Israel ruled that they are Jews. Most moved to Israel in the late 1900s, and many there now also follow the rabbis’ rules."
+    cites: ["kaplan-1992|pp. 24–26", "kaplan-1992|pp. 77–78", "kaplan-1992|pp. 104–105", "kaplan-1992|p. 123", "wikipedia|Beta Israel", "wikipedia|Haymanot"]
 
   - id: karaites
     name: "Karaites"
@@ -133,10 +133,10 @@ groups:
     from: 1740
     about: true
     when: "From the 1700s to today"
-    split: "A teacher in what is now Ukraine, called the Baal Shem Tov, taught that every Jew can be close to God through joy, prayer and daily life, and not only through study. Many rabbis opposed the movement at first."
+    split: "A teacher in what is now Ukraine, called the Baal Shem Tov, taught that every Jew can be close to God through joy, prayer and daily life, and not only through study. Many rabbis opposed the movement at first. In 1772 the Jewish leaders of Vilna, now Vilnius in Lithuania, banned its followers from their community."
     now: "Each group follows its own leader, called a rebbe, and the post usually stays in his family. Hasidic Jews now count as part of Orthodox Judaism."
     size: "About 130,000 households in 2016, which is about 5 percent of Jews. Most live in Israel and the United States."
-    cites: ["wikipedia|Hasidic Judaism"]
+    cites: ["rabinowicz-1982|pp. 27–28", "rabinowicz-1982|pp. 37–38", "wikipedia|Hasidic Judaism"]
 
   - id: reform
     name: "Reform Jews"
@@ -413,7 +413,7 @@ groups:
     about: true
     when: "From the 1870s to today. The name dates from 1931."
     split: "They began as a Bible study group led by Charles Taze Russell in Pittsburgh. He rejected the belief that God is Father, Son and Holy Spirit in one. The group did not come out of one church, so we draw no line."
-    now: "They use the name Jehovah for God, go from door to door to teach, and do not salute flags, and refuse to serve in armies or to accept blood."
+    now: "They use the name Jehovah for God, and go from door to door to teach. They do not salute flags, serve in armies or accept blood from other people."
     size: "About 9 million people."
     cites: ["mead-1990|pp. 120–123", "wikipedia|Jehovah's Witnesses"]
 
@@ -456,7 +456,7 @@ groups:
     split: "Sunni Muslims believe that Muhammad did not name anyone to follow him, and that his companions rightly chose Abu Bakr. The name comes from sunna, Muhammad’s example. It came into use as a name for the group only later."
     now: "Sunnis follow the Qur’an and the reports of what Muhammad said and did. They have four schools of law, the Hanafi, Maliki, Shafi’i and Hanbali. These accept one another, so we do not draw them as branches."
     size: "About 85 to 90 percent of Muslims."
-    cites: ["madelung-1997|p. 1", "wikipedia|Sunni Islam", "esposito-1998|pp. 36–38", "esposito-1998|pp. 84–85", "wikipedia|Madhhab"]
+    cites: ["madelung-1997|p. 1", "wikipedia|Sunni Islam", "esposito-1998|pp. 36–38", "esposito-1998|pp. 84–85", "schacht-1964|pp. 65–67"]
     links: [{ label: "Who should lead after Muhammad?", href: /companions#lead }, { label: "Food and drink", href: /customs/food }]
 
   - id: ibadi
@@ -471,7 +471,7 @@ groups:
     split: "In 657 some of Ali’s own men left him, because he agreed to let judges settle the war. Some of the same men had first pressed him to agree. They said that only God can judge. They are called the Kharijites, “those who went out,” and some of them fought all other Muslims. The Ibadis go back to a peaceful group from that time. They reject the name Kharijite."
     now: "They hold that any good Muslim can lead, whatever family he comes from. Almost half the people of Oman are Ibadi, and there are small groups in North and East Africa."
     size: "About 3 million people."
-    cites: ["madelung-1997|p. 238", "madelung-1997|p. 253", "esposito-1998|pp. 42–43", "wikipedia|Ibadism", "wikipedia|Kharijites"]
+    cites: ["schacht-1964|pp. 65–67", "madelung-1997|p. 238", "madelung-1997|p. 253", "esposito-1998|pp. 42–43", "wikipedia|Ibadism", "wikipedia|Kharijites"]
 
   - id: zaydi
     name: "Zaydis"
@@ -559,13 +559,13 @@ others:
     cites: ["wikipedia|Evangelicalism"]
   - title: "Eastern Catholics"
     text: "These churches look like the Orthodox ones, with the same prayers and married priests. But they accept the pope, so they are part of the Catholic Church. One of them began in 1596, when most of the Orthodox bishops in Poland accepted the pope and kept their own customs. There are 23 of these churches today."
-    cites: ["ware-1969|pp. 104–105", "wikipedia|Eastern Catholic Churches"]
+    cites: ["ware-1969|pp. 104–105", "mcbrien-1995|p. 13", "wikipedia|Eastern Catholic Churches"]
   - title: "Sufis"
     text: "Sufism is a way to seek closeness to God, through prayer, poetry and teachers. Most Sufis are Sunni Muslims, and some are Shia. The early Sufis turned away from riches and lived simply. From the 1100s, Sufis formed orders, which are groups of followers around a teacher."
     cites: ["esposito-1998|pp. 100–105", "wikipedia|Sufism"]
   - title: "The four Sunni schools of law"
-    text: "The Hanafi, Maliki, Shafi’i and Hanbali schools give different answers on some points, such as which seafood is allowed. Each accepts the others as good Muslims."
-    cites: ["wikipedia|Madhhab"]
+    text: "The Hanafi, Maliki, Shafi’i and Hanbali schools give different answers on some points, such as which seafood is allowed. Each accepts the others as good Muslims. There were once more schools, but only these four have lasted since about 1300. The Hanafi school is strong in Turkey, Central Asia and South Asia, and the Maliki school in North and West Africa. Most Muslims in Indonesia and Malaysia follow the Shafi’i school. Saudi Arabia follows the Hanbali school."
+    cites: ["schacht-1964|pp. 65–67", "wikipedia|Madhhab"]
   - title: "Salafis"
     text: "Salafis are Sunni Muslims who want to live as the first three generations of Muslims did. The movement took shape in the 1800s. They reject many later customs."
     cites: ["wikipedia|Salafi movement"]

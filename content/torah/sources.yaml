@@ -1078,6 +1078,14 @@ about:
     about: "A study of what Muslims have believed about death and the life after it, by Jane Idleman Smith and Yvonne Yazbeck Haddad, two scholars of Islam in the United States."
   "mead-1990":
     about: "A handbook that describes the churches and other religious groups of the United States, by Frank Mead and Samuel Hill. It was first published in 1951, and this edition is from 1990."
+  "kaplan-1992":
+    about: "A history of the Ethiopian Jews up to the early 1900s, from 1992. Kaplan argues that they became a people in Ethiopia, and did not come from an ancient Jewish group."
+  "rabinowicz-1982":
+    about: "A history of Hasidic Jews and their ties to the land of Israel, from 1982. The author was a rabbi in London from a Hasidic family."
+  "schacht-1964":
+    about: "A history and outline of Muslim law, from 1964. Later scholars have argued with some of its views on how the law began."
+  "mcbrien-1995":
+    about: "A picture book from 1995 that explains Catholic worship and its signs, by a Catholic priest and scholar."
   "klein-1979":
     about: "A guide to Jewish law and custom for daily life, by Isaac Klein, an American rabbi. He belonged to the Conservative movement, which keeps Jewish law but allows some changes. It describes what that movement taught in 1979."
   "shoemaker-2022":
@@ -9248,6 +9256,26 @@ passages:
     note: "Mead explains that the churches called Reformed began in Switzerland under Zwingli and Calvin."
   "mead-1990|pp. 232–235":
     note: "Mead describes what Unitarians and Universalists taught, and the group that they formed together."
+  "kaplan-1992|pp. 24–26":
+    note: "Kaplan describes the traditions that link the Beta Israel to King Solomon and to the tribe of Dan, and explains why historians doubt them."
+  "kaplan-1992|pp. 77–78":
+    note: "Kaplan sums up how scattered groups in Ethiopia became one people between the 1300s and the 1500s, led by monks."
+  "kaplan-1992|pp. 104–105":
+    note: "Kaplan describes the religion of the Beta Israel in the 1700s. Their prayers and scriptures were in Ge’ez."
+  "kaplan-1992|p. 123":
+    note: "Kaplan notes that the Beta Israel did not have the Talmud."
+  "rabinowicz-1982|pp. 27–28":
+    note: "Rabinowicz describes the Baal Shem Tov and what the first Hasidim taught about joy, prayer and daily life."
+  "rabinowicz-1982|pp. 37–38":
+    note: "Rabinowicz describes how the movement spread and who opposed it, and the ban in Vilna in 1772."
+  "schacht-1964|pp. 65–67":
+    note: "Schacht explains that four Sunni schools of law have survived since about 1300, where each is followed, and how they accept one another."
+  "mcbrien-1995|p. 13":
+    note: "McBrien explains that the Catholic Church includes several eastern churches with their own forms of worship."
+  "mcbrien-1995|p. 31":
+    note: "McBrien shows a Catholic baptism, in which the priest pours water over the child three times."
+  "mcbrien-1995|p. 38":
+    note: "McBrien explains that Catholic children first receive communion at about the age of seven."
   "klein-1979|p. 3":
     note: "Klein says that a person should wash the hands and face right after waking, and then go on to the morning prayers."
   "klein-1979|pp. 4–5":

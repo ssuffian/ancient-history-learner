@@ -718,8 +718,8 @@
 - term: Sanhedrin
   kind: idea
   also: [the sanhedrin, great sanhedrin, jewish high court, caiaphas]
-  text: "The high court of seventy-one Jewish judges in ancient Jerusalem. That is how the rabbis describe it. In the Gospels a council with this name, led by the high priest Caiaphas, questions Jesus. Historians argue about how it really worked."
-  cites: ["mishnah|Sanhedrin 1:6", "mark|Mark 14:53-64", "wikipedia|Sanhedrin"]
+  text: "The high court of seventy-one Jewish judges in ancient Jerusalem. That is how the rabbis describe it. In the Gospels a council with this name, led by the high priest Caiaphas, questions Jesus. Josephus, a Jewish historian of that time, seems to describe a group that the high priest called together when he needed advice. Historians argue about which picture is right."
+  cites: ["mishnah|Sanhedrin 1:6", "mark|Mark 14:53-64", "cohen-1987|pp. 107–108"]
 - term: Star of David
   kind: idea
   also: [magen david, jewish star, shield of david, six pointed star, seal of solomon]

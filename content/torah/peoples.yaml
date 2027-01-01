@@ -127,7 +127,7 @@
   see: [King David, Hezekiah, Josiah, King Josiah finds a book, Jeremiah, Temple, Exile, Jerusalem]
 - id: jews
   parts:
-    - { title: A people in many places, text: "Clay tablets from Babylonia show families from Judah farming, renting land and paying taxes there. Later there were large communities in Egypt, Syria and Rome. They met in synagogues, houses for prayer and reading the Torah.", cites: [al-yahudu-tablets, wikipedia|Jewish diaspora] }
+    - { title: A people in many places, text: "Clay tablets from Babylonia show families from Judah farming, renting land and paying taxes there. Later there were large communities in Egypt, Syria and Rome. They met in synagogues, houses for prayer and reading the Torah. The oldest signs of one are two stone inscriptions from Egypt, from the 200s BCE.", cites: [al-yahudu-tablets, "cohen-1987|pp. 111–112", wikipedia|Jewish diaspora] }
     - { title: In the stories, text: "The word “Jew” first meant someone from Judah. In the Book of Esther it is used of a people spread through all the lands of the Persian king. In the Book of Acts, Jews from many countries come to Jerusalem for the feast of Shavuot.", cites: ["esth|Esth 3:8", "acts|Acts 2:5-11"] }
     - { title: Without a Temple, text: "Rome burned the Temple in 70 CE. Teachers called rabbis then built a way of life around study, prayer and the home. Their debates became the Mishnah and the Talmud.", cites: [wikipedia|Rabbinic Judaism] }
   see: [Diaspora, Exile, Esther saves her people, Mishnah, Talmud, Hillel and the man on one foot, Bar Kokhba, Tanakh]
@@ -246,7 +246,7 @@
   see: [Seleucids, Antiochus IV, Hanukkah, Judah Maccabee, The mother and her seven sons, Judith and Holofernes]
 - id: judea
   parts:
-    - { title: Priests who became kings, text: "The Maccabee family, also called the Hasmoneans, ruled for about a century. They were high priests and later also kings. Not everyone liked that. Groups such as the Pharisees and Sadducees argued over how to keep the Torah.", cites: [wikipedia|Hasmonean dynasty] }
+    - { title: Priests who became kings, text: "The Maccabee family, also called the Hasmoneans, ruled for about a century. They were high priests and later also kings. Not everyone liked that. Groups such as the Pharisees and Sadducees argued over how to keep the Torah.", cites: ["cohen-1987|pp. 30–31", "cohen-1987|p. 161", wikipedia|Hasmonean dynasty] }
     - { title: Herod and Rome, text: "Two Hasmonean brothers fought over the throne, and Rome’s general Pompey stepped in. Later Rome made Herod king. He rebuilt the Temple on a huge platform. Its western side wall still stands.", cites: ["josephus-antiquities|14.1.3", "plutarch-pompey|39", "josephus-antiquities|14.14.4", "josephus-antiquities|15.11.1", wikipedia|Second Temple] }
     - { title: In the New Testament, text: "Jesus is born near the end of Herod’s rule, and is put to death under Pontius Pilate, one of the Roman governors.", cites: ["matthew|Matt 2:1", "luke|Luke 23:23-25"] }
     - { title: Most Jews joined no group, text: "Josephus, a Jewish historian of the first century CE, describes the Pharisees, the Sadducees and the Essenes. Paula Fredriksen, a historian at Boston University, points out that his numbers for them are small, while there were millions of Jews. So most Jews belonged to none of these groups. They kept the Torah as it was explained where they lived, and they left no writings.", cites: ["frontline-jesus|Judaism’s First Century Diversity"] }

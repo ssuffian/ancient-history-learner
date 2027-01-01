@@ -39,7 +39,7 @@ groups:
     when: "About 516 BCE to 70 CE"
     split: "Jews rebuilt the Temple in Jerusalem after the exile in Babylon. In these centuries Judaism held several groups. They shared the Temple and the Torah, and disagreed about how to follow it."
     now: "Rome destroyed the Temple in 70 CE. Two of the groups lived on and became what we know as Judaism and Christianity."
-    cites: ["wikipedia|Second Temple Judaism"]
+    cites: ["cohen-1987|pp. 143–144", "cohen-1987|p. 224", "wikipedia|Second Temple Judaism"]
     links: [{ label: "The story: the Temple falls", href: /stories/the-temple-falls }, { label: "How did Rome shape the three religions?", href: /questions/rome-and-three-religions }]
 
   - id: essenes
@@ -54,7 +54,7 @@ groups:
     split: "The Essenes probably began as priests who thought that the high priest in Jerusalem had no right to his office. They lived in groups of their own, with strict rules about purity."
     now: "They disappear from history after the war with Rome. Many scholars think that they owned the Dead Sea Scrolls, Jewish writings found in caves in 1947."
     size: "About 4,000, say two Jewish writers of the time, Philo and Josephus."
-    cites: ["wikipedia|Essenes", "josephus-antiquities|18.1.5"]
+    cites: ["cohen-1987|pp. 161–162", "wikipedia|Essenes", "josephus-antiquities|18.1.5"]
 
   - id: sadducees
     name: "Sadducees"
@@ -67,7 +67,7 @@ groups:
     when: "About the 100s BCE to 70 CE"
     split: "The Sadducees were mostly priests and rich families who ran the Temple. They followed the written Torah, and rejected the extra teachings that the Pharisees said had been passed down. They did not believe that the dead will rise."
     now: "They lost their place when Rome destroyed the Temple, and died out soon after."
-    cites: ["wikipedia|Sadducees", "josephus-antiquities|18.1.4"]
+    cites: ["cohen-1987|p. 146", "cohen-1987|p. 162", "cohen-1987|p. 226", "josephus-antiquities|18.1.4"]
 
   - id: pharisees
     name: "Pharisees"
@@ -78,10 +78,10 @@ groups:
     about: true
     to: 70
     when: "About the 100s BCE to 70 CE"
-    split: "The Pharisees taught that Moses received more than the written Torah. God also gave him teachings that were passed on by word of mouth. They believed that the dead will rise."
-    now: "After the Temple was destroyed, their way of reading the Torah became the base of the Judaism of the rabbis."
-    size: "About 6,000 before the war with Rome, says Josephus."
-    cites: ["wikipedia|Pharisees", "josephus-antiquities|18.1.3"]
+    split: "The Pharisees followed the written Torah, and also teachings passed down from their ancestors. The rabbis later said that God had given such teachings to Moses. The Pharisees also believed that the dead will rise."
+    now: "After the Temple was destroyed, many of the first rabbis seem to have come from this group. Its way of reading the Torah became the base of the Judaism of the rabbis."
+    size: "About 6,000 in the time of King Herod, says Josephus."
+    cites: ["cohen-1987|p. 146", "cohen-1987|pp. 154–155", "cohen-1987|pp. 226–227", "josephus-antiquities|18.1.3"]
     links: [{ label: "The chain of the rabbis", href: /rabbis }]
 
   - id: rabbinic
@@ -95,9 +95,9 @@ groups:
     about: true
     to: 1845
     when: "From 70 CE. It is the root of almost all Judaism today."
-    split: "With the Temple gone, Jews could no longer bring offerings. Teachers called rabbis built a Judaism around study, prayer and the rules of daily life. They wrote down the teachings that had been passed on by word of mouth, first in the Mishnah and then in the Talmud."
+    split: "With the Temple gone, Jews could no longer bring offerings. Teachers called rabbis built a Judaism around study, prayer and the rules of daily life. They wrote down the teachings that had been passed on by word of mouth, first in the Mishnah and then in the Talmud. At first many Jews, perhaps most, did not follow them. It took them centuries to become the leaders of the Jews."
     now: "For more than a thousand years almost all Jews lived by it. In the 1700s and 1800s it divided into the movements of today. All of them come from the rabbis, but they differ on how far their rules still bind people."
-    cites: ["wikipedia|Rabbinic Judaism", "wikipedia|Jewish religious movements"]
+    cites: ["cohen-1987|p. 221", "cohen-1987|p. 225", "wikipedia|Jewish religious movements"]
     links: [{ label: "The chain of the rabbis", href: /rabbis }]
 
   - id: beta-israel

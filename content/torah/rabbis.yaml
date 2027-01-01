@@ -37,8 +37,8 @@
   basis: later
   when: Between about 500 and 300 BCE
   line: "A council of teachers in Jerusalem, after the Jews came back from exile in Babylon."
-  text: "The rabbis say that these men set the words of the main Jewish prayers and decided which books belong in the Hebrew Bible. Modern scholars do not agree on what it was. Some think that no such council existed. Others think that the name stands for a whole period of time."
-  cites: ["mishnah|Avot 1:1", "wikipedia|Great Assembly"]
+  text: "The rabbis say that these men set the words of the main Jewish prayers and decided which books belong in the Hebrew Bible. Modern scholars do not agree on what it was. Some think that no such council existed. Others think that the name stands for a whole period of time. Many scholars think that the list of books in the Hebrew Bible grew slowly and was mostly settled in the first century CE."
+  cites: ["mishnah|Avot 1:1", "cohen-1987|pp. 186–187", "wikipedia|Great Assembly"]
 - id: simeon-the-just
   name: Simeon the Just
   also: [shimon hatzaddik, simon the just, simeon the righteous]

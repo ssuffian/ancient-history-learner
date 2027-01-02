@@ -1,44 +1,64 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { HomeNow } from "@/components/torah/HomeNow";
-import { addDays, related, today } from "@/lib/torah/calendar";
-import { loadTorah } from "@/lib/torah/load";
+import { addDays, today } from "@/lib/torah/calendar";
+import { storyLine } from "@/lib/torah/line";
+import { torahPageData } from "@/lib/torah/page-data";
 
-const To = ({ href, children }: { href: string; children: ReactNode }) => <Link href={href} className="font-medium text-lapis underline underline-offset-2">{children}</Link>;
+const LINK = "text-lapis underline underline-offset-2";
+
+/** One item of the menu: the page, what is on it, and links straight to its parts. */
+function Item({ title, href, text, links = [], big, children }: { title: string; href: string; text: string; links?: [string, string][]; big?: boolean; children?: ReactNode }) {
+  return (
+    <li className={`space-y-2.5 border-t pt-4 ${big ? "border-t-4 border-bronze" : "border-[var(--limestone-line)]"}`}>
+      <h2 className={`font-display font-semibold leading-tight tracking-tight ${big ? "text-3xl" : "text-xl"}`}><Link href={href} className="text-lapis hover:underline">{title}</Link></h2>
+      <p className="leading-relaxed text-foreground/85">{text}</p>
+      {children}
+      {links.length > 0 && <ul className={big ? "space-y-1.5" : "flex flex-wrap gap-x-4 gap-y-1.5"}>{links.map(([label, to]) => <li key={to}><Link href={to} className={LINK}>{label}</Link></li>)}</ul>}
+    </li>
+  );
+}
 
 export default async function Home() {
-  const torah = await loadTorah();
+  const { torah, kb } = await torahPageData();
   const built = today();
   // Two years are plenty for the front page. The calendar page has them all.
   const soon = <T,>(list: T[], date: (x: T) => string) => list.filter((x) => date(x) >= addDays(built, -7) && date(x) <= addDays(built, 730));
   const { calendar } = torah;
+  const count = storyLine(torah, kb).flatMap((g) => g.stories).filter((s) => s.ready).length;
   return (
-    <main className="mx-auto max-w-6xl space-y-14 px-4 py-10 sm:py-16">
-      <h1 className="sr-only">Canaan Academy</h1>
-      <HomeNow
-        built={built}
-        calendar={{ ...calendar, weeks: soon(calendar.weeks, (w) => w.date), holidays: soon(calendar.holidays, (h) => h.end), others: soon(calendar.others, (h) => h.end) }}
-        sundays={soon(torah.sundays?.list ?? [], (s) => s.date)}
-        portions={torah.portions.map(({ id, name, hebrew, means, reading, line }) => ({
-          id, name, hebrew, means, reading, line,
-          stories: related(torah, reading).stories.map((x) => ({ id: x.id, title: x.title, ready: x.status === "ready" })),
-        }))}
-        holidays={torah.holidays.map(({ id, name, line, faith }) => ({ id, name, line, faith }))}
-      />
-
-      <section aria-labelledby="start" className="max-w-3xl border-y border-[var(--limestone-line)] py-5">
-        <details>
-          <summary className="cursor-pointer"><h2 id="start" className="inline font-display text-2xl font-semibold tracking-tight">Where to start?</h2></summary>
-          <div className="space-y-4 pt-4 font-prose text-lg leading-relaxed text-foreground/90">
-            <p>This site explains the old stories that Jews, Christians and Muslims tell, such as those of Adam, Noah, Abraham and Moses: what they say, where they come from, and how each religion tells them. You do not need to know anything first.</p>
-            <p>Start with the <To href="/stories">Stories</To>. They follow one family from Adam to Moses, and then go on to the kings, the exile in Babylon and the Romans. Each page tells the story first. Then it shows how different people have told it, and what historians think. <To href="/stories/the-flood">The Flood</To> is a good one to begin with. The <To href="/timeline">Timeline</To> puts the people on one long chart, from Adam to today. It also shows <To href="/timeline/stories">when each story takes place</To>, <To href="/when-where">what was going on in each period</To>, and <To href="/timeline/tellings">who tells each story</To>. For one person at a time, open the <To href="/tree">family tree</To>.</p>
-            <p><To href="/places">Places</To> is a map of who lived where, and when. It also has Israel’s <To href="/neighbors">neighbors</To>, such as Egypt and Moab. The <To href="/calendar">Calendar</To> shows when each holiday comes, and what Jews read from the Torah each week. Open a holiday to learn the story behind it and how people keep it. <To href="/rabbis">Teachers and followers</To> shows how three religions passed on what they teach, from person to person. It has the Jewish <To href="/rabbis">rabbis</To>, the <To href="/followers">followers of Jesus</To>, and the <To href="/companions">companions of Muhammad</To>, the prophet of Islam. The <To href="/branches">chart of branches</To> shows how each religion divided into the groups of today, such as Sunni and Shia Muslims.</p>
-            <p><To href="/customs">Rules and customs</To> compares what Jews, Christians and Muslims do. So far it covers <To href="/customs/food">food and drink</To>, <To href="/customs/holy-day">the weekly holy day</To>, <To href="/customs/daily-prayer">daily prayer</To>, and <To href="/customs/life-events">birth, marriage and death</To>.</p>
-            <p><To href="/questions">Questions</To> takes up things that people still argue about, and gives each side. The <To href="/glossary">Glossary</To> explains words, <To href="/names">what people’s names mean</To>, <To href="/tellers">who tells these stories</To>, and <To href="/authors">who wrote the Torah</To>.</p>
-            <p>To keep something, tap the bookmark beside it. <To href="/study">Study</To> lists what you saved. There you can sort it into groups, add notes, and save it all as a PDF.</p>
-          </div>
-        </details>
-      </section>
+    <main className="mx-auto max-w-6xl space-y-12 px-4 py-10 sm:py-14">
+      <header className="grid gap-x-10 gap-y-4 lg:grid-cols-2">
+        <h1 className="font-display text-4xl font-semibold leading-[1.1] tracking-tight text-balance sm:text-5xl lg:row-span-2">The old stories that Jews, Christians and Muslims tell</h1>
+        <p className="font-prose text-xl leading-relaxed">Adam and Eve, Noah, Abraham, Moses, Jesus, Muhammad. This site tells you what happens in the stories, where the three religions tell them differently, and what historians think.</p>
+        <p className="leading-relaxed text-foreground/85">You do not need to know anything about religion to use it. If you heard a name somewhere and want to know who it was, type it in the search box.</p>
+      </header>
+      <nav aria-label="What is on this site" className="space-y-12">
+        <ul className="grid gap-x-10 gap-y-9 md:grid-cols-3">
+          <Item big title="Stories" href="/stories" text={`${count} stories in order, from the creation of the world to Muhammad.`} links={[
+            ["Adam, Eve and Noah", "/stories#beginnings"], ["Abraham and his family", "/stories#family"], ["Moses and the Exodus", "/stories#egypt"], ["The kings of Israel", "/stories#united-monarchy"], ["Jesus and the Romans", "/stories#roman"], ["Muhammad", "/stories#after"],
+          ]} />
+          <Item big title="Timeline" href="/timeline" text="Who lived when, from Adam to today, and how they are related." links={[
+            ["The people", "/timeline"], ["The family tree", "/tree"], ["When each story takes place", "/timeline/stories"], ["What was going on in each period", "/when-where"], ["Who tells each story", "/timeline/tellings"],
+          ]} />
+          <Item big title="Calendar" href="/calendar" text="When the holidays of all three religions come, and what they are about. Coming up:">
+            <HomeNow
+              built={built}
+              calendar={{ ...calendar, weeks: soon(calendar.weeks, (w) => w.date), holidays: soon(calendar.holidays, (h) => h.end), others: soon(calendar.others, (h) => h.end) }}
+              portions={torah.portions.map(({ id, name }) => ({ id, name }))}
+              holidays={torah.holidays.map(({ id, name, line, faith }) => ({ id, name, line, faith }))}
+            />
+          </Item>
+        </ul>
+        <ul className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+          <Item title="Places" href="/places" text="A map of who lived where, and when." links={[["Israel’s neighbors", "/neighbors"]]} />
+          <Item title="Teachers and followers" href="/rabbis" text="The people who passed each religion on, and the branches it has now." links={[["Rabbis", "/rabbis"], ["Followers of Jesus", "/followers"], ["Muhammad’s companions", "/companions"], ["Branches", "/branches"]]} />
+          <Item title="Rules and customs" href="/customs" text="What each religion asks people to do, side by side." links={[["Food", "/customs/food"], ["Weekly holy day", "/customs/holy-day"], ["Prayer", "/customs/daily-prayer"], ["Birth, marriage and death", "/customs/life-events"]]} />
+          <Item title="Questions" href="/questions" text="Things people still argue about, such as whether the Exodus happened, with each side’s answer." />
+          <Item title="Glossary" href="/glossary" text="Words and names, explained." links={[["Names", "/names"], ["Who tells the stories", "/tellers"], ["Who wrote the Torah", "/authors"]]} />
+          <Item title="Study" href="/study" text="Whatever you bookmark is saved here. You can add notes, sort it into groups and print it." />
+        </ul>
+      </nav>
     </main>
   );
 }

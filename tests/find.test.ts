@@ -42,7 +42,7 @@ describe("finding what someone overheard", () => {
   it("has words to search by for every question of its own and of a story", async () => {
     const torah = await loadTorah();
     const { full, stories } = questionList(torah);
-    expect([...full, ...stories].map((q) => q.q).filter((q) => !torah.also[q]?.length)).toEqual([]);
+    expect([...full, ...stories].map((q) => q.q).filter((q) => !torah.also?.[q]?.length)).toEqual([]);
   });
 
   it("reads curly and straight marks, accents and hyphens the same way", () => {

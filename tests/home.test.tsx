@@ -15,7 +15,11 @@ describe("the home page", () => {
   it("names the next two holidays and this week’s reading", async () => {
     await at("2026-12-29");
     const item = within(screen.getByRole("heading", { name: "Calendar" }).closest("li")!);
-    expect(item.getAllByRole("listitem").map((x) => x.textContent)).toEqual([expect.stringMatching(/^Christmas in/), expect.stringMatching(/^Tu BiShvat in/), "Shemot this week’s Torah reading"]);
+    expect(item.getAllByRole("listitem").map((x) => x.textContent)).toEqual([expect.stringMatching(/^Christmas in/), expect.stringMatching(/^Tu BiShvat in/), "Next Torah reading, Jan 2: Shemot. A new king makes slaves of a people, and a baby is hidden in the river."]);
+  });
+  it("always has a next reading, also when a holiday takes the week’s place", async () => {
+    await at("2027-04-20"); // Passover week
+    expect(screen.getByText(/^Next Torah reading/).parentElement!.querySelector("a")!.getAttribute("href")).toMatch(/^\/calendar\//);
   });
   it("says when a holiday is on now", async () => {
     await at("2027-02-20");

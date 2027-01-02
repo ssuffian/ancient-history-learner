@@ -38,7 +38,7 @@ const spectral = Spectral({
 
 export const metadata: Metadata = {
   title: { default: "Canaan Academy", template: "%s · Canaan Academy" },
-  description: "The old stories that Jews, Christians and Muslims tell: what they say, where they come from, and how each religion tells them.",
+  description: "A wide range of information on Judaism, Christianity and Islam: stories, people, holidays, customs, and what historians think.",
 };
 
 async function findWords() {

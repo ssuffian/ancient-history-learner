@@ -28,9 +28,9 @@ export default async function Home() {
   const count = storyLine(torah, kb).flatMap((g) => g.stories).filter((s) => s.ready).length;
   return (
     <main className="mx-auto max-w-6xl space-y-12 px-4 py-10 sm:py-14">
-      <header className="grid gap-x-10 gap-y-4 lg:grid-cols-2">
-        <h1 className="font-display text-4xl font-semibold leading-[1.1] tracking-tight text-balance sm:text-5xl">The old stories that Jews, Christians and Muslims tell</h1>
-        <p className="font-prose text-xl leading-relaxed">Read a story, look up a name you heard, or find out what a holiday is about. The story pages show how each religion tells it, and what historians think.</p>
+      <header>
+        <h1 className="sr-only">Canaan Academy</h1>
+        <p className="max-w-3xl font-prose text-xl leading-relaxed">This site has a wide range of information on Judaism, Christianity and Islam. Read a story, look up a name you heard, or find out what a holiday is about. The story pages show how each religion tells it, and what historians think.</p>
       </header>
       <nav aria-label="What is on this site" className="space-y-12">
         <ul className="grid gap-x-10 gap-y-9 md:grid-cols-3">

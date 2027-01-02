@@ -20,7 +20,7 @@ export default async function NeighborsPage() {
         {torah.neighbors.map((n) => (
           <li key={n.id} id={n.id} className="space-y-6 border-t border-[var(--limestone-line)] pt-6">
             <div className="space-y-1">
-              <h2 className="font-display text-2xl font-semibold tracking-tight">{n.name}</h2>
+              <h2 className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{n.name}</h2>
               <p className="text-sm text-foreground/70">{n.where}</p>
               <p className="max-w-2xl font-prose text-lg leading-relaxed"><Words text={n.line} /></p>
               <SaveButton wide className="pt-1" item={{ href: `#${n.id}`, kind: "People", title: n.name, text: [n.line, ...n.says.map(viewText)].join("\n\n") }} />
@@ -39,7 +39,7 @@ export default async function NeighborsPage() {
         ))}
       </ul>
       <section aria-labelledby="later" className="space-y-5 border-t border-[var(--limestone-line)] pt-6">
-        <h2 id="later" className="font-display text-2xl font-semibold tracking-tight">Neighbors after Moses</h2>
+        <h2 id="later" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">Neighbors after Moses</h2>
         <ul className="grid gap-x-10 gap-y-4 sm:grid-cols-2">
           {later.map((e) => (
             <li key={e.id}>

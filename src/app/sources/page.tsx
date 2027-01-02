@@ -23,7 +23,7 @@ export default async function SourcesPage() {
       {groups.map((g) => (
         <section key={g.id} id={g.id} aria-labelledby={`h-${g.id}`} className="max-w-3xl scroll-mt-6 space-y-4">
           <div>
-            <h2 id={`h-${g.id}`} className="font-display text-2xl font-semibold tracking-tight">{g.title}</h2>
+            <h2 id={`h-${g.id}`} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{g.title}</h2>
             <p className="text-foreground/75">{g.note}</p>
           </div>
           <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">

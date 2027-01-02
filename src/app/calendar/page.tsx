@@ -11,7 +11,7 @@ import { torahPageData } from "@/lib/torah/page-data";
 export const metadata: Metadata = { title: "Calendar", description: "When each Jewish, Christian and Muslim holiday comes, and what Jews and Christians read aloud each week." };
 
 const LINK = "text-lapis underline underline-offset-2";
-const H2 = "font-display text-2xl font-semibold tracking-tight";
+const H2 = "font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 const BOOKS = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"];
 
 export default async function CalendarPage() {
@@ -62,7 +62,7 @@ export default async function CalendarPage() {
             </div>
           ))}
         </div>
-        <p className="max-w-2xl text-sm text-foreground/70">Dates are for communities outside Israel, where some holidays last a day longer and the weekly readings can run a week behind. The Jewish dates come from {calendar.source}. The Sunday readings follow the Revised Common Lectionary, as listed by <a href={torah.sundays?.link} className={LINK}>{torah.sundays?.source}</a>, which has the full list for each Sunday. The lines about them are ours. We worked out the Christian and Muslim dates, and Lag BaOmer, by the usual rules.</p>
+        <p className="max-w-2xl text-sm text-foreground/70">Dates are for communities outside Israel, where some holidays last a day longer and the weekly readings can run a week behind. The Jewish dates come from {calendar.source}. The Sunday readings follow the Revised Common Lectionary, as listed by <a href={torah.sundays?.link} target="_blank" rel="noreferrer" className={LINK}>{torah.sundays?.source}</a>, which has the full list for each Sunday. The lines about them are ours. We worked out the Christian and Muslim dates, and Lag BaOmer, by the usual rules.</p>
       </section>
     </TorahPage>
   );

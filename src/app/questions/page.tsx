@@ -11,7 +11,7 @@ function More({ id, title, note, items }: { id: string; title: string; note: str
   return (
     <section aria-labelledby={id} className="max-w-3xl space-y-4">
       <div>
-        <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{title}</h2>
+        <h2 id={id} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{title}</h2>
         <p className="text-foreground/75">{note}</p>
       </div>
       <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">

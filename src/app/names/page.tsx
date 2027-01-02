@@ -25,7 +25,7 @@ export default async function NamesPage() {
       {GROUPS.map((g) => (
         <section key={g.id} aria-labelledby={g.id} className="space-y-6">
           <div className="space-y-1">
-            <h2 id={g.id} className="font-display text-2xl font-semibold tracking-tight">{g.title}</h2>
+            <h2 id={g.id} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{g.title}</h2>
             <p className="text-foreground/75">{g.text}</p>
           </div>
           <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">

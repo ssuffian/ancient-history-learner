@@ -26,7 +26,7 @@ export default async function GlossaryPage() {
       </dl>
       <section aria-labelledby="customs" className="max-w-3xl space-y-4">
         <div className="space-y-1">
-          <h2 id="customs" className="scroll-mt-6 font-display text-2xl font-semibold tracking-tight">Customs and smaller days</h2>
+          <h2 id="customs" className="scroll-mt-6 font-display text-[1.75rem] leading-tight font-semibold tracking-tight">Customs and smaller days</h2>
           <p className="leading-relaxed text-foreground/80">Things people do because of one of these stories. The bigger holidays are on the <Link href="/calendar#months" className={LINK}>calendar</Link>.</p>
         </div>
         <ul className="divide-y divide-[var(--limestone-line)] border-y border-[var(--limestone-line)]">

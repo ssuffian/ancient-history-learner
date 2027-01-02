@@ -31,7 +31,7 @@ function Part({ id, title, note, children }: { id: string; title: string; note?:
   return (
     <section aria-labelledby={id} className="space-y-6">
       <div>
-        <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{title}</h2>
+        <h2 id={id} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{title}</h2>
         {note && <p className="text-foreground/75">{note}</p>}
       </div>
       {children}

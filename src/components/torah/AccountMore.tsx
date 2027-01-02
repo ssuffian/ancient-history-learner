@@ -16,7 +16,7 @@ export function AccountMore({ account, book, from, sources, works = [] }: { acco
   const part = "font-display text-lg font-semibold";
   return (
     <>
-      <button type="button" aria-haspopup="dialog" onClick={() => setOpen(true)} className="min-h-9 rounded-full border border-foreground/40 px-3 py-1.5 text-left text-sm font-medium hover:border-foreground">
+      <button type="button" aria-haspopup="dialog" onClick={() => setOpen(true)} className="btn">
         Read more: {account.more.about}
       </button>
       {open && (

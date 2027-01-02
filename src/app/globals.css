@@ -222,6 +222,27 @@
     font-family: var(--font-prose);
   }
 
+  /* What can be tapped. A plain link is blue and underlined. These are the other kinds. */
+  /* A button does something here, or is the main way on. */
+  .btn {
+    @apply inline-flex min-h-10 items-center gap-2 rounded-sm border border-foreground/40 px-3.5 py-1.5 text-left text-sm font-medium hover:border-foreground hover:bg-foreground/5;
+  }
+  .btn-main {
+    @apply inline-flex min-h-11 items-center gap-2 rounded-sm bg-foreground px-5 py-2 text-left font-medium text-background hover:opacity-90;
+  }
+  /* The name of a person, a place or a reading, in a row of them. */
+  .tag {
+    @apply -my-1 -mr-3 inline-flex min-h-8 items-center rounded-sm bg-foreground/8 px-2.5 text-sm font-medium hover:bg-foreground/15;
+  }
+  /* A source stays out of the way of the text it belongs to. */
+  .source {
+    @apply text-left text-foreground/65 underline decoration-foreground/30 underline-offset-2 hover:text-foreground hover:decoration-current;
+  }
+  /* The heading of an extra part, which is not what the page is about. */
+  .minor {
+    @apply text-lg font-semibold leading-tight text-foreground/85;
+  }
+
   /* Lapidary eyebrow — incised-capital labels. */
   .eyebrow {
     font-family: var(--font-sans);
@@ -272,6 +293,22 @@
   .prose-editorial i {
     font-style: italic;
   }
+}
+
+/* A link to another website has an arrow, so that leaving is no surprise. Sources open a window here instead. */
+@layer components {
+  a[href^="http"]:not([aria-haspopup])::after {
+    content: "\2197\FE0E" / " (another website)";
+    display: inline-block;
+    margin-left: 0.2em;
+    font-family: var(--font-sans);
+    font-size: 0.8em;
+    font-weight: 400;
+    opacity: 0.75;
+  }
+}
+@media print {
+  a[href^="http"]::after { content: none !important; }
 }
 
 /* Honor reduced-motion: neutralize transitions and animations globally. */

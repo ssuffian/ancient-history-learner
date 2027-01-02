@@ -65,7 +65,7 @@ function Passage({ cite, href }: { cite: string; href?: string }) {
 /** A source. A plain click opens its words here; any other click follows the link to the original. */
 export function PassageLink({ cite, label, href }: { cite: string; label: string; href?: string }) {
   const [open, setOpen] = useState(false);
-  const look = "text-left text-lapis underline underline-offset-2";
+  const look = "source";
   const show = (e: MouseEvent) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();

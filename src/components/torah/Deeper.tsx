@@ -14,7 +14,7 @@ import { VoiceMark } from "./VoiceMark";
 import { Words } from "./Words";
 
 const LINE = "border-[var(--limestone-line)]";
-const H2 = "font-display text-2xl font-semibold tracking-tight";
+const H2 = "font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 
 /** The two accounts scholars find inside one text, side by side. */
 export function TwoAccounts({ book, strands, runs, sources }: { book: string; strands: NonNullable<ReadyStory["strands"]>; runs: StrandRun[]; sources: SourceNames }) {

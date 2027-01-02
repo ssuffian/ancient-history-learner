@@ -8,7 +8,7 @@ import { Podcasts } from "./Podcasts";
 import { SundayReading } from "./SundayReading";
 
 const LINK = "text-lapis underline underline-offset-2";
-const H2 = "font-display text-2xl font-semibold tracking-tight";
+const H2 = "font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 
 export interface CalendarData {
   /** The day the page was built. */
@@ -51,7 +51,7 @@ export function CalendarNow({ built, calendar, portions, holidays, podcasts, sun
                         {p.stories.map((s) => s.ready ? <Link key={s.id} href={`/stories/${s.id}`} className={LINK}>{s.title}</Link> : <span key={s.id}>{s.title}</span>)}
                       </p>
                     )}
-                    <Link href={`/calendar/${p.id}`} className="inline-flex min-h-11 items-center rounded-sm bg-foreground px-5 font-medium text-background hover:opacity-90">Read about {p.name}</Link>
+                    <Link href={`/calendar/${p.id}`} className="btn-main">Read about {p.name}</Link>
                   </article>
                 );
               })}

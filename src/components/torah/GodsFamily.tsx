@@ -30,7 +30,7 @@ export function GodsFamily({ family, sources }: { family: Family; sources: Sourc
   return (
     <section aria-labelledby="gods" className="space-y-6">
       <div className="max-w-2xl space-y-2">
-        <h2 id="gods" className="font-display text-2xl font-semibold tracking-tight">{family.title}</h2>
+        <h2 id="gods" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{family.title}</h2>
         <p className="font-prose text-lg leading-relaxed"><Words text={family.intro} /></p>
       </div>
       <svg viewBox="0 0 400 316" role="img" aria-label={family.alt} className="w-full max-w-2xl">

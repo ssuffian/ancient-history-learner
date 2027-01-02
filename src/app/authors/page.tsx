@@ -7,7 +7,7 @@ import { torahPageData } from "@/lib/torah/page-data";
 export const metadata: Metadata = { title: "Who wrote the Torah?", description: "What tradition says, the writers that scholars call J, E, D and P, how they are told apart, and what is still argued about." };
 
 const link = "text-lapis underline underline-offset-2";
-const h2 = "font-display text-2xl font-semibold tracking-tight";
+const h2 = "font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 const h3 = "font-display text-xl font-semibold";
 
 export default async function AuthorsPage() {

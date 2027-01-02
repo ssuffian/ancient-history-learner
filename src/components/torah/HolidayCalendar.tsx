@@ -13,7 +13,7 @@ type Known = Pick<Holiday, "id" | "name" | "line" | "faith">;
 const FAITHS: { id: Faith; label: string }[] = [{ id: "jewish", label: "Jewish" }, { id: "christian", label: "Christian" }, { id: "islamic", label: "Muslim" }];
 const color = (faith: Faith) => `var(--voice-${faith})`;
 const LINK = "text-lapis underline underline-offset-2";
-const H2 = "font-display text-2xl font-semibold tracking-tight";
+const H2 = "font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 /** This month, and on to the same month next year. */
 const YEAR = 13;
 

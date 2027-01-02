@@ -164,7 +164,7 @@ export function RelationFinder({ people }: { people: TorahPerson[] }) {
   const r = relationship(people, a, b);
   return (
     <section aria-labelledby="finder" className="space-y-5 border-t border-[var(--limestone-line)] pt-8">
-      <h2 id="finder" className="font-display text-2xl font-semibold tracking-tight">How are they related?</h2>
+      <h2 id="finder" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">How are they related?</h2>
       <div className="flex max-w-2xl flex-col gap-4 sm:flex-row">
         <PersonSelect label="First person" value={a} people={sorted} onChange={setA} />
         <PersonSelect label="Second person" value={b} people={sorted} onChange={setB} />

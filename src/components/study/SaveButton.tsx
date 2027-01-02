@@ -29,7 +29,7 @@ export function SaveButton({ item, wide, className }: { item: Saveable; /** With
         aria-label={`Save to study: ${item.title}`} title={on ? "Saved to your study page" : "Save to your study page"}
         className={cn(
           "inline-flex items-center justify-center gap-2 text-sm font-medium",
-          wide ? "min-h-10 rounded-full border border-foreground/40 px-3.5 hover:border-foreground" : "size-9 rounded-sm text-foreground/60 hover:text-foreground",
+          wide ? "min-h-10 rounded-sm border border-foreground/40 px-3.5 hover:border-foreground hover:bg-foreground/5" : "size-9 rounded-sm text-foreground/60 hover:text-foreground",
         )}
       >
         <Bookmark className={cn("size-[1.125rem] shrink-0", on && "fill-lapis text-lapis")} aria-hidden />

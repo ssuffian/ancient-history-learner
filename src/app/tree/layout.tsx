@@ -10,7 +10,7 @@ import { Words } from "@/components/torah/Words";
 function Line({ id, title, line, children }: { id: string; title: string; line: TorahPerson[]; children?: ReactNode }) {
   return (
     <section aria-labelledby={id} className="space-y-5 border-t border-[var(--limestone-line)] pt-8">
-      <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{title}</h2>
+      <h2 id={id} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{title}</h2>
       {children && <p className="max-w-2xl leading-relaxed text-foreground/80">{children}</p>}
       <ol className="grid gap-x-10 sm:grid-flow-col sm:grid-cols-2 sm:[grid-template-rows:repeat(var(--rows),auto)]" style={{ "--rows": Math.ceil(line.length / 2) } as CSSProperties}>
         {line.map((p, i) => (
@@ -47,7 +47,7 @@ export default async function TreeLayout({ children }: { children: ReactNode }) 
         Moses comes from Jacob’s son Levi. The kings come from another son, Judah. The book of Ruth ends with this list.
       </Line>
       <section aria-labelledby="tribes" className="space-y-5 border-t border-[var(--limestone-line)] pt-8">
-        <h2 id="tribes" className="font-display text-2xl font-semibold tracking-tight">Jacob’s twelve sons, by mother</h2>
+        <h2 id="tribes" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">Jacob’s twelve sons, by mother</h2>
         <dl className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {mothers.map((m) => (
             <div key={m} className="space-y-1.5">

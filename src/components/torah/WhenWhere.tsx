@@ -29,7 +29,7 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
       <VoiceNote has={[...places.filter((p) => story.places.includes(p.id)).map((p) => p.voice), "neighbors", "scholars"]} />
 
       <section aria-labelledby="where" className="space-y-5">
-        <h2 id="where" className="font-display text-2xl font-semibold tracking-tight">Where: {story.title}</h2>
+        <h2 id="where" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">Where: {story.title}</h2>
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
           <NearEastMap places={here} title={`Map for ${story.title}`} />
           <PlaceList places={here} sources={sources} />
@@ -38,7 +38,7 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
 
       <section aria-labelledby="count" className="space-y-5">
         <div className="max-w-2xl space-y-2">
-          <h2 id="count" className="font-display text-2xl font-semibold tracking-tight">{textOf(story) === "main story" ? "When, by its first tellers’ count" : !inTorah(story) ? "When, by the Hebrew Bible’s own count" : "Who was alive, by the Torah’s own count"}</h2>
+          <h2 id="count" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{textOf(story) === "main story" ? "When, by its first tellers’ count" : !inTorah(story) ? "When, by the Hebrew Bible’s own count" : "Who was alive, by the Torah’s own count"}</h2>
           <p className="text-lg font-semibold">{story.torahTime.label} <Basis basis={story.torahTime.basis} /></p>
           <p className="leading-relaxed text-foreground/80">{story.torahTime.text}</p>
           {year !== undefined && alive.length > 0 && (
@@ -51,7 +51,7 @@ export function WhenWhereView({ data, storyId }: { data: WhenWhereData; storyId?
 
       <section aria-labelledby="history" className="space-y-6">
         <div className="max-w-2xl space-y-2">
-          <h2 id="history" className="font-display text-2xl font-semibold tracking-tight">What history can say</h2>
+          <h2 id="history" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">What history can say</h2>
           <p className="text-lg font-semibold">{story.history.label}</p>
           <p className="leading-relaxed text-foreground/80">{story.history.text}</p>
           <Cites cites={story.history.cites} sources={sources} />

@@ -124,7 +124,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
         <section aria-labelledby="scenes" className="space-y-5">
           <h2
             id="scenes"
-            className="font-display text-2xl font-semibold tracking-tight text-foreground"
+            className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight text-foreground"
           >
             Scene by scene
           </h2>
@@ -142,7 +142,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
         <section aria-labelledby="more-stories" className="space-y-5">
           <h2
             id="more-stories"
-            className="font-display text-2xl font-semibold tracking-tight text-foreground"
+            className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight text-foreground"
           >
             More stories
           </h2>

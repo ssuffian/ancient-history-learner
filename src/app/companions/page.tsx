@@ -9,7 +9,7 @@ import type { Follower } from "@/lib/torah/schema";
 
 export const metadata: Metadata = { title: "Muhammad’s companions", description: "The people around the prophet of Islam, why Muslims divided into Sunni and Shia, and how his words were passed on." };
 const LINK = "text-lapis underline underline-offset-2";
-const H2 = "scroll-mt-6 font-display text-2xl font-semibold tracking-tight";
+const H2 = "scroll-mt-6 font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 const INK = "border-[var(--voice-islamic)]";
 const wiki = (page: string) => ({ sourceId: "wikipedia", locus: page });
 const madelung = (locus: string) => ({ sourceId: "madelung-1997", locus });

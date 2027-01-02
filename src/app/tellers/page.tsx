@@ -41,7 +41,7 @@ export default async function TellersPage() {
         ))}
       </ul>
       <section aria-labelledby="fit" className="max-w-2xl space-y-3 leading-relaxed">
-        <h2 id="fit" className="font-display text-2xl font-semibold tracking-tight">Why these groups?</h2>
+        <h2 id="fit" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">Why these groups?</h2>
         <p>The groups are our choice, to keep the pages easy to follow. They are not the only way to sort the tellers, and some writers fit badly. Josephus, for example, was a Jew who wrote for Romans. We put him with Jewish tradition, but the rabbis did not use his books. <Link href="/josephus" className={link}>Read more about Josephus</Link>.</p>
         <p>Some tellers have no group here. The Samaritans, a people closely related to the Jews, have their own copy of the Torah and their own traditions about it. We mention them where they come up.</p>
       </section>

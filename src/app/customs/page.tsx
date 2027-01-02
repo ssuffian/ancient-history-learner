@@ -20,7 +20,7 @@ export default async function CustomsPage() {
             <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-3">
               {FAITH_PEOPLE.map((f) => <div key={f.id}><dt><VoiceMark voice={f.id} from={f.label} /></dt><dd className="font-prose text-lg leading-relaxed">{c.lines[f.id]}</dd></div>)}
             </dl>
-            <p><Link href={`/customs/${c.id}`} className="font-semibold text-lapis underline underline-offset-2">Compare them<span className="sr-only">: {c.title}</span> →</Link></p>
+            <p><Link href={`/customs/${c.id}`} className="btn">Compare them<span className="sr-only">: {c.title}</span></Link></p>
           </li>
         ))}
       </ul>

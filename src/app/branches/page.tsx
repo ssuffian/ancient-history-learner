@@ -9,7 +9,7 @@ import { rows } from "@/lib/torah/branches";
 import { torahPageData } from "@/lib/torah/page-data";
 
 export const metadata: Metadata = { title: "Branches", description: "How Judaism, Christianity and Islam divided into the groups of today, on one chart: what each split was about, and what each group is now." };
-const H2 = "scroll-mt-6 font-display text-2xl font-semibold tracking-tight";
+const H2 = "scroll-mt-6 font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 const PARTS = [
   { title: "Before the religions parted", faiths: ["shared"] },
   { title: "Jews", faiths: ["jewish"] },

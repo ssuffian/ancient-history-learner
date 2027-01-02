@@ -16,7 +16,7 @@ export default async function TellingsPage() {
     <TorahPage title="Who tells it" intro="For two thousand years people have told these stories again, and changed them. See which writings tell each story, and what each one says." tab="/timeline/tellings" filter={false}>
       <WhoTellsIt groups={groups} writings={torah.writings!} sources={sources} />
       <section aria-labelledby="what" className="max-w-2xl space-y-4 border-t border-[var(--limestone-line)] pt-8 leading-relaxed text-foreground/85">
-        <h2 id="what" className="font-display text-2xl font-semibold tracking-tight text-foreground">What is not in the table</h2>
+        <h2 id="what" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight text-foreground">What is not in the table</h2>
         <p><strong className="font-semibold text-foreground">The Bible itself.</strong> Most of these stories come from the Hebrew Bible. Jews and Christians both hold it as scripture, so it has no column and no color. “Jewish” here means what Jewish writers added later, and “Christian” means what Christian writers added.</p>
         <p><strong className="font-semibold text-foreground">Older and newer voices.</strong> Israel’s neighbors told some of these stories too, and modern scholars study them. You can find both on each story’s own page.</p>
         <p><strong className="font-semibold text-foreground">The shorter stories.</strong> The table has the {groups.flatMap((g) => g.stories).length} stories that we tell in full. We have {cards} more as short cards. For those we have not yet gathered who else tells them. They are all on the <Link href="/timeline/stories" className={link}>story timeline</Link>.</p>

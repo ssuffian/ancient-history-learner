@@ -37,7 +37,7 @@ function Section({
     <section className="space-y-5">
       <div className="space-y-1">
         <p className="eyebrow">{eyebrow}</p>
-        <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground">
+        <h2 className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight text-foreground">
           {title}
         </h2>
       </div>

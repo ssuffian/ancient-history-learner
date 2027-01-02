@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description: "Adam to today on one chart: who lived when, and how the families of Moses, David, Jesus and Muhammad connect.",
 };
 
-const H2 = "font-display text-2xl font-semibold tracking-tight";
+const H2 = "font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 const link = "text-lapis underline underline-offset-2";
 
 export default async function TimelinePage() {

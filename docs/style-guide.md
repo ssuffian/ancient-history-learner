@@ -124,3 +124,19 @@ Do not be kitschy. A heading says what the part is about, in words that make sen
 ## Keep the religions level
 
 No religion is the main line with the others as a before or an after. Do not call this a site about “the stories of the Bible”: they are stories that Jews, Christians and Muslims tell. Name a time by its date (“After 70 CE”), not by one religion’s book (“After the Bible”). “The Bible” means different books to Jews and to Christians, so do not use it alone. Name the book if you can (“the Book of Kings says”). If not, say “the Hebrew Bible”, “the New Testament” or “the Christian Bible”. Before you write that nothing outside a book mentions someone, remember the Qur’an. Do not say “the Old Testament” in our own voice. The Qur’an is a scripture of its own, not a retelling of someone else’s.
+
+## How things look
+
+Each kind of thing has one look, so that a reader can see what matters and what a tap will do. The classes are in `src/app/globals.css`.
+
+| What it is | How it looks |
+|---|---|
+| A link to a page of ours, inside a text | Blue and underlined |
+| A link to another website | The same with a small arrow, which the style sheet adds. Open it in a new tab |
+| A source | `source`, by way of `Cites`: small and gray |
+| The main way on from a page | `btn-main`: one on a page at most |
+| Anything else that does something, and the pages before and after | `btn` |
+| Names in a row, such as people or places | `tag` |
+| A choice between views | A round pill. Nothing else is round |
+| A main part of the page | The big heading |
+| An extra, such as podcasts or “Where it fits” | `minor` |

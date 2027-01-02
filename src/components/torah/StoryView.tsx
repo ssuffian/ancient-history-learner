@@ -21,7 +21,7 @@ import { VoiceSwitch } from "./VoiceSwitch";
 import { Words } from "./Words";
 
 const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
-  <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
+  <h2 id={id} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{children}</h2>
 );
 
 export function StoryView({ story, places, sources, works = [], before, after, essay, runs, year, podcasts = [], questions = [] }: {
@@ -151,7 +151,7 @@ export function StoryView({ story, places, sources, works = [], before, after, e
 
       {questions.length > 0 && (
         <section aria-labelledby="bigger" className="space-y-3">
-          <h2 id="bigger" className="font-display text-2xl font-semibold tracking-tight">Bigger questions</h2>
+          <h2 id="bigger" className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">Bigger questions</h2>
           <ul className="max-w-2xl space-y-3">{questions.map((q) => <li key={q.id}><Link href={`/questions/${q.id}`} className="font-semibold text-lapis underline underline-offset-2">{q.question}</Link><span className="block leading-relaxed text-foreground/85">{q.short}</span></li>)}</ul>
         </section>
       )}

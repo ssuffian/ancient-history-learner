@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { Cites } from "@/components/torah/Cites";
@@ -16,7 +17,7 @@ import { torahPageData } from "@/lib/torah/page-data";
 type Props = { params: Promise<{ id: string }> };
 export const dynamicParams = false;
 const LINK = "text-lapis underline underline-offset-2";
-const H2 = "font-display text-2xl font-semibold tracking-tight";
+const H2 = "font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 const LINE = "border-[var(--limestone-line)]";
 
 export async function generateStaticParams() {
@@ -157,23 +158,23 @@ export default async function HolidayPage({ params }: Props) {
 
       {(stories.length > 0 || customs.length > 0) && (
         <section aria-labelledby="more" className="space-y-4">
-          <h2 id="more" className={H2}>Where it fits</h2>
+          <h2 id="more" className="minor">Where it fits</h2>
           <dl className={`divide-y divide-[var(--limestone-line)] border-y ${LINE}`}>
             {stories.length > 0 && <Row label="Stories">{stories.map((s) => <span key={s.href} className="w-full"><Link href={s.href} className={`${LINK} font-medium`}>{s.title}</Link>{s.line && `. ${s.line}`}</span>)}</Row>}
             {customs.length > 0 && <Row label="Customs">{customs.map((t) => <span key={t.id} className="w-full"><span className="font-medium">{t.name}</span>. {t.text}</span>)}</Row>}
             {questions.length > 0 && <Row label="Open questions">{questions.map((q) => <Link key={q.id} href={`/questions/${q.id}`} className={LINK}>{q.question}</Link>)}</Row>}
             {compared.length > 0 && <Row label="Three religions compared">{compared.map((c) => <Link key={c.id} href={`/customs/${c.id}`} className={LINK}>{c.title}</Link>)}</Row>}
-            {portions.length > 0 && <Row label="Weekly portions">{portions.map((p) => <Link key={p.id} href={`/calendar/${p.id}`} className={LINK}>{p.name}</Link>)}</Row>}
+            {portions.length > 0 && <Row label="Weekly portions">{portions.map((p) => <Link key={p.id} href={`/calendar/${p.id}`} className="tag">{p.name}</Link>)}</Row>}
           </dl>
         </section>
       )}
 
       <Podcasts episodes={podcastsFor(torah, { holidays: [id] })} />
 
-      <nav aria-label="More holidays" className={`flex flex-wrap justify-between gap-x-8 gap-y-2 border-t ${LINE} pt-6`}>
-        {at > 0 && <Link href={`/holidays/${alike[at - 1].id}`} className={LINK}>Before: {alike[at - 1].name}</Link>}
-        <Link href="/calendar#months" className={LINK}>All holidays on the calendar</Link>
-        {at < alike.length - 1 && <Link href={`/holidays/${alike[at + 1].id}`} className={LINK}>Next: {alike[at + 1].name}</Link>}
+      <nav aria-label="More holidays" className={`flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-t ${LINE} pt-6`}>
+        {at > 0 && <Link href={`/holidays/${alike[at - 1].id}`} className="btn"><ArrowLeft className="size-4" aria-hidden />Before: {alike[at - 1].name}</Link>}
+        <Link href="/calendar#months" className={`${LINK} max-sm:order-last max-sm:w-full`}>All holidays on the calendar</Link>
+        {at < alike.length - 1 && <Link href={`/holidays/${alike[at + 1].id}`} className="btn">Next: {alike[at + 1].name}<ArrowRight className="size-4" aria-hidden /></Link>}
       </nav>
     </TorahPage>
   );

@@ -81,7 +81,7 @@ export function FollowerTree(props: Props) {
       {card(jesus)}
       {([["knew", "People who knew him"], ["after", "Paul, who never met him in his lifetime"]] as const).map(([group, title]) => (
         <section key={group} aria-labelledby={group} className="pt-8">
-          <h2 id={group} className="font-display text-2xl font-semibold tracking-tight">{title}</h2>
+          <h2 id={group} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{title}</h2>
           <Branch {...props} list={people.filter((p) => p.group === group)} />
         </section>
       ))}

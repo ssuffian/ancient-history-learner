@@ -11,7 +11,7 @@ const DATES: Record<string, string> = {
   anchored: "Records from outside the scriptures fix these dates.",
 };
 const H2 = ({ id, children }: { id: string; children: ReactNode }) => (
-  <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">{children}</h2>
+  <h2 id={id} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{children}</h2>
 );
 const link = "text-lapis underline underline-offset-2";
 

@@ -26,7 +26,7 @@ export function RabbiChain({ people, links, sources }: { people: Follower[]; lin
           <li key={p.id}>
             {part && (
               <div className={cn("space-y-1", p.from && "pt-8 pb-3", !p.from && "pb-4")}>
-                <h2 id={`part-${p.group}`} className="font-display text-2xl font-semibold tracking-tight">{part.title}</h2>
+                <h2 id={`part-${p.group}`} className="font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{part.title}</h2>
                 <p className="leading-relaxed text-foreground/85">{part.text}</p>
               </div>
             )}

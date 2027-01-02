@@ -9,7 +9,7 @@ import type { Josephus } from "@/lib/torah/schema";
 export const metadata: Metadata = { title: "Josephus", description: "The Jewish commander who surrendered to Rome and wrote his people’s history: his life, his books, what he says about Jesus, and how far to trust him." };
 
 const link = "text-lapis underline underline-offset-2";
-const h2 = "font-display text-2xl font-semibold tracking-tight";
+const h2 = "font-display text-[1.75rem] leading-tight font-semibold tracking-tight";
 const h3 = "font-display text-xl font-semibold leading-snug";
 
 export default async function JosephusPage() {

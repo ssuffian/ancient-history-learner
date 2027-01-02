@@ -55,7 +55,7 @@ export function TimelineList({ data }: { data: ChartData }) {
   return (
     <section aria-labelledby="as-list" className="space-y-5 border-t border-[var(--limestone-line)] pt-8">
       <div className="max-w-2xl space-y-2">
-        <h2 id="as-list" className="scroll-mt-6 font-display text-2xl font-semibold tracking-tight">The same people, as a list</h2>
+        <h2 id="as-list" className="scroll-mt-6 font-display text-[1.75rem] leading-tight font-semibold tracking-tight">The same people, as a list</h2>
         <p className="leading-relaxed text-foreground/80">Everything on the chart is here in words. Open a line to read it from top to bottom.</p>
       </div>
       <div className="border-t border-[var(--limestone-line)]">

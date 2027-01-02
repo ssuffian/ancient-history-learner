@@ -108,7 +108,7 @@ export function StoryTimes({ groups, sources }: { groups: StoryTimeGroup[]; sour
       <div className="space-y-10">
         {shown.map((g) => (
           <section key={g.id} aria-labelledby={`t-${g.id}`} className="space-y-2">
-            <h2 id={`t-${g.id}`} className="scroll-mt-4 font-display text-2xl font-semibold tracking-tight">{g.label}{g.note && <span className="ml-3 font-sans text-sm font-normal tracking-normal text-foreground/70">{g.note}</span>}</h2>
+            <h2 id={`t-${g.id}`} className="scroll-mt-4 font-display text-[1.75rem] leading-tight font-semibold tracking-tight">{g.label}{g.note && <span className="ml-3 font-sans text-sm font-normal tracking-normal text-foreground/70">{g.note}</span>}</h2>
             <div className="relative">
               <div aria-hidden className="relative h-5 text-xs tabular-nums text-foreground/70">
                 {TICKS.map(([y, label], i) => <span key={y} className={cn("absolute -translate-x-1/2 whitespace-nowrap", i % 2 === 1 && i < 5 && "max-sm:hidden")} style={{ left: `${place(y)}%` }}>{label}</span>)}

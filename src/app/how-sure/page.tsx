@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { loadKnowledgeBase } from "@/lib/content";
+import { getKB } from "@/lib/kb";
 import { buildProvenance } from "@/lib/projections/build";
 import type { EntityType } from "@/lib/schema";
 import type { ProvenanceExample } from "@/lib/projections/types";
@@ -89,7 +89,7 @@ function Lnk({ href, children }: { href: string; children: ReactNode }) {
 }
 
 export default async function HowSurePage() {
-  const kb = await loadKnowledgeBase(process.cwd());
+  const kb = await getKB();
   const p = buildProvenance(kb);
 
   // Opening example: the strongest-certainty claim that actually has one.

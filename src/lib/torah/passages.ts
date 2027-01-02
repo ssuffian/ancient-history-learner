@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { cache } from "react";
+import { once } from "../once";
 import * as yaml from "js-yaml";
 import { z } from "zod";
 import { citeHref, citeKey, citeLabel, parseCite, type Cite } from "./cite";
@@ -54,7 +54,7 @@ export interface PassageView {
  * passages.json is collected by scripts/fetch-passages.ts from public texts.
  * sources.yaml is written by hand, for texts that script cannot reach.
  */
-export const loadPassages = cache(async (root: string = process.cwd()) => {
+export const loadPassages = once(async (root: string = process.cwd()) => {
   const dir = path.join(root, "content", "torah");
   const [fetched, chosen] = await Promise.all([
     fs.readFile(path.join(dir, "passages.json"), "utf8"),

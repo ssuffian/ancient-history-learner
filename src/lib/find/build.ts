@@ -1,5 +1,5 @@
 import { debateId } from "@/lib/torah/part";
-import { cache } from "react";
+import { once } from "../once";
 import type { KnowledgeBase } from "../content";
 import type { Graph } from "../graph";
 import { getGraph, getKB } from "../kb";
@@ -174,4 +174,4 @@ export function peoplesAbout(torah: Torah, entries: Entry[]): Record<string, Peo
   return all;
 }
 
-export const getEntries = cache(async () => buildEntries(await loadTorah(), await getKB(), await getGraph()));
+export const getEntries = once(async () => buildEntries(await loadTorah(), await getKB(), await getGraph()));

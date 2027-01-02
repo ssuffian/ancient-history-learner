@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Prose } from "@/components/torah/Prose";
-import { loadKnowledgeBase } from "@/lib/content";
-import { buildGraph } from "@/lib/graph";
+import { getGraph, getKB } from "@/lib/kb";
 import { profileMetadata } from "@/lib/profile-metadata";
 import { buildProfile } from "@/lib/projections/build";
 import { timeContext } from "@/lib/projections/time-context";
@@ -16,7 +15,7 @@ import { Breadcrumbs, entityCrumbs } from "@/components/Breadcrumbs";
 import { Words } from "@/components/torah/Words";
 
 export async function generateStaticParams() {
-  const g = buildGraph(await loadKnowledgeBase(process.cwd()));
+  const g = await getGraph();
   return g.byType("person").map((p) => ({ slug: p.entity.id }));
 }
 
@@ -24,8 +23,8 @@ export const generateMetadata = ({ params }: { params: Promise<{ slug: string }>
 
 export default async function PersonPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const kb = await loadKnowledgeBase(process.cwd());
-  const g = buildGraph(kb);
+  const kb = await getKB();
+  const g = await getGraph();
   const le = g.get(slug);
   if (!le || le.entity.type !== "person") notFound();
   const profile = buildProfile(kb, g, slug);

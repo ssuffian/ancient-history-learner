@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { cache } from "react";
+import { once } from "../once";
 import * as yaml from "js-yaml";
 import { z } from "zod";
 import {
@@ -47,7 +47,7 @@ async function readSundays(dir: string) {
   }) };
 }
 
-export const loadTorah = cache(async (root: string = process.cwd()): Promise<Torah> => {
+export const loadTorah = once(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
   const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, customs, branches, sundays] = await Promise.all([
     readStories(dir),

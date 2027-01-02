@@ -2,10 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Prose } from "@/components/torah/Prose";
-import { loadKnowledgeBase } from "@/lib/content";
+import { getGraph, getKB } from "@/lib/kb";
 import { loadTorah } from "@/lib/torah/load";
 import { questionsAbout } from "@/lib/torah/questions-about";
-import { buildGraph } from "@/lib/graph";
 import { profileMetadata } from "@/lib/profile-metadata";
 import { buildProfile } from "@/lib/projections/build";
 import { timeContext } from "@/lib/projections/time-context";
@@ -18,7 +17,7 @@ import { Breadcrumbs, entityCrumbs } from "@/components/Breadcrumbs";
 import { Words } from "@/components/torah/Words";
 
 export async function generateStaticParams() {
-  const g = buildGraph(await loadKnowledgeBase(process.cwd()));
+  const g = await getGraph();
   return g.byType("deity").map((d) => ({ slug: d.entity.id }));
 }
 
@@ -26,8 +25,8 @@ export const generateMetadata = ({ params }: { params: Promise<{ slug: string }>
 
 export default async function DeityPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const kb = await loadKnowledgeBase(process.cwd());
-  const g = buildGraph(kb);
+  const kb = await getKB();
+  const g = await getGraph();
   const le = g.get(slug);
   if (!le || le.entity.type !== "deity") notFound();
   const profile = buildProfile(kb, g, slug);

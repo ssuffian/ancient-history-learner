@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Prose } from "@/components/torah/Prose";
-import { loadKnowledgeBase } from "@/lib/content";
-import { buildGraph } from "@/lib/graph";
-import { buildProjections, buildStory } from "@/lib/projections/build";
+import { getGraph, getKB, getProjections } from "@/lib/kb";
+import { buildStory } from "@/lib/projections/build";
 import { PageHeader } from "@/components/PageHeader";
 import { SceneCard } from "@/components/SceneCard";
 import { CastCard } from "@/components/CastCard";
@@ -19,14 +18,14 @@ import { torahPageData } from "@/lib/torah/page-data";
 import { storyRuns } from "@/lib/torah/passages";
 
 export async function generateStaticParams() {
-  const [kb, torah] = await Promise.all([loadKnowledgeBase(process.cwd()), loadTorah()]);
+  const [kb, torah] = await Promise.all([getKB(), loadTorah()]);
   const written = torah.stories.filter((s) => s.status === "ready").map((s) => s.id);
   return [...new Set([...kb.stories.keys(), ...written])].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const [kb, torah] = await Promise.all([loadKnowledgeBase(process.cwd()), loadTorah()]);
+  const [kb, torah] = await Promise.all([getKB(), loadTorah()]);
   const told = torah.stories.find((s) => s.id === slug);
   if (told) return { title: told.title, description: told.line };
   const later = kb.stories.get(slug)?.story;
@@ -66,16 +65,16 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
   const { slug } = await params;
   const told = await torahStory(slug);
   if (told) return told;
-  const kb = await loadKnowledgeBase(process.cwd());
+  const kb = await getKB();
   if (!kb.stories.has(slug)) notFound();
 
-  const g = buildGraph(kb);
+  const g = await getGraph();
   const story = buildStory(kb, g, slug);
 
   // "More stories" — up to three OTHER stories that share at least one cast
   // member with this one. Ranked by shared-cast count (desc), then title, for a
   // deterministic order.
-  const allStories = Object.values(buildProjections(kb, g).stories);
+  const allStories = Object.values((await getProjections()).stories);
   const castIds = new Set(story.cast.map((c) => c.entityId));
   const related = allStories
     .filter((s) => s.id !== story.id)

@@ -11,7 +11,7 @@ beforeAll(async () => { entries = await getEntries(); });
 const HEARD: [string, RegExp][] = [
   ["Jezebel", /^Jezebel$/], ["Methuselah", /^Methuselah$/], ["Golden Calf", /Golden Calf/], ["Lilith", /^Lilith$/], ["Samson", /^Samson$/],
   ["Job", /^Job$/], ["Jonah", /^Jonah and the whale$/], ["Solomon", /^Solomon$/], ["Tower of Babel", /^The Tower of Babel$/], ["Sodom", /^Sodom$/],
-  ["Sodom and Gomorrah", /^Sodom and Gomorrah$/], ["burning bush", /^Moses$/], ["coat of many colors", /^Joseph and his coat$/], ["Haman", /^Haman$/],
+  ["Sodom and Gomorrah", /^Sodom and Gomorrah$/], ["burning bush", /^The burning bush$/], ["coat of many colors", /^Joseph and his coat$/], ["Haman", /^Haman$/],
   ["Purim", /^Purim$/], ["Hanukkah", /^Hanukkah$/], ["Shabbat", /^Sabbath$/], ["Kabbalah", /^Kabbalah$/], ["Akedah", /^Akedah$/], ["Moloch", /^Moloch$/],
   ["Philistines", /^Philistines$/], ["scapegoat", /^Scapegoat$/], ["Leviathan", /^Leviathan$/], ["Ruth", /^Ruth$/], ["Daniel", /^Daniel in the lions’ den$/],
   ["manna", /^Manna$/], ["shibboleth", /^Shibboleth$/], ["writing on the wall", /^The writing on the wall$/], ["eye for an eye", /^An eye for an eye$/],

@@ -3,11 +3,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { ChevronLeft, Search } from "lucide-react";
-import { find } from "@/lib/find/match";
 import type { Entry } from "@/lib/find/types";
 import { cn } from "@/lib/utils";
 import { Answer, Results } from "./find/SearchPage";
-import { useEntries } from "./find/use-find";
+import { useAnswers, useEntries } from "./find/use-find";
 
 const searchFor = (q: string) => `/search?q=${encodeURIComponent(q)}`;
 
@@ -33,7 +32,7 @@ export function SearchPalette({ entries: given }: { entries?: Entry[] }) {
   const entries = given ?? data;
 
   const q = query.trim();
-  const result = useMemo(() => (entries && q ? find(entries, q, 7) : undefined), [entries, q]);
+  const result = useAnswers(entries, q, 7);
   const rows = useMemo(() => [
     ...(result?.hits ?? []).map(({ entry: e }) => ({ key: e.id, name: e.name, kind: e.kind, text: e.text })),
     ...(q ? [{ key: "all", name: `See everything for “${q}”`, kind: "", text: undefined }] : []),
@@ -113,10 +112,11 @@ export function SearchPalette({ entries: given }: { entries?: Entry[] }) {
           </div>
         ) : (
           <>
-          {!q && <p className="px-4 py-5 text-foreground/75">Heard something and not sure what it is? Type it in, however you think it is spelled.</p>}
+          {!q && <p className="px-4 py-5 text-foreground/75">Heard something and not sure what it is? Type it in, however you think it is spelled. You can also ask a question in your own words.</p>}
           {q && !entries && <p role="status" className="px-4 pt-4 text-foreground/75">{failed ? "The answers could not be loaded." : "Loading…"}</p>}
           {result?.guess && result.hits[0] && <p className="px-4 pt-3 text-sm text-foreground/75">Nothing is called “{q}”. This is for {result.hits[0].entry.name}.</p>}
-          {result && result.hits.length === 0 && <p className="px-4 pt-4 text-foreground/80">No answer for “{q}” yet. It may still come up inside a story.</p>}
+          {result?.close && result.hits.length > 0 && <p className="px-4 pt-3 text-sm text-foreground/75">These pages come closest to what you asked.</p>}
+          {result && !result.waiting && result.hits.length === 0 && <p className="px-4 pt-4 text-foreground/80">No answer for “{q}” yet. It may still come up inside a story.</p>}
           <div id="search-results" role="listbox" aria-label="Results" className="min-h-0 flex-1 overflow-y-auto py-1">
             {rows.map((r, i) => (
               <button key={r.key} id={`hit-${i}`} type="button" role="option" aria-selected={i === at} onMouseMove={() => setActive(i)} onClick={() => setView(r.key)} className={cn("block w-full px-4 py-2.5 text-left", i === at && "bg-lapis/10")}>

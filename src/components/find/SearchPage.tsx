@@ -4,14 +4,14 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo, useState, type FormEvent } from "react";
 import { Search } from "lucide-react";
-import { find, findScenes } from "@/lib/find/match";
+import { findScenes } from "@/lib/find/match";
 import type { Entry } from "@/lib/find/types";
 import { SaveButton } from "@/components/study/SaveButton";
 import { PassageLink } from "@/components/torah/PassageLink";
 import { Hebrew } from "@/components/torah/Words";
-import { useEntries, useScenes } from "./use-find";
+import { useAnswers, useEntries, useScenes } from "./use-find";
 
-const TRY = ["Nephilim", "Split the baby", "Purim", "Lilith", "The writing on the wall", "Kabbalah"];
+const TRY = ["Nephilim", "Split the baby", "Purim", "Why do Jews and Muslims both claim Abraham?", "The writing on the wall", "Is there a hell in Judaism?"];
 const link = "text-lapis underline underline-offset-2";
 
 function Links({ label, links }: { label: string; links?: { label: string; href: string }[] }) {
@@ -51,21 +51,22 @@ export function Answer({ entry: e, top }: { entry: Entry; top: boolean }) {
 export function Results({ entries, q }: { entries: Entry[]; q: string }) {
   const { data: scenes } = useScenes(q.length > 1);
   const [all, setAll] = useState("");
-  const result = useMemo(() => find(entries, q, 40), [entries, q]);
-  const steps = useMemo(() => (scenes ? findScenes(scenes, result.guess ?? q) : []), [scenes, q, result]);
-  const { hits } = result;
+  const result = useAnswers(entries, q, 40) ?? { hits: [] };
+  const { hits, guess } = result;
+  const steps = useMemo(() => (scenes ? findScenes(scenes, guess ?? q) : []), [scenes, q, guess]);
   const shown = all === q ? hits : hits.slice(0, 6);
   return (
     <div className="space-y-10">
-      <p role="status" className="sr-only">{hits.length === 0 ? "No answers" : `${hits.length} answers`}</p>
+      <p role="status" className="sr-only">{result.waiting ? "Looking" : hits.length === 0 ? "No answers" : `${hits.length} answers`}</p>
       {hits.length > 0 && (
         <section aria-label="Answers">
-          {result.guess && <p className="text-foreground/80">Nothing is called “{q}”. This is for <strong className="font-semibold">{hits[0].entry.name}</strong>.</p>}
+          {guess && <p className="text-foreground/80">Nothing is called “{q}”. This is for <strong className="font-semibold">{hits[0].entry.name}</strong>.</p>}
+          {result.close && <p className="text-foreground/80">These pages come closest to what you asked.</p>}
           <ol className="max-w-3xl divide-y divide-[var(--limestone-line)]">{shown.map((h, i) => <Answer key={h.entry.id} entry={h.entry} top={i === 0} />)}</ol>
           {hits.length > shown.length && <button type="button" onClick={() => setAll(q)} className={link}>Show {hits.length - shown.length} more</button>}
         </section>
       )}
-      {hits.length === 0 && q.length > 1 && (
+      {hits.length === 0 && !result.waiting && q.length > 1 && (
         <div className="max-w-2xl space-y-2">
           <p className="font-display text-2xl font-semibold">We have no answer for “{q}” yet.</p>
           <p className="leading-relaxed text-foreground/85">Try one word of it, or another spelling. {steps.length > 0 ? "It does come up in the stories below." : <>You can also look through the <Link href="/glossary" className={link}>glossary</Link> or <Link href="/stories" className={link}>all stories</Link>.</>}</p>
@@ -117,6 +118,7 @@ export function SearchPage() {
           <ul className="flex flex-wrap gap-2">
             {TRY.map((t) => <li key={t}><button type="button" onClick={() => setTyped(t)} className="min-h-9 rounded-full border border-foreground/40 px-3 py-1 text-sm font-medium hover:border-foreground">{t}</button></li>)}
           </ul>
+          <p className="max-w-2xl pt-2 text-sm text-foreground/70">A question is sent to Cloudflare, the company that hosts this site. Its computers compare the question with our pages to find the closest ones. We do not keep it.</p>
         </div>
       )}
       {failed && !entries && <p role="alert">The search could not be loaded. Check your connection and load the page again. The <Link href="/glossary" className={link}>glossary</Link> may have what you need.</p>}

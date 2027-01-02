@@ -689,3 +689,118 @@
   text: "Small clay figures of women, with a post in place of legs. Hundreds were found in and around Jerusalem, mostly in houses of the 700s and 600s BCE. William Dever, an American archaeologist, thinks that they show the goddess Asherah and were kept as charms, above all for having children. He says that most scholars now agree. Others think that they show a woman at prayer, or stand for the person who prayed. No writing explains them."
   cites: ["dever-2005|pp. 179–181", "dever-2005|pp. 187–189"]
   questions: [did-god-have-a-wife]
+
+# --- Beliefs and practices that people ask about ---
+- term: The burning bush
+  kind: story
+  text: "Moses is looking after sheep near a mountain called Horeb. He sees a bush that is on fire and does not burn up. God speaks to him from it, and sends him to bring the people of Israel out of slavery in Egypt. Moses asks for God’s name, and God answers: “I am that I am.” The Qur’an tells it too: Moses goes to fetch a burning stick for his family, and God calls him from a tree."
+  cites: ["exod|Exod 3:1-14", "quran|Q 28:29-30"]
+  stories: [out-of-egypt]
+- term: Chosen people
+  kind: idea
+  text: "The Torah says that God chose Israel out of all peoples to be his own and to keep his laws. It adds that this was not because they were many. The prophet Amos says that being chosen means being punished for doing wrong. Most Jewish movements still teach the idea, as a duty and not as being better than others. The Reconstructionist movement, a small modern one, gave it up and changed the blessing that speaks of it. The first Christians used the same words for themselves. The Qur’an says that God favored the children of Israel, and it calls the Muslims the best community."
+  cites: ["deut|Deut 7:6-8", "amos|Amos 3:2", "1peter|1 Pet 2:9", "quran|Q 2:47", "quran|Q 3:110", "wikipedia|Jews as the chosen people"]
+- term: The LORD is my shepherd
+  kind: saying
+  text: "The first words of Psalm 23, a short poem in the Hebrew Bible. It compares God to a shepherd who leads his sheep to grass and water, and stays with them in a dark valley. “The valley of the shadow of death” comes from it too. Jews and Christians both say it at funerals. Its heading names King David, who was a shepherd as a boy. Some scholars think that it was written centuries after him."
+  cites: ["ps|Ps 23:1-6", "wikipedia|Psalm 23"]
+- term: Stones on a grave
+  kind: idea
+  text: "People who visit a Jewish grave often leave a small stone on it. It shows respect, and that someone came and remembers the dead person. Nobody is sure how the custom began. One explanation is that graves were once marked with a pile of stones, and visitors helped to keep up the pile."
+  cites: ["wikipedia|Visitation stones"]
+- term: Parsha
+  kind: idea
+  text: "The part of the Torah, the first five books of the Bible, that Jews read aloud in the synagogue in a given week. There are 54 parts, so that the whole Torah is read in about a year. The last one is read on Simchat Torah, a holiday in the fall, and then the reading starts again from the beginning. The Calendar page on this site shows the part for this week."
+  cites: ["wikipedia|Weekly Torah portion", "wikipedia|Simchat Torah"]
+- term: Synagogue, church and mosque
+  kind: idea
+  text: "The buildings where Jews, Christians and Muslims pray together. A synagogue keeps its Torah scrolls in a cabinet, and has a raised place to read them from. A church usually has an altar or a table for communion, the shared bread and wine. A mosque has a niche in the wall that shows the direction of the city of Mecca. People leave their shoes outside the prayer hall. Jews and Muslims can also hold their prayers outside such a building. Full Jewish public prayer needs ten adults."
+  cites: ["wikipedia|Synagogue", "wikipedia|Eucharist", "wikipedia|Mosque"]
+- term: The Abrahamic religions
+  kind: idea
+  text: "A name for Judaism, Christianity and Islam together. All three believe in one God and honor Abraham, a man whom God calls in the Book of Genesis. Judaism is the oldest, and grew out of the religion of ancient Israel. Christianity began among Jews who followed Jesus, in the first century CE. Islam began with Muhammad in Arabia, in the early 600s. Smaller religions honor Abraham too, such as the Samaritans, the Druze and the Baha’i. Some scholars say that the shared name hides how different these religions are."
+  cites: ["gen|Gen 12:1-3", "galatians|Gal 3:7", "quran|Q 3:67-68", "wikipedia|Abrahamic religions"]
+- term: Why Jerusalem is holy to three religions
+  kind: idea
+  text: "For Jews, it is the city where King Solomon built the Temple, and they face it when they pray. For Christians, it is where Jesus was crucified and where, they believe, he rose from the dead. For Muslims, it was the first direction of prayer, before Mecca. They also believe that God brought Muhammad there on his Night Journey, and that he rose to heaven from there."
+  cites: ["1kgs|1 Kgs 8:27-30", "luke|Luke 24:46-47", "bukhari|399", "quran|Q 17:1", "wikipedia|Dome of the Rock"]
+- term: The Dome of the Rock
+  kind: idea
+  text: "A Muslim shrine with a golden dome, on a hill in Jerusalem. It was built in about 691 CE for Abd al-Malik, the ruler of the Muslims, and it is the oldest Islamic building that still stands. It covers a large bare rock. Muslims believe that Muhammad rose to heaven from there on his Night Journey. The Jewish Temple stood on the same hill until the Romans destroyed it in 70 CE. In Jewish and Christian tradition, Abraham brought his son Isaac to this rock. The Al-Aqsa Mosque is a separate building close by."
+  cites: ["wikipedia|Dome of the Rock", "quran|Q 17:1", "2chr|2 Chr 3:1"]
+- term: The Trinity
+  kind: idea
+  text: "The belief of most Christians that the one God is three persons: the Father, the Son, who is Jesus, and the Holy Spirit. The New Testament names the three together, but does not explain how they are one. In 325 CE a meeting of bishops at Nicaea, in what is now Turkey, declared that the Son is fully God, as the Father is. Jews and Muslims do not accept the Trinity, and the Qur’an argues against it. Some Christian groups, such as the Unitarians, do not accept it either."
+  cites: ["matthew|Matt 28:19", "council-of-nicaea|creed", "quran|Q 4:171", "wikipedia|Trinity"]
+- term: The Holy Spirit
+  kind: idea
+  text: "For most Christians, one of the three persons of God, beside the Father and the Son. Older English says “Holy Ghost.” In the Gospels the Spirit comes down on Jesus like a dove when he is baptized. Later it comes to his followers like tongues of fire, and they speak in other languages. In the Hebrew Bible the spirit of God moves over the water before the world is made. Jews understand it as God’s power at work, and not as a separate person. Many Muslims understand the holy spirit in the Qur’an as the angel Gabriel."
+  cites: ["mark|Mark 1:9-11", "acts|Acts 2:1-4", "gen|Gen 1:2", "quran|Q 16:102", "wikipedia|Holy Spirit"]
+- term: The twelve apostles
+  kind: idea
+  text: "Twelve men whom Jesus chose from his followers and sent out to teach. “Apostle” is Greek for “one who is sent.” Mark names Simon Peter, James and John the sons of Zebedee, Andrew, Philip, Bartholomew, Matthew, Thomas, another James, Thaddaeus, another Simon, and Judas Iscariot. Luke’s list has a second Judas in place of Thaddaeus. Judas Iscariot betrayed Jesus, and after his death the others chose Matthias by lot to take his place. Paul calls himself an apostle too, but he was not one of the twelve."
+  cites: ["mark|Mark 3:14-19", "luke|Luke 6:13-16", "acts|Acts 1:23-26", "galatians|Gal 1:1", "wikipedia|Apostles in the New Testament"]
+- term: The miracles of Jesus
+  kind: story
+  text: "In the Gospels, Jesus heals sick people, drives out demons, feeds thousands with five loaves and two fish, walks on a lake, turns water into wine, and raises the dead. The Qur’an also says that he healed the blind and raised the dead, with God’s permission. Most scholars agree that people in his own time saw him as a worker of miracles. Whether the miracles happened is a matter of faith. Many Christians and Muslims believe that they did, and other Christians read the stories as pictures of an idea."
+  cites: ["mark|Mark 6:41-50", "john|John 2:7-11", "quran|Q 3:49", "wikipedia|Miracles of Jesus"]
+- term: Jesus in Islam
+  kind: idea
+  text: "Muslims honor Jesus as one of the great prophets. His name in Arabic is Isa. The Qur’an calls him the Messiah and says that his mother Mary was a virgin. It says that he was not God’s son, and that people who say “three” about God should stop. It also says that he was not killed or crucified, though it seemed so, and that God raised him up to himself. In later Muslim tradition he comes back at the end of time to fight a false messiah."
+  cites: ["quran|Q 3:45-49", "quran|Q 4:157-158", "quran|Q 4:171", "wikipedia|Jesus in Islam"]
+- term: Mary
+  kind: person
+  text: "The mother of Jesus. Matthew and Luke say that she was a virgin when she became pregnant with him. Catholics and Orthodox Christians honor her above all other saints and ask her to pray for them. The Catholic Church says that this is not the worship that belongs to God alone. Many Protestants, following teachers such as John Calvin, do not ask her to speak to God for them. The Qur’an also says that she was a virgin, and one of its chapters has her name."
+  cites: ["luke|Luke 1:26-35", "matthew|Matt 1:18", "quran|Q 19:16-21", "catechism|971", "wikipedia|Mary, mother of Jesus"]
+- term: Communion
+  kind: idea
+  text: "A Christian rite in which people share bread and wine, or grape juice. At his last supper Jesus gave his followers bread and wine, and told them to do this to remember him. It is also called the Eucharist or the Lord’s Supper. Catholics believe that the bread and wine truly become the body and blood of Jesus. Orthodox Christians also believe that they change. Some Protestants see them as a way to remember him, and others believe that he is present in them."
+  cites: ["1corinthians|1 Cor 11:23-26", "wikipedia|Eucharist"]
+- term: Lent
+  kind: idea
+  text: "The weeks before Easter, when many Christians fast, pray and give to the poor. It is counted as forty days, because the Gospels say that Jesus went without food in the desert for forty days. Many people give up something that they enjoy. In western churches, such as the Catholic Church, it begins on Ash Wednesday. In eastern churches it begins on a Monday. Many Protestant churches do not keep it."
+  cites: ["matthew|Matt 4:1-2", "wikipedia|Lent"]
+- term: Confession to a priest
+  kind: idea
+  text: "Catholics tell their sins to a priest, who forgives them in God’s name. Orthodox Christians also confess to a priest or another guide. They point to a verse in which Jesus tells his followers that the sins they forgive are forgiven. Most Protestant churches have people confess to God together, during the service. Jews confess to God together on Yom Kippur, the day of atonement, and must also ask forgiveness from anyone they have hurt. Muslims confess to God directly, with nobody in between."
+  cites: ["john|John 20:22-23", "wikipedia|Confession (religion)"]
+- term: A camel through the eye of a needle
+  kind: saying
+  text: "Jesus says that it is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God. He means something that people cannot do on their own. He adds that all things are possible with God. Some say that the “eye” was a small gate in Jerusalem, but there is no evidence that such a gate existed. The Qur’an uses the same picture for people who reject God’s signs. The Talmud, the great book of rabbis’ debates, has an elephant instead."
+  cites: ["mark|Mark 10:23-27", "quran|Q 7:40", "wikipedia|Eye of a needle"]
+- term: The Antichrist
+  kind: idea
+  text: "In Christian belief, an enemy of Jesus who will come before the end of the world. In the Bible the word is found only in two short letters. They use it for anyone who denies that Jesus is the Messiah, and say that many have already come. Later readers joined this with the beast in the Book of Revelation, and expected one person. In the 1500s Martin Luther and other Protestant leaders said that it was the pope. Muslim tradition has a figure like him, a false messiah called the Dajjal."
+  cites: ["1john|1 John 2:18-22", "revelation|Rev 13:1-4", "wikipedia|Antichrist", "wikipedia|Al-Masih ad-Dajjal"]
+- term: The rapture
+  kind: idea
+  text: "The belief of some Protestants, above all in the United States, that Jesus will lift his followers, dead and living, up into the sky at the end of time. Paul writes that believers will be caught up in the clouds to meet the Lord. Many who believe in it say that it will come before years of disaster on earth. John Nelson Darby, a preacher, spread that version from 1827 on. Catholic, Orthodox, Lutheran and Anglican churches have no such teaching, and expect Jesus to return once."
+  cites: ["1thessalonians|1 Thess 4:16-17", "wikipedia|Rapture"]
+- term: The Crusades
+  kind: story
+  text: "Wars that popes called between 1095 and 1291, mostly to take Jerusalem and the land around it from Muslim rulers. The pope promised a spiritual reward to those who went. In 1096 some crusaders killed Jews in towns along the Rhine, in Germany. In 1099 a crusader army took Jerusalem and killed the people there. Saladin, the Muslim ruler of Egypt and Syria, destroyed the crusaders’ army in 1187 and took back the city. In 1204 crusaders sacked Constantinople, a Christian city. Their last strongholds on the mainland fell in 1291."
+  cites: ["wikipedia|Crusades"]
+- term: The Qur’an
+  kind: idea
+  text: "The holy book of Islam. Muslims believe that it is God’s own words, and that the angel Gabriel brought them to Muhammad in Arabic over about 23 years, until he died in 632 CE. So they do not say that Muhammad wrote it. It has 114 chapters. Many people in it are also in the Bible, such as Abraham, Moses, Mary and Jesus. Muslim reports say that Zayd ibn Thabit, who had written for Muhammad, collected it after his death, and that the caliph Uthman later sent out standard copies."
+  cites: ["quran|Q 2:97", "bukhari|4986", "bukhari|4987", "wikipedia|Quran"]
+- term: Allah
+  kind: idea
+  text: "The Arabic word for God. Most scholars think that it is short for “the god.” Jews and Christians who speak Arabic use it too. The Qur’an tells Muslims to say to them: “Our God and your God is One.” In 1965 the Catholic bishops said that Muslims, like Christians, worship the one God. What the three religions say about God is still different: most Christians believe that Jesus is God, and Jews and Muslims do not."
+  cites: ["quran|Q 29:46", "nostra-aetate|3", "wikipedia|Allah"]
+- term: The five pillars of Islam
+  kind: idea
+  text: "Five duties on which Islam is built, in a report of Muhammad’s words. They are to declare that there is no god but God and that Muhammad is his messenger, to pray, to give part of one’s wealth to the poor, to fast in the month of Ramadan, and to make the pilgrimage to Mecca. Muslims are to pray five times a day, and to go to Mecca once in their lives if they are able. Shia Muslims keep these duties too, but have longer lists of their own."
+  cites: ["bukhari|8", "quran|Q 3:97", "wikipedia|Five Pillars of Islam"]
+- term: Jihad
+  kind: idea
+  text: "An Arabic word for struggle, or great effort, for God. In the Qur’an it can mean giving one’s wealth and strength, and it can mean war. One verse tells Muslims to fight those who fight them, and not to start it. Muslim scholars of the Middle Ages mostly used the word for war, and wrote rules for it. Many Muslims say that the greater jihad is the struggle against one’s own wrong wishes. A saying of Muhammad is often quoted for this, but it is not in the most trusted collections of his words."
+  cites: ["quran|Q 9:41", "quran|Q 29:69", "quran|Q 2:190", "wikipedia|Jihad"]
+- term: Sharia
+  kind: idea
+  text: "God’s law, as Muslims understand it. The word means a road, and a verse of the Qur’an speaks of the clear road on which God set Muhammad. It covers prayer, fasting and food, and also marriage, trade and crime. Scholars work out the rules from the Qur’an and from reports of what Muhammad said and did, and they differ on many points. Most countries with a Muslim majority now use it mainly for family law, such as marriage and inheritance. Some also use it for punishments."
+  cites: ["quran|Q 45:18", "wikipedia|Sharia"]
+- term: Head coverings for women
+  kind: idea
+  text: "The headscarf that many Muslim women wear is called a hijab. The Qur’an tells believing women to draw their veils over their chests, and tells men and women to lower their eyes. Most Muslim scholars say that a woman must cover her hair in front of men outside her close family. Some modern scholars say that it is her choice. Other religions have such rules too. The Mishnah, the first book of the rabbis’ law, blames a wife who goes out with her hair uncovered. Paul, an early Christian teacher, tells women to cover their heads when they pray."
+  cites: ["quran|Q 24:30-31", "wikipedia|Hijab", "mishnah|Ketubot 7:6", "1corinthians|1 Cor 11:5"]

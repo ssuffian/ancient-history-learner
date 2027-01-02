@@ -5,10 +5,10 @@ export function plain(s: string): string {
   return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
     .replace(/[’‘'`ʼʻ]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
-const SMALL = new Set("a an the of in on at to and or for from by with is was are were be been did does do who whom whose what whats when where why how which that this it its he she they his her their him them guy man woman person people thing story stories about bible biblical torah jewish tell me mean means meaning name called".split(" "));
+export const SMALL = new Set("a an the of in on at to and or for from by with is was are were be been did does do who whom whose what whats when where why how which that this it its he she they his her their him them guy man woman person people thing story stories about bible biblical torah jewish tell me mean means meaning name called".split(" "));
 /** Words cut to a rough stem, so that "wrestled" meets "wrestles". */
-const stem = (w: string) => (w.length < 5 ? w.replace(/s$/, "") : w.replace(/(ings?|ed|es|s|ers?)$/, "").replace(/(.)\1$/, "$1"));
-const wordsOf = (p: string) => p.split(" ").filter(Boolean);
+export const stem = (w: string) => (w.length < 5 ? w.replace(/s$/, "") : w.replace(/(ings?|ed|es|s|ers?)$/, "").replace(/(.)\1$/, "$1"));
+export const wordsOf = (p: string) => p.split(" ").filter(Boolean);
 /** The whole name with each ending cut, so that "ages" meets "age". */
 const ends = (p: string) => wordsOf(p).map(stem).join(" ");
 
@@ -47,7 +47,8 @@ function prepare(entries: Entry[]): Ready[] {
   return r;
 }
 
-const EXACT = 100, EXACT_ALSO = 95, ENDING = 90, WHOLE = 80, START = 70, WORDS = 60, CLOSE = 50, TEXT = 40;
+export const WHOLE = 80, CLOSE = 50;
+const EXACT = 100, EXACT_ALSO = 95, ENDING = 90, START = 70, WORDS = 60, TEXT = 40;
 
 export interface Found { entry: Entry; score: number }
 export interface Result {

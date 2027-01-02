@@ -127,7 +127,9 @@ No religion is the main line with the others as a before or an after. Do not cal
 
 ## Words to search by
 
-The words that someone might type are all in `content/torah/search-words.yaml`, grouped by kind: questions, stories, cards, holidays and so on. Write the topic (“age”, “slavery”), other spellings, and other ways to ask the same thing. Every question needs a line there, and a test fails if one has none.
+The words that someone might type are all in `content/torah/search-words.yaml`, grouped by kind: questions, stories, cards, holidays and so on. Write the topic (“age”, “slavery”), other spellings, and other ways to ask the same thing. Every question needs a line there, and a test fails if one has none. Also write how someone would describe it who does not know its name (“spinning top” for Hanukkah).
+
+A question in someone’s own words is answered by the closest pages. `worker/nearest.ts` compares its meaning with every page, and `src/lib/find/meaning.ts` adds the words they share. After any change to the content, `npm run build:vectors` brings the numbers up to date. `npm run deploy` does this first.
 
 ## How things look
 

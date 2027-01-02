@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Search", description: "Heard a name,
 
 export default function Page() {
   return (
-    <TorahPage title="What did you hear?" intro="Type a name, a story or a saying, even if you are not sure how to spell it." filter={false}>
+    <TorahPage title="What did you hear?" intro="Type a name, a story or a saying, even if you are not sure how to spell it. Or ask a question in your own words." filter={false}>
       <Suspense><SearchPage /></Suspense>
     </TorahPage>
   );

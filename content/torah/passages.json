@@ -3316,6 +3316,15 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1corinthians|1 Cor 11:5": {
+  "lines": [
+   {
+    "n": "11:5",
+    "text": "But every woman praying or prophesying with her head uncovered dishonors her head. For it is one and the same thing as if she were shaved."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1corinthians|1 Cor 15:21-22": {
   "lines": [
    {
@@ -3492,6 +3501,31 @@
    {
     "n": "8:6",
     "text": "yet to us there is one God, the Father, of whom are all things, and we for him; and one Lord, Jesus Christ, through whom are all things, and we live through him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1john|1 John 2:18-22": {
+  "lines": [
+   {
+    "n": "2:18",
+    "text": "Little children, these are the end times, and as you heard that the Antichrist is coming, even now many antichrists have arisen. By this we know that it is the final hour."
+   },
+   {
+    "n": "2:19",
+    "text": "They went out from us, but they didn’t belong to us; for if they had belonged to us, they would have continued with us. But they left, that they might be revealed that none of them belong to us."
+   },
+   {
+    "n": "2:20",
+    "text": "You have an anointing from the Holy One, and you all have knowledge."
+   },
+   {
+    "n": "2:21",
+    "text": "I have not written to you because you don’t know the truth, but because you know it, and because no lie is of the truth."
+   },
+   {
+    "n": "2:22",
+    "text": "Who is the liar but he who denies that Jesus is the Christ? This is the Antichrist, he who denies the Father and the Son."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -5720,6 +5754,31 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "1kgs|1 Kgs 8:27-30": {
+  "lines": [
+   {
+    "n": "8:27",
+    "text": "But will God in very truth dwell on the earth? behold, heaven and the heaven of heavens cannot contain Thee; how much less this house that I have builded!",
+    "original": "כִּ֚י הַֽאֻמְנָ֔ם יֵשֵׁ֥ב אֱלֹהִ֖ים עַל־הָאָ֑רֶץ הִ֠נֵּ֠ה הַשָּׁמַ֜יִם וּשְׁמֵ֤י הַשָּׁמַ֙יִם֙ לֹ֣א יְכַלְכְּל֔וּךָ אַ֕ף כִּֽי־הַבַּ֥יִת הַזֶּ֖ה אֲשֶׁ֥ר בָּנִֽיתִי׃"
+   },
+   {
+    "n": "8:28",
+    "text": "Yet have Thou respect unto the prayer of Thy servant, and to his supplication, O LORD my God, to hearken unto the cry and to the prayer which Thy servant prayeth before Thee this day;",
+    "original": "וּפָנִ֜יתָ אֶל־תְּפִלַּ֧ת עַבְדְּךָ֛ וְאֶל־תְּחִנָּת֖וֹ יְהֹוָ֣ה אֱלֹהָ֑י לִשְׁמֹ֤עַ אֶל־הָֽרִנָּה֙ וְאֶל־הַתְּפִלָּ֔ה אֲשֶׁ֧ר עַבְדְּךָ֛ מִתְפַּלֵּ֥ל לְפָנֶ֖יךָ הַיּֽוֹם׃"
+   },
+   {
+    "n": "8:29",
+    "text": "that Thine eyes may be open toward this house night and day, even toward the place whereof Thou hast said: My name shall be there; to hearken unto the prayer which Thy servant shall pray toward this place.",
+    "original": "לִהְיוֹת֩ עֵינֶ֨ךָ פְתֻחֹ֜ת אֶל־הַבַּ֤יִת הַזֶּה֙ לַ֣יְלָה וָי֔וֹם אֶ֨ל־הַמָּק֔וֹם אֲשֶׁ֣ר אָמַ֔רְתָּ יִהְיֶ֥ה שְׁמִ֖י שָׁ֑ם לִשְׁמֹ֙עַ֙ אֶל־הַתְּפִלָּ֔ה אֲשֶׁ֣ר יִתְפַּלֵּ֣ל עַבְדְּךָ֔ אֶל־הַמָּק֖וֹם הַזֶּֽה׃"
+   },
+   {
+    "n": "8:30",
+    "text": "And hearken Thou to the supplication of Thy servant, and of Thy people Israel, when they shall pray toward this place; yea, hear Thou in heaven Thy dwelling-place; and when Thou hearest, forgive.",
+    "original": "וְשָׁ֨מַעְתָּ֜ אֶל־תְּחִנַּ֤ת עַבְדְּךָ֙ וְעַמְּךָ֣ יִשְׂרָאֵ֔ל אֲשֶׁ֥ר יִֽתְפַּלְל֖וּ אֶל־הַמָּק֣וֹם הַזֶּ֑ה וְ֠אַתָּ֠ה תִּשְׁמַ֞ע אֶל־מְק֤וֹם שִׁבְתְּךָ֙ אֶל־הַשָּׁמַ֔יִם וְשָׁמַעְתָּ֖ וְסָלָֽחְתָּ׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "1kgs|1 Kgs 9:26": {
   "lines": [
    {
@@ -5744,6 +5803,15 @@
    {
     "n": "2:11",
     "text": "Beloved, I beg you as foreigners and pilgrims, to abstain from fleshly lusts, which war against the soul;"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "1peter|1 Pet 2:9": {
+  "lines": [
+   {
+    "n": "2:9",
+    "text": "But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light:"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -12406,6 +12474,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "1thessalonians|1 Thess 4:16-17": {
+  "lines": [
+   {
+    "n": "4:16",
+    "text": "For the Lord himself will descend from heaven with a shout, with the voice of the archangel, and with God’s trumpet. The dead in Christ will rise first,"
+   },
+   {
+    "n": "4:17",
+    "text": "then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "1timothy|1 Tim 2:11-15": {
   "lines": [
    {
@@ -18568,6 +18649,27 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "acts|Acts 1:23-26": {
+  "lines": [
+   {
+    "n": "1:23",
+    "text": "They put forward two, Joseph called Barsabbas, who was also called Justus, and Matthias."
+   },
+   {
+    "n": "1:24",
+    "text": "They prayed, and said, “You, Lord, who know the hearts of all men, show which one of these two you have chosen"
+   },
+   {
+    "n": "1:25",
+    "text": "to take part in this ministry and apostleship from which Judas fell away, that he might go to his own place.”"
+   },
+   {
+    "n": "1:26",
+    "text": "They drew lots for them, and the lot fell on Matthias, and he was counted with the eleven apostles."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "acts|Acts 1:24-26": {
   "lines": [
    {
@@ -18973,6 +19075,27 @@
    {
     "n": "2:13",
     "text": "Others, mocking, said, “They are filled with new wine.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "acts|Acts 2:1-4": {
+  "lines": [
+   {
+    "n": "2:1",
+    "text": "Now when the day of Pentecost had come, they were all with one accord in one place."
+   },
+   {
+    "n": "2:2",
+    "text": "Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting."
+   },
+   {
+    "n": "2:3",
+    "text": "Tongues like fire appeared and were distributed to them, and one sat on each of them."
+   },
+   {
+    "n": "2:4",
+    "text": "They were all filled with the Holy Spirit, and began to speak with other languages, as the Spirit gave them the ability to speak."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -19544,6 +19667,16 @@
    }
   ],
   "edition": "World English Bible (public domain)."
+ },
+ "amos|Amos 3:2": {
+  "lines": [
+   {
+    "n": "3:2",
+    "text": "You only have I known of all the families of the earth; Therefore I will visit upon you all your iniquities.",
+    "original": "רַ֚ק אֶתְכֶ֣ם יָדַ֔עְתִּי מִכֹּ֖ל מִשְׁפְּח֣וֹת הָאֲדָמָ֑ה עַל־כֵּן֙ אֶפְקֹ֣ד עֲלֵיכֶ֔ם אֵ֖ת כׇּל־עֲוֺנֹתֵיכֶֽם׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
  "amos|Amos 4:11": {
   "lines": [
@@ -22952,6 +23085,26 @@
     "n": "7:4",
     "text": "For he will turn away thy son from following Me, that they may serve other gods; so will the anger of the LORD be kindled against you, and He will destroy thee quickly.",
     "original": "כִּֽי־יָסִ֤יר אֶת־בִּנְךָ֙ מֵֽאַחֲרַ֔י וְעָבְד֖וּ אֱלֹהִ֣ים אֲחֵרִ֑ים וְחָרָ֤ה אַף־יְהֹוָה֙ בָּכֶ֔ם וְהִשְׁמִידְךָ֖ מַהֵֽר׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "deut|Deut 7:6-8": {
+  "lines": [
+   {
+    "n": "7:6",
+    "text": "For thou art a holy people unto the LORD thy God: the LORD thy God hath chosen thee to be His own treasure, out of all peoples that are upon the face of the earth.",
+    "original": "כִּ֣י עַ֤ם קָדוֹשׁ֙ אַתָּ֔ה לַיהֹוָ֖ה אֱלֹהֶ֑יךָ בְּךָ֞ בָּחַ֣ר׀ יְהֹוָ֣ה אֱלֹהֶ֗יךָ לִהְי֥וֹת לוֹ֙ לְעַ֣ם סְגֻלָּ֔ה מִכֹּל֙ הָֽעַמִּ֔ים אֲשֶׁ֖ר עַל־פְּנֵ֥י הָאֲדָמָֽה׃"
+   },
+   {
+    "n": "7:7",
+    "text": "The LORD did not set His love upon you, nor choose you, because ye were more in number than any people—for ye were the fewest of all peoples—",
+    "original": "לֹ֣א מֵֽרֻבְּכֶ֞ם מִכׇּל־הָֽעַמִּ֗ים חָשַׁ֧ק יְהֹוָ֛ה בָּכֶ֖ם וַיִּבְחַ֣ר בָּכֶ֑ם כִּֽי־אַתֶּ֥ם הַמְעַ֖ט מִכׇּל־הָעַמִּֽים׃"
+   },
+   {
+    "n": "7:8",
+    "text": "but because the LORD loved you, and because He would keep the oath which He swore unto your fathers, hath the LORD brought you out with a mighty hand, and redeemed you out of the house of bondage, from the hand of Pharaoh king of Egypt.",
+    "original": "כִּי֩ מֵאַהֲבַ֨ת יְהֹוָ֜ה אֶתְכֶ֗ם וּמִשׇּׁמְר֤וֹ אֶת־הַשְּׁבֻעָה֙ אֲשֶׁ֤ר נִשְׁבַּע֙ לַאֲבֹ֣תֵיכֶ֔ם הוֹצִ֧יא יְהֹוָ֛ה אֶתְכֶ֖ם בְּיָ֣ד חֲזָקָ֑ה וַֽיִּפְדְּךָ֙ מִבֵּ֣ית עֲבָדִ֔ים מִיַּ֖ד פַּרְעֹ֥ה מֶֽלֶךְ־מִצְרָֽיִם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -31915,6 +32068,15 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "galatians|Gal 1:1": {
+  "lines": [
+   {
+    "n": "1:1",
+    "text": "Paul, an apostle (not from men, nor through man, but through Jesus Christ, and God the Father, who raised him from the dead),"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "galatians|Gal 1:1-2": {
   "lines": [
    {
@@ -32035,6 +32197,15 @@
    {
     "n": "3:9",
     "text": "So then, those who are of faith are blessed with the faithful Abraham."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "galatians|Gal 3:7": {
+  "lines": [
+   {
+    "n": "3:7",
+    "text": "Know therefore that those who are of faith, the same are children of Abraham."
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -32397,6 +32568,16 @@
     "n": "1:16",
     "text": "And God made the two great lights: the greater light to rule the day, and the lesser light to rule the night; and the stars.",
     "original": "וַיַּ֣עַשׂ אֱלֹהִ֔ים אֶת־שְׁנֵ֥י הַמְּאֹרֹ֖ת הַגְּדֹלִ֑ים אֶת־הַמָּא֤וֹר הַגָּדֹל֙ לְמֶמְשֶׁ֣לֶת הַיּ֔וֹם וְאֶת־הַמָּא֤וֹר הַקָּטֹן֙ לְמֶמְשֶׁ֣לֶת הַלַּ֔יְלָה וְאֵ֖ת הַכּוֹכָבִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
+ "gen|Gen 1:2": {
+  "lines": [
+   {
+    "n": "1:2",
+    "text": "Now the earth was unformed and void, and darkness was upon the face of the deep; and the spirit of God hovered over the face of the waters.",
+    "original": "וְהָאָ֗רֶץ הָיְתָ֥ה תֹ֙הוּ֙ וָבֹ֔הוּ וְחֹ֖שֶׁךְ עַל־פְּנֵ֣י תְה֑וֹם וְר֣וּחַ אֱלֹהִ֔ים מְרַחֶ֖פֶת עַל־פְּנֵ֥י הַמָּֽיִם׃"
    }
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
@@ -56451,6 +56632,31 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "john|John 2:7-11": {
+  "lines": [
+   {
+    "n": "2:7",
+    "text": "Jesus said to them, “Fill the water pots with water.” They filled them up to the brim."
+   },
+   {
+    "n": "2:8",
+    "text": "He said to them, “Now draw some out, and take it to the ruler of the feast.” So they took it."
+   },
+   {
+    "n": "2:9",
+    "text": "When the ruler of the feast tasted the water now become wine, and didn’t know where it came from (but the servants who had drawn the water knew), the ruler of the feast called the bridegroom,"
+   },
+   {
+    "n": "2:10",
+    "text": "and said to him, “Everyone serves the good wine first, and when the guests have drunk freely, then that which is worse. You have kept the good wine until now!”"
+   },
+   {
+    "n": "2:11",
+    "text": "This beginning of his signs Jesus did in Cana of Galilee, and revealed his glory; and his disciples believed in him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "john|John 20:1": {
   "lines": [
    {
@@ -56506,6 +56712,19 @@
    {
     "n": "20:18",
     "text": "Mary Magdalene came and told the disciples that she had seen the Lord, and that he had said these things to her."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "john|John 20:22-23": {
+  "lines": [
+   {
+    "n": "20:22",
+    "text": "When he had said this, he breathed on them, and said to them, “Receive the Holy Spirit!"
+   },
+   {
+    "n": "20:23",
+    "text": "If you forgive anyone’s sins, they have been forgiven them. If you retain anyone’s sins, they have been retained.”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -62562,6 +62781,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "luke|Luke 24:46-47": {
+  "lines": [
+   {
+    "n": "24:46",
+    "text": "He said to them, “Thus it is written, and thus it was necessary for the Christ to suffer and to rise from the dead the third day,"
+   },
+   {
+    "n": "24:47",
+    "text": "and that repentance and remission of sins should be preached in his name to all the nations, beginning at Jerusalem."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "luke|Luke 3:23": {
   "lines": [
    {
@@ -62961,6 +63193,48 @@
    {
     "n": "1:9",
     "text": "In those days, Jesus came from Nazareth of Galilee, and was baptized by John in the Jordan."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 1:9-11": {
+  "lines": [
+   {
+    "n": "1:9",
+    "text": "In those days, Jesus came from Nazareth of Galilee, and was baptized by John in the Jordan."
+   },
+   {
+    "n": "1:10",
+    "text": "Immediately coming up from the water, he saw the heavens parting, and the Spirit descending on him like a dove."
+   },
+   {
+    "n": "1:11",
+    "text": "A voice came out of the sky, “You are my beloved Son, in whom I am well pleased.”"
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 10:23-27": {
+  "lines": [
+   {
+    "n": "10:23",
+    "text": "Jesus looked around, and said to his disciples, “How difficult it is for those who have riches to enter into God’s Kingdom!”"
+   },
+   {
+    "n": "10:24",
+    "text": "The disciples were amazed at his words. But Jesus answered again, “Children, how hard is it for those who trust in riches to enter into God’s Kingdom!"
+   },
+   {
+    "n": "10:25",
+    "text": "It is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”"
+   },
+   {
+    "n": "10:26",
+    "text": "They were exceedingly astonished, saying to him, “Then who can be saved?”"
+   },
+   {
+    "n": "10:27",
+    "text": "Jesus, looking at them, said, “With men it is impossible, but not with God, for all things are possible with God.”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -64040,6 +64314,35 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "mark|Mark 3:14-19": {
+  "lines": [
+   {
+    "n": "3:14",
+    "text": "He appointed twelve, that they might be with him, and that he might send them out to preach,"
+   },
+   {
+    "n": "3:15",
+    "text": "and to have authority to heal sicknesses and to cast out demons:"
+   },
+   {
+    "n": "3:16",
+    "text": "Simon (to whom he gave the name Peter);"
+   },
+   {
+    "n": "3:17",
+    "text": "James the son of Zebedee; and John, the brother of James, (whom he called Boanerges, which means, Sons of Thunder);"
+   },
+   {
+    "n": "3:18",
+    "text": "Andrew; Philip; Bartholomew; Matthew; Thomas; James, the son of Alphaeus; Thaddaeus; Simon the Zealot;"
+   },
+   {
+    "n": "3:19",
+    "text": "and Judas Iscariot, who also betrayed him. Then he came into a house."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "mark|Mark 3:4": {
   "lines": [
    {
@@ -64107,6 +64410,51 @@
    {
     "n": "6:3",
     "text": "Isn’t this the carpenter, the son of Mary, and brother of James, Joses, Judah, and Simon? Aren’t his sisters here with us?” They were offended at him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "mark|Mark 6:41-50": {
+  "lines": [
+   {
+    "n": "6:41",
+    "text": "He took the five loaves and the two fish, and looking up to heaven, he blessed and broke the loaves, and he gave to his disciples to set before them, and he divided the two fish among them all."
+   },
+   {
+    "n": "6:42",
+    "text": "They all ate, and were filled."
+   },
+   {
+    "n": "6:43",
+    "text": "They took up twelve baskets full of broken pieces and also of the fish."
+   },
+   {
+    "n": "6:44",
+    "text": "Those who ate the loaves were five thousand men."
+   },
+   {
+    "n": "6:45",
+    "text": "Immediately he made his disciples get into the boat, and to go ahead to the other side, to Bethsaida, while he himself sent the multitude away."
+   },
+   {
+    "n": "6:46",
+    "text": "After he had taken leave of them, he went up the mountain to pray."
+   },
+   {
+    "n": "6:47",
+    "text": "When evening had come, the boat was in the middle of the sea, and he was alone on the land."
+   },
+   {
+    "n": "6:48",
+    "text": "Seeing them distressed in rowing, for the wind was contrary to them, about the fourth watch of the night he came to them, walking on the sea, and he would have passed by them,"
+   },
+   {
+    "n": "6:49",
+    "text": "but they, when they saw him walking on the sea, supposed that it was a ghost, and cried out;"
+   },
+   {
+    "n": "6:50",
+    "text": "for they all saw him, and were troubled. But he immediately spoke with them, and said to them, “Cheer up! It is I! Don’t be afraid.”"
    }
   ],
   "edition": "World English Bible (public domain)."
@@ -65562,6 +65910,19 @@
   ],
   "edition": "World English Bible (public domain)."
  },
+ "matthew|Matt 4:1-2": {
+  "lines": [
+   {
+    "n": "4:1",
+    "text": "Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil."
+   },
+   {
+    "n": "4:2",
+    "text": "When he had fasted forty days and forty nights, he was hungry afterward."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
  "matthew|Matt 4:1-4": {
   "lines": [
    {
@@ -66090,6 +66451,15 @@
    {
     "text": "A widow can collect payment of her marriage contract from the property of orphans only by means of an oath that she did not receive any part of the payment of the marriage contract during her husband’s lifetime. The mishna relates: The courts refrained from administering an oath to her, leaving the widow unable to collect payment of her marriage contract. Rabban Gamliel the Elder instituted that she should take, for the benefit of the orphans, any vow that the orphans wished to administer to her, e.g., that all produce will become prohibited to her if she received any payment of her marriage contract, and after stating this vow, she collects payment of her marriage contract. The mishna lists additional ordinances that were instituted for the betterment of the world: The witnesses sign their names on the bill of divorce, even though the bill of divorce is valid without their signatures, for the betterment of the world, as the Gemara will explain. And Hillel instituted a document that prevents the Sabbatical Year from abrogating an outstanding debt [prosbol] for the betterment of the world, as the Gemara will explain.",
     "original": "אֵין אַלְמָנָה נִפְרַעַת מִנִּכְסֵי יְתוֹמִים אֶלָּא בִּשְׁבוּעָה. נִמְנְעוּ מִלְּהַשְׁבִּיעָהּ; הִתְקִין רַבָּן גַּמְלִיאֵל הַזָּקֵן, שֶׁתְּהֵא נוֹדֶרֶת לַיְתוֹמִים כָּל מַה שֶּׁיִּרְצוּ, וְגוֹבָה כְּתֻבָּתָהּ. הָעֵדִים חוֹתְמִין עַל הַגֵּט, מִפְּנֵי תִּקּוּן הָעוֹלָם. הִלֵּל הִתְקִין פְּרוֹזְבּוּל, מִפְּנֵי תִּקּוּן הָעוֹלָם."
+   }
+  ],
+  "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
+ },
+ "mishnah|Ketubot 7:6": {
+  "lines": [
+   {
+    "text": "And these are examples of women who may be divorced without payment of their marriage contract: A woman who violates the precepts of Moses, i.e., halakha, or the precepts of Jewish women, i.e., custom. The Mishna explains: And who is categorized as a woman who violates the precepts of Moses? This includes cases such as when she feeds him food that has not been tithed, or she engages in sexual intercourse with him while she has the legal status of a menstruating woman, or she does not separate a portion of dough to be given to a priest [ḥalla], or she vows and does not fulfill her vows. And who is considered a woman who violates the precepts of Jewish women? One who, for example, goes out of her house, and her head, i.e., her hair, is uncovered; or she spins wool in the public marketplace; or she speaks with every man she encounters. Abba Shaul says: Also one who curses his, i.e., her husband’s, parents in his presence. Rabbi Tarfon says: Also a loud woman. And who is defined as a loud woman? When she speaks inside her house and her neighbors hear her voice.",
+    "original": "וְאֵלּוּ יוֹצְאוֹת שֶׁלֹּא בִּכְתֻבָּה: הָעוֹבֶרֶת עַל דַּת מֹשֶׁה, וִיהוּדִית. וְאֵיזוֹ הִיא דַּת מֹשֶׁה? מַאֲכִילַתּוּ שֶׁאֵינוֹ מְעֻשָּׂר, וּמְשַׁמְּשַׁתּוּ נִדָּה, וְלֹא קוֹצָה לָהּ חַלָּה, וְנוֹדֶרֶת וְאֵינָהּ מְקַיֶּמֶת. וְאֵיזוֹהִי דַּת יְהוּדִית? יוֹצְאָה וְרֹאשָׁהּ פָּרוּעַ, וְטוֹוָה בַּשּׁוּק, וּמְדַבֶּרֶת עִם כָּל אָדָם. אַבָּא שָׁאוּל אוֹמֵר: אַף הַמְקַלֶּלֶת יוֹלְדָיו בְּפָנָיו. רַבִּי טַרְפוֹן אוֹמֵר: אַף הַקּוֹלָנִית; וְאֵיזוֹ הִיא קוֹלָנִית? לִכְשֶׁהִיא מְדַבֶּרֶת בְּתוֹךְ בֵּיתָהּ וּשְׁכֵנֶיהָ שׁוֹמְעִין קוֹלָהּ."
    }
   ],
   "edition": "English: William Davidson Edition - English (CC-BY-NC), from Sefaria."
@@ -72147,6 +72517,41 @@
   ],
   "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
  },
+ "ps|Ps 23:1-6": {
+  "lines": [
+   {
+    "n": "23:1",
+    "text": "A Psalm of David. The LORD is my shepherd; I shall not want.",
+    "original": "מִזְמ֥וֹר לְדָוִ֑ד יְהֹוָ֥ה רֹ֝עִ֗י לֹ֣א אֶחְסָֽר׃"
+   },
+   {
+    "n": "23:2",
+    "text": "He maketh me to lie down in green pastures; He leadeth me beside the still waters.",
+    "original": "בִּנְא֣וֹת דֶּ֭שֶׁא יַרְבִּיצֵ֑נִי עַל־מֵ֖י מְנֻח֣וֹת יְנַהֲלֵֽנִי׃"
+   },
+   {
+    "n": "23:3",
+    "text": "He restoreth my soul; He guideth me in straight paths for His name's sake.",
+    "original": "נַפְשִׁ֥י יְשׁוֹבֵ֑ב יַֽנְחֵ֥נִי בְמַעְגְּלֵי־צֶ֝֗דֶק לְמַ֣עַן שְׁמֽוֹ׃"
+   },
+   {
+    "n": "23:4",
+    "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil, for Thou art with me; Thy rod and Thy staff, they comfort me.",
+    "original": "גַּ֤ם כִּֽי־אֵלֵ֨ךְ בְּגֵ֪יא צַלְמָ֡וֶת לֹא־אִ֘ירָ֤א רָ֗ע כִּי־אַתָּ֥ה עִמָּדִ֑י שִׁבְטְךָ֥ וּ֝מִשְׁעַנְתֶּ֗ךָ הֵ֣מָּה יְנַֽחֲמֻֽנִי׃"
+   },
+   {
+    "n": "23:5",
+    "text": "Thou preparest a table before me in the presence of mine enemies; Thou hast anointed my head with oil; my cup runneth over.",
+    "original": "תַּעֲרֹ֬ךְ לְפָנַ֨י׀ שֻׁלְחָ֗ן נֶ֥גֶד צֹרְרָ֑י דִּשַּׁ֥נְתָּ בַשֶּׁ֥מֶן רֹ֝אשִׁ֗י כּוֹסִ֥י רְוָיָֽה׃"
+   },
+   {
+    "n": "23:6",
+    "text": "Surely goodness and mercy shall follow me all the days of my life; And I shall dwell in the house of the LORD for ever.",
+    "original": "אַ֤ךְ׀ ט֤וֹב וָחֶ֣סֶד יִ֭רְדְּפוּנִי כׇּל־יְמֵ֣י חַיָּ֑י וְשַׁבְתִּ֥י בְּבֵית־יְ֝הֹוָ֗ה לְאֹ֣רֶךְ יָמִֽים׃"
+   }
+  ],
+  "edition": "English: Jewish Publication Society, 1917 (public domain). Hebrew: Masoretic text, from Sefaria."
+ },
  "ps|Ps 29:3-4": {
   "lines": [
    {
@@ -74297,6 +74702,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 16:102": {
+  "lines": [
+   {
+    "n": "16:102",
+    "text": "Say: The holy Spirit hath delivered it from thy Lord with truth, that it may confirm (the faith of) those who believe, and as guidance and good tidings for those who have surrendered (to Allah).",
+    "original": "قُلْ نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ مِن رَّبِّكَ بِٱلْحَقِّ لِيُثَبِّتَ ٱلَّذِينَ ءَامَنُوا۟ وَهُدًۭى وَبُشْرَىٰ لِلْمُسْلِمِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 16:103": {
   "lines": [
    {
@@ -74987,6 +75402,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:190": {
+  "lines": [
+   {
+    "n": "2:190",
+    "text": "Fight in the way of Allah against those who fight against you, but begin not hostilities. Lo! Allah loveth not aggressors.",
+    "original": "وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ ۚ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 2:207": {
   "lines": [
    {
@@ -75322,6 +75747,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 2:47": {
+  "lines": [
+   {
+    "n": "2:47",
+    "text": "O Children of Israel! Remember My favour wherewith I favoured you and how I preferred you to (all) creatures.",
+    "original": "يَٰبَنِىٓ إِسْرَٰٓءِيلَ ٱذْكُرُوا۟ نِعْمَتِىَ ٱلَّتِىٓ أَنْعَمْتُ عَلَيْكُمْ وَأَنِّى فَضَّلْتُكُمْ عَلَى ٱلْعَٰلَمِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 2:51-54": {
   "lines": [
    {
@@ -75408,6 +75843,16 @@
     "n": "2:93",
     "text": "And when We made with you a covenant and caused the Mount to tower above you, (saying): Hold fast by that which We have given you, and hear (Our Word), they said: We hear and we rebel. And (worship of) the calf was made to sink into their hearts because of their rejection (of the covenant). Say (unto them): Evil is that which your belief enjoineth on you, if ye are believers.",
     "original": "وَإِذْ أَخَذْنَا مِيثَٰقَكُمْ وَرَفَعْنَا فَوْقَكُمُ ٱلطُّورَ خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍۢ وَٱسْمَعُوا۟ ۖ قَالُوا۟ سَمِعْنَا وَعَصَيْنَا وَأُشْرِبُوا۟ فِى قُلُوبِهِمُ ٱلْعِجْلَ بِكُفْرِهِمْ ۚ قُلْ بِئْسَمَا يَأْمُرُكُم بِهِۦٓ إِيمَٰنُكُمْ إِن كُنتُم مُّؤْمِنِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 2:97": {
+  "lines": [
+   {
+    "n": "2:97",
+    "text": "Say (O Muhammad, to mankind): Who is an enemy to Gabriel! For he it is who hath revealed (this Scripture) to thy heart by Allah's leave, confirming that which was (revealed) before it, and a guidance and glad tidings to believers;",
+    "original": "قُلْ مَن كَانَ عَدُوًّۭا لِّجِبْرِيلَ فَإِنَّهُۥ نَزَّلَهُۥ عَلَىٰ قَلْبِكَ بِإِذْنِ ٱللَّهِ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَهُدًۭى وَبُشْرَىٰ لِلْمُؤْمِنِينَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -76282,6 +76727,21 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 24:30-31": {
+  "lines": [
+   {
+    "n": "24:30",
+    "text": "Tell the believing men to lower their gaze and be modest. That is purer for them. Lo! Allah is aware of what they do.",
+    "original": "قُل لِّلْمُؤْمِنِينَ يَغُضُّوا۟ مِنْ أَبْصَٰرِهِمْ وَيَحْفَظُوا۟ فُرُوجَهُمْ ۚ ذَٰلِكَ أَزْكَىٰ لَهُمْ ۗ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا يَصْنَعُونَ"
+   },
+   {
+    "n": "24:31",
+    "text": "And tell the believing women to lower their gaze and be modest, and to display of their adornment only that which is apparent, and to draw their veils over their bosoms, and not to reveal their adornment save to their own husbands or fathers or husbands' fathers, or their sons or their husbands' sons, or their brothers or their brothers' sons or sisters' sons, or their women, or their slaves, or male attendants who lack vigour, or children who know naught of women's nakedness. And let them not stamp their feet so as to reveal what they hide of their adornment. And turn unto Allah together, O believers, in order that ye may succeed.",
+    "original": "وَقُل لِّلْمُؤْمِنَٰتِ يَغْضُضْنَ مِنْ أَبْصَٰرِهِنَّ وَيَحْفَظْنَ فُرُوجَهُنَّ وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا مَا ظَهَرَ مِنْهَا ۖ وَلْيَضْرِبْنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ ۖ وَلَا يُبْدِينَ زِينَتَهُنَّ إِلَّا لِبُعُولَتِهِنَّ أَوْ ءَابَآئِهِنَّ أَوْ ءَابَآءِ بُعُولَتِهِنَّ أَوْ أَبْنَآئِهِنَّ أَوْ أَبْنَآءِ بُعُولَتِهِنَّ أَوْ إِخْوَٰنِهِنَّ أَوْ بَنِىٓ إِخْوَٰنِهِنَّ أَوْ بَنِىٓ أَخَوَٰتِهِنَّ أَوْ نِسَآئِهِنَّ أَوْ مَا مَلَكَتْ أَيْمَٰنُهُنَّ أَوِ ٱلتَّٰبِعِينَ غَيْرِ أُو۟لِى ٱلْإِرْبَةِ مِنَ ٱلرِّجَالِ أَوِ ٱلطِّفْلِ ٱلَّذِينَ لَمْ يَظْهَرُوا۟ عَلَىٰ عَوْرَٰتِ ٱلنِّسَآءِ ۖ وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ مِن زِينَتِهِنَّ ۚ وَتُوبُوٓا۟ إِلَى ٱللَّهِ جَمِيعًا أَيُّهَ ٱلْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 25:4-5": {
   "lines": [
    {
@@ -76847,6 +77307,21 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 28:29-30": {
+  "lines": [
+   {
+    "n": "28:29",
+    "text": "Then, when Moses had fulfilled the term, and was travelling with his housefolk, he saw in the distance a fire and said unto his housefolk: Bide ye (here). Lo! I see in the distance a fire; peradventure I shall bring you tidings thence, or a brand from the fire that ye may warm yourselves.",
+    "original": "۞ فَلَمَّا قَضَىٰ مُوسَى ٱلْأَجَلَ وَسَارَ بِأَهْلِهِۦٓ ءَانَسَ مِن جَانِبِ ٱلطُّورِ نَارًۭا قَالَ لِأَهْلِهِ ٱمْكُثُوٓا۟ إِنِّىٓ ءَانَسْتُ نَارًۭا لَّعَلِّىٓ ءَاتِيكُم مِّنْهَا بِخَبَرٍ أَوْ جَذْوَةٍۢ مِّنَ ٱلنَّارِ لَعَلَّكُمْ تَصْطَلُونَ"
+   },
+   {
+    "n": "28:30",
+    "text": "And when he reached it, he was called from the right side of the valley in the blessed field, from the tree: O Moses! Lo! I, even I, am Allah, the Lord of the Worlds;",
+    "original": "فَلَمَّآ أَتَىٰهَا نُودِىَ مِن شَٰطِئِ ٱلْوَادِ ٱلْأَيْمَنِ فِى ٱلْبُقْعَةِ ٱلْمُبَٰرَكَةِ مِنَ ٱلشَّجَرَةِ أَن يَٰمُوسَىٰٓ إِنِّىٓ أَنَا ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 28:3-13": {
   "lines": [
    {
@@ -77147,12 +77622,42 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 29:46": {
+  "lines": [
+   {
+    "n": "29:46",
+    "text": "And argue not with the People of the Scripture unless it be in (a way) that is better, save with such of them as do wrong; and say: We believe in that which hath been revealed unto us and revealed unto you; our Allah and your Allah is One, and unto Him we surrender.",
+    "original": "۞ وَلَا تُجَٰدِلُوٓا۟ أَهْلَ ٱلْكِتَٰبِ إِلَّا بِٱلَّتِى هِىَ أَحْسَنُ إِلَّا ٱلَّذِينَ ظَلَمُوا۟ مِنْهُمْ ۖ وَقُولُوٓا۟ ءَامَنَّا بِٱلَّذِىٓ أُنزِلَ إِلَيْنَا وَأُنزِلَ إِلَيْكُمْ وَإِلَٰهُنَا وَإِلَٰهُكُمْ وَٰحِدٌۭ وَنَحْنُ لَهُۥ مُسْلِمُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 29:48": {
   "lines": [
    {
     "n": "29:48",
     "text": "And thou (O Muhammad) wast not a reader of any scripture before it, nor didst thou write it with thy right hand, for then might those have doubted, who follow falsehood.",
     "original": "وَمَا كُنتَ تَتْلُوا۟ مِن قَبْلِهِۦ مِن كِتَٰبٍۢ وَلَا تَخُطُّهُۥ بِيَمِينِكَ ۖ إِذًۭا لَّٱرْتَابَ ٱلْمُبْطِلُونَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 29:69": {
+  "lines": [
+   {
+    "n": "29:69",
+    "text": "As for those who strive in Us, We surely guide them to Our paths, and lo! Allah is with the good.",
+    "original": "وَٱلَّذِينَ جَٰهَدُوا۟ فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ ٱللَّهَ لَمَعَ ٱلْمُحْسِنِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 3:110": {
+  "lines": [
+   {
+    "n": "3:110",
+    "text": "Ye are the best community that hath been raised up for mankind. Ye enjoin right conduct and forbid indecency; and ye believe in Allah. And if the People of the Scripture had believed it had been better for them. Some of them are believers; but most of them are evil-livers.",
+    "original": "كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ تَأْمُرُونَ بِٱلْمَعْرُوفِ وَتَنْهَوْنَ عَنِ ٱلْمُنكَرِ وَتُؤْمِنُونَ بِٱللَّهِ ۗ وَلَوْ ءَامَنَ أَهْلُ ٱلْكِتَٰبِ لَكَانَ خَيْرًۭا لَّهُم ۚ مِّنْهُمُ ٱلْمُؤْمِنُونَ وَأَكْثَرُهُمُ ٱلْفَٰسِقُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -77227,6 +77732,36 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 3:45-49": {
+  "lines": [
+   {
+    "n": "3:45",
+    "text": "(And remember) when the angels said: O Mary! Lo! Allah giveth thee glad tidings of a word from him, whose name is the Messiah, Jesus, son of Mary, illustrious in the world and the Hereafter, and one of those brought near (unto Allah).",
+    "original": "إِذْ قَالَتِ ٱلْمَلَٰٓئِكَةُ يَٰمَرْيَمُ إِنَّ ٱللَّهَ يُبَشِّرُكِ بِكَلِمَةٍۢ مِّنْهُ ٱسْمُهُ ٱلْمَسِيحُ عِيسَى ٱبْنُ مَرْيَمَ وَجِيهًۭا فِى ٱلدُّنْيَا وَٱلْءَاخِرَةِ وَمِنَ ٱلْمُقَرَّبِينَ"
+   },
+   {
+    "n": "3:46",
+    "text": "He will speak unto mankind in his cradle and in his manhood, and he is of the righteous.",
+    "original": "وَيُكَلِّمُ ٱلنَّاسَ فِى ٱلْمَهْدِ وَكَهْلًۭا وَمِنَ ٱلصَّٰلِحِينَ"
+   },
+   {
+    "n": "3:47",
+    "text": "She said: My Lord! How can I have a child when no mortal hath touched me? He said: So (it will be). Allah createth what He will. If He decreeth a thing, He saith unto it only: Be! and it is.",
+    "original": "قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِى وَلَدٌۭ وَلَمْ يَمْسَسْنِى بَشَرٌۭ ۖ قَالَ كَذَٰلِكِ ٱللَّهُ يَخْلُقُ مَا يَشَآءُ ۚ إِذَا قَضَىٰٓ أَمْرًۭا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ"
+   },
+   {
+    "n": "3:48",
+    "text": "And He will teach him the Scripture and wisdom, and the Torah and the Gospel,",
+    "original": "وَيُعَلِّمُهُ ٱلْكِتَٰبَ وَٱلْحِكْمَةَ وَٱلتَّوْرَىٰةَ وَٱلْإِنجِيلَ"
+   },
+   {
+    "n": "3:49",
+    "text": "And will make him a messenger unto the Children of Israel, (saying): Lo! I come unto you with a sign from your Lord. Lo! I fashion for you out of clay the likeness of a bird, and I breathe into it and it is a bird, by Allah's leave. I heal him who was born blind, and the leper, and I raise the dead, by Allah's leave. And I announce unto you what ye eat and what ye store up in your houses. Lo! herein verily is a portent for you, if ye are to be believers.",
+    "original": "وَرَسُولًا إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنِّى قَدْ جِئْتُكُم بِـَٔايَةٍۢ مِّن رَّبِّكُمْ ۖ أَنِّىٓ أَخْلُقُ لَكُم مِّنَ ٱلطِّينِ كَهَيْـَٔةِ ٱلطَّيْرِ فَأَنفُخُ فِيهِ فَيَكُونُ طَيْرًۢا بِإِذْنِ ٱللَّهِ ۖ وَأُبْرِئُ ٱلْأَكْمَهَ وَٱلْأَبْرَصَ وَأُحْىِ ٱلْمَوْتَىٰ بِإِذْنِ ٱللَّهِ ۖ وَأُنَبِّئُكُم بِمَا تَأْكُلُونَ وَمَا تَدَّخِرُونَ فِى بُيُوتِكُمْ ۚ إِنَّ فِى ذَٰلِكَ لَءَايَةًۭ لَّكُمْ إِن كُنتُم مُّؤْمِنِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 3:49": {
   "lines": [
    {
@@ -77297,12 +77832,37 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 3:67-68": {
+  "lines": [
+   {
+    "n": "3:67",
+    "text": "Abraham was not a Jew, nor yet a Christian; but he was an upright man who had surrendered (to Allah), and he was not of the idolaters.",
+    "original": "مَا كَانَ إِبْرَٰهِيمُ يَهُودِيًّۭا وَلَا نَصْرَانِيًّۭا وَلَٰكِن كَانَ حَنِيفًۭا مُّسْلِمًۭا وَمَا كَانَ مِنَ ٱلْمُشْرِكِينَ"
+   },
+   {
+    "n": "3:68",
+    "text": "Lo! those of mankind who have the best claim to Abraham are those who followed him, and this Prophet and those who believe (with him); and Allah is the Protecting Guardian of the believers.",
+    "original": "إِنَّ أَوْلَى ٱلنَّاسِ بِإِبْرَٰهِيمَ لَلَّذِينَ ٱتَّبَعُوهُ وَهَٰذَا ٱلنَّبِىُّ وَٱلَّذِينَ ءَامَنُوا۟ ۗ وَٱللَّهُ وَلِىُّ ٱلْمُؤْمِنِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 3:93": {
   "lines": [
    {
     "n": "3:93",
     "text": "All food was lawful unto the Children of Israel, save that which Israel forbade himself, (in days) before the Torah was revealed. Say: Produce the Torah and read it (unto us) if ye are truthful.",
     "original": "۞ كُلُّ ٱلطَّعَامِ كَانَ حِلًّۭا لِّبَنِىٓ إِسْرَٰٓءِيلَ إِلَّا مَا حَرَّمَ إِسْرَٰٓءِيلُ عَلَىٰ نَفْسِهِۦ مِن قَبْلِ أَن تُنَزَّلَ ٱلتَّوْرَىٰةُ ۗ قُلْ فَأْتُوا۟ بِٱلتَّوْرَىٰةِ فَٱتْلُوهَآ إِن كُنتُمْ صَٰدِقِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 3:97": {
+  "lines": [
+   {
+    "n": "3:97",
+    "text": "Wherein are plain memorials (of Allah's guidance); the place where Abraham stood up to pray; and whosoever entereth it is safe. And pilgrimage to the House is a duty unto Allah for mankind, for him who can find a way thither. As for him who disbelieveth, (let him know that) lo! Allah is Independent of (all) creatures.",
+    "original": "فِيهِ ءَايَٰتٌۢ بَيِّنَٰتٌۭ مَّقَامُ إِبْرَٰهِيمَ ۖ وَمَن دَخَلَهُۥ كَانَ ءَامِنًۭا ۗ وَلِلَّهِ عَلَى ٱلنَّاسِ حِجُّ ٱلْبَيْتِ مَنِ ٱسْتَطَاعَ إِلَيْهِ سَبِيلًۭا ۚ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ عَنِ ٱلْعَٰلَمِينَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -78178,6 +78738,16 @@
     "n": "42:13",
     "text": "He hath ordained for you that religion which He commended unto Noah, and that which We inspire in thee (Muhammad), and that which We commended unto Abraham and Moses and Jesus, saying: Establish the religion, and be not divided therein. Dreadful for the idolaters is that unto which thou callest them. Allah chooseth for Himself whom He will, and guideth unto Himself him who turneth (toward Him).",
     "original": "۞ شَرَعَ لَكُم مِّنَ ٱلدِّينِ مَا وَصَّىٰ بِهِۦ نُوحًۭا وَٱلَّذِىٓ أَوْحَيْنَآ إِلَيْكَ وَمَا وَصَّيْنَا بِهِۦٓ إِبْرَٰهِيمَ وَمُوسَىٰ وَعِيسَىٰٓ ۖ أَنْ أَقِيمُوا۟ ٱلدِّينَ وَلَا تَتَفَرَّقُوا۟ فِيهِ ۚ كَبُرَ عَلَى ٱلْمُشْرِكِينَ مَا تَدْعُوهُمْ إِلَيْهِ ۚ ٱللَّهُ يَجْتَبِىٓ إِلَيْهِ مَن يَشَآءُ وَيَهْدِىٓ إِلَيْهِ مَن يُنِيبُ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 45:18": {
+  "lines": [
+   {
+    "n": "45:18",
+    "text": "And now have We set thee (O Muhammad) on a clear road of (Our) commandment; so follow it, and follow not the whims of those who know not.",
+    "original": "ثُمَّ جَعَلْنَٰكَ عَلَىٰ شَرِيعَةٍۢ مِّنَ ٱلْأَمْرِ فَٱتَّبِعْهَا وَلَا تَتَّبِعْ أَهْوَآءَ ٱلَّذِينَ لَا يَعْلَمُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -79567,6 +80137,16 @@
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
  },
+ "quran|Q 7:40": {
+  "lines": [
+   {
+    "n": "7:40",
+    "text": "Lo! they who deny Our revelations and scorn them, for them the gates of heaven will nor be opened not will they enter the Garden until the camel goeth through the needle's eye. Thus do We requite the guilty.",
+    "original": "إِنَّ ٱلَّذِينَ كَذَّبُوا۟ بِـَٔايَٰتِنَا وَٱسْتَكْبَرُوا۟ عَنْهَا لَا تُفَتَّحُ لَهُمْ أَبْوَٰبُ ٱلسَّمَآءِ وَلَا يَدْخُلُونَ ٱلْجَنَّةَ حَتَّىٰ يَلِجَ ٱلْجَمَلُ فِى سَمِّ ٱلْخِيَاطِ ۚ وَكَذَٰلِكَ نَجْزِى ٱلْمُجْرِمِينَ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
  "quran|Q 7:80-82": {
   "lines": [
    {
@@ -79838,6 +80418,16 @@
     "n": "9:40",
     "text": "If ye help him not, still Allah helped him when those who disbelieve drove him forth, the second of two; when they two were in the cave, when he said unto his comrade: Grieve not. Lo! Allah is with us. Then Allah caused His peace of reassurance to descend upon him and supported him with hosts ye cannot see, and made the word of those who disbelieved the nethermost, while Allah's Word it was that became the uppermost. Allah is Mighty, Wise.",
     "original": "إِلَّا تَنصُرُوهُ فَقَدْ نَصَرَهُ ٱللَّهُ إِذْ أَخْرَجَهُ ٱلَّذِينَ كَفَرُوا۟ ثَانِىَ ٱثْنَيْنِ إِذْ هُمَا فِى ٱلْغَارِ إِذْ يَقُولُ لِصَٰحِبِهِۦ لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا ۖ فَأَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَيْهِ وَأَيَّدَهُۥ بِجُنُودٍۢ لَّمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ ٱلَّذِينَ كَفَرُوا۟ ٱلسُّفْلَىٰ ۗ وَكَلِمَةُ ٱللَّهِ هِىَ ٱلْعُلْيَا ۗ وَٱللَّهُ عَزِيزٌ حَكِيمٌ"
+   }
+  ],
+  "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
+ },
+ "quran|Q 9:41": {
+  "lines": [
+   {
+    "n": "9:41",
+    "text": "Go forth, light-armed and heavy-armed, and strive with your wealth and your lives in the way of Allah! That is best for you if ye but knew.",
+    "original": "ٱنفِرُوا۟ خِفَافًۭا وَثِقَالًۭا وَجَٰهِدُوا۟ بِأَمْوَٰلِكُمْ وَأَنفُسِكُمْ فِى سَبِيلِ ٱللَّهِ ۚ ذَٰلِكُمْ خَيْرٌۭ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ"
    }
   ],
   "edition": "English: Marmaduke Pickthall, 1930. Arabic: Uthmani text."
@@ -81625,6 +82215,27 @@
    {
     "n": "12:9",
     "text": "The great dragon was thrown down, the old serpent, he who is called the devil and Satan, the deceiver of the whole world. He was thrown down to the earth, and his angels were thrown down with him."
+   }
+  ],
+  "edition": "World English Bible (public domain)."
+ },
+ "revelation|Rev 13:1-4": {
+  "lines": [
+   {
+    "n": "13:1",
+    "text": "Then I stood on the sand of the sea. I saw a beast coming up out of the sea, having ten horns and seven heads. On his horns were ten crowns, and on his heads, blasphemous names."
+   },
+   {
+    "n": "13:2",
+    "text": "The beast which I saw was like a leopard, and his feet were like those of a bear, and his mouth like the mouth of a lion. The dragon gave him his power, his throne, and great authority."
+   },
+   {
+    "n": "13:3",
+    "text": "One of his heads looked like it had been wounded fatally. His fatal wound was healed, and the whole earth marveled at the beast."
+   },
+   {
+    "n": "13:4",
+    "text": "They worshiped the dragon, because he gave his authority to the beast, and they worshiped the beast, saying, “Who is like the beast? Who is able to make war with him?”"
    }
   ],
   "edition": "World English Bible (public domain)."

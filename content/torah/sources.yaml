@@ -346,6 +346,8 @@ about:
   "goldstein-2013":
     about: "It argues that the extra paragraph about King Nahash was added by a later writer."
     link: "https://orion-bibliography.huji.ac.il/node/63487"
+  "bailey-1996":
+    about: "A Bible scholar studies the ages in Genesis 5. He finds patterns in the numbers, and compares them with the old list of kings from Iraq."
   "sumerian-king-list":
     about: "A list of the kings of southern Iraq in Sumerian, from the beginning of the world. The early reigns last for thousands of years."
     link: "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.1"
@@ -4784,6 +4786,21 @@ passages:
   "my-jewish-learning|Kashrut and Reform Judaism":
     note: "A statement by Reform rabbis from 1979. It quotes the Reform declaration of 1885 against the food laws, and says that each person should now study them and choose."
     link: "https://www.myjewishlearning.com/article/kashrut-reform-judaism/"
+  "josephus-antiquities|1.3.9":
+    note: "Josephus tells readers not to think the long lives false. He gives three reasons: God’s love, better food, and the time needed to study the sky. He also names Greek and other writers who said that ancient people lived a thousand years."
+    link: "https://www.sefaria.org/The_Antiquities_of_the_Jews.1.3.9"
+  "maimonides-guide|2:47":
+    note: "Maimonides explains that the Bible often exaggerates to make a picture. About the long lives he says that only the people named lived so long, because of their food or way of life, or by a miracle."
+    link: "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_2.47"
+  "nachmanides|Genesis 5:4":
+    note: "Nachmanides says that Adam was made perfect, so the first people lived long by nature. After the flood the air was spoiled and lives grew shorter. He then argues against Maimonides."
+    link: "https://www.sefaria.org/Ramban_on_Genesis.5.4"
+  "augustine-city-of-god|15.12":
+    note: "Augustine answers people who say that ten years in Genesis make one of ours. If that were so, he says, some of the men would have had children when they were still children."
+    link: "https://www.newadvent.org/fathers/120115.htm"
+  "augustine-city-of-god|15.14":
+    note: "Augustine shows from the dates in the flood story that the years had months and days of ordinary length."
+    link: "https://www.newadvent.org/fathers/120115.htm"
   "maimonides-guide|3:48":
     note: "Maimonides argues that the foods the Torah forbids are unhealthy. Of the pig he says that its habits and its food are very dirty."
     link: "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_3.48"

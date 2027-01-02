@@ -168,7 +168,7 @@ const SHORT: Record<string, string> = {
   "van-seters-2015": "Van Seters, Dating the Yahwist’s History", "ussher-1650": "Ussher’s dates", "livius-flood": "Livius, the flood layers",
   "durupinar-2026": "Durupınar carbon dates, 2026", "giosan-2009": "Giosan and others, on the Black Sea",
   "megiddo-gilgamesh": "Gilgamesh fragment from Megiddo",
-  "hesiod-catalogue": "Catalogue of Women,", "hendel-1987": "Hendel, Of Demigods and the Deluge", "melvin-2011": "Melvin, on Gilgamesh and Genesis 6",
+  "hesiod-catalogue": "Catalogue of Women,", "hendel-1987": "Hendel, Of Demigods and the Deluge", "bailey-1996": "Bailey, Biblical Math as Heilsgeschichte?", "melvin-2011": "Melvin, on Gilgamesh and Genesis 6",
   onkelos: "Targum Onkelos,", jubilees: "Jubilees", "1-enoch": "1 Enoch", berossus: "Berossus", "sumerian-flood": "Sumerian flood story",
   "exodus-rabbah": "Exodus Rabbah", artapanus: "Artapanus,", "against-apion": "Josephus, Against Apion", "josephus-life": "Josephus, Life", "origen-celsus": "Origen, Against Celsus", "philo-byblos": "Philo of Byblos,",
   "ezekiel-tragedian": "Ezekiel the Tragedian,", "inana-shukaletuda": "Inana and Shukaletuda,", ipuwer: "Admonitions of Ipuwer", sinuhe: "Story of Sinuhe",

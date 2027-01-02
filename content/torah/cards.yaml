@@ -5,25 +5,21 @@
 # --- Beginnings ---
 - term: The seven days of creation
   kind: story
-  also: [creation, in the beginning, let there be light, genesis 1, six days, god made the world, creation story]
   text: "God makes the world in six days by speaking. Light comes first, and people come last. On the seventh day God rests, and that is why Jews keep the Sabbath. A second account follows in the next chapter, and tells things in another order."
   cites: ["gen|Gen 1:1-5", "gen|Gen 2:1-7"]
   stories: [creation-and-eden]
 - term: Adam and Eve
   kind: story
-  also: [garden of eden, eden, forbidden fruit, tree of knowledge, the apple, the serpent, the snake in the garden, the fall, original sin, adams rib, fig leaf]
   text: "God puts the first man and woman in a garden and forbids the fruit of one tree. A snake talks the woman into eating it, and the man eats too. They see that they are naked, and God sends them out. Genesis never says that the fruit was an apple."
   cites: ["gen|Gen 3:1-7", "gen|Gen 3:22-24"]
   stories: [creation-and-eden]
 - term: Cain and Abel
   kind: story
-  also: [my brothers keeper, am i my brothers keeper, mark of cain, first murder, raising cain]
   text: "Two sons of Adam and Eve bring gifts to God. God likes Abel’s and not Cain’s. Cain kills his brother. When God asks where Abel is, he says: “Am I my brother’s keeper?” God sends him away to wander, but puts a mark on him so that nobody will kill him."
   cites: ["gen|Gen 4:3-10", "gen|Gen 4:13-15"]
   stories: [cain-and-abel]
 - term: The Tower of Babel
   kind: story
-  also: [babel, tower of babel, babble, confusion of tongues, why people speak different languages]
   text: "All people speak one language. They start to build a city and a tower that will reach the sky. God mixes up their speech so that they cannot understand each other, and they scatter over the earth. Babel is the Hebrew name for Babylon, a city famous for its temple towers."
   cites: ["gen|Gen 11:1-9"]
   stories: [babel]
@@ -33,7 +29,6 @@
   cites: ["gen|Gen 10:8-12", "genesis-rabbah|38:13"]
 - term: The curse of Ham
   kind: story
-  also: [curse of ham, curse of canaan, noah gets drunk, noah drunk]
   text: "After the flood Noah gets drunk and lies naked. His son Ham sees him, and Noah curses Ham’s son Canaan. Much later, slave owners used this story to defend slavery of Black people. The text says nothing about skin, and the curse is not on Ham."
   cites: ["gen|Gen 9:20-27", "goldenberg-2003"]
   stories: [the-flood]
@@ -41,71 +36,59 @@
 # --- The family ---
 - term: Abraham leaves home
   kind: story
-  also: [lech lecha, lekh lekha, abrahams call, promised land, father abraham, abraham smashes the idols, broken idols]
   text: "God tells Abraham, a man from what is now Iraq, to leave his land and his father’s house and go to a country God will show him. God promises to make him a great nation. The well-known story that he first smashed his father’s idols is not in the Torah. The rabbis tell it, and so does the Qur’an."
   cites: ["gen|Gen 12:1-7", "genesis-rabbah|38:13", "quran|Q 21:57-68"]
   stories: [abrahams-call]
 - term: Hagar and Ishmael
   questions: [which-son]
   kind: story
-  also: [ishmael sent away, hagar in the desert, zamzam, well of zamzam]
   text: "Sarah cannot have a child, so her servant Hagar has a son with Abraham: Ishmael. After Sarah has her own son, Hagar and Ishmael are sent into the desert. The water runs out, and God shows Hagar a well. Muslims tell that this was at Mecca. Pilgrims there still run between two hills, as she did."
   cites: ["gen|Gen 21:9-19", "quran|Q 14:37", "bukhari|3364"]
   stories: [abrahams-call]
 - term: Sodom and Gomorrah
   kind: story
-  also: [sodom, gomorrah, fire and brimstone, sodom and gomorah, abraham argues with god, abraham bargains]
   text: "God tells Abraham that he will destroy two wicked cities. Abraham argues: would you kill the good with the bad? God agrees to spare them for ten good people, but there are not ten. A mob attacks the guests of Lot, Abraham’s nephew. Lot’s family is led out, and fire falls. The prophet Ezekiel says that Sodom’s sin was to be rich and not help the poor."
   cites: ["gen|Gen 18:23-32", "gen|Gen 19:4-11", "ezek|Ezek 16:49"]
   stories: [sodom]
 - term: Lot’s wife
   kind: story
-  also: [pillar of salt, turned to salt, dont look back, lots wife]
   text: "Lot and his family run from the burning city of Sodom. They are told not to look back. Lot’s wife looks, and becomes a pillar of salt. The Torah does not give her name."
   cites: ["gen|Gen 19:15-26"]
 - term: Jacob and Esau
   kind: story
-  also: [birthright, bowl of lentils, mess of pottage, bowl of stew, stolen blessing, jacob tricks isaac, twins in the bible]
   text: "Twin brothers, and Esau is the older by a moment. He comes home hungry and sells Jacob his rights as firstborn for a bowl of lentils. Later their father Isaac is blind and wants to bless Esau. Their mother dresses Jacob in goat skins to feel like his hairy brother, and he takes the blessing. Then he has to run."
   cites: ["gen|Gen 25:29-34", "gen|Gen 27:15-29"]
   stories: [jacob-and-esau]
 - term: Jacob’s ladder
   kind: story
-  also: [ladder to heaven, stairway to heaven, jacobs dream, bethel dream]
   text: "Jacob is running from his brother and sleeps on the ground with a stone for a pillow. He dreams of a stairway to heaven, with angels going up and down. God promises to go with him. He names the place Bethel, “house of God.”"
   cites: ["gen|Gen 28:10-19"]
   stories: [jacob-and-esau]
 - term: Jacob wrestles the angel
   kind: story
-  also: [wrestled an angel, wrestling with god, wrestled with god, jacob becomes israel, why israel is called israel, israel means, peniel]
   text: "Jacob is alone at night, and a man wrestles with him until dawn. The man hurts his hip, but Jacob will not let go without a blessing. He gets a new name, Israel, which the text explains as “one who struggles with God.” Genesis says “a man.” The prophet Hosea calls him an angel."
   cites: ["gen|Gen 32:24-30", "hosea|Hos 12:3-4"]
   stories: [jacob-leah-and-rachel]
 - term: Jacob, Leah and Rachel
   kind: story
-  also: [leah and rachel, rachel and leah, wrong bride, married the wrong sister, twelve tribes, 12 tribes, twelve sons, the matriarchs]
   text: "Jacob works seven years for his uncle Laban to marry Rachel. On the wedding night Laban gives him her older sister Leah instead. He works seven more years for Rachel. The two sisters and their two servants have twelve sons, and the twelve tribes of Israel take their names from Jacob’s family."
   cites: ["gen|Gen 29:16-30", "gen|Gen 35:22-26"]
   stories: [jacob-leah-and-rachel]
 - term: Dinah
   kind: story
-  also: [red tent, the red tent, rape of dinah, shechem and dinah]
   text: "Jacob’s daughter. A prince of the city of Shechem rapes her, and then asks to marry her. Her brothers agree if all the men there are circumcised. While the men are in pain, two of the brothers kill them. The Torah never tells what Dinah thinks. The novel “The Red Tent” imagines it."
   cites: ["gen|Gen 34:1-7", "gen|Gen 34:25-31"]
 - term: Judah and Tamar
   kind: story
-  also: [tamar and judah, onan, onanism, levirate marriage]
   text: "Judah, one of Jacob’s sons, keeps his widowed daughter-in-law Tamar from the marriage she is owed. She dresses as a prostitute, and he sleeps with her without knowing who she is. When she is accused, she shows his own staff and seal. “She is more right than I,” he says. King David comes from their son."
   cites: ["gen|Gen 38:12-26", "ruth|Ruth 4:18-22"]
 - term: Joseph and his coat
   kind: story
-  also: [coat of many colors, coat of many colours, technicolor dreamcoat, amazing technicolor dreamcoat, joseph sold into slavery, joseph in egypt, pharaohs dreams, seven fat cows, seven lean years, josephs brothers]
   text: "Jacob gives his favorite son Joseph a special coat. His jealous brothers sell him to traders, and he becomes a slave in Egypt. He can explain dreams, and warns Pharaoh of seven years of hunger. Pharaoh puts him in charge. When his brothers come for food, he forgives them, and the family moves to Egypt."
   cites: ["gen|Gen 37:3-8", "gen|Gen 41:25-41", "gen|Gen 45:3-8"]
   stories: [joseph]
 - term: Potiphar’s wife
   kind: story
-  also: [potiphar, yusuf and zulaikha, zulaikha, joseph and potiphars wife]
   text: "Joseph is a slave in the house of Potiphar, an officer of Pharaoh. Potiphar’s wife wants to sleep with him. He runs, and leaves his coat in her hand. She says that he attacked her, and he goes to prison. The Qur’an tells it too. Muslim poets later call her Zulaikha, and make it a love story."
   cites: ["gen|Gen 39:7-20", "quran|Q 12:23-32"]
 
@@ -113,92 +96,77 @@
 - term: Moses in the basket
   questions: [was-there-an-exodus]
   kind: story
-  also: [baby moses, moses basket, bulrushes, moses in the bulrushes, pharaohs daughter, prince of egypt]
   text: "Pharaoh orders that every Hebrew baby boy be thrown into the Nile. One mother puts her son in a basket among the reeds. Pharaoh’s daughter finds him, and raises him as her own. A story from ancient Iraq tells much the same about King Sargon, who is set adrift in a basket as a baby."
   cites: ["exod|Exod 1:22", "exod|Exod 2:1-10", "sargon-birth-legend"]
   stories: [out-of-egypt]
 - term: Manna
   kind: story
-  also: [manna from heaven, bread from heaven, quails]
   text: "The food that God sends the people of Israel in the desert. It lies on the ground each morning like frost, and tastes like cakes with honey. On the sixth day there is twice as much, so that nobody has to gather it on the Sabbath. The two loaves on a Friday-night table recall this."
   cites: ["exod|Exod 16:13-31", "talmud-bavli|Shabbat 117b:9"]
   when: { group: wilderness, set: { from: -1313, to: -1273, label: "Years 2448 to 2488 from Adam" }, wrote: torah }
 - term: Moses at Mount Sinai
   questions: [was-there-an-exodus]
   kind: story
-  also: [giving of the torah, mount sinai, moses gets the ten commandments, tablets of the law, two tablets, thou shalt not]
   text: "In the third month after leaving Egypt, Israel camps at a mountain in the desert. There is thunder, fire and the sound of a horn. God speaks the Ten Commandments, and Moses climbs up for the stone tablets. Nobody knows today which mountain it was."
   cites: ["exod|Exod 19:16-20", "exod|Exod 20:1-17"]
   stories: [sinai-and-the-calf]
 - term: The Golden Calf
   kind: story
-  also: [golden calf, worshipping idols, moses breaks the tablets, broken tablets]
   text: "Moses is on the mountain for forty days. The people are afraid that he is gone, and ask his brother Aaron for a god they can see. Aaron melts their gold earrings into a calf. Moses comes down, sees the dancing, and smashes the stone tablets. Later God gives him a second set."
   cites: ["exod|Exod 32:1-6", "exod|Exod 32:15-20", "exod|Exod 34:1"]
   stories: [sinai-and-the-calf]
 - term: The twelve spies
   kind: story
-  also: [spies, 12 spies, forty years in the desert, forty years in the wilderness, 40 years in the desert, land of milk and honey, milk and honey, caleb]
   text: "Moses sends twelve men to look at the promised land. They carry back a bunch of grapes so big that two men must hold it. The land is good, they say, but its people are giants. Only Joshua and Caleb want to go on. The people refuse, and have to stay in the desert for forty years."
   cites: ["num|Num 13:23-33", "num|Num 14:30-34"]
   stories: [the-wilderness]
 - term: Korah
   kind: story
-  also: [korach, the earth swallowed them, rebellion of korah]
   text: "A cousin of Moses who leads a revolt in the desert. Everyone in Israel is holy, he says, so why should you be in charge? The ground opens and swallows the leaders. The rabbis used him as the example of an argument made for power, and not for truth."
   cites: ["num|Num 16:1-3", "num|Num 16:28-33", "mishnah|Avot 5:17"]
   stories: [the-wilderness]
 - term: Balaam’s donkey
   kind: story
-  also: [talking donkey, balaams ass, donkey that talks, balak, mah tovu]
   text: "The king of Moab, east of the Dead Sea, hires a prophet named Balaam to curse Israel. On the way his donkey sees an angel and stops. He beats her, and she speaks: what have I done to you? When Balaam opens his mouth, only blessings come out. A text about a seer with this name was found on a wall in Jordan."
   cites: ["num|Num 22:21-33", "num|Num 24:5-9", "wikipedia|Deir Alla Inscription"]
   stories: [the-wilderness]
 - term: The bronze serpent
   kind: story
-  also: [snake on a pole, brazen serpent, nehushtan, copper snake]
   text: "Snakes bite the people in the desert. God tells Moses to put a bronze snake on a pole, and whoever looks at it lives. Centuries later King Hezekiah breaks it up, because people are burning incense to it."
   cites: ["num|Num 21:6-9", "2kgs|2 Kgs 18:4"]
   stories: [the-wilderness]
 - term: The death of Moses
   kind: story
-  also: [moses dies, moses never enters the promised land, why moses could not enter, moses hits the rock, water from the rock, mount nebo view]
   text: "Moses sees the promised land from a mountain, and dies there at 120. He may not enter. Earlier God told him to speak to a rock to bring out water, and he hit it instead. Nobody knows where his grave is, the Torah says."
   cites: ["deut|Deut 34:1-7", "num|Num 20:7-12"]
   stories: [death-of-moses]
 - term: Scapegoat
   kind: saying
-  also: [the scapegoat, goat for azazel, azazels goat]
   text: "Someone who is blamed for what others did. It comes from the Day of Atonement in the Torah. The high priest lays the people’s sins on a goat, and the goat is sent away into the desert. The English word was made up by a Bible translator in the 1500s."
   cites: ["lev|Lev 16:20-22", "wikipedia|Scapegoat"]
 
 # --- Judges ---
 - term: Samson and Delilah
   kind: story
-  also: [delilah, samsons hair, strong man with long hair, bring down the house, samson pulls down the temple]
   text: "Samson is so strong that he kills a lion with his hands. His secret is his hair, which has never been cut. Delilah, the woman he loves, is paid to find that out, and has it cut while he sleeps. His enemies, the Philistines, blind him. His hair grows back. He pulls down their temple on them and on himself."
   cites: ["judg|Judg 16:15-22", "judg|Judg 16:28-30"]
   when: { group: judges, set: { from: -1120, to: -1050, guess: true, label: "In the days of the judges, perhaps about 1100 BCE" }, wrote: judges }
 - term: Gideon’s three hundred
   kind: story
-  also: [gideon and the fleece, gideons fleece, gideons bible, three hundred men]
   text: "Gideon is hiding grain from raiders when an angel calls him a mighty hero. He asks for proof with a wool fleece and dew, twice. God makes him send most of his army home. With three hundred men, jars and torches he scares off a huge camp at night."
   cites: ["judg|Judg 6:36-40", "judg|Judg 7:16-22"]
   when: { group: judges, set: { from: -1200, to: -1050, guess: true, label: "In the days of the judges" }, wrote: judges }
 - term: Jephthah’s daughter
   kind: story
-  also: [jephthah, jephtha, yiftach, rash vow]
   text: "Jephthah, a war leader, promises God that he will offer up whatever first comes out of his house if he wins. His only daughter comes out, dancing. The text says that he kept his word. Some readers think that she was sent to live alone instead."
   cites: ["judg|Judg 11:30-40"]
   when: { group: judges, set: { from: -1200, to: -1050, guess: true, label: "In the days of the judges" }, wrote: judges }
 - term: Shibboleth
   kind: saying
-  also: [shiboleth, sibboleth]
   text: "A word or custom that shows who belongs to a group. After a battle between tribes of Israel, guards at the Jordan River ask each man to say “shibboleth,” an ear of grain. Men from the tribe of Ephraim say “sibboleth.” That gives them away, and they are killed."
   cites: ["judg|Judg 12:5-6"]
 - term: Ruth and Naomi
   kind: story
-  also: [book of ruth, whither thou goest, where you go i will go, your people shall be my people, ruth and boaz, ruth the moabite]
   text: "Naomi’s husband and sons die in Moab, a foreign land. Her daughter-in-law Ruth will not leave her: “Where you go, I will go.” Ruth picks up leftover grain in Bethlehem and marries Boaz, the owner of the field. She is King David’s great-grandmother. Many Jews read the book on the feast of Shavuot."
   cites: ["ruth|Ruth 1:16-17", "ruth|Ruth 4:13-17"]
   when: { group: judges, set: { from: -1130, to: -1070, guess: true, label: "“In the days when the judges ruled”" }, wrote: ruth }
@@ -206,70 +174,59 @@
 # --- Kings ---
 - term: David and Bathsheba
   kind: story
-  also: [bathsheba on the roof, uriah the hittite, you are the man, thou art the man, nathan the prophet, poor mans lamb]
   text: "King David sees Bathsheba bathing and sends for her. She is married to Uriah, one of his soldiers. When she is pregnant, David has Uriah put where the fighting is worst, and he dies. The prophet Nathan tells the king about a rich man who stole a poor man’s only lamb. David is angry. “You are the man,” says Nathan."
   cites: ["2sam|2 Sam 11:2-5", "2sam|2 Sam 11:14-17", "2sam|2 Sam 12:1-7"]
   when: { group: united-monarchy, set: { from: -1000, to: -980, guess: true, label: "In David’s reign, about 990 BCE" }, wrote: samuel }
 - term: Absalom’s revolt
   kind: story
-  also: [absalom absalom, absaloms hair, o my son absalom, tamar and amnon, amnon]
   text: "David’s son Amnon rapes his half-sister Tamar. Her brother Absalom kills him, and later leads a revolt against their father. As he flees, his head is caught in a tree, and David’s general kills him against orders. David cries: “O my son Absalom! If only I had died instead of you.”"
   cites: ["2sam|2 Sam 13:10-20", "2sam|2 Sam 18:9-15", "2sam|2 Sam 18:33"]
   when: { group: united-monarchy, set: { from: -985, to: -970, guess: true, label: "Late in David’s reign, about 980 BCE" }, wrote: samuel }
 - term: Solomon and the two mothers
   kind: story
-  also: [split the baby, splitting the baby, cut the baby in half, judgment of solomon, judgement of solomon, wisdom of solomon, solomon and the baby]
   text: "Two women come to King Solomon with one living baby. Each says it is hers. He calls for a sword: cut the child in two, and give each a half. One woman says, let her have him, only do not kill him. Solomon gives the child to her. People say “split the baby” for a deal that is equal but bad. In the story nobody is cut."
   cites: ["1kgs|1 Kgs 3:16-28"]
   stories: [the-succession]
   when: { group: united-monarchy, set: { from: -970, to: -930, guess: true, label: "In Solomon’s reign, about 970–930 BCE" }, wrote: kings }
 - term: The Queen of Sheba
   kind: story
-  also: [sheba, queen of sheba, bilqis, makeda, solomon and sheba]
   text: "A queen travels to test King Solomon with hard questions, and brings gold and spices. Sheba was probably in Yemen. The Qur’an tells it with a talking bird and a glass floor. Ethiopians tell that she had a son with Solomon, and that their kings came from him."
   cites: ["1kgs|1 Kgs 10:1-10", "quran|Q 27:22-44"]
   when: { group: united-monarchy, set: { from: -970, to: -930, guess: true, label: "In Solomon’s reign, about 970–930 BCE" }, wrote: kings }
 - term: The kingdom splits
   kind: story
-  also: [divided kingdom, israel and judah, rehoboam and jeroboam, scorpions, my little finger]
   text: "After King Solomon dies, the northern tribes ask his son Rehoboam to make their heavy work lighter. “My father beat you with whips,” he answers. “I will use scorpions.” They leave him. Now there are two small kingdoms: Israel in the north, and Judah in the south, with Jerusalem."
   cites: ["1kgs|1 Kgs 12:12-20"]
   when: { group: divided-kingdom, set: { from: -930, to: -930, label: "About 930 BCE" }, wrote: kings }
 - term: Naboth’s vineyard
   kind: story
-  also: [naboth, jezebel and the vineyard, have you murdered and also taken possession]
   text: "King Ahab wants the vineyard next to his palace, but the owner, Naboth, will not sell his family’s land. Queen Jezebel has him accused with false witnesses, and he is stoned. The prophet Elijah meets the king there: have you murdered, and also taken what was his?"
   cites: ["1kgs|1 Kgs 21:1-19"]
   stories: [fire-on-carmel]
   when: { group: divided-kingdom, set: { from: -874, to: -853, label: "In King Ahab’s reign, about 874–853 BCE" }, wrote: kings }
 - term: Elijah’s chariot of fire
   kind: story
-  also: [chariots of fire, chariot of fire, elijah goes to heaven, swing low sweet chariot, elijahs mantle, pass the mantle, still small voice]
   text: "The prophet Elijah never dies in the Hebrew Bible. A chariot of fire comes, and a storm takes him up to heaven. His student Elisha picks up his cloak. That is why people wait for him to come back. Jews set out a cup for him at Passover."
   cites: ["2kgs|2 Kgs 2:8-14", "mal|Mal 4:5-6"]
   stories: [fire-on-carmel]
   when: { group: divided-kingdom, set: { from: -855, to: -840, guess: true, label: "About 850 BCE" }, wrote: kings }
 - term: Elisha and the bears
   kind: story
-  also: [bears kill children, go up baldy, baldhead, she bears, bald prophet]
   text: "Boys laugh at the prophet Elisha: “Go up, baldhead!” He curses them, and two bears come out of the woods and tear forty-two of them. Readers have been troubled by it for a long time. The Talmud says that Elisha was punished with an illness for it."
   cites: ["2kgs|2 Kgs 2:23-24", "talmud-bavli|Sotah 47a:1-8"]
   when: { group: divided-kingdom, set: { from: -850, to: -840, guess: true, label: "About 850 BCE" }, wrote: kings }
 - term: Jonah and the whale
   kind: story
-  also: [jonah, yonah, book of jonah, swallowed by a whale, big fish, nineveh repents, yunus, jonah and the big fish]
   text: "God sends the prophet Jonah to warn Nineveh, a great city of Assyria, Israel’s enemy. He takes a ship the other way. In a storm he is thrown into the sea, and a big fish swallows him. After three days it spits him out, and he goes. The city is sorry, and God spares it. Jonah is angry about that. Jews read the book on Yom Kippur, the day of asking forgiveness."
   cites: ["jonah|Jonah 1:1-4", "jonah|Jonah 1:15-17", "jonah|Jonah 3:4-10", "jonah|Jonah 4:1-4", "quran|Q 37:139-148"]
   when: { group: divided-kingdom, set: { from: -786, to: -746, label: "In the reign of Jeroboam the Second, about 786–746 BCE", guess: true }, wrote: jonah }
 - term: The ten lost tribes
   kind: story
-  also: [lost tribes, lost tribes of israel, ten lost tribes, fall of samaria, fall of israel]
   text: "Assyria, an empire in northern Iraq, conquers the northern kingdom of Israel in about 722 BCE and moves many of its people away. The Hebrew Bible does not tell what became of them. Ever since, people all over the world have been said to be the lost tribes. The archaeologist Israel Finkelstein thinks that only about one person in five was taken, and that many fled south to Judah."
   cites: ["2kgs|2 Kgs 17:5-6", "wikipedia|Ten Lost Tribes"]
   when: { group: divided-kingdom, set: { from: -722, to: -720, label: "722 to 720 BCE" }, wrote: kings }
 - term: King Josiah finds a book
   kind: story
-  also: [book of the law, huldah, josiahs reform, book found in the temple]
   text: "Workers are repairing the Temple in about 622 BCE, and the high priest finds a scroll of the law. King Josiah hears it and tears his clothes, because nobody has been keeping it. A woman prophet, Huldah, says that it is true. He closes every altar outside Jerusalem. Many scholars think that the book was an early Deuteronomy."
   cites: ["2kgs|2 Kgs 22:8-16", "2kgs|2 Kgs 23:1-3", "friedman-1987|pp. 101–102"]
   when: { group: divided-kingdom, set: { from: -622, to: -622, label: "622 BCE" }, wrote: kings }
@@ -277,80 +234,67 @@
 # --- Exile and return ---
 - term: The valley of dry bones
   kind: story
-  also: [dry bones, dem bones, ezekiels bones, ezekiel, them bones]
   text: "The prophet Ezekiel lives among the exiles in Babylon. In a vision he stands in a valley full of dry bones. They rattle, join together, and grow flesh, and breath comes into them. God says that this is Israel, which will come home. Later readers also saw in it the dead coming back to life."
   cites: ["ezek|Ezek 37:1-14"]
   when: { group: exile, set: { from: -587, to: -571, guess: true, label: "After Jerusalem falls, about 587–571 BCE" }, wrote: ezekiel }
 - term: Ezekiel’s wheel
   kind: story
-  also: [wheel within a wheel, ezekiels chariot, merkavah, merkabah, four faces, ezekiel saw the wheel, ezekiel ufo]
   text: "The prophet Ezekiel sees God’s throne coming in a storm, by a canal in Babylon. It is carried by beings with four faces, on wheels inside wheels, full of eyes. Jewish mystics later studied this vision, and the rabbis said that it was too dangerous to teach in public."
   cites: ["ezek|Ezek 1:4-18", "mishnah|Chagigah 2:1"]
 - term: The fiery furnace
   kind: story
-  also: [shadrach meshach and abednego, shadrach, meshach, abednego, three men in the furnace, hananiah mishael and azariah]
   text: "Nebuchadnezzar, the king of Babylon, sets up a gold statue that everyone must bow to. Three young Jews refuse, and are thrown into a furnace. The king looks in and sees four men walking, unhurt. The fourth looks like a god, he says."
   cites: ["dan|Dan 3:14-25"]
   when: { group: exile, set: { from: -600, to: -562, guess: true, label: "In Nebuchadnezzar’s reign, before 562 BCE" }, wrote: daniel }
 - term: The writing on the wall
   kind: story
-  also: [writing on the wall, handwriting on the wall, mene mene tekel, mene mene tekel upharsin, belshazzars feast, belshazzar, your days are numbered]
   text: "Belshazzar, the ruler of Babylon, drinks from the holy cups of the Jerusalem Temple. A hand appears and writes on the wall. Only Daniel, a Jewish exile, can read it: God has counted your days, weighed you, and given your kingdom away. That night the city falls. People still say it when a bad end is easy to see coming."
   cites: ["dan|Dan 5:1-6", "dan|Dan 5:24-30"]
   stories: [by-the-rivers-of-babylon]
   when: { group: exile, set: { from: -539, to: -539, label: "539 BCE, the night Babylon falls" }, wrote: daniel }
 - term: Daniel in the lions’ den
   kind: story
-  also: [daniel, lions den, book of daniel, daniel and the lions]
   text: "Daniel is a Jewish exile who becomes a high officer. His rivals get the king to forbid all prayer except to himself. Daniel goes on praying three times a day, facing Jerusalem. He is thrown to the lions, and an angel shuts their mouths."
   cites: ["dan|Dan 6:10-23"]
   when: { group: exile, set: { from: -539, to: -530, guess: true, label: "Just after Babylon falls, about 539–530 BCE" }, wrote: daniel }
 - term: Feet of clay
   kind: saying
-  also: [statue with feet of clay, nebuchadnezzars dream]
   text: "A hidden weakness in someone who looks strong. The king of Babylon dreams of a statue with a gold head, a silver chest, and feet of iron mixed with clay. A stone hits the feet, and all of it falls. Daniel explains it as empires that will follow each other."
   cites: ["dan|Dan 2:31-45"]
 - term: Esther saves her people
   kind: story
-  also: [purim story, story of purim, queen esther, book of esther, megillah, megillat esther, the whole megillah, mordecai, ahasuerus, vashti, for such a time as this, haman and mordecai, ester]
   text: "Esther, a Jewish orphan, becomes queen of Persia and tells nobody that she is Jewish. Haman, the king’s chief officer, plans to kill all the Jews on a day picked by lot. Her cousin Mordecai begs her to speak, and she risks her life to do it. Haman is hanged, and the Jews fight off their attackers. The book never mentions God. The holiday of Purim, “lots,” comes from it."
   cites: ["esth|Esth 3:5-7", "esth|Esth 4:13-16", "esth|Esth 7:3-10", "esth|Esth 9:20-22"]
   when: { group: return-and-second-temple, set: { from: -486, to: -465, guess: true, label: "If the king is Xerxes, 486–465 BCE" }, wrote: esther }
 - term: Nehemiah rebuilds the wall
   kind: story
-  also: [rebuilding jerusalem, walls of jerusalem, sanballat, ezra reads the torah]
   text: "Nehemiah, a Jew who serves wine to the king of Persia, gets leave to rebuild Jerusalem’s wall. Half of his people work while the other half stand guard with spears. Then Ezra, a priest, reads the Torah aloud to everyone, and they weep."
   cites: ["neh|Neh 2:1-8", "neh|Neh 8:1-9"]
   stories: [the-return]
   when: { group: return-and-second-temple, set: { from: -445, to: -432, label: "445 to about 432 BCE" }, wrote: ezra-nehemiah }
 - term: Job
   kind: story
-  also: [book of job, patience of job, jobs comforters, iyov, why do bad things happen to good people, why good people suffer, ayyub, satans bet]
   text: "Job is a good man who loses his children, his money and his health. In heaven an accuser had said that he is only good because life is good to him. His friends say that he must have sinned. Job says that he did not, and wants an answer. God speaks out of a storm and gives no reason, but tells the friends that they were wrong and Job was right."
   cites: ["job|Job 1:6-12", "job|Job 38:1-7", "job|Job 42:7-10"]
   when: { group: return-and-second-temple, set: { label: "The book gives no date. The rabbis placed Job anywhere from Abraham’s time to Esther’s", cites: ["talmud-bavli|Bava Batra 15a:14-15", "talmud-bavli|Bava Batra 15b:6"] }, wrote: job }
 - term: Tobit and the angel
   kind: story
-  also: [tobit, tobias, tobias and the angel, raphael, asmodeus, ashmedai, book of tobit]
   text: "Tobit, a good man in exile in Nineveh, goes blind. His son Tobias goes on a journey with a stranger and a dog. The stranger is the angel Raphael in disguise. He helps Tobias marry a woman whose seven husbands were killed by a demon, and heals his father. The book is in Catholic and Orthodox Bibles, and not in Jewish ones."
   cites: ["wikipedia|Book of Tobit"]
   when: { group: divided-kingdom, set: { from: -722, to: -670, guess: true, label: "After Assyria takes the northern kingdom, about 700 BCE" }, wrote: tobit }
 - term: Judith and Holofernes
   kind: story
-  also: [judith, holofernes, judith beheading holofernes, book of judith]
   text: "An army besieges a Jewish town. Judith, a widow, dresses up and walks into the enemy camp. When the general Holofernes is drunk, she cuts off his head. Many painters have shown the scene. The book is in Catholic and Orthodox Bibles, and not in Jewish ones. Later Jews told her story at Hanukkah."
   cites: ["judith|13:4-10", "wikipedia|Book of Judith"]
   stories: [deborah-and-jael]
   when: { group: hellenistic, set: { label: "The book mixes kings from different centuries, so it cannot be dated" , cites: ["wikipedia|Book of Judith"] }, wrote: judith }
 - term: Susanna and the elders
   kind: story
-  also: [susanna, a daniel come to judgment]
   text: "Two judges watch Susanna bathing, and threaten to accuse her unless she sleeps with them. She refuses, and is condemned to death. Young Daniel questions the two men apart: under which tree did you see her? Each names a different one, and she is saved."
   cites: ["wikipedia|Susanna (Book of Daniel)"]
   when: { group: exile, set: { from: -600, to: -540, guess: true, label: "Among the exiles in Babylon" }, wrote: susanna }
 - term: The mother and her seven sons
   kind: story
-  also: [hannah and her seven sons, seven sons, miriam and her seven sons]
   text: "A Greek king orders seven brothers to eat pork. Each refuses and is tortured to death in front of their mother, and she tells them to be brave. Then she dies too. The oldest version is in 2 Maccabees. The Talmud tells it about Rome. Many Jews know the mother as Hannah."
   cites: ["2-maccabees|2 Macc 7:1-6", "2-maccabees|2 Macc 7:20-23", "talmud-bavli|Gittin 57b:15-20"]
   stories: [the-hammer]
@@ -358,76 +302,63 @@
 # --- Rome and after ---
 - term: The birth of Jesus
   kind: story
-  also: [christmas story, nativity, nativity story, christmas, virgin birth, three wise men, three kings, magi, star of bethlehem, manger, no room at the inn, bethlehem baby]
   text: "Mary, a young Jewish woman, has a son in Bethlehem. In Luke he lies in a feeding trough, and shepherds come. In Matthew wise men follow a star, and the family flees to Egypt from King Herod. The two tellings differ, and Christmas joins them. Nobody knows the day. The Qur’an also tells how Mary gave birth, alone under a palm tree."
   cites: ["luke|Luke 2:4-14", "matthew|Matt 2:1-15", "quran|Q 19:16-26"]
   when: { group: roman, set: { from: -6, to: 6, guess: true, label: "Before King Herod’s death in 4 BCE, or at the census of 6 CE" }, wrote: gospels }
 - term: The death of Jesus
   kind: story
-  also: [crucifixion, good friday, easter, easter story, resurrection of jesus, last supper, empty tomb, crown of thorns, stations of the cross]
   text: "Jesus goes to Jerusalem for Passover and eats a last meal with his followers. The Roman governor Pontius Pilate has him nailed to a cross. On the third day women find his tomb empty, and his followers say that he is alive. For Christians this is the center of everything, and Easter celebrates it."
   cites: ["mark|Mark 14:22-25", "mark|Mark 15:15-26", "mark|Mark 16:1-6"]
   stories: [jesus-last-week]
 - term: The Good Samaritan
   kind: story
-  also: [good samaritan, samaritan]
   text: "A story that Jesus tells. A man is beaten and left on the road. A priest and a Temple servant walk past. A Samaritan stops and pays for his care. Samaritans worshipped the same God, but they and the Jews of Judea were on bad terms. So the helper is the one nobody expected."
   cites: ["luke|Luke 10:29-37"]
 - term: The prodigal son
   kind: story
-  also: [prodigal son, fatted calf, return of the prodigal]
   text: "A story that Jesus tells. A young man asks for his share of the family money, wastes it all, and ends up feeding pigs. He goes home to ask for work, and his father runs to meet him and gives a feast. The older brother, who never left, is angry. “Prodigal” means wasteful."
   cites: ["luke|Luke 15:11-32"]
 - term: Salome and John the Baptist
   kind: story
-  also: [john the baptist, salome, head on a platter, dance of the seven veils, herodias]
   text: "John is a Jewish preacher who washes people in the Jordan River as a sign that they will change. Jesus comes to him too. John says that the ruler Herod Antipas had no right to marry his brother’s wife. Her daughter dances for Herod, and asks for John’s head on a plate. The New Testament does not name her. Josephus, a Jewish historian, calls her Salome."
   cites: ["mark|Mark 1:4-9", "mark|Mark 6:17-28", "josephus-antiquities|18.5.4"]
 - term: Hillel and the man on one foot
   kind: story
-  also: [hillel, on one foot, golden rule, what is hateful to you, hillel and shammai, shammai, hillel sandwich]
   text: "Hillel and Shammai were two great teachers in Jerusalem just before the time of Jesus. A man asks to be taught the whole Torah while he stands on one foot. Shammai chases him off. Hillel says: “What is hateful to you, do not do to another. That is the whole Torah. The rest is commentary. Go and learn.”"
   cites: ["talmud-bavli|Shabbat 31a:6"]
   when: { group: roman, set: { from: -30, to: 10, guess: true, label: "About 30 BCE to 10 CE" }, wrote: talmud }
 - term: Masada
   kind: story
-  also: [masada, sicarii, zealots, masada suicide]
   text: "A rock fortress by the Dead Sea. A group of Jewish rebels held it for a few years after Jerusalem fell. Josephus, our only ancient source, says that 960 of them killed themselves so as not to become slaves. Archaeologists have found the Roman camps and ramp. They have not found proof of the mass suicide."
   cites: ["josephus-wars|7.9.1", "wikipedia|Masada"]
   stories: [the-temple-falls]
   when: { group: roman, set: { from: 72, to: 74, label: "73 or 74 CE" }, wrote: josephus-war }
 - term: Rabbi Akiva’s students
   kind: story
-  also: [twenty four thousand students, akivas students]
   text: "The Talmud says that Rabbi Akiva, a great teacher in Roman times, had 24,000 students. They all died between Passover and Shavuot, because they did not respect each other. Many Jews hold no weddings in those weeks. Later writers say that the deaths stopped on the 33rd day, Lag BaOmer, and so that day is happy."
   cites: ["talmud-bavli|Yevamot 62b:9-11", "wikipedia|Lag BaOmer"]
   when: { group: roman, set: { from: 100, to: 135, guess: true, label: "About 100–135 CE" }, wrote: talmud }
 - term: Shimon bar Yochai in the cave
   kind: story
-  also: [shimon bar yochai, simeon bar yochai, rashbi, bar yochai, twelve years in a cave]
   text: "Rabbi Shimon bar Yochai, a teacher in Roman times, says that Rome builds only for itself. He is condemned to death. He and his son hide in a cave for twelve years, and live on a carob tree and a spring. When they come out, they are so angry to see people farming that their eyes burn up what they look at. God sends them back in for a year. Many Jews visit his grave in Meron on Lag BaOmer."
   cites: ["talmud-bavli|Shabbat 33b:5-8", "wikipedia|Lag BaOmer"]
   when: { group: roman, set: { from: 135, to: 160, guess: true, label: "About 140–160 CE" }, wrote: talmud }
 - term: Bar Kokhba
   kind: story
-  also: [bar kochba, bar kokhba revolt, simon bar kokhba, son of the star]
   text: "The leader of the last great Jewish revolt against Rome, from 132 to 135 CE. Rabbi Akiva is said to have called him the messiah. Rome crushed the revolt, and Jews were kept out of Jerusalem. Letters that he wrote were found in caves near the Dead Sea."
   cites: ["cassius-dio|69.12-14", "wikipedia|Simon bar Kokhba"]
 - term: The oven of Akhnai
   kind: story
-  also: [oven of akhnai, not in heaven, it is not in heaven, my children have defeated me, carob tree moved]
   text: "The rabbis argue about whether an oven is pure. Rabbi Eliezer calls on a tree, a stream and a voice from heaven, and each takes his side. Rabbi Yehoshua stands up: the Torah is not in heaven. The majority decides. God laughs, says the story: “My children have beaten me.”"
   cites: ["talmud-bavli|Bava Metzia 59b:1-5"]
   when: { group: roman, set: { from: 90, to: 110, guess: true, label: "About 100 CE" }, wrote: talmud }
 - term: Muhammad’s night journey
   kind: story
-  also: [night journey, isra and miraj, isra miraj, miraj, buraq, ascension of muhammad, al-aqsa, dome of the rock]
   text: "One night God takes Muhammad from Mecca to “the farthest place of prayer.” Muslims understand this as Jerusalem. From there he rises through the heavens and meets earlier prophets, among them Moses and Jesus. The five daily prayers go back to this night. The Dome of the Rock in Jerusalem marks the place."
   cites: ["quran|Q 17:1", "bukhari|349"]
   when: { group: after, set: { from: 620, to: 621, guess: true, label: "About 620 CE" }, wrote: quran }
 - term: The Golem of Prague
   kind: story
-  also: [golem, the golem, maharal, rabbi loew, judah loew, clay man, rava creates a man]
   text: "Rabbi Loew of Prague is said to have made a man of clay and brought him to life to protect the Jews. In many versions the golem runs wild, and has to be put back to sleep. The rabbi was a real person who died in 1609. The Talmud already tells of a rabbi who made a man that could not speak."
   cites: ["talmud-bavli|Sanhedrin 65b:17", "wikipedia|Golem"]
   when: { group: after, set: { from: 1580, to: 1609, guess: true, label: "About 1580, in Prague" }, wrote: golem-tales }
@@ -435,49 +366,40 @@
 # --- Sayings ---
 - term: An eye for an eye
   kind: saying
-  also: [eye for an eye, tooth for a tooth, lex talionis, eye for eye]
   text: "The Torah says that a person who hurts someone must pay “eye for eye, tooth for tooth.” Many readers see a limit in it: no more than was done to you. An older law of King Hammurabi of Babylon says much the same. The rabbis ruled that it means paying money, and never a real eye."
   cites: ["exod|Exod 21:23-25", "hammurabi-laws|196", "talmud-bavli|Bava Kamma 83b:8"]
 - term: Love your neighbor as yourself
   kind: saying
-  also: [love thy neighbor, love thy neighbour, love your neighbour, golden rule torah]
   text: "This is from the Torah, in Leviticus. Rabbi Akiva called it the great rule of the Torah. Jesus named it as one of the two greatest commandments. The same chapter also says to love the stranger as yourself, “for you were strangers in Egypt.”"
   cites: ["lev|Lev 19:18", "lev|Lev 19:34", "mark|Mark 12:28-31"]
 - term: Turn the other cheek
   kind: saying
-  also: [go the extra mile, extra mile, sermon on the mount, blessed are the meek, beatitudes, salt of the earth, blessed are the peacemakers]
   text: "Jesus says it in the Sermon on the Mount, a long speech in Matthew’s Gospel. If someone hits you on the right cheek, offer the other one too. “Go the extra mile” comes from the same lines: a Roman soldier could force people to carry his load for one mile."
   cites: ["matthew|Matt 5:38-42", "matthew|Matt 5:3-10"]
 - term: Man does not live by bread alone
   kind: saying
-  also: [bread alone, not by bread alone]
   text: "People need more than food. Moses says it to Israel about the years in the desert, when God fed them. In the Gospels Jesus quotes it, when he is hungry and the devil tells him to turn stones into bread."
   cites: ["deut|Deut 8:3", "matthew|Matt 4:1-4"]
 - term: Let my people go
   questions: [was-there-an-exodus]
   kind: saying
-  also: [go down moses]
   text: "What Moses tells Pharaoh again and again before the plagues. God adds, “so that they may serve me.” Enslaved Black Americans sang it in the song “Go Down, Moses.”"
   cites: ["exod|Exod 5:1", "exod|Exod 8:1", "wikipedia|Go Down Moses"]
   stories: [out-of-egypt]
 - term: Swords into plowshares
   kind: saying
-  also: [swords into ploughshares, beat swords into plowshares, nation shall not lift up sword, study war no more, plowshares]
   text: "The prophet Isaiah describes a time of peace, when nations will beat their swords into plows and stop learning war. The same words are in the Book of Micah. A statue of a man beating a sword into a plow stands at the United Nations in New York."
   cites: ["isa|Isa 2:2-4", "micah|Mic 4:1-4"]
 - term: The wolf and the lamb
   kind: saying
-  also: [lion lies down with the lamb, lion and the lamb, wolf will live with the lamb, a little child shall lead them, peaceable kingdom]
   text: "Isaiah’s picture of a world at peace: the wolf lives with the lamb, and a small child leads them. People often say “the lion shall lie down with the lamb,” but in the text it is a wolf."
   cites: ["isa|Isa 11:6-9"]
 - term: Nothing new under the sun
   kind: saying
-  also: [nothing new under the sun, vanity of vanities, all is vanity, ecclesiastes, kohelet, chasing the wind]
   text: "From Ecclesiastes, a book in the Hebrew Bible by someone who has tried everything and asks what it was for. Its Hebrew name is Kohelet. By tradition King Solomon wrote it. Most scholars think it is hundreds of years later. Many Jews read it at the feast of Sukkot."
   cites: ["eccl|Eccl 1:1-9", "wikipedia|Ecclesiastes"]
 - term: A time for everything
   kind: saying
-  also: [a time to be born and a time to die, to everything there is a season, turn turn turn, a time to every purpose, a time to weep, a season for everything]
   text: "A poem in Ecclesiastes, a book of the Hebrew Bible: a time to be born and a time to die, a time for war and a time for peace. It is often read at funerals. The song “Turn! Turn! Turn!” uses its words."
   cites: ["eccl|Eccl 3:1-8"]
 - term: Fly in the ointment
@@ -486,145 +408,118 @@
   cites: ["eccl|Eccl 10:1"]
 - term: Pride goes before a fall
   kind: saying
-  also: [pride comes before the fall, pride goeth before destruction, spare the rod, spare the rod spoil the child, book of proverbs, proverbs]
   text: "From Proverbs, a collection of wise sayings in the Hebrew Bible. The full line is: “Pride goes before destruction, and a proud spirit before a fall.” “Spare the rod” comes from the same book."
   cites: ["prov|Prov 16:18", "prov|Prov 13:24"]
 - term: By the skin of my teeth
   kind: saying
-  also: [skin of my teeth, skin of your teeth]
   text: "Only just. Job says it, a man in the Hebrew Bible who has lost almost everything. Teeth have no skin, so nobody is quite sure what he meant."
   cites: ["job|Job 19:20"]
 - term: How the mighty have fallen
   kind: saying
-  also: [how are the mighty fallen]
   text: "Today people say it when someone powerful is brought low, often with a smile. In the Book of Samuel it is a cry of grief. David sings it for King Saul and his friend Jonathan, who died in battle."
   cites: ["2sam|2 Sam 1:19-27"]
   stories: [the-fall-of-the-house-of-saul]
 - term: A leopard cannot change its spots
   kind: saying
-  also: [leopard spots, leopard change its spots]
   text: "People do not really change. The prophet Jeremiah says it to the people of Jerusalem, who are so used to doing wrong that they cannot do good."
   cites: ["jer|Jer 13:23"]
 - term: A drop in the bucket
   kind: saying
-  also: [drop in a bucket]
   text: "Something far too small to matter. The Book of Isaiah says that next to God all the nations are like a drop from a bucket."
   cites: ["isa|Isa 40:15"]
 - term: The apple of my eye
   kind: saying
-  also: [apple of his eye]
   text: "Someone you love and protect. The Torah says that God guarded Israel like the pupil of his eye. The Hebrew word means “little man,” perhaps the tiny person you see reflected there."
   cites: ["deut|Deut 32:10", "ps|Ps 17:8"]
 - term: Dust to dust
   kind: saying
-  also: [ashes to ashes, for dust you are, dust thou art, to dust you shall return]
   text: "God says it to Adam as he leaves the garden: you were made from the ground, and will go back to it. “Ashes to ashes, dust to dust” is not in the Jewish or the Christian Bible. It comes from the English church’s burial service."
   cites: ["gen|Gen 3:19", "wikipedia|Ashes to ashes"]
 - term: The olive branch
   questions: [is-the-flood-older]
   kind: saying
-  also: [olive branch, dove with olive branch, extend an olive branch, dove of peace]
   text: "A sign of peace. At the end of the flood Noah sends out a dove, and it comes back with an olive leaf. Now he knows that dry land is near. The Greeks and Romans also used an olive branch as a sign of peace."
   cites: ["gen|Gen 8:8-11", "wikipedia|Olive branch"]
   stories: [the-flood]
 - term: Justice, justice you shall pursue
   kind: saying
-  also: [justice justice, tzedek tzedek tirdof, tzedek]
   text: "A line from Deuteronomy, the last book of the Torah, about judges who must not take bribes. The rabbis asked why the word is there twice. One answer: look for a good court. Another: one is for judging, and one is for compromise."
   cites: ["deut|Deut 16:18-20", "talmud-bavli|Sanhedrin 32b:4-7"]
 - term: Whoever saves one life saves the whole world
   kind: saying
-  also: [save one life, saves a life, saves an entire world, schindlers list quote, saves one life]
   text: "The rabbis taught this to witnesses in a murder trial: one person began all of humanity, so each life is a whole world. Some copies say “one life of Israel,” and others just “one life.” The Qur’an gives the same teaching in the name of the children of Israel."
   cites: ["mishnah|Sanhedrin 4:5", "quran|Q 5:32"]
 - term: If I am not for myself, who will be for me?
   kind: saying
-  also: [if not now when, if i am not for myself, if i am only for myself]
   text: "A saying of Hillel, a teacher in Jerusalem just before the time of Jesus. It goes on: “If I am only for myself, what am I? And if not now, when?”"
   cites: ["mishnah|Avot 1:14"]
 - term: Next year in Jerusalem
   kind: saying
-  also: [lshana habaah, next year in jerusalem, l'shanah haba'ah]
   text: "The last words of the Passover meal, and of Yom Kippur in many places. For people who lived far away it was a hope: that God would bring them back. In Israel some say “next year in rebuilt Jerusalem.”"
   cites: ["wikipedia|L'Shana Haba'ah"]
 - term: Tikkun olam
   kind: idea
-  also: [repair the world, repairing the world, tikun olam]
   text: "Hebrew for “repairing the world.” In the Mishnah, the first book of rabbis’ law, it is a reason for rules that keep society fair. Jewish mystics gave it a cosmic meaning. Since the 1900s many Jews use it for social justice."
   cites: ["mishnah|Gittin 4:2-3", "wikipedia|Tikkun olam"]
 
 # --- Beings and legends ---
 - term: Lilith
   kind: being
-  also: [lilit, adams first wife, first wife of adam, lilith fair]
   text: "A female demon in Jewish legend. She is not in the story of Adam and Eve. The Hebrew Bible has the word once, in a list of wild creatures. The Talmud warns of a night demon with long hair. A medieval book, the Alphabet of Ben Sira, first tells that she was Adam’s first wife, and left because she would not lie beneath him. Some feminists have made her a hero."
   cites: ["isa|Isa 34:14", "talmud-bavli|Shabbat 151b:10", "wikipedia|Lilith"]
 - term: Leviathan
   questions: [one-god]
   kind: being
-  also: [livyatan, sea monster, leviathon, hobbes leviathan]
   text: "A giant sea monster in the Hebrew Bible. Tablets from Ugarit, an old city in Syria, tell of a twisting sea snake with almost the same name, which the storm god Baal kills. One psalm says that God crushed its heads. Another says that God made it to play in the sea. The rabbis say that good people will eat it at a great feast at the end of time."
   cites: ["ps|Ps 74:13-14", "ps|Ps 104:25-26", "job|Job 41:1-8", "talmud-bavli|Bava Batra 75a:1"]
 - term: Behemoth
   kind: being
-  also: [behemot]
   text: "A huge land animal in the Book of Job. It eats grass like an ox and has bones like bronze. Some readers think of a hippopotamus. In later Jewish legend it fights the sea monster Leviathan at the end of time. In English the word now means anything enormous."
   cites: ["job|Job 40:15-24"]
 - term: Satan
   kind: being
-  also: [the devil, devil, lucifer, ha-satan, the accuser, iblis, shaitan, fallen angel, shaytan]
   text: "In Hebrew “satan” means an opponent. In the Book of Job he is a member of God’s court who accuses people. He is not yet God’s enemy. By the time of the New Testament he is the devil. In the Qur’an, Iblis refuses to bow to Adam and is thrown out. “Lucifer” comes from a Latin translation of a poem about the king of Babylon."
   cites: ["job|Job 1:6-12", "isa|Isa 14:12-15", "quran|Q 7:11-18", "matthew|Matt 4:1-4"]
 - term: Moloch
   kind: being
-  also: [molech, molekh, child sacrifice god]
   text: "The Torah forbids giving children “to Molech.” Most readers think that he was a god to whom children were burned. Some scholars think that the word was the name of the sacrifice, and not of a god. People now use the name for anything that eats up lives."
   cites: ["lev|Lev 20:1-5", "2kgs|2 Kgs 23:10", "wikipedia|Moloch"]
 - term: Beelzebub
   kind: being
-  also: [baal zebub, baal-zebub, lord of the flies]
   text: "“Baal-zebub,” or “lord of the flies,” is the god of the Philistine city of Ekron in the Book of Kings. The name may be a mocking change of “Baal the prince.” In the New Testament he is the chief of the demons."
   cites: ["2kgs|2 Kgs 1:2-4", "matthew|Matt 12:24"]
 - term: Gabriel and Michael
   kind: being
-  also: [gabriel, michael, archangel, archangels, angel gabriel, jibril, uriel, angels names]
   text: "The only two angels with names in the Hebrew Bible, both in the Book of Daniel. Gabriel explains visions, and Michael protects Israel. In Luke’s Gospel Gabriel tells Mary that she will have a son. In Islam he is Jibril, who brings the Qur’an to Muhammad."
   cites: ["dan|Dan 8:15-17", "dan|Dan 12:1", "luke|Luke 1:26-31", "quran|Q 2:97-98"]
 - term: Cherubim
   kind: being
-  also: [cherub, cherubs, keruvim, seraphim, seraph, keruv]
   text: "Winged guards of God’s holy places. They stand at the gate of Eden, and two gold ones sit on the ark. They were probably like the winged lions and bulls of the ancient Near East, and not like babies. Seraphim are other beings, with six wings, that Isaiah sees around God’s throne."
   cites: ["gen|Gen 3:24", "exod|Exod 25:18-22", "isa|Isa 6:1-3"]
 - term: Angel of death
   kind: being
-  also: [malach hamavet, malakh hamavet, passing over, the destroyer, azrael]
   text: "In Exodus “the destroyer” goes through Egypt at night. In the Talmud the angel of death is a figure of his own, who can be delayed but not beaten. He cannot touch King David while David is studying, so he makes a noise in the garden. In Muslim tradition he is often called Azrael."
   cites: ["exod|Exod 12:23", "talmud-bavli|Shabbat 30b:1-2", "quran|Q 32:11"]
 - term: Dybbuk
   kind: being
-  also: [dibbuk, possessed, dybbuk box, the dybbuk]
   text: "In Jewish folklore, the soul of a dead person that enters a living one and will not leave. Stories of it spread from the 1500s. A play called “The Dybbuk,” by S. An-sky, made it famous in about 1920."
   cites: ["wikipedia|Dybbuk"]
 - term: Gog and Magog
   kind: being
-  also: [gog, magog, yajuj and majuj, armageddon, end times, end of days, apocalypse]
   text: "In the Book of Ezekiel, Gog of the land of Magog leads a last great attack on Israel, and God defeats him. Christian and Muslim tellings also place them at the end of the world. “Armageddon,” in the New Testament, is probably “the mountain of Megiddo,” a town in Israel where many battles were fought."
   cites: ["ezek|Ezek 38:1-6", "revelation|Rev 16:14-16", "revelation|Rev 20:7-9", "quran|Q 18:94-98"]
 - term: Messiah
   kind: idea
-  also: [mashiach, moshiach, the messiah, anointed one, christ, messianic, messiach]
   text: "Hebrew for “anointed,” someone made king or priest with oil. After the kings were gone, many Jews hoped that God would send a new king from David’s family. One group, in the Dead Sea Scrolls, waited for two: a priest and a king. Christians believe that the Messiah was Jesus. “Christ” is the same word in Greek. Most Jews say that he has not come. The Qur’an also calls Jesus the Messiah, and does not call him God’s son."
   cites: ["1sam|1 Sam 16:13", "isa|Isa 11:1-5", "community-rule|column 9", "mark|Mark 8:27-29", "quran|Q 4:171"]
 
 - term: Monotheism
   kind: idea
-  also: [monotheism, one god, belief in one god, evolution of monotheism, polytheism, monolatry, henotheism, many gods, first monotheists]
   text: "The belief that there is only one God. Judaism, Christianity and Islam all teach it. The Hebrew Bible’s story begins with one God. Many historians think that Israel came to the idea in steps: first many gods, then worship of only one, and then the belief that no others exist."
   cites: ["isa|Isa 45:5", "quran|Q 112:1-4", "smith-2002|pp. 195–198"]
   questions: [one-god]
 - term: Constantine
   kind: person
-  also: [constantine the great, emperor constantine, edict of milan, christian roman empire]
   text: "The first Roman emperor to support Christianity. In 313 CE he and his partner Licinius let Christians worship freely. In 325 he called church leaders to a meeting at Nicaea, in what is now Turkey. He did not make Christianity the religion of the empire. The emperor Theodosius did that in 380."
   cites: ["wikipedia|Edict of Milan", "wikipedia|First Council of Nicaea", "wikipedia|Edict of Thessalonica"]
   questions: [rome-and-three-religions]
@@ -632,129 +527,104 @@
 # --- Jewish life and learning ---
 - term: Kabbalah
   kind: idea
-  also: [cabala, kabala, qabalah, jewish mysticism, tree of life kabbalah, sefirot, sephirot, ein sof, kabalah]
   text: "Jewish mysticism: a way to understand how an endless God is connected to the world. It took shape in southern France and Spain in the 1100s and 1200s. Its most famous book is the Zohar. Later its center was Safed, a town in Galilee, where Isaac Luria taught in the 1500s."
   cites: ["scholem-1941|the first kabbalists and Luria", "encyclopedia-of-religion|Shekhinah", "mishnah|Chagigah 2:1"]
 - term: The Zohar
   kind: idea
-  also: [zohar, sefer hazohar, moses de leon]
   text: "The most important book of Kabbalah, Jewish mysticism. It is written mostly in Aramaic, and reads the Torah as a secret story about God. It says that it holds the teaching of Shimon bar Yochai, a rabbi of Roman times, and many religious Jews believe this. Most scholars hold that Moses de León, perhaps with others, wrote it in Spain in the late 1200s. It opens with a spark that cuts into the light before the world is made."
   cites: ["encyclopaedia-judaica|Zohar", "zohar|Bereshit 1:1-2"]
 - term: Tanakh
   kind: idea
-  also: [tanach, hebrew bible, old testament, jewish bible, how many books in the bible, torah prophets writings]
   text: "The Jewish Bible. The name joins the first letters of its three parts: Torah, Nevi’im (Prophets) and Ketuvim (Writings). Christians call almost the same books the Old Testament, in another order. Catholic and Orthodox Bibles add a few more."
   cites: ["wikipedia|Hebrew Bible"]
 - term: Torah
   kind: idea
-  also: [the torah, five books of moses, pentateuch, chumash, humash, who wrote the torah, torah scroll, tawrat]
   text: "The first five books of the Jewish Bible: Genesis, Exodus, Leviticus, Numbers and Deuteronomy. The word means “teaching.” It runs from creation to the death of Moses, and holds the laws of Jewish life. Jews read all of it aloud each year. The word can also mean all Jewish learning."
   cites: ["deut|Deut 31:24-26", "neh|Neh 8:1-9"]
 - term: Haftarah
   kind: idea
-  also: [haftara, haftorah, haphtarah, half torah]
   text: "A reading from the Prophets that follows the weekly Torah reading in synagogue. It is usually linked to it by a theme or a word. It has nothing to do with the English word “half.”"
   cites: ["wikipedia|Haftarah"]
 - term: Halakha
   kind: idea
-  also: [halacha, halachah, halakhah, jewish law, halachic]
   text: "Jewish law, from a word for walking: the way to go. It covers prayer, food, work, marriage and business. It grew out of the Torah through the Talmud, later codes, and the answers of rabbis up to today."
   cites: ["wikipedia|Halakha"]
 - term: Kosher
   kind: idea
-  also: [kashrut, kashrus, treif, trayf, pork, milk and meat, separate milk and meat, shellfish, keeping kosher]
   text: "Fit to eat by Jewish law. The Torah allows animals that chew their food twice and have split hooves, and fish with fins and scales. So pork and shellfish are out. “Do not cook a young goat in its mother’s milk” became the rule to keep milk and meat apart. When most Jews began to keep these rules is argued. Yonatan Adler, an Israeli archaeologist, notes that people in Jerusalem still ate catfish, which has no scales, under Persian rule, which ended in 332 BCE. He finds the first clear signs of the rules in the 100s BCE. The older view is that Jews took on the Torah’s laws in the 400s BCE."
   cites: ["lev|Lev 11:2-12", "exod|Exod 23:19", "deut|Deut 14:21", "adler-2022|pp. 46–49", "adler-2022|pp. 10–12"]
 - term: Halal
   kind: idea
-  also: [halal food, halal meat, haram, zabiha, dhabihah, muslim food rules, muslim diet]
   text: "Allowed by Muslim law. The word is Arabic and is used most often for food. The Qur’an forbids pork, blood, animals found dead, and meat offered to any god but God. It also forbids strong drink. Animals are killed with a quick cut across the throat, in God’s name. The opposite of halal is haram, which means forbidden."
   cites: ["quran|Q 5:3", "quran|Q 5:90-91", "wikipedia|Dhabihah"]
 - term: Mezuzah
   kind: idea
-  also: [mezuza, thing on the doorpost, box on the door, tefillin, phylacteries, teffilin]
   text: "A small case on the doorposts of a Jewish home, with lines from the Torah inside. Tefillin are two small leather boxes with the same kind of text, tied to the arm and head for morning prayer. Both come from one passage: bind these words on your hand, and write them on your doorposts."
   cites: ["deut|Deut 6:4-9"]
 - term: Circumcision
   kind: idea
-  also: [bris, brit milah, brit, mohel, covenant of circumcision, berit]
   text: "The removal of the foreskin. God commands it to Abraham as the sign of their agreement. Jewish boys have it on the eighth day, at a ceremony called a brit or bris. Muslims practice it too, and also trace it to Abraham. Ancient Egyptians did it before the Torah was written."
   cites: ["gen|Gen 17:9-14", "bukhari|3356", "herodotus|2.104"]
 - term: Bar mitzvah
   kind: idea
-  also: [bat mitzvah, bar mitzva, bnei mitzvah, b'nai mitzvah, bas mitzvah]
   text: "“Son of the commandment.” At thirteen a Jewish boy must keep the commandments himself. Girls reach it at twelve or thirteen, and are called bat mitzvah. It happens with or without a party. The age is in the Mishnah, the first book of rabbis’ law. The celebration came in the Middle Ages, and the one for girls in the 1900s."
   cites: ["mishnah|Avot 5:21", "wikipedia|Bar and bat mitzvah"]
 - term: Mitzvah
   kind: idea
-  also: [mitzvot, mitzva, 613 commandments, "613", good deed]
   text: "A commandment. The Talmud counts 613 in the Torah. In everyday speech people also use it for a good deed."
   cites: ["talmud-bavli|Makkot 23b:18"]
 - term: Kaddish
   kind: idea
-  also: [mourners kaddish, prayer for the dead, yahrzeit, shiva, sitting shiva]
   text: "An Aramaic prayer that praises God’s name. Mourners say it for a parent for eleven months, and each year on the day of the death. It never mentions death. Shiva is the week of mourning at home, right after a funeral."
   cites: ["klein-1979|pp. 286–287", "klein-1979|pp. 293–294", "wikipedia|Kaddish"]
 - term: Mikveh
   kind: idea
-  also: [mikvah, mikva, ritual bath]
   text: "A bath of rain or spring water, used to become pure in the sense of Jewish law. Many ancient ones have been found around Jerusalem. The oldest known were built about 100 BCE, writes Yonatan Adler, an Israeli archaeologist. People who convert to Judaism use one, and so do many married women each month. John the Baptist’s washing in the Jordan came from the same world."
   cites: ["lev|Lev 15:13", "adler-2022|pp. 82–83", "wikipedia|Mikveh"]
 - term: Hasidic Jews
   kind: idea
-  also: [hasidim, chasidim, hasid, chassidic, hasidic, baal shem tov, besht, chabad, lubavitch, hasidism, ultra orthodox, haredi]
   text: "A movement that began in the 1700s in what is now Ukraine, with a healer and teacher called the Baal Shem Tov. He taught that simple people can reach God through joy and prayer. Its groups follow a leader called a rebbe. Chabad is one of them."
   cites: ["rabinowicz-1982|pp. 27–28", "wikipedia|Baal Shem Tov", "wikipedia|Hasidic Judaism"]
 - term: Ashkenazi and Sephardi
   kind: idea
-  also: [ashkenazi, ashkenazim, sephardi, sephardic, sephardim, mizrahi, mizrahim, yiddish, ladino, beta israel, ethiopian jews]
   text: "Names for Jewish communities by where their families lived. Ashkenazi Jews come from Germany and Eastern Europe, and spoke Yiddish. Sephardi Jews come from Spain and Portugal, which drove them out in the 1490s. Mizrahi Jews come from the Middle East and North Africa. Their prayers, food and customs differ, and their Torah is the same."
   cites: ["wikipedia|Jewish ethnic divisions"]
 - term: Sadducees
   kind: idea
-  also: [essenes, sadducee, essene, sadducees and pharisees, jewish sects]
   text: "One of the Jewish groups in the time of Jesus. They were close to the priests, and did not believe in life after death. The Pharisees were teachers who did. The Essenes lived strict lives apart from others. Many scholars link the Essenes to the Dead Sea Scrolls, old Jewish writings found in caves near the Dead Sea. One scroll is a rule book for a group that ate, prayed and studied together and called itself the “Sons of Light.”"
   cites: ["josephus-wars|2.8.14", "acts|Acts 23:6-8", "community-rule|Israel Museum", "community-rule|column 6", "war-scroll|Israel Museum"]
 - term: Sanhedrin
   kind: idea
-  also: [the sanhedrin, great sanhedrin, jewish high court, caiaphas]
   text: "The high court of seventy-one Jewish judges in ancient Jerusalem. That is how the rabbis describe it. In the Gospels a council with this name, led by the high priest Caiaphas, questions Jesus. Josephus, a Jewish historian of that time, seems to describe a group that the high priest called together when he needed advice. Historians argue about which picture is right."
   cites: ["mishnah|Sanhedrin 1:6", "mark|Mark 14:53-64", "cohen-1987|pp. 107–108"]
 - term: Star of David
   kind: idea
-  also: [magen david, jewish star, shield of david, six pointed star, seal of solomon]
   text: "The six-pointed star that stands for Judaism. King David probably never used it. It was a common ornament for many peoples, and Jews and Muslims used it for protection. The Jews of Prague had it on a flag by the 1500s. It became the general Jewish sign in the 1800s."
   cites: ["wikipedia|Star of David"]
 - term: The Western Wall
   kind: idea
-  also: [wailing wall, kotel, western wall, temple mount, haram al-sharif, notes in the wall]
   text: "Part of the huge wall that King Herod and those after him built to hold up the Temple’s hill in Jerusalem. It was not a wall of the Temple itself. Jews pray there because it is close to where the Temple stood. The hill above holds the Dome of the Rock and the Aqsa Mosque, and is holy to Muslims."
   cites: ["iaa-2011", "wikipedia|Western Wall"]
   stories: [the-temple-falls]
 - term: Hell in Judaism
   kind: idea
-  also: [gehenna, gehinnom, sheol, jewish hell, do jews believe in hell, afterlife, do jews believe in heaven, olam haba, world to come]
   text: "The Hebrew Bible mostly speaks of Sheol, a dim place where all the dead go. Later the rabbis taught of a world to come, and of Gehinnom, where souls are cleaned for up to twelve months. The name comes from a valley beside Jerusalem where the Book of Jeremiah says that children were burned. Jews still hold different views."
   cites: ["ps|Ps 88:3-6", "jer|Jer 7:31-32", "mishnah|Eduyot 2:10", "mishnah|Sanhedrin 10:1"]
 - term: Amen
   kind: idea
-  also: [hallelujah, alleluia, hosanna, selah, what does amen mean]
   text: "Hebrew for “so be it,” or “it is sure.” In the Torah the people answer it to each curse that is read out to them. “Hallelujah” means “praise the LORD,” and “hosanna” comes from “please save.” Nobody is sure what “selah” means. It stands in many psalms, and may be a note for the music."
   cites: ["deut|Deut 27:15", "ps|Ps 118:25", "ps|Ps 150:1-6"]
 - term: Diaspora
   kind: idea
-  also: [galut, jewish diaspora, exile from israel]
   text: "Greek for “scattering”: Jews who live outside the land of Israel. It began in earnest when Babylon moved people from Jerusalem after 597 BCE. Large communities grew in Babylonia and Egypt long before Rome destroyed the Temple."
   cites: ["2kgs|2 Kgs 24:14-16", "wikipedia|Jewish diaspora"]
   stories: [by-the-rivers-of-babylon]
 - term: Apocrypha
   kind: idea
-  also: [deuterocanonical, lost books of the bible, books left out of the bible, missing books of the bible]
   text: "Jewish books such as Maccabees, Judith and Tobit. They were in the old Greek Bible, but not in the Hebrew one. Catholic and Orthodox Christians count them as Bible. Jews and most Protestants do not."
   cites: ["wikipedia|Biblical apocrypha"]
 - term: Gospel
   kind: idea
-  also: [gospels, new testament, matthew mark luke and john, four gospels, gnostic gospels]
   text: "“Good news”: a book about the life of Jesus. The New Testament has four, named after Matthew, Mark, Luke and John. Mark is usually thought the oldest, from about 70 CE. The rest of the New Testament is mostly letters, many by Paul, an early Christian teacher."
   cites: ["mark|Mark 1:1", "wikipedia|Gospel"]
 
@@ -762,73 +632,60 @@
 - term: Methuselah
   questions: [why-so-old, is-the-flood-older]
   kind: person
-  also: [methusela, oldest man in the bible, old as methuselah, 969 years, long lives, long ages, lifespans, why did people live so long, how old was adam, how old was noah]
   text: "The person who lives longest in the Hebrew Bible: 969 years. He is Noah’s grandfather. By the Torah’s own numbers he dies in the year of the flood. “As old as Methuselah” still means very old. Older king lists from Iraq give their kings reigns of thousands of years."
   cites: ["gen|Gen 5:25-27", "sumerian-king-list"]
   stories: [the-flood]
 - term: Melchizedek
   kind: person
-  also: [melchisedek, malkitzedek, king of salem]
   text: "A king and priest of Salem who brings Abraham bread and wine and blesses him. Salem is usually taken to be Jerusalem. Genesis does not say where he comes from or what becomes of him. The New Testament uses that to call Jesus a priest forever, like him."
   cites: ["gen|Gen 14:18-20", "hebrews|Heb 7:1-3"]
 - term: Pontius Pilate
   kind: person
-  also: [pilate, washing his hands, washed his hands of it]
   text: "The Roman governor of Judea from about 26 to 36 CE. He ordered the crucifixion of Jesus. In Matthew’s Gospel he washes his hands before the crowd to say that it is not his fault. Jewish writers of the time call him cruel. A stone with his name was found in Caesarea in 1961."
   cites: ["matthew|Matt 27:22-26", "pilate-stone", "josephus-antiquities|18.3.1"]
 - term: Miriam
   kind: person
-  also: [miriam the prophet, song of miriam, sister of moses]
   text: "The sister of Moses and Aaron, and the first woman whom the Hebrew Bible calls a prophet. She leads the women in song after Israel crosses the sea. Later she asks whether God has spoken only through Moses, and is struck with a skin disease. Phyllis Trible, a Bible scholar who taught at Union Theological Seminary in New York, argues that the long song at the sea was first Miriam’s. The prophet Micah, she adds, remembers her as the equal of her brothers."
   cites: ["exod|Exod 15:20-21", "num|Num 12:1-15", "micah|Mic 6:4", "jwa|Miriam: Bible"]
 - term: Mary Magdalene
   kind: person
-  also: [magdalene, mary of magdala]
   text: "A follower of Jesus from the town of Magdala. All four Gospels place her at his empty tomb, and in John she is the first to see him alive. The New Testament never says that she was a prostitute. A pope joined her with another woman’s story in 591."
   cites: ["john|John 20:11-18", "luke|Luke 8:1-3", "wikipedia|Mary Magdalene"]
 - term: Judas
   kind: person
-  also: [judas iscariot, thirty pieces of silver, 30 pieces of silver, judas kiss, kiss of death]
   text: "One of the twelve closest followers of Jesus. He shows the guards who Jesus is with a kiss, for thirty pieces of silver. Matthew says that he was sorry and hanged himself. His name is the Greek form of Judah, and it was often used to stir up hatred of Jews."
   cites: ["matthew|Matt 26:14-16", "matthew|Matt 26:47-50", "matthew|Matt 27:3-5"]
 - term: Saint Peter
   kind: person
-  also: [peter, simon peter, before the rooster crows, cock crows, keys to the kingdom, first pope]
   text: "A fisherman from Galilee, and the leader of Jesus’s twelve closest followers. He says that he would die for Jesus, and then denies three times that he knows him, before a rooster crows. Catholics count him as the first pope."
   cites: ["matthew|Matt 16:16-19", "mark|Mark 14:66-72"]
 - term: Lazarus
   kind: person
-  also: [raised from the dead, lazarus rises, martha and mary]
   text: "A friend of Jesus, in John’s Gospel. He has been dead for four days when Jesus calls him, and he walks out of his tomb. Scientists use his name for kinds of animals that are found alive after they seemed to have died out."
   cites: ["john|John 11:38-44"]
 - term: Gedaliah
   kind: person
-  also: [gedalia, fast of gedaliah, tzom gedaliah, gedalya]
   text: "The Jewish governor whom Babylon left in charge after it burned Jerusalem. A man from the royal family murdered him, and many of the people still in Judah fled to Egypt. Jews still fast for him on the day after Rosh Hashanah, the new year."
   cites: ["2kgs|2 Kgs 25:22-26", "wikipedia|Fast of Gedalia"]
   stories: [by-the-rivers-of-babylon]
 - term: The Queen of Heaven
   kind: being
-  also: [queen of heaven, cakes for the queen of heaven]
   text: "A goddess whom some people of Judah, the kingdom around Jerusalem, honored with cakes and wine. The prophet Jeremiah tells them to stop. The women answer that life was better when they did it. The Book of Jeremiah does not give her name. Scholars often guess Ishtar, the great goddess of Babylonia, or Astarte, a goddess of Canaan. Catholics use the same title for Mary, the mother of Jesus."
   cites: ["jer|Jer 44:15-19", "wikipedia|Queen of Heaven (antiquity)"]
   stories: [how-el-became-god]
   questions: [did-god-have-a-wife]
 - term: Lady Wisdom
   kind: being
-  also: [lady wisdom, wisdom as a woman, sophia, woman wisdom]
   text: "In the Book of Proverbs, in the Hebrew Bible, Wisdom is a woman who calls out in the streets and invites people to learn. She says that she was beside God before the earth was made. Her name in Greek is Sophia. Most readers take her as a picture of God’s own wisdom, not as a goddess."
   cites: ["prov|Prov 8:1-4", "prov|Prov 8:22-31"]
   questions: [did-god-have-a-wife]
 - term: The Shekhinah
   kind: being
-  also: [shekhinah, shechinah, shekinah, divine presence, divine feminine]
   text: "A Hebrew word for God’s presence close to people. It means “dwelling.” The rabbis said that it went with Israel into exile. From about the 1100s CE, in the Jewish mystical tradition called Kabbalah, the Shekhinah became the female side of the one God."
   cites: ["talmud-bavli|Megillah 29a:4", "encyclopedia-of-religion|Shekhinah"]
   questions: [did-god-have-a-wife]
 - term: The clay women of Judah
   kind: idea
-  also: [judean pillar figurines, pillar figurines, asherah figurines, fertility figurines]
   text: "Small clay figures of women, with a post in place of legs. Hundreds were found in and around Jerusalem, mostly in houses of the 700s and 600s BCE. William Dever, an American archaeologist, thinks that they show the goddess Asherah and were kept as charms, above all for having children. He says that most scholars now agree. Others think that they show a woman at prayer, or stand for the person who prayed. No writing explains them."
   cites: ["dever-2005|pp. 179–181", "dever-2005|pp. 187–189"]
   questions: [did-god-have-a-wife]

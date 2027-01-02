@@ -2,7 +2,6 @@
 # `rows` is the side-by-side comparison: `answer` is one to five words, `text` says it in full.
 - id: food
   title: Food and drink
-  also: [shechita, shochet, kosher and halal, kosher vs halal, is kosher halal, is halal kosher, dietary laws, food laws, food rules, why no pork, why don’t jews eat pork, why don’t muslims eat pork, can christians eat pork, unclean animals, clean and unclean]
   cards: [Kosher, Halal]
   short: "Jewish law and Muslim law both say which foods are allowed. The Jewish word for allowed food is kosher, and the Muslim word is halal. Both forbid pork and blood. Jewish law adds more, such as keeping meat and milk apart, and Muslim law forbids alcohol. Most Christians may eat anything, but some churches have food rules of their own."
   lines:
@@ -65,7 +64,6 @@
     - { voice: scholars, title: Pigs were hard to keep, text: "Marvin Harris, an American anthropologist, pointed to the land. Pigs need water and shady woods, and these are rare in the Middle East. So keeping many pigs there would cost too much and harm the land.", cites: ["wikipedia|Religious restrictions on the consumption of pork"] }
 - id: holy-day
   title: The weekly holy day
-  also: [holy day, sabbath and sunday, sabbath vs sunday, saturday or sunday, why saturday, why sunday, why friday, sunday, lord’s day, jummah, jumah, jumuah, juma, friday prayer, friday prayers, friday sermon, khutbah, going to church, sunday service, weekend, why do we have a weekend]
   short: "Each of the three religions gives one day of the week to God. For Jews it is Saturday, starting on Friday evening. It is a full day of rest. For most Christians it is Sunday, the day of the main church service. For Muslims it is Friday, when they pray together at midday. The Qur’an does not make Friday a day of rest."
   lines:
     jewish: "Saturday, from Friday evening. No work until nightfall."
@@ -132,7 +130,6 @@
     - { voice: scholars, title: "The names of the days come from another week", text: "There was a second week of seven days, and it had nothing to do with the Sabbath. Ancient stargazers saw seven lights that moved across the sky: the sun, the moon, Mercury, Venus, Mars, Jupiter and Saturn. They called all seven planets. In the 100s BCE, probably in Alexandria, a Greek city in Egypt, each day was given to one of them. This week reached Rome before the time of Jesus. The Romans matched the day of Saturn with the Jewish Sabbath, and the two weeks became one. Saturday, Sunday and Monday are still named after Saturn, the sun and the moon.", cites: ["zerubavel-1985|pp. 12–14", "zerubavel-1985|pp. 17–19"] }
 - id: daily-prayer
   title: Daily prayer
-  also: [prayer, prayers, praying, how to pray, how often do muslims pray, five daily prayers, five prayers, prayer times, salah, salat, namaz, qibla, prayer rug, prayer mat, facing mecca, facing jerusalem, amidah, shemoneh esrei, daven, davening, minyan, shacharit, mincha, maariv, prayer shawl, tallit, tallis, kippah, yarmulke, skullcap, lord’s prayer, our father, fatiha, wudu, washing before prayer, call to prayer, adhan, muezzin, liturgy of the hours]
   short: "By traditional law, Jews pray three times a day and Muslims pray five times. The times, the main words and the direction are set. Jews face Jerusalem, and Muslims face the city of Mecca. Christians have no rule that all of them follow. Some pray at set hours, and others pray when they wish and in their own words."
   lines:
     jewish: "Three times a day, facing Jerusalem."
@@ -193,7 +190,6 @@
     - { voice: scholars, title: "Muslim prayer has older parts", text: "Historians point out that Jews and Christians in the region already prayed at set times. Christians bowed and touched the ground with their faces. Jews already prayed toward a holy place. In this view, Muslim prayer grew out of customs that people there knew. Muslims believe that God taught the prayer to Muhammad.", cites: ["wikipedia|Salah"] }
 - id: life-events
   title: Birth, marriage and death
-  also: [birth, new baby, baby naming, circumcision, bris, brit milah, brit, mohel, baptism, christening, infant baptism, aqiqah, khitan, coming of age, bar mitzvah, bat mitzvah, confirmation, first communion, wedding, weddings, marriage, chuppah, ketubah, nikah, mahr, walima, polygamy, how many wives, interfaith marriage, intermarriage, mixed marriage, divorce, agunah, talaq, annulment, funeral, funerals, burial, cremation, shroud, mourning, shiva, sitting shiva, kaddish, janazah, iddah]
   cards: [Circumcision, Bar mitzvah, Kaddish, Breaking a glass at a wedding, Baptism]
   short: "All three religions mark birth, marriage and death. Jews and Muslims circumcise boys, and most Christians baptize with water instead. Jews and Muslims bury the dead quickly and in plain cloth. Many Christian churches now allow the body to be burned. The rules on divorce, and on marrying someone of another religion, differ between groups of the same religion."
   lines:

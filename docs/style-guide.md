@@ -127,7 +127,7 @@ No religion is the main line with the others as a before or an after. Do not cal
 
 ## Words to search by
 
-Every question needs a line in `content/torah/also.yaml` with the plain words that someone might type to find it: the topic (“age”, “slavery”), and other ways to ask the same thing. A card has the same list in its own `also`. A test fails if a question has none.
+The words that someone might type are all in `content/torah/search-words.yaml`, grouped by kind: questions, stories, cards, holidays and so on. Write the topic (“age”, “slavery”), other spellings, and other ways to ask the same thing. Every question needs a line there, and a test fails if one has none.
 
 ## How things look
 

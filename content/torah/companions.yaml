@@ -30,7 +30,6 @@
   cites: ["bukhari|3653", "bukhari|3668", "madelung-1997|pp. 30–33", "wikipedia|Abu Bakr"]
 - id: umar
   name: Umar
-  also: [omar, umar ibn al-khattab, caliph omar]
   from: muhammad
   group: near
   tie: First his enemy, then his companion
@@ -41,7 +40,6 @@
   cites: ["madelung-1997|pp. 68–71", "madelung-1997|p. 75", "wikipedia|Umar", "musnad-ahmad|261"]
 - id: uthman
   name: Uthman
-  also: [uthman ibn affan, othman]
   from: muhammad
   group: near
   tie: His son-in-law
@@ -52,7 +50,6 @@
   cites: ["bukhari|4987", "madelung-1997|p. 80", "madelung-1997|p. 87", "madelung-1997|pp. 138–140", "wikipedia|Uthman"]
 - id: ali
   name: Ali
-  also: [imam ali, ali ibn abi talib]
   from: muhammad
   group: near
   tie: His cousin, raised in his house
@@ -74,7 +71,6 @@
   go: [{ label: "Her descendants on the timeline", href: "/timeline#fatima" }]
 - id: aisha
   name: Aisha
-  also: [aishah, ayesha]
   from: muhammad
   group: near
   tie: His wife, and Abu Bakr’s daughter
@@ -85,7 +81,6 @@
   cites: ["bukhari|3", "bukhari|3768", "madelung-1997|p. 18", "madelung-1997|pp. 172–176", "wikipedia|Aisha"]
 - id: bilal
   name: Bilal
-  also: [bilal ibn rabah, muezzin, call to prayer, adhan]
   from: muhammad
   group: near
   tie: The first to call people to prayer for him
@@ -96,7 +91,6 @@
   cites: ["bukhari|604", "bukhari|3754", "wikipedia|Bilal ibn Rabah"]
 - id: salman
   name: Salman the Persian
-  also: [salman al-farsi, salman al farsi]
   from: muhammad
   group: near
   tie: Came from Persia and joined him in Medina
@@ -118,7 +112,6 @@
   holidays: [ramadan]
 - id: abu-hurayra
   name: Abu Hurayra
-  also: [abu huraira]
   from: muhammad
   group: near
   tie: Stayed at his side to remember what he said
@@ -129,7 +122,6 @@
   cites: ["bukhari|118", "bukhari|119", "wikipedia|Abu Hurayra"]
 - id: later-caliphs
   name: The later caliphs
-  also: [caliph, caliphate, khalifa]
   from: ali
   group: sunni
   tie: Held the same title after Ali
@@ -141,7 +133,6 @@
 - id: husayn
   name: Husayn
   title: Hasan and Husayn
-  also: [hussein, hussain, imam husayn]
   from: ali
   group: shia
   tie: The sons of Ali and Fatima
@@ -153,7 +144,6 @@
   holidays: [ashura]
 - id: jafar
   name: Ja‘far al-Sadiq
-  also: [jafar al-sadiq, sixth imam]
   from: husayn
   tie: Husayn’s great-grandson
   group: shia
@@ -165,7 +155,6 @@
   go: [{ label: "The Aga Khan on the timeline", href: "/timeline#rahim-aga-khan" }]
 - id: twelfth-imam
   name: The twelfth imam
-  also: [hidden imam, mahdi, muhammad al-mahdi, twelvers]
   from: jafar
   tie: Counted as the last imam, six generations later
   group: shia
@@ -198,7 +187,6 @@
 - id: malik
   name: Malik
   title: Malik ibn Anas
-  also: [imam malik, muwatta]
   from: nafi
   group: words
   tie: Nafi’s student
@@ -209,7 +197,6 @@
   cites: ["bukhari|2111", "wikipedia|Malik ibn Anas", "wikipedia|Nafi Mawla Ibn Umar"]
 - id: bukhari
   name: Al-Bukhari
-  also: [bukhari, sahih bukhari, sahih al-bukhari]
   from: malik
   group: words
   tie: Wrote down reports that came through Malik’s students

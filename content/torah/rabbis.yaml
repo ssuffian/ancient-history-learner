@@ -31,7 +31,6 @@
   go: [{ label: "Who was in charge in those years: judges, kings and priests", href: "/stories#judges" }]
 - id: great-assembly
   name: The Great Assembly
-  also: [men of the great assembly, anshei knesset hagedolah]
   from: elders-and-prophets
   tie: Received it from the prophets, the rabbis say
   basis: later
@@ -41,7 +40,6 @@
   cites: ["mishnah|Avot 1:1", "cohen-1987|pp. 186–187", "wikipedia|Great Assembly"]
 - id: simeon-the-just
   name: Simeon the Just
-  also: [shimon hatzaddik, simon the just, simeon the righteous]
   from: great-assembly
   tie: Called one of the last of the Great Assembly
   basis: later
@@ -60,7 +58,6 @@
   cites: ["mishnah|Avot 1:3"]
 - id: first-pairs
   name: The first four pairs
-  also: [the pairs, zugot, shemaiah and avtalyon]
   group: pairs
   from: antigonus
   tie: Received it from the teachers before them
@@ -82,7 +79,6 @@
   see: [Hillel and the man on one foot]
 - id: gamaliel
   name: Gamaliel the Elder
-  also: [rabban gamaliel]
   from: hillel
   side: true
   tie: Hillel’s grandson
@@ -115,7 +111,6 @@
   cites: ["mishnah|Avot 2:8", "talmud-bavli|Bava Metzia 59b:1-5"]
 - id: akiva
   name: Rabbi Akiva
-  also: [akiva, akiba, rabbi akiba, akiva ben yosef]
   from: eliezer-and-joshua
   tie: Calls Rabbi Eliezer “my teacher”
   basis: bible
@@ -139,7 +134,6 @@
   holidays: [lag-baomer]
 - id: meir
   name: Rabbi Meir
-  also: [rabbi meir, beruriah, bruriah]
   from: akiva
   tie: One of Akiva’s last five students
   basis: bible
@@ -149,7 +143,6 @@
   cites: ["talmud-bavli|Yevamot 62b:10", "talmud-bavli|Eruvin 13b:3-4", "talmud-bavli|Sanhedrin 86a:3", "talmud-bavli|Berakhot 10a:2-4"]
 - id: judah-the-prince
   name: Rabbi Judah the Prince
-  also: [judah ha-nasi, yehuda hanasi, judah hanasi]
   group: books
   from: meir
   tie: Sat behind Rabbi Meir as a student
@@ -162,7 +155,6 @@
 - id: rav
   name: Rav
   title: Rav, also called Abba Arikha
-  also: [abba arikha]
   from: judah-the-prince
   tie: Sat in Rabbi Judah’s court as its youngest member
   basis: bible
@@ -201,7 +193,6 @@
   cites: ["wikipedia|Rashi", "rashi|Genesis 1:1"]
 - id: rabbis-today
   name: Rabbis today
-  also: [semikhah, smicha, ordination, how do you become a rabbi]
   from: rashi
   tie: Teachers still make their students rabbis
   basis: later

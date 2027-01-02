@@ -558,6 +558,13 @@ export const Timeline = z.object({
 });
 export type Timeline = z.infer<typeof Timeline>;
 
+const Words = z.record(z.string(), z.array(z.string()).min(1));
+/** The words that someone might type to find something, by group and then by its name (search-words.yaml). */
+export const SearchWords = z.strictObject({
+  questions: Words, stories: Words, cards: Words, "rules and customs": Words, holidays: Words, "holiday traditions": Words, rabbis: Words, companions: Words, followers: Words, "other names": Words,
+});
+export type SearchWords = z.infer<typeof SearchWords>;
+
 export interface Torah {
   books?: Book[];
   cards?: Card[];

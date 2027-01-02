@@ -4,7 +4,7 @@ import { once } from "../once";
 import * as yaml from "js-yaml";
 import { z } from "zod";
 import {
-  Authors, Branches, Custom, Cycle, Josephus, Sundays, Book, Calendar, Card, Holiday, LaterPeriod, Neighbor, Podcast, Portion, Question, Teller, PeopleMore, Territories, Timeline, TorahName, TorahPerson, TorahPlace, TorahStory, Tradition, Word, Work, Writing, Follower, type Torah,
+  Authors, Branches, Custom, Cycle, Josephus, Sundays, Book, Calendar, Card, Holiday, LaterPeriod, Neighbor, Podcast, Portion, Question, Teller, PeopleMore, Territories, Timeline, TorahName, TorahPerson, TorahPlace, TorahStory, Tradition, Word, Work, Writing, Follower, type Torah, SearchWords,
 } from "./schema";
 
 async function readList<T extends z.ZodType>(dir: string, file: string, item: T): Promise<z.output<T>[]> {
@@ -47,9 +47,20 @@ async function readSundays(dir: string) {
   }) };
 }
 
+/** Hands out the words of one group in search-words.yaml, which is the only place to write them. */
+function giveWords<T extends { also: string[] }>(group: keyof SearchWords, words: SearchWords, list: T[], name: (x: T) => string) {
+  const left = new Set(Object.keys(words[group]));
+  for (const x of list) {
+    if (x.also.length > 0) throw new Error(`“${name(x)}” has its own search words. Move them to search-words.yaml, under “${group}”`);
+    x.also = words[group][name(x)] ?? [];
+    left.delete(name(x));
+  }
+  if (left.size > 0) throw new Error(`search-words.yaml: nothing under “${group}” is called: ${[...left].join(", ")}`);
+}
+
 export const loadTorah = once(async (root: string = process.cwd()): Promise<Torah> => {
   const dir = path.join(root, "content", "torah");
-  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, customs, branches, sundays] = await Promise.all([
+  const [stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, words, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, customs, branches, sundays] = await Promise.all([
     readStories(dir),
     readList(dir, "later.yaml", LaterPeriod),
     readList(dir, "people.yaml", TorahPerson),
@@ -69,7 +80,7 @@ export const loadTorah = once(async (root: string = process.cwd()): Promise<Tora
     readList(dir, "books.yaml", Book),
     readList(dir, "cards.yaml", Card),
     readList(dir, "traditions.yaml", Tradition),
-    readOne(dir, "also.yaml", z.record(z.string(), z.array(z.string()))),
+    readOne(dir, "search-words.yaml", SearchWords),
     readList(dir, "peoples.yaml", PeopleMore),
     readList(dir, "writings.yaml", Writing),
     readList(dir, "followers.yaml", Follower),
@@ -82,5 +93,12 @@ export const loadTorah = once(async (root: string = process.cwd()): Promise<Tora
     readOne(dir, "branches.yaml", Branches),
     readSundays(dir),
   ]);
+  giveWords("cards", words, cards, (c) => c.term);
+  giveWords("rules and customs", words, customs, (c) => c.title);
+  giveWords("holidays", words, holidays, (h) => h.name);
+  giveWords("holiday traditions", words, traditions, (t) => t.name);
+  for (const [group, list] of [["rabbis", rabbis], ["companions", companions], ["followers", followers]] as const) giveWords(group, words, list, (f) => f.title ?? f.name);
+  // Build.ts looks these up among everything on the site, and stops if a name is not there.
+  const also = { ...words["other names"], ...words.stories, ...words.questions };
   return { stories, later, people, names, neighbors, questions, tellers, places, portions, holidays, works, glossary, podcasts, calendar, timeline, map, books, cards, traditions, also, peoples, writings, followers, rabbis, companions, authors, josephus, cycles, customs, branches, sundays };
 });

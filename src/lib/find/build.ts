@@ -130,7 +130,7 @@ export function buildEntries(torah: Torah, kb: KnowledgeBase, graph: Graph): Ent
     for (const a of also) if (![e.name, ...e.also].some((x) => plain(x) === plain(a))) e.also.push(a);
   }
 
-  if (missing.length > 0) throw new Error(`also.yaml: nothing on the site is called: ${missing.join(", ")}`);
+  if (missing.length > 0) throw new Error(`search-words.yaml: nothing on the site is called: ${missing.join(", ")}`);
 
   // Where each name comes up in the stories, and in the questions.
   const whole = new Map<string, string>();

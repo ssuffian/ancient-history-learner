@@ -4,7 +4,6 @@
 # `group` splits the people under Jesus: knew (in his lifetime) or after.
 - id: john-the-baptist
   name: John the Baptist
-  also: [the baptist]
   when: Put to death about 30 CE
   line: "A Jewish preacher who washed people in the Jordan River, as a sign that they would change."
   text: "Baptism is the Christian ceremony of washing with water, and it goes back to John. The Gospels, the four books about the life of Jesus, say that John baptized Jesus. In John’s Gospel, two of the Baptist’s own followers leave him to follow Jesus. The ruler Herod Antipas had him killed. The Qur’an honors him as a prophet, under the name Yahya."
@@ -23,7 +22,6 @@
   holidays: [christmas, easter]
 - id: peter
   name: Peter
-  also: [saint peter, simon peter, apostle peter]
   from: jesus
   group: knew
   tie: One of his twelve closest followers
@@ -35,7 +33,6 @@
   see: [Saint Peter]
 - id: mark
   name: Mark
-  also: [john mark, mark the evangelist]
   from: peter
   tie: Wrote down what Peter remembered
   basis: later
@@ -45,7 +42,6 @@
   cites: ["acts|Acts 12:12", "1peter|1 Pet 5:13", "eusebius|3.39.15", "eusebius|2.16.1"]
 - id: clement
   name: Clement of Rome
-  also: [pope clement]
   from: peter
   tie: Said to have known Peter and Paul
   basis: later
@@ -55,7 +51,6 @@
   cites: ["1-clement|5:3-7", "irenaeus|3.3.3"]
 - id: popes
   name: The popes
-  also: [pope, bishop of rome, pope leo]
   from: peter
   tie: Counted as Peter’s successors
   basis: later
@@ -66,7 +61,6 @@
 - id: john-the-apostle
   name: John
   title: John the Apostle
-  also: [saint john, john the evangelist, john son of zebedee, beloved disciple]
   from: jesus
   group: knew
   tie: One of his twelve closest followers
@@ -96,7 +90,6 @@
 - id: james-son-of-zebedee
   name: James
   title: James, the brother of John
-  also: [james son of zebedee, saint james, james the great]
   from: jesus
   group: knew
   tie: One of his twelve closest followers
@@ -107,7 +100,6 @@
   cites: ["mark|Mark 1:19-20", "acts|Acts 12:1-2"]
 - id: thomas
   name: Thomas
-  also: [doubting thomas, thomas the apostle, saint thomas]
   from: jesus
   group: knew
   tie: One of his twelve closest followers
@@ -141,7 +133,6 @@
 - id: james-brother-of-jesus
   name: James
   title: James, the brother of Jesus
-  also: [james the just, brother of jesus, jesus brother]
   from: jesus
   group: knew
   tie: Called his brother
@@ -152,7 +143,6 @@
   cites: ["mark|Mark 6:3", "john|John 7:5", "1corinthians|1 Cor 15:3-8", "acts|Acts 15:13-20", "josephus-antiquities|20.9.1", "gospel-of-thomas|saying 12"]
 - id: paul
   name: Paul
-  also: [saint paul, saul of tarsus, apostle paul, road to damascus, damascus moment, saint paul the apostle]
   from: jesus
   group: after
   tie: Said that he saw him in a vision
@@ -181,7 +171,6 @@
   cites: ["acts|Acts 16:1-3", "philippians|Phil 2:19-22"]
 - id: luke
   name: Luke
-  also: [luke the evangelist]
   from: paul
   tie: Named as Paul’s companion
   basis: bible

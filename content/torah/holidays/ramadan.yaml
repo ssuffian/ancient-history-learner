@@ -1,13 +1,5 @@
 id: ramadan
 name: Ramadan and Eid al-Fitr
-also:
-  - Ramadan
-  - Eid al-Fitr
-  - Eid
-  - Ramadhan
-  - iftar
-  - suhoor
-  - Laylat al-Qadr
 faith: islamic
 hebrew: رَمَضَان
 means: Probably “scorching heat”. Eid al-Fitr is the feast that ends the fast

@@ -29,9 +29,8 @@ export default async function Home() {
   return (
     <main className="mx-auto max-w-6xl space-y-12 px-4 py-10 sm:py-14">
       <header className="grid gap-x-10 gap-y-4 lg:grid-cols-2">
-        <h1 className="font-display text-4xl font-semibold leading-[1.1] tracking-tight text-balance sm:text-5xl lg:row-span-2">The old stories that Jews, Christians and Muslims tell</h1>
-        <p className="font-prose text-xl leading-relaxed">Adam and Eve, Noah, Abraham, Moses, Jesus, Muhammad. This site tells you what happens in the stories, where the three religions tell them differently, and what historians think.</p>
-        <p className="leading-relaxed text-foreground/85">You do not need to know anything about religion to use it. If you heard a name somewhere and want to know who it was, type it in the search box.</p>
+        <h1 className="font-display text-4xl font-semibold leading-[1.1] tracking-tight text-balance sm:text-5xl">The old stories that Jews, Christians and Muslims tell</h1>
+        <p className="font-prose text-xl leading-relaxed">Read a story, look up a name you heard, or find out what a holiday is about. The story pages show how each religion tells it, and what historians think.</p>
       </header>
       <nav aria-label="What is on this site" className="space-y-12">
         <ul className="grid gap-x-10 gap-y-9 md:grid-cols-3">

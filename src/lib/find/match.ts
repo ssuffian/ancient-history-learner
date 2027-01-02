@@ -9,6 +9,8 @@ const SMALL = new Set("a an the of in on at to and or for from by with is was ar
 /** Words cut to a rough stem, so that "wrestled" meets "wrestles". */
 const stem = (w: string) => (w.length < 5 ? w.replace(/s$/, "") : w.replace(/(ings?|ed|es|s|ers?)$/, "").replace(/(.)\1$/, "$1"));
 const wordsOf = (p: string) => p.split(" ").filter(Boolean);
+/** The whole name with each ending cut, so that "ages" meets "age". */
+const ends = (p: string) => wordsOf(p).map(stem).join(" ");
 
 /** Letters to change, add, drop or swap to get from one word to the other; gives up past `max`. */
 export function distance(a: string, b: string, max: number): number {
@@ -29,7 +31,7 @@ export function distance(a: string, b: string, max: number): number {
 /** How many slips a word of this length may have. A short word needs to be right. */
 const slips = (n: number) => (n < 5 ? 0 : n < 8 ? 1 : 2);
 
-interface Ready { entry: Entry; name: string; names: string[]; stems: Set<string>; text: Set<string> }
+interface Ready { entry: Entry; name: string; names: string[]; ends: Set<string>; stems: Set<string>; text: Set<string> }
 const ready = new WeakMap<Entry[], Ready[]>();
 function prepare(entries: Entry[]): Ready[] {
   let r = ready.get(entries);
@@ -38,14 +40,14 @@ function prepare(entries: Entry[]): Ready[] {
       const names = [entry.name, ...entry.also].map(plain);
       const bare = names.map((n) => n.replace(/^(the|a|an) /, ""));
       const stems = new Set(names.flatMap(wordsOf).map(stem));
-      return { entry, name: bare[0], names: bare, stems, text: new Set([...stems, ...wordsOf(plain(entry.text ?? "")).map(stem)]) };
+      return { entry, name: bare[0], names: bare, ends: new Set(bare.map(ends)), stems, text: new Set([...stems, ...wordsOf(plain(entry.text ?? "")).map(stem)]) };
     });
     ready.set(entries, r);
   }
   return r;
 }
 
-const EXACT = 100, EXACT_ALSO = 95, WHOLE = 80, START = 70, WORDS = 60, CLOSE = 50, TEXT = 40;
+const EXACT = 100, EXACT_ALSO = 95, ENDING = 90, WHOLE = 80, START = 70, WORDS = 60, CLOSE = 50, TEXT = 40;
 
 export interface Found { entry: Entry; score: number }
 export interface Result {
@@ -68,6 +70,7 @@ export function find(entries: Entry[], question: string, limit = 30): Result {
     let score = 0;
     if (r.name === q) score = EXACT;
     else if (r.names.includes(q)) score = EXACT_ALSO;
+    else if (r.ends.has(ends(q))) score = ENDING;
     else if (r.names.some((n) => ` ${n} `.includes(` ${q} `))) score = ` ${r.name} `.includes(` ${q} `) ? WHOLE : WHOLE - 5;
     else if (r.names.some((n) => ` ${n}`.includes(` ${q}`))) score = ` ${r.name}`.includes(` ${q}`) ? START : START - 5;
     else if (stems.length > 0 && stems.every((s) => r.stems.has(s))) score = WORDS;

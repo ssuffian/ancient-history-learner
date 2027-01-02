@@ -125,6 +125,10 @@ Do not be kitschy. A heading says what the part is about, in words that make sen
 
 No religion is the main line with the others as a before or an after. Do not call this a site about “the stories of the Bible”: they are stories that Jews, Christians and Muslims tell. Name a time by its date (“After 70 CE”), not by one religion’s book (“After the Bible”). “The Bible” means different books to Jews and to Christians, so do not use it alone. Name the book if you can (“the Book of Kings says”). If not, say “the Hebrew Bible”, “the New Testament” or “the Christian Bible”. Before you write that nothing outside a book mentions someone, remember the Qur’an. Do not say “the Old Testament” in our own voice. The Qur’an is a scripture of its own, not a retelling of someone else’s.
 
+## Words to search by
+
+Every question needs a line in `content/torah/also.yaml` with the plain words that someone might type to find it: the topic (“age”, “slavery”), and other ways to ask the same thing. A card has the same list in its own `also`. A test fails if a question has none.
+
 ## How things look
 
 Each kind of thing has one look, so that a reader can see what matters and what a tap will do. The classes are in `src/app/globals.css`.

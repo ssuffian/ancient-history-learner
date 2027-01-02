@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from "vitest";
-import { buildScenes, getEntries } from "@/lib/find/build";
+import { buildScenes, getEntries, questionList } from "@/lib/find/build";
 import { distance, find, findScenes, plain } from "@/lib/find/match";
 import type { Entry } from "@/lib/find/types";
 import { loadTorah } from "@/lib/torah/load";
@@ -31,6 +31,20 @@ describe("finding what someone overheard", () => {
     expect(hits[0]?.entry.name ?? "nothing").toMatch(answer);
     expect(hits[0].entry.text?.length ?? 0).toBeGreaterThan(30);
   });
+  it.each([
+    ["age", "Why do people in Genesis live so long?"], ["ages", "Why do people in Genesis live so long?"], ["how old", "Why do people in Genesis live so long?"], ["Long life", "Why do people in Genesis live so long?"],
+    ["slavery", "How was Noah’s curse used?"], ["gay", "Is this story about homosexuality?"], ["free will", "Why does God harden Pharaoh’s heart?"], ["goddess", "Did God once have a wife?"],
+    ["original sin", "Are we all paying for what they did?"], ["ghosts", "Was it really Samuel?"], ["afterlife", "What did “with me” mean?"], ["resurrection", "What happened after Jesus died?"],
+  ])("finds the question about %s near the top", (typed, name) => {
+    expect(find(entries, typed).hits.slice(0, 3).map((h) => h.entry.name)).toContain(name);
+  });
+
+  it("has words to search by for every question of its own and of a story", async () => {
+    const torah = await loadTorah();
+    const { full, stories } = questionList(torah);
+    expect([...full, ...stories].map((q) => q.q).filter((q) => !torah.also[q]?.length)).toEqual([]);
+  });
+
   it("reads curly and straight marks, accents and hyphens the same way", () => {
     expect(plain("Tisha B’Av")).toBe(plain("tisha b'av"));
     expect(find(entries, "Uta napishti").hits[0].entry.name).toBe("Uta-napishti");

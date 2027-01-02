@@ -10,7 +10,7 @@ const at = async (day: string) => { vi.useFakeTimers({ toFake: ["Date"], now: ne
 describe("the home page", () => {
   it("says what the site is", async () => {
     await at("2026-12-29");
-    expect(screen.getByRole("heading", { level: 1 }).textContent).toMatch(/Jews, Christians and Muslims/);
+    expect(screen.getByText(/wide range of information on Judaism, Christianity and Islam/)).toBeTruthy();
   });
   it("names the next two holidays and this week’s reading", async () => {
     await at("2026-12-29");

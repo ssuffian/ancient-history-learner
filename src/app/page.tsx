@@ -14,7 +14,7 @@ function Item({ title, href, text, links = [], big, children }: { title: string;
       <h2 className={`font-display font-semibold leading-tight tracking-tight ${big ? "text-3xl" : "text-xl"}`}><Link href={href} className="text-lapis hover:underline">{title}</Link></h2>
       <p className="leading-relaxed text-foreground/85">{text}</p>
       {children}
-      {links.length > 0 && <ul className={big ? "space-y-1.5" : "flex flex-wrap gap-x-4 gap-y-1.5"}>{links.map(([label, to]) => <li key={to}><Link href={to} className={LINK}>{label}</Link></li>)}</ul>}
+      {links.length > 0 && <ul className={big ? "space-y-1.5" : "flex flex-wrap gap-x-4 gap-y-1.5 max-sm:hidden"}>{links.map(([label, to]) => <li key={to}><Link href={to} className={LINK}>{label}</Link></li>)}</ul>}
     </li>
   );
 }

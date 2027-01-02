@@ -24,7 +24,8 @@ function Links({ label, links }: { label: string; links?: { label: string; href:
   );
 }
 
-function Answer({ entry: e, top }: { entry: Entry; top: boolean }) {
+/** One answer in full: what it is, its sources, and where to read more. */
+export function Answer({ entry: e, top }: { entry: Entry; top: boolean }) {
   return (
     <li className="space-y-3 py-6">
       <div>
@@ -46,6 +47,47 @@ function Answer({ entry: e, top }: { entry: Entry; top: boolean }) {
   );
 }
 
+/** Every answer to a question, and the steps of the stories that use its words. */
+export function Results({ entries, q }: { entries: Entry[]; q: string }) {
+  const { data: scenes } = useScenes(q.length > 1);
+  const [all, setAll] = useState("");
+  const result = useMemo(() => find(entries, q, 40), [entries, q]);
+  const steps = useMemo(() => (scenes ? findScenes(scenes, result.guess ?? q) : []), [scenes, q, result]);
+  const { hits } = result;
+  const shown = all === q ? hits : hits.slice(0, 6);
+  return (
+    <div className="space-y-10">
+      <p role="status" className="sr-only">{hits.length === 0 ? "No answers" : `${hits.length} answers`}</p>
+      {hits.length > 0 && (
+        <section aria-label="Answers">
+          {result.guess && <p className="text-foreground/80">Nothing is called “{q}”. This is for <strong className="font-semibold">{hits[0].entry.name}</strong>.</p>}
+          <ol className="max-w-3xl divide-y divide-[var(--limestone-line)]">{shown.map((h, i) => <Answer key={h.entry.id} entry={h.entry} top={i === 0} />)}</ol>
+          {hits.length > shown.length && <button type="button" onClick={() => setAll(q)} className={link}>Show {hits.length - shown.length} more</button>}
+        </section>
+      )}
+      {hits.length === 0 && q.length > 1 && (
+        <div className="max-w-2xl space-y-2">
+          <p className="font-display text-2xl font-semibold">We have no answer for “{q}” yet.</p>
+          <p className="leading-relaxed text-foreground/85">Try one word of it, or another spelling. {steps.length > 0 ? "It does come up in the stories below." : <>You can also look through the <Link href="/glossary" className={link}>glossary</Link> or <Link href="/stories" className={link}>all stories</Link>.</>}</p>
+        </div>
+      )}
+      {steps.length > 0 && (
+        <section aria-labelledby="inside" className="max-w-3xl space-y-3 border-t border-[var(--limestone-line)] pt-6">
+          <h2 id="inside" className="font-display text-xl font-semibold">Inside the stories</h2>
+          <ul className="space-y-5">
+            {steps.map((s) => (
+              <li key={s.href} className="space-y-1">
+                <Link href={s.href} className={link}>{s.story}: {s.title}</Link>
+                <p className="leading-relaxed text-foreground/85">{s.before}<mark className="rounded-[2px] bg-bronze/25 px-0.5 text-foreground">{s.hit}</mark>{s.after}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+  );
+}
+
 export function SearchPage() {
   const params = useSearchParams();
   const asked = params.get("q") ?? "";
@@ -55,15 +97,9 @@ export function SearchPage() {
   if (asked !== last) { setLast(asked); setTyped(asked); }
   const q = typed.trim();
   const { data: entries, failed } = useEntries(true);
-  const { data: scenes } = useScenes(q.length > 1);
-  const [all, setAll] = useState("");
-  const result = useMemo(() => (entries && q ? find(entries, q, 40) : undefined), [entries, q]);
-  const steps = useMemo(() => (scenes && q ? findScenes(scenes, result?.guess ?? q) : []), [scenes, q, result]);
   /** Puts the question in the address, so that the page can be shared. */
   const keep = () => { if (q !== asked) window.history.replaceState(null, "", q ? `/search?q=${encodeURIComponent(q)}` : "/search"); };
   const submit = (e: FormEvent) => { e.preventDefault(); keep(); };
-  const hits = result?.hits ?? [];
-  const shown = all === q ? hits : hits.slice(0, 6);
 
   return (
     <div className="space-y-8">
@@ -86,37 +122,7 @@ export function SearchPage() {
       {failed && !entries && <p role="alert">The search could not be loaded. Check your connection and load the page again. The <Link href="/glossary" className={link}>glossary</Link> may have what you need.</p>}
       {q && !entries && !failed && <p role="status" className="text-foreground/70">Loading…</p>}
 
-      {result && (
-        <div className="space-y-10">
-          <p role="status" className="sr-only">{hits.length === 0 ? "No answers" : `${hits.length} answers`}</p>
-          {hits.length > 0 && (
-            <section aria-label="Answers">
-              {result.guess && <p className="text-foreground/80">Nothing is called “{q}”. This is for <strong className="font-semibold">{hits[0].entry.name}</strong>.</p>}
-              <ol className="max-w-3xl divide-y divide-[var(--limestone-line)]">{shown.map((h, i) => <Answer key={h.entry.id} entry={h.entry} top={i === 0} />)}</ol>
-              {hits.length > shown.length && <button type="button" onClick={() => setAll(q)} className={link}>Show {hits.length - shown.length} more</button>}
-            </section>
-          )}
-          {hits.length === 0 && q.length > 1 && (
-            <div className="max-w-2xl space-y-2">
-              <p className="font-display text-2xl font-semibold">We have no answer for “{q}” yet.</p>
-              <p className="leading-relaxed text-foreground/85">Try one word of it, or another spelling. {steps.length > 0 ? "It does come up in the stories below." : <>You can also look through the <Link href="/glossary" className={link}>glossary</Link> or <Link href="/stories" className={link}>all stories</Link>.</>}</p>
-            </div>
-          )}
-          {steps.length > 0 && (
-            <section aria-labelledby="inside" className="max-w-3xl space-y-3 border-t border-[var(--limestone-line)] pt-6">
-              <h2 id="inside" className="font-display text-xl font-semibold">Inside the stories</h2>
-              <ul className="space-y-5">
-                {steps.map((s) => (
-                  <li key={s.href} className="space-y-1">
-                    <Link href={s.href} className={link}>{s.story}: {s.title}</Link>
-                    <p className="leading-relaxed text-foreground/85">{s.before}<mark className="rounded-[2px] bg-bronze/25 px-0.5 text-foreground">{s.hit}</mark>{s.after}</p>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-        </div>
-      )}
+      {entries && q && <Results entries={entries} q={q} />}
     </div>
   );
 }

@@ -2,10 +2,8 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 
-const push = vi.fn();
 vi.mock("next/navigation", () => ({
   usePathname: () => "/",
-  useRouter: () => ({ push }),
 }));
 
 import { SearchPalette } from "@/components/SearchPalette";
@@ -17,7 +15,6 @@ import type { Profile } from "@/lib/projections/types";
 
 afterEach(() => {
   cleanup();
-  push.mockReset();
 });
 
 const ENTRIES: Entry[] = [
@@ -64,22 +61,25 @@ describe("SearchPalette", () => {
     expect(screen.queryByText("Saul")).toBeNull();
   });
 
-  it("navigates to the first (highlighted) result on Enter", () => {
+  it("opens the first (highlighted) answer on Enter, in the same window", () => {
     openWith(() => fireEvent.keyDown(document, { key: "k", metaKey: true }));
     const input = screen.getByRole("combobox");
     fireEvent.change(input, { target: { value: "david" } });
     fireEvent.keyDown(input, { key: "Enter" });
-    expect(push).toHaveBeenCalledWith("/people/david");
+    const dialog = screen.getByRole("dialog", { name: "Search" });
+    expect(dialog.textContent).toContain("Shepherd king.");
+    expect(screen.queryByRole("option")).toBeNull();
+    expect(screen.getByRole("link", { name: "Open the full page: David" }).getAttribute("href")).toBe("/people/david");
   });
 
-  it("moves the highlight with ArrowDown before Enter navigates", () => {
+  it("moves the highlight with ArrowDown before Enter opens it", () => {
     openWith(() => fireEvent.keyDown(document, { key: "k", metaKey: true }));
     const input = screen.getByRole("combobox");
     fireEvent.change(input, { target: { value: "david" } });
     // "David" (person) ranks first; ArrowDown highlights the story match.
     fireEvent.keyDown(input, { key: "ArrowDown" });
     fireEvent.keyDown(input, { key: "Enter" });
-    expect(push).toHaveBeenCalledWith("/stories/david-and-goliath");
+    expect(screen.getByRole("link", { name: /Open the full page/ }).getAttribute("href")).toBe("/stories/david-and-goliath");
   });
 
   it("closes on Escape", () => {
@@ -88,14 +88,28 @@ describe("SearchPalette", () => {
     expect(screen.queryByRole("dialog")).toBeNull();
   });
 
-  it("sends an answer without its own page to the search page, and offers everything last", () => {
+  it("shows an answer that has no page of its own, and goes back to the list with the question kept", () => {
     openWith(() => fireEvent.keyDown(document, { key: "k", metaKey: true }));
     fireEvent.change(screen.getByRole("combobox"), { target: { value: "shibboleth" } });
     const options = screen.getAllByRole("option");
     expect(options[0].textContent).toContain("A word that shows who belongs.");
     expect(options.at(-1)!.textContent).toContain("See everything for “shibboleth”");
     fireEvent.click(options[0]);
-    expect(push).toHaveBeenCalledWith("/search?q=Shibboleth");
+    expect(screen.getByRole("heading", { name: /Shibboleth/ })).toBeTruthy();
+    expect(screen.queryByRole("link", { name: /Open the full page/ })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Back to the list" }));
+    expect(screen.getByRole<HTMLInputElement>("combobox").value).toBe("shibboleth");
+    expect(screen.getAllByRole("option").length).toBeGreaterThan(1);
+  });
+
+  it("shows every answer in the same window, and closes when a link leaves the page", () => {
+    openWith(() => fireEvent.keyDown(document, { key: "k", metaKey: true }));
+    fireEvent.change(screen.getByRole("combobox"), { target: { value: "david" } });
+    fireEvent.click(screen.getAllByRole("option").at(-1)!);
+    expect(screen.getByRole("region", { name: "Answers" }).textContent).toContain("A shepherd, a giant.");
+    expect(screen.getByRole("link", { name: /page of their own/ }).getAttribute("href")).toBe("/search?q=david");
+    fireEvent.click(screen.getByRole("link", { name: "David" }));
+    expect(screen.queryByRole("dialog")).toBeNull();
   });
 });
 
@@ -110,6 +124,18 @@ describe("SiteHeader search", () => {
     expect(screen.queryByRole("dialog")).toBeNull();
     fireEvent.click(screen.getByRole("link", { name: /look it up/i }));
     expect(screen.getByRole("dialog", { name: "Search" })).toBeTruthy();
+  });
+});
+
+describe("SiteHeader menu on a phone", () => {
+  it("opens with a button, and closes when a page is chosen", () => {
+    render(<SiteHeader />);
+    const button = screen.getByRole("button", { name: "Menu" });
+    expect(button.getAttribute("aria-expanded")).toBe("false");
+    fireEvent.click(button);
+    expect(button.getAttribute("aria-expanded")).toBe("true");
+    fireEvent.click(screen.getByRole("link", { name: "Stories" }));
+    expect(button.getAttribute("aria-expanded")).toBe("false");
   });
 });
 
